@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T00:00",
+ "id": "2026-11-29T01:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "12:00 AM",
- "cairo": "10:00 PM",
+ "uae": "1:00 AM",
+ "cairo": "11:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,28 @@
    },
    "items": [
     {
-     "ar": "إعلام إيراني: دوي انفجارات في جزيرة قشم.",
+     "ar": "يديعوت أحرونوت: نتنياهو سيسمح بتنفيذ اتفاق التناوب على رئاسة الحكومة بعد انتهاء الحدث الأمني.",
      "src_ar": "العربية عاجل",
-     "en": "Iranian media report the sound of explosions on Qeshm island.",
+     "en": "Yedioth Ahronoth reports that Netanyahu will allow a rotation deal for the premiership to go ahead once the security event is over.",
      "src_en": "Al Arabiya"
     },
     {
-     "ar": "يديعوت أحرونوت: نتنياهو طلب البقاء في منصبه لفترة غير محددة للتعامل مع حدث أمني محتمل قريبا في مواجهة إيران.",
-     "src_ar": "العربية عاجل",
-     "en": "Yedioth Ahronoth reports that Netanyahu asked to remain in office for an undefined period to deal with a possible security event soon involving Iran.",
-     "src_en": "Al Arabiya"
-    },
-    {
-     "ar": "الحوثيون يقولون إنهم هاجموا مطار الملك خالد الدولي في الرياض ومصفاة جازان ومحطتي كهرباء جنوب السعودية خلال 48 ساعة.",
-     "src_ar": "رويترز",
-     "en": "The Houthis say they attacked King Khalid International Airport in Riyadh, the Jazan refinery and two power stations in southern Saudi Arabia over the past 48 hours.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "زيلنسكي للجزيرة: مستعدون لوقف إطلاق النار على خطوط التماس الحالية والانتقال إلى المفاوضات.",
+     "ar": "سلاح الجو الإسرائيلي يعلن تشكيل بطارية دفاع جوي تكتيكية إضافية لمواجهة التهديدات الجوية شمالي إسرائيل، وفي مقدمتها المسيّرات.",
      "src_ar": "الجزيرة",
-     "en": "Zelensky tells Al Jazeera that Ukraine is ready for a ceasefire along the current front lines and a move to negotiations.",
+     "en": "Israel's air force says it has formed an additional tactical air-defence battery to counter aerial threats in northern Israel, mainly drones.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "منخفض جوي يضرب مصر مع أمطار وانخفاض في الحرارة واضطرابات في الطقس، بحسب هيئة الأرصاد.",
-     "src_ar": "العربية مصر",
-     "en": "A low-pressure system hits Egypt, bringing rain, lower temperatures and unsettled weather, according to the meteorological authority.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "الحزب الحاكم في تايوان يحقق مكاسب في الانتخابات المحلية، بينما تحتفظ المعارضة بالعاصمة تايبي بعد سباق متقارب.",
+     "src_ar": "رويترز",
+     "en": "Taiwan's ruling party makes gains in local elections, while the opposition holds the capital Taipei after a close race.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "وزارة العمل والمعاشات البريطانية تقول إن هجوما إلكترونيا ضرب خدماتها، والمدفوعات لم تتأثر.",
+     "src_ar": "رويترز",
+     "en": "Britain's pensions department says a cyberattack hit its services, and payments were not affected.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -52,21 +46,15 @@
    },
    "items": [
     {
-     "ar": "مستشارة الرئيس المصري للشؤون الاقتصادية: التحولات العالمية تفرض مزيدا من الحمائية الاقتصادية إقليميا، ومصر قادرة على تبني برنامج إصلاح وطني بعد انتهاء برنامجها مع صندوق النقد.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "The Egyptian president's economic adviser says global shifts call for more regional economic protectionism, and Egypt can adopt a national reform programme after its IMF programme ends.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "الحكومة البرازيلية تمدد دعم الديزل بمقدار 2.12 ريال برازيلي للتر لمدة شهر.",
+     "src_ar": "رويترز",
+     "en": "Brazil's government extends its diesel subsidy of 2.12 reais per litre for another month.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "أسعار الذهب في مصر ترتفع 305 جنيهات لجرام عيار 21 في أسبوع، بنسبة 5.54%، إلى 5810 جنيهات.",
-     "src_ar": "العربية مصر",
-     "en": "Gold prices in Egypt rise 305 pounds per gram of 21-carat gold in a week, up 5.54%, to 5,810 pounds.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "القروض والتمويل المقدم من البنوك التجارية والنوافذ الإسلامية في عُمان ترتفع 13.2% بنهاية سبتمبر 2026.",
+     "ar": "ترامب عبر تروث سوشيال: هيئة الأوراق المالية والبورصات الأمريكية ستجعل مصطلح الذكاء الخارق إلزاميا قريبا بدلا من الذكاء الاصطناعي.",
      "src_ar": "CNBC عربية",
-     "en": "Loans and financing from commercial banks and Islamic windows in Oman rise 13.2% by the end of September 2026.",
+     "en": "Trump says on Truth Social that the US Securities and Exchange Commission will soon make the term superintelligence mandatory in place of artificial intelligence.",
      "src_en": "CNBC Arabia"
     }
    ]
@@ -78,15 +66,15 @@
    },
    "items": [
     {
-     "ar": "راسل يخطف قطب الانطلاق في جائزة قطر الكبرى أمام أنتونيلي المحبط.",
-     "src_ar": "رويترز",
-     "en": "Russell takes pole at the Qatar Grand Prix ahead of a frustrated Antonelli.",
-     "src_en": "Reuters"
+     "ar": "الجيش الملكي المغربي يبدأ مشواره في المجموعة الثانية بدوري أبطال إفريقيا بالفوز 3-1 على دوربان سيتي.",
+     "src_ar": "بي إن سبورتس",
+     "en": "AS FAR of Morocco start their CAF Champions League Group 2 campaign with a 3-1 win over Durban City.",
+     "src_en": "beIN Sports"
     },
     {
-     "ar": "لاتسيو يفوز 2-1 على تورينو ويعزز آماله في المنافسة على لقب الدوري الإيطالي.",
+     "ar": "بيتزيكي يفوز بسباق السرعة في فالنسيا، وماركيز يعاقب بعد حريق.",
      "src_ar": "رويترز",
-     "en": "Lazio win 2-1 at Torino, boosting their Serie A title hopes.",
+     "en": "Bezzecchi wins the Valencia sprint, and Marquez is penalised after a fire.",
      "src_en": "Reuters"
     }
    ]
