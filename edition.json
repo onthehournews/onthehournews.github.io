@@ -1,11 +1,11 @@
 {
- "id": "2026-11-28T22:00",
+ "id": "2026-11-28T23:00",
  "date": {
   "ar": "السبت 28 نوفمبر 2026",
   "en": "Saturday 28 November 2026"
  },
- "uae": "10:00 PM",
- "cairo": "8:00 PM",
+ "uae": "11:00 PM",
+ "cairo": "9:00 PM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,33 @@
    },
    "items": [
     {
-     "ar": "آيزنكوت يدعو نتنياهو وفريقه إلى اجتماع الليلة لإجراء مفاوضات جادة لتشكيل حكومة وحدة، ويقول إنه يحاول منذ ثلاثة أسابيع لكنه واجه الرفض والمماطلة.",
+     "ar": "مراسل العربية: آيزنكوت سيلتقي نتنياهو صباح الغد، وآيزنكوت يقول إنه قدم تنازلات مهمة في مقترحه دون أن يتلقى ردا.",
      "src_ar": "العربية عاجل",
-     "en": "Eisenkot invites Netanyahu and his team to a meeting tonight for serious talks on forming a unity government, saying he has been trying for three weeks but met refusal and stalling.",
+     "en": "Al Arabiya's correspondent says Eisenkot will meet Netanyahu tomorrow morning, and Eisenkot says he made significant concessions in his proposal and has received no reply.",
      "src_en": "Al Arabiya"
     },
     {
-     "ar": "ثماني دول بينها فرنسا وبريطانيا تدعو إلى انتخابات في فلسطين مطلع 2027، وتعلن استعدادها لتيسير العملية عبر بعثة الاتحاد الأوروبي.",
+     "ar": "زيلنسكي للجزيرة: بوتين غير مستعد لإنهاء الحرب، ونرفض الاعتراف قانونيا بسيادة روسيا على الأراضي المحتلة، وهجومنا قبالة ليبيا استهدف سفينة عسكرية روسية لا منشآت الميناء.",
+     "src_ar": "الجزيرة",
+     "en": "Zelensky tells Al Jazeera that Putin is not ready to end the war, Ukraine rejects legal recognition of Russian sovereignty over occupied land, and its attack off Libya targeted a Russian warship, not port facilities.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "أمين مجلس الأمن القومي الإيراني يؤكد التنفيذ الكامل للاتفاقية الأمنية مع العراق وإرساء الأمن على الحدود، ومستشار الأمن القومي العراقي يقول إن بلاده ملتزمة بتنفيذها.",
      "src_ar": "العربية عاجل",
-     "en": "Eight countries, including France and Britain, call for elections in Palestine in early 2027 and say they are ready to facilitate the process through an EU mission.",
+     "en": "Iran's national security council secretary affirms full implementation of the security agreement with Iraq and securing the border, and Iraq's national security adviser says Baghdad is committed to implementing it.",
      "src_en": "Al Arabiya"
     },
     {
-     "ar": "مصادر ميدانية للجزيرة: الجيش السوداني والقوات المساندة له تستعيد السيطرة على منطقة سمسور في إقليم النيل الأزرق.",
-     "src_ar": "الجزيرة",
-     "en": "Field sources tell Al Jazeera that the Sudanese army and allied forces have retaken the Samsur area in Blue Nile state.",
-     "src_en": "Al Jazeera"
+     "ar": "زلزال بقوة 5.0 يضرب قرب مانهاتن بيتش جنوب كاليفورنيا، وفوكس نيوز تفيد بتحطم نوافذ في مطار لوس أنجلوس، وإدارة الإطفاء تقول إنه لا أضرار كبيرة ولا إصابات.",
+     "src_ar": "جلف نيوز وفوكس نيوز",
+     "en": "A magnitude 5.0 earthquake strikes near Manhattan Beach in Southern California. Fox News reports broken windows at Los Angeles airport, while the fire department says there is no major damage or injuries.",
+     "src_en": "Gulf News and Fox News"
     },
     {
-     "ar": "الفاو وبرنامج الأغذية العالمي يحذران من تفاقم انعدام الأمن الغذائي في 16 دولة بين ديسمبر 2026 ومايو 2027 بسبب النزاعات والاضطرابات الاقتصادية والظواهر المناخية.",
-     "src_ar": "الجزيرة",
-     "en": "The FAO and the World Food Programme warn that food insecurity will worsen in 16 countries between December 2026 and May 2027 because of conflict, economic shocks and climate events.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "شركة ساب السويدية تحصل على طلبية رادار من أوكرانيا بقيمة 492 مليون دولار.",
+     "ar": "رويترز: المقررة الأممية فرانشيسكا ألبانيزي تصل إلى المكسيك بعد منعها من دخول كوستاريكا.",
      "src_ar": "رويترز",
-     "en": "Sweden's Saab lands a $492 million radar order from Ukraine.",
+     "en": "UN rapporteur Francesca Albanese arrives in Mexico after Costa Rica barred her entry, Reuters reports.",
      "src_en": "Reuters"
     }
    ]
@@ -52,16 +52,10 @@
    },
    "items": [
     {
-     "ar": "بنك بي إن بي باريبا يتوقع تراجع الدين الحكومي المصري إلى 61% من الناتج المحلي بحلول 2029-2030 مقابل 84% في 2025-2026، وفق سيناريوه الأساسي.",
-     "src_ar": "العربية مصر",
-     "en": "BNP Paribas expects Egypt's government debt to fall to 61% of GDP by 2029-2030 from 84% in 2025-2026, in its base-case scenario.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "رئيس الهيئة العامة للاستثمار والمناطق الحرة في مصر: نخطط لإضافة 7 مناطق حرة جديدة إلى 9 قائمة.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "The head of Egypt's General Authority for Investment and Free Zones says it plans to add 7 new free zones to the 9 existing ones.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "ترامب يقول إنه مستعد للنظر في العفو عن جنسن هوانغ عند الضرورة، لكنه لا يعتقد أن الأمر سيكون مطلوبا.",
+     "src_ar": "العربية Business",
+     "en": "Trump says he is ready to consider a pardon for Jensen Huang if necessary, but does not think it will be needed.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -72,21 +66,15 @@
    },
    "items": [
     {
-     "ar": "الزمالك يفوز على الإفريقي التونسي 1-0 بهدف شيكو بانزا في افتتاح مجموعات دوري أبطال إفريقيا.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Zamalek beat Tunisia's Club Africain 1-0 with a goal from Chico Banza in the CAF Champions League group stage.",
-     "src_en": "beIN Sports"
-    },
-    {
-     "ar": "بيراميدز يستهل مشواره في مجموعات دوري أبطال إفريقيا بالفوز 2-0 على المغرب الفاسي.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Pyramids open their CAF Champions League group campaign with a 2-0 win over Maghreb Fes.",
-     "src_en": "beIN Sports"
-    },
-    {
-     "ar": "ويلز تكتسح اليابان بفضل ثنائية آدامز.",
+     "ar": "بايرن ميونخ يتعادل سلبيا مع هامبورج بعد طرد كيميش في الدوري الألماني.",
      "src_ar": "رويترز",
-     "en": "Wales overwhelm Japan thanks to a double from Adams.",
+     "en": "Bayern Munich are held 0-0 by Hamburg after Kimmich is sent off in the Bundesliga.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "أنتونيلي يتصدر التجارب الحرة في جائزة قطر الكبرى للفورمولا 1.",
+     "src_ar": "رويترز",
+     "en": "Antonelli dominates free practice at the Formula 1 Qatar Grand Prix.",
      "src_en": "Reuters"
     }
    ]
