@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T02:00",
+ "id": "2026-11-29T03:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "2:00 AM",
- "cairo": "12:00 AM",
+ "uae": "3:00 AM",
+ "cairo": "1:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,22 @@
    },
    "items": [
     {
-     "ar": "إثيوبيا تربط علنا بين مياه النيل وحقها في منفذ على البحر الأحمر، بينما ترى مصر أن الملفين يجب أن يظلا منفصلين وخاضعين للقانون الدولي.",
-     "src_ar": "CNBC عربية",
-     "en": "Ethiopia publicly links the Nile waters to its right to a Red Sea outlet, while Egypt says the two files must stay separate and governed by international law.",
-     "src_en": "CNBC Arabia"
+     "ar": "الدفاع المدني السعودي يطلق إنذارا مبكرا للتحذير من خطر في محافظتي بقيق والأحساء، ثم يعلن زوال الخطر بعد فترة وجيزة.",
+     "src_ar": "رويترز",
+     "en": "Saudi civil defence issues an early warning of a danger in Buqayq and Al-Ahsa governorates, then says the danger has passed shortly afterwards.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "واشنطن بوست عن مصادر: إيران استخدمت خدمة ستارلينك للمساعدة في شن هجمات ضد الولايات المتحدة.",
+     "ar": "الأرجنتين تبدأ إجراءات عقابية ضد خمس شركات لمساهمتها في شركة نافيتاس بتروليوم المتهمة باستغلال موارد نفطية قرب جزر فوكلاند دون ترخيص، ليرتفع عدد الجهات الخاضعة لهذه الإجراءات إلى أكثر من 65.",
      "src_ar": "الجزيرة",
-     "en": "The Washington Post, citing sources, reports that Iran used the Starlink service to help carry out attacks on the United States.",
+     "en": "Argentina begins punitive measures against five companies for contributing to Navitas Petroleum, accused of exploiting oil resources near the Falkland Islands without Argentine licence, bringing the number of entities targeted to more than 65.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "بحرية الجيش الإيراني: حريق في ناقلة نفط مخالفة بعد اصطدامها بلغم شرقي مضيق هرمز، بينما عادت ناقلتان إلى الخليج.",
-     "src_ar": "الجزيرة",
-     "en": "Iran's army navy says a violating oil tanker caught fire after hitting a mine east of the Strait of Hormuz, while two tankers returned to the Gulf.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "أمين عام مجلس التعاون الخليجي يدين الإساءات إلى البحرين وقيادتها وقضائها خلال فعالية في بيروت، ويدعو السلطات اللبنانية إلى منع استخدام أراضيها للتحريض على دول المجلس.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "The Gulf Cooperation Council secretary-general condemns the insults to Bahrain, its leadership and judiciary at an event in Beirut, and urges Lebanese authorities to stop their territory being used to incite against GCC states.",
-     "src_en": "Sky News Arabia"
+     "ar": "خفر السواحل اليوناني ينتشل جثتي مهاجرين وينقذ 41 آخرين قرب جزيرة جافدوس، ونحو ألف مهاجر ينقلون من قوارب قبالة كريت.",
+     "src_ar": "رويترز",
+     "en": "Greece's coast guard recovers two dead migrants and rescues 41 others off Gavdos island, and about 1,000 more migrants are brought ashore from boats off Crete.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -44,20 +38,7 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": [
-    {
-     "ar": "العملة المشفرة التابعة لشركة ورلد ليبرتي فاينانشال المدعومة من عائلة ترامب تفقد نحو 50 بالمئة من قيمتها خلال ليلة واحدة.",
-     "src_ar": "رويترز",
-     "en": "The crypto token of World Liberty Financial, backed by the Trump family, falls about 50 percent overnight.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "صندوق برازيلي مرتبط بمبادلة كابيتال يعلن امتلاكه نحو 9.32% من كيبلر فيبر ويطلق عرضا طوعيا لرفع حصته إلى نحو 45%.",
-     "src_ar": "رويترز",
-     "en": "A Brazilian fund linked to Mubadala Capital says it holds about 9.32% of Kepler Weber and has launched a voluntary offer that would lift its stake to about 45%.",
-     "src_en": "Reuters"
-    }
-   ]
+   "items": []
   },
   {
    "title": {
@@ -66,28 +47,16 @@
    },
    "items": [
     {
-     "ar": "ألافيس يفوز على ريال مدريد 2-1 في الدوري الإسباني، ومبابي يعادل رقم لويس سواريز القياسي بـ70 هدفا في الدوري بعد 79 مباراة.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Alaves beat Real Madrid 2-1 in La Liga, and Mbappe reaches 70 league goals in 79 games, equalling Luis Suarez's record.",
-     "src_en": "beIN Sports"
+     "ar": "بالميراس البرازيلي يتوج بكأس ليبرتادوريس للمرة الرابعة بعد فوزه 1-0 على إستوديانتس بهدف رامون سوسا.",
+     "src_ar": "رويترز",
+     "en": "Brazil's Palmeiras win the Copa Libertadores for a fourth time, beating Estudiantes 1-0 with a goal from Ramon Sosa.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "باريس سان جيرمان يتغلب على لوريون 2-0 في الدوري الفرنسي ويحافظ على الصدارة.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Paris Saint-Germain beat Lorient 2-0 in Ligue 1 and stay top.",
-     "src_en": "beIN Sports"
-    },
-    {
-     "ar": "إنتر يكتسح جنوى 4-0 في الدوري الإيطالي.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Inter thrash Genoa 4-0 in Serie A.",
-     "src_en": "beIN Sports"
-    },
-    {
-     "ar": "نهضة بركان المغربي يفتتح مشواره في مجموعات دوري أبطال إفريقيا بالفوز 4-1 على كولومب.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Morocco's RS Berkane open their CAF Champions League group stage with a 4-1 win over Colombe.",
-     "src_en": "beIN Sports"
+     "ar": "باديربورن يكتسح شالكه 8-1.",
+     "src_ar": "رويترز",
+     "en": "Paderborn thump Schalke 8-1.",
+     "src_en": "Reuters"
     }
    ]
   }
