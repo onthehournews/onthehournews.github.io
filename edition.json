@@ -1,11 +1,11 @@
 {
- "id": "2026-11-28T23:00",
+ "id": "2026-11-29T00:00",
  "date": {
-  "ar": "السبت 28 نوفمبر 2026",
-  "en": "Saturday 28 November 2026"
+  "ar": "الأحد 29 نوفمبر 2026",
+  "en": "Sunday 29 November 2026"
  },
- "uae": "11:00 PM",
- "cairo": "9:00 PM",
+ "uae": "12:00 AM",
+ "cairo": "10:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "مراسل العربية: آيزنكوت سيلتقي نتنياهو صباح الغد، وآيزنكوت يقول إنه قدم تنازلات مهمة في مقترحه دون أن يتلقى ردا.",
+     "ar": "إعلام إيراني: دوي انفجارات في جزيرة قشم.",
      "src_ar": "العربية عاجل",
-     "en": "Al Arabiya's correspondent says Eisenkot will meet Netanyahu tomorrow morning, and Eisenkot says he made significant concessions in his proposal and has received no reply.",
+     "en": "Iranian media report the sound of explosions on Qeshm island.",
      "src_en": "Al Arabiya"
     },
     {
-     "ar": "زيلنسكي للجزيرة: بوتين غير مستعد لإنهاء الحرب، ونرفض الاعتراف قانونيا بسيادة روسيا على الأراضي المحتلة، وهجومنا قبالة ليبيا استهدف سفينة عسكرية روسية لا منشآت الميناء.",
+     "ar": "يديعوت أحرونوت: نتنياهو طلب البقاء في منصبه لفترة غير محددة للتعامل مع حدث أمني محتمل قريبا في مواجهة إيران.",
+     "src_ar": "العربية عاجل",
+     "en": "Yedioth Ahronoth reports that Netanyahu asked to remain in office for an undefined period to deal with a possible security event soon involving Iran.",
+     "src_en": "Al Arabiya"
+    },
+    {
+     "ar": "الحوثيون يقولون إنهم هاجموا مطار الملك خالد الدولي في الرياض ومصفاة جازان ومحطتي كهرباء جنوب السعودية خلال 48 ساعة.",
+     "src_ar": "رويترز",
+     "en": "The Houthis say they attacked King Khalid International Airport in Riyadh, the Jazan refinery and two power stations in southern Saudi Arabia over the past 48 hours.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "زيلنسكي للجزيرة: مستعدون لوقف إطلاق النار على خطوط التماس الحالية والانتقال إلى المفاوضات.",
      "src_ar": "الجزيرة",
-     "en": "Zelensky tells Al Jazeera that Putin is not ready to end the war, Ukraine rejects legal recognition of Russian sovereignty over occupied land, and its attack off Libya targeted a Russian warship, not port facilities.",
+     "en": "Zelensky tells Al Jazeera that Ukraine is ready for a ceasefire along the current front lines and a move to negotiations.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "أمين مجلس الأمن القومي الإيراني يؤكد التنفيذ الكامل للاتفاقية الأمنية مع العراق وإرساء الأمن على الحدود، ومستشار الأمن القومي العراقي يقول إن بلاده ملتزمة بتنفيذها.",
-     "src_ar": "العربية عاجل",
-     "en": "Iran's national security council secretary affirms full implementation of the security agreement with Iraq and securing the border, and Iraq's national security adviser says Baghdad is committed to implementing it.",
-     "src_en": "Al Arabiya"
-    },
-    {
-     "ar": "زلزال بقوة 5.0 يضرب قرب مانهاتن بيتش جنوب كاليفورنيا، وفوكس نيوز تفيد بتحطم نوافذ في مطار لوس أنجلوس، وإدارة الإطفاء تقول إنه لا أضرار كبيرة ولا إصابات.",
-     "src_ar": "جلف نيوز وفوكس نيوز",
-     "en": "A magnitude 5.0 earthquake strikes near Manhattan Beach in Southern California. Fox News reports broken windows at Los Angeles airport, while the fire department says there is no major damage or injuries.",
-     "src_en": "Gulf News and Fox News"
-    },
-    {
-     "ar": "رويترز: المقررة الأممية فرانشيسكا ألبانيزي تصل إلى المكسيك بعد منعها من دخول كوستاريكا.",
-     "src_ar": "رويترز",
-     "en": "UN rapporteur Francesca Albanese arrives in Mexico after Costa Rica barred her entry, Reuters reports.",
-     "src_en": "Reuters"
+     "ar": "منخفض جوي يضرب مصر مع أمطار وانخفاض في الحرارة واضطرابات في الطقس، بحسب هيئة الأرصاد.",
+     "src_ar": "العربية مصر",
+     "en": "A low-pressure system hits Egypt, bringing rain, lower temperatures and unsettled weather, according to the meteorological authority.",
+     "src_en": "Al Arabiya Egypt"
     }
    ]
   },
@@ -52,10 +52,22 @@
    },
    "items": [
     {
-     "ar": "ترامب يقول إنه مستعد للنظر في العفو عن جنسن هوانغ عند الضرورة، لكنه لا يعتقد أن الأمر سيكون مطلوبا.",
-     "src_ar": "العربية Business",
-     "en": "Trump says he is ready to consider a pardon for Jensen Huang if necessary, but does not think it will be needed.",
-     "src_en": "Al Arabiya Business"
+     "ar": "مستشارة الرئيس المصري للشؤون الاقتصادية: التحولات العالمية تفرض مزيدا من الحمائية الاقتصادية إقليميا، ومصر قادرة على تبني برنامج إصلاح وطني بعد انتهاء برنامجها مع صندوق النقد.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "The Egyptian president's economic adviser says global shifts call for more regional economic protectionism, and Egypt can adopt a national reform programme after its IMF programme ends.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "أسعار الذهب في مصر ترتفع 305 جنيهات لجرام عيار 21 في أسبوع، بنسبة 5.54%، إلى 5810 جنيهات.",
+     "src_ar": "العربية مصر",
+     "en": "Gold prices in Egypt rise 305 pounds per gram of 21-carat gold in a week, up 5.54%, to 5,810 pounds.",
+     "src_en": "Al Arabiya Egypt"
+    },
+    {
+     "ar": "القروض والتمويل المقدم من البنوك التجارية والنوافذ الإسلامية في عُمان ترتفع 13.2% بنهاية سبتمبر 2026.",
+     "src_ar": "CNBC عربية",
+     "en": "Loans and financing from commercial banks and Islamic windows in Oman rise 13.2% by the end of September 2026.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -66,15 +78,15 @@
    },
    "items": [
     {
-     "ar": "بايرن ميونخ يتعادل سلبيا مع هامبورج بعد طرد كيميش في الدوري الألماني.",
+     "ar": "راسل يخطف قطب الانطلاق في جائزة قطر الكبرى أمام أنتونيلي المحبط.",
      "src_ar": "رويترز",
-     "en": "Bayern Munich are held 0-0 by Hamburg after Kimmich is sent off in the Bundesliga.",
+     "en": "Russell takes pole at the Qatar Grand Prix ahead of a frustrated Antonelli.",
      "src_en": "Reuters"
     },
     {
-     "ar": "أنتونيلي يتصدر التجارب الحرة في جائزة قطر الكبرى للفورمولا 1.",
+     "ar": "لاتسيو يفوز 2-1 على تورينو ويعزز آماله في المنافسة على لقب الدوري الإيطالي.",
      "src_ar": "رويترز",
-     "en": "Antonelli dominates free practice at the Formula 1 Qatar Grand Prix.",
+     "en": "Lazio win 2-1 at Torino, boosting their Serie A title hopes.",
      "src_en": "Reuters"
     }
    ]
