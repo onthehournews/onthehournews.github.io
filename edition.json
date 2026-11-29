@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T09:00",
+ "id": "2026-11-29T10:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "9:00 AM",
- "cairo": "7:00 AM",
+ "uae": "10:00 AM",
+ "cairo": "8:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,22 @@
    },
    "items": [
     {
-     "ar": "الجيش الإيراني: إصابة شخصين وفقدان ثالث في هجوم بمسيّرة أمريكية على قارب صيد قبالة سيريك جنوبي البلاد فجر اليوم.",
-     "src_ar": "الجزيرة",
-     "en": "Iran's army says two people were wounded and a third is missing in a US drone attack on a fishing boat off Sirik in the south of the country at dawn.",
-     "src_en": "Al Jazeera"
+     "ar": "رئيس إيران: «لا أموال لدينا»، والحرب الاقتصادية الأمريكية أشد قسوة من الصواريخ.",
+     "src_ar": "العربية Business",
+     "en": "Iran's president says \"we have no money\" and that the US economic war is harsher than missiles.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "مسؤول حكومي أفغاني للجزيرة: ارتفاع عدد ضحايا تفجير المدرسة في ولاية كونر إلى 22 قتيلا و147 مصابا.",
-     "src_ar": "الجزيرة",
-     "en": "An Afghan government official tells Al Jazeera that the toll from the school bombing in Kunar province has risen to 22 dead and 147 wounded.",
-     "src_en": "Al Jazeera"
+     "ar": "الصين تحذر من أن «إعادة التوحيد» مع تايوان لا يمكن إيقافها، ردا على الانتخابات المحلية التي ضاعف فيها الحزب الديمقراطي التقدمي عدد المدن والأقاليم الخاضعة له.",
+     "src_ar": "رويترز",
+     "en": "China warns that \"reunification\" with Taiwan cannot be stopped, responding to local elections in which the ruling Democratic Progressive Party doubled the number of cities and counties it controls.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "مستوطنون يحرقون ممتلكات فلسطينيين في بلدة صوريف شمال غرب الخليل بالضفة الغربية.",
-     "src_ar": "الجزيرة",
-     "en": "Settlers burn Palestinian property in the town of Surif, northwest of Hebron in the West Bank.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "رئيس وزراء باكستان ورئيس أركان جيشها يتصلان من إسلام آباد بمحمد ذيشان علي، أول رائد فضاء باكستاني على متن محطة تيانغونغ الصينية.",
-     "src_ar": "الجزيرة",
-     "en": "Pakistan's prime minister and army chief call Muhammad Zeeshan Ali, Pakistan's first astronaut aboard China's Tiangong space station, from Islamabad.",
-     "src_en": "Al Jazeera"
+     "ar": "الإسبان يصوتون اليوم في انتخابات قد تمنح رئيس الوزراء الاشتراكي بيدرو سانتشيث ولاية جديدة، أو تفتح الطريق أمام محافظين قد يحكمون بائتلاف مع اليمين المتطرف.",
+     "src_ar": "CNBC عربية",
+     "en": "Spaniards vote today in an election that could give Socialist Prime Minister Pedro Sanchez a new term, or open the way to conservatives who may have to govern in coalition with the far right.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -46,22 +40,16 @@
    },
    "items": [
     {
-     "ar": "عوائد القروض ذات الرافعة المالية لشركات البرمجيات الأمريكية تقفز إلى نحو 13%، أعلى مستوى في القطاع منذ عامين على الأقل.",
-     "src_ar": "CNBC عربية",
-     "en": "Yields on leveraged loans to US software companies jump to about 13%, the highest in the sector in at least two years.",
-     "src_en": "CNBC Arabia"
+     "ar": "بتروناس الماليزية تستثمر 250 مليون دولار لزيادة إنتاج الغاز في مصر.",
+     "src_ar": "العربية مصر",
+     "en": "Malaysia's Petronas is investing $250 million to raise gas production in Egypt.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "أعمال القطرية: السويدي للكابلات قطر تفوز بعقد تتجاوز قيمته 500 مليون ريال قطري من كهرماء لإنشاء محطة سميسمة-8 لنقل الكهرباء بجهد 400 كيلوفولت.",
-     "src_ar": "CNBC عربية",
-     "en": "Aamal Qatar says its joint venture Elsewedy Cables Qatar won a contract worth more than 500 million Qatari riyals from Kahramaa to build the Simaisma-8 400 kV power transmission station.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "رئيس الوزراء العراقي يوجه بتوحيد التعرفة الجمركية على جميع السلع المستوردة عند 5% اعتبارا من 1 ديسمبر 2026.",
-     "src_ar": "CNBC عربية",
-     "en": "Iraq's prime minister orders a unified 5% customs tariff on all imported goods from 1 December 2026.",
-     "src_en": "CNBC Arabia"
+     "ar": "المفوضية الأوروبية تؤجل حسم أهلية مصر لاستيراد الخردة.",
+     "src_ar": "العربية مصر",
+     "en": "The European Commission postpones a decision on Egypt's eligibility to import scrap.",
+     "src_en": "Al Arabiya Egypt"
     }
    ]
   },
