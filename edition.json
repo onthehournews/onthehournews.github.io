@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T14:00",
+ "id": "2026-11-29T15:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "2:00 PM",
- "cairo": "12:00 PM",
+ "uae": "3:00 PM",
+ "cairo": "1:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,46 @@
    },
    "items": [
     {
-     "ar": "التحالف بقيادة السعودية يطلب من المدنيين إخلاء ميناء رأس عيسى في الحديدة باليمن لسلامتهم، ثم يعلن تنفيذ رد عسكري على استهداف الحوثيين للمدنيين، فيما تتحدث وسائل إعلام حوثية عن غارات على الميناء.",
-     "src_ar": "الجزيرة والعربية",
-     "en": "The Saudi-led coalition asks civilians to leave Ras Isa port in Hodeidah, Yemen, for their safety, then says it is carrying out a military response to Houthi attacks on civilians, while Houthi-affiliated media report air strikes on the port.",
-     "src_en": "Al Jazeera and Al Arabiya"
+     "ar": "مدبولي يترأس اجتماعا استثنائيا للحكومة لبحث الحد من حوادث الطرق بعد دقيقة حداد على ضحايا حادث الوراق، ويقول إن قيمة المساعدات والتعويضات لكل مستحق ستعلن بالاسم بعد تحديد هوية الضحايا.",
+     "src_ar": "العربية مصر",
+     "en": "Madbouly chairs an extraordinary cabinet meeting on curbing road accidents after a minute's silence for the Warraq victims, and says the aid and compensation for each beneficiary will be announced by name once the victims are identified.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "رئيس وزراء نيوزيلندا لوكسون يجري محادثات مع حزب الفرصة للإبقاء على ائتلافه الحاكم في السلطة، بعد انتخابات لم تسفر عن فائز واضح.",
+     "ar": "بحرية الحرس الثوري الإيراني تحذر ملاك السفن من أن وعود الجيش الأمريكي لا تشكل ضمانا لعبور آمن في مضيق هرمز، وقائد البحرية الإيرانية يقول إن إغلاق المضيق سيستمر حتى يدرك العدو ضرورة التفاوض باحترام.",
+     "src_ar": "الجزيرة",
+     "en": "Iran's Revolutionary Guard navy warns shipowners that US military promises are no guarantee of safe passage through the Strait of Hormuz, and Iran's navy commander says the strait will stay closed until the enemy accepts the need to negotiate respectfully.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "متحدث التحالف بقيادة السعودية لرويترز: الحرب في اليمن يمكن أن تنتهي غدا إذا وافق الحوثيون على خطة سلام، وعدن خط أحمر وسيتم حمايتها.",
      "src_ar": "رويترز",
-     "en": "New Zealand Prime Minister Luxon holds talks with the Opportunity Party to keep his governing coalition in power after an election with no clear winner.",
+     "en": "The Saudi-led coalition spokesman tells Reuters the war in Yemen could end tomorrow if the Houthis agree to a peace plan, and that Aden is a red line that will be protected.",
      "src_en": "Reuters"
     },
     {
-     "ar": "خالد بن محمد بن زايد يعتمد صرف حزمة المنافع السكنية الثالثة لعام 2026 بقيمة 6.13 مليار درهم، يستفيد منها 3867 مواطنا ومواطنة في أبوظبي.",
-     "src_ar": "وام",
-     "en": "Khaled bin Mohamed bin Zayed approves the third housing benefits package of 2026, worth 6.13 billion dirhams, for 3,867 Emirati citizens in Abu Dhabi.",
-     "src_en": "WAM"
+     "ar": "الحوثيون يهددون موانئ سعودية على البحر الأحمر بعد طلب التحالف إخلاء ميناء رأس عيسى.",
+     "src_ar": "رويترز",
+     "en": "The Houthis threaten Saudi Red Sea ports after the coalition called for the evacuation of Ras Isa port.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "إضراب مرتقب لموظفي مطارات باريس يهدد حركة السفر قبل عطلات نهاية العام.",
-     "src_ar": "العربية Business",
-     "en": "An expected strike by Paris airport staff threatens travel before the year-end holidays.",
-     "src_en": "Al Arabiya Business"
+     "ar": "إعلام إسرائيلي: انتهاء اجتماع دام ساعتين بين آيزنكوت ونتنياهو بحثا فيه إمكانية تشكيل حكومة وحدة وطنية.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Israeli media report that a two-hour meeting between Eisenkot and Netanyahu on the possibility of forming a national unity government has ended.",
+     "src_en": "Sky News Arabia"
+    },
+    {
+     "ar": "مصادر العربية: الجيش السوداني استعاد مواقع في محافظة باو بولاية النيل الأزرق.",
+     "src_ar": "العربية",
+     "en": "Al Arabiya sources say the Sudanese army has retaken positions in the Bau district of Blue Nile state.",
+     "src_en": "Al Arabiya"
+    },
+    {
+     "ar": "وفاة مايك لَف، مغني فرقة بيتش بويز، عن 85 عاما، بحسب مسؤولة الدعاية الخاصة به.",
+     "src_ar": "رويترز",
+     "en": "Mike Love, lead vocalist of the Beach Boys, has died at 85, according to his publicist.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -44,33 +62,21 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": [
-    {
-     "ar": "ثلاث شحنات غاز قادمة إلى مصر تغير اتجاهها بسبب مضاربات الأسعار.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Three gas cargoes bound for Egypt change course because of price speculation.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "راية المصرية تستحوذ على 100% من شركة GPX مصر لمراكز البيانات.",
-     "src_ar": "CNBC عربية",
-     "en": "Egypt's Raya acquires 100% of GPX Egypt, a data-centre company.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "الكويت: مرسوم الضريبة الانتقائية يدخل حيز التنفيذ اليوم.",
-     "src_ar": "العربية Business",
-     "en": "Kuwait's excise tax decree takes effect today.",
-     "src_en": "Al Arabiya Business"
-    }
-   ]
+   "items": []
   },
   {
    "title": {
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "بايرن ميونيخ يعلن إصابة كونراد لايمر في أوتار الكاحل الأيمن، وسيخضع لعملية جراحية ويغيب لفترة.",
+     "src_ar": "فيل جول",
+     "en": "Bayern Munich announce Konrad Laimer has injured the tendons in his right ankle and will undergo surgery, ruling him out for a period.",
+     "src_en": "FilGoal"
+    }
+   ]
   }
  ]
 }
