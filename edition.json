@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T17:00",
+ "id": "2026-11-29T18:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "5:00 PM",
- "cairo": "3:00 PM",
+ "uae": "6:00 PM",
+ "cairo": "4:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,22 @@
    },
    "items": [
     {
-     "ar": "انتهاء لقاء نتنياهو وآيزنكوت دون تقدم وسط «خلافات جوهرية»، وهيئة البث الإسرائيلية عن كتلة آيزنكوت: التوجه نحو حكومة أقلية ولا موعد لاجتماع جديد مع الليكود.",
-     "src_ar": "الجزيرة والعربية",
-     "en": "The Netanyahu-Eisenkot meeting ends without progress amid \"fundamental differences\", and Israel's public broadcaster, citing Eisenkot's bloc, says the direction is toward a minority government with no new meeting scheduled with Likud.",
-     "src_en": "Al Jazeera and Al Arabiya"
+     "ar": "النيابة العامة المصرية: قائد السيارة المتسببة في حادث الوراق أقر بتعاطي المخدرات، وتسليم 33 متوفى لذويهم.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's public prosecution says the driver of the car that caused the Warraq crash admitted to using drugs, and that 33 victims' bodies have been handed to their families.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "رويترز: المرشد الإيراني يأمر بإعادة هيكلة وزارة الاستخبارات.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Iran's supreme leader orders an overhaul of the intelligence ministry.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الداخلية اليمنية: ضبط 38 خلية مرتبطة بالحوثيين هذا العام، وعناصرها تلقوا تدريبات في إيران ولبنان وسوريا.",
+     "ar": "مراسل العربية: غارات بطائرات مسيّرة على مواقع للحوثيين في حي الحتارش بصنعاء.",
      "src_ar": "العربية",
-     "en": "Yemen's interior ministry says it has uncovered 38 Houthi-linked cells this year, and that their members trained in Iran, Lebanon and Syria.",
+     "en": "Al Arabiya's correspondent reports drone strikes on Houthi sites in the Hattarish district of Sanaa.",
      "src_en": "Al Arabiya"
     },
     {
-     "ar": "وزارة الدفاع التركية تطلب رفع ميزانيتها إلى أكثر من 40 مليار دولار.",
+     "ar": "رئيس هيئة الانتخابات الجزائرية: نسبة المشاركة في الانتخابات المحلية نحو 35% للمجالس البلدية ونحو 33% للمجالس الولائية.",
      "src_ar": "الجزيرة",
-     "en": "Turkey's defence ministry asks to raise its budget to more than $40 billion.",
+     "en": "Algeria's elections authority chief says turnout in local elections was about 35% for municipal councils and about 33% for provincial councils.",
      "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "اليونان تواجه «أصعب» موجة مهاجرين مع إنقاذ أو وصول نحو 1700 شخص قرب جزيرة كريت.",
-     "src_ar": "رويترز",
-     "en": "Greece faces its \"most difficult\" migrant influx as about 1,700 people are rescued or arrive near Crete.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "نائبة رئيس الفلبين سارة دوتيرتي ستدلي بشهادتها في محاكمة عزلها، بحسب محاميها.",
-     "src_ar": "رويترز",
-     "en": "Philippine Vice President Sara Duterte will testify in her impeachment trial, her lawyer says.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -58,16 +40,10 @@
    },
    "items": [
     {
-     "ar": "البنك المركزي المصري: طرح أذون خزانة مقومة بالدولار لأجل عام بقيمة 900 مليون دولار في عطاء غدا الاثنين.",
+     "ar": "رويترز: معظم أسواق الخليج ترتفع مع صعود الأسواق العالمية وتعافي الذهب، فيما تبقى التهديدات الحوثية سببا للحذر.",
      "src_ar": "رويترز",
-     "en": "Egypt's central bank says it will offer one-year dollar-denominated treasury bills worth $900 million at a tender tomorrow, Monday.",
+     "en": "Reuters: Most Gulf stock markets rise on a global rally and a gold rebound, while Houthi threats keep investors cautious.",
      "src_en": "Reuters"
-    },
-    {
-     "ar": "مصدر أوروبي للعربية: الاتحاد الأوروبي يستعد لفرض رسوم مضادة ردا على ترامب.",
-     "src_ar": "العربية",
-     "en": "A European source tells Al Arabiya that the European Union is preparing to impose counter-tariffs in response to Trump.",
-     "src_en": "Al Arabiya"
     }
    ]
   },
@@ -76,7 +52,20 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "ديربي ميرسيسايد ينتهي بالتعادل 1-1 بين إيفرتون وليفربول في الدوري الإنجليزي الممتاز.",
+     "src_ar": "بي إن سبورتس",
+     "en": "The Merseyside derby ends 1-1 between Everton and Liverpool in the Premier League.",
+     "src_en": "beIN SPORTS"
+    },
+    {
+     "ar": "الإسباني راؤول فيرنانديث يفوز بسباق فالنسيا الكبرى للموتو جي بي، ومارك ماركيز يحل ثانيا.",
+     "src_ar": "بي إن سبورتس",
+     "en": "Spain's Raul Fernandez wins the Valencia MotoGP Grand Prix, with defending champion Marc Marquez second.",
+     "src_en": "beIN SPORTS"
+    }
+   ]
   }
  ]
 }
