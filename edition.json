@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T22:00",
+ "id": "2026-11-29T23:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "10:00 PM",
- "cairo": "8:00 PM",
+ "uae": "11:00 PM",
+ "cairo": "9:00 PM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,22 @@
    },
    "items": [
     {
-     "ar": "وزير الصحة المصري يرد على شائعات إخفاء أعداد ضحايا حريق الوراق: الحصر وتوثيق البيانات يتمان وفق إجراءات مؤسسية دقيقة.",
+     "ar": "قناة السويس تشهد عملية عبور غير تقليدية لحفار بحري عملاق استغرقت 20 ساعة لإجراء صيانة وإصلاح.",
      "src_ar": "العربية مصر",
-     "en": "Egypt's health minister responds to rumours that the number of Warraq fire victims is being hidden, saying counting and documentation follow strict institutional procedures.",
+     "en": "The Suez Canal sees an unconventional transit of a giant offshore drilling rig, a 20-hour operation for maintenance and repair.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "لأول مرة، مصر تتصدر أفريقيا في طلبات اللجوء إلى أوروبا.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "For the first time, Egypt leads Africa in asylum applications to Europe.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "رويترز: نتنياهو عرض على آيزنكوت اتفاقا لتقاسم السلطة، ويديعوت أحرونوت: آيزنكوت يعتزم إعلان نجاح تشكيل الحكومة خلال يومين، وبينيت يسعى لمنصب وزير المالية.",
+     "src_ar": "رويترز والعربية",
+     "en": "Reuters: Netanyahu has offered Eisenkot a power-sharing deal, and Yedioth Ahronoth says Eisenkot plans to announce he has formed a government within two days, with Bennett seeking the finance ministry.",
+     "src_en": "Reuters and Al Arabiya"
     },
     {
-     "ar": "سبيس إكس: تقرير واشنطن بوست عن استخدام إيران ستارلينك في هجمات على القوات الأمريكية «زائف بشكل قاطع»، ولا دليل داخليا أو لدى البنتاغون على ذلك.",
-     "src_ar": "رويترز وسكاي نيوز عربية والعربية",
-     "en": "SpaceX says the Washington Post report on Iran using Starlink in attacks on US forces is \"categorically false\", and that there is no evidence of it internally or from the Pentagon.",
-     "src_en": "Reuters, Sky News Arabia and Al Arabiya"
-    },
-    {
-     "ar": "رئيس مجلس القيادة الرئاسي اليمني: قواتنا أعادت تموضعها في بعض المواقع وسنحاسب المقصرين، وسيتم كسر الحصار المفروض على تعز، ونمضي في عملية «فجر اليمن» حتى إنهاء الانقلاب، ويتهم إيران بمواصلة إرسال الأسلحة والخبراء للحوثيين.",
-     "src_ar": "العربية والجزيرة",
-     "en": "The head of Yemen's Presidential Leadership Council says his forces repositioned in some locations and those at fault will be held to account, that the siege of Taiz will be broken, that the \"Dawn of Yemen\" operation will continue until the coup ends, and accuses Iran of continuing to send weapons and experts to the Houthis.",
-     "src_en": "Al Arabiya and Al Jazeera"
-    },
-    {
-     "ar": "رئيس الأركان الإسرائيلي: أمرت بإبعاد أي جندي متورط في جرائم بدوافع قومية في الضفة عن الخدمة القتالية وسحب سلاحه.",
-     "src_ar": "الجزيرة",
-     "en": "Israel's chief of staff says he has ordered any soldier involved in nationalist-motivated crimes in the West Bank removed from combat service and disarmed.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الداخلية الإسبانية: نسبة مشاركة قياسية بلغت 68% في الانتخابات، وفرانس برس عن مسؤول: 67.7% حتى الخامسة بتوقيت غرينتش وهي الأعلى منذ 40 عاما.",
-     "src_ar": "العربية والجزيرة",
-     "en": "Spain's interior ministry says turnout in the election reached a record 68%, and AFP cites an official as saying 67.7% by 5 pm GMT, the highest in 40 years.",
-     "src_en": "Al Arabiya and Al Jazeera"
-    },
-    {
-     "ar": "النيجر تعتزم فرض عقوبات على شركات نفط صينية وسحب تراخيصها في حقول غير مطورة، وتتهم الشركة الصينية بالاحتفاظ بعائدات تصدير تتجاوز 5 مليارات دولار في الخارج.",
-     "src_ar": "الجزيرة",
-     "en": "Niger plans to impose sanctions on Chinese oil companies and withdraw their licences in undeveloped fields, and accuses the Chinese oil company of keeping export revenues of more than $5 billion abroad.",
-     "src_en": "Al Jazeera"
+     "ar": "القناة 12 الإسرائيلية: آيزنكوت رفض طلب نتنياهو بالعمل فورا ضد إيران، ويشترط أن تكون أمريكا جزءا من أي ضربة محتملة.",
+     "src_ar": "العربية",
+     "en": "Israel's Channel 12 says Eisenkot rejected Netanyahu's request to act immediately against Iran, and demands that the United States take part in any possible strike.",
+     "src_en": "Al Arabiya"
     }
    ]
   },
@@ -62,7 +38,26 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "البنك الأهلي المصري: سنضع شعارنا على فروع بنك مصر في الإمارات اعتبارا من منتصف ديسمبر المقبل.",
+     "src_ar": "العربية مصر",
+     "en": "National Bank of Egypt says it will put its logo on Banque Misr's branches in the UAE from mid-December.",
+     "src_en": "Al Arabiya Egypt"
+    },
+    {
+     "ar": "ناسداك ونيويورك أركا تستعدان لإطلاق التداول 23 ساعة يوميا، خمسة أيام أسبوعيا، اعتبارا من 6 ديسمبر 2026.",
+     "src_ar": "CNBC عربية",
+     "en": "Nasdaq and NYSE Arca are preparing to launch 23-hour trading, five days a week, from December 6, 2026.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "وزارة الطاقة الجزائرية بعد اجتماع أوبك+: التحالف قرر الإبقاء على أهدافه الحالية لإنتاج النفط دون تغيير.",
+     "src_ar": "رويترز",
+     "en": "Algeria's energy ministry says that after the OPEC+ meeting the alliance decided to keep its current oil output targets unchanged.",
+     "src_en": "Reuters"
+    }
+   ]
   },
   {
    "title": {
@@ -71,16 +66,22 @@
    },
    "items": [
     {
-     "ar": "برشلونة يفوز 5-1 على ديبورتيفو لاكورونيا بثلاثية لرافينيا في الشوط الثاني، ويتقدم بخمس نقاط في صدارة الدوري الإسباني.",
-     "src_ar": "رويترز",
-     "en": "Barcelona beat Deportivo La Coruna 5-1 with a second-half hat-trick from Raphinha and go five points clear at the top of La Liga.",
-     "src_en": "Reuters"
+     "ar": "الأهلي يستهل مشواره في كأس الكونفدرالية الإفريقية بفوز كاسح 4-0 على بريميرو دي أغوستو الأنغولي في أول مباريات سامي قمصان مع الفريق.",
+     "src_ar": "العربية مصر وبي إن سبورتس",
+     "en": "Al Ahly open their CAF Confederation Cup campaign with a 4-0 win over Angola's Primeiro de Agosto, in Sami Qamsan's first match in charge.",
+     "src_en": "Al Arabiya Egypt and beIN SPORTS"
     },
     {
-     "ar": "كيمي أنتونيلي سائق مرسيدس يفوز بجائزة قطر الكبرى للفورمولا 1.",
-     "src_ar": "رويترز",
-     "en": "Mercedes driver Kimi Antonelli wins the Qatar Grand Prix in Formula 1.",
-     "src_en": "Reuters"
+     "ar": "العين يتوج بكأس السوبر الإماراتية للمرة السادسة بعد فوزه 2-1 على شباب الأهلي.",
+     "src_ar": "وام والجزيرة",
+     "en": "Al Ain win the UAE Super Cup for the sixth time, beating Shabab Al Ahli 2-1.",
+     "src_en": "WAM and Al Jazeera"
+    },
+    {
+     "ar": "آرسنال يفرض التعادل 2-2 على ضيفه مانشستر سيتي في قمة الجولة 12 من الدوري الإنجليزي، بهدف متأخر مثير للجدل ليورين تيمبر.",
+     "src_ar": "بي إن سبورتس ورويترز",
+     "en": "Arsenal draw 2-2 with Manchester City in the round 12 top-of-the-table clash, with a late controversial goal from Jurrien Timber.",
+     "src_en": "beIN SPORTS and Reuters"
     }
    ]
   }
