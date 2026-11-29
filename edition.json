@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T02:00",
+ "id": "2026-11-30T03:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "2:00 AM",
- "cairo": "12:00 AM",
+ "uae": "3:00 AM",
+ "cairo": "1:00 AM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,39 @@
    },
    "items": [
     {
-     "ar": "الانتخابات الإسبانية: اليمين وأقصى اليمين يحققان أغلبية مطلقة بعد فرز نحو 83% من الأصوات.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Spain's election: the right and the far right win an absolute majority after about 83% of votes are counted.",
-     "src_en": "Sky News Arabia"
+     "ar": "الانتخابات الإسبانية: بعد فرز نحو 90% من الأصوات يحصد الحزب الشعبي 132 مقعدا وفوكس 53 مقعدا، ورئيس الوزراء بيدرو سانشيز يقر بالهزيمة باتصال مع زعيم الحزب الشعبي.",
+     "src_ar": "الجزيرة والعربية",
+     "en": "Spain's election: with about 90% of votes counted, the People's Party wins 132 seats and Vox 53, and Prime Minister Pedro Sanchez concedes defeat in a call to the People's Party leader.",
+     "src_en": "Al Jazeera and Al Arabiya"
     },
     {
-     "ar": "التحالف: ردا على محاولة الحوثيين استهداف المنطقة الغربية، دمرنا 16 هدفا عسكريا للحوثيين في صنعاء وصعدة وعمران، بينها مقر لقيادات حوثية في صعدة.",
-     "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
-     "en": "The coalition says that in response to a Houthi attempt to target the western region, it destroyed 16 Houthi military targets in Sanaa, Saada and Amran, including a headquarters of Houthi leaders in Saada.",
-     "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
+     "ar": "وزير الخارجية المصري يدين الاعتداءات الحوثية ويؤكد التضامن مع السعودية خلال اتصال مع نظيره السعودي.",
+     "src_ar": "العربية مصر والعربية",
+     "en": "Egypt's foreign minister condemns the Houthi attacks and stresses solidarity with Saudi Arabia in a call with his Saudi counterpart.",
+     "src_en": "Al Arabiya Egypt and Al Arabiya"
     },
     {
-     "ar": "ترمب: من الممكن أن تكون إيران قد استخدمت شبكة ستارلينك، لكن الادعاء لا يزال غير مؤكد.",
-     "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
-     "en": "Trump says Iran may have used the Starlink network, but the claim remains unconfirmed.",
-     "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
+     "ar": "هيئة البث الإسرائيلية: الكابينت يبحث السماح لعناصر من الشرطة الفلسطينية في غزة بالسفر إلى مصر لتلقي تدريبات، ضمن إجراءات لتسريع تنفيذ خطة ترمب.",
+     "src_ar": "العربية مصر",
+     "en": "Israel's Broadcasting Authority says the security cabinet is discussing allowing Palestinian police officers in Gaza to travel to Egypt for training, as part of steps to speed up Trump's plan.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "مظاهرات في الخليل ورام الله ومدينة غزة وخان يونس بمناسبة اليوم العالمي للتضامن مع الشعب الفلسطيني.",
-     "src_ar": "الجزيرة",
-     "en": "Demonstrations in Hebron, Ramallah, Gaza City and Khan Younis mark the International Day of Solidarity with the Palestinian People.",
-     "src_en": "Al Jazeera"
+     "ar": "اللجنة المصرية في غزة تنشر فرق طوارئ وآليات ميدانية لمواجهة تداعيات المنخفض الجوي ومساندة النازحين.",
+     "src_ar": "العربية مصر",
+     "en": "The Egyptian committee in Gaza deploys field emergency teams and equipment to deal with the effects of the weather depression and support displaced people.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "حزب الوسط السويدي يوافق على الانضمام إلى حكومة أقلية ائتلافية منتظرة، ما قد يمنح أولف كريسترشون الدعم الكافي للعودة رئيسا للوزراء لولاية ثانية.",
+     "ar": "ممثلو ادعاء عسكريون في إسرائيل يطالبون بإعدام فلسطيني متهم بقتل رجل إسرائيلي في الضفة الغربية، في أول قضية بموجب قانون معدل يجعل الإعدام العقوبة الطبيعية.",
      "src_ar": "رويترز",
-     "en": "Sweden's Centre Party agrees to join an expected coalition minority government, a decision likely to give Ulf Kristersson enough support to return as prime minister for a second term.",
+     "en": "Israeli military prosecutors demand the death penalty for a Palestinian accused of killing an Israeli man in the West Bank, in the first case under an amended law that makes execution the default punishment.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز نقلا عن تلفزيون روسيا البيضاء: الكرملين يقول إن الدول الأوروبية تعرقل جهود السلام في أوكرانيا برفضها التفاوض مباشرة مع روسيا ودعوتها إلى إرسال وحدات عسكرية للإشراف على التسوية.",
+     "src_ar": "رويترز",
+     "en": "Reuters, citing Belarus state TV: the Kremlin says European countries are obstructing peace efforts in Ukraine by refusing to negotiate directly with Russia and by calling for military units to help oversee a settlement.",
      "src_en": "Reuters"
     }
    ]
@@ -59,22 +65,16 @@
    },
    "items": [
     {
-     "ar": "إيطاليا تحتفظ بلقب كأس ديفيس بفوزها على إسبانيا 2-1 في النهائي.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Italy retain the Davis Cup, beating Spain 2-1 in the final.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "منتخب لبنان يتأهل إلى كأس العالم لكرة السلة قطر 2027 بفوزه على الصين 101-100 بعد التمديد.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Lebanon qualify for the 2027 Basketball World Cup in Qatar, beating China 101-100 after extra time.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "نوير حارس بايرن ميونخ يتوقع اعتزاله في نهاية الموسم.",
+     "ar": "فرنسا تتغلب على جنوب أفريقيا وتتوج بلقب بطولة الأمم الافتتاحية بتجربة متأخرة.",
      "src_ar": "رويترز",
-     "en": "Bayern Munich goalkeeper Manuel Neuer expects to retire at the end of the season.",
+     "en": "France beat South Africa to win the inaugural Nations Championship with a late try.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "منتخب عمان يبلغ نهائيات كأس العالم لكرة القدم الشاطئية للمرة السابعة في تاريخه.",
+     "src_ar": "بي إن سبورتس",
+     "en": "Oman reach the Beach Soccer World Cup finals for the seventh time in their history.",
+     "src_en": "beIN SPORTS"
     }
    ]
   }
