@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T20:00",
+ "id": "2026-11-29T21:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "8:00 PM",
- "cairo": "6:00 PM",
+ "uae": "9:00 PM",
+ "cairo": "7:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,28 @@
    },
    "items": [
     {
-     "ar": "وزير الصحة المصري: ارتفاع وفيات حادث الوراق إلى 34، ووزيرة التضامن: التبرعات من رجال الأعمال بلغت 430 مليون جنيه خلال 3 أيام، بنحو 7.1 مليون جنيه لأسرة كل متوفى.",
-     "src_ar": "العربية مصر والشرق بلومبرغ",
-     "en": "Egypt's health minister says the Warraq crash death toll has risen to 34, and the social solidarity minister says businessmen donated 430 million pounds in three days, about 7.1 million pounds for each victim's family.",
-     "src_en": "Al Arabiya Egypt and Asharq Bloomberg"
+     "ar": "مجلس الوزراء المصري يعلن 14 إجراء للحد من حوادث الطرق في محورين، أحدهما يخص حادث الوراق، ووزير البترول: 75% من حركة ناقلات المواد البترولية تتم بين السادسة صباحا ومنتصف الليل، ولا يمكن قصر نقلها على 6 ساعات ليلا.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's cabinet announces 14 measures to curb road accidents in two tracks, one covering the Warraq crash, and the petroleum minister says 75% of fuel tanker movement takes place between 6 am and midnight, so transport cannot be limited to six night hours.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "وزير النقل المصري: حددنا مواقع تتكرر فيها الحوادث «النقاط السوداء» وشكلنا لجنة بتوجيه من الرئيس، وسندرس تخصيص حارة للنقل الثقيل على الطريق الدائري.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's transport minister says accident hotspots known as \"black spots\" have been identified and a committee formed on the president's directive, and that a dedicated heavy-transport lane on the ring road will be studied.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "الجيش الإسرائيلي: النيابة العسكرية تعتزم للمرة الأولى تقديم لائحة اتهام ضد فلسطيني بموجب بند يفرض عقوبة الإعدام.",
-     "src_ar": "الجزيرة",
-     "en": "The Israeli army says the military prosecution intends for the first time to file an indictment against a Palestinian under a clause carrying the death penalty.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "زيلينسكي: موسكو تستعد لشن هجمات جديدة على كييف، ونوسع بنك أهدافنا في العمق الروسي ردا على استهداف منشآت الطاقة الأوكرانية.",
-     "src_ar": "الجزيرة",
-     "en": "Zelensky says Moscow is preparing new attacks on Kyiv, and that Ukraine is widening its target list deep inside Russia in response to strikes on Ukrainian energy facilities.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "القوات المسلحة اليمنية: نفذنا 723 عملية استهداف ضد ميليشيا الحوثي خلال الساعات الماضية.",
+     "ar": "عراقجي: لا تطور بشأن المفاوضات حاليا، وخطة اليومين لا تزال مطروحة وواقعية وستؤدي إلى فتح مضيق هرمز خلال فترة قصيرة.",
      "src_ar": "العربية",
-     "en": "Yemen's armed forces say they carried out 723 targeting operations against the Houthi militia in recent hours.",
+     "en": "Araghchi says there is no development in the negotiations for now, and that the two-day plan is still on the table, is realistic and would open the Strait of Hormuz within a short period.",
      "src_en": "Al Arabiya"
+    },
+    {
+     "ar": "الكابينت الإسرائيلي يتجه للمصادقة على نشر قوة دولية في غزة والسماح بسفر نحو 4 آلاف فلسطيني إلى مصر لتلقي تدريبات شرطية، عقب اتصال حث فيه جاريد كوشنر نتنياهو على إحراز تقدم في تنفيذ خطة ترمب.",
+     "src_ar": "الجزيرة",
+     "en": "Israel's security cabinet is heading toward approving the deployment of an international force in Gaza and allowing about 4,000 Palestinians to travel to Egypt for police training, after a call in which Jared Kushner urged Netanyahu to make progress on implementing Trump's plan.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مسلحون يقتلون 11 عامل منجم فحم في إقليم بلوشستان الباكستاني.",
+     "src_ar": "رويترز",
+     "en": "Gunmen kill 11 coal miners in Pakistan's Balochistan province.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -52,22 +46,28 @@
    },
    "items": [
     {
-     "ar": "أوبك+: الدول السبع تؤجل حسم مستويات إنتاج 2027 إلى يونيو المقبل أو قبله، وتحدد 6 يونيو 2027 موعدا للاجتماع الوزاري المقبل، وبعض الدول طلبت مراجعة أرقام الطاقة الإنتاجية القصوى.",
-     "src_ar": "العربية Business",
-     "en": "OPEC+: the seven countries defer the decision on 2027 production levels to June 2027 or earlier and set June 6, 2027 for the next ministerial meeting, and some countries asked for a review of maximum capacity figures.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "بيان مشترك لسبع دول في أوبك+: تكاليف الشحن والتأمين بلغت مستويات غير مسبوقة تتجاوز ثلث قيمة السلعة، مع تحذير من ضغوط تضخمية إضافية على الاقتصاد العالمي.",
+     "ar": "مجموعة بورصة لندن: مستثمرون يسحبون نحو 23 مليار دولار من صناديق الأسهم العالمية خلال أسبوع، في أكبر موجة تخارج أسبوعية منذ سبتمبر 2025.",
      "src_ar": "الجزيرة",
-     "en": "A joint statement from seven OPEC+ countries says shipping and insurance costs have reached unprecedented levels, exceeding a third of the value of goods, and warns of added inflationary pressure on the global economy.",
+     "en": "London Stock Exchange Group says investors pulled about $23 billion from global equity funds in one week, the biggest weekly outflow since September 2025.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الفدرالي الأميركي يحذر من التزامات مالية تتجاوز 3 تريليونات دولار خارج الميزانيات العمومية لسبع من كبرى شركات التكنولوجيا.",
-     "src_ar": "CNBC عربية",
-     "en": "The US Federal Reserve warns of off-balance-sheet financial commitments of more than $3 trillion at seven of the largest technology companies.",
-     "src_en": "CNBC Arabia"
+     "ar": "الأسواق الأمريكية تترقب تقرير الوظائف لنوفمبر، وسط توقعات بإضافة نحو 90 ألف وظيفة واستقرار البطالة قرب 4%، ومؤشرات على اتجاه الفدرالي لرفع الفائدة في ديسمبر.",
+     "src_ar": "الجزيرة",
+     "en": "US markets await the November jobs report, with expectations of about 90,000 jobs added and unemployment steady near 4%, and signs the Federal Reserve is leaning toward a rate hike in December.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رئيس إنفيديا جنسن هوانغ يمثل الثلاثاء المقبل أمام 3 لجان في مجلس النواب الأمريكي في جلسات مغلقة بشأن شبهات تحويل رقائق متطورة إلى الصين.",
+     "src_ar": "الجزيرة",
+     "en": "Nvidia chief Jensen Huang will appear next Tuesday before three US House committees in closed sessions over suspected diversion of advanced chips to China.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "البنك الأهلي المصري: حصته في تمويل مشروع «سعادة القاهرة الجديدة» 9.2 مليار جنيه، ومصرف عجمان 110 ملايين دولار، والتكلفة الاستثمارية الإجمالية 15 مليار جنيه.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "National Bank of Egypt says its share in financing the \"Saada New Cairo\" project is 9.2 billion pounds, with Ajman Bank providing $110 million, and total investment cost of 15 billion pounds.",
+     "src_en": "Asharq Bloomberg"
     }
    ]
   },
@@ -76,7 +76,14 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "توتنهام يفوز على مضيفه سندرلاند 2-0 في الدوري الإنجليزي الممتاز.",
+     "src_ar": "بي إن سبورتس",
+     "en": "Tottenham beat hosts Sunderland 2-0 in the Premier League.",
+     "src_en": "beIN SPORTS"
+    }
+   ]
   }
  ]
 }
