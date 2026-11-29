@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T08:00",
+ "id": "2026-11-29T09:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "8:00 AM",
- "cairo": "6:00 AM",
+ "uae": "9:00 AM",
+ "cairo": "7:00 AM",
  "sections": [
   {
    "title": {
@@ -14,21 +14,27 @@
    },
    "items": [
     {
-     "ar": "فوكس نيوز عن القوات الجوية الأمريكية: تعاملنا مع مسيّرات مشبوهة فوق قاعدة عسكرية بريطانية في وقت سابق من هذا الشهر، ونعمل بشكل وثيق مع بريطانيا لضمان سلامة العسكريين الأمريكيين.",
+     "ar": "الجيش الإيراني: إصابة شخصين وفقدان ثالث في هجوم بمسيّرة أمريكية على قارب صيد قبالة سيريك جنوبي البلاد فجر اليوم.",
      "src_ar": "الجزيرة",
-     "en": "Fox News, citing the US Air Force, reports that it dealt with suspicious drones over a British military base earlier this month and is working closely with Britain to keep US service members safe.",
+     "en": "Iran's army says two people were wounded and a third is missing in a US drone attack on a fishing boat off Sirik in the south of the country at dawn.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الضفة الغربية: فلسطيني يُقتل برصاص الاحتلال، وهجمات للمستوطنين في عدة مناطق.",
+     "ar": "مسؤول حكومي أفغاني للجزيرة: ارتفاع عدد ضحايا تفجير المدرسة في ولاية كونر إلى 22 قتيلا و147 مصابا.",
      "src_ar": "الجزيرة",
-     "en": "West Bank: a Palestinian is killed by Israeli fire, and settlers carry out attacks in several areas.",
+     "en": "An Afghan government official tells Al Jazeera that the toll from the school bombing in Kunar province has risen to 22 dead and 147 wounded.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "رئيس مجلس السيادة السوداني عبد الفتاح البرهان: هجمات معادية على السودان تنطلق من إثيوبيا وتشاد.",
+     "ar": "مستوطنون يحرقون ممتلكات فلسطينيين في بلدة صوريف شمال غرب الخليل بالضفة الغربية.",
      "src_ar": "الجزيرة",
-     "en": "Sudan's sovereignty council head Abdel Fattah al-Burhan says hostile attacks on Sudan are launched from Ethiopia and Chad.",
+     "en": "Settlers burn Palestinian property in the town of Surif, northwest of Hebron in the West Bank.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رئيس وزراء باكستان ورئيس أركان جيشها يتصلان من إسلام آباد بمحمد ذيشان علي، أول رائد فضاء باكستاني على متن محطة تيانغونغ الصينية.",
+     "src_ar": "الجزيرة",
+     "en": "Pakistan's prime minister and army chief call Muhammad Zeeshan Ali, Pakistan's first astronaut aboard China's Tiangong space station, from Islamabad.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -40,16 +46,22 @@
    },
    "items": [
     {
-     "ar": "أسعار النفط تتراجع نحو 20% خلال نوفمبر مع تصاعد توقعات فائض المعروض العالمي، وسط رهانات على تعافي صادرات الشرق الأوسط.",
+     "ar": "عوائد القروض ذات الرافعة المالية لشركات البرمجيات الأمريكية تقفز إلى نحو 13%، أعلى مستوى في القطاع منذ عامين على الأقل.",
      "src_ar": "CNBC عربية",
-     "en": "Oil prices fall about 20% in November as expectations of a global supply surplus grow, with markets betting on a recovery in Middle East exports.",
+     "en": "Yields on leveraged loans to US software companies jump to about 13%, the highest in the sector in at least two years.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "سامسونج للإلكترونيات تستعد لطرح أول روبوت بشري لها.",
-     "src_ar": "رويترز",
-     "en": "Samsung Electronics gears up for the debut of its first humanoid robot.",
-     "src_en": "Reuters"
+     "ar": "أعمال القطرية: السويدي للكابلات قطر تفوز بعقد تتجاوز قيمته 500 مليون ريال قطري من كهرماء لإنشاء محطة سميسمة-8 لنقل الكهرباء بجهد 400 كيلوفولت.",
+     "src_ar": "CNBC عربية",
+     "en": "Aamal Qatar says its joint venture Elsewedy Cables Qatar won a contract worth more than 500 million Qatari riyals from Kahramaa to build the Simaisma-8 400 kV power transmission station.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "رئيس الوزراء العراقي يوجه بتوحيد التعرفة الجمركية على جميع السلع المستوردة عند 5% اعتبارا من 1 ديسمبر 2026.",
+     "src_ar": "CNBC عربية",
+     "en": "Iraq's prime minister orders a unified 5% customs tariff on all imported goods from 1 December 2026.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
