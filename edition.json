@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T07:00",
+ "id": "2026-11-29T08:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "title": {
@@ -14,15 +14,21 @@
    },
    "items": [
     {
-     "ar": "إصابة 6 فلسطينيين جراء هجمات للمستوطنين في بيت لحم والخليل ورام الله، بالتزامن مع اقتحام قوات الاحتلال مدنا في الضفة الغربية.",
+     "ar": "فوكس نيوز عن القوات الجوية الأمريكية: تعاملنا مع مسيّرات مشبوهة فوق قاعدة عسكرية بريطانية في وقت سابق من هذا الشهر، ونعمل بشكل وثيق مع بريطانيا لضمان سلامة العسكريين الأمريكيين.",
      "src_ar": "الجزيرة",
-     "en": "Six Palestinians are wounded in settler attacks in Bethlehem, Hebron and Ramallah, as Israeli forces raid West Bank towns.",
+     "en": "Fox News, citing the US Air Force, reports that it dealt with suspicious drones over a British military base earlier this month and is working closely with Britain to keep US service members safe.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الأمين العام للأمم المتحدة في رسالة بمناسبة اليوم الدولي للتضامن مع الشعب الفلسطيني: للشعب الفلسطيني الحق في الكرامة والعدالة وتقرير المصير.",
+     "ar": "الضفة الغربية: فلسطيني يُقتل برصاص الاحتلال، وهجمات للمستوطنين في عدة مناطق.",
      "src_ar": "الجزيرة",
-     "en": "In a message for the International Day of Solidarity with the Palestinian People, the UN Secretary-General says the Palestinian people have the right to dignity, justice and self-determination.",
+     "en": "West Bank: a Palestinian is killed by Israeli fire, and settlers carry out attacks in several areas.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رئيس مجلس السيادة السوداني عبد الفتاح البرهان: هجمات معادية على السودان تنطلق من إثيوبيا وتشاد.",
+     "src_ar": "الجزيرة",
+     "en": "Sudan's sovereignty council head Abdel Fattah al-Burhan says hostile attacks on Sudan are launched from Ethiopia and Chad.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -34,10 +40,16 @@
    },
    "items": [
     {
-     "ar": "مؤشر ثقة المستهلك الأمريكي يقفز 11.4 نقطة في نوفمبر إلى 103.3 نقطة، وهو أعلى مستوى منذ يناير 2025.",
+     "ar": "أسعار النفط تتراجع نحو 20% خلال نوفمبر مع تصاعد توقعات فائض المعروض العالمي، وسط رهانات على تعافي صادرات الشرق الأوسط.",
      "src_ar": "CNBC عربية",
-     "en": "The US consumer confidence index jumps 11.4 points in November to 103.3, its highest since January 2025.",
+     "en": "Oil prices fall about 20% in November as expectations of a global supply surplus grow, with markets betting on a recovery in Middle East exports.",
      "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "سامسونج للإلكترونيات تستعد لطرح أول روبوت بشري لها.",
+     "src_ar": "رويترز",
+     "en": "Samsung Electronics gears up for the debut of its first humanoid robot.",
+     "src_en": "Reuters"
     }
    ]
   },
