@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T04:00",
+ "id": "2026-11-29T05:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "4:00 AM",
- "cairo": "2:00 AM",
+ "uae": "5:00 AM",
+ "cairo": "3:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,22 @@
    },
    "items": [
     {
-     "ar": "التحالف: اعتراض وتدمير صاروخين باليستيين أطلقتهما الميليشيا الحوثية باتجاه المنطقة الشرقية في السعودية، وسقوط شظايا الاعتراض دون إصابات بين المدنيين، والتأكيد على الرد على أي استهداف للمدنيين.",
+     "ar": "السعودية تعلن أن دفاعاتها الجوية اعترضت ودمرت صاروخا باليستيا أطلقه الحوثيون باتجاه الرياض.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Saudi Arabia says its air defences intercepted and destroyed a ballistic missile launched by the Houthis toward Riyadh.",
+     "src_en": "Sky News Arabia"
+    },
+    {
+     "ar": "الإسعاف والطوارئ في غزة: مصاب في قصف بطائرة مسيّرة على خيام النازحين داخل حرم جامعة الأقصى في مواصي خان يونس.",
      "src_ar": "الجزيرة",
-     "en": "The coalition says it intercepted and destroyed two ballistic missiles launched by the Houthi militia toward Saudi Arabia's Eastern Region, with interception fragments falling and no civilian injuries, and says any targeting of civilians will be answered.",
+     "en": "Gaza's ambulance and emergency service says one person was wounded in a drone strike on displaced people's tents inside the Al-Aqsa University grounds in Mawasi Khan Younis.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "التحالف: تدمير منصة لإطلاق الصواريخ الباليستية في محافظة صعدة استخدمها الحوثيون في الهجوم على جازان اليوم.",
-     "src_ar": "العربية عاجل",
-     "en": "The coalition says it destroyed a ballistic missile launch platform in Saada governorate that the Houthis used in today's attack on Jazan.",
-     "src_en": "Al Arabiya"
-    },
-    {
-     "ar": "تراجع حاد في أعداد المشاركين في المظاهرات في فرنسا، وهي سلمية إلى حد كبير.",
+     "ar": "بطل هجوم شاطئ بوندي يتسلم أعلى وسام شجاعة في أستراليا.",
      "src_ar": "رويترز",
-     "en": "Turnout falls sharply at largely peaceful marches across France.",
+     "en": "The hero of the Bondi Beach attack receives Australia's highest bravery award.",
      "src_en": "Reuters"
-    },
-    {
-     "ar": "دوي إطلاق نار قرب خيام النازحين في مواصي خان يونس جنوبي قطاع غزة، وسط أنباء عن إطلاق آليات الاحتلال نيرانها في المنطقة، حسب مصادر محلية.",
-     "src_ar": "الجزيرة",
-     "en": "Gunfire is heard near displaced people's tents in Mawasi Khan Younis in southern Gaza, with reports that Israeli vehicles opened fire in the area, according to local sources.",
-     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -53,9 +47,15 @@
    },
    "items": [
     {
-     "ar": "أتليتيك بيلباو ورابطة الدوري الإسباني وملقة يدينون إساءات عنصرية مزعومة استهدفت الأخوين إنياكي ونيكو وليامز خلال فوز بيلباو 4-3، والرابطة تقول إن شخصا طُرد من الملعب.",
+     "ar": "كابايل يتغلب سريعا على هيسا ويحتفظ بحزام المجلس العالمي للملاكمة للوزن الثقيل.",
      "src_ar": "رويترز",
-     "en": "Athletic Bilbao, LaLiga and Malaga condemn alleged racist abuse of the Williams brothers during Bilbao's 4-3 win, and LaLiga says one person was ejected from the stadium.",
+     "en": "Kabayel makes quick work of Hysa to retain his WBC heavyweight belt.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "باريس سان جيرمان يوسع صدارته في الدوري الفرنسي، لكن عبد الله سيما يخطف الأضواء بخماسية مع لانس.",
+     "src_ar": "رويترز",
+     "en": "PSG extend their Ligue 1 lead, but Abdallah Sima steals the spotlight with five goals for Lens.",
      "src_en": "Reuters"
     }
    ]
