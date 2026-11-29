@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T23:00",
+ "id": "2026-11-30T00:00",
  "date": {
-  "ar": "الأحد 29 نوفمبر 2026",
-  "en": "Sunday 29 November 2026"
+  "ar": "الاثنين 30 نوفمبر 2026",
+  "en": "Monday 30 November 2026"
  },
- "uae": "11:00 PM",
- "cairo": "9:00 PM",
+ "uae": "12:00 AM",
+ "cairo": "10:00 PM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,28 @@
    },
    "items": [
     {
-     "ar": "قناة السويس تشهد عملية عبور غير تقليدية لحفار بحري عملاق استغرقت 20 ساعة لإجراء صيانة وإصلاح.",
-     "src_ar": "العربية مصر",
-     "en": "The Suez Canal sees an unconventional transit of a giant offshore drilling rig, a 20-hour operation for maintenance and repair.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "رويترز: الحوثيون يقولون إنهم هاجموا ميناء جدة السعودي ومنشأتي غاز في المنطقة الشرقية، والتحالف يعلن تدمير 19 هدفا ساهمت في إطلاق الصواريخ والمسيّرات و5 أهداف في ميناء رأس عيسى.",
+     "src_ar": "رويترز والعربية والجزيرة",
+     "en": "Reuters: The Houthis say they attacked Saudi Arabia's Jeddah port and two gas facilities in the Eastern Province, and the coalition says it destroyed 19 targets that contributed to missile and drone launches and 5 targets at Ras Isa port.",
+     "src_en": "Reuters, Al Arabiya and Al Jazeera"
     },
     {
-     "ar": "رويترز: نتنياهو عرض على آيزنكوت اتفاقا لتقاسم السلطة، ويديعوت أحرونوت: آيزنكوت يعتزم إعلان نجاح تشكيل الحكومة خلال يومين، وبينيت يسعى لمنصب وزير المالية.",
-     "src_ar": "رويترز والعربية",
-     "en": "Reuters: Netanyahu has offered Eisenkot a power-sharing deal, and Yedioth Ahronoth says Eisenkot plans to announce he has formed a government within two days, with Bennett seeking the finance ministry.",
-     "src_en": "Reuters and Al Arabiya"
+     "ar": "مسؤول إسرائيلي: الكابينت يوافق على دخول أول مجموعة تجريبية من قوة الاستقرار إلى غزة بهدف نزع سلاح حماس، ولن نسمح بالبدء في إعادة الإعمار قبل نزع السلاح.",
+     "src_ar": "العربية وسكاي نيوز عربية",
+     "en": "An Israeli official says the security cabinet approves the entry of a first pilot group of the stabilisation force into Gaza with the aim of disarming Hamas, and that reconstruction will not begin before disarmament.",
+     "src_en": "Al Arabiya and Sky News Arabia"
     },
     {
-     "ar": "القناة 12 الإسرائيلية: آيزنكوت رفض طلب نتنياهو بالعمل فورا ضد إيران، ويشترط أن تكون أمريكا جزءا من أي ضربة محتملة.",
-     "src_ar": "العربية",
-     "en": "Israel's Channel 12 says Eisenkot rejected Netanyahu's request to act immediately against Iran, and demands that the United States take part in any possible strike.",
-     "src_en": "Al Arabiya"
+     "ar": "سكاي نيوز عربية: مع إغلاق مراكز الاقتراع في إسبانيا، استطلاع يمنح حزب الشعب بين 131 و136 مقعدا والحزب الاشتراكي بين 119 و124 مقعدا.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Sky News Arabia: as polling stations close in Spain, a poll gives the People's Party between 131 and 136 seats and the Socialist Party between 119 and 124.",
+     "src_en": "Sky News Arabia"
+    },
+    {
+     "ar": "أطباء بلا حدود: إسرائيل قتلت 17 من منتسبينا في غزة، بينهم الضحيتان قبل يومين، ونطالب بمساءلة دولية.",
+     "src_ar": "الجزيرة",
+     "en": "Doctors Without Borders says Israel has killed 17 of its staff in Gaza, including two victims two days ago, and calls for international accountability.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -40,21 +46,9 @@
    },
    "items": [
     {
-     "ar": "البنك الأهلي المصري: سنضع شعارنا على فروع بنك مصر في الإمارات اعتبارا من منتصف ديسمبر المقبل.",
-     "src_ar": "العربية مصر",
-     "en": "National Bank of Egypt says it will put its logo on Banque Misr's branches in the UAE from mid-December.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "ناسداك ونيويورك أركا تستعدان لإطلاق التداول 23 ساعة يوميا، خمسة أيام أسبوعيا، اعتبارا من 6 ديسمبر 2026.",
-     "src_ar": "CNBC عربية",
-     "en": "Nasdaq and NYSE Arca are preparing to launch 23-hour trading, five days a week, from December 6, 2026.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "وزارة الطاقة الجزائرية بعد اجتماع أوبك+: التحالف قرر الإبقاء على أهدافه الحالية لإنتاج النفط دون تغيير.",
+     "ar": "تقرير: الاقتصادات الناشئة ستتفوق على الاقتصادات المتقدمة بحلول عام 2034.",
      "src_ar": "رويترز",
-     "en": "Algeria's energy ministry says that after the OPEC+ meeting the alliance decided to keep its current oil output targets unchanged.",
+     "en": "A report says emerging economies will overtake developed economies by 2034.",
      "src_en": "Reuters"
     }
    ]
@@ -66,22 +60,10 @@
    },
    "items": [
     {
-     "ar": "الأهلي يستهل مشواره في كأس الكونفدرالية الإفريقية بفوز كاسح 4-0 على بريميرو دي أغوستو الأنغولي في أول مباريات سامي قمصان مع الفريق.",
-     "src_ar": "العربية مصر وبي إن سبورتس",
-     "en": "Al Ahly open their CAF Confederation Cup campaign with a 4-0 win over Angola's Primeiro de Agosto, in Sami Qamsan's first match in charge.",
-     "src_en": "Al Arabiya Egypt and beIN SPORTS"
-    },
-    {
-     "ar": "العين يتوج بكأس السوبر الإماراتية للمرة السادسة بعد فوزه 2-1 على شباب الأهلي.",
-     "src_ar": "وام والجزيرة",
-     "en": "Al Ain win the UAE Super Cup for the sixth time, beating Shabab Al Ahli 2-1.",
-     "src_en": "WAM and Al Jazeera"
-    },
-    {
-     "ar": "آرسنال يفرض التعادل 2-2 على ضيفه مانشستر سيتي في قمة الجولة 12 من الدوري الإنجليزي، بهدف متأخر مثير للجدل ليورين تيمبر.",
-     "src_ar": "بي إن سبورتس ورويترز",
-     "en": "Arsenal draw 2-2 with Manchester City in the round 12 top-of-the-table clash, with a late controversial goal from Jurrien Timber.",
-     "src_en": "beIN SPORTS and Reuters"
+     "ar": "إيطاليا تقترب من لقب كأس ديفيز للمرة الرابعة تواليا بعدما منحها لورينسو موزيتي التقدم في النهائي بفوزه على الإسباني رافائيل خودار.",
+     "src_ar": "رويترز",
+     "en": "Italy close in on a fourth straight Davis Cup title after Lorenzo Musetti gives them the lead in the final by beating Spain's Rafael Jodar.",
+     "src_en": "Reuters"
     }
    ]
   }
