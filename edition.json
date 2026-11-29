@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T19:00",
+ "id": "2026-11-29T20:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "7:00 PM",
- "cairo": "5:00 PM",
+ "uae": "8:00 PM",
+ "cairo": "6:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,34 @@
    },
    "items": [
     {
-     "ar": "مخلفات زيتية تظهر على شواطئ بورسعيد، ووزارة البيئة المصرية تسحب عينات من المياه لتحديد مصدرها وسببها.",
-     "src_ar": "العربية مصر",
-     "en": "Oily waste appears on Port Said beaches, and Egypt's environment ministry takes water samples to determine its source and cause.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "وزير الصحة المصري: ارتفاع وفيات حادث الوراق إلى 34، ووزيرة التضامن: التبرعات من رجال الأعمال بلغت 430 مليون جنيه خلال 3 أيام، بنحو 7.1 مليون جنيه لأسرة كل متوفى.",
+     "src_ar": "العربية مصر والشرق بلومبرغ",
+     "en": "Egypt's health minister says the Warraq crash death toll has risen to 34, and the social solidarity minister says businessmen donated 430 million pounds in three days, about 7.1 million pounds for each victim's family.",
+     "src_en": "Al Arabiya Egypt and Asharq Bloomberg"
     },
     {
-     "ar": "البنتاغون: لا توجد تقارير للقيادة المركزية الأمريكية عن استخدام إيران خدمة ستارلينك في عملياتها العسكرية.",
+     "ar": "وزير النقل المصري: حددنا مواقع تتكرر فيها الحوادث «النقاط السوداء» وشكلنا لجنة بتوجيه من الرئيس، وسندرس تخصيص حارة للنقل الثقيل على الطريق الدائري.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt's transport minister says accident hotspots known as \"black spots\" have been identified and a committee formed on the president's directive, and that a dedicated heavy-transport lane on the ring road will be studied.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "الجيش الإسرائيلي: النيابة العسكرية تعتزم للمرة الأولى تقديم لائحة اتهام ضد فلسطيني بموجب بند يفرض عقوبة الإعدام.",
      "src_ar": "الجزيرة",
-     "en": "The Pentagon says US Central Command has no reports of Iran using the Starlink service in its military operations.",
+     "en": "The Israeli army says the military prosecution intends for the first time to file an indictment against a Palestinian under a clause carrying the death penalty.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مركز المعلومات البحرية المشترك: 17 ناقلة تعرضت للاستهداف في مضيق هرمز منذ أول نوفمبر، والتهديد لا يزال شديدا وهجمات أخرى مرجحة، ومزاعم إيران عن إصابة ناقلات بألغام لم تؤكدها أي جهة رسمية.",
+     "ar": "زيلينسكي: موسكو تستعد لشن هجمات جديدة على كييف، ونوسع بنك أهدافنا في العمق الروسي ردا على استهداف منشآت الطاقة الأوكرانية.",
      "src_ar": "الجزيرة",
-     "en": "The Joint Maritime Information Center says 17 tankers have been targeted in the Strait of Hormuz since November 1, the threat remains severe and more attacks are likely, and Iran's claims that tankers hit mines have not been confirmed by any official authority.",
+     "en": "Zelensky says Moscow is preparing new attacks on Kyiv, and that Ukraine is widening its target list deep inside Russia in response to strikes on Ukrainian energy facilities.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "محكمة التمييز الأردنية تصادق على أحكام الإعدام بحق منفذي الهجوم على كنيسة في الكرك الذي أسفر عن مقتل تسعة أشخاص في أكتوبر.",
-     "src_ar": "رويترز والجزيرة",
-     "en": "Jordan's Court of Cassation upholds the death sentences against those who carried out the church attack in Karak that killed nine people in October.",
-     "src_en": "Reuters and Al Jazeera"
-    },
-    {
-     "ar": "فاينانشال تايمز: كبرى مصانع الصلب في أوكرانيا أوقفت الإنتاج بسبب ضربات روسية، ووزارة الدفاع الروسية تقول إنها استهدفت محطات كهرباء في خاركيف ودنيبروبتروفسك تغذي التصنيع العسكري.",
+     "ar": "القوات المسلحة اليمنية: نفذنا 723 عملية استهداف ضد ميليشيا الحوثي خلال الساعات الماضية.",
      "src_ar": "العربية",
-     "en": "The Financial Times reports that Ukraine's largest steel mills have halted production because of Russian strikes, and Russia's defence ministry says it targeted power stations in Kharkiv and Dnipropetrovsk that feed military industry.",
+     "en": "Yemen's armed forces say they carried out 723 targeting operations against the Houthi militia in recent hours.",
      "src_en": "Al Arabiya"
-    },
-    {
-     "ar": "الداخلية الإسبانية: نسبة الإقبال على التصويت في الانتخابات العامة بلغت 45.5% حتى الثانية ظهرا، مقابل 40.5% في التوقيت نفسه عام 2023.",
-     "src_ar": "الجزيرة",
-     "en": "Spain's interior ministry says turnout in the general election reached 45.5% by 2 pm, against 40.5% at the same time in 2023.",
-     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -58,15 +52,21 @@
    },
    "items": [
     {
-     "ar": "رويترز: سبع دول في تحالف أوبك+ تجتمع ولا يشير بيانها إلى أي أهداف جديدة لإنتاج النفط في 2027، ولا موعد محددا للاجتماع المقبل.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Seven OPEC+ member countries meet, and their statement sets no new oil output targets for 2027 and no date for the next meeting.",
-     "src_en": "Reuters"
+     "ar": "أوبك+: الدول السبع تؤجل حسم مستويات إنتاج 2027 إلى يونيو المقبل أو قبله، وتحدد 6 يونيو 2027 موعدا للاجتماع الوزاري المقبل، وبعض الدول طلبت مراجعة أرقام الطاقة الإنتاجية القصوى.",
+     "src_ar": "العربية Business",
+     "en": "OPEC+: the seven countries defer the decision on 2027 production levels to June 2027 or earlier and set June 6, 2027 for the next ministerial meeting, and some countries asked for a review of maximum capacity figures.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "البورصة المصرية توافق على قيد زيادة رأسمال أوراسكوم كونستراكشون من 110.24 مليون دولار إلى 207.45 مليون دولار.",
+     "ar": "بيان مشترك لسبع دول في أوبك+: تكاليف الشحن والتأمين بلغت مستويات غير مسبوقة تتجاوز ثلث قيمة السلعة، مع تحذير من ضغوط تضخمية إضافية على الاقتصاد العالمي.",
+     "src_ar": "الجزيرة",
+     "en": "A joint statement from seven OPEC+ countries says shipping and insurance costs have reached unprecedented levels, exceeding a third of the value of goods, and warns of added inflationary pressure on the global economy.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الفدرالي الأميركي يحذر من التزامات مالية تتجاوز 3 تريليونات دولار خارج الميزانيات العمومية لسبع من كبرى شركات التكنولوجيا.",
      "src_ar": "CNBC عربية",
-     "en": "The Egyptian Exchange approves listing Orascom Construction's capital increase from $110.24 million to $207.45 million.",
+     "en": "The US Federal Reserve warns of off-balance-sheet financial commitments of more than $3 trillion at seven of the largest technology companies.",
      "src_en": "CNBC Arabia"
     }
    ]
