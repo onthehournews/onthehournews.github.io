@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T15:00",
+ "id": "2026-11-29T16:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "3:00 PM",
- "cairo": "1:00 PM",
+ "uae": "4:00 PM",
+ "cairo": "2:00 PM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,46 @@
    },
    "items": [
     {
-     "ar": "مدبولي يترأس اجتماعا استثنائيا للحكومة لبحث الحد من حوادث الطرق بعد دقيقة حداد على ضحايا حادث الوراق، ويقول إن قيمة المساعدات والتعويضات لكل مستحق ستعلن بالاسم بعد تحديد هوية الضحايا.",
+     "ar": "ارتفاع حصيلة حريق الدائري في الوراق إلى 33 ضحية بعد وفاة المندوب الأول بناقلة الوقود متأثرا بإصاباته.",
      "src_ar": "العربية مصر",
-     "en": "Madbouly chairs an extraordinary cabinet meeting on curbing road accidents after a minute's silence for the Warraq victims, and says the aid and compensation for each beneficiary will be announced by name once the victims are identified.",
+     "en": "The toll from the Warraq ring road fire rises to 33 after the fuel tanker's first assistant dies of his injuries.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "بحرية الحرس الثوري الإيراني تحذر ملاك السفن من أن وعود الجيش الأمريكي لا تشكل ضمانا لعبور آمن في مضيق هرمز، وقائد البحرية الإيرانية يقول إن إغلاق المضيق سيستمر حتى يدرك العدو ضرورة التفاوض باحترام.",
+     "ar": "رئيس منظمة الطاقة الذرية الإيرانية: لن نسمح للوكالة الدولية للطاقة الذرية بالتفتيش قبل إدانة الهجوم على منشآتنا النووية.",
      "src_ar": "الجزيرة",
-     "en": "Iran's Revolutionary Guard navy warns shipowners that US military promises are no guarantee of safe passage through the Strait of Hormuz, and Iran's navy commander says the strait will stay closed until the enemy accepts the need to negotiate respectfully.",
+     "en": "The head of Iran's Atomic Energy Organization says Iran will not let the International Atomic Energy Agency inspect before it condemns the attack on Iran's nuclear facilities.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "متحدث التحالف بقيادة السعودية لرويترز: الحرب في اليمن يمكن أن تنتهي غدا إذا وافق الحوثيون على خطة سلام، وعدن خط أحمر وسيتم حمايتها.",
+     "ar": "وكالات روسية عن وزارة الدفاع الروسية: القوات الروسية سيطرت على قرية كولوميتسي في منطقة دنيبروبيتروفسك الأوكرانية ونفذت ضربات على بنية تحتية للطاقة ومطارات عسكرية.",
      "src_ar": "رويترز",
-     "en": "The Saudi-led coalition spokesman tells Reuters the war in Yemen could end tomorrow if the Houthis agree to a peace plan, and that Aden is a red line that will be protected.",
+     "en": "Russian news agencies, citing Russia's defence ministry, say Russian forces have taken the village of Kolomytsi in Ukraine's Dnipropetrovsk region and struck energy infrastructure and military airfields.",
      "src_en": "Reuters"
     },
     {
-     "ar": "الحوثيون يهددون موانئ سعودية على البحر الأحمر بعد طلب التحالف إخلاء ميناء رأس عيسى.",
-     "src_ar": "رويترز",
-     "en": "The Houthis threaten Saudi Red Sea ports after the coalition called for the evacuation of Ras Isa port.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "إعلام إسرائيلي: انتهاء اجتماع دام ساعتين بين آيزنكوت ونتنياهو بحثا فيه إمكانية تشكيل حكومة وحدة وطنية.",
+     "ar": "الاستخبارات العسكرية الأوكرانية: الجيش الأوكراني استهدف مصنعا كيميائيا في مقاطعة سامارا الروسية.",
      "src_ar": "سكاي نيوز عربية",
-     "en": "Israeli media report that a two-hour meeting between Eisenkot and Netanyahu on the possibility of forming a national unity government has ended.",
+     "en": "Ukraine's military intelligence says Ukrainian forces hit a chemical plant in Russia's Samara region.",
      "src_en": "Sky News Arabia"
     },
     {
-     "ar": "مصادر العربية: الجيش السوداني استعاد مواقع في محافظة باو بولاية النيل الأزرق.",
-     "src_ar": "العربية",
-     "en": "Al Arabiya sources say the Sudanese army has retaken positions in the Bau district of Blue Nile state.",
-     "src_en": "Al Arabiya"
+     "ar": "رئيس كتلة «يشار» يطالب معسكر التغيير بالحضور الكامل في الكنيست ومنع السفر والتغيب حتى الاثنين المقبل، لضمان أصوات تشكيل حكومة آيزنكوت.",
+     "src_ar": "الجزيرة",
+     "en": "The head of the Yashar bloc urges the change camp to attend the Knesset in full and avoid travel and absences until next Monday, to secure the votes for forming an Eisenkot government.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "وفاة مايك لَف، مغني فرقة بيتش بويز، عن 85 عاما، بحسب مسؤولة الدعاية الخاصة به.",
+     "ar": "سكان وعامل إغاثة في ميانمار: 49 قتيلا وأكثر من 90 مصابا في غارات جوية وقصف مدفعي للجيش على مناطق يسيطر عليها متمردون في راخين وكايا أمس السبت.",
      "src_ar": "رويترز",
-     "en": "Mike Love, lead vocalist of the Beach Boys, has died at 85, according to his publicist.",
+     "en": "Residents and an aid worker in Myanmar say 49 people were killed and more than 90 wounded in army air strikes and shelling on rebel-held areas of Rakhine and Kayah states on Saturday.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز عن بيانات حكومية: أكثر من 6000 شخص لقوا حتفهم جراء تفشي فيروس إيبولا في الكونغو الديمقراطية.",
+     "src_ar": "الجزيرة",
+     "en": "Reuters, citing government data, reports that more than 6,000 people have died in the Ebola outbreak in the Democratic Republic of Congo.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -62,21 +62,21 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "سيمافور: شركة نوبكو السعودية تدرس إلغاء خطط الطرح العام.",
+     "src_ar": "العربية Business",
+     "en": "Semafor reports that Saudi Arabia's Nobco is considering scrapping its plans for a public offering.",
+     "src_en": "Al Arabiya Business"
+    }
+   ]
   },
   {
    "title": {
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": [
-    {
-     "ar": "بايرن ميونيخ يعلن إصابة كونراد لايمر في أوتار الكاحل الأيمن، وسيخضع لعملية جراحية ويغيب لفترة.",
-     "src_ar": "فيل جول",
-     "en": "Bayern Munich announce Konrad Laimer has injured the tendons in his right ankle and will undergo surgery, ruling him out for a period.",
-     "src_en": "FilGoal"
-    }
-   ]
+   "items": []
   }
  ]
 }
