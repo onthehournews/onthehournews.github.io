@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T11:00",
+ "id": "2026-11-29T12:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "11:00 AM",
- "cairo": "9:00 AM",
+ "uae": "12:00 PM",
+ "cairo": "10:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,22 @@
    },
    "items": [
     {
-     "ar": "لجنة الاتصالات في مجلس النواب المصري أوصت بحظر لعبة GTA 6، ورئيسها يعلن اجتماعا الاثنين المقبل مع المجلس الأعلى لتنظيم الإعلام لبحث آليات التعامل معها.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's parliamentary communications committee has recommended banning GTA 6, and its chair announces a meeting next Monday with the Supreme Council for Media Regulation on how to handle the game.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "الجيش الباكستاني: مراسم توديع أقيمت أمس لقوات متجهة إلى السعودية، والانتشار يعكس التزام باكستان بأمن المملكة وسيادتها.",
+     "ar": "هيئة الطوارئ الأوكرانية: مقتل امرأة وإصابة 3 أشخاص جراء استهداف روسي لمدينة زابوروجيا جنوب شرقي أوكرانيا.",
      "src_ar": "الجزيرة",
-     "en": "Pakistan's army says a send-off ceremony was held yesterday for troops heading to Saudi Arabia, and that the deployment reflects Pakistan's commitment to the kingdom's security and sovereignty.",
+     "en": "Ukraine's emergency service says a woman was killed and three people were wounded in a Russian attack on the city of Zaporizhzhia in south-eastern Ukraine.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مدير عام منظمة الصحة العالمية بعد زيارة إلى كوبا: على الولايات المتحدة رفع العقوبات عن الجزيرة، محذرا من تداعيات الأزمة الاقتصادية على القطاع الصحي وخصوصا الأطفال.",
-     "src_ar": "العربية Business",
-     "en": "The head of the World Health Organization, after a visit to Cuba, urges the US to lift sanctions on the island, warning of the economic crisis's toll on the health sector, especially children.",
-     "src_en": "Al Arabiya Business"
+     "ar": "قتلى وأعداد متزايدة من النازحين جراء نزاع مسلح بين رعاة ومزارعين في ولاية شرق دارفور غربي السودان.",
+     "src_ar": "الجزيرة",
+     "en": "People are killed and growing numbers displaced in armed clashes between herders and farmers in East Darfur state in western Sudan.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "هيئة النزاهة العراقية: حكم بالسجن 7 سنوات بحق مدير شعبة سيطرات النفط في نينوى على خلفية عمليات تهريب النفط.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Iraq's Integrity Commission announces a seven-year prison sentence for the head of the oil checkpoints division in Nineveh over oil smuggling.",
+     "src_en": "Sky News Arabia"
     }
    ]
   },
@@ -40,28 +40,16 @@
    },
    "items": [
     {
-     "ar": "وثيقة اطلعت عليها «الشرق بلومبرغ»: البنك المركزي المصري يطالب البنوك بموافقته قبل منح أو تجديد تسهيلات للشركات تفوق مليار جنيه.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "A document seen by Asharq Bloomberg shows Egypt's central bank is asking banks to get its approval before granting or renewing corporate facilities above 1 billion pounds.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "مسؤول لـ«الشرق بلومبرغ»: مصر ترفع إمدادات المازوت لمحطات الكهرباء 11% في ديسمبر إلى 30 ألف طن يوميا، مع خفض إمدادات الغاز الطبيعي نحو 200 مليون قدم مكعبة يوميا.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "An official tells Asharq Bloomberg that Egypt is raising fuel oil supplies to power stations by 11% in December to 30,000 tonnes a day, while cutting natural gas supplies by about 200 million cubic feet a day.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "مرسيدس تعرض على موظفيها 464 ألف دولار مقابل الاستقالة الطوعية.",
+     "ar": "بلومبرغ: رقائق بلاكويل المتطورة من إنفيديا تصل إلى الصين رغم القيود الأمريكية.",
      "src_ar": "العربية Business",
-     "en": "Mercedes offers its employees $464,000 to resign voluntarily.",
+     "en": "Bloomberg reports that Nvidia's advanced Blackwell chips are reaching China despite US restrictions.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "صندوق مرتبط بمبادلة يستحوذ على 9.3% في شركة كيبلر فيبر البرازيلية.",
-     "src_ar": "العربية Business",
-     "en": "A fund linked to Mubadala acquires a 9.3% stake in Brazil's Kepler Weber.",
-     "src_en": "Al Arabiya Business"
+     "ar": "انهيار متسارع للريال الإيراني أمام الدولار في ظل التوترات الجيوسياسية في المنطقة.",
+     "src_ar": "الجزيرة",
+     "en": "The Iranian rial is falling rapidly against the dollar amid geopolitical tensions in the region.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
