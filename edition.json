@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T12:00",
+ "id": "2026-11-29T13:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "12:00 PM",
- "cairo": "10:00 AM",
+ "uae": "1:00 PM",
+ "cairo": "11:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,34 @@
    },
    "items": [
     {
-     "ar": "هيئة الطوارئ الأوكرانية: مقتل امرأة وإصابة 3 أشخاص جراء استهداف روسي لمدينة زابوروجيا جنوب شرقي أوكرانيا.",
+     "ar": "بدء المحادثات بين نتنياهو وآيزنكوت في مقر وزارة الدفاع الإسرائيلية حول تشكيل حكومة، ومراسل العربية: آيزنكوت سيعلن الحكومة الأربعاء المقبل حتى لو فشل الاتفاق مع الليكود.",
+     "src_ar": "العربية وسكاي نيوز عربية",
+     "en": "Talks between Netanyahu and Eisenkot on forming a government begin at Israel's Defence Ministry, and Al Arabiya's correspondent says Eisenkot will announce his government next Wednesday even if no deal is reached with Likud.",
+     "src_en": "Al Arabiya and Sky News Arabia"
+    },
+    {
+     "ar": "رئيس وزراء باكستان: اتفاق الدفاع مع السعودية وتركيا لا يستهدف أي دولة ولا ينطوي على نيات عدائية.",
      "src_ar": "الجزيرة",
-     "en": "Ukraine's emergency service says a woman was killed and three people were wounded in a Russian attack on the city of Zaporizhzhia in south-eastern Ukraine.",
+     "en": "Pakistan's prime minister says the defence agreement with Saudi Arabia and Turkey is not aimed at any country and carries no hostile intent.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "قتلى وأعداد متزايدة من النازحين جراء نزاع مسلح بين رعاة ومزارعين في ولاية شرق دارفور غربي السودان.",
-     "src_ar": "الجزيرة",
-     "en": "People are killed and growing numbers displaced in armed clashes between herders and farmers in East Darfur state in western Sudan.",
-     "src_en": "Al Jazeera"
+     "ar": "الناخبون السويسريون يصوتون اليوم على تخفيف القيود على صادرات الأسلحة، وهي قضية حساسة تمس حياد البلاد التقليدي ومستقبل صناعتها العسكرية.",
+     "src_ar": "رويترز",
+     "en": "Swiss voters decide today whether to ease restrictions on arms exports, a sensitive issue touching the country's traditional neutrality and the future of its defence industry.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "هيئة النزاهة العراقية: حكم بالسجن 7 سنوات بحق مدير شعبة سيطرات النفط في نينوى على خلفية عمليات تهريب النفط.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Iraq's Integrity Commission announces a seven-year prison sentence for the head of the oil checkpoints division in Nineveh over oil smuggling.",
-     "src_en": "Sky News Arabia"
+     "ar": "ضربات للجيش في ميانمار تقتل العشرات في ولايتي راخين وكايا، بحسب السكان.",
+     "src_ar": "رويترز",
+     "en": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "الجيش السوداني يتعهد بإعلان إقليم النيل الأزرق خاليا من قوات الدعم السريع قريبا.",
+     "src_ar": "الجزيرة",
+     "en": "Sudan's army vows to declare the Blue Nile region free of Rapid Support Forces soon.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -40,16 +52,22 @@
    },
    "items": [
     {
-     "ar": "بلومبرغ: رقائق بلاكويل المتطورة من إنفيديا تصل إلى الصين رغم القيود الأمريكية.",
-     "src_ar": "العربية Business",
-     "en": "Bloomberg reports that Nvidia's advanced Blackwell chips are reaching China despite US restrictions.",
-     "src_en": "Al Arabiya Business"
+     "ar": "نوفاك: غازبروم الروسية وبوتاش التركية تمددان عقود توريد الغاز بينهما 3 سنوات.",
+     "src_ar": "CNBC عربية",
+     "en": "Novak says Russia's Gazprom and Turkey's BOTAS have extended their gas supply contracts by three years.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "انهيار متسارع للريال الإيراني أمام الدولار في ظل التوترات الجيوسياسية في المنطقة.",
-     "src_ar": "الجزيرة",
-     "en": "The Iranian rial is falling rapidly against the dollar amid geopolitical tensions in the region.",
-     "src_en": "Al Jazeera"
+     "ar": "حكومة الإمارات تصدر مرسوما بقانون اتحادي في شأن المناطق الحرة المالية.",
+     "src_ar": "وام",
+     "en": "The UAE government issues a federal decree-law on financial free zones.",
+     "src_en": "WAM"
+    },
+    {
+     "ar": "غوغل تسعى لاستئجار قدرات حوسبة إضافية من سبيس إكس.",
+     "src_ar": "العربية Business",
+     "en": "Google seeks to rent additional computing capacity from SpaceX.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -58,7 +76,14 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "ألكس ماركيز في المستشفى بسبب تشنج قصبي ويغيب عن سباق فالنسيا.",
+     "src_ar": "رويترز",
+     "en": "Alex Marquez is hospitalised with bronchospasm and is out of the Valencia GP.",
+     "src_en": "Reuters"
+    }
+   ]
   }
  ]
 }
