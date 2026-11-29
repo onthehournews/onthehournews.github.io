@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T10:00",
+ "id": "2026-11-29T11:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "10:00 AM",
- "cairo": "8:00 AM",
+ "uae": "11:00 AM",
+ "cairo": "9:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,22 @@
    },
    "items": [
     {
-     "ar": "رئيس إيران: «لا أموال لدينا»، والحرب الاقتصادية الأمريكية أشد قسوة من الصواريخ.",
+     "ar": "لجنة الاتصالات في مجلس النواب المصري أوصت بحظر لعبة GTA 6، ورئيسها يعلن اجتماعا الاثنين المقبل مع المجلس الأعلى لتنظيم الإعلام لبحث آليات التعامل معها.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt's parliamentary communications committee has recommended banning GTA 6, and its chair announces a meeting next Monday with the Supreme Council for Media Regulation on how to handle the game.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "الجيش الباكستاني: مراسم توديع أقيمت أمس لقوات متجهة إلى السعودية، والانتشار يعكس التزام باكستان بأمن المملكة وسيادتها.",
+     "src_ar": "الجزيرة",
+     "en": "Pakistan's army says a send-off ceremony was held yesterday for troops heading to Saudi Arabia, and that the deployment reflects Pakistan's commitment to the kingdom's security and sovereignty.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مدير عام منظمة الصحة العالمية بعد زيارة إلى كوبا: على الولايات المتحدة رفع العقوبات عن الجزيرة، محذرا من تداعيات الأزمة الاقتصادية على القطاع الصحي وخصوصا الأطفال.",
      "src_ar": "العربية Business",
-     "en": "Iran's president says \"we have no money\" and that the US economic war is harsher than missiles.",
+     "en": "The head of the World Health Organization, after a visit to Cuba, urges the US to lift sanctions on the island, warning of the economic crisis's toll on the health sector, especially children.",
      "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "الصين تحذر من أن «إعادة التوحيد» مع تايوان لا يمكن إيقافها، ردا على الانتخابات المحلية التي ضاعف فيها الحزب الديمقراطي التقدمي عدد المدن والأقاليم الخاضعة له.",
-     "src_ar": "رويترز",
-     "en": "China warns that \"reunification\" with Taiwan cannot be stopped, responding to local elections in which the ruling Democratic Progressive Party doubled the number of cities and counties it controls.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الإسبان يصوتون اليوم في انتخابات قد تمنح رئيس الوزراء الاشتراكي بيدرو سانتشيث ولاية جديدة، أو تفتح الطريق أمام محافظين قد يحكمون بائتلاف مع اليمين المتطرف.",
-     "src_ar": "CNBC عربية",
-     "en": "Spaniards vote today in an election that could give Socialist Prime Minister Pedro Sanchez a new term, or open the way to conservatives who may have to govern in coalition with the far right.",
-     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -40,16 +40,28 @@
    },
    "items": [
     {
-     "ar": "بتروناس الماليزية تستثمر 250 مليون دولار لزيادة إنتاج الغاز في مصر.",
-     "src_ar": "العربية مصر",
-     "en": "Malaysia's Petronas is investing $250 million to raise gas production in Egypt.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "وثيقة اطلعت عليها «الشرق بلومبرغ»: البنك المركزي المصري يطالب البنوك بموافقته قبل منح أو تجديد تسهيلات للشركات تفوق مليار جنيه.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "A document seen by Asharq Bloomberg shows Egypt's central bank is asking banks to get its approval before granting or renewing corporate facilities above 1 billion pounds.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "المفوضية الأوروبية تؤجل حسم أهلية مصر لاستيراد الخردة.",
-     "src_ar": "العربية مصر",
-     "en": "The European Commission postpones a decision on Egypt's eligibility to import scrap.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "مسؤول لـ«الشرق بلومبرغ»: مصر ترفع إمدادات المازوت لمحطات الكهرباء 11% في ديسمبر إلى 30 ألف طن يوميا، مع خفض إمدادات الغاز الطبيعي نحو 200 مليون قدم مكعبة يوميا.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "An official tells Asharq Bloomberg that Egypt is raising fuel oil supplies to power stations by 11% in December to 30,000 tonnes a day, while cutting natural gas supplies by about 200 million cubic feet a day.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "مرسيدس تعرض على موظفيها 464 ألف دولار مقابل الاستقالة الطوعية.",
+     "src_ar": "العربية Business",
+     "en": "Mercedes offers its employees $464,000 to resign voluntarily.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "صندوق مرتبط بمبادلة يستحوذ على 9.3% في شركة كيبلر فيبر البرازيلية.",
+     "src_ar": "العربية Business",
+     "en": "A fund linked to Mubadala acquires a 9.3% stake in Brazil's Kepler Weber.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
