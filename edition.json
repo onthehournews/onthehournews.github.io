@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T01:00",
+ "id": "2026-11-30T02:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "1:00 AM",
- "cairo": "11:00 PM",
+ "uae": "2:00 AM",
+ "cairo": "12:00 AM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,33 @@
    },
    "items": [
     {
-     "ar": "الانتخابات الإسبانية: نتائج أولية بعد فرز 30% من الأصوات تشير إلى أن حزب الشعب بالاشتراك مع حزب فوكس في طريقهما لتأمين أغلبية برلمانية، فيما تقول الداخلية إن نسبة الاقتراع بلغت 78%، وهي الأعلى منذ 40 عاما.",
-     "src_ar": "سكاي نيوز عربية والعربية",
-     "en": "Spain's election: early results after 30% of votes are counted suggest the People's Party, together with Vox, is on course to secure a parliamentary majority, while the interior ministry says turnout reached 78%, the highest in 40 years.",
-     "src_en": "Sky News Arabia and Al Arabiya"
+     "ar": "الانتخابات الإسبانية: اليمين وأقصى اليمين يحققان أغلبية مطلقة بعد فرز نحو 83% من الأصوات.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Spain's election: the right and the far right win an absolute majority after about 83% of votes are counted.",
+     "src_en": "Sky News Arabia"
     },
     {
-     "ar": "مجلس السلام: إسرائيل وقّعت اتفاقية وضع القوات، ما يمهد لنشر أولي لقوة الاستقرار الدولية في غزة، والخارجية الإسرائيلية تقول إن حماس هي العقبة الوحيدة أمام التقدم.",
+     "ar": "التحالف: ردا على محاولة الحوثيين استهداف المنطقة الغربية، دمرنا 16 هدفا عسكريا للحوثيين في صنعاء وصعدة وعمران، بينها مقر لقيادات حوثية في صعدة.",
      "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
-     "en": "The Board of Peace says Israel has signed a status-of-forces agreement, paving the way for the initial deployment of the international stabilisation force in Gaza, while Israel's foreign ministry says Hamas is the only obstacle to progress.",
+     "en": "The coalition says that in response to a Houthi attempt to target the western region, it destroyed 16 Houthi military targets in Sanaa, Saada and Amran, including a headquarters of Houthi leaders in Saada.",
      "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
     },
     {
-     "ar": "التحالف والسعودية: اعتراض وتدمير 3 صواريخ كروز أطلقتها جماعة الحوثي في المنطقة الغربية.",
-     "src_ar": "العربية وسكاي نيوز عربية",
-     "en": "The coalition and Saudi Arabia say they intercepted and destroyed 3 cruise missiles launched by the Houthis in the western region.",
-     "src_en": "Al Arabiya and Sky News Arabia"
+     "ar": "ترمب: من الممكن أن تكون إيران قد استخدمت شبكة ستارلينك، لكن الادعاء لا يزال غير مؤكد.",
+     "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
+     "en": "Trump says Iran may have used the Starlink network, but the claim remains unconfirmed.",
+     "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
     },
     {
-     "ar": "الداخلية المصرية: مصرع 4 عناصر جنائية شديدة الخطورة وضبط باقي أفراد بؤر إجرامية في سوهاج وقنا خلال مداهمات استهدفت تجار المخدرات والأسلحة غير المرخصة.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's Interior Ministry says 4 highly dangerous criminals were killed and the rest of the members of criminal hideouts were arrested in Sohag and Qena in raids targeting drug and unlicensed-weapons dealers.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "مظاهرات في الخليل ورام الله ومدينة غزة وخان يونس بمناسبة اليوم العالمي للتضامن مع الشعب الفلسطيني.",
+     "src_ar": "الجزيرة",
+     "en": "Demonstrations in Hebron, Ramallah, Gaza City and Khan Younis mark the International Day of Solidarity with the Palestinian People.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "شينخوا: المركبة الصينية شنتشو-23 التي تقل ثلاثة رواد بينهم باكستاني انفصلت عن محطة الفضاء الصينية وبدأت رحلة العودة إلى الأرض.",
+     "ar": "حزب الوسط السويدي يوافق على الانضمام إلى حكومة أقلية ائتلافية منتظرة، ما قد يمنح أولف كريسترشون الدعم الكافي للعودة رئيسا للوزراء لولاية ثانية.",
      "src_ar": "رويترز",
-     "en": "Xinhua says China's Shenzhou-23 spacecraft carrying three astronauts, including a Pakistani, has undocked from the Chinese space station and begun its journey back to Earth.",
+     "en": "Sweden's Centre Party agrees to join an expected coalition minority government, a decision likely to give Ulf Kristersson enough support to return as prime minister for a second term.",
      "src_en": "Reuters"
     }
    ]
@@ -59,15 +59,21 @@
    },
    "items": [
     {
-     "ar": "بوروسيا دورتموند يفرّط في فرصة الابتعاد بصدارة الدوري الألماني بخسارته 1-2 أمام ضيفه باير ليفركوزن.",
+     "ar": "إيطاليا تحتفظ بلقب كأس ديفيس بفوزها على إسبانيا 2-1 في النهائي.",
      "src_ar": "بي إن سبورتس",
-     "en": "Borussia Dortmund miss the chance to pull clear at the top of the Bundesliga, losing 2-1 at home to Bayer Leverkusen.",
+     "en": "Italy retain the Davis Cup, beating Spain 2-1 in the final.",
      "src_en": "beIN SPORTS"
     },
     {
-     "ar": "بورنموث يمدد سلسلة انتصاراته إلى 11 مباراة بفوزه على فولهام.",
+     "ar": "منتخب لبنان يتأهل إلى كأس العالم لكرة السلة قطر 2027 بفوزه على الصين 101-100 بعد التمديد.",
+     "src_ar": "بي إن سبورتس",
+     "en": "Lebanon qualify for the 2027 Basketball World Cup in Qatar, beating China 101-100 after extra time.",
+     "src_en": "beIN SPORTS"
+    },
+    {
+     "ar": "نوير حارس بايرن ميونخ يتوقع اعتزاله في نهاية الموسم.",
      "src_ar": "رويترز",
-     "en": "Bournemouth extend their winning streak to 11 games with a win at Fulham.",
+     "en": "Bayern Munich goalkeeper Manuel Neuer expects to retire at the end of the season.",
      "src_en": "Reuters"
     }
    ]
