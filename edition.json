@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T21:00",
+ "id": "2026-11-29T22:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "9:00 PM",
- "cairo": "7:00 PM",
+ "uae": "10:00 PM",
+ "cairo": "8:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,46 @@
    },
    "items": [
     {
-     "ar": "مجلس الوزراء المصري يعلن 14 إجراء للحد من حوادث الطرق في محورين، أحدهما يخص حادث الوراق، ووزير البترول: 75% من حركة ناقلات المواد البترولية تتم بين السادسة صباحا ومنتصف الليل، ولا يمكن قصر نقلها على 6 ساعات ليلا.",
+     "ar": "وزير الصحة المصري يرد على شائعات إخفاء أعداد ضحايا حريق الوراق: الحصر وتوثيق البيانات يتمان وفق إجراءات مؤسسية دقيقة.",
      "src_ar": "العربية مصر",
-     "en": "Egypt's cabinet announces 14 measures to curb road accidents in two tracks, one covering the Warraq crash, and the petroleum minister says 75% of fuel tanker movement takes place between 6 am and midnight, so transport cannot be limited to six night hours.",
+     "en": "Egypt's health minister responds to rumours that the number of Warraq fire victims is being hidden, saying counting and documentation follow strict institutional procedures.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "عراقجي: لا تطور بشأن المفاوضات حاليا، وخطة اليومين لا تزال مطروحة وواقعية وستؤدي إلى فتح مضيق هرمز خلال فترة قصيرة.",
-     "src_ar": "العربية",
-     "en": "Araghchi says there is no development in the negotiations for now, and that the two-day plan is still on the table, is realistic and would open the Strait of Hormuz within a short period.",
-     "src_en": "Al Arabiya"
+     "ar": "لأول مرة، مصر تتصدر أفريقيا في طلبات اللجوء إلى أوروبا.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "For the first time, Egypt leads Africa in asylum applications to Europe.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "الكابينت الإسرائيلي يتجه للمصادقة على نشر قوة دولية في غزة والسماح بسفر نحو 4 آلاف فلسطيني إلى مصر لتلقي تدريبات شرطية، عقب اتصال حث فيه جاريد كوشنر نتنياهو على إحراز تقدم في تنفيذ خطة ترمب.",
+     "ar": "سبيس إكس: تقرير واشنطن بوست عن استخدام إيران ستارلينك في هجمات على القوات الأمريكية «زائف بشكل قاطع»، ولا دليل داخليا أو لدى البنتاغون على ذلك.",
+     "src_ar": "رويترز وسكاي نيوز عربية والعربية",
+     "en": "SpaceX says the Washington Post report on Iran using Starlink in attacks on US forces is \"categorically false\", and that there is no evidence of it internally or from the Pentagon.",
+     "src_en": "Reuters, Sky News Arabia and Al Arabiya"
+    },
+    {
+     "ar": "رئيس مجلس القيادة الرئاسي اليمني: قواتنا أعادت تموضعها في بعض المواقع وسنحاسب المقصرين، وسيتم كسر الحصار المفروض على تعز، ونمضي في عملية «فجر اليمن» حتى إنهاء الانقلاب، ويتهم إيران بمواصلة إرسال الأسلحة والخبراء للحوثيين.",
+     "src_ar": "العربية والجزيرة",
+     "en": "The head of Yemen's Presidential Leadership Council says his forces repositioned in some locations and those at fault will be held to account, that the siege of Taiz will be broken, that the \"Dawn of Yemen\" operation will continue until the coup ends, and accuses Iran of continuing to send weapons and experts to the Houthis.",
+     "src_en": "Al Arabiya and Al Jazeera"
+    },
+    {
+     "ar": "رئيس الأركان الإسرائيلي: أمرت بإبعاد أي جندي متورط في جرائم بدوافع قومية في الضفة عن الخدمة القتالية وسحب سلاحه.",
      "src_ar": "الجزيرة",
-     "en": "Israel's security cabinet is heading toward approving the deployment of an international force in Gaza and allowing about 4,000 Palestinians to travel to Egypt for police training, after a call in which Jared Kushner urged Netanyahu to make progress on implementing Trump's plan.",
+     "en": "Israel's chief of staff says he has ordered any soldier involved in nationalist-motivated crimes in the West Bank removed from combat service and disarmed.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مسلحون يقتلون 11 عامل منجم فحم في إقليم بلوشستان الباكستاني.",
-     "src_ar": "رويترز",
-     "en": "Gunmen kill 11 coal miners in Pakistan's Balochistan province.",
-     "src_en": "Reuters"
+     "ar": "الداخلية الإسبانية: نسبة مشاركة قياسية بلغت 68% في الانتخابات، وفرانس برس عن مسؤول: 67.7% حتى الخامسة بتوقيت غرينتش وهي الأعلى منذ 40 عاما.",
+     "src_ar": "العربية والجزيرة",
+     "en": "Spain's interior ministry says turnout in the election reached a record 68%, and AFP cites an official as saying 67.7% by 5 pm GMT, the highest in 40 years.",
+     "src_en": "Al Arabiya and Al Jazeera"
+    },
+    {
+     "ar": "النيجر تعتزم فرض عقوبات على شركات نفط صينية وسحب تراخيصها في حقول غير مطورة، وتتهم الشركة الصينية بالاحتفاظ بعائدات تصدير تتجاوز 5 مليارات دولار في الخارج.",
+     "src_ar": "الجزيرة",
+     "en": "Niger plans to impose sanctions on Chinese oil companies and withdraw their licences in undeveloped fields, and accuses the Chinese oil company of keeping export revenues of more than $5 billion abroad.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -44,32 +62,7 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": [
-    {
-     "ar": "مجموعة بورصة لندن: مستثمرون يسحبون نحو 23 مليار دولار من صناديق الأسهم العالمية خلال أسبوع، في أكبر موجة تخارج أسبوعية منذ سبتمبر 2025.",
-     "src_ar": "الجزيرة",
-     "en": "London Stock Exchange Group says investors pulled about $23 billion from global equity funds in one week, the biggest weekly outflow since September 2025.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الأسواق الأمريكية تترقب تقرير الوظائف لنوفمبر، وسط توقعات بإضافة نحو 90 ألف وظيفة واستقرار البطالة قرب 4%، ومؤشرات على اتجاه الفدرالي لرفع الفائدة في ديسمبر.",
-     "src_ar": "الجزيرة",
-     "en": "US markets await the November jobs report, with expectations of about 90,000 jobs added and unemployment steady near 4%, and signs the Federal Reserve is leaning toward a rate hike in December.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "رئيس إنفيديا جنسن هوانغ يمثل الثلاثاء المقبل أمام 3 لجان في مجلس النواب الأمريكي في جلسات مغلقة بشأن شبهات تحويل رقائق متطورة إلى الصين.",
-     "src_ar": "الجزيرة",
-     "en": "Nvidia chief Jensen Huang will appear next Tuesday before three US House committees in closed sessions over suspected diversion of advanced chips to China.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "البنك الأهلي المصري: حصته في تمويل مشروع «سعادة القاهرة الجديدة» 9.2 مليار جنيه، ومصرف عجمان 110 ملايين دولار، والتكلفة الاستثمارية الإجمالية 15 مليار جنيه.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "National Bank of Egypt says its share in financing the \"Saada New Cairo\" project is 9.2 billion pounds, with Ajman Bank providing $110 million, and total investment cost of 15 billion pounds.",
-     "src_en": "Asharq Bloomberg"
-    }
-   ]
+   "items": []
   },
   {
    "title": {
@@ -78,10 +71,16 @@
    },
    "items": [
     {
-     "ar": "توتنهام يفوز على مضيفه سندرلاند 2-0 في الدوري الإنجليزي الممتاز.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Tottenham beat hosts Sunderland 2-0 in the Premier League.",
-     "src_en": "beIN SPORTS"
+     "ar": "برشلونة يفوز 5-1 على ديبورتيفو لاكورونيا بثلاثية لرافينيا في الشوط الثاني، ويتقدم بخمس نقاط في صدارة الدوري الإسباني.",
+     "src_ar": "رويترز",
+     "en": "Barcelona beat Deportivo La Coruna 5-1 with a second-half hat-trick from Raphinha and go five points clear at the top of La Liga.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "كيمي أنتونيلي سائق مرسيدس يفوز بجائزة قطر الكبرى للفورمولا 1.",
+     "src_ar": "رويترز",
+     "en": "Mercedes driver Kimi Antonelli wins the Qatar Grand Prix in Formula 1.",
+     "src_en": "Reuters"
     }
    ]
   }
