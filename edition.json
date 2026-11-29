@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T03:00",
+ "id": "2026-11-29T04:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "3:00 AM",
- "cairo": "1:00 AM",
+ "uae": "4:00 AM",
+ "cairo": "2:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,28 @@
    },
    "items": [
     {
-     "ar": "الدفاع المدني السعودي يطلق إنذارا مبكرا للتحذير من خطر في محافظتي بقيق والأحساء، ثم يعلن زوال الخطر بعد فترة وجيزة.",
-     "src_ar": "رويترز",
-     "en": "Saudi civil defence issues an early warning of a danger in Buqayq and Al-Ahsa governorates, then says the danger has passed shortly afterwards.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الأرجنتين تبدأ إجراءات عقابية ضد خمس شركات لمساهمتها في شركة نافيتاس بتروليوم المتهمة باستغلال موارد نفطية قرب جزر فوكلاند دون ترخيص، ليرتفع عدد الجهات الخاضعة لهذه الإجراءات إلى أكثر من 65.",
+     "ar": "التحالف: اعتراض وتدمير صاروخين باليستيين أطلقتهما الميليشيا الحوثية باتجاه المنطقة الشرقية في السعودية، وسقوط شظايا الاعتراض دون إصابات بين المدنيين، والتأكيد على الرد على أي استهداف للمدنيين.",
      "src_ar": "الجزيرة",
-     "en": "Argentina begins punitive measures against five companies for contributing to Navitas Petroleum, accused of exploiting oil resources near the Falkland Islands without Argentine licence, bringing the number of entities targeted to more than 65.",
+     "en": "The coalition says it intercepted and destroyed two ballistic missiles launched by the Houthi militia toward Saudi Arabia's Eastern Region, with interception fragments falling and no civilian injuries, and says any targeting of civilians will be answered.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "خفر السواحل اليوناني ينتشل جثتي مهاجرين وينقذ 41 آخرين قرب جزيرة جافدوس، ونحو ألف مهاجر ينقلون من قوارب قبالة كريت.",
+     "ar": "التحالف: تدمير منصة لإطلاق الصواريخ الباليستية في محافظة صعدة استخدمها الحوثيون في الهجوم على جازان اليوم.",
+     "src_ar": "العربية عاجل",
+     "en": "The coalition says it destroyed a ballistic missile launch platform in Saada governorate that the Houthis used in today's attack on Jazan.",
+     "src_en": "Al Arabiya"
+    },
+    {
+     "ar": "تراجع حاد في أعداد المشاركين في المظاهرات في فرنسا، وهي سلمية إلى حد كبير.",
      "src_ar": "رويترز",
-     "en": "Greece's coast guard recovers two dead migrants and rescues 41 others off Gavdos island, and about 1,000 more migrants are brought ashore from boats off Crete.",
+     "en": "Turnout falls sharply at largely peaceful marches across France.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "دوي إطلاق نار قرب خيام النازحين في مواصي خان يونس جنوبي قطاع غزة، وسط أنباء عن إطلاق آليات الاحتلال نيرانها في المنطقة، حسب مصادر محلية.",
+     "src_ar": "الجزيرة",
+     "en": "Gunfire is heard near displaced people's tents in Mawasi Khan Younis in southern Gaza, with reports that Israeli vehicles opened fire in the area, according to local sources.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -47,15 +53,9 @@
    },
    "items": [
     {
-     "ar": "بالميراس البرازيلي يتوج بكأس ليبرتادوريس للمرة الرابعة بعد فوزه 1-0 على إستوديانتس بهدف رامون سوسا.",
+     "ar": "أتليتيك بيلباو ورابطة الدوري الإسباني وملقة يدينون إساءات عنصرية مزعومة استهدفت الأخوين إنياكي ونيكو وليامز خلال فوز بيلباو 4-3، والرابطة تقول إن شخصا طُرد من الملعب.",
      "src_ar": "رويترز",
-     "en": "Brazil's Palmeiras win the Copa Libertadores for a fourth time, beating Estudiantes 1-0 with a goal from Ramon Sosa.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "باديربورن يكتسح شالكه 8-1.",
-     "src_ar": "رويترز",
-     "en": "Paderborn thump Schalke 8-1.",
+     "en": "Athletic Bilbao, LaLiga and Malaga condemn alleged racist abuse of the Williams brothers during Bilbao's 4-3 win, and LaLiga says one person was ejected from the stadium.",
      "src_en": "Reuters"
     }
    ]
