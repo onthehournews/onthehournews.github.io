@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T06:00",
+ "id": "2026-11-29T07:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "6:00 AM",
- "cairo": "4:00 AM",
+ "uae": "7:00 AM",
+ "cairo": "5:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,16 @@
    },
    "items": [
     {
-     "ar": "عشرات الآلاف يتظاهرون في العاصمة الجورجية تبليسي دعما للانضمام إلى الاتحاد الأوروبي، في الذكرى الثانية لانطلاق الاحتجاجات المناهضة للحكومة.",
+     "ar": "إصابة 6 فلسطينيين جراء هجمات للمستوطنين في بيت لحم والخليل ورام الله، بالتزامن مع اقتحام قوات الاحتلال مدنا في الضفة الغربية.",
      "src_ar": "الجزيرة",
-     "en": "Tens of thousands rally in Georgia's capital Tbilisi in support of joining the European Union, on the second anniversary of the anti-government protests.",
+     "en": "Six Palestinians are wounded in settler attacks in Bethlehem, Hebron and Ramallah, as Israeli forces raid West Bank towns.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "صحيفة الغارديان: مقتل 349 جنديا روسيا في مالي منذ سبتمبر 2023.",
+     "ar": "الأمين العام للأمم المتحدة في رسالة بمناسبة اليوم الدولي للتضامن مع الشعب الفلسطيني: للشعب الفلسطيني الحق في الكرامة والعدالة وتقرير المصير.",
      "src_ar": "الجزيرة",
-     "en": "The Guardian reports that 349 Russian soldiers have been killed in Mali since September 2023.",
+     "en": "In a message for the International Day of Solidarity with the Palestinian People, the UN Secretary-General says the Palestinian people have the right to dignity, justice and self-determination.",
      "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "هيئة مقاومة الجدار والاستيطان تسجل أكثر من 21 اعتداء إسرائيليا على الفلسطينيين في مناطق متفرقة من الضفة الغربية خلال يوم.",
-     "src_ar": "الجزيرة",
-     "en": "The Palestinian Wall and Settlement Resistance Commission records more than 21 Israeli attacks on Palestinians across the West Bank in one day.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "مقتل 9 على الأقل وإصابة 28 آخرين في حادث حافلة في هندوراس.",
-     "src_ar": "رويترز",
-     "en": "At least 9 people are killed and 28 injured in a bus crash in Honduras.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -46,10 +34,10 @@
    },
    "items": [
     {
-     "ar": "الشرطة البرازيلية تعتقل الرئيس التنفيذي السابق لبنك ماستر، وفق مصادر.",
-     "src_ar": "رويترز",
-     "en": "Brazilian police arrest the former chief executive of Banco Master, according to sources.",
-     "src_en": "Reuters"
+     "ar": "مؤشر ثقة المستهلك الأمريكي يقفز 11.4 نقطة في نوفمبر إلى 103.3 نقطة، وهو أعلى مستوى منذ يناير 2025.",
+     "src_ar": "CNBC عربية",
+     "en": "The US consumer confidence index jumps 11.4 points in November to 103.3, its highest since January 2025.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -58,14 +46,7 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": [
-    {
-     "ar": "روبنسون تتغلب على الضباب وشيفرين وتفوز بسباق التعرج العملاق في كيلينغتون.",
-     "src_ar": "رويترز",
-     "en": "Robinson beats fog and Shiffrin to win the giant slalom at Killington.",
-     "src_en": "Reuters"
-    }
-   ]
+   "items": []
   }
  ]
 }
