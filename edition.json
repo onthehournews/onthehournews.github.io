@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T05:00",
+ "id": "2026-11-29T06:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "5:00 AM",
- "cairo": "3:00 AM",
+ "uae": "6:00 AM",
+ "cairo": "4:00 AM",
  "sections": [
   {
    "title": {
@@ -14,21 +14,27 @@
    },
    "items": [
     {
-     "ar": "السعودية تعلن أن دفاعاتها الجوية اعترضت ودمرت صاروخا باليستيا أطلقه الحوثيون باتجاه الرياض.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Saudi Arabia says its air defences intercepted and destroyed a ballistic missile launched by the Houthis toward Riyadh.",
-     "src_en": "Sky News Arabia"
-    },
-    {
-     "ar": "الإسعاف والطوارئ في غزة: مصاب في قصف بطائرة مسيّرة على خيام النازحين داخل حرم جامعة الأقصى في مواصي خان يونس.",
+     "ar": "عشرات الآلاف يتظاهرون في العاصمة الجورجية تبليسي دعما للانضمام إلى الاتحاد الأوروبي، في الذكرى الثانية لانطلاق الاحتجاجات المناهضة للحكومة.",
      "src_ar": "الجزيرة",
-     "en": "Gaza's ambulance and emergency service says one person was wounded in a drone strike on displaced people's tents inside the Al-Aqsa University grounds in Mawasi Khan Younis.",
+     "en": "Tens of thousands rally in Georgia's capital Tbilisi in support of joining the European Union, on the second anniversary of the anti-government protests.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "بطل هجوم شاطئ بوندي يتسلم أعلى وسام شجاعة في أستراليا.",
+     "ar": "صحيفة الغارديان: مقتل 349 جنديا روسيا في مالي منذ سبتمبر 2023.",
+     "src_ar": "الجزيرة",
+     "en": "The Guardian reports that 349 Russian soldiers have been killed in Mali since September 2023.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "هيئة مقاومة الجدار والاستيطان تسجل أكثر من 21 اعتداء إسرائيليا على الفلسطينيين في مناطق متفرقة من الضفة الغربية خلال يوم.",
+     "src_ar": "الجزيرة",
+     "en": "The Palestinian Wall and Settlement Resistance Commission records more than 21 Israeli attacks on Palestinians across the West Bank in one day.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مقتل 9 على الأقل وإصابة 28 آخرين في حادث حافلة في هندوراس.",
      "src_ar": "رويترز",
-     "en": "The hero of the Bondi Beach attack receives Australia's highest bravery award.",
+     "en": "At least 9 people are killed and 28 injured in a bus crash in Honduras.",
      "src_en": "Reuters"
     }
    ]
@@ -38,7 +44,14 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "الشرطة البرازيلية تعتقل الرئيس التنفيذي السابق لبنك ماستر، وفق مصادر.",
+     "src_ar": "رويترز",
+     "en": "Brazilian police arrest the former chief executive of Banco Master, according to sources.",
+     "src_en": "Reuters"
+    }
+   ]
   },
   {
    "title": {
@@ -47,15 +60,9 @@
    },
    "items": [
     {
-     "ar": "كابايل يتغلب سريعا على هيسا ويحتفظ بحزام المجلس العالمي للملاكمة للوزن الثقيل.",
+     "ar": "روبنسون تتغلب على الضباب وشيفرين وتفوز بسباق التعرج العملاق في كيلينغتون.",
      "src_ar": "رويترز",
-     "en": "Kabayel makes quick work of Hysa to retain his WBC heavyweight belt.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "باريس سان جيرمان يوسع صدارته في الدوري الفرنسي، لكن عبد الله سيما يخطف الأضواء بخماسية مع لانس.",
-     "src_ar": "رويترز",
-     "en": "PSG extend their Ligue 1 lead, but Abdallah Sima steals the spotlight with five goals for Lens.",
+     "en": "Robinson beats fog and Shiffrin to win the giant slalom at Killington.",
      "src_en": "Reuters"
     }
    ]
