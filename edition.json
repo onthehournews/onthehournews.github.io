@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T13:00",
+ "id": "2026-11-29T14:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "1:00 PM",
- "cairo": "11:00 AM",
+ "uae": "2:00 PM",
+ "cairo": "12:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,28 @@
    },
    "items": [
     {
-     "ar": "بدء المحادثات بين نتنياهو وآيزنكوت في مقر وزارة الدفاع الإسرائيلية حول تشكيل حكومة، ومراسل العربية: آيزنكوت سيعلن الحكومة الأربعاء المقبل حتى لو فشل الاتفاق مع الليكود.",
-     "src_ar": "العربية وسكاي نيوز عربية",
-     "en": "Talks between Netanyahu and Eisenkot on forming a government begin at Israel's Defence Ministry, and Al Arabiya's correspondent says Eisenkot will announce his government next Wednesday even if no deal is reached with Likud.",
-     "src_en": "Al Arabiya and Sky News Arabia"
+     "ar": "التحالف بقيادة السعودية يطلب من المدنيين إخلاء ميناء رأس عيسى في الحديدة باليمن لسلامتهم، ثم يعلن تنفيذ رد عسكري على استهداف الحوثيين للمدنيين، فيما تتحدث وسائل إعلام حوثية عن غارات على الميناء.",
+     "src_ar": "الجزيرة والعربية",
+     "en": "The Saudi-led coalition asks civilians to leave Ras Isa port in Hodeidah, Yemen, for their safety, then says it is carrying out a military response to Houthi attacks on civilians, while Houthi-affiliated media report air strikes on the port.",
+     "src_en": "Al Jazeera and Al Arabiya"
     },
     {
-     "ar": "رئيس وزراء باكستان: اتفاق الدفاع مع السعودية وتركيا لا يستهدف أي دولة ولا ينطوي على نيات عدائية.",
-     "src_ar": "الجزيرة",
-     "en": "Pakistan's prime minister says the defence agreement with Saudi Arabia and Turkey is not aimed at any country and carries no hostile intent.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الناخبون السويسريون يصوتون اليوم على تخفيف القيود على صادرات الأسلحة، وهي قضية حساسة تمس حياد البلاد التقليدي ومستقبل صناعتها العسكرية.",
+     "ar": "رئيس وزراء نيوزيلندا لوكسون يجري محادثات مع حزب الفرصة للإبقاء على ائتلافه الحاكم في السلطة، بعد انتخابات لم تسفر عن فائز واضح.",
      "src_ar": "رويترز",
-     "en": "Swiss voters decide today whether to ease restrictions on arms exports, a sensitive issue touching the country's traditional neutrality and the future of its defence industry.",
+     "en": "New Zealand Prime Minister Luxon holds talks with the Opportunity Party to keep his governing coalition in power after an election with no clear winner.",
      "src_en": "Reuters"
     },
     {
-     "ar": "ضربات للجيش في ميانمار تقتل العشرات في ولايتي راخين وكايا، بحسب السكان.",
-     "src_ar": "رويترز",
-     "en": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say.",
-     "src_en": "Reuters"
+     "ar": "خالد بن محمد بن زايد يعتمد صرف حزمة المنافع السكنية الثالثة لعام 2026 بقيمة 6.13 مليار درهم، يستفيد منها 3867 مواطنا ومواطنة في أبوظبي.",
+     "src_ar": "وام",
+     "en": "Khaled bin Mohamed bin Zayed approves the third housing benefits package of 2026, worth 6.13 billion dirhams, for 3,867 Emirati citizens in Abu Dhabi.",
+     "src_en": "WAM"
     },
     {
-     "ar": "الجيش السوداني يتعهد بإعلان إقليم النيل الأزرق خاليا من قوات الدعم السريع قريبا.",
-     "src_ar": "الجزيرة",
-     "en": "Sudan's army vows to declare the Blue Nile region free of Rapid Support Forces soon.",
-     "src_en": "Al Jazeera"
+     "ar": "إضراب مرتقب لموظفي مطارات باريس يهدد حركة السفر قبل عطلات نهاية العام.",
+     "src_ar": "العربية Business",
+     "en": "An expected strike by Paris airport staff threatens travel before the year-end holidays.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -52,21 +46,21 @@
    },
    "items": [
     {
-     "ar": "نوفاك: غازبروم الروسية وبوتاش التركية تمددان عقود توريد الغاز بينهما 3 سنوات.",
+     "ar": "ثلاث شحنات غاز قادمة إلى مصر تغير اتجاهها بسبب مضاربات الأسعار.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Three gas cargoes bound for Egypt change course because of price speculation.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "راية المصرية تستحوذ على 100% من شركة GPX مصر لمراكز البيانات.",
      "src_ar": "CNBC عربية",
-     "en": "Novak says Russia's Gazprom and Turkey's BOTAS have extended their gas supply contracts by three years.",
+     "en": "Egypt's Raya acquires 100% of GPX Egypt, a data-centre company.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "حكومة الإمارات تصدر مرسوما بقانون اتحادي في شأن المناطق الحرة المالية.",
-     "src_ar": "وام",
-     "en": "The UAE government issues a federal decree-law on financial free zones.",
-     "src_en": "WAM"
-    },
-    {
-     "ar": "غوغل تسعى لاستئجار قدرات حوسبة إضافية من سبيس إكس.",
+     "ar": "الكويت: مرسوم الضريبة الانتقائية يدخل حيز التنفيذ اليوم.",
      "src_ar": "العربية Business",
-     "en": "Google seeks to rent additional computing capacity from SpaceX.",
+     "en": "Kuwait's excise tax decree takes effect today.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -76,14 +70,7 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": [
-    {
-     "ar": "ألكس ماركيز في المستشفى بسبب تشنج قصبي ويغيب عن سباق فالنسيا.",
-     "src_ar": "رويترز",
-     "en": "Alex Marquez is hospitalised with bronchospasm and is out of the Valencia GP.",
-     "src_en": "Reuters"
-    }
-   ]
+   "items": []
   }
  ]
 }
