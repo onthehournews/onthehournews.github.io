@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T16:00",
+ "id": "2026-11-29T17:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "4:00 PM",
- "cairo": "2:00 PM",
+ "uae": "5:00 PM",
+ "cairo": "3:00 PM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,40 @@
    },
    "items": [
     {
-     "ar": "ارتفاع حصيلة حريق الدائري في الوراق إلى 33 ضحية بعد وفاة المندوب الأول بناقلة الوقود متأثرا بإصاباته.",
-     "src_ar": "العربية مصر",
-     "en": "The toll from the Warraq ring road fire rises to 33 after the fuel tanker's first assistant dies of his injuries.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "انتهاء لقاء نتنياهو وآيزنكوت دون تقدم وسط «خلافات جوهرية»، وهيئة البث الإسرائيلية عن كتلة آيزنكوت: التوجه نحو حكومة أقلية ولا موعد لاجتماع جديد مع الليكود.",
+     "src_ar": "الجزيرة والعربية",
+     "en": "The Netanyahu-Eisenkot meeting ends without progress amid \"fundamental differences\", and Israel's public broadcaster, citing Eisenkot's bloc, says the direction is toward a minority government with no new meeting scheduled with Likud.",
+     "src_en": "Al Jazeera and Al Arabiya"
     },
     {
-     "ar": "رئيس منظمة الطاقة الذرية الإيرانية: لن نسمح للوكالة الدولية للطاقة الذرية بالتفتيش قبل إدانة الهجوم على منشآتنا النووية.",
-     "src_ar": "الجزيرة",
-     "en": "The head of Iran's Atomic Energy Organization says Iran will not let the International Atomic Energy Agency inspect before it condemns the attack on Iran's nuclear facilities.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "وكالات روسية عن وزارة الدفاع الروسية: القوات الروسية سيطرت على قرية كولوميتسي في منطقة دنيبروبيتروفسك الأوكرانية ونفذت ضربات على بنية تحتية للطاقة ومطارات عسكرية.",
+     "ar": "رويترز: المرشد الإيراني يأمر بإعادة هيكلة وزارة الاستخبارات.",
      "src_ar": "رويترز",
-     "en": "Russian news agencies, citing Russia's defence ministry, say Russian forces have taken the village of Kolomytsi in Ukraine's Dnipropetrovsk region and struck energy infrastructure and military airfields.",
+     "en": "Reuters: Iran's supreme leader orders an overhaul of the intelligence ministry.",
      "src_en": "Reuters"
     },
     {
-     "ar": "الاستخبارات العسكرية الأوكرانية: الجيش الأوكراني استهدف مصنعا كيميائيا في مقاطعة سامارا الروسية.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Ukraine's military intelligence says Ukrainian forces hit a chemical plant in Russia's Samara region.",
-     "src_en": "Sky News Arabia"
+     "ar": "الداخلية اليمنية: ضبط 38 خلية مرتبطة بالحوثيين هذا العام، وعناصرها تلقوا تدريبات في إيران ولبنان وسوريا.",
+     "src_ar": "العربية",
+     "en": "Yemen's interior ministry says it has uncovered 38 Houthi-linked cells this year, and that their members trained in Iran, Lebanon and Syria.",
+     "src_en": "Al Arabiya"
     },
     {
-     "ar": "رئيس كتلة «يشار» يطالب معسكر التغيير بالحضور الكامل في الكنيست ومنع السفر والتغيب حتى الاثنين المقبل، لضمان أصوات تشكيل حكومة آيزنكوت.",
+     "ar": "وزارة الدفاع التركية تطلب رفع ميزانيتها إلى أكثر من 40 مليار دولار.",
      "src_ar": "الجزيرة",
-     "en": "The head of the Yashar bloc urges the change camp to attend the Knesset in full and avoid travel and absences until next Monday, to secure the votes for forming an Eisenkot government.",
+     "en": "Turkey's defence ministry asks to raise its budget to more than $40 billion.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "سكان وعامل إغاثة في ميانمار: 49 قتيلا وأكثر من 90 مصابا في غارات جوية وقصف مدفعي للجيش على مناطق يسيطر عليها متمردون في راخين وكايا أمس السبت.",
+     "ar": "اليونان تواجه «أصعب» موجة مهاجرين مع إنقاذ أو وصول نحو 1700 شخص قرب جزيرة كريت.",
      "src_ar": "رويترز",
-     "en": "Residents and an aid worker in Myanmar say 49 people were killed and more than 90 wounded in army air strikes and shelling on rebel-held areas of Rakhine and Kayah states on Saturday.",
+     "en": "Greece faces its \"most difficult\" migrant influx as about 1,700 people are rescued or arrive near Crete.",
      "src_en": "Reuters"
     },
     {
-     "ar": "رويترز عن بيانات حكومية: أكثر من 6000 شخص لقوا حتفهم جراء تفشي فيروس إيبولا في الكونغو الديمقراطية.",
-     "src_ar": "الجزيرة",
-     "en": "Reuters, citing government data, reports that more than 6,000 people have died in the Ebola outbreak in the Democratic Republic of Congo.",
-     "src_en": "Al Jazeera"
+     "ar": "نائبة رئيس الفلبين سارة دوتيرتي ستدلي بشهادتها في محاكمة عزلها، بحسب محاميها.",
+     "src_ar": "رويترز",
+     "en": "Philippine Vice President Sara Duterte will testify in her impeachment trial, her lawyer says.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -64,10 +58,16 @@
    },
    "items": [
     {
-     "ar": "سيمافور: شركة نوبكو السعودية تدرس إلغاء خطط الطرح العام.",
-     "src_ar": "العربية Business",
-     "en": "Semafor reports that Saudi Arabia's Nobco is considering scrapping its plans for a public offering.",
-     "src_en": "Al Arabiya Business"
+     "ar": "البنك المركزي المصري: طرح أذون خزانة مقومة بالدولار لأجل عام بقيمة 900 مليون دولار في عطاء غدا الاثنين.",
+     "src_ar": "رويترز",
+     "en": "Egypt's central bank says it will offer one-year dollar-denominated treasury bills worth $900 million at a tender tomorrow, Monday.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "مصدر أوروبي للعربية: الاتحاد الأوروبي يستعد لفرض رسوم مضادة ردا على ترامب.",
+     "src_ar": "العربية",
+     "en": "A European source tells Al Arabiya that the European Union is preparing to impose counter-tariffs in response to Trump.",
+     "src_en": "Al Arabiya"
     }
    ]
   },
