@@ -1,11 +1,11 @@
 {
- "id": "2026-11-29T18:00",
+ "id": "2026-11-29T19:00",
  "date": {
   "ar": "الأحد 29 نوفمبر 2026",
   "en": "Sunday 29 November 2026"
  },
- "uae": "6:00 PM",
- "cairo": "4:00 PM",
+ "uae": "7:00 PM",
+ "cairo": "5:00 PM",
  "sections": [
   {
    "title": {
@@ -14,21 +14,39 @@
    },
    "items": [
     {
-     "ar": "النيابة العامة المصرية: قائد السيارة المتسببة في حادث الوراق أقر بتعاطي المخدرات، وتسليم 33 متوفى لذويهم.",
+     "ar": "مخلفات زيتية تظهر على شواطئ بورسعيد، ووزارة البيئة المصرية تسحب عينات من المياه لتحديد مصدرها وسببها.",
      "src_ar": "العربية مصر",
-     "en": "Egypt's public prosecution says the driver of the car that caused the Warraq crash admitted to using drugs, and that 33 victims' bodies have been handed to their families.",
+     "en": "Oily waste appears on Port Said beaches, and Egypt's environment ministry takes water samples to determine its source and cause.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "مراسل العربية: غارات بطائرات مسيّرة على مواقع للحوثيين في حي الحتارش بصنعاء.",
+     "ar": "البنتاغون: لا توجد تقارير للقيادة المركزية الأمريكية عن استخدام إيران خدمة ستارلينك في عملياتها العسكرية.",
+     "src_ar": "الجزيرة",
+     "en": "The Pentagon says US Central Command has no reports of Iran using the Starlink service in its military operations.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مركز المعلومات البحرية المشترك: 17 ناقلة تعرضت للاستهداف في مضيق هرمز منذ أول نوفمبر، والتهديد لا يزال شديدا وهجمات أخرى مرجحة، ومزاعم إيران عن إصابة ناقلات بألغام لم تؤكدها أي جهة رسمية.",
+     "src_ar": "الجزيرة",
+     "en": "The Joint Maritime Information Center says 17 tankers have been targeted in the Strait of Hormuz since November 1, the threat remains severe and more attacks are likely, and Iran's claims that tankers hit mines have not been confirmed by any official authority.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "محكمة التمييز الأردنية تصادق على أحكام الإعدام بحق منفذي الهجوم على كنيسة في الكرك الذي أسفر عن مقتل تسعة أشخاص في أكتوبر.",
+     "src_ar": "رويترز والجزيرة",
+     "en": "Jordan's Court of Cassation upholds the death sentences against those who carried out the church attack in Karak that killed nine people in October.",
+     "src_en": "Reuters and Al Jazeera"
+    },
+    {
+     "ar": "فاينانشال تايمز: كبرى مصانع الصلب في أوكرانيا أوقفت الإنتاج بسبب ضربات روسية، ووزارة الدفاع الروسية تقول إنها استهدفت محطات كهرباء في خاركيف ودنيبروبتروفسك تغذي التصنيع العسكري.",
      "src_ar": "العربية",
-     "en": "Al Arabiya's correspondent reports drone strikes on Houthi sites in the Hattarish district of Sanaa.",
+     "en": "The Financial Times reports that Ukraine's largest steel mills have halted production because of Russian strikes, and Russia's defence ministry says it targeted power stations in Kharkiv and Dnipropetrovsk that feed military industry.",
      "src_en": "Al Arabiya"
     },
     {
-     "ar": "رئيس هيئة الانتخابات الجزائرية: نسبة المشاركة في الانتخابات المحلية نحو 35% للمجالس البلدية ونحو 33% للمجالس الولائية.",
+     "ar": "الداخلية الإسبانية: نسبة الإقبال على التصويت في الانتخابات العامة بلغت 45.5% حتى الثانية ظهرا، مقابل 40.5% في التوقيت نفسه عام 2023.",
      "src_ar": "الجزيرة",
-     "en": "Algeria's elections authority chief says turnout in local elections was about 35% for municipal councils and about 33% for provincial councils.",
+     "en": "Spain's interior ministry says turnout in the general election reached 45.5% by 2 pm, against 40.5% at the same time in 2023.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -40,10 +58,16 @@
    },
    "items": [
     {
-     "ar": "رويترز: معظم أسواق الخليج ترتفع مع صعود الأسواق العالمية وتعافي الذهب، فيما تبقى التهديدات الحوثية سببا للحذر.",
+     "ar": "رويترز: سبع دول في تحالف أوبك+ تجتمع ولا يشير بيانها إلى أي أهداف جديدة لإنتاج النفط في 2027، ولا موعد محددا للاجتماع المقبل.",
      "src_ar": "رويترز",
-     "en": "Reuters: Most Gulf stock markets rise on a global rally and a gold rebound, while Houthi threats keep investors cautious.",
+     "en": "Reuters: Seven OPEC+ member countries meet, and their statement sets no new oil output targets for 2027 and no date for the next meeting.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "البورصة المصرية توافق على قيد زيادة رأسمال أوراسكوم كونستراكشون من 110.24 مليون دولار إلى 207.45 مليون دولار.",
+     "src_ar": "CNBC عربية",
+     "en": "The Egyptian Exchange approves listing Orascom Construction's capital increase from $110.24 million to $207.45 million.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -52,20 +76,7 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": [
-    {
-     "ar": "ديربي ميرسيسايد ينتهي بالتعادل 1-1 بين إيفرتون وليفربول في الدوري الإنجليزي الممتاز.",
-     "src_ar": "بي إن سبورتس",
-     "en": "The Merseyside derby ends 1-1 between Everton and Liverpool in the Premier League.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "الإسباني راؤول فيرنانديث يفوز بسباق فالنسيا الكبرى للموتو جي بي، ومارك ماركيز يحل ثانيا.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Spain's Raul Fernandez wins the Valencia MotoGP Grand Prix, with defending champion Marc Marquez second.",
-     "src_en": "beIN SPORTS"
-    }
-   ]
+   "items": []
   }
  ]
 }
