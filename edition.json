@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T23:00",
+ "id": "2026-12-01T00:00",
  "date": {
-  "ar": "الاثنين 30 نوفمبر 2026",
-  "en": "Monday 30 November 2026"
+  "ar": "الثلاثاء 1 ديسمبر 2026",
+  "en": "Tuesday 1 December 2026"
  },
- "uae": "11:00 PM",
- "cairo": "9:00 PM",
+ "uae": "12:00 AM",
+ "cairo": "10:00 PM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,40 @@
    },
    "items": [
     {
-     "ar": "السيسي: حادث الوراق عصف بمشاعر جميع البيوت المصرية، والدرس المستفاد منه هو كيف نضمن ألا يتكرر.",
+     "ar": "السيسي: يجب تشديد عقوبة القيادة بتهور دون تحميل القانون أكثر من اللازم، ومصر تقدمت من المركز 128 إلى 18 عالميا في مؤشر الطرق، وتحجيم رحلات ناقلات الوقود غير متاح.",
      "src_ar": "العربية مصر",
-     "en": "Sisi says the Warraq crash shook every Egyptian home, and that the lesson to draw is how to make sure it never happens again.",
+     "en": "Sisi says penalties for reckless driving should be toughened without overloading the law, that Egypt has climbed from 128th to 18th in the global road index, and that limiting fuel tanker trips is not possible.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "إعلام إيراني: سماع دوي انفجارات في مدينتي شابهار وجاسك.",
-     "src_ar": "العربية عاجل",
-     "en": "Iranian media report explosions heard in the cities of Chabahar and Jask.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "رويترز: السفينة الروسية بلطيق ليدر غرقت على الأرجح بعد هجوم بزوارق ومسيّرات على بعد نحو 180 كلم من سواحل مصر في 11 نوفمبر، وسفينة شحن أنقذت 15 من طاقمها.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية",
+     "en": "Reuters reports that the Russian ship Baltic Leader most likely sank after an attack by boats and drones about 180 km off Egypt's coast on 11 November, and that a cargo ship rescued 15 of its crew.",
+     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
     },
     {
-     "ar": "نتنياهو: إسرائيل وافقت على اتفاقية وضع القوات الخاصة بقوة الاستقرار الدولية في غزة ووقعتها، وحماس تنتهك الخطة ويجب نزع سلاحها بالكامل وفورا. وهيئة البث الإسرائيلية: أول دفعة من القوة تدخل غزة خلال شهر ولن تتولى نزع سلاح حماس في المرحلة الأولى.",
-     "src_ar": "سكاي نيوز عربية والعربية عاجل",
-     "en": "Netanyahu says Israel has approved and signed the status-of-forces agreement for the international stabilisation force in Gaza, and that Hamas is violating the plan and must disarm fully and immediately. Israel's public broadcaster says the first batch of the force is expected to enter Gaza within a month and will not take on disarming Hamas in the first phase.",
-     "src_en": "Sky News Arabia and Al Arabiya Breaking News"
+     "ar": "التحالف بقيادة السعودية: محطة الغاز الأهلية في خميس مشيط تعرضت لمحاولة استهداف بمسيّرة أطلقها الحوثيون، وحريق محدود دون تأثر القدرة التشغيلية ولا إصابات بين المدنيين.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية",
+     "en": "The Saudi-led coalition says a drone launched by the Houthis tried to hit the Ahlia gas station in Khamis Mushait, causing a limited fire with no effect on operations and no civilian casualties.",
+     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
     },
     {
-     "ar": "القناة 12 الإسرائيلية عن مسؤول: إذا هاجم نتنياهو إيران دون إذن أميركي فسينهي ذلك علاقته مع ترامب.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Israel's Channel 12, citing an official, says that if Netanyahu attacks Iran without US permission it would end his relationship with Trump.",
-     "src_en": "Sky News Arabia"
-    },
-    {
-     "ar": "زيلينسكي: ضرباتنا طالت 20 من أكبر منشآت تكرير النفط الروسية، وروسيا تخطط لهجمات جديدة على الجسور وشبكات النقل في أوكرانيا.",
-     "src_ar": "العربية عاجل",
-     "en": "Zelensky says Ukrainian strikes have hit 20 of Russia's largest oil refineries, and that Russia is planning new attacks on bridges and transport networks in Ukraine.",
-     "src_en": "Al Arabiya Breaking News"
-    },
-    {
-     "ar": "زيلينسكي: قائد القيادة الأوروبية للجيش الأمريكي الجنرال غرينكويش يزور كييف للمرة الأولى منذ بدء الحرب، وبحثنا الضمانات الأمنية لأوكرانيا.",
+     "ar": "هيئة البث الإسرائيلية: نتنياهو يواصل الضغط على ترامب للموافقة على مهاجمة إيران دون أن ينال موافقته حتى الآن، مع تكثيف الجهود الدبلوماسية الإقليمية والأوروبية لمنع التصعيد وسط مخاوف من ارتفاع أسعار الطاقة في الشتاء.",
      "src_ar": "الجزيرة",
-     "en": "Zelensky says the commander of US European Command, General Grynkewich, is visiting Kyiv for the first time since the war began, and that they discussed security guarantees for Ukraine.",
+     "en": "Israel's public broadcaster says Netanyahu is still pressing Trump to approve an attack on Iran without having won his approval so far, while regional and European diplomacy is stepping up to prevent escalation amid fears of higher energy prices this winter.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "رويترز: من المتوقع أن يبدأ الحزب الشعبي الإسباني تشكيل ائتلاف مع حزب فوكس اليميني المتطرف بعد فوزه في الانتخابات.",
-     "src_ar": "رويترز",
-     "en": "Reuters reports that Spain's People's Party is expected to start forming a coalition with the far-right Vox party after its election win.",
-     "src_en": "Reuters"
+     "ar": "تايمز أوف إسرائيل: ملادينوف يلوّح بالتخلي عن إشرافه على ملف غزة ما بعد الحرب.",
+     "src_ar": "الجزيرة",
+     "en": "The Times of Israel reports that Mladenov is threatening to give up overseeing the post-war Gaza file.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مصادر العربية: حراك أميركي في مجلس الأمن لتشكيل قوة دولية جديدة في جنوب لبنان، وواشنطن تعمل على عقد اجتماع سياسي بين لبنان وإسرائيل.",
+     "src_ar": "العربية عاجل",
+     "en": "Al Arabiya sources say the US is moving at the Security Council to form a new international force in south Lebanon, and that Washington is working to hold a political meeting between Lebanon and Israel.",
+     "src_en": "Al Arabiya Breaking News"
     }
    ]
   },
@@ -64,15 +58,15 @@
    },
    "items": [
     {
-     "ar": "رويترز عن مصدر: مجلس إدارة إنفيديا لا يخطط لتغييرات جذرية في الوقت الراهن، ويدرس سبل تحسين أدائه وتكوين أعضائه.",
-     "src_ar": "CNBC عربية ورويترز",
-     "en": "Reuters, citing a source, says Nvidia's board does not plan radical changes for now and is looking at ways to improve its performance and composition.",
-     "src_en": "CNBC Arabia and Reuters"
+     "ar": "العقود الآجلة للخام الأميركي تنخفض 0.82% إلى 82.40 دولار للبرميل عند التسوية، مسجلة أول خسائر شهرية منذ يونيو.",
+     "src_ar": "CNBC عربية",
+     "en": "US crude futures fall 0.82% to settle at 82.40 dollars a barrel, posting their first monthly loss since June.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "الاقتصاد الكندي ينمو 2.2% في الربع الثالث بدفع من الإنفاق الحكومي وإنفاق الشركات.",
+     "ar": "إي.إف.جي هيرميس تبدأ تغطية سهم إم.إن.تي-حالا في البورصة المصرية بتوصية شراء وسعر مستهدف 34.7 جنيه، بما يشير إلى صعود محتمل 66%.",
      "src_ar": "رويترز",
-     "en": "Canada's economy grows 2.2% in the third quarter, led by government and business spending.",
+     "en": "EFG Hermes starts coverage of MNT-Halan on the Egyptian exchange with a buy rating and a 34.7 pound target price, implying 66% upside.",
      "src_en": "Reuters"
     }
    ]
@@ -84,9 +78,15 @@
    },
    "items": [
     {
-     "ar": "إبراهيم عادل يسجل هدف التعادل لنورشيلاند أمام أودينسي، وهو هدفه الثامن هذا الموسم.",
+     "ar": "الاتحاد السكندري يتوج بلقب دوري المرتبط لكرة السلة بعد فوزه على الأهلي 80-76 في المباراة الفاصلة.",
+     "src_ar": "العربية مصر وفيل جول",
+     "en": "Ittihad Alexandria win the basketball league title after beating Al Ahly 80-76 in the deciding game.",
+     "src_en": "Al Arabiya Egypt and FilGoal"
+    },
+    {
+     "ar": "كاف يوافق على نقل مباراة الزمالك أمام يانج أفريكانز من استاد هيئة قناة السويس إلى استاد القاهرة.",
      "src_ar": "فيل جول",
-     "en": "Ibrahim Adel scores the equaliser for Nordsjaelland against Odense, his eighth goal of the season.",
+     "en": "CAF approves moving Zamalek's match against Young Africans from the Suez Canal Authority stadium to Cairo Stadium.",
      "src_en": "FilGoal"
     }
    ]
