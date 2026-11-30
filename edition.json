@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T13:00",
+ "id": "2026-11-30T14:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "1:00 PM",
- "cairo": "11:00 AM",
+ "uae": "2:00 PM",
+ "cairo": "12:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,28 @@
    },
    "items": [
     {
-     "ar": "وزير خارجية إستونيا للجزيرة: سنغلق حدودنا مع روسيا اعتبارا من 1 ديسمبر بسبب الهجمات التخريبية التي ارتكبتها، ونائب وزير الخارجية الروسي يقول إن موسكو ستأخذ أعمال إستونيا العدائية بعين الاعتبار في تخطيطها العسكري.",
+     "ar": "مصر تنفي المشاركة في مفاوضات لمنح إثيوبيا منفذا عبر الصومال.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt denies taking part in negotiations to give Ethiopia an outlet through Somalia.",
+     "src_en": "Al Arabiya Egypt"
+    },
+    {
+     "ar": "بعد اختراقات إسرائيلية، إيران تعيد هيكلة وزارة الاستخبارات وتفتح منصب الوزير أمام غير رجال الدين.",
      "src_ar": "الجزيرة",
-     "en": "Estonia's foreign minister tells Al Jazeera the country will close its border with Russia from 1 December over sabotage attacks he blames on Russia, and Russia's deputy foreign minister says Moscow will factor Estonia's hostile actions into its military planning.",
+     "en": "After Israeli breaches, Iran restructures its intelligence ministry and opens the minister's post to non-clerics.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "حاكم بيلغورود الروسية: مقتل 4 أشخاص وإصابة 9 آخرين في هجمات أوكرانية.",
-     "src_ar": "الجزيرة",
-     "en": "The governor of Russia's Belgorod region says 4 people were killed and 9 wounded in Ukrainian attacks.",
-     "src_en": "Al Jazeera"
+     "ar": "وثيقة حكومية عراقية حصلت عليها سكاي نيوز عربية توصي بإجراءات قانونية بحق حكومة إقليم كردستان ومسؤولين وشركات نفط محلية وأجنبية، وتتناول نقل النفط العراقي إلى سوريا.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "An Iraqi government document obtained by Sky News Arabia recommends legal action against the Kurdistan regional government and local and foreign oil officials and companies, and covers the transport of Iraqi oil into Syria.",
+     "src_en": "Sky News Arabia"
     },
     {
-     "ar": "مجلس الأمن الدولي يعقد جلسة اليوم لبحث تطورات خطة السلام في غزة.",
-     "src_ar": "الجزيرة",
-     "en": "The UN Security Council holds a session today on developments in the Gaza peace plan.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الرئيس الفرنسي السابق نيكولا ساركوزي يواجه احتمال العودة إلى السجن، إذ تصدر محكمة استئناف في باريس حكمها بشأن إدانة سابقة بالتواطؤ الجنائي في محاولات جمع تمويل لحملته من ليبيا.",
-     "src_ar": "رويترز",
-     "en": "Former French president Nicolas Sarkozy faces the prospect of a return to prison as a Paris appeals court rules on a prior conviction for criminal conspiracy over attempts to raise campaign funds from Libya.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "المنظمة الدولية للهجرة: أكثر من 250 ألف شخص نزحوا من إقليم النيل الأزرق في السودان بين يناير ونوفمبر بسبب انعدام الأمن.",
-     "src_ar": "الجزيرة",
-     "en": "The International Organization for Migration says more than 250,000 people fled Sudan's Blue Nile region between January and November because of insecurity.",
-     "src_en": "Al Jazeera"
+     "ar": "محمد بن راشد يأمر بالإفراج عن 1273 نزيلا من المؤسسات الإصلاحية والعقابية في دبي بمناسبة عيد الاتحاد الـ55.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Sheikh Mohammed bin Rashid orders the release of 1,273 inmates from Dubai's correctional and penal institutions on the occasion of the 55th National Day.",
+     "src_en": "Emarat Al Youm"
     }
    ]
   },
@@ -52,28 +46,28 @@
    },
    "items": [
     {
-     "ar": "المؤشرات المصرية في المنطقة الخضراء في مستهل جلسة الاثنين، ومؤشر إي جي إكس 30 يرتفع نحو 0.32% ليقترب من 51 ألف نقطة.",
-     "src_ar": "CNBC عربية",
-     "en": "Egyptian indices are in the green at the open on Monday, with the EGX30 up about 0.32% and close to 51,000 points.",
-     "src_en": "CNBC Arabia"
+     "ar": "صافي أرباح البنك المركزي المصري يهبط 64.2% في العام المالي 2025-2026 إلى نحو 27.75 مليار جنيه.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "The Central Bank of Egypt's net profit falls 64.2% in the 2025-2026 fiscal year to about 27.75 billion pounds.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "وزير الطاقة السعودي: خط أنابيب شرق-غرب عاد للعمل بسرعة قياسية بعد استهدافه، وقيمة الاتفاقيات في ملتقى \"نوطّن ونصدّر\" تبلغ 510 مليارات ريال.",
-     "src_ar": "العربية Business",
-     "en": "Saudi Energy Minister says the East-West pipeline returned to service in record time after being targeted, and that the agreements marked at the localisation forum are worth 510 billion riyals.",
-     "src_en": "Al Arabiya Business"
+     "ar": "مصر ترفع واردات الوقود 46% خلال ديسمبر المقبل.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt raises its fuel imports by 46% for next December.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "شركة تسويق النفط العراقية سومو تؤجل شحن نحو 30 مليون برميل من خام البصرة من نوفمبر إلى أوائل ديسمبر، بحسب مسؤولين ومصادر تجارية.",
-     "src_ar": "رويترز",
-     "en": "Iraq's oil marketing company SOMO has postponed shipping about 30 million barrels of Basra crude from November to early December, according to officials and trade sources.",
-     "src_en": "Reuters"
+     "ar": "رئيس أرامكو: لدينا القدرة على رفع إنتاجنا النفطي إلى 12 مليون برميل يوميا خلال 10 أيام.",
+     "src_ar": "العربية عاجل",
+     "en": "Aramco's chief executive says the company can raise its oil output to 12 million barrels a day within 10 days.",
+     "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "مؤشر السوق السعودي يتجاوز 10100 نقطة مسجلا أعلى مستوى في 7 جلسات.",
-     "src_ar": "العربية Business",
-     "en": "The Saudi market index passes 10,100 points, its highest level in 7 sessions.",
-     "src_en": "Al Arabiya Business"
+     "ar": "الريال الإيراني يتراجع إلى مستويات جديدة أمام الدولار والتضخم السنوي يرتفع إلى 88% في أكتوبر.",
+     "src_ar": "الجزيرة",
+     "en": "The Iranian rial falls to new lows against the dollar and annual inflation rises to 88% in October.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -84,10 +78,10 @@
    },
    "items": [
     {
-     "ar": "الجواد \"الموجي\" يتوج بطلا لكأس رئيس الدولة للخيول العربية في ختام النسخة الـ33 بمصر.",
-     "src_ar": "وام",
-     "en": "The horse \"Al Mogy\" wins the UAE President's Cup for Arabian Horses at the close of the 33rd edition in Egypt.",
-     "src_en": "WAM"
+     "ar": "نيمار يتجاوز حاجز الـ500 هدف في مسيرته بعد تألقه في الدوري البرازيلي.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Neymar passes the 500-goal mark in his career after a standout run in the Brazilian league.",
+     "src_en": "Emarat Al Youm"
     }
    ]
   }
