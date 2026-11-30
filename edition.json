@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T14:00",
+ "id": "2026-11-30T15:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "2:00 PM",
- "cairo": "12:00 PM",
+ "uae": "3:00 PM",
+ "cairo": "1:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,34 @@
    },
    "items": [
     {
-     "ar": "مصر تنفي المشاركة في مفاوضات لمنح إثيوبيا منفذا عبر الصومال.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt denies taking part in negotiations to give Ethiopia an outlet through Somalia.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "ترامب لأكسيوس: على إسرائيل ألا تهاجم إيران قبل تشكيل حكومة جديدة، ولم يمنح نتنياهو الضوء الأخضر لشن ضربات جديدة، ويشكك في زعم نتنياهو بأن تطوير إيران لأسلحة كيميائية وشيك.",
+     "src_ar": "أكسيوس عبر الجزيرة وسكاي نيوز عربية",
+     "en": "Trump tells Axios that Israel should not attack Iran before it forms a new government, that he did not give Netanyahu a green light for new strikes, and that he doubts Netanyahu's claim that Iran's chemical weapons development is imminent.",
+     "src_en": "Axios, via Al Jazeera and Sky News Arabia"
     },
     {
-     "ar": "بعد اختراقات إسرائيلية، إيران تعيد هيكلة وزارة الاستخبارات وتفتح منصب الوزير أمام غير رجال الدين.",
+     "ar": "وسائل إعلام إسبانية: سانشيز يستقيل من منصب الأمين العام للحزب الاشتراكي بعد خسارة الانتخابات.",
+     "src_ar": "العربية عاجل",
+     "en": "Spanish media report that Sanchez is resigning as secretary-general of the Socialist Party after losing the election.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "وزارة الصحة بغزة: منظمة الصحة العالمية أبلغتنا بوقف تزويد المستشفيات ومراكز الرعاية بالوقود من 2 ديسمبر، وهو ما ينذر بتوقف الخدمات الطبية.",
      "src_ar": "الجزيرة",
-     "en": "After Israeli breaches, Iran restructures its intelligence ministry and opens the minister's post to non-clerics.",
+     "en": "Gaza's health ministry says the World Health Organization told it fuel supplies to hospitals and care centres will stop from 2 December, warning that medical services could shut down.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "وثيقة حكومية عراقية حصلت عليها سكاي نيوز عربية توصي بإجراءات قانونية بحق حكومة إقليم كردستان ومسؤولين وشركات نفط محلية وأجنبية، وتتناول نقل النفط العراقي إلى سوريا.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "An Iraqi government document obtained by Sky News Arabia recommends legal action against the Kurdistan regional government and local and foreign oil officials and companies, and covers the transport of Iraqi oil into Syria.",
-     "src_en": "Sky News Arabia"
+     "ar": "برنامج الأغذية العالمي: التصعيد في اليمن منذ شهرين أجبر 370 ألف شخص على النزوح، ومليون شخص في 5 محافظات تحت الحصار الحوثي، و5.4 مليون يمني يعانون انعدام الأمن الغذائي.",
+     "src_ar": "العربية عاجل",
+     "en": "The World Food Programme says two months of escalation in Yemen have forced 370,000 people to flee, that a million people in five governorates are under a Houthi siege, and that 5.4 million Yemenis face food insecurity.",
+     "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "محمد بن راشد يأمر بالإفراج عن 1273 نزيلا من المؤسسات الإصلاحية والعقابية في دبي بمناسبة عيد الاتحاد الـ55.",
-     "src_ar": "الإمارات اليوم",
-     "en": "Sheikh Mohammed bin Rashid orders the release of 1,273 inmates from Dubai's correctional and penal institutions on the occasion of the 55th National Day.",
-     "src_en": "Emarat Al Youm"
+     "ar": "مصرع 26 شخصا على الأقل وإصابة 12 آخرين إثر اصطدام شاحنة محملة بالحصى بحافلة ركاب في ولاية ماديا براديش وسط الهند.",
+     "src_ar": "الجزيرة",
+     "en": "At least 26 people are killed and 12 injured when a gravel-laden truck hits a passenger bus in India's central state of Madhya Pradesh.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -46,28 +52,28 @@
    },
    "items": [
     {
-     "ar": "صافي أرباح البنك المركزي المصري يهبط 64.2% في العام المالي 2025-2026 إلى نحو 27.75 مليار جنيه.",
+     "ar": "سعر الدولار في مصر يسجل تراجعا جديدا مع تذبذب العملة الأميركية حول 54 جنيها، وأعلى سعر في بنك أبوظبي الإسلامي 54.60 جنيه للشراء.",
+     "src_ar": "العربية مصر",
+     "en": "The dollar slips again in Egypt, hovering around 54 pounds, with Abu Dhabi Islamic Bank's highest rate at 54.60 pounds to buy.",
+     "src_en": "Al Arabiya Egypt"
+    },
+    {
+     "ar": "وزير النقل المصري: نعمل على استكمال خطة لإنشاء 3000 كيلومتر من شبكة النقل الأخضر المستدام، تضم مشروعات مترو الأنفاق والقطارات السريعة ومترو الإسكندرية.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "The Central Bank of Egypt's net profit falls 64.2% in the 2025-2026 fiscal year to about 27.75 billion pounds.",
+     "en": "Egypt's transport minister says the government is working to complete a plan for 3,000 km of sustainable green transport network, including metro projects, high-speed trains and an Alexandria metro.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "مصر ترفع واردات الوقود 46% خلال ديسمبر المقبل.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt raises its fuel imports by 46% for next December.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "بيان مشترك: اليابان تعتزم شراء ما يصل إلى 8 ملايين برميل من النفط الخام من الإمارات لدعم احتياطيها الاستراتيجي.",
+     "src_ar": "CNBC عربية",
+     "en": "In a joint statement, Japan says it plans to buy up to 8 million barrels of crude oil from the UAE to bolster its strategic reserve.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "رئيس أرامكو: لدينا القدرة على رفع إنتاجنا النفطي إلى 12 مليون برميل يوميا خلال 10 أيام.",
-     "src_ar": "العربية عاجل",
-     "en": "Aramco's chief executive says the company can raise its oil output to 12 million barrels a day within 10 days.",
-     "src_en": "Al Arabiya Breaking News"
-    },
-    {
-     "ar": "الريال الإيراني يتراجع إلى مستويات جديدة أمام الدولار والتضخم السنوي يرتفع إلى 88% في أكتوبر.",
-     "src_ar": "الجزيرة",
-     "en": "The Iranian rial falls to new lows against the dollar and annual inflation rises to 88% in October.",
-     "src_en": "Al Jazeera"
+     "ar": "سهم تسلا يكسب نحو 2% بعد تقارير عن اقتراب اندماج الشركة مع سبيس إكس.",
+     "src_ar": "العربية Business",
+     "en": "Tesla shares gain about 2% after reports that a merger with SpaceX is drawing closer.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -78,10 +84,10 @@
    },
    "items": [
     {
-     "ar": "نيمار يتجاوز حاجز الـ500 هدف في مسيرته بعد تألقه في الدوري البرازيلي.",
-     "src_ar": "الإمارات اليوم",
-     "en": "Neymar passes the 500-goal mark in his career after a standout run in the Brazilian league.",
-     "src_en": "Emarat Al Youm"
+     "ar": "جارود بوين لاعب وست هام يغيب لمدة تصل إلى 3 أشهر بسبب الإصابة.",
+     "src_ar": "فيل جول",
+     "en": "West Ham's Jarrod Bowen will be out for up to three months with an injury.",
+     "src_en": "FilGoal"
     }
    ]
   }
