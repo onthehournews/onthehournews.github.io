@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T22:00",
+ "id": "2026-11-30T23:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "10:00 PM",
- "cairo": "8:00 PM",
+ "uae": "11:00 PM",
+ "cairo": "9:00 PM",
  "sections": [
   {
    "title": {
@@ -14,27 +14,45 @@
    },
    "items": [
     {
-     "ar": "السيسي: مدينة واحدة لديها عدد من سيارات الشرطة يعادل عدد سيارات الشرطة في مصر كلها، وموارد الدولة غير كافية والحل في تضافر جهود الدولة.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Sisi says one city has as many police cars as all of Egypt, that state resources are not enough, and that the answer is for all of the state's efforts to come together.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "السيسي: حادث الوراق عصف بمشاعر جميع البيوت المصرية، والدرس المستفاد منه هو كيف نضمن ألا يتكرر.",
+     "src_ar": "العربية مصر",
+     "en": "Sisi says the Warraq crash shook every Egyptian home, and that the lesson to draw is how to make sure it never happens again.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي: أي هجوم جديد على إيران سيدمر شرايين الاقتصاد الأمريكي في المنطقة وستطال تداعياته الأسواق المالية والاقتصاد العالمي.",
+     "ar": "إعلام إيراني: سماع دوي انفجارات في مدينتي شابهار وجاسك.",
+     "src_ar": "العربية عاجل",
+     "en": "Iranian media report explosions heard in the cities of Chabahar and Jask.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "نتنياهو: إسرائيل وافقت على اتفاقية وضع القوات الخاصة بقوة الاستقرار الدولية في غزة ووقعتها، وحماس تنتهك الخطة ويجب نزع سلاحها بالكامل وفورا. وهيئة البث الإسرائيلية: أول دفعة من القوة تدخل غزة خلال شهر ولن تتولى نزع سلاح حماس في المرحلة الأولى.",
+     "src_ar": "سكاي نيوز عربية والعربية عاجل",
+     "en": "Netanyahu says Israel has approved and signed the status-of-forces agreement for the international stabilisation force in Gaza, and that Hamas is violating the plan and must disarm fully and immediately. Israel's public broadcaster says the first batch of the force is expected to enter Gaza within a month and will not take on disarming Hamas in the first phase.",
+     "src_en": "Sky News Arabia and Al Arabiya Breaking News"
+    },
+    {
+     "ar": "القناة 12 الإسرائيلية عن مسؤول: إذا هاجم نتنياهو إيران دون إذن أميركي فسينهي ذلك علاقته مع ترامب.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Israel's Channel 12, citing an official, says that if Netanyahu attacks Iran without US permission it would end his relationship with Trump.",
+     "src_en": "Sky News Arabia"
+    },
+    {
+     "ar": "زيلينسكي: ضرباتنا طالت 20 من أكبر منشآت تكرير النفط الروسية، وروسيا تخطط لهجمات جديدة على الجسور وشبكات النقل في أوكرانيا.",
+     "src_ar": "العربية عاجل",
+     "en": "Zelensky says Ukrainian strikes have hit 20 of Russia's largest oil refineries, and that Russia is planning new attacks on bridges and transport networks in Ukraine.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "زيلينسكي: قائد القيادة الأوروبية للجيش الأمريكي الجنرال غرينكويش يزور كييف للمرة الأولى منذ بدء الحرب، وبحثنا الضمانات الأمنية لأوكرانيا.",
      "src_ar": "الجزيرة",
-     "en": "Iran's Supreme National Security Council secretary Mohsen Rezaei says renewed attacks on Iran would wreck the arteries of the American economy in the region, with repercussions reaching global markets and the world economy.",
+     "en": "Zelensky says the commander of US European Command, General Grynkewich, is visiting Kyiv for the first time since the war began, and that they discussed security guarantees for Ukraine.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "ملادينوف يكشف عن برنامج تعافي في غزة مدته 6 أشهر بكلفة نحو 2.45 مليار دولار، ويقول إن إعادة الإعمار واسعة النطاق مرهونة بتقدم في نزع السلاح.",
-     "src_ar": "الجزيرة",
-     "en": "Mladenov unveils a six-month recovery programme for Gaza costing about 2.45 billion dollars, and says large-scale reconstruction depends on progress on disarmament.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الرئيس الفلبيني السابق دوتيرتي يدفع بأنه غير مذنب في قضايا قتل في حملته على المخدرات مع بدء محاكمته أمام المحكمة الجنائية الدولية.",
+     "ar": "رويترز: من المتوقع أن يبدأ الحزب الشعبي الإسباني تشكيل ائتلاف مع حزب فوكس اليميني المتطرف بعد فوزه في الانتخابات.",
      "src_ar": "رويترز",
-     "en": "Former Philippine president Duterte pleads not guilty over drug war killings as his ICC trial begins.",
+     "en": "Reuters reports that Spain's People's Party is expected to start forming a coalition with the far-right Vox party after its election win.",
      "src_en": "Reuters"
     }
    ]
@@ -46,21 +64,15 @@
    },
    "items": [
     {
-     "ar": "وزير الطاقة السعودي لـ CNBC عربية: أوبك لن تتفكك، والعمل المشترك لا يزال له قيمة وتماسكنا في أوبك ضروري لاستقرار السوق.",
+     "ar": "رويترز عن مصدر: مجلس إدارة إنفيديا لا يخطط لتغييرات جذرية في الوقت الراهن، ويدرس سبل تحسين أدائه وتكوين أعضائه.",
      "src_ar": "CNBC عربية ورويترز",
-     "en": "Saudi energy minister tells CNBC Arabia that OPEC will not break up, that joint work still has value, and that OPEC's cohesion is essential for market stability.",
+     "en": "Reuters, citing a source, says Nvidia's board does not plan radical changes for now and is looking at ways to improve its performance and composition.",
      "src_en": "CNBC Arabia and Reuters"
     },
     {
-     "ar": "إسرائيل تعتزم نشر أكثر من 200 ألف وحدة معالجة رسومات متقدمة من إنفيديا بحلول 2030 ضمن توسع كبير في مراكز بيانات الذكاء الاصطناعي.",
-     "src_ar": "العربية Business",
-     "en": "Israel plans to deploy more than 200,000 advanced Nvidia graphics processing units by 2030 as part of a big expansion of AI data centres.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "زلزال قوي يضرب جنوب المكسيك وشركة بيميكس توقف بعض وحدات التكرير.",
+     "ar": "الاقتصاد الكندي ينمو 2.2% في الربع الثالث بدفع من الإنفاق الحكومي وإنفاق الشركات.",
      "src_ar": "رويترز",
-     "en": "A powerful earthquake hits southern Mexico, and Pemex halts some refinery units.",
+     "en": "Canada's economy grows 2.2% in the third quarter, led by government and business spending.",
      "src_en": "Reuters"
     }
    ]
@@ -72,16 +84,10 @@
    },
    "items": [
     {
-     "ar": "صلاح يصنع هدف التقدم، وطرابزون سبور يفوز على جوزتيبي للمرة الثامنة تواليا ويرتقي مؤقتا إلى صدارة الدوري التركي برصيد 31 نقطة.",
+     "ar": "إبراهيم عادل يسجل هدف التعادل لنورشيلاند أمام أودينسي، وهو هدفه الثامن هذا الموسم.",
      "src_ar": "فيل جول",
-     "en": "Salah sets up the opening goal as Trabzonspor beat Goztepe for an eighth straight league win and move top of the Turkish league on 31 points for now.",
+     "en": "Ibrahim Adel scores the equaliser for Nordsjaelland against Odense, his eighth goal of the season.",
      "src_en": "FilGoal"
-    },
-    {
-     "ar": "المغرب يفوز على تشيلي 4-1 ويتأهل إلى دور الـ16 في كأس العالم للناشئين تحت 17 عاما، ويلاقي البرازيل في الدور المقبل.",
-     "src_ar": "فيل جول وبي إن سبورتس",
-     "en": "Morocco beat Chile 4-1 to reach the last 16 of the Under-17 World Cup, where they will face Brazil.",
-     "src_en": "FilGoal and beIN SPORTS"
     }
    ]
   }
