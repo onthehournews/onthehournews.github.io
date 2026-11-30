@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T16:00",
+ "id": "2026-11-30T17:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "4:00 PM",
- "cairo": "2:00 PM",
+ "uae": "5:00 PM",
+ "cairo": "3:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "هيئة عمليات التجارة البحرية البريطانية: ناقلة وقاطرة تعرضتا لضربات بمقذوفات لم تتحدد طبيعتها في واقعتين منفصلتين في مضيق هرمز، بحسب تقارير وردتها متأخرة.",
-     "src_ar": "رويترز",
-     "en": "Britain's maritime trade operations body says, citing late reports, that a tanker and a tug were hit by projectiles of unidentified origin in two separate incidents in the Strait of Hormuz.",
-     "src_en": "Reuters"
+     "ar": "السيسي: تحديد ساعات سير ناقلات الوقود يتطلب مضاعفة أسطول سيارات نقل المنتجات البترولية والغاز إلى نحو 7 آلاف سيارة باستثمارات بين 25 و30 مليار جنيه، ويوجه بدراسة تركيب مثبت سرعة ومنع المخالفين المتكررين من القيادة.",
+     "src_ar": "العربية Business وCNBC عربية والشرق بلومبرغ",
+     "en": "Sisi says setting fixed hours for fuel tankers requires doubling the fleet of petroleum and gas carriers to about 7,000 vehicles, at a cost of 25 to 30 billion pounds, and orders a study of speed limiters and driving bans for repeat offenders.",
+     "src_en": "Al Arabiya Business, CNBC Arabia and Asharq Bloomberg"
     },
     {
-     "ar": "37 نائبا ينسحبون من الجلسة العامة لمجلس النواب المصري احتجاجا على تأجيل مناقشة تداعيات حادث الطريق الدائري بالوراق إلى جلسة الغد.",
-     "src_ar": "العربية مصر",
-     "en": "37 members of Egypt's House of Representatives walk out of the plenary session in protest at postponing the discussion of the Warraq ring road crash to tomorrow's session.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "الرئيس السيسي: حادث الطريق الدائري كان مؤلما وتألمت شخصيا على إثره.",
-     "src_ar": "العربية مصر",
-     "en": "President Sisi says the ring road accident was painful and that he was personally pained by it.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "مكتب نتنياهو: ما نشر عن مضمون المحادثة مع آيزنكوت بشأن إيران \"تقارير كاذبة تماما\"، وحزب يشار بقيادة آيزنكوت يدعم تصريحات ترامب بشأن التوصل إلى أوسع توافق وطني قبل الحرب.",
-     "src_ar": "العربية عاجل والجزيرة",
-     "en": "Netanyahu's office calls reports on the content of his conversation with Eisenkot about Iran \"completely false\", while Eisenkot's Yashar party backs Trump's remarks on reaching the broadest national consensus before war.",
-     "src_en": "Al Arabiya Breaking News and Al Jazeera"
-    },
-    {
-     "ar": "مصدر لسكاي نيوز عربية: فرنسا ستقدم مشروع قرار في يناير إلى مجلس الأمن يعدل وتيرة انسحاب يونيفيل، ويبقي وحدات فرنسية وإيطالية وألمانية جنوبي لبنان حتى يونيو 2027.",
+     "ar": "ليبرمان: إسرائيل ستنضم إلى أي هجوم أميركي على إيران إذا قرره ترامب، ولا يمكن تشكيل حكومة وحدة ما دام نتنياهو يعارض لجنة تحقيق حكومية، بحسب إعلام إسرائيلي.",
      "src_ar": "سكاي نيوز عربية",
-     "en": "A source tells Sky News Arabia that France will submit a draft resolution to the Security Council in January adjusting the pace of UNIFIL's withdrawal and keeping French, Italian and German units in south Lebanon until June 2027.",
+     "en": "Lieberman says Israel will join any US attack on Iran if Trump decides on one, and that a unity government cannot form while Netanyahu opposes a state commission of inquiry, according to Israeli media.",
      "src_en": "Sky News Arabia"
+    },
+    {
+     "ar": "غلف نيوز: إيران تحذر من استهداف البنية التحتية الأميركية للذكاء الاصطناعي، وتقول إن ذلك قد يسبب أزمة اقتصادية أسوأ من الكساد الكبير عام 1929.",
+     "src_ar": "غلف نيوز",
+     "en": "Gulf News reports that Iran warns of targeting US AI infrastructure, saying it could trigger an economic crisis worse than the 1929 Great Depression.",
+     "src_en": "Gulf News"
+    },
+    {
+     "ar": "رئيس الوزراء الأوكراني: روسيا شنت خلال الليل هجمات على منشآت طاقة في ست مناطق أوكرانية استهدفت محطات فرعية للجهد العالي، وزيلينسكي يقول إن دعم الصواريخ الاعتراضية لا يزال دون المطلوب.",
+     "src_ar": "رويترز والجزيرة",
+     "en": "Ukraine's prime minister says Russia attacked energy facilities in six regions overnight, targeting high-voltage substations, and Zelensky says interceptor missile support is still short of what is needed.",
+     "src_en": "Reuters and Al Jazeera"
+    },
+    {
+     "ar": "الكرملين يأسف لقرار إستونيا إغلاق حدودها مع روسيا اعتبارا من الأول من ديسمبر، ويقول إنه سيتسبب في معاناة السكان على جانبي الحدود.",
+     "src_ar": "رويترز",
+     "en": "The Kremlin says it regrets Estonia's decision to close its border with Russia from 1 December, adding that it will cause hardship for residents on both sides of the border.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -52,28 +52,28 @@
    },
    "items": [
     {
-     "ar": "تغطية الطرح العام لـ\"مصر لتأمينات الحياة\" 40 مرة قبل ساعتين من نهاية الاكتتاب.",
-     "src_ar": "العربية Business",
-     "en": "Misr Life Insurance's public offering is covered 40 times two hours before subscription closes.",
-     "src_en": "Al Arabiya Business"
+     "ar": "ثلاثة مصادر لرويترز: العراق يدرس تعليق عضويته في أوبك أو الانسحاب منها بعد خلافه مع السعودية بشأن مراجعة القدرة الإنتاجية.",
+     "src_ar": "رويترز",
+     "en": "Three sources tell Reuters that Iraq is considering suspending its OPEC membership or withdrawing altogether after a dispute with Saudi Arabia over a review of production capacity.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "مؤشر سوق دبي المالي يسجل مكاسب بأكثر من 17% خلال شهر نوفمبر.",
-     "src_ar": "العربية Business",
-     "en": "Dubai's financial market index gains more than 17% in November.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "سيمنس إنرجي توقع صفقة بـ1.4 مليار يورو لتوريد معدات لشبكات الكهرباء في السعودية.",
-     "src_ar": "العربية Business",
-     "en": "Siemens Energy signs a 1.4 billion euro deal to supply equipment for power grids in Saudi Arabia.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "روسيا، أكبر مصدر للديزل المنقول بحرا في العالم سابقا، تتجه إلى زيادة واردات الوقود من الهند وتركيا والمغرب مع تفاقم النقص المحلي جراء الهجمات الأوكرانية بالمسيرات.",
+     "ar": "وزارتا المالية والصحة في مصر تعلنان حزمة جديدة لتحسين أجور أعضاء المهن الطبية بقيمة 61 مليار جنيه على ثلاث مراحل حتى يوليو 2028.",
      "src_ar": "CNBC عربية",
-     "en": "Russia, formerly the world's largest seaborne diesel exporter, is set to raise fuel imports from India, Turkey and Morocco as domestic shortages worsen after Ukrainian drone attacks.",
+     "en": "Egypt's finance and health ministries announce a new package to raise pay for medical professionals worth 61 billion pounds, in three stages through July 2028.",
      "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "البنك المركزي المصري يبيع أذون خزانة بالدولار بقيمة 926 مليون دولار بعائد 4.6%، مقابل عطاء معروض بقيمة 900 مليون.",
+     "src_ar": "العربية Business",
+     "en": "Egypt's central bank sells 926 million dollars of dollar-denominated treasury bills at a 4.6% yield, against an offer of 900 million.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "معاملات الإنتربنك بين البنوك العاملة في مصر تتراجع نحو 12% في نوفمبر إلى نحو 9.1 مليار دولار مع هدوء وتيرة خروج المستثمرين الأجانب من أذون الخزانة.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Interbank transactions among banks in Egypt fall about 12% in November to about 9.1 billion dollars, as the pace of foreign investors leaving treasury bills eases.",
+     "src_en": "Asharq Bloomberg"
     }
    ]
   },
@@ -84,10 +84,10 @@
    },
    "items": [
     {
-     "ar": "الاتحاد الدولي لألعاب القوى يختار البرازيلي أليسون دوس سانتوس والأميركية ماساي راسل أفضل رياضي ورياضية في العالم لهذا العام.",
-     "src_ar": "رويترز",
-     "en": "World Athletics names Brazil's Alison dos Santos and America's Masai Russell the world's best male and female athletes of the year.",
-     "src_en": "Reuters"
+     "ar": "انتهاء العمل بقرار منع الظهور الإعلامي لحسام حسن، المدير الفني السابق لمنتخب مصر.",
+     "src_ar": "فيل جول",
+     "en": "The ban on media appearances for Hossam Hassan, Egypt's former national team coach, comes to an end.",
+     "src_en": "FilGoal"
     }
    ]
   }
