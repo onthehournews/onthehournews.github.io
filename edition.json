@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T17:00",
+ "id": "2026-11-30T18:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "5:00 PM",
- "cairo": "3:00 PM",
+ "uae": "6:00 PM",
+ "cairo": "4:00 PM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,33 @@
    },
    "items": [
     {
-     "ar": "السيسي: تحديد ساعات سير ناقلات الوقود يتطلب مضاعفة أسطول سيارات نقل المنتجات البترولية والغاز إلى نحو 7 آلاف سيارة باستثمارات بين 25 و30 مليار جنيه، ويوجه بدراسة تركيب مثبت سرعة ومنع المخالفين المتكررين من القيادة.",
-     "src_ar": "العربية Business وCNBC عربية والشرق بلومبرغ",
-     "en": "Sisi says setting fixed hours for fuel tankers requires doubling the fleet of petroleum and gas carriers to about 7,000 vehicles, at a cost of 25 to 30 billion pounds, and orders a study of speed limiters and driving bans for repeat offenders.",
-     "src_en": "Al Arabiya Business, CNBC Arabia and Asharq Bloomberg"
+     "ar": "شركة توزيع الكهرباء في طهران تخطط لقطع التيار لمدة ساعتين في أنحاء العاصمة مع تفاقم نقص الإمدادات في بداية الشتاء، بحسب وكالة مهر شبه الرسمية.",
+     "src_ar": "العربية Business",
+     "en": "Tehran's electricity distribution company plans two-hour power cuts across the capital as supply shortages worsen with the start of winter, according to the semi-official Mehr news agency.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "ليبرمان: إسرائيل ستنضم إلى أي هجوم أميركي على إيران إذا قرره ترامب، ولا يمكن تشكيل حكومة وحدة ما دام نتنياهو يعارض لجنة تحقيق حكومية، بحسب إعلام إسرائيلي.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Lieberman says Israel will join any US attack on Iran if Trump decides on one, and that a unity government cannot form while Netanyahu opposes a state commission of inquiry, according to Israeli media.",
-     "src_en": "Sky News Arabia"
+     "ar": "البوسنة تعلن 4 إيرانيين أشخاصا غير مرغوب فيهم.",
+     "src_ar": "الجزيرة",
+     "en": "Bosnia declares four Iranians persona non grata.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "غلف نيوز: إيران تحذر من استهداف البنية التحتية الأميركية للذكاء الاصطناعي، وتقول إن ذلك قد يسبب أزمة اقتصادية أسوأ من الكساد الكبير عام 1929.",
-     "src_ar": "غلف نيوز",
-     "en": "Gulf News reports that Iran warns of targeting US AI infrastructure, saying it could trigger an economic crisis worse than the 1929 Great Depression.",
-     "src_en": "Gulf News"
-    },
-    {
-     "ar": "رئيس الوزراء الأوكراني: روسيا شنت خلال الليل هجمات على منشآت طاقة في ست مناطق أوكرانية استهدفت محطات فرعية للجهد العالي، وزيلينسكي يقول إن دعم الصواريخ الاعتراضية لا يزال دون المطلوب.",
+     "ar": "محكمة الاستئناف في باريس تؤيد إدانة الرئيس الفرنسي الأسبق نيكولا ساركوزي بتهمة التواطؤ الجنائي في محاولات جمع أموال لحملته الانتخابية من ليبيا.",
      "src_ar": "رويترز والجزيرة",
-     "en": "Ukraine's prime minister says Russia attacked energy facilities in six regions overnight, targeting high-voltage substations, and Zelensky says interceptor missile support is still short of what is needed.",
+     "en": "A Paris appeals court upholds the conviction of former French president Nicolas Sarkozy for criminal conspiracy over attempts to raise campaign funds from Libya.",
      "src_en": "Reuters and Al Jazeera"
     },
     {
-     "ar": "الكرملين يأسف لقرار إستونيا إغلاق حدودها مع روسيا اعتبارا من الأول من ديسمبر، ويقول إنه سيتسبب في معاناة السكان على جانبي الحدود.",
+     "ar": "رئيسة وزراء إيطاليا ميلوني: أخشى أن تتوسع الحرب بين أوكرانيا وروسيا، وسيكون من الخطأ توسيعها إلى البحر المتوسط.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية",
+     "en": "Italian Prime Minister Meloni says she fears the war between Ukraine and Russia will widen, and that it would be a mistake to extend it to the Mediterranean.",
+     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+    },
+    {
+     "ar": "الكرملين: سيكون سعيدا إذا أفضت نتائج الانتخابات الإسبانية إلى سياسة أكثر اتزانا واعتدالا تجاه روسيا.",
      "src_ar": "رويترز",
-     "en": "The Kremlin says it regrets Estonia's decision to close its border with Russia from 1 December, adding that it will cause hardship for residents on both sides of the border.",
+     "en": "The Kremlin says it would be glad if Spain's election results lead to a more balanced and moderate policy towards Russia.",
      "src_en": "Reuters"
     }
    ]
@@ -52,28 +52,28 @@
    },
    "items": [
     {
-     "ar": "ثلاثة مصادر لرويترز: العراق يدرس تعليق عضويته في أوبك أو الانسحاب منها بعد خلافه مع السعودية بشأن مراجعة القدرة الإنتاجية.",
-     "src_ar": "رويترز",
-     "en": "Three sources tell Reuters that Iraq is considering suspending its OPEC membership or withdrawing altogether after a dispute with Saudi Arabia over a review of production capacity.",
-     "src_en": "Reuters"
+     "ar": "مؤشر البورصة المصرية الرئيسي إيجي إكس 30 يرتفع 0.8% بنهاية تعاملات الاثنين ويغلق عند أعلى مستوى منذ 19 نوفمبر، وسهم طلعت مصطفى يقفز 6.2%.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt's benchmark EGX30 index rises 0.8% at the close on Monday to its highest level since 19 November, with Talaat Moustafa shares jumping 6.2%.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "وزارتا المالية والصحة في مصر تعلنان حزمة جديدة لتحسين أجور أعضاء المهن الطبية بقيمة 61 مليار جنيه على ثلاث مراحل حتى يوليو 2028.",
+     "ar": "الجنيه المصري يسترد نحو 2.9% من قيمته أمام الدولار خلال نوفمبر، ويسجل متوسط 54.37 جنيه للشراء و54.47 للبيع بين البنوك.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "The Egyptian pound regains about 2.9% against the dollar in November, with an interbank average of 54.37 pounds to buy and 54.47 to sell.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "لجنة العمليات بالبورصة المصرية تقرر إعادة تقسيم سوق الشركات الصغيرة والمتوسطة إلى قائمتين هما \"ريادة\" و\"النيل\" اعتبارا من الأول من ديسمبر.",
      "src_ar": "CNBC عربية",
-     "en": "Egypt's finance and health ministries announce a new package to raise pay for medical professionals worth 61 billion pounds, in three stages through July 2028.",
+     "en": "The Egyptian Exchange's operations committee decides to split the small and medium company market into two lists, \"Riyada\" and \"Nile\", from 1 December.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "البنك المركزي المصري يبيع أذون خزانة بالدولار بقيمة 926 مليون دولار بعائد 4.6%، مقابل عطاء معروض بقيمة 900 مليون.",
+     "ar": "الكونغو تعلق صادرات الكوبالت الحيوي لصناعة البطاريات القابلة لإعادة الشحن.",
      "src_ar": "العربية Business",
-     "en": "Egypt's central bank sells 926 million dollars of dollar-denominated treasury bills at a 4.6% yield, against an offer of 900 million.",
+     "en": "Congo suspends exports of cobalt, a metal vital to rechargeable batteries.",
      "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "معاملات الإنتربنك بين البنوك العاملة في مصر تتراجع نحو 12% في نوفمبر إلى نحو 9.1 مليار دولار مع هدوء وتيرة خروج المستثمرين الأجانب من أذون الخزانة.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Interbank transactions among banks in Egypt fall about 12% in November to about 9.1 billion dollars, as the pace of foreign investors leaving treasury bills eases.",
-     "src_en": "Asharq Bloomberg"
     }
    ]
   },
@@ -82,14 +82,7 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": [
-    {
-     "ar": "انتهاء العمل بقرار منع الظهور الإعلامي لحسام حسن، المدير الفني السابق لمنتخب مصر.",
-     "src_ar": "فيل جول",
-     "en": "The ban on media appearances for Hossam Hassan, Egypt's former national team coach, comes to an end.",
-     "src_en": "FilGoal"
-    }
-   ]
+   "items": []
   }
  ]
 }
