@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T06:00",
+ "id": "2026-11-30T07:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "6:00 AM",
- "cairo": "4:00 AM",
+ "uae": "7:00 AM",
+ "cairo": "5:00 AM",
  "sections": [
   {
    "title": {
@@ -14,27 +14,39 @@
    },
    "items": [
     {
-     "ar": "وزير الخزانة الأميركي: عملية «المنبوذ الاقتصادي» تقطع خطوط الإمداد المالية للنظام الإيراني، وسنواصل منع طهران من الحصول على الموارد المهددة للأمن العالمي.",
-     "src_ar": "العربية",
-     "en": "The US Treasury secretary says the operation dubbed \"Economic Pariah\" is cutting the Iranian regime's financial supply lines, and that Washington will keep denying Tehran resources that threaten global security.",
-     "src_en": "Al Arabiya"
+     "ar": "القيادة المركزية الأميركية: قواتنا ضربت زورقا إيرانيا مسيّرا حاول زرع ألغام بحرية في مضيق هرمز يوم 29 نوفمبر، ومسارات العبور الرئيسية لا تزال خالية من الألغام.",
+     "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
+     "en": "US Central Command says its forces struck an Iranian unmanned vessel that tried to lay sea mines in the Strait of Hormuz on 29 November, and that the main transit lanes remain free of mines.",
+     "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
     },
     {
-     "ar": "إعلام إسرائيلي عن مصادر: الانتشار التجريبي للقوة الدولية في غزة سيبدأ في يناير المقبل، وستساعد القوة في جمع سلاح حماس.",
-     "src_ar": "العربية",
-     "en": "Israeli media, citing sources, say the pilot deployment of the international force in Gaza will begin next January and the force will help collect Hamas's weapons.",
-     "src_en": "Al Arabiya"
+     "ar": "القيادة المركزية الأميركية: أكثر من 4000 سفينة تجارية عبرت هرمز خلال الأشهر الأخيرة تحت حمايتنا، بينها ناقلات تحمل نحو ملياري برميل، وقصفنا في أغسطس منصتي إطلاق في جزيرة لارك كانتا تحملان صواريخ بألغام بحرية.",
+     "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
+     "en": "US Central Command says more than 4,000 commercial ships crossed Hormuz in recent months under its protection, including tankers carrying about 2 billion barrels, and that it struck two launch platforms on Larak island in August that held missiles carrying sea mines.",
+     "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
     },
     {
-     "ar": "شينخوا: زعيم كوريا الشمالية كيم جونغ أون سيزور بكين بدعوة من الرئيس الصيني شي جين بينغ.",
-     "src_ar": "العربية والجزيرة",
-     "en": "Xinhua says North Korean leader Kim Jong Un will visit Beijing at the invitation of Chinese President Xi Jinping.",
-     "src_en": "Al Arabiya and Al Jazeera"
-    },
-    {
-     "ar": "وزارة الدفاع الروسية تقول إن قواتها قصفت منشآت في مصنع للتبغ تابع لشركة فيليب موريس في مدينة خاركيف الأوكرانية.",
+     "ar": "رويترز: الحكومة الإسرائيلية الانتقالية وافقت على الانتشار الأولي لقوة متعددة الجنسيات في غزة، لكن بتفويض أضيق من الوارد في قرار مجلس الأمن الدولي.",
      "src_ar": "رويترز",
-     "en": "Russia's defence ministry says its forces struck facilities at a Philip Morris tobacco factory in the Ukrainian city of Kharkiv.",
+     "en": "Reuters: Israel's caretaker government approved the initial deployment of a multinational force to Gaza, but under a narrower mandate than the one set out in the UN Security Council resolution.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "آيزنكوت يبدأ مفاوضات مكثفة مع أحزاب ياحد والديمقراطيين ويهدوت هتوراة لتشكيل حكومة بعد فشل محادثات حكومة الوحدة مع نتنياهو، والسفير الأميركي هاكابي يقول إن واشنطن ستكون شريكا لأي طرف يشكل الحكومة.",
+     "src_ar": "الجزيرة",
+     "en": "Eisenkot begins intensive talks with the Yachad, Democrats and United Torah Judaism parties to form a government after unity-government talks with Netanyahu failed, while US ambassador Mike Huckabee says Washington will partner with whoever forms the government.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "غارات إسرائيلية بالمسيّرات تستهدف مخيم الشاطئ وحي النصر غربي مدينة غزة.",
+     "src_ar": "الجزيرة",
+     "en": "Israeli drone strikes target the Shati camp and the Nasr district in western Gaza City.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رويترز: الدول الأعضاء الـ125 في المحكمة الجنائية الدولية تناقش هذا الأسبوع سبل تأجيل أو تخفيف عقوبات أميركية مقررة قد تعرقل عمل المحكمة.",
+     "src_ar": "رويترز",
+     "en": "Reuters: the International Criminal Court's 125 member states discuss this week ways to delay or soften planned US sanctions that could hamper the court's work.",
      "src_en": "Reuters"
     }
    ]
@@ -44,7 +56,14 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "النفط يتجه لأول خسارة شهرية في 5 أشهر، وبرنت وغرب تكساس يسجلان خسائر قرابة 20% في نوفمبر رغم تصاعد التوترات في الشرق الأوسط.",
+     "src_ar": "CNBC عربية",
+     "en": "Oil is heading for its first monthly loss in five months, with Brent and WTI down nearly 20% in November despite rising Middle East tensions.",
+     "src_en": "CNBC Arabia"
+    }
+   ]
   },
   {
    "title": {
