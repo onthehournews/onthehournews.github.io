@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T00:00",
+ "id": "2026-12-01T01:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "12:00 AM",
- "cairo": "10:00 PM",
+ "uae": "1:00 AM",
+ "cairo": "11:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,34 @@
    },
    "items": [
     {
-     "ar": "السيسي: يجب تشديد عقوبة القيادة بتهور دون تحميل القانون أكثر من اللازم، ومصر تقدمت من المركز 128 إلى 18 عالميا في مؤشر الطرق، وتحجيم رحلات ناقلات الوقود غير متاح.",
-     "src_ar": "العربية مصر",
-     "en": "Sisi says penalties for reckless driving should be toughened without overloading the law, that Egypt has climbed from 128th to 18th in the global road index, and that limiting fuel tanker trips is not possible.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "رويترز: السفينة الروسية بلطيق ليدر غرقت على الأرجح بعد هجوم بزوارق ومسيّرات على بعد نحو 180 كلم من سواحل مصر في 11 نوفمبر، وسفينة شحن أنقذت 15 من طاقمها.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية",
-     "en": "Reuters reports that the Russian ship Baltic Leader most likely sank after an attack by boats and drones about 180 km off Egypt's coast on 11 November, and that a cargo ship rescued 15 of its crew.",
-     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
-    },
-    {
-     "ar": "التحالف بقيادة السعودية: محطة الغاز الأهلية في خميس مشيط تعرضت لمحاولة استهداف بمسيّرة أطلقها الحوثيون، وحريق محدود دون تأثر القدرة التشغيلية ولا إصابات بين المدنيين.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية",
-     "en": "The Saudi-led coalition says a drone launched by the Houthis tried to hit the Ahlia gas station in Khamis Mushait, causing a limited fire with no effect on operations and no civilian casualties.",
-     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
-    },
-    {
-     "ar": "هيئة البث الإسرائيلية: نتنياهو يواصل الضغط على ترامب للموافقة على مهاجمة إيران دون أن ينال موافقته حتى الآن، مع تكثيف الجهود الدبلوماسية الإقليمية والأوروبية لمنع التصعيد وسط مخاوف من ارتفاع أسعار الطاقة في الشتاء.",
-     "src_ar": "الجزيرة",
-     "en": "Israel's public broadcaster says Netanyahu is still pressing Trump to approve an attack on Iran without having won his approval so far, while regional and European diplomacy is stepping up to prevent escalation amid fears of higher energy prices this winter.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "تايمز أوف إسرائيل: ملادينوف يلوّح بالتخلي عن إشرافه على ملف غزة ما بعد الحرب.",
-     "src_ar": "الجزيرة",
-     "en": "The Times of Israel reports that Mladenov is threatening to give up overseeing the post-war Gaza file.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "مصادر العربية: حراك أميركي في مجلس الأمن لتشكيل قوة دولية جديدة في جنوب لبنان، وواشنطن تعمل على عقد اجتماع سياسي بين لبنان وإسرائيل.",
+     "ar": "نتنياهو وسموتريتش يدعوان أنصارهما إلى التظاهر أمام الكنيست غدا لعرقلة تشكيل الحكومة.",
      "src_ar": "العربية عاجل",
-     "en": "Al Arabiya sources say the US is moving at the Security Council to form a new international force in south Lebanon, and that Washington is working to hold a political meeting between Lebanon and Israel.",
+     "en": "Netanyahu and Smotrich call on their supporters to demonstrate outside the Knesset tomorrow to obstruct the formation of a government.",
      "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "رئيس القائمة المشتركة أحمد الطيبي للعربية: نريد تسهيل مهمة آيزنكوت وإنجاح تشكيل حكومة برئاسته، وسحبنا توقيعنا من مشروع قانون يعتبر حماس منظمة إرهابية.",
+     "src_ar": "العربية عاجل",
+     "en": "Joint List leader Ahmad Tibi tells Al Arabiya that his bloc wants to ease Eisenkot's task and see a government under him succeed, and that it withdrew its signature from a bill designating Hamas a terrorist organisation.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "المتحدث باسم حماس يصف مطالبة ملادينوف بوقف الأنشطة العسكرية في غزة بالتضليل، ويؤكد أن الاحتلال يواصل عملياته مقابل التزام الفصائل.",
+     "src_ar": "الجزيرة",
+     "en": "A Hamas spokesman calls Mladenov's demand to stop military activity in Gaza misleading, saying Israel is continuing its operations while the factions are keeping their commitments.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الحوثيون يعلنون استهداف محطة للغاز في خميس مشيط جنوبي السعودية، والدفاع المدني السعودي يطلق إنذارا مبكرا للتحذير من خطر في نجران وظهران الجنوب.",
+     "src_ar": "الجزيرة",
+     "en": "The Houthis say they targeted a gas station in Khamis Mushait in southern Saudi Arabia, and Saudi civil defence issues an early warning of danger in Najran and Dhahran al-Janub.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "شرطة ألمانيا تحتجز طالبا أردنيا عمره 22 عاما بعد منشورات على مواقع التواصل دفعت السلطات إلى اعتباره تهديدا خطيرا، وأغلقت سوق عيد الميلاد في مدينة ترير مؤقتا.",
+     "src_ar": "رويترز",
+     "en": "German police detain a 22-year-old Jordanian student after social media posts led authorities to see him as a serious threat, prompting a temporary closure of the Christmas market in Trier.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -58,16 +52,28 @@
    },
    "items": [
     {
-     "ar": "العقود الآجلة للخام الأميركي تنخفض 0.82% إلى 82.40 دولار للبرميل عند التسوية، مسجلة أول خسائر شهرية منذ يونيو.",
+     "ar": "تغطية الطرح العام لأسهم مصر لتأمينات الحياة تبلغ نحو 54 مرة بعد إغلاق الاكتتاب أمام الأفراد، وسعر الطرح النهائي 12.8 جنيه، والتداول المتوقع الخميس 3 ديسمبر.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Misr Life Insurance's public offering is covered about 54 times as the retail subscription closes at a final price of 12.8 pounds a share, with trading expected on Thursday 3 December.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "متوسط سعر الفائدة على ديون الخزانة الأمريكية يبلغ 3.6%، وهو الأعلى منذ 2009، وفق وزارة الخزانة الأمريكية.",
      "src_ar": "CNBC عربية",
-     "en": "US crude futures fall 0.82% to settle at 82.40 dollars a barrel, posting their first monthly loss since June.",
+     "en": "The average interest rate on US Treasury debt reaches 3.6%, the highest since 2009, according to the US Treasury Department.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "إي.إف.جي هيرميس تبدأ تغطية سهم إم.إن.تي-حالا في البورصة المصرية بتوصية شراء وسعر مستهدف 34.7 جنيه، بما يشير إلى صعود محتمل 66%.",
-     "src_ar": "رويترز",
-     "en": "EFG Hermes starts coverage of MNT-Halan on the Egyptian exchange with a buy rating and a 34.7 pound target price, implying 66% upside.",
-     "src_en": "Reuters"
+     "ar": "الأسهم الأوروبية تتكبد خسائر شبه جماعية في نوفمبر، وستوكس 600 ينخفض نحو 0.44% إلى 643.92 نقطة وداكس الألماني يخسر نحو 1.72%.",
+     "src_ar": "CNBC عربية",
+     "en": "European stocks post near-universal losses in November, with the Stoxx 600 down about 0.44% to 643.92 points and Germany's DAX down about 1.72%.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "وكالات أمريكية تحذر الشركات الأمريكية من تدهور كبير في بيئة الأعمال داخل الصين بعد الرسوم الجمركية الجديدة.",
+     "src_ar": "العربية Business",
+     "en": "US government agencies warn American companies of a significant deterioration in the business environment in China after the new US tariffs.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -78,16 +84,10 @@
    },
    "items": [
     {
-     "ar": "الاتحاد السكندري يتوج بلقب دوري المرتبط لكرة السلة بعد فوزه على الأهلي 80-76 في المباراة الفاصلة.",
-     "src_ar": "العربية مصر وفيل جول",
-     "en": "Ittihad Alexandria win the basketball league title after beating Al Ahly 80-76 in the deciding game.",
-     "src_en": "Al Arabiya Egypt and FilGoal"
-    },
-    {
-     "ar": "كاف يوافق على نقل مباراة الزمالك أمام يانج أفريكانز من استاد هيئة قناة السويس إلى استاد القاهرة.",
-     "src_ar": "فيل جول",
-     "en": "CAF approves moving Zamalek's match against Young Africans from the Suez Canal Authority stadium to Cairo Stadium.",
-     "src_en": "FilGoal"
+     "ar": "غلطة سراي المتصدر يفقد نقطتين بالتعادل 1-1 مع مضيفه بشيكتاش في قمة الجولة 13 من الدوري التركي.",
+     "src_ar": "بي إن سبورتس",
+     "en": "Leaders Galatasaray drop two points in a 1-1 draw away at Besiktas in the round 13 derby of the Turkish league.",
+     "src_en": "beIN SPORTS"
     }
    ]
   }
