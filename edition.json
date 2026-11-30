@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T20:00",
+ "id": "2026-11-30T21:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "8:00 PM",
- "cairo": "6:00 PM",
+ "uae": "9:00 PM",
+ "cairo": "7:00 PM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,33 @@
    },
    "items": [
     {
-     "ar": "مسؤول أميركي في مجلس السلام: الانتشار الأولي في غزة سيركز على تأمين الطرق وتجهيز البنية التحتية لنزع السلاح، مع إنشاء قاعدة مؤقتة في رفح، والقوة الدولية توصلت لاتفاقات مع المغرب وكوسوفو وألبانيا وقد تنضم إليها كازاخستان وأوغندا وبوروندي.",
-     "src_ar": "العربية عاجل",
-     "en": "A US Board of Peace official says the initial deployment in Gaza will focus on securing roads and preparing infrastructure for disarmament, with a temporary base in Rafah, and that the international force has reached agreements with Morocco, Kosovo and Albania and may be joined by Kazakhstan, Uganda and Burundi.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "وزير الداخلية المصري: نتجه إلى جعل الالتحاق بمدرسة لتعليم القيادة شرطا إلزاميا لاستخراج الرخصة، والمخالفات المرورية تجاوزت 35 مليون مخالفة منذ بداية العام.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt's interior minister says the government is moving to make attending a driving school mandatory to obtain a licence, and that traffic violations have passed 35 million since the start of the year.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "ملادينوف يبلغ مجلس الأمن أن توقيع إسرائيل على اتفاقية القوات يقربنا من العمل الفعلي لنزع السلاح، وأن لجنة إدارة غزة ليست بديلا عن السلطة الفلسطينية، ووكيلة الأمين العام للأمم المتحدة تقول إن غزة جزء لا يتجزأ من الدولة الفلسطينية وإن إسرائيل تسيطر على ثلثي القطاع.",
-     "src_ar": "سكاي نيوز عربية والجزيرة",
-     "en": "Mladenov tells the Security Council that Israel signing the status-of-forces agreement brings work on disarmament closer and that Gaza's administration committee is not a substitute for the Palestinian Authority, while a UN under-secretary-general says Gaza is an integral part of the Palestinian state and that Israel controls two-thirds of the strip.",
-     "src_en": "Sky News Arabia and Al Jazeera"
+     "ar": "وزيرة التنمية المحلية المصرية: الحكومة تنتهي من دراسة تعديلات جديدة على قانون التصالح في مخالفات البناء خلال أسبوع.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt's local development minister says the government will finish studying new amendments to the building violations reconciliation law within a week.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "مسؤول إيراني كبير في الطيران المدني: تركيا علقت رحلات بعض شركات الطيران الإيرانية من مطاراتها وإليها، ما قيد أحد أهم مسارات النقل الجوي لطهران.",
+     "ar": "المتحدث باسم الخارجية الأوكرانية: نرفض التلميحات الإيرانية بشأن تورط أوكرانيا في الهجوم على الكويت.",
+     "src_ar": "الجزيرة",
+     "en": "Ukraine's foreign ministry spokesman says Kyiv rejects Iranian insinuations that Ukraine was involved in the attack on Kuwait.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "عضو مجلس شورى الإخوان المسلمين للجزيرة: الجماعة اتخذت قرارا نهائيا بعدم الصراع على الحكم أو المنافسة الحزبية في مصر.",
+     "src_ar": "الجزيرة",
+     "en": "A member of the Muslim Brotherhood's shura council tells Al Jazeera that the group has made a final decision not to compete for power or in party politics in Egypt.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رويترز: آيزنكوت يقترب من تشكيل حكومة ائتلافية، لكنه لم ينجح بعد في إبرام اتفاقات مع شركاء رئيسيين يحتاج إلى دعمهم للإطاحة بنتنياهو.",
      "src_ar": "رويترز",
-     "en": "A senior Iranian civil aviation official says Turkey has suspended flights by some Iranian airlines to and from its airports, restricting one of Tehran's most important air routes.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الرئيس السنغالي يقول إنه مستعد لحل الجمعية الوطنية في ظل أزمة الميزانية مع النواب.",
-     "src_ar": "رويترز",
-     "en": "Senegal's president says he is ready to dissolve the National Assembly amid a budget standoff with lawmakers.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "جامعة بلجيكية تقول إنها منحت أكرم إمام أوغلو، رئيس بلدية إسطنبول المسجون، شهادة جامعية قد تساعده في الترشح للرئاسة بعد أن ألغت جامعة إسطنبول شهادته.",
-     "src_ar": "رويترز",
-     "en": "A Belgian university says it has awarded jailed Istanbul mayor Ekrem Imamoglu a degree that could help him run for president, after Istanbul University annulled his degree.",
+     "en": "Reuters reports that Eisenkot is close to forming a coalition government but has not yet sealed deals with key partners whose support he needs to unseat Netanyahu.",
      "src_en": "Reuters"
     }
    ]
@@ -52,22 +52,28 @@
    },
    "items": [
     {
-     "ar": "البنك الدولي: الاقتصاد المصري يوفر نحو 600 ألف فرصة عمل سنويا مقابل 1.3 مليون داخل إلى سوق العمل كل عام، رغم متوسط نمو بلغ 4.4% خلال عقدين.",
+     "ar": "وزارة النفط العراقية تنفي التحرك نحو تعليق عضوية العراق في أوبك أو الانسحاب منها، وتقول إنه لم يتعرض لأي ضغوط من أي دولة، وذلك بعد تقرير لرويترز عن دراسة العراق هذه الخطوة.",
+     "src_ar": "العربية Business وCNBC عربية",
+     "en": "Iraq's oil ministry denies moving to suspend Iraq's OPEC membership or withdraw from the group and says it faced no pressure from any country, after a Reuters report that Iraq was considering the step.",
+     "src_en": "Al Arabiya Business and CNBC Arabia"
+    },
+    {
+     "ar": "صافي تعاملات المستثمرين الأجانب في أذون الخزانة المصرية يسجل شراء بنحو 2.6 مليار دولار في نوفمبر في السوق الثانوية، مقابل صافي بيع نحو 3.5 مليار دولار في أكتوبر.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "The World Bank says Egypt's economy creates about 600,000 jobs a year against 1.3 million people entering the labour market annually, despite average growth of 4.4% over two decades.",
+     "en": "Foreign investors' net dealings in Egyptian treasury bills show net buying of about 2.6 billion dollars in November in the secondary market, against net selling of about 3.5 billion dollars in October.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "نمو الناتج المحلي الهندي يتجاوز التوقعات مع استمرار إنفاق المستهلكين.",
-     "src_ar": "رويترز",
-     "en": "India's GDP growth beats forecasts as consumers keep spending.",
-     "src_en": "Reuters"
+     "ar": "البنك المركزي المصري يبيع سندات خزانة بنحو 25.61 مليار جنيه، بزيادة 35% عن السيولة المستهدفة البالغة 19 مليار جنيه.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt's central bank sells about 25.61 billion pounds of treasury bonds, 35% above the targeted 19 billion pounds.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "موانئ السعودية تضيف خدمة شحن ملاحية جديدة تربط ميناء جدة بميناء السخنة في مصر.",
-     "src_ar": "العربية Business وCNBC عربية",
-     "en": "Saudi Arabia's ports authority Mawani adds a new shipping service linking Jeddah port to Sokhna port in Egypt.",
-     "src_en": "Al Arabiya Business and CNBC Arabia"
+     "ar": "تارجا تتفق على شراء كينيتيك في صفقة بقيمة 13.3 مليار دولار تعزز معالجة الغاز في حوض بيرميان.",
+     "src_ar": "رويترز",
+     "en": "Targa agrees a 13.3 billion dollar deal for Kinetik, boosting its Permian gas processing.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -78,16 +84,10 @@
    },
    "items": [
     {
-     "ar": "المنتخب البلجيكي يعبر إلى دور الـ16 لكأس العالم للناشئين تحت 17 عاما بعد فوزه 2-0 على نظيره السعودي.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Belgium reach the round of 16 at the Under-17 World Cup after beating Saudi Arabia 2-0.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "باير ليفركوزن يمدد عقد الدولي الجزائري إبراهيم مازا حتى عام 2031.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Bayer Leverkusen extend the contract of Algeria international Ibrahim Maza until 2031.",
-     "src_en": "beIN SPORTS"
+     "ar": "الزمالك سيفتقد مهاجمه الفلسطيني عدي الدباغ في ثلاث مباريات مهمة بعد إصابته في العضلة الضامة.",
+     "src_ar": "فيل جول",
+     "en": "Zamalek will be without Palestinian striker Oday Dabbagh for three important matches after a groin muscle injury.",
+     "src_en": "FilGoal"
     }
    ]
   }
