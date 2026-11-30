@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T18:00",
+ "id": "2026-11-30T19:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "6:00 PM",
- "cairo": "4:00 PM",
+ "uae": "7:00 PM",
+ "cairo": "5:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,40 @@
    },
    "items": [
     {
-     "ar": "شركة توزيع الكهرباء في طهران تخطط لقطع التيار لمدة ساعتين في أنحاء العاصمة مع تفاقم نقص الإمدادات في بداية الشتاء، بحسب وكالة مهر شبه الرسمية.",
-     "src_ar": "العربية Business",
-     "en": "Tehran's electricity distribution company plans two-hour power cuts across the capital as supply shortages worsen with the start of winter, according to the semi-official Mehr news agency.",
-     "src_en": "Al Arabiya Business"
+     "ar": "بوتين يتصل بالرئيس السيسي ويقدم التعازي في ضحايا حادث الدائري بالوراق، ويبحثان تعزيز الشراكة الاستراتيجية وتطورات الأزمة الأوكرانية.",
+     "src_ar": "العربية مصر",
+     "en": "Putin phones President Sisi to offer condolences over the Warraq ring road crash victims, and the two discuss strengthening their strategic partnership and developments in the Ukraine crisis.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "البوسنة تعلن 4 إيرانيين أشخاصا غير مرغوب فيهم.",
+     "ar": "رئيس مجلس النواب المصري يخصص جلسة الغد لمناقشة تداعيات حادث الوراق بحضور الوزراء المعنيين.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's House speaker sets aside tomorrow's plenary session to discuss the fallout from the Warraq crash, with the relevant ministers attending.",
+     "src_en": "Al Arabiya Egypt"
+    },
+    {
+     "ar": "هيئة عمليات التجارة البحرية البريطانية: بلاغ بإصابة ناقلة نفط بجسم مجهول على بعد 6 أميال شمال خصب في سلطنة عمان.",
      "src_ar": "الجزيرة",
-     "en": "Bosnia declares four Iranians persona non grata.",
+     "en": "Britain's maritime trade operations body reports an oil tanker hit by an unidentified object 6 miles north of Khasab, Oman.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "محكمة الاستئناف في باريس تؤيد إدانة الرئيس الفرنسي الأسبق نيكولا ساركوزي بتهمة التواطؤ الجنائي في محاولات جمع أموال لحملته الانتخابية من ليبيا.",
-     "src_ar": "رويترز والجزيرة",
-     "en": "A Paris appeals court upholds the conviction of former French president Nicolas Sarkozy for criminal conspiracy over attempts to raise campaign funds from Libya.",
-     "src_en": "Reuters and Al Jazeera"
+     "ar": "آيزنكوت يقول في رسالة إلى بينيت إنه وصل إلى طريق مسدود في مفاوضات تشكيل حكومة وحدة.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Eisenkot says in a message to Bennett that he has reached a dead end in negotiations to form a unity government.",
+     "src_en": "Sky News Arabia"
     },
     {
-     "ar": "رئيسة وزراء إيطاليا ميلوني: أخشى أن تتوسع الحرب بين أوكرانيا وروسيا، وسيكون من الخطأ توسيعها إلى البحر المتوسط.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية",
-     "en": "Italian Prime Minister Meloni says she fears the war between Ukraine and Russia will widen, and that it would be a mistake to extend it to the Mediterranean.",
-     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+     "ar": "محكمة الاستئناف في باريس تحكم على الرئيس الفرنسي الأسبق ساركوزي بالسجن خمس سنوات.",
+     "src_ar": "رويترز وسكاي نيوز عربية",
+     "en": "A Paris appeals court sentences former French president Sarkozy to five years in prison.",
+     "src_en": "Reuters and Sky News Arabia"
     },
     {
-     "ar": "الكرملين: سيكون سعيدا إذا أفضت نتائج الانتخابات الإسبانية إلى سياسة أكثر اتزانا واعتدالا تجاه روسيا.",
-     "src_ar": "رويترز",
-     "en": "The Kremlin says it would be glad if Spain's election results lead to a more balanced and moderate policy towards Russia.",
-     "src_en": "Reuters"
+     "ar": "مسؤول في البيت الأبيض: ترامب يلتقي اليوم كبار أعضاء مجلس السلام لبحث نشر قوة دولية في غزة.",
+     "src_ar": "الجزيرة وسكاي نيوز عربية",
+     "en": "A White House official says Trump meets senior Board of Peace members today to discuss deploying an international force in Gaza.",
+     "src_en": "Al Jazeera and Sky News Arabia"
     }
    ]
   },
@@ -52,28 +58,28 @@
    },
    "items": [
     {
-     "ar": "مؤشر البورصة المصرية الرئيسي إيجي إكس 30 يرتفع 0.8% بنهاية تعاملات الاثنين ويغلق عند أعلى مستوى منذ 19 نوفمبر، وسهم طلعت مصطفى يقفز 6.2%.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's benchmark EGX30 index rises 0.8% at the close on Monday to its highest level since 19 November, with Talaat Moustafa shares jumping 6.2%.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "مصفاة دانغوتي النيجيرية تجمع ملياري و50 مليون دولار في أكبر طرح عام أولي في إفريقيا بعد زيادة حجم الطرح 30% لتلبية الطلب.",
+     "src_ar": "الجزيرة",
+     "en": "Nigeria's Dangote refinery raises 2.05 billion dollars in Africa's biggest initial public offering, after upsizing the deal by 30% to meet demand.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "الجنيه المصري يسترد نحو 2.9% من قيمته أمام الدولار خلال نوفمبر، ويسجل متوسط 54.37 جنيه للشراء و54.47 للبيع بين البنوك.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "The Egyptian pound regains about 2.9% against the dollar in November, with an interbank average of 54.37 pounds to buy and 54.47 to sell.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "استطلاع لرويترز: السعودية يتوقع أن تخفض سعر البيع الرسمي للعربي الخفيف إلى آسيا للشهر الثالث على التوالي في يناير.",
+     "src_ar": "رويترز",
+     "en": "A Reuters poll expects Saudi Arabia to cut the official selling price of Arab Light crude to Asia for a third straight month in January.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "لجنة العمليات بالبورصة المصرية تقرر إعادة تقسيم سوق الشركات الصغيرة والمتوسطة إلى قائمتين هما \"ريادة\" و\"النيل\" اعتبارا من الأول من ديسمبر.",
+     "ar": "بيتكوين تنخفض إلى أقل من 60 ألف دولار وتتجه لتراجع شهري بنسبة 23%، وهو أسوأ أداء شهري لها منذ يونيو 2022.",
      "src_ar": "CNBC عربية",
-     "en": "The Egyptian Exchange's operations committee decides to split the small and medium company market into two lists, \"Riyada\" and \"Nile\", from 1 December.",
+     "en": "Bitcoin falls below 60,000 dollars and is heading for a 23% monthly decline, its worst month since June 2022.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "الكونغو تعلق صادرات الكوبالت الحيوي لصناعة البطاريات القابلة لإعادة الشحن.",
-     "src_ar": "العربية Business",
-     "en": "Congo suspends exports of cobalt, a metal vital to rechargeable batteries.",
-     "src_en": "Al Arabiya Business"
+     "ar": "إكس آر جي التابعة لأدنوك مع واي بي إف وإيني توافق على مشروع للغاز المسال في الأرجنتين بقيمة 51 مليار دولار.",
+     "src_ar": "غلف نيوز",
+     "en": "ADNOC's XRG, YPF and Eni approve a 51 billion dollar LNG project in Argentina.",
+     "src_en": "Gulf News"
     }
    ]
   },
