@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T05:00",
+ "id": "2026-11-30T06:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "5:00 AM",
- "cairo": "3:00 AM",
+ "uae": "6:00 AM",
+ "cairo": "4:00 AM",
  "sections": [
   {
    "title": {
@@ -14,27 +14,27 @@
    },
    "items": [
     {
-     "ar": "وزير الخارجية الروسي: مستعدون لاستقبال ممثلين أوروبيين في موسكو لإجراء مشاورات.",
-     "src_ar": "الجزيرة",
-     "en": "Russia's foreign minister says Moscow is ready to receive European representatives for consultations.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "وزير خارجية إسرائيل: يمكن استعادة العلاقات مع إسبانيا بعد خسارة سانشيز.",
+     "ar": "وزير الخزانة الأميركي: عملية «المنبوذ الاقتصادي» تقطع خطوط الإمداد المالية للنظام الإيراني، وسنواصل منع طهران من الحصول على الموارد المهددة للأمن العالمي.",
      "src_ar": "العربية",
-     "en": "Israel's foreign minister says relations with Spain can be restored after Sanchez's loss.",
+     "en": "The US Treasury secretary says the operation dubbed \"Economic Pariah\" is cutting the Iranian regime's financial supply lines, and that Washington will keep denying Tehran resources that threaten global security.",
      "src_en": "Al Arabiya"
     },
     {
-     "ar": "مراسل العربية: غارتان على ميليشيا الحوثي في مديريتي المضاربة ورأس العارة قرب لحج.",
+     "ar": "إعلام إسرائيلي عن مصادر: الانتشار التجريبي للقوة الدولية في غزة سيبدأ في يناير المقبل، وستساعد القوة في جمع سلاح حماس.",
      "src_ar": "العربية",
-     "en": "Al Arabiya's correspondent reports two strikes on Houthi militia in the Al-Madharibah and Ras al-Ara districts near Lahj.",
+     "en": "Israeli media, citing sources, say the pilot deployment of the international force in Gaza will begin next January and the force will help collect Hamas's weapons.",
      "src_en": "Al Arabiya"
     },
     {
-     "ar": "شينخوا: المركبة الصينية شنتشو-23 التي تقل ثلاثة رواد بينهم باكستاني تهبط في موقع دونغفنغ بشمال الصين.",
+     "ar": "شينخوا: زعيم كوريا الشمالية كيم جونغ أون سيزور بكين بدعوة من الرئيس الصيني شي جين بينغ.",
+     "src_ar": "العربية والجزيرة",
+     "en": "Xinhua says North Korean leader Kim Jong Un will visit Beijing at the invitation of Chinese President Xi Jinping.",
+     "src_en": "Al Arabiya and Al Jazeera"
+    },
+    {
+     "ar": "وزارة الدفاع الروسية تقول إن قواتها قصفت منشآت في مصنع للتبغ تابع لشركة فيليب موريس في مدينة خاركيف الأوكرانية.",
      "src_ar": "رويترز",
-     "en": "Xinhua says China's Shenzhou-23 spacecraft carrying three astronauts, including a Pakistani, has landed at the Dongfeng site in northern China.",
+     "en": "Russia's defence ministry says its forces struck facilities at a Philip Morris tobacco factory in the Ukrainian city of Kharkiv.",
      "src_en": "Reuters"
     }
    ]
@@ -44,14 +44,7 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": [
-    {
-     "ar": "مؤشر نيكاي 225 الياباني يرتفع نحو 1.15% في بداية التعاملات إلى 59387.77 نقطة، مقتربا من حاجز 60 ألف نقطة.",
-     "src_ar": "CNBC عربية",
-     "en": "Japan's Nikkei 225 rises about 1.15% in early trading to 59,387.77 points, close to the 60,000 mark.",
-     "src_en": "CNBC Arabia"
-    }
-   ]
+   "items": []
   },
   {
    "title": {
