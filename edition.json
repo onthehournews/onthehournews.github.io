@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T09:00",
+ "id": "2026-11-30T10:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "9:00 AM",
- "cairo": "7:00 AM",
+ "uae": "10:00 AM",
+ "cairo": "8:00 AM",
  "sections": [
   {
    "title": {
@@ -14,10 +14,28 @@
    },
    "items": [
     {
-     "ar": "رئيس السلفادور نجيب بوكيلة ينشر مشاهد لانتشار قواته في بورت أو برنس عاصمة هايتي، ويطالب عصابة مسلحة بإلقاء السلاح وتسليم أربعة فنيين طيران عسكري خُطفوا بعد كمين مسلح في أكتوبر.",
-     "src_ar": "الجزيرة",
-     "en": "El Salvador's president Nayib Bukele posts footage of his forces deployed in Port-au-Prince, the Haitian capital, and demands that an armed gang lay down its weapons and hand over four military-aviation technicians kidnapped after an armed ambush in October.",
-     "src_en": "Al Jazeera"
+     "ar": "روسيا تعلن استهداف محطات الطاقة الأوكرانية في سومي وريفني وسفينة شحن أوكرانية في البحر الأسود.",
+     "src_ar": "العربية عاجل",
+     "en": "Russia says it struck Ukrainian power stations in Sumy and Rivne and a Ukrainian cargo ship in the Black Sea.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "بولندا تعلق الرحلات الجوية بسبب الضربات الروسية على أوكرانيا.",
+     "src_ar": "العربية عاجل",
+     "en": "Poland suspends flights because of the Russian strikes on Ukraine.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "الرئيس الإندونيسي برابوو سوبيانتو يتهم قائدا سابقا للشرطة بالوقوف وراء مؤامرة لزعزعة استقرار الحكومة وإقالته و\"قتله\"، في أول تصريح مفصل عن اعتقال ستة مشتبه بهم بتهمة الخيانة.",
+     "src_ar": "رويترز",
+     "en": "Indonesia's president Prabowo Subianto accuses a former police chief of being behind a plot to destabilise the government, remove him and \"kill\" him, in his first detailed comments on the arrest of six suspects on treason charges.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "في يوم الشهيد، رئيس الدولة ومحمد بن راشد ومنصور بن زايد وحمدان بن محمد يوجهون رسائل تقدير لشهداء الإمارات وتضحياتهم.",
+     "src_ar": "وام والإمارات اليوم",
+     "en": "On UAE Commemoration Day, the UAE president and other leaders pay tribute to the country's martyrs and their sacrifices.",
+     "src_en": "WAM and Emarat Al Youm"
     }
    ]
   },
@@ -28,28 +46,28 @@
    },
    "items": [
     {
-     "ar": "إنفاق المصريين على الأدوية يتجاوز 5.5 مليار دولار في 11 شهرا، للمرة الأولى.",
-     "src_ar": "العربية Business والعربية مصر",
-     "en": "Egyptians' spending on medicines exceeds $5.5 billion in 11 months, a first.",
-     "src_en": "Al Arabiya Business and Al Arabiya Egypt"
+     "ar": "نشاط المصانع في الصين ينكمش للشهر الثاني على التوالي في نوفمبر، ومؤشر مديري المشتريات الصناعي الرسمي يسجل 49.4 نقطة.",
+     "src_ar": "CNBC عربية",
+     "en": "China's factory activity contracts for a second straight month in November, with the official manufacturing PMI at 49.4, reflecting weak domestic demand.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "البنك الدولي يتوقع ارتفاع أسعار السلع الغذائية 10% في 2026 و7% في 2027 بسبب الحروب والأوبئة والجفاف.",
+     "ar": "موجودات المركزي السعودي تلامس 504.4 مليار دولار في أكتوبر.",
      "src_ar": "العربية Business",
-     "en": "The World Bank expects food commodity prices to rise 10% in 2026 and 7% in 2027, citing wars, epidemics and drought.",
+     "en": "Saudi central bank assets reach about $504.4 billion in October.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "أبوظبي التنموية القابضة ADQ، المالكة نحو 98.93% من أسهم موانئ أبوظبي، تعلن المضي في الاستحواذ الإلزامي على جميع الأسهم المتبقية بعد انتهاء مدة الطعن القانونية دون حكم قضائي يمنع ذلك.",
+     "ar": "أوراسكوم كونستراكشون تعلن إتمام إدراج وبدء تداول 97.2 مليون سهم جديد في سوق أبوظبي والبورصة المصرية، أُصدرت ضمن الاندماج مع OCI.",
      "src_ar": "CNBC عربية",
-     "en": "ADQ, which owns about 98.93% of Abu Dhabi Ports shares, says it is proceeding with the mandatory acquisition of all remaining shares after the legal challenge period ended with no court ruling blocking it.",
+     "en": "Orascom Construction completes the listing and begins trading of 97.2 million new shares on the Abu Dhabi Securities Exchange and the Egyptian Exchange, issued in the merger with OCI.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "الذهب الفوري يرتفع 0.6% إلى 3666.61 دولار للأونصة لكنه يتجه لثالث انخفاض شهري على التوالي مع قوة الدولار وتزايد توقعات رفع الفائدة الأميركية.",
-     "src_ar": "CNBC عربية",
-     "en": "Spot gold rises 0.6% to $3,666.61 an ounce but is on course for a third straight monthly decline, pressured by a strong dollar and growing expectations of a US rate hike.",
-     "src_en": "CNBC Arabia"
+     "ar": "ترامب يعمل على تشريع جديد لإعادة إنتاج هوليوود من الخارج إلى الولايات المتحدة.",
+     "src_ar": "العربية Business",
+     "en": "Trump says he is working on legislation to bring film and TV production back to the US from overseas.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -58,7 +76,14 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "فيجي تحرز لقب سباعيات دبي للرجبي بفوز مثير في اللحظات الأخيرة.",
+     "src_ar": "غلف نيوز",
+     "en": "Fiji claim the Dubai Sevens title with a thrilling last-minute win.",
+     "src_en": "Gulf News"
+    }
+   ]
   }
  ]
 }
