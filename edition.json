@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T08:00",
+ "id": "2026-11-30T09:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "8:00 AM",
- "cairo": "6:00 AM",
+ "uae": "9:00 AM",
+ "cairo": "7:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,10 @@
    },
    "items": [
     {
-     "ar": "تحذير أميركي من تسونامي بعد زلزال بقوة 7.5 درجة قرب ألاسكا، ثم نظام التحذير الأميركي يقول إنه لا خطر من تسونامي على سواحل المحيط الهادئ في أميركا وكندا.",
-     "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
-     "en": "A US tsunami warning is issued after a magnitude 7.5 earthquake near Alaska, and the US warning system later says there is no tsunami danger for the Pacific coasts of the United States and Canada.",
-     "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
-    },
-    {
-     "ar": "يونهاب عن استخبارات كوريا الجنوبية: كيم جونغ أون سيسافر إلى الصين اليوم الاثنين، وسيول تتوقع أن ينسق رسالة إلى أميركا خلال الزيارة.",
-     "src_ar": "العربية",
-     "en": "Yonhap, citing South Korean intelligence, says Kim Jong Un will travel to China today, and Seoul expects him to coordinate a message to the United States during the visit.",
-     "src_en": "Al Arabiya"
-    },
-    {
-     "ar": "بدء محاكمة الرئيس الفلبيني السابق رودريغو دوتيرتي أمام المحكمة الجنائية الدولية، حيث يواجه ثلاث تهم بالتآمر لارتكاب جرائم قتل في إطار حربه على المخدرات.",
-     "src_ar": "غلف نيوز",
-     "en": "Former Philippine president Rodrigo Duterte's trial opens at the International Criminal Court, where he faces three counts of co-conspiring to commit murder as part of his war on drugs.",
-     "src_en": "Gulf News"
-    },
-    {
-     "ar": "مسؤول أوكراني: 5 إصابات في ضربة روسية على زابوريجيا.",
-     "src_ar": "العربية",
-     "en": "A Ukrainian official says 5 people were wounded in a Russian strike on Zaporizhzhia.",
-     "src_en": "Al Arabiya"
+     "ar": "رئيس السلفادور نجيب بوكيلة ينشر مشاهد لانتشار قواته في بورت أو برنس عاصمة هايتي، ويطالب عصابة مسلحة بإلقاء السلاح وتسليم أربعة فنيين طيران عسكري خُطفوا بعد كمين مسلح في أكتوبر.",
+     "src_ar": "الجزيرة",
+     "en": "El Salvador's president Nayib Bukele posts footage of his forces deployed in Port-au-Prince, the Haitian capital, and demands that an armed gang lay down its weapons and hand over four military-aviation technicians kidnapped after an armed ambush in October.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -46,10 +28,28 @@
    },
    "items": [
     {
-     "ar": "رويترز: شركة جيجابايت التايوانية تتتبع خوادم الذكاء الاصطناعي التي قيل إنها وُجدت في الصين إلى عميل ماليزي.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Taiwan's Gigabyte traces AI servers reportedly found in China to a Malaysian customer.",
-     "src_en": "Reuters"
+     "ar": "إنفاق المصريين على الأدوية يتجاوز 5.5 مليار دولار في 11 شهرا، للمرة الأولى.",
+     "src_ar": "العربية Business والعربية مصر",
+     "en": "Egyptians' spending on medicines exceeds $5.5 billion in 11 months, a first.",
+     "src_en": "Al Arabiya Business and Al Arabiya Egypt"
+    },
+    {
+     "ar": "البنك الدولي يتوقع ارتفاع أسعار السلع الغذائية 10% في 2026 و7% في 2027 بسبب الحروب والأوبئة والجفاف.",
+     "src_ar": "العربية Business",
+     "en": "The World Bank expects food commodity prices to rise 10% in 2026 and 7% in 2027, citing wars, epidemics and drought.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "أبوظبي التنموية القابضة ADQ، المالكة نحو 98.93% من أسهم موانئ أبوظبي، تعلن المضي في الاستحواذ الإلزامي على جميع الأسهم المتبقية بعد انتهاء مدة الطعن القانونية دون حكم قضائي يمنع ذلك.",
+     "src_ar": "CNBC عربية",
+     "en": "ADQ, which owns about 98.93% of Abu Dhabi Ports shares, says it is proceeding with the mandatory acquisition of all remaining shares after the legal challenge period ended with no court ruling blocking it.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "الذهب الفوري يرتفع 0.6% إلى 3666.61 دولار للأونصة لكنه يتجه لثالث انخفاض شهري على التوالي مع قوة الدولار وتزايد توقعات رفع الفائدة الأميركية.",
+     "src_ar": "CNBC عربية",
+     "en": "Spot gold rises 0.6% to $3,666.61 an ounce but is on course for a third straight monthly decline, pressured by a strong dollar and growing expectations of a US rate hike.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
