@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T21:00",
+ "id": "2026-11-30T22:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "9:00 PM",
- "cairo": "7:00 PM",
+ "uae": "10:00 PM",
+ "cairo": "8:00 PM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,27 @@
    },
    "items": [
     {
-     "ar": "وزير الداخلية المصري: نتجه إلى جعل الالتحاق بمدرسة لتعليم القيادة شرطا إلزاميا لاستخراج الرخصة، والمخالفات المرورية تجاوزت 35 مليون مخالفة منذ بداية العام.",
+     "ar": "السيسي: مدينة واحدة لديها عدد من سيارات الشرطة يعادل عدد سيارات الشرطة في مصر كلها، وموارد الدولة غير كافية والحل في تضافر جهود الدولة.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's interior minister says the government is moving to make attending a driving school mandatory to obtain a licence, and that traffic violations have passed 35 million since the start of the year.",
+     "en": "Sisi says one city has as many police cars as all of Egypt, that state resources are not enough, and that the answer is for all of the state's efforts to come together.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "وزيرة التنمية المحلية المصرية: الحكومة تنتهي من دراسة تعديلات جديدة على قانون التصالح في مخالفات البناء خلال أسبوع.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's local development minister says the government will finish studying new amendments to the building violations reconciliation law within a week.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "المتحدث باسم الخارجية الأوكرانية: نرفض التلميحات الإيرانية بشأن تورط أوكرانيا في الهجوم على الكويت.",
+     "ar": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي: أي هجوم جديد على إيران سيدمر شرايين الاقتصاد الأمريكي في المنطقة وستطال تداعياته الأسواق المالية والاقتصاد العالمي.",
      "src_ar": "الجزيرة",
-     "en": "Ukraine's foreign ministry spokesman says Kyiv rejects Iranian insinuations that Ukraine was involved in the attack on Kuwait.",
+     "en": "Iran's Supreme National Security Council secretary Mohsen Rezaei says renewed attacks on Iran would wreck the arteries of the American economy in the region, with repercussions reaching global markets and the world economy.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "عضو مجلس شورى الإخوان المسلمين للجزيرة: الجماعة اتخذت قرارا نهائيا بعدم الصراع على الحكم أو المنافسة الحزبية في مصر.",
+     "ar": "ملادينوف يكشف عن برنامج تعافي في غزة مدته 6 أشهر بكلفة نحو 2.45 مليار دولار، ويقول إن إعادة الإعمار واسعة النطاق مرهونة بتقدم في نزع السلاح.",
      "src_ar": "الجزيرة",
-     "en": "A member of the Muslim Brotherhood's shura council tells Al Jazeera that the group has made a final decision not to compete for power or in party politics in Egypt.",
+     "en": "Mladenov unveils a six-month recovery programme for Gaza costing about 2.45 billion dollars, and says large-scale reconstruction depends on progress on disarmament.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "رويترز: آيزنكوت يقترب من تشكيل حكومة ائتلافية، لكنه لم ينجح بعد في إبرام اتفاقات مع شركاء رئيسيين يحتاج إلى دعمهم للإطاحة بنتنياهو.",
+     "ar": "الرئيس الفلبيني السابق دوتيرتي يدفع بأنه غير مذنب في قضايا قتل في حملته على المخدرات مع بدء محاكمته أمام المحكمة الجنائية الدولية.",
      "src_ar": "رويترز",
-     "en": "Reuters reports that Eisenkot is close to forming a coalition government but has not yet sealed deals with key partners whose support he needs to unseat Netanyahu.",
+     "en": "Former Philippine president Duterte pleads not guilty over drug war killings as his ICC trial begins.",
      "src_en": "Reuters"
     }
    ]
@@ -52,27 +46,21 @@
    },
    "items": [
     {
-     "ar": "وزارة النفط العراقية تنفي التحرك نحو تعليق عضوية العراق في أوبك أو الانسحاب منها، وتقول إنه لم يتعرض لأي ضغوط من أي دولة، وذلك بعد تقرير لرويترز عن دراسة العراق هذه الخطوة.",
-     "src_ar": "العربية Business وCNBC عربية",
-     "en": "Iraq's oil ministry denies moving to suspend Iraq's OPEC membership or withdraw from the group and says it faced no pressure from any country, after a Reuters report that Iraq was considering the step.",
-     "src_en": "Al Arabiya Business and CNBC Arabia"
+     "ar": "وزير الطاقة السعودي لـ CNBC عربية: أوبك لن تتفكك، والعمل المشترك لا يزال له قيمة وتماسكنا في أوبك ضروري لاستقرار السوق.",
+     "src_ar": "CNBC عربية ورويترز",
+     "en": "Saudi energy minister tells CNBC Arabia that OPEC will not break up, that joint work still has value, and that OPEC's cohesion is essential for market stability.",
+     "src_en": "CNBC Arabia and Reuters"
     },
     {
-     "ar": "صافي تعاملات المستثمرين الأجانب في أذون الخزانة المصرية يسجل شراء بنحو 2.6 مليار دولار في نوفمبر في السوق الثانوية، مقابل صافي بيع نحو 3.5 مليار دولار في أكتوبر.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Foreign investors' net dealings in Egyptian treasury bills show net buying of about 2.6 billion dollars in November in the secondary market, against net selling of about 3.5 billion dollars in October.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "إسرائيل تعتزم نشر أكثر من 200 ألف وحدة معالجة رسومات متقدمة من إنفيديا بحلول 2030 ضمن توسع كبير في مراكز بيانات الذكاء الاصطناعي.",
+     "src_ar": "العربية Business",
+     "en": "Israel plans to deploy more than 200,000 advanced Nvidia graphics processing units by 2030 as part of a big expansion of AI data centres.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "البنك المركزي المصري يبيع سندات خزانة بنحو 25.61 مليار جنيه، بزيادة 35% عن السيولة المستهدفة البالغة 19 مليار جنيه.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's central bank sells about 25.61 billion pounds of treasury bonds, 35% above the targeted 19 billion pounds.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "تارجا تتفق على شراء كينيتيك في صفقة بقيمة 13.3 مليار دولار تعزز معالجة الغاز في حوض بيرميان.",
+     "ar": "زلزال قوي يضرب جنوب المكسيك وشركة بيميكس توقف بعض وحدات التكرير.",
      "src_ar": "رويترز",
-     "en": "Targa agrees a 13.3 billion dollar deal for Kinetik, boosting its Permian gas processing.",
+     "en": "A powerful earthquake hits southern Mexico, and Pemex halts some refinery units.",
      "src_en": "Reuters"
     }
    ]
@@ -84,10 +72,16 @@
    },
    "items": [
     {
-     "ar": "الزمالك سيفتقد مهاجمه الفلسطيني عدي الدباغ في ثلاث مباريات مهمة بعد إصابته في العضلة الضامة.",
+     "ar": "صلاح يصنع هدف التقدم، وطرابزون سبور يفوز على جوزتيبي للمرة الثامنة تواليا ويرتقي مؤقتا إلى صدارة الدوري التركي برصيد 31 نقطة.",
      "src_ar": "فيل جول",
-     "en": "Zamalek will be without Palestinian striker Oday Dabbagh for three important matches after a groin muscle injury.",
+     "en": "Salah sets up the opening goal as Trabzonspor beat Goztepe for an eighth straight league win and move top of the Turkish league on 31 points for now.",
      "src_en": "FilGoal"
+    },
+    {
+     "ar": "المغرب يفوز على تشيلي 4-1 ويتأهل إلى دور الـ16 في كأس العالم للناشئين تحت 17 عاما، ويلاقي البرازيل في الدور المقبل.",
+     "src_ar": "فيل جول وبي إن سبورتس",
+     "en": "Morocco beat Chile 4-1 to reach the last 16 of the Under-17 World Cup, where they will face Brazil.",
+     "src_en": "FilGoal and beIN SPORTS"
     }
    ]
   }
