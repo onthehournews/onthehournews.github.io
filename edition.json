@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T10:00",
+ "id": "2026-11-30T11:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "10:00 AM",
- "cairo": "8:00 AM",
+ "uae": "11:00 AM",
+ "cairo": "9:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,34 @@
    },
    "items": [
     {
-     "ar": "روسيا تعلن استهداف محطات الطاقة الأوكرانية في سومي وريفني وسفينة شحن أوكرانية في البحر الأسود.",
-     "src_ar": "العربية عاجل",
-     "en": "Russia says it struck Ukrainian power stations in Sumy and Rivne and a Ukrainian cargo ship in the Black Sea.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "المتحدث باسم رئاسة مجلس الوزراء المصري: نعمل على تعديلات في قانون المرور بالتنسيق مع وزارة العدل، وسيتم تشديد الإجراءات.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt's cabinet spokesman says the government is working on amendments to the traffic law in coordination with the Justice Ministry, and that measures will be tightened.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "بولندا تعلق الرحلات الجوية بسبب الضربات الروسية على أوكرانيا.",
-     "src_ar": "العربية عاجل",
-     "en": "Poland suspends flights because of the Russian strikes on Ukraine.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "هيئة البث الإسرائيلية: نفتالي بينيت رئيس حزب \"بياحد\" واصل محادثاته مع نتنياهو حتى بعد انهيار المفاوضات بين نتنياهو وآيزنكوت أمس.",
+     "src_ar": "الجزيرة",
+     "en": "Israel's public broadcaster says Naftali Bennett, head of the Yachad party, continued talks with Netanyahu even after negotiations between Netanyahu and Eisenkot collapsed yesterday.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "الرئيس الإندونيسي برابوو سوبيانتو يتهم قائدا سابقا للشرطة بالوقوف وراء مؤامرة لزعزعة استقرار الحكومة وإقالته و\"قتله\"، في أول تصريح مفصل عن اعتقال ستة مشتبه بهم بتهمة الخيانة.",
-     "src_ar": "رويترز",
-     "en": "Indonesia's president Prabowo Subianto accuses a former police chief of being behind a plot to destabilise the government, remove him and \"kill\" him, in his first detailed comments on the arrest of six suspects on treason charges.",
-     "src_en": "Reuters"
+     "ar": "ترامب يسخر من خسارة سانشيز في الانتخابات الإسبانية ويقول إنه يستحق الهزيمة.",
+     "src_ar": "CNBC عربية",
+     "en": "Trump mocks Sanchez's defeat in Spain's election, saying he deserved to lose.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "في يوم الشهيد، رئيس الدولة ومحمد بن راشد ومنصور بن زايد وحمدان بن محمد يوجهون رسائل تقدير لشهداء الإمارات وتضحياتهم.",
-     "src_ar": "وام والإمارات اليوم",
-     "en": "On UAE Commemoration Day, the UAE president and other leaders pay tribute to the country's martyrs and their sacrifices.",
-     "src_en": "WAM and Emarat Al Youm"
+     "ar": "رئيس الدولة يأمر بالإفراج عن 3943 نزيلا من المؤسسات العقابية والإصلاحية بمناسبة عيد الاتحاد الـ55.",
+     "src_ar": "وام",
+     "en": "The UAE president orders the release of 3,943 inmates from penal and correctional institutions on the occasion of the 55th National Day.",
+     "src_en": "WAM"
+    },
+    {
+     "ar": "القضاء العراقي يحكم بالسجن المؤبد على 7 متطرفين فرنسيين، بينهم رجل تبنى هجوم نيس عام 2016.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "An Iraqi court sentences seven French extremists to life in prison, including a man who claimed the 2016 Nice attack.",
+     "src_en": "Sky News Arabia"
     }
    ]
   },
@@ -46,27 +52,27 @@
    },
    "items": [
     {
-     "ar": "نشاط المصانع في الصين ينكمش للشهر الثاني على التوالي في نوفمبر، ومؤشر مديري المشتريات الصناعي الرسمي يسجل 49.4 نقطة.",
+     "ar": "مصر تقلص عدد شحنات الغاز المسال 75% في ديسمبر مع قفزة الأسعار العالمية.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Egypt cuts its number of LNG cargoes by 75% in December as global prices jump.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "الدولار يحوم قرب أعلى مستوى في 20 شهرا بدعم رهانات التشدد من الفيدرالي وانتعاش الذكاء الاصطناعي.",
+     "src_ar": "رويترز",
+     "en": "The dollar hovers near a 20-month high on the AI rally and hawkish Fed bets.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "إس آند بي تؤكد التصنيف الائتماني للكويت عند AA-.",
      "src_ar": "CNBC عربية",
-     "en": "China's factory activity contracts for a second straight month in November, with the official manufacturing PMI at 49.4, reflecting weak domestic demand.",
+     "en": "S&P affirms Kuwait's credit rating at AA-.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "موجودات المركزي السعودي تلامس 504.4 مليار دولار في أكتوبر.",
+     "ar": "مؤشر سوق دبي يواصل الارتفاع ويتداول عند أعلى مستوى منذ فبراير الماضي، مع ارتفاع جماعي للمؤشرات الإماراتية والكويتية في مستهل الجلسة.",
      "src_ar": "العربية Business",
-     "en": "Saudi central bank assets reach about $504.4 billion in October.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "أوراسكوم كونستراكشون تعلن إتمام إدراج وبدء تداول 97.2 مليون سهم جديد في سوق أبوظبي والبورصة المصرية، أُصدرت ضمن الاندماج مع OCI.",
-     "src_ar": "CNBC عربية",
-     "en": "Orascom Construction completes the listing and begins trading of 97.2 million new shares on the Abu Dhabi Securities Exchange and the Egyptian Exchange, issued in the merger with OCI.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "ترامب يعمل على تشريع جديد لإعادة إنتاج هوليوود من الخارج إلى الولايات المتحدة.",
-     "src_ar": "العربية Business",
-     "en": "Trump says he is working on legislation to bring film and TV production back to the US from overseas.",
+     "en": "Dubai's market index keeps rising and trades at its highest since February, with UAE and Kuwaiti indices up across the board at the open.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -76,14 +82,7 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": [
-    {
-     "ar": "فيجي تحرز لقب سباعيات دبي للرجبي بفوز مثير في اللحظات الأخيرة.",
-     "src_ar": "غلف نيوز",
-     "en": "Fiji claim the Dubai Sevens title with a thrilling last-minute win.",
-     "src_en": "Gulf News"
-    }
-   ]
+   "items": []
   }
  ]
 }
