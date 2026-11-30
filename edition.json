@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T07:00",
+ "id": "2026-11-30T08:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,28 @@
    },
    "items": [
     {
-     "ar": "القيادة المركزية الأميركية: قواتنا ضربت زورقا إيرانيا مسيّرا حاول زرع ألغام بحرية في مضيق هرمز يوم 29 نوفمبر، ومسارات العبور الرئيسية لا تزال خالية من الألغام.",
+     "ar": "تحذير أميركي من تسونامي بعد زلزال بقوة 7.5 درجة قرب ألاسكا، ثم نظام التحذير الأميركي يقول إنه لا خطر من تسونامي على سواحل المحيط الهادئ في أميركا وكندا.",
      "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
-     "en": "US Central Command says its forces struck an Iranian unmanned vessel that tried to lay sea mines in the Strait of Hormuz on 29 November, and that the main transit lanes remain free of mines.",
+     "en": "A US tsunami warning is issued after a magnitude 7.5 earthquake near Alaska, and the US warning system later says there is no tsunami danger for the Pacific coasts of the United States and Canada.",
      "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
     },
     {
-     "ar": "القيادة المركزية الأميركية: أكثر من 4000 سفينة تجارية عبرت هرمز خلال الأشهر الأخيرة تحت حمايتنا، بينها ناقلات تحمل نحو ملياري برميل، وقصفنا في أغسطس منصتي إطلاق في جزيرة لارك كانتا تحملان صواريخ بألغام بحرية.",
-     "src_ar": "العربية وسكاي نيوز عربية والجزيرة",
-     "en": "US Central Command says more than 4,000 commercial ships crossed Hormuz in recent months under its protection, including tankers carrying about 2 billion barrels, and that it struck two launch platforms on Larak island in August that held missiles carrying sea mines.",
-     "src_en": "Al Arabiya, Sky News Arabia and Al Jazeera"
+     "ar": "يونهاب عن استخبارات كوريا الجنوبية: كيم جونغ أون سيسافر إلى الصين اليوم الاثنين، وسيول تتوقع أن ينسق رسالة إلى أميركا خلال الزيارة.",
+     "src_ar": "العربية",
+     "en": "Yonhap, citing South Korean intelligence, says Kim Jong Un will travel to China today, and Seoul expects him to coordinate a message to the United States during the visit.",
+     "src_en": "Al Arabiya"
     },
     {
-     "ar": "رويترز: الحكومة الإسرائيلية الانتقالية وافقت على الانتشار الأولي لقوة متعددة الجنسيات في غزة، لكن بتفويض أضيق من الوارد في قرار مجلس الأمن الدولي.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Israel's caretaker government approved the initial deployment of a multinational force to Gaza, but under a narrower mandate than the one set out in the UN Security Council resolution.",
-     "src_en": "Reuters"
+     "ar": "بدء محاكمة الرئيس الفلبيني السابق رودريغو دوتيرتي أمام المحكمة الجنائية الدولية، حيث يواجه ثلاث تهم بالتآمر لارتكاب جرائم قتل في إطار حربه على المخدرات.",
+     "src_ar": "غلف نيوز",
+     "en": "Former Philippine president Rodrigo Duterte's trial opens at the International Criminal Court, where he faces three counts of co-conspiring to commit murder as part of his war on drugs.",
+     "src_en": "Gulf News"
     },
     {
-     "ar": "آيزنكوت يبدأ مفاوضات مكثفة مع أحزاب ياحد والديمقراطيين ويهدوت هتوراة لتشكيل حكومة بعد فشل محادثات حكومة الوحدة مع نتنياهو، والسفير الأميركي هاكابي يقول إن واشنطن ستكون شريكا لأي طرف يشكل الحكومة.",
-     "src_ar": "الجزيرة",
-     "en": "Eisenkot begins intensive talks with the Yachad, Democrats and United Torah Judaism parties to form a government after unity-government talks with Netanyahu failed, while US ambassador Mike Huckabee says Washington will partner with whoever forms the government.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "غارات إسرائيلية بالمسيّرات تستهدف مخيم الشاطئ وحي النصر غربي مدينة غزة.",
-     "src_ar": "الجزيرة",
-     "en": "Israeli drone strikes target the Shati camp and the Nasr district in western Gaza City.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "رويترز: الدول الأعضاء الـ125 في المحكمة الجنائية الدولية تناقش هذا الأسبوع سبل تأجيل أو تخفيف عقوبات أميركية مقررة قد تعرقل عمل المحكمة.",
-     "src_ar": "رويترز",
-     "en": "Reuters: the International Criminal Court's 125 member states discuss this week ways to delay or soften planned US sanctions that could hamper the court's work.",
-     "src_en": "Reuters"
+     "ar": "مسؤول أوكراني: 5 إصابات في ضربة روسية على زابوريجيا.",
+     "src_ar": "العربية",
+     "en": "A Ukrainian official says 5 people were wounded in a Russian strike on Zaporizhzhia.",
+     "src_en": "Al Arabiya"
     }
    ]
   },
@@ -58,10 +46,10 @@
    },
    "items": [
     {
-     "ar": "النفط يتجه لأول خسارة شهرية في 5 أشهر، وبرنت وغرب تكساس يسجلان خسائر قرابة 20% في نوفمبر رغم تصاعد التوترات في الشرق الأوسط.",
-     "src_ar": "CNBC عربية",
-     "en": "Oil is heading for its first monthly loss in five months, with Brent and WTI down nearly 20% in November despite rising Middle East tensions.",
-     "src_en": "CNBC Arabia"
+     "ar": "رويترز: شركة جيجابايت التايوانية تتتبع خوادم الذكاء الاصطناعي التي قيل إنها وُجدت في الصين إلى عميل ماليزي.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Taiwan's Gigabyte traces AI servers reportedly found in China to a Malaysian customer.",
+     "src_en": "Reuters"
     }
    ]
   },
