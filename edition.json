@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T11:00",
+ "id": "2026-11-30T12:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "11:00 AM",
- "cairo": "9:00 AM",
+ "uae": "12:00 PM",
+ "cairo": "10:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "المتحدث باسم رئاسة مجلس الوزراء المصري: نعمل على تعديلات في قانون المرور بالتنسيق مع وزارة العدل، وسيتم تشديد الإجراءات.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's cabinet spokesman says the government is working on amendments to the traffic law in coordination with the Justice Ministry, and that measures will be tightened.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "إيران تحذر من استهداف مراكز بيانات الذكاء الاصطناعي المرتبطة بالولايات المتحدة، وتزعم أن الضربات قد تسبب أزمة اقتصادية أسوأ من الكساد الكبير.",
+     "src_ar": "غلف نيوز",
+     "en": "Iran warns of targeting US-linked AI data centres, claiming strikes could trigger an economic crisis worse than the Great Depression, Gulf News reports.",
+     "src_en": "Gulf News"
     },
     {
-     "ar": "هيئة البث الإسرائيلية: نفتالي بينيت رئيس حزب \"بياحد\" واصل محادثاته مع نتنياهو حتى بعد انهيار المفاوضات بين نتنياهو وآيزنكوت أمس.",
+     "ar": "الخارجية الإيرانية: أجهزة \"ستارلينك\" التي تتم مصادرتها \"غنائم مشروعة\"، والجهة التي تسيطر عليها هي صاحبة القرار بشأن كيفية التصرف فيها.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Iran's foreign ministry says seized Starlink devices are \"legitimate spoils\" and that whoever controls them alone decides how to dispose of them.",
+     "src_en": "Sky News Arabia"
+    },
+    {
+     "ar": "حماس: موافقة الاحتلال على إدخال قوة دولية إلى غزة يجب ألا تصرف الأنظار عن الالتزامات الأساسية لاتفاق وقف إطلاق النار.",
      "src_ar": "الجزيرة",
-     "en": "Israel's public broadcaster says Naftali Bennett, head of the Yachad party, continued talks with Netanyahu even after negotiations between Netanyahu and Eisenkot collapsed yesterday.",
+     "en": "Hamas says Israel's approval for an international force to enter Gaza must not distract from the core commitments of the ceasefire agreement.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "ترامب يسخر من خسارة سانشيز في الانتخابات الإسبانية ويقول إنه يستحق الهزيمة.",
-     "src_ar": "CNBC عربية",
-     "en": "Trump mocks Sanchez's defeat in Spain's election, saying he deserved to lose.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "رئيس الدولة يأمر بالإفراج عن 3943 نزيلا من المؤسسات العقابية والإصلاحية بمناسبة عيد الاتحاد الـ55.",
+     "ar": "حاكم عجمان يأمر بالإفراج عن 343 نزيلا وحاكم الشارقة عن 472 نزيلا بمناسبة عيد الاتحاد الـ55.",
      "src_ar": "وام",
-     "en": "The UAE president orders the release of 3,943 inmates from penal and correctional institutions on the occasion of the 55th National Day.",
+     "en": "The rulers of Ajman and Sharjah order the release of 343 and 472 inmates respectively on the occasion of the 55th National Day.",
      "src_en": "WAM"
     },
     {
-     "ar": "القضاء العراقي يحكم بالسجن المؤبد على 7 متطرفين فرنسيين، بينهم رجل تبنى هجوم نيس عام 2016.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "An Iraqi court sentences seven French extremists to life in prison, including a man who claimed the 2016 Nice attack.",
-     "src_en": "Sky News Arabia"
+     "ar": "اعتداءات المستوطنين في الضفة الغربية ترتفع إلى نحو 1200 اعتداء حتى نوفمبر، بحسب ما نقلته صحيفة تايمز أوف إسرائيل.",
+     "src_ar": "الجزيرة",
+     "en": "Settler attacks in the West Bank rise to about 1,200 so far this year through November, according to the Times of Israel.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -52,28 +52,28 @@
    },
    "items": [
     {
-     "ar": "مصر تقلص عدد شحنات الغاز المسال 75% في ديسمبر مع قفزة الأسعار العالمية.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt cuts its number of LNG cargoes by 75% in December as global prices jump.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "الدولار يحوم قرب أعلى مستوى في 20 شهرا بدعم رهانات التشدد من الفيدرالي وانتعاش الذكاء الاصطناعي.",
+     "ar": "نائب رئيس الوزراء العراقي لشؤون الطاقة: التباحث مستمر مع أوبك لزيادة حصة إنتاج العراق إلى 5.9 مليون برميل يوميا.",
      "src_ar": "رويترز",
-     "en": "The dollar hovers near a 20-month high on the AI rally and hawkish Fed bets.",
+     "en": "Iraq's deputy prime minister for energy says talks with OPEC continue on raising Iraq's production quota to 5.9 million barrels per day.",
      "src_en": "Reuters"
     },
     {
-     "ar": "إس آند بي تؤكد التصنيف الائتماني للكويت عند AA-.",
-     "src_ar": "CNBC عربية",
-     "en": "S&P affirms Kuwait's credit rating at AA-.",
-     "src_en": "CNBC Arabia"
+     "ar": "أرباح البنوك السعودية ترتفع 4% خلال 10 أشهر إلى 23.7 مليار دولار.",
+     "src_ar": "العربية Business",
+     "en": "Saudi banks' profits rise 4% in 10 months to $23.7 billion.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "مؤشر سوق دبي يواصل الارتفاع ويتداول عند أعلى مستوى منذ فبراير الماضي، مع ارتفاع جماعي للمؤشرات الإماراتية والكويتية في مستهل الجلسة.",
-     "src_ar": "العربية Business",
-     "en": "Dubai's market index keeps rising and trades at its highest since February, with UAE and Kuwaiti indices up across the board at the open.",
-     "src_en": "Al Arabiya Business"
+     "ar": "الإمارات تعلن انخفاض أسعار الوقود لشهر ديسمبر 2026.",
+     "src_ar": "الإمارات اليوم",
+     "en": "The UAE announces a drop in fuel prices for December 2026.",
+     "src_en": "Emarat Al Youm"
+    },
+    {
+     "ar": "الشركة العمانية للغاز الطبيعي المسال تعلن خططا لزيادة طاقتها الإنتاجية إلى 13 مليون طن سنويا بحلول 2030.",
+     "src_ar": "CNBC عربية",
+     "en": "Oman LNG announces plans to raise its production capacity to 13 million tonnes a year by 2030.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -82,7 +82,14 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "كريستيانو رونالدو الابن يستعد للانضمام إلى تدريبات الفريق الأول للنصر، في خطوة تقرب حلم والده باللعب إلى جانبه.",
+     "src_ar": "غلف نيوز",
+     "en": "Cristiano Ronaldo Jr is set to join Al Nassr's first-team training, bringing his father's dream of playing alongside him a step closer.",
+     "src_en": "Gulf News"
+    }
+   ]
   }
  ]
 }
