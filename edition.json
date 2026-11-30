@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T12:00",
+ "id": "2026-11-30T13:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "12:00 PM",
- "cairo": "10:00 AM",
+ "uae": "1:00 PM",
+ "cairo": "11:00 AM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,33 @@
    },
    "items": [
     {
-     "ar": "إيران تحذر من استهداف مراكز بيانات الذكاء الاصطناعي المرتبطة بالولايات المتحدة، وتزعم أن الضربات قد تسبب أزمة اقتصادية أسوأ من الكساد الكبير.",
-     "src_ar": "غلف نيوز",
-     "en": "Iran warns of targeting US-linked AI data centres, claiming strikes could trigger an economic crisis worse than the Great Depression, Gulf News reports.",
-     "src_en": "Gulf News"
-    },
-    {
-     "ar": "الخارجية الإيرانية: أجهزة \"ستارلينك\" التي تتم مصادرتها \"غنائم مشروعة\"، والجهة التي تسيطر عليها هي صاحبة القرار بشأن كيفية التصرف فيها.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Iran's foreign ministry says seized Starlink devices are \"legitimate spoils\" and that whoever controls them alone decides how to dispose of them.",
-     "src_en": "Sky News Arabia"
-    },
-    {
-     "ar": "حماس: موافقة الاحتلال على إدخال قوة دولية إلى غزة يجب ألا تصرف الأنظار عن الالتزامات الأساسية لاتفاق وقف إطلاق النار.",
+     "ar": "وزير خارجية إستونيا للجزيرة: سنغلق حدودنا مع روسيا اعتبارا من 1 ديسمبر بسبب الهجمات التخريبية التي ارتكبتها، ونائب وزير الخارجية الروسي يقول إن موسكو ستأخذ أعمال إستونيا العدائية بعين الاعتبار في تخطيطها العسكري.",
      "src_ar": "الجزيرة",
-     "en": "Hamas says Israel's approval for an international force to enter Gaza must not distract from the core commitments of the ceasefire agreement.",
+     "en": "Estonia's foreign minister tells Al Jazeera the country will close its border with Russia from 1 December over sabotage attacks he blames on Russia, and Russia's deputy foreign minister says Moscow will factor Estonia's hostile actions into its military planning.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "حاكم عجمان يأمر بالإفراج عن 343 نزيلا وحاكم الشارقة عن 472 نزيلا بمناسبة عيد الاتحاد الـ55.",
-     "src_ar": "وام",
-     "en": "The rulers of Ajman and Sharjah order the release of 343 and 472 inmates respectively on the occasion of the 55th National Day.",
-     "src_en": "WAM"
+     "ar": "حاكم بيلغورود الروسية: مقتل 4 أشخاص وإصابة 9 آخرين في هجمات أوكرانية.",
+     "src_ar": "الجزيرة",
+     "en": "The governor of Russia's Belgorod region says 4 people were killed and 9 wounded in Ukrainian attacks.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "اعتداءات المستوطنين في الضفة الغربية ترتفع إلى نحو 1200 اعتداء حتى نوفمبر، بحسب ما نقلته صحيفة تايمز أوف إسرائيل.",
+     "ar": "مجلس الأمن الدولي يعقد جلسة اليوم لبحث تطورات خطة السلام في غزة.",
      "src_ar": "الجزيرة",
-     "en": "Settler attacks in the West Bank rise to about 1,200 so far this year through November, according to the Times of Israel.",
+     "en": "The UN Security Council holds a session today on developments in the Gaza peace plan.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الرئيس الفرنسي السابق نيكولا ساركوزي يواجه احتمال العودة إلى السجن، إذ تصدر محكمة استئناف في باريس حكمها بشأن إدانة سابقة بالتواطؤ الجنائي في محاولات جمع تمويل لحملته من ليبيا.",
+     "src_ar": "رويترز",
+     "en": "Former French president Nicolas Sarkozy faces the prospect of a return to prison as a Paris appeals court rules on a prior conviction for criminal conspiracy over attempts to raise campaign funds from Libya.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "المنظمة الدولية للهجرة: أكثر من 250 ألف شخص نزحوا من إقليم النيل الأزرق في السودان بين يناير ونوفمبر بسبب انعدام الأمن.",
+     "src_ar": "الجزيرة",
+     "en": "The International Organization for Migration says more than 250,000 people fled Sudan's Blue Nile region between January and November because of insecurity.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -52,28 +52,28 @@
    },
    "items": [
     {
-     "ar": "نائب رئيس الوزراء العراقي لشؤون الطاقة: التباحث مستمر مع أوبك لزيادة حصة إنتاج العراق إلى 5.9 مليون برميل يوميا.",
-     "src_ar": "رويترز",
-     "en": "Iraq's deputy prime minister for energy says talks with OPEC continue on raising Iraq's production quota to 5.9 million barrels per day.",
-     "src_en": "Reuters"
+     "ar": "المؤشرات المصرية في المنطقة الخضراء في مستهل جلسة الاثنين، ومؤشر إي جي إكس 30 يرتفع نحو 0.32% ليقترب من 51 ألف نقطة.",
+     "src_ar": "CNBC عربية",
+     "en": "Egyptian indices are in the green at the open on Monday, with the EGX30 up about 0.32% and close to 51,000 points.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "أرباح البنوك السعودية ترتفع 4% خلال 10 أشهر إلى 23.7 مليار دولار.",
+     "ar": "وزير الطاقة السعودي: خط أنابيب شرق-غرب عاد للعمل بسرعة قياسية بعد استهدافه، وقيمة الاتفاقيات في ملتقى \"نوطّن ونصدّر\" تبلغ 510 مليارات ريال.",
      "src_ar": "العربية Business",
-     "en": "Saudi banks' profits rise 4% in 10 months to $23.7 billion.",
+     "en": "Saudi Energy Minister says the East-West pipeline returned to service in record time after being targeted, and that the agreements marked at the localisation forum are worth 510 billion riyals.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "الإمارات تعلن انخفاض أسعار الوقود لشهر ديسمبر 2026.",
-     "src_ar": "الإمارات اليوم",
-     "en": "The UAE announces a drop in fuel prices for December 2026.",
-     "src_en": "Emarat Al Youm"
+     "ar": "شركة تسويق النفط العراقية سومو تؤجل شحن نحو 30 مليون برميل من خام البصرة من نوفمبر إلى أوائل ديسمبر، بحسب مسؤولين ومصادر تجارية.",
+     "src_ar": "رويترز",
+     "en": "Iraq's oil marketing company SOMO has postponed shipping about 30 million barrels of Basra crude from November to early December, according to officials and trade sources.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "الشركة العمانية للغاز الطبيعي المسال تعلن خططا لزيادة طاقتها الإنتاجية إلى 13 مليون طن سنويا بحلول 2030.",
-     "src_ar": "CNBC عربية",
-     "en": "Oman LNG announces plans to raise its production capacity to 13 million tonnes a year by 2030.",
-     "src_en": "CNBC Arabia"
+     "ar": "مؤشر السوق السعودي يتجاوز 10100 نقطة مسجلا أعلى مستوى في 7 جلسات.",
+     "src_ar": "العربية Business",
+     "en": "The Saudi market index passes 10,100 points, its highest level in 7 sessions.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -84,10 +84,10 @@
    },
    "items": [
     {
-     "ar": "كريستيانو رونالدو الابن يستعد للانضمام إلى تدريبات الفريق الأول للنصر، في خطوة تقرب حلم والده باللعب إلى جانبه.",
-     "src_ar": "غلف نيوز",
-     "en": "Cristiano Ronaldo Jr is set to join Al Nassr's first-team training, bringing his father's dream of playing alongside him a step closer.",
-     "src_en": "Gulf News"
+     "ar": "الجواد \"الموجي\" يتوج بطلا لكأس رئيس الدولة للخيول العربية في ختام النسخة الـ33 بمصر.",
+     "src_ar": "وام",
+     "en": "The horse \"Al Mogy\" wins the UAE President's Cup for Arabian Horses at the close of the 33rd edition in Egypt.",
+     "src_en": "WAM"
     }
    ]
   }
