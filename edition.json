@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T19:00",
+ "id": "2026-11-30T20:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "7:00 PM",
- "cairo": "5:00 PM",
+ "uae": "8:00 PM",
+ "cairo": "6:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,34 @@
    },
    "items": [
     {
-     "ar": "بوتين يتصل بالرئيس السيسي ويقدم التعازي في ضحايا حادث الدائري بالوراق، ويبحثان تعزيز الشراكة الاستراتيجية وتطورات الأزمة الأوكرانية.",
-     "src_ar": "العربية مصر",
-     "en": "Putin phones President Sisi to offer condolences over the Warraq ring road crash victims, and the two discuss strengthening their strategic partnership and developments in the Ukraine crisis.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "مسؤول أميركي في مجلس السلام: الانتشار الأولي في غزة سيركز على تأمين الطرق وتجهيز البنية التحتية لنزع السلاح، مع إنشاء قاعدة مؤقتة في رفح، والقوة الدولية توصلت لاتفاقات مع المغرب وكوسوفو وألبانيا وقد تنضم إليها كازاخستان وأوغندا وبوروندي.",
+     "src_ar": "العربية عاجل",
+     "en": "A US Board of Peace official says the initial deployment in Gaza will focus on securing roads and preparing infrastructure for disarmament, with a temporary base in Rafah, and that the international force has reached agreements with Morocco, Kosovo and Albania and may be joined by Kazakhstan, Uganda and Burundi.",
+     "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "رئيس مجلس النواب المصري يخصص جلسة الغد لمناقشة تداعيات حادث الوراق بحضور الوزراء المعنيين.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's House speaker sets aside tomorrow's plenary session to discuss the fallout from the Warraq crash, with the relevant ministers attending.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "ملادينوف يبلغ مجلس الأمن أن توقيع إسرائيل على اتفاقية القوات يقربنا من العمل الفعلي لنزع السلاح، وأن لجنة إدارة غزة ليست بديلا عن السلطة الفلسطينية، ووكيلة الأمين العام للأمم المتحدة تقول إن غزة جزء لا يتجزأ من الدولة الفلسطينية وإن إسرائيل تسيطر على ثلثي القطاع.",
+     "src_ar": "سكاي نيوز عربية والجزيرة",
+     "en": "Mladenov tells the Security Council that Israel signing the status-of-forces agreement brings work on disarmament closer and that Gaza's administration committee is not a substitute for the Palestinian Authority, while a UN under-secretary-general says Gaza is an integral part of the Palestinian state and that Israel controls two-thirds of the strip.",
+     "src_en": "Sky News Arabia and Al Jazeera"
     },
     {
-     "ar": "هيئة عمليات التجارة البحرية البريطانية: بلاغ بإصابة ناقلة نفط بجسم مجهول على بعد 6 أميال شمال خصب في سلطنة عمان.",
-     "src_ar": "الجزيرة",
-     "en": "Britain's maritime trade operations body reports an oil tanker hit by an unidentified object 6 miles north of Khasab, Oman.",
-     "src_en": "Al Jazeera"
+     "ar": "مسؤول إيراني كبير في الطيران المدني: تركيا علقت رحلات بعض شركات الطيران الإيرانية من مطاراتها وإليها، ما قيد أحد أهم مسارات النقل الجوي لطهران.",
+     "src_ar": "رويترز",
+     "en": "A senior Iranian civil aviation official says Turkey has suspended flights by some Iranian airlines to and from its airports, restricting one of Tehran's most important air routes.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "آيزنكوت يقول في رسالة إلى بينيت إنه وصل إلى طريق مسدود في مفاوضات تشكيل حكومة وحدة.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Eisenkot says in a message to Bennett that he has reached a dead end in negotiations to form a unity government.",
-     "src_en": "Sky News Arabia"
+     "ar": "الرئيس السنغالي يقول إنه مستعد لحل الجمعية الوطنية في ظل أزمة الميزانية مع النواب.",
+     "src_ar": "رويترز",
+     "en": "Senegal's president says he is ready to dissolve the National Assembly amid a budget standoff with lawmakers.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "محكمة الاستئناف في باريس تحكم على الرئيس الفرنسي الأسبق ساركوزي بالسجن خمس سنوات.",
-     "src_ar": "رويترز وسكاي نيوز عربية",
-     "en": "A Paris appeals court sentences former French president Sarkozy to five years in prison.",
-     "src_en": "Reuters and Sky News Arabia"
-    },
-    {
-     "ar": "مسؤول في البيت الأبيض: ترامب يلتقي اليوم كبار أعضاء مجلس السلام لبحث نشر قوة دولية في غزة.",
-     "src_ar": "الجزيرة وسكاي نيوز عربية",
-     "en": "A White House official says Trump meets senior Board of Peace members today to discuss deploying an international force in Gaza.",
-     "src_en": "Al Jazeera and Sky News Arabia"
+     "ar": "جامعة بلجيكية تقول إنها منحت أكرم إمام أوغلو، رئيس بلدية إسطنبول المسجون، شهادة جامعية قد تساعده في الترشح للرئاسة بعد أن ألغت جامعة إسطنبول شهادته.",
+     "src_ar": "رويترز",
+     "en": "A Belgian university says it has awarded jailed Istanbul mayor Ekrem Imamoglu a degree that could help him run for president, after Istanbul University annulled his degree.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -58,28 +52,22 @@
    },
    "items": [
     {
-     "ar": "مصفاة دانغوتي النيجيرية تجمع ملياري و50 مليون دولار في أكبر طرح عام أولي في إفريقيا بعد زيادة حجم الطرح 30% لتلبية الطلب.",
-     "src_ar": "الجزيرة",
-     "en": "Nigeria's Dangote refinery raises 2.05 billion dollars in Africa's biggest initial public offering, after upsizing the deal by 30% to meet demand.",
-     "src_en": "Al Jazeera"
+     "ar": "البنك الدولي: الاقتصاد المصري يوفر نحو 600 ألف فرصة عمل سنويا مقابل 1.3 مليون داخل إلى سوق العمل كل عام، رغم متوسط نمو بلغ 4.4% خلال عقدين.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "The World Bank says Egypt's economy creates about 600,000 jobs a year against 1.3 million people entering the labour market annually, despite average growth of 4.4% over two decades.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "استطلاع لرويترز: من المتوقع أن تخفض السعودية سعر البيع الرسمي للعربي الخفيف إلى آسيا للشهر الثالث على التوالي في يناير.",
+     "ar": "نمو الناتج المحلي الهندي يتجاوز التوقعات مع استمرار إنفاق المستهلكين.",
      "src_ar": "رويترز",
-     "en": "A Reuters poll expects Saudi Arabia to cut the official selling price of Arab Light crude to Asia for a third straight month in January.",
+     "en": "India's GDP growth beats forecasts as consumers keep spending.",
      "src_en": "Reuters"
     },
     {
-     "ar": "بيتكوين تنخفض إلى أقل من 60 ألف دولار وتتجه لتراجع شهري بنسبة 23%، وهو أسوأ أداء شهري لها منذ يونيو 2022.",
-     "src_ar": "CNBC عربية",
-     "en": "Bitcoin falls below 60,000 dollars and is heading for a 23% monthly decline, its worst month since June 2022.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "إكس آر جي التابعة لأدنوك مع واي بي إف وإيني توافق على مشروع للغاز المسال في الأرجنتين بقيمة 51 مليار دولار.",
-     "src_ar": "غلف نيوز",
-     "en": "ADNOC's XRG, YPF and Eni approve a 51 billion dollar LNG project in Argentina.",
-     "src_en": "Gulf News"
+     "ar": "موانئ السعودية تضيف خدمة شحن ملاحية جديدة تربط ميناء جدة بميناء السخنة في مصر.",
+     "src_ar": "العربية Business وCNBC عربية",
+     "en": "Saudi Arabia's ports authority Mawani adds a new shipping service linking Jeddah port to Sokhna port in Egypt.",
+     "src_en": "Al Arabiya Business and CNBC Arabia"
     }
    ]
   },
@@ -88,7 +76,20 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "المنتخب البلجيكي يعبر إلى دور الـ16 لكأس العالم للناشئين تحت 17 عاما بعد فوزه 2-0 على نظيره السعودي.",
+     "src_ar": "بي إن سبورتس",
+     "en": "Belgium reach the round of 16 at the Under-17 World Cup after beating Saudi Arabia 2-0.",
+     "src_en": "beIN SPORTS"
+    },
+    {
+     "ar": "باير ليفركوزن يمدد عقد الدولي الجزائري إبراهيم مازا حتى عام 2031.",
+     "src_ar": "بي إن سبورتس",
+     "en": "Bayer Leverkusen extend the contract of Algeria international Ibrahim Maza until 2031.",
+     "src_en": "beIN SPORTS"
+    }
+   ]
   }
  ]
 }
