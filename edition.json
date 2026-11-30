@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T03:00",
+ "id": "2026-11-30T04:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "3:00 AM",
- "cairo": "1:00 AM",
+ "uae": "4:00 AM",
+ "cairo": "2:00 AM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,10 @@
    },
    "items": [
     {
-     "ar": "الانتخابات الإسبانية: بعد فرز نحو 90% من الأصوات يحصد الحزب الشعبي 132 مقعدا وفوكس 53 مقعدا، ورئيس الوزراء بيدرو سانشيز يقر بالهزيمة باتصال مع زعيم الحزب الشعبي.",
+     "ar": "بعد فوز حزبه في الانتخابات الإسبانية، زعيم الحزب الشعبي ألبرتو نونييث فييخو يقول: نريد تغييرا شاملا، وسانشيز يصف الليلة بالحزينة ويتعهد بالعودة إلى الحكم قريبا، وترمب يعلق بأن سانشيز يستحق الخسارة.",
      "src_ar": "الجزيرة والعربية",
-     "en": "Spain's election: with about 90% of votes counted, the People's Party wins 132 seats and Vox 53, and Prime Minister Pedro Sanchez concedes defeat in a call to the People's Party leader.",
+     "en": "After his party's win in Spain's election, People's Party leader Alberto Nunez Feijoo says: we want a comprehensive change, Sanchez calls the night a sad one and vows to return to government soon, and Trump comments that Sanchez deserves to lose.",
      "src_en": "Al Jazeera and Al Arabiya"
-    },
-    {
-     "ar": "وزير الخارجية المصري يدين الاعتداءات الحوثية ويؤكد التضامن مع السعودية خلال اتصال مع نظيره السعودي.",
-     "src_ar": "العربية مصر والعربية",
-     "en": "Egypt's foreign minister condemns the Houthi attacks and stresses solidarity with Saudi Arabia in a call with his Saudi counterpart.",
-     "src_en": "Al Arabiya Egypt and Al Arabiya"
-    },
-    {
-     "ar": "هيئة البث الإسرائيلية: الكابينت يبحث السماح لعناصر من الشرطة الفلسطينية في غزة بالسفر إلى مصر لتلقي تدريبات، ضمن إجراءات لتسريع تنفيذ خطة ترمب.",
-     "src_ar": "العربية مصر",
-     "en": "Israel's Broadcasting Authority says the security cabinet is discussing allowing Palestinian police officers in Gaza to travel to Egypt for training, as part of steps to speed up Trump's plan.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "اللجنة المصرية في غزة تنشر فرق طوارئ وآليات ميدانية لمواجهة تداعيات المنخفض الجوي ومساندة النازحين.",
-     "src_ar": "العربية مصر",
-     "en": "The Egyptian committee in Gaza deploys field emergency teams and equipment to deal with the effects of the weather depression and support displaced people.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "ممثلو ادعاء عسكريون في إسرائيل يطالبون بإعدام فلسطيني متهم بقتل رجل إسرائيلي في الضفة الغربية، في أول قضية بموجب قانون معدل يجعل الإعدام العقوبة الطبيعية.",
-     "src_ar": "رويترز",
-     "en": "Israeli military prosecutors demand the death penalty for a Palestinian accused of killing an Israeli man in the West Bank, in the first case under an amended law that makes execution the default punishment.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز نقلا عن تلفزيون روسيا البيضاء: الكرملين يقول إن الدول الأوروبية تعرقل جهود السلام في أوكرانيا برفضها التفاوض مباشرة مع روسيا ودعوتها إلى إرسال وحدات عسكرية للإشراف على التسوية.",
-     "src_ar": "رويترز",
-     "en": "Reuters, citing Belarus state TV: the Kremlin says European countries are obstructing peace efforts in Ukraine by refusing to negotiate directly with Russia and by calling for military units to help oversee a settlement.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -56,7 +26,20 @@
     "ar": "اقتصاد",
     "en": "Economy"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "العقود الآجلة لناسداك 100 ترتفع نحو 0.3% مع بداية أسبوع حافل بالبيانات، بعد مكاسب أسبوعية قوية في الأسواق الأميركية.",
+     "src_ar": "CNBC عربية",
+     "en": "Nasdaq 100 futures rise about 0.3% at the start of a week heavy with data, after strong weekly gains in US markets.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "الذهب يرتفع أكثر من 1% في المعاملات الفورية إلى 3690.58 دولار للأونصة، والبلاتين يقفز أكثر من 3% إلى 907.05 دولار.",
+     "src_ar": "CNBC عربية",
+     "en": "Spot gold rises more than 1% to $3,690.58 an ounce, and platinum jumps more than 3% to $907.05.",
+     "src_en": "CNBC Arabia"
+    }
+   ]
   },
   {
    "title": {
@@ -65,16 +48,16 @@
    },
    "items": [
     {
-     "ar": "فرنسا تتغلب على جنوب أفريقيا وتتوج بلقب بطولة الأمم الافتتاحية بتجربة متأخرة.",
+     "ar": "راست يفوز بسباق التعرج في كيلينغتون، وشيفرين تبلغ حاجز المئة منصة تتويج في مسيرتها.",
      "src_ar": "رويترز",
-     "en": "France beat South Africa to win the inaugural Nations Championship with a late try.",
+     "en": "Rast wins the Killington slalom as Mikaela Shiffrin reaches the milestone of 100 podiums.",
      "src_en": "Reuters"
     },
     {
-     "ar": "منتخب عمان يبلغ نهائيات كأس العالم لكرة القدم الشاطئية للمرة السابعة في تاريخه.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Oman reach the Beach Soccer World Cup finals for the seventh time in their history.",
-     "src_en": "beIN SPORTS"
+     "ar": "أمين جويري يسجل هدفه السادس في ست مباريات ويقود مرسيليا للفوز 2-0 على أوكسير والتقدم إلى المركز الثالث في الدوري الفرنسي.",
+     "src_ar": "رويترز",
+     "en": "Amine Gouiri scores his sixth goal in six games to lead Marseille to a 2-0 win at Auxerre and up to third place in Ligue 1.",
+     "src_en": "Reuters"
     }
    ]
   }
