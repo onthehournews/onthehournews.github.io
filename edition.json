@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T15:00",
+ "id": "2026-11-30T16:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "3:00 PM",
- "cairo": "1:00 PM",
+ "uae": "4:00 PM",
+ "cairo": "2:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "ترامب لأكسيوس: على إسرائيل ألا تهاجم إيران قبل تشكيل حكومة جديدة، ولم يمنح نتنياهو الضوء الأخضر لشن ضربات جديدة، ويشكك في زعم نتنياهو بأن تطوير إيران لأسلحة كيميائية وشيك.",
-     "src_ar": "أكسيوس عبر الجزيرة وسكاي نيوز عربية",
-     "en": "Trump tells Axios that Israel should not attack Iran before it forms a new government, that he did not give Netanyahu a green light for new strikes, and that he doubts Netanyahu's claim that Iran's chemical weapons development is imminent.",
-     "src_en": "Axios, via Al Jazeera and Sky News Arabia"
+     "ar": "هيئة عمليات التجارة البحرية البريطانية: ناقلة وقاطرة تعرضتا لضربات بمقذوفات لم تتحدد طبيعتها في واقعتين منفصلتين في مضيق هرمز، بحسب تقارير وردتها متأخرة.",
+     "src_ar": "رويترز",
+     "en": "Britain's maritime trade operations body says, citing late reports, that a tanker and a tug were hit by projectiles of unidentified origin in two separate incidents in the Strait of Hormuz.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "وسائل إعلام إسبانية: سانشيز يستقيل من منصب الأمين العام للحزب الاشتراكي بعد خسارة الانتخابات.",
-     "src_ar": "العربية عاجل",
-     "en": "Spanish media report that Sanchez is resigning as secretary-general of the Socialist Party after losing the election.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "37 نائبا ينسحبون من الجلسة العامة لمجلس النواب المصري احتجاجا على تأجيل مناقشة تداعيات حادث الطريق الدائري بالوراق إلى جلسة الغد.",
+     "src_ar": "العربية مصر",
+     "en": "37 members of Egypt's House of Representatives walk out of the plenary session in protest at postponing the discussion of the Warraq ring road crash to tomorrow's session.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "وزارة الصحة بغزة: منظمة الصحة العالمية أبلغتنا بوقف تزويد المستشفيات ومراكز الرعاية بالوقود من 2 ديسمبر، وهو ما ينذر بتوقف الخدمات الطبية.",
-     "src_ar": "الجزيرة",
-     "en": "Gaza's health ministry says the World Health Organization told it fuel supplies to hospitals and care centres will stop from 2 December, warning that medical services could shut down.",
-     "src_en": "Al Jazeera"
+     "ar": "الرئيس السيسي: حادث الطريق الدائري كان مؤلما وتألمت شخصيا على إثره.",
+     "src_ar": "العربية مصر",
+     "en": "President Sisi says the ring road accident was painful and that he was personally pained by it.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "برنامج الأغذية العالمي: التصعيد في اليمن منذ شهرين أجبر 370 ألف شخص على النزوح، ومليون شخص في 5 محافظات تحت الحصار الحوثي، و5.4 مليون يمني يعانون انعدام الأمن الغذائي.",
-     "src_ar": "العربية عاجل",
-     "en": "The World Food Programme says two months of escalation in Yemen have forced 370,000 people to flee, that a million people in five governorates are under a Houthi siege, and that 5.4 million Yemenis face food insecurity.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "مكتب نتنياهو: ما نشر عن مضمون المحادثة مع آيزنكوت بشأن إيران \"تقارير كاذبة تماما\"، وحزب يشار بقيادة آيزنكوت يدعم تصريحات ترامب بشأن التوصل إلى أوسع توافق وطني قبل الحرب.",
+     "src_ar": "العربية عاجل والجزيرة",
+     "en": "Netanyahu's office calls reports on the content of his conversation with Eisenkot about Iran \"completely false\", while Eisenkot's Yashar party backs Trump's remarks on reaching the broadest national consensus before war.",
+     "src_en": "Al Arabiya Breaking News and Al Jazeera"
     },
     {
-     "ar": "مصرع 26 شخصا على الأقل وإصابة 12 آخرين إثر اصطدام شاحنة محملة بالحصى بحافلة ركاب في ولاية ماديا براديش وسط الهند.",
-     "src_ar": "الجزيرة",
-     "en": "At least 26 people are killed and 12 injured when a gravel-laden truck hits a passenger bus in India's central state of Madhya Pradesh.",
-     "src_en": "Al Jazeera"
+     "ar": "مصدر لسكاي نيوز عربية: فرنسا ستقدم مشروع قرار في يناير إلى مجلس الأمن يعدل وتيرة انسحاب يونيفيل، ويبقي وحدات فرنسية وإيطالية وألمانية جنوبي لبنان حتى يونيو 2027.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "A source tells Sky News Arabia that France will submit a draft resolution to the Security Council in January adjusting the pace of UNIFIL's withdrawal and keeping French, Italian and German units in south Lebanon until June 2027.",
+     "src_en": "Sky News Arabia"
     }
    ]
   },
@@ -52,28 +52,28 @@
    },
    "items": [
     {
-     "ar": "سعر الدولار في مصر يسجل تراجعا جديدا مع تذبذب العملة الأميركية حول 54 جنيها، وأعلى سعر في بنك أبوظبي الإسلامي 54.60 جنيه للشراء.",
-     "src_ar": "العربية مصر",
-     "en": "The dollar slips again in Egypt, hovering around 54 pounds, with Abu Dhabi Islamic Bank's highest rate at 54.60 pounds to buy.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "وزير النقل المصري: نعمل على استكمال خطة لإنشاء 3000 كيلومتر من شبكة النقل الأخضر المستدام، تضم مشروعات مترو الأنفاق والقطارات السريعة ومترو الإسكندرية.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's transport minister says the government is working to complete a plan for 3,000 km of sustainable green transport network, including metro projects, high-speed trains and an Alexandria metro.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "بيان مشترك: اليابان تعتزم شراء ما يصل إلى 8 ملايين برميل من النفط الخام من الإمارات لدعم احتياطيها الاستراتيجي.",
-     "src_ar": "CNBC عربية",
-     "en": "In a joint statement, Japan says it plans to buy up to 8 million barrels of crude oil from the UAE to bolster its strategic reserve.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "سهم تسلا يكسب نحو 2% بعد تقارير عن اقتراب اندماج الشركة مع سبيس إكس.",
+     "ar": "تغطية الطرح العام لـ\"مصر لتأمينات الحياة\" 40 مرة قبل ساعتين من نهاية الاكتتاب.",
      "src_ar": "العربية Business",
-     "en": "Tesla shares gain about 2% after reports that a merger with SpaceX is drawing closer.",
+     "en": "Misr Life Insurance's public offering is covered 40 times two hours before subscription closes.",
      "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "مؤشر سوق دبي المالي يسجل مكاسب بأكثر من 17% خلال شهر نوفمبر.",
+     "src_ar": "العربية Business",
+     "en": "Dubai's financial market index gains more than 17% in November.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "سيمنس إنرجي توقع صفقة بـ1.4 مليار يورو لتوريد معدات لشبكات الكهرباء في السعودية.",
+     "src_ar": "العربية Business",
+     "en": "Siemens Energy signs a 1.4 billion euro deal to supply equipment for power grids in Saudi Arabia.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "روسيا، أكبر مصدر للديزل المنقول بحرا في العالم سابقا، تتجه إلى زيادة واردات الوقود من الهند وتركيا والمغرب مع تفاقم النقص المحلي جراء الهجمات الأوكرانية بالمسيرات.",
+     "src_ar": "CNBC عربية",
+     "en": "Russia, formerly the world's largest seaborne diesel exporter, is set to raise fuel imports from India, Turkey and Morocco as domestic shortages worsen after Ukrainian drone attacks.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -84,10 +84,10 @@
    },
    "items": [
     {
-     "ar": "جارود بوين لاعب وست هام يغيب لمدة تصل إلى 3 أشهر بسبب الإصابة.",
-     "src_ar": "فيل جول",
-     "en": "West Ham's Jarrod Bowen will be out for up to three months with an injury.",
-     "src_en": "FilGoal"
+     "ar": "الاتحاد الدولي لألعاب القوى يختار البرازيلي أليسون دوس سانتوس والأميركية ماساي راسل أفضل رياضي ورياضية في العالم لهذا العام.",
+     "src_ar": "رويترز",
+     "en": "World Athletics names Brazil's Alison dos Santos and America's Masai Russell the world's best male and female athletes of the year.",
+     "src_en": "Reuters"
     }
    ]
   }
