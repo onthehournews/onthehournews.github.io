@@ -1,11 +1,11 @@
 {
- "id": "2026-11-30T04:00",
+ "id": "2026-11-30T05:00",
  "date": {
   "ar": "الاثنين 30 نوفمبر 2026",
   "en": "Monday 30 November 2026"
  },
- "uae": "4:00 AM",
- "cairo": "2:00 AM",
+ "uae": "5:00 AM",
+ "cairo": "3:00 AM",
  "sections": [
   {
    "title": {
@@ -14,10 +14,28 @@
    },
    "items": [
     {
-     "ar": "بعد فوز حزبه في الانتخابات الإسبانية، زعيم الحزب الشعبي ألبرتو نونييث فييخو يقول: نريد تغييرا شاملا، وسانشيز يصف الليلة بالحزينة ويتعهد بالعودة إلى الحكم قريبا، وترمب يعلق بأن سانشيز يستحق الخسارة.",
-     "src_ar": "الجزيرة والعربية",
-     "en": "After his party's win in Spain's election, People's Party leader Alberto Nunez Feijoo says: we want a comprehensive change, Sanchez calls the night a sad one and vows to return to government soon, and Trump comments that Sanchez deserves to lose.",
-     "src_en": "Al Jazeera and Al Arabiya"
+     "ar": "وزير الخارجية الروسي: مستعدون لاستقبال ممثلين أوروبيين في موسكو لإجراء مشاورات.",
+     "src_ar": "الجزيرة",
+     "en": "Russia's foreign minister says Moscow is ready to receive European representatives for consultations.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزير خارجية إسرائيل: يمكن استعادة العلاقات مع إسبانيا بعد خسارة سانشيز.",
+     "src_ar": "العربية",
+     "en": "Israel's foreign minister says relations with Spain can be restored after Sanchez's loss.",
+     "src_en": "Al Arabiya"
+    },
+    {
+     "ar": "مراسل العربية: غارتان على ميليشيا الحوثي في مديريتي المضاربة ورأس العارة قرب لحج.",
+     "src_ar": "العربية",
+     "en": "Al Arabiya's correspondent reports two strikes on Houthi militia in the Al-Madharibah and Ras al-Ara districts near Lahj.",
+     "src_en": "Al Arabiya"
+    },
+    {
+     "ar": "شينخوا: المركبة الصينية شنتشو-23 التي تقل ثلاثة رواد بينهم باكستاني تهبط في موقع دونغفنغ بشمال الصين.",
+     "src_ar": "رويترز",
+     "en": "Xinhua says China's Shenzhou-23 spacecraft carrying three astronauts, including a Pakistani, has landed at the Dongfeng site in northern China.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -28,15 +46,9 @@
    },
    "items": [
     {
-     "ar": "العقود الآجلة لناسداك 100 ترتفع نحو 0.3% مع بداية أسبوع حافل بالبيانات، بعد مكاسب أسبوعية قوية في الأسواق الأميركية.",
+     "ar": "مؤشر نيكاي 225 الياباني يرتفع نحو 1.15% في بداية التعاملات إلى 59387.77 نقطة، مقتربا من حاجز 60 ألف نقطة.",
      "src_ar": "CNBC عربية",
-     "en": "Nasdaq 100 futures rise about 0.3% at the start of a week heavy with data, after strong weekly gains in US markets.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "الذهب يرتفع أكثر من 1% في المعاملات الفورية إلى 3690.58 دولار للأونصة، والبلاتين يقفز أكثر من 3% إلى 907.05 دولار.",
-     "src_ar": "CNBC عربية",
-     "en": "Spot gold rises more than 1% to $3,690.58 an ounce, and platinum jumps more than 3% to $907.05.",
+     "en": "Japan's Nikkei 225 rises about 1.15% in early trading to 59,387.77 points, close to the 60,000 mark.",
      "src_en": "CNBC Arabia"
     }
    ]
@@ -46,20 +58,7 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": [
-    {
-     "ar": "راست يفوز بسباق التعرج في كيلينغتون، وشيفرين تبلغ حاجز المئة منصة تتويج في مسيرتها.",
-     "src_ar": "رويترز",
-     "en": "Rast wins the Killington slalom as Mikaela Shiffrin reaches the milestone of 100 podiums.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "أمين جويري يسجل هدفه السادس في ست مباريات ويقود مرسيليا للفوز 2-0 على أوكسير والتقدم إلى المركز الثالث في الدوري الفرنسي.",
-     "src_ar": "رويترز",
-     "en": "Amine Gouiri scores his sixth goal in six games to lead Marseille to a 2-0 win at Auxerre and up to third place in Ligue 1.",
-     "src_en": "Reuters"
-    }
-   ]
+   "items": []
   }
  ]
 }
