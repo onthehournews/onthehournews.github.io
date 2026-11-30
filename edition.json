@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T01:00",
+ "id": "2026-12-01T02:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "1:00 AM",
- "cairo": "11:00 PM",
+ "uae": "2:00 AM",
+ "cairo": "12:00 AM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,21 @@
    },
    "items": [
     {
-     "ar": "نتنياهو وسموتريتش يدعوان أنصارهما إلى التظاهر أمام الكنيست غدا لعرقلة تشكيل الحكومة.",
-     "src_ar": "العربية عاجل",
-     "en": "Netanyahu and Smotrich call on their supporters to demonstrate outside the Knesset tomorrow to obstruct the formation of a government.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "وزير الخزانة الأمريكي: بنك سباه الإيراني الذي يخدم القوات المسلحة انهار بعد عقوبات بريطانية وأممية، وسنواصل أقصى الضغوط على إيران ونعتزم مزيدا من عمليات الإغلاق والمصادرة بحق بنوك إيرانية خلال أسبوعين.",
+     "src_ar": "الجزيرة وسكاي نيوز عربية",
+     "en": "The US Treasury secretary says Iran's Sepah bank, which serves the armed forces, collapsed after British and UN sanctions, that Washington will keep up maximum pressure on Iran, and that more closures and seizures of Iranian banks are planned within two weeks.",
+     "src_en": "Al Jazeera and Sky News Arabia"
     },
     {
-     "ar": "رئيس القائمة المشتركة أحمد الطيبي للعربية: نريد تسهيل مهمة آيزنكوت وإنجاح تشكيل حكومة برئاسته، وسحبنا توقيعنا من مشروع قانون يعتبر حماس منظمة إرهابية.",
-     "src_ar": "العربية عاجل",
-     "en": "Joint List leader Ahmad Tibi tells Al Arabiya that his bloc wants to ease Eisenkot's task and see a government under him succeed, and that it withdrew its signature from a bill designating Hamas a terrorist organisation.",
-     "src_en": "Al Arabiya Breaking News"
-    },
-    {
-     "ar": "المتحدث باسم حماس يصف مطالبة ملادينوف بوقف الأنشطة العسكرية في غزة بالتضليل، ويؤكد أن الاحتلال يواصل عملياته مقابل التزام الفصائل.",
+     "ar": "الرئيس الإيراني بزشكيان يرفض اقتراحا من وزير الطاقة بقطع الكهرباء عن المصانع المتعثرة في سداد مستحقاتها.",
      "src_ar": "الجزيرة",
-     "en": "A Hamas spokesman calls Mladenov's demand to stop military activity in Gaza misleading, saying Israel is continuing its operations while the factions are keeping their commitments.",
+     "en": "Iranian President Pezeshkian rejects an energy minister's proposal to cut electricity to factories that are behind on their payments.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الحوثيون يعلنون استهداف محطة للغاز في خميس مشيط جنوبي السعودية، والدفاع المدني السعودي يطلق إنذارا مبكرا للتحذير من خطر في نجران وظهران الجنوب.",
-     "src_ar": "الجزيرة",
-     "en": "The Houthis say they targeted a gas station in Khamis Mushait in southern Saudi Arabia, and Saudi civil defence issues an early warning of danger in Najran and Dhahran al-Janub.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "شرطة ألمانيا تحتجز طالبا أردنيا عمره 22 عاما بعد منشورات على مواقع التواصل دفعت السلطات إلى اعتباره تهديدا خطيرا، وأغلقت سوق عيد الميلاد في مدينة ترير مؤقتا.",
+     "ar": "رئيس وزراء بريطانيا: حذرت من أن قدرات الذكاء الاصطناعي قد تتطور بوتيرة أسرع من قدرة البشر على الإشراف عليها والتحكم فيها، ما ينذر بمخاطر وقوع أضرار جسيمة.",
      "src_ar": "رويترز",
-     "en": "German police detain a 22-year-old Jordanian student after social media posts led authorities to see him as a serious threat, prompting a temporary closure of the Christmas market in Trier.",
+     "en": "Britain's prime minister says he has warned that AI capabilities could advance faster than humans can oversee and control them, raising the risk of serious harm.",
      "src_en": "Reuters"
     }
    ]
@@ -52,28 +40,34 @@
    },
    "items": [
     {
-     "ar": "تغطية الطرح العام لأسهم مصر لتأمينات الحياة تبلغ نحو 54 مرة بعد إغلاق الاكتتاب أمام الأفراد، وسعر الطرح النهائي 12.8 جنيه، والتداول المتوقع الخميس 3 ديسمبر.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Misr Life Insurance's public offering is covered about 54 times as the retail subscription closes at a final price of 12.8 pounds a share, with trading expected on Thursday 3 December.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "وول ستريت تغلق على ارتفاع جماعي، وناسداك يصعد نحو 1.45% بقيادة أسهم الذكاء الاصطناعي وعودة ألفابت إلى الارتفاع.",
+     "src_ar": "CNBC عربية ورويترز",
+     "en": "Wall Street ends higher across the board, with the Nasdaq up about 1.45%, led by a rebound in Alphabet and other AI stocks.",
+     "src_en": "CNBC Arabia and Reuters"
     },
     {
-     "ar": "متوسط سعر الفائدة على ديون الخزانة الأمريكية يبلغ 3.6%، وهو الأعلى منذ 2009، وفق وزارة الخزانة الأمريكية.",
+     "ar": "إنفيديا تعلن إجراءات إضافية لضمان الامتثال لقيود تصدير الرقائق، وتقول إنها ستلزم الشركات التي تعمل برقائقها بالامتثال لتفتيش وزارة التجارة الأمريكية.",
+     "src_ar": "العربية عاجل",
+     "en": "Nvidia announces extra steps to comply with chip export restrictions and says it will require companies running its chips to comply with US Commerce Department inspections.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "البنوك الأمريكية تواجه خسائر غير محققة بقيمة 486 مليار دولار، وهو أعلى مستوى لها منذ أكثر من عامين، وفق Barchart.",
      "src_ar": "CNBC عربية",
-     "en": "The average interest rate on US Treasury debt reaches 3.6%, the highest since 2009, according to the US Treasury Department.",
+     "en": "US banks face unrealised losses of 486 billion dollars, their highest in more than two years, according to Barchart.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "الأسهم الأوروبية تتكبد خسائر شبه جماعية في نوفمبر، وستوكس 600 ينخفض نحو 0.44% إلى 643.92 نقطة وداكس الألماني يخسر نحو 1.72%.",
-     "src_ar": "CNBC عربية",
-     "en": "European stocks post near-universal losses in November, with the Stoxx 600 down about 0.44% to 643.92 points and Germany's DAX down about 1.72%.",
-     "src_en": "CNBC Arabia"
+     "ar": "مصادر لرويترز: وحدتا الحوسبة السحابية لأمازون ومايكروسوفت ستخضعان لقواعد الاتحاد الأوروبي الجديدة الأشد على شركات التكنولوجيا الكبرى.",
+     "src_ar": "رويترز",
+     "en": "Sources tell Reuters that Amazon's and Microsoft's cloud units will fall under the EU's new, tougher gatekeeper rules for Big Tech.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "وكالات أمريكية تحذر الشركات الأمريكية من تدهور كبير في بيئة الأعمال داخل الصين بعد الرسوم الجمركية الجديدة.",
-     "src_ar": "العربية Business",
-     "en": "US government agencies warn American companies of a significant deterioration in the business environment in China after the new US tariffs.",
-     "src_en": "Al Arabiya Business"
+     "ar": "وزير البترول المصري الأسبق: استثمار 5 مليارات دولار يرفع إنتاج الغاز المحلي إلى 5 مليارات قدم مكعبة يوميا بنهاية 2027.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's former petroleum minister says a 5 billion dollar investment would lift domestic gas output to 5 billion cubic feet a day by the end of 2027.",
+     "src_en": "Al Arabiya Egypt"
     }
    ]
   },
@@ -84,9 +78,9 @@
    },
    "items": [
     {
-     "ar": "غلطة سراي المتصدر يفقد نقطتين بالتعادل 1-1 مع مضيفه بشيكتاش في قمة الجولة 13 من الدوري التركي.",
+     "ar": "ميلان يفوز على كالياري 1-0 في الدوري الإيطالي.",
      "src_ar": "بي إن سبورتس",
-     "en": "Leaders Galatasaray drop two points in a 1-1 draw away at Besiktas in the round 13 derby of the Turkish league.",
+     "en": "Milan beat Cagliari 1-0 in Serie A.",
      "src_en": "beIN SPORTS"
     }
    ]
