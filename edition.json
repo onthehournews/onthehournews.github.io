@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T06:00",
+ "id": "2026-12-01T07:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "6:00 AM",
- "cairo": "4:00 AM",
+ "uae": "7:00 AM",
+ "cairo": "5:00 AM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,46 @@
    },
    "items": [
     {
-     "ar": "كوشنر: على حماس وإسرائيل الوفاء بالتزاماتهما، بما في ذلك نزع سلاح حماس بشكل دائم وقابل للتحقق، والآن هو الوقت المناسب للانتقال إلى مرحلة التنفيذ في خطة السلام بغزة.",
-     "src_ar": "الجزيرة والعربية عاجل",
-     "en": "Kushner says Hamas and Israel must meet their commitments, including permanent and verifiable disarmament of Hamas, and that now is the time to move to the implementation phase of the Gaza peace plan.",
-     "src_en": "Al Jazeera and Al Arabiya Breaking News"
-    },
-    {
-     "ar": "الحكومة الكندية: رصدنا نشاطا غير مصرح به داخل شبكاتنا خلال الأسابيع الماضية، يبدو أنه ناجم عن جهات تهديد سيبراني خبيثة، ويعتمد على أدوات ذكاء اصطناعي.",
-     "src_ar": "الجزيرة والعربية عاجل",
-     "en": "The Canadian government says it detected unauthorised activity inside its networks over the past several weeks, apparently by malicious cyber threat actors using artificial intelligence tools.",
-     "src_en": "Al Jazeera and Al Arabiya Breaking News"
-    },
-    {
-     "ar": "العربية: روسيا تقترح وقفا لإطلاق النار لإصلاح خط كهرباء بمحطة زابوريجيا.",
+     "ar": "وول ستريت جورنال: إيران تهاجم القاطرات البحرية العاملة في مضيق هرمز لردع فرق الإنقاذ، وبيانات كبلر تظهر 55 هجوما إيرانيا على السفن منذ بداية أكتوبر و146 حادثا بحريا في المضيق منذ بدء الصراع.",
      "src_ar": "العربية عاجل",
-     "en": "Al Arabiya: Russia proposes a ceasefire to repair a power line at the Zaporizhzhia nuclear plant.",
+     "en": "The Wall Street Journal reports that Iran is attacking the tugboats that keep the Strait of Hormuz open to deter rescue crews, and Kpler data show 55 Iranian attacks on ships since the start of October and 146 maritime incidents in the strait since the conflict began, Al Arabiya Breaking News reports.",
      "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "رويترز: الزعيم الكوري الشمالي كيم جونغ أون يغادر في زيارة إلى الصين، بحسب وكالة الأنباء الكورية الشمالية.",
+     "ar": "التحالف: اعتراض وتدمير صاروخي كروز أطلقهما الحوثيون باتجاه الرياض، وست مسيّرات في المنطقة الشرقية بالسعودية، وأي محاولة لاستهداف المدنيين ستواجه برد حازم.",
+     "src_ar": "الجزيرة والعربية عاجل",
+     "en": "The coalition says it intercepted and destroyed two cruise missiles launched by the Houthis toward Riyadh and six drones over Saudi Arabia's Eastern Province, and that attempts to target civilians will be met with a firm response.",
+     "src_en": "Al Jazeera and Al Arabiya Breaking News"
+    },
+    {
+     "ar": "كبير موظفي البيت الأبيض ستيفن ميلر: عدم توفير الإنفاق الدفاعي اللازم قد يضعف قدرتنا على مواجهة التهديدات، وعلى الجمهوريين في الكونغرس تجاوز خلافاتهم لتجنب إغلاق حكومي.",
+     "src_ar": "الجزيرة",
+     "en": "White House chief of staff Stephen Miller says failing to fund defence could weaken the ability to face outside threats, and that congressional Republicans must set aside their differences to avoid a government shutdown, Al Jazeera reports.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رويترز: متمردون يسيطرون على بلدة رئيسية في شرق الكونغو في دفعة جديدة ضد الجيش.",
      "src_ar": "رويترز",
-     "en": "Reuters: North Korean leader Kim Jong Un leaves for a visit to China, North Korea's state news agency KCNA reports.",
+     "en": "Reuters: rebels take a key town in eastern Congo in a renewed push against the army.",
      "src_en": "Reuters"
     },
     {
-     "ar": "رويترز: ترمب سينهي القيود على التعاون مع أذربيجان، بحسب مسؤول أمريكي.",
+     "ar": "رويترز: مسؤول صيني كبير يلتقي وفدا من حزب الكومينتانغ التايواني ويكرر الدعوة إلى «إعادة التوحيد»، بحسب الإعلام الرسمي.",
      "src_ar": "رويترز",
-     "en": "Reuters: Trump will end restrictions on cooperation with Azerbaijan, a US official says.",
+     "en": "Reuters: a senior Chinese official meets a delegation from Taiwan's Kuomintang and repeats a call for \"reunification\", state media says.",
      "src_en": "Reuters"
     },
     {
-     "ar": "سي إن بي سي عربية، نقلا عن نيويورك تايمز: جنسن هوانغ يمثل أمام الكونغرس هذا الأسبوع وسط جدل بشأن مزاعم ارتباطه بامرأة يُشتبه في عملها لصالح الاستخبارات الصينية.",
-     "src_ar": "CNBC عربية",
-     "en": "CNBC Arabia, citing the New York Times: Jensen Huang appears before Congress this week amid controversy over claims of a link to a woman suspected of working for Chinese intelligence.",
-     "src_en": "CNBC Arabia"
+     "ar": "رويترز: وزير الصحة الأمريكي روبرت إف كينيدي الابن يقول إن سارة برينر ستتولى قريبا منصب القائم بأعمال مفوض إدارة الغذاء والدواء.",
+     "src_ar": "رويترز",
+     "en": "Reuters: US Health Secretary Robert F. Kennedy Jr. says Sara Brenner will soon become acting commissioner of the Food and Drug Administration.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "الجزيرة: محكمة فرنسية تدين النائبة في البرلمان الأوروبي ريما حسن بتهمة «تمجيد الإرهاب» بسبب منشور محذوف.",
+     "src_ar": "الجزيرة",
+     "en": "A French court convicts MEP Rima Hassan of \"glorifying terrorism\" over a deleted post, Al Jazeera reports.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -58,27 +64,21 @@
    },
    "items": [
     {
-     "ar": "رويترز: خمسة مصادر تقول إن من المستبعد اكتمال العمل ميكانيكيا في خط التسييل الثاني بمشروع جولدن باس للغاز المسال قبل الربع الأول من 2027، أي بعد الموعد المستهدف نهاية 2026.",
-     "src_ar": "رويترز",
-     "en": "Reuters: five sources say mechanical completion of the second liquefaction train at the Golden Pass LNG project is unlikely before the first quarter of 2027, missing the earlier end-2026 target.",
-     "src_en": "Reuters"
+     "ar": "الذهب يهبط 1% في المعاملات الفورية إلى نحو 3,589.33 دولار للأونصة.",
+     "src_ar": "سي إن بي سي عربية والعربية عاجل",
+     "en": "Spot gold falls 1% to about $3,589.33 an ounce.",
+     "src_en": "CNBC Arabia and Al Arabiya Breaking News"
     },
     {
-     "ar": "رويترز: البنك المركزي الأوروبي يحذر إيطاليا من مخاطر زيادة الضرائب على البنوك.",
-     "src_ar": "رويترز",
-     "en": "Reuters: the European Central Bank warns Italy about the risks of higher bank taxes.",
-     "src_en": "Reuters"
+     "ar": "سي إن بي سي عربية، نقلا عن رويترز: اليابان والكويت تتفقان على توسيع مشروع تخزين النفط الخام المشترك إلى نحو 4 ملايين برميل.",
+     "src_ar": "CNBC عربية",
+     "en": "CNBC Arabia, citing Reuters: Japan and Kuwait Petroleum agree to expand their joint crude oil storage project to about 4 million barrels.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "رويترز: المتسوقون على موعد مع صدمة أسعار في قسم الألعاب هذا الموسم، مع استمرار أثر ارتفاع أسعار النفط بسبب حرب إيران.",
+     "ar": "رويترز: دعوى جماعية بتهمة تثبيت الأسعار ضد تجار وقود أمريكيين وشركة برمجيات تسعير.",
      "src_ar": "رويترز",
-     "en": "Reuters: shoppers face sticker shock in the toy aisle this holiday season as high oil prices from the Iran war leave a lasting bite.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز، نقلا عن بلومبرغ: سبيس إكس ستستخدم خلايا الوقود من بلوم لمركز بيانات للذكاء الاصطناعي في تكساس.",
-     "src_ar": "رويترز",
-     "en": "Reuters, citing Bloomberg News: SpaceX will use Bloom fuel cells for an AI data centre in Texas.",
+     "en": "Reuters: US gas retailers and a pricing software company are hit with a price-fixing class action.",
      "src_en": "Reuters"
     }
    ]
