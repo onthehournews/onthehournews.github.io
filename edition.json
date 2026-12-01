@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T14:00",
+ "id": "2026-12-01T15:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "2:00 PM",
- "cairo": "12:00 PM",
+ "uae": "3:00 PM",
+ "cairo": "1:00 PM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,33 @@
    },
    "items": [
     {
-     "ar": "رويترز: تحقيق للأمم المتحدة يخلص إلى أن إسرائيل ارتكبت جرائم حرب في لبنان هذا العام، منها التهجير القسري الجماعي لسكان الجنوب، والخارجية الإسرائيلية تصف التقرير بأنه متحيز.",
-     "src_ar": "رويترز والعربية عاجل",
-     "en": "Reuters: a UN investigation concludes that Israel committed war crimes in Lebanon this year, including the mass forced displacement of residents of the south, while Israel's foreign ministry calls the report biased.",
-     "src_en": "Reuters and Al Arabiya Breaking News"
+     "ar": "رئيس مجلس النواب المصري هشام بدوي: حادث منطقة الوراق وما خلفه من ضحايا ومصابين يفرض مسؤولية على الجميع بالوقوف على الحقيقة وتحديد المسؤوليات.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's House speaker Hisham Badawi says the Warraq accident and its toll of dead and injured places a responsibility on everyone to establish the truth and determine who is responsible.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "ردود على إحراق الكنائس في الضفة الغربية: سموتريتش يصفه بأنه عمل إجرامي نفذه منحطون ويضر بإسرائيل، والرئاسة الفلسطينية تحمّل الحكومة الإسرائيلية المسؤولية وتطالب المجتمع الدولي بوقف إرهاب المستعمرين.",
-     "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
-     "en": "Reactions to the burning of churches in the West Bank: Smotrich calls it a criminal act by degenerates that harms Israel, while the Palestinian presidency holds Israel's government responsible and urges the international community to stop settler terror.",
-     "src_en": "Sky News Arabia Breaking News and Al Jazeera"
+     "ar": "الخارجية القطرية: نعمل على إحياء مسار التفاوض بين واشنطن وطهران، وندين اعتداءات المستوطنين على كنائس في الضفة الغربية ونطالب الحكومة الإسرائيلية بإيقافها، ومن المؤسف استخدام المساعدات وسيلة ضغط في غزة.",
+     "src_ar": "الجزيرة والعربية عاجل",
+     "en": "Qatar's foreign ministry says it is working to revive the negotiating track between Washington and Tehran, condemns settler attacks on churches in the West Bank and calls on Israel's government to stop them, and calls it regrettable that aid is being used as a pressure tool in Gaza.",
+     "src_en": "Al Jazeera and Al Arabiya Breaking News"
     },
     {
-     "ar": "كاتس: لن نتراجع عن «الخط الأصفر» ولن نعيد إعمار قطاع غزة قبل تفكيك حماس ونزع سلاح القطاع، ويعلن القضاء أمس على نائب رئيس المنظومة الجوية للحركة في غزة.",
+     "ar": "عمدة كييف: قتيلان في هجمات روسية على العاصمة الأوكرانية.",
+     "src_ar": "العربية عاجل",
+     "en": "Kyiv's mayor says two people were killed in Russian attacks on the Ukrainian capital.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "مراسل سكاي نيوز عربية: مفاوضات حزب آيزنكوت وحزب بينيت أفضت إلى اتفاق يمنح بينيت حقائب المالية والخارجية والمواصلات.",
      "src_ar": "سكاي نيوز عربية عاجل",
-     "en": "Katz says Israel will not retreat from the \"yellow line\" or rebuild Gaza before Hamas is dismantled and the Strip disarmed, and announces the killing yesterday of the deputy head of Hamas's air array in Gaza.",
+     "en": "Sky News Arabia's correspondent says talks between Eisenkot's party and Bennett's party produced a deal giving Bennett the finance, foreign and transport portfolios.",
      "src_en": "Sky News Arabia Breaking News"
     },
     {
-     "ar": "رويترز: سماع دوي عدة انفجارات في وسط كييف، والمخابرات العسكرية الأوكرانية تتوقع هجوما واسعا يشمل الجسور ومحطات الطاقة.",
-     "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
-     "en": "Reuters: several explosions are heard in central Kyiv, and Ukrainian military intelligence expects a broad attack that includes bridges and power stations.",
-     "src_en": "Sky News Arabia Breaking News and Al Jazeera"
-    },
-    {
-     "ar": "الدفاع المدني في غزة يحذر من كارثة إنسانية بسبب المنخفض الجوي، خشية انهيار المباني الآيلة للسقوط وغرق خيام ومراكز إيواء النازحين.",
+     "ar": "الجيش الإسرائيلي يعلن استكمال إقامة خندق وساتر ترابي على امتداد «الخط الأصفر» في الجزء الجنوبي من قطاع غزة.",
      "src_ar": "الجزيرة",
-     "en": "Gaza's civil defence warns of a humanitarian disaster from the storm, fearing the collapse of damaged buildings and the flooding of tents and shelters for displaced people.",
+     "en": "The Israeli army says it has finished building a trench and an earth berm along the \"yellow line\" in the southern part of the Gaza Strip.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -52,27 +52,33 @@
    },
    "items": [
     {
-     "ar": "رئيس الهيئة العامة للرقابة المالية المصرية إسلام عزام: تفعيل إقراض الأسهم لأغراض البيع على المكشوف خلال أسبوعين مع ترخيص 9 شركات وساطة في المرحلة الأولى، وإطلاق «الشورت سيلنج» رسميا منتصف ديسمبر مع تحديد 30 سهما مؤهلا.",
-     "src_ar": "الشرق بلومبرغ وCNBC عربية",
-     "en": "Egypt's Financial Regulatory Authority head Islam Azzam says stock lending for short selling will be activated within two weeks with 9 brokerages licensed in the first phase, and short selling will launch officially in mid-December with 30 eligible shares.",
-     "src_en": "Asharq Bloomberg and CNBC Arabia"
+     "ar": "الرئيس التنفيذي لـ«هاباج لويد»: نخطط للعودة الكاملة إلى قناة السويس في الربع الأول من 2027.",
+     "src_ar": "CNBC عربية والعربية Business",
+     "en": "The chief executive of Hapag-Lloyd says the company plans a full return to the Suez Canal in the first quarter of 2027.",
+     "src_en": "CNBC Arabia and Al Arabiya Business"
     },
     {
-     "ar": "رئيس البورصة المصرية عمر رضوان: 20% من المستثمرين المتداولين على سهم بنك القاهرة خلال الطرح يخوضون تجربة الاستثمار في البورصة للمرة الأولى، و81.5% من المشاركين في الطرح أجانب.",
+     "ar": "مصر تعتزم حسم اختيار المطور لمشروع تطوير أرض الحزب الوطني في ميدان التحرير خلال ديسمبر، وأمام اللجنة عرضان: أحدهما من مطور مدرج في البورصة المصرية والآخر من تحالف يضم مطورا وشركة إنشاءات كبرى، بحسب مصادر.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Egyptian Exchange chief Omar Radwan says 20% of investors trading Banque du Caire shares during the offering are investing in the bourse for the first time, and 81.5% of participants in the offering were foreign.",
+     "en": "Egypt plans to pick a developer for the former National Democratic Party land in Tahrir Square this December, with two bids on the table: one from a developer listed on the Egyptian bourse and one from a consortium of a developer and a major construction firm, sources tell Asharq Bloomberg.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "وزير المالية المصري الأسبق محمد معيط: مصر تحتاج إلى نمو اقتصادي مستدام يتجاوز 5% لتجنب العودة إلى صندوق النقد الدولي.",
+     "ar": "الشرق بلومبرغ: رئيس بنك التعمير والإسكان يحيى أبو الفتوح يقول إن الفقاعة العقارية غير موجودة بشكل كبير في السوق المصرية لوجود تمويل مستدام من البنوك، ورئيس شركة مدينة مصر عبدالله سلام يرى أن تباطؤ النمو العقاري لا يعني انهيار السوق.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt's former finance minister Mohamed Maait says Egypt needs sustained economic growth above 5% to avoid returning to the IMF.",
+     "en": "Asharq Bloomberg: Housing and Development Bank chief Yahya Abu al-Fotouh says there is largely no real-estate bubble in Egypt because banks provide sustained financing, and Madinet Masr chief Abdullah Salam says slower property growth does not mean the market is collapsing.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "فايننشال تايمز عبر رويترز: «أوبن إيه آي» تواجه صعوبة في إغلاق جولة تمويل بقيمة 20 مليار دولار مع تزايد شكوك المستثمرين.",
+     "ar": "التضخم في منطقة اليورو يتباطأ إلى 3.7% في نوفمبر، أقل من التوقعات.",
+     "src_ar": "العربية Business وCNBC عربية",
+     "en": "Eurozone inflation slows to 3.7% in November, below expectations.",
+     "src_en": "Al Arabiya Business and CNBC Arabia"
+    },
+    {
+     "ar": "رويترز نقلا عن بلومبرغ نيوز: من المتوقع تعيين كريستين لاغارد هذا الأسبوع رئيسة للمنتدى الاقتصادي العالمي بعد مغادرتها البنك المركزي الأوروبي.",
      "src_ar": "رويترز",
-     "en": "The Financial Times, via Reuters: OpenAI is struggling to close a $20 billion fundraising round as investor doubts grow.",
+     "en": "Reuters, citing Bloomberg News: Christine Lagarde is expected to be named head of the World Economic Forum this week, after leaving the European Central Bank.",
      "src_en": "Reuters"
     }
    ]
