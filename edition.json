@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T12:00",
+ "id": "2026-12-01T13:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "12:00 PM",
- "cairo": "10:00 AM",
+ "uae": "1:00 PM",
+ "cairo": "11:00 AM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "وزير الخارجية المصري بدر عبد العاطي يبحث هاتفيا مع نظيره الإيراني عباس عراقجي جهود خفض التصعيد ودعم المسار السياسي.",
-     "src_ar": "العربية مصر",
-     "en": "Egyptian Foreign Minister Badr Abdelatty discusses efforts to de-escalate and support the political track in a phone call with his Iranian counterpart Abbas Araghchi.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "نتنياهو: أصدرت تعليماتي لأجهزة إنفاذ القانون بالتحرك سريعا لاعتقال المسؤولين عن الاعتداءات على دور العبادة، والسفير الأمريكي لدى إسرائيل يصف منفذي الهجومين على كنيستين في الطيبة وعابود بـ«الإرهابيين الإسرائيليين».",
+     "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
+     "en": "Netanyahu says he has instructed law enforcement to act quickly to arrest those behind the attacks on places of worship, and the US ambassador to Israel calls those who attacked two churches in Taybeh and Abud \"Israeli terrorists\", Sky News Arabia Breaking News and Al Jazeera report.",
+     "src_en": "Sky News Arabia Breaking News and Al Jazeera"
     },
     {
-     "ar": "بحرية الحرس الثوري: انفجار في ناقلتي نفط مخالفتين اصطدمتا بألغام أثناء عبورهما قبالة مسندم العمانية فجر اليوم، وتسنيم تقول إنهما حاولتا العبور عبر ممر جنوبي تعتبره إيران غير مصرح به.",
-     "src_ar": "الجزيرة ورويترز",
-     "en": "The Revolutionary Guard navy says two violating oil tankers exploded after hitting mines while crossing off Oman's Musandam at dawn today, and Tasnim says they tried to transit via a southern lane Iran considers unauthorised, according to Al Jazeera and Reuters.",
-     "src_en": "Al Jazeera and Reuters"
+     "ar": "آيزنكوت للقناة 12 الإسرائيلية: موضوع تشكيل حكومة وحدة لم يُطرح خلال محادثتي مع ترمب.",
+     "src_ar": "العربية عاجل",
+     "en": "Eisenkot tells Israel's Channel 12 that forming a unity government did not come up in his conversation with Trump, Al Arabiya Breaking News reports.",
+     "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "عمدة كييف: الجسور في العاصمة هي الأهداف الرئيسية للهجوم الروسي المحتمل.",
+     "ar": "رويترز، حصريا: الإمارات في محادثات متقدمة لشراء ما لا يقل عن خمسة أنظمة صواريخ كروز «براهموس» من الهند في صفقة قد تبلغ نحو 800 مليون دولار.",
+     "src_ar": "رويترز",
+     "en": "Reuters, exclusive: the UAE is in advanced talks to buy at least five BrahMos cruise missile systems from India in a deal that could be worth about $800 million.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "العربية Business: الاتحاد الأوروبي يدعو الولايات المتحدة إلى عدم تقييد صادرات الرقائق إلى الصين.",
+     "src_ar": "العربية Business",
+     "en": "Al Arabiya Business: the European Union urges the United States not to restrict chip exports to China.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "سكاي نيوز عربية: الجيش الإسرائيلي يعلن اغتيال قائد خلية في القوة البحرية التابعة لحماس شارك في هجوم السابع من أكتوبر.",
      "src_ar": "سكاي نيوز عربية عاجل",
-     "en": "Kyiv's mayor says bridges in the capital are the main targets of a possible Russian attack.",
+     "en": "Sky News Arabia: the Israeli army says it has killed a commander of a cell in Hamas's naval force who took part in the 7 October attack.",
      "src_en": "Sky News Arabia Breaking News"
     },
     {
-     "ar": "رويترز: تحليل يظهر أن محاولات الطائرات المسيّرة الأوكرانية على موسكو تسببت في اضطراب كبير في مطاراتها خلال الأشهر الماضية، وخفّضت عدد الرحلات.",
-     "src_ar": "رويترز",
-     "en": "Reuters: an analysis shows attempted Ukrainian drone attacks on Moscow have seriously disrupted the capital's airports in recent months, cutting the number of flights, especially over the summer.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز: قضاة الأمن القومي في هونغ كونغ يؤجلون حتى ستة أشهر حكما بشأن طلب الحكومة مصادرة أصول بقيمة 15.71 مليون دولار من قطب الإعلام المسجون جيمي لاي.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Hong Kong national security judges delay by up to six months a ruling on a government bid to seize $15.71 million in assets from jailed media tycoon Jimmy Lai.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الجزيرة: اعتقال وزير الصناعة العراقي السابق خالد بتال بشبهات فساد تتعلق بمنح تراخيص لإنشاء معامل تُستخدم في تهريب النفط، بحسب وكالة الأنباء العراقية.",
-     "src_ar": "الجزيرة",
-     "en": "Al Jazeera: Iraq's former industry minister Khaled Battal is arrested on corruption suspicions over licences for plants used in oil smuggling, Iraq's news agency reports.",
-     "src_en": "Al Jazeera"
+     "ar": "العربية: القضاء السوري يعتبر الأسد فارا ويحاكمه غيابيا في قضية أمن الدولة بدير الزور، مع بدء محاكمة رئيس فرع أمن الدولة السابق هناك.",
+     "src_ar": "العربية عاجل",
+     "en": "Al Arabiya: Syria's judiciary treats Assad as a fugitive and tries him in absentia in the Deir ez-Zor state security case, as the trial of the former head of the state security branch there begins.",
+     "src_en": "Al Arabiya Breaking News"
     }
    ]
   },
@@ -58,28 +58,28 @@
    },
    "items": [
     {
-     "ar": "الشرق بلومبرغ: فوائد الدين في مصر ترتفع نحو 8.5% في الربع الأول من العام المالي إلى نحو 754.57 مليار جنيه، وتلتهم نحو 90.4% من إجمالي الإيرادات العامة.",
+     "ar": "مجلس صندوق النقد الدولي يناقش المراجعة الأخيرة لبرنامج مصر في 11 ديسمبر، تمهيدا لصرف نحو 2.3 مليار دولار.",
+     "src_ar": "الشرق بلومبرغ والعربية Business",
+     "en": "The IMF's executive board will discuss the final review of Egypt's programme on 11 December, paving the way for the release of about $2.3 billion.",
+     "src_en": "Asharq Bloomberg and Al Arabiya Business"
+    },
+    {
+     "ar": "الشرق بلومبرغ: مصر تصدر قانونا جديدا لحماية المنافسة ومنع الممارسات الاحتكارية ويلغي القانون 3 لسنة 2005، وجهاز حماية المنافسة يتبع رئيس الجمهورية ويتمتع باستقلال فني ومالي وإداري.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Asharq Bloomberg: Egypt's debt interest rises about 8.5% in the first quarter of the fiscal year to roughly 754.57 billion pounds, eating up about 90.4% of total budget revenue.",
+     "en": "Asharq Bloomberg: Egypt issues a new law to protect competition and prevent monopolistic practices, replacing Law 3 of 2005, with the competition authority reporting to the president and enjoying technical, financial and administrative independence.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "الشرق بلومبرغ: صادرات مصر من الحديد والصلب تتراجع 9% إلى 1.432 مليار دولار، وصادرات الحلي والأحجار الكريمة تهبط 42% إلى 3.9 مليار دولار في أول 10 شهور من 2026.",
+     "ar": "الشرق بلومبرغ: وزير التخطيط المصري أحمد رستم يقول إن مصر تستهدف توفير 3 ملايين فرصة عمل جديدة بين 2027 و2030، وإن الموارد العامة لا تكفي لتوفير الاستثمارات المطلوبة.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Asharq Bloomberg: Egypt's iron and steel exports fall 9% to $1.432 billion, and its jewellery and gemstone exports drop 42% to $3.9 billion, in the first 10 months of 2026.",
+     "en": "Asharq Bloomberg: Egypt's planning minister Ahmed Rostom says Egypt aims to create 3 million new jobs between 2027 and 2030, and that public resources are not enough to provide the investment needed.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "الشرق بلومبرغ: مصر والعراق تدرسان إقامة تجارة حرة متوازنة، ومصر تدرس تخصيص منطقة استثمارية أو حرة للمستثمرين العراقيين.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Asharq Bloomberg: Egypt and Iraq are studying balanced free trade, and Egypt is considering an investment or free zone for Iraqi investors.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "الاقتصاد التركي ينمو 3% على أساس سنوي في الربع الثالث متجاوزا التوقعات.",
-     "src_ar": "العربية Business وCNBC عربية",
-     "en": "Turkey's economy grows 3% year on year in the third quarter, beating expectations.",
-     "src_en": "Al Arabiya Business and CNBC Arabia"
+     "ar": "رويترز، حصريا: شركة ميغاسبيد السنغافورية، محور فضيحة تهريب الرقائق، سجلت عقودا بقيمة 13.3 مليار دولار لأجهزة إنفيديا للذكاء الاصطناعي الخاضعة لضوابط التصدير الأمريكية.",
+     "src_ar": "رويترز",
+     "en": "Reuters, exclusive: Megaspeed, the Singapore firm at the centre of a chip-smuggling scandal, recorded $13.3 billion in contracts for Nvidia AI hardware subject to US export controls.",
+     "src_en": "Reuters"
     }
    ]
   },
