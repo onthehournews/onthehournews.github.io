@@ -1,89 +1,89 @@
 {
- "id": "2026-12-02T00:00",
- "date": {
-  "ar": "الأربعاء 2 ديسمبر 2026",
-  "en": "Wednesday 2 December 2026"
- },
- "uae": "12:00 AM",
- "cairo": "10:00 PM",
- "sections": [
-  {
-   "title": {
-    "ar": "",
-    "en": ""
-   },
-   "items": [
-    {
-     "ar": "الجيش اللبناني يعلن توقيف السائق الذي دهس الجندي، ووزير العدل يقول إن القضية المحالة إلى المجلس العدلي تتضمن 800 كيلوغرام من مادة سي 4 المتفجرة وإن الإحالة قرار قانوني صرف.",
-     "src_ar": "الجزيرة والعربية عاجل",
-     "en": "The Lebanese army says it has arrested the driver who ran over the soldier, and the justice minister says the case referred to the judicial council involves 800 kg of C4 explosive and that the referral is a purely legal decision.",
-     "src_en": "Al Jazeera and Al Arabiya Breaking News"
-    },
-    {
-     "ar": "هيئة البث الإسرائيلية: الجيش الإسرائيلي وسنتكوم يواصلان الحفاظ على مستوى عال من التأهب لاحتمال ضرب إيران.",
-     "src_ar": "العربية عاجل",
-     "en": "Israel's public broadcaster says the Israeli army and US Central Command are keeping a high level of alert for a possible strike on Iran.",
-     "src_en": "Al Arabiya Breaking News"
-    },
-    {
-     "ar": "بعد إحراق كنائس بالضفة الغربية: إيطاليا تلوح بعقوبات أشد على المستوطنين وميلوني تصفها بأعمال إرهابية، وروبيو يقول إن واشنطن لا تريد مزيدا من عدم الاستقرار في الضفة، والأمم المتحدة تدعو إسرائيل إلى مساءلة المسؤولين.",
-     "src_ar": "الجزيرة وسكاي نيوز عربية",
-     "en": "After church burnings in the West Bank, Italy threatens tougher sanctions on settlers and Meloni calls them terrorist acts, Rubio says Washington does not want more instability in the West Bank, and the UN urges Israel to hold those responsible to account.",
-     "src_en": "Al Jazeera and Sky News Arabia"
-    },
-    {
-     "ar": "محافظة مطروح تعلن تعطيل الدراسة اليوم الأربعاء في جميع المدارس والمعاهد الأزهرية عدا مدينة سيوة بسبب سوء الأحوال الجوية وغزارة الأمطار.",
-     "src_ar": "العربية مصر",
-     "en": "Matrouh governorate suspends classes on Wednesday in all schools and Al-Azhar institutes except Siwa, because of bad weather and heavy rain.",
-     "src_en": "Al Arabiya Egypt"
-    }
-   ]
+  "id": "2026-12-02T01:00",
+  "date": {
+    "ar": "الأربعاء 2 ديسمبر 2026",
+    "en": "Wednesday 2 December 2026"
   },
-  {
-   "title": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "items": [
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
+  "sections": [
     {
-     "ar": "خام برنت يرتفع 4.81% عند التسوية إلى 94.79 دولار للبرميل، والخام الأمريكي يرتفع 4.87% إلى 86.41 دولار، وسط مخاوف بشأن الهجمات على الملاحة في مضيق هرمز.",
-     "src_ar": "العربية Business وسي إن بي سي عربية",
-     "en": "Brent futures settle up 4.81% at $94.79 a barrel and US crude settles up 4.87% at $86.41, amid concern over attacks on shipping in the Strait of Hormuz.",
-     "src_en": "Al Arabiya Business and CNBC Arabia"
+      "title": {
+        "ar": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "ar": "متحدث الخارجية المصرية: أمن البحر الأحمر مسؤولية حصرية للدول المشاطئة، وإثيوبيا تحاول الحصول على منفذ بحري عنوة، ومصر تعترف بوحدة أراضي الصومال وترفض المساس بها، وخاضت تجارب من إضاعة الوقت في التفاوض مع أديس أبابا.",
+          "src_ar": "العربية عاجل",
+          "en": "Egypt's foreign ministry spokesman says Red Sea security is the exclusive responsibility of the coastal states, that Ethiopia is trying to force its way to a sea outlet, that Egypt recognises Somalia's territorial integrity and rejects any violation of it, and that Egypt has been through experiences of wasted time in negotiating with Ethiopia.",
+          "src_en": "Al Arabiya Breaking News"
+        },
+        {
+          "ar": "متحدث الخارجية الأميركية: ترمب يمتلك كل الخيارات للتعامل مع إيران، وقد حاول أكثر من مرة استخدام الدبلوماسية، والنفط يتدفق عبر مضيق هرمز، وواشنطن تعمل على قطع تمويل وكلاء إيران في المنطقة.",
+          "src_ar": "العربية عاجل",
+          "en": "A US State Department spokesman says Trump has all options for dealing with Iran, that he tried diplomacy more than once, that oil is flowing through the Strait of Hormuz, and that Washington is working to cut off funding for Iran's proxies in the region.",
+          "src_en": "Al Arabiya Breaking News"
+        },
+        {
+          "ar": "غوتيريش: قرار الإدارة الأميركية شن هجوم على إيران في فبراير كان \"خطأً واضحاً في التقدير\"، لكنه يرى احتمالات للتوصل إلى اتفاق بين واشنطن وطهران.",
+          "src_ar": "رويترز",
+          "en": "UN Secretary-General Guterres says the US administration's decision to attack Iran in February was a \"clear misjudgment\", but that he sees chances of a deal between Washington and Tehran.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان ونائب رئيس مجلس الوزراء القطري ووزير الدولة لشؤون الدفاع الشيخ سعود بن عبدالرحمن آل ثاني يوقعان في الرياض اتفاقية تعاون دفاعي بين البلدين.",
+          "src_ar": "الجزيرة والعربية عاجل",
+          "en": "Saudi Defence Minister Prince Khalid bin Salman and Qatar's deputy prime minister and minister of state for defence, Sheikh Saud bin Abdulrahman Al Thani, sign a defence cooperation agreement between the two countries in Riyadh.",
+          "src_en": "Al Jazeera and Al Arabiya Breaking News"
+        },
+        {
+          "ar": "غادي آيزنكوت يوقع اتفاقيات ائتلافية مع أحزاب معسكر التغيير تضمن له 48 مقعداً في الكنيست، تمهيداً لإعلان تشكيل الحكومة الإسرائيلية.",
+          "src_ar": "الجزيرة",
+          "en": "Gadi Eisenkot signs coalition agreements with the parties of the change camp, securing 48 seats in the Knesset, ahead of announcing the formation of Israel's government.",
+          "src_en": "Al Jazeera"
+        }
+      ]
     },
     {
-     "ar": "الصين تكبح ارتفاع اليوان بعد وصوله لأعلى مستوى منذ 4 سنوات، والمركزي الصيني يرفع الاحتياطي الإلزامي للعملات الأجنبية من 4% إلى 6%.",
-     "src_ar": "العربية Business",
-     "en": "China moves to curb the yuan's rise after it hit a four-year high, with the central bank raising the foreign currency reserve requirement from 4% to 6%.",
-     "src_en": "Al Arabiya Business"
+      "title": {
+        "ar": "اقتصاد",
+        "en": "Economy"
+      },
+      "items": [
+        {
+          "ar": "ارتفعت أسهم سيريبراس سيستمز أكثر من 19% يوم الثلاثاء بعد إعلان شركة رقائق الذكاء الاصطناعي شراكة متعددة السنوات مع منافستها إنفيديا.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Cerebras Systems shares rise more than 19% on Tuesday after the AI chip maker announces a multi-year partnership with its rival Nvidia.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قناة السويس تشهد لأول مرة عبور سفينة الحاويات العملاقة \"روتردام إكسبرس\" عبر الممر الملاحي.",
+          "src_ar": "العربية مصر",
+          "en": "The Suez Canal sees the giant container ship Rotterdam Express transit the waterway for the first time.",
+          "src_en": "Al Arabiya Egypt"
+        }
+      ]
     },
     {
-     "ar": "مؤسسة النفط الليبية: قيمة الفاقد من إنتاج النفط الخام حتى 30 نوفمبر بلغت نحو 434.5 مليون دولار.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Libya's National Oil Corporation says losses from crude oil production up to 30 November reached about $434.5 million.",
-     "src_en": "CNBC Arabia"
+      "title": {
+        "ar": "رياضة",
+        "en": "Sport"
+      },
+      "items": [
+        {
+          "ar": "بيراميدز أول المتأهلين إلى ربع نهائي كأس عاصمة مصر بعد فوزه على مودرن سبورت 4-2، في الفوز رقم 20 على التوالي في جميع المسابقات.",
+          "src_ar": "فيل جول",
+          "en": "Pyramids become the first team into the Egypt Capital Cup quarter-finals after beating Modern Sport 4-2, their 20th straight win in all competitions.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "رئيس الجهاز الطبي في الأهلي أحمد جاب الله: توفيق محمد، ظهير الفريق الأيسر، يعاني من آلام في الركبة ويخضع خلال الأيام المقبلة لجلسات علاج طبيعي وتأهيل.",
+          "src_ar": "العربية مصر",
+          "en": "Al Ahly's medical chief Ahmed Gabal Allah says left-back Tawfik Mohamed has knee pain and will undergo physiotherapy and rehabilitation sessions in the coming days.",
+          "src_en": "Al Arabiya Egypt"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": {
-    "ar": "رياضة",
-    "en": "Sport"
-   },
-   "items": [
-    {
-     "ar": "مصطفى محمد يسجل للمباراة الثانية على التوالي مع كونياسبور، بالهدف الثاني لفريقه أمام كاراباك إدمان يوردو في كأس تركيا.",
-     "src_ar": "فيل جول",
-     "en": "Mostafa Mohamed scores for the second match in a row for Konyaspor, netting his team's second goal against Karabuk Idmanyurdu in the Turkish Cup.",
-     "src_en": "FilGoal"
-    },
-    {
-     "ar": "بيراميدز يتقدم 3-2 على مودرن سبورت في الدقيقة 74 بكأس عاصمة مصر بعد هدف ثالث لأحمد عبد القادر، بعدما سجل الحلواني هدفين لمودرن سبورت.",
-     "src_ar": "فيل جول",
-     "en": "Pyramids lead Modern Sport 3-2 in the 74th minute of the Egypt Capital Cup after a third goal from Ahmed Abdel Qader, with Modern Sport's two goals scored by Al-Halwani.",
-     "src_en": "FilGoal"
-    }
-   ]
-  }
- ]
+  ]
 }
