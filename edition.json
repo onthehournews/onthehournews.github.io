@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T08:00",
+ "id": "2026-12-01T09:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "8:00 AM",
- "cairo": "6:00 AM",
+ "uae": "9:00 AM",
+ "cairo": "7:00 AM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,34 @@
    },
    "items": [
     {
-     "ar": "الجزيرة: الولايات المتحدة تعتمد مسار الضغوط غير المعلنة لدفع إسرائيل نحو زيادة تدفق المساعدات الإنسانية إلى غزة مع اقتراب فصل الشتاء.",
+     "ar": "وزير الدفاع التركي يشار غولر خلال اجتماعه مع وزير الحرب الأمريكي: عودة تركيا إلى برنامج طائرات إف-35 في مقدمة أهدافنا الاستراتيجية.",
      "src_ar": "الجزيرة",
-     "en": "Al Jazeera: the United States is using undeclared pressure to push Israel to increase the flow of humanitarian aid into Gaza as winter approaches.",
+     "en": "Turkish Defence Minister Yasar Guler, at a meeting with the US war secretary, says Turkey's return to the F-35 programme is at the top of its strategic goals.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "المتحدث باسم الخارجية الإيرانية يرد على وزير الخزانة الأمريكي بشأن تراجع الريال: بيسنت يتفاخر بالمعاناة الاقتصادية للشعب الإيراني، خالطا بين المشقة الجماعية والنصر السياسي.",
-     "src_ar": "الجزيرة",
-     "en": "Iran's foreign ministry spokesman, answering the US Treasury secretary on the rial's slide, says Bessent is boasting about the Iranian people's economic suffering, confusing collective hardship with political victory, Al Jazeera reports.",
-     "src_en": "Al Jazeera"
+     "ar": "العربية بزنس: رؤساء «أوبن إيه آي» و«أنثروبيك» يدعون إلى كبح تطوير الذكاء الاصطناعي المتقدم.",
+     "src_ar": "العربية Business",
+     "en": "Al Arabiya Business: the heads of OpenAI and Anthropic call for curbs on the development of advanced artificial intelligence.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "وزيرة خارجية كندا: الهجوم السيبراني أوقف نظاما جديدا للتصدير، والاشتباه في جهات خبيثة تقف وراءه، وبلومبرغ تقول إن كندا أوقفت خدمات حكومية.",
-     "src_ar": "العربية عاجل",
-     "en": "Canada's foreign minister says the cyberattack halted a new export system and that malicious actors are suspected, while Bloomberg reports Canada has suspended government services, according to Al Arabiya Breaking News.",
-     "src_en": "Al Arabiya Breaking News"
-    },
-    {
-     "ar": "رويترز: سماع دوي انفجارات في كييف خلال الساعات الأولى من صباح اليوم، ومستشفى في المدينة يكافح للإبقاء على الإضاءة مع تفاقم الضربات الروسية.",
+     "ar": "رويترز: ألمانيا ستساهم في تمويل نقل أطفال مرضى وجرحى من غزة جوا إلى الأردن للعلاج، بحسب مصدر، في إطار مبادرة أوروبية يقودها العاهل الأردني.",
      "src_ar": "رويترز",
-     "en": "Reuters: explosions are heard in Kyiv in the early hours of the morning, and a hospital in the city races to keep its lights on as Russian strikes worsen.",
+     "en": "Reuters: Germany will help pay to fly sick and injured children from Gaza to Jordan for treatment, a source says, joining a European-backed initiative led by King Abdullah of Jordan.",
      "src_en": "Reuters"
     },
     {
-     "ar": "رويترز: مقابلة الرئيس التنفيذي لإنفيديا جنسن هوانغ مع الكونغرس ستكون تحت القسم.",
+     "ar": "رويترز: رئيسة وزراء بنغلاديش السابقة الشيخة حسينة تقول إنها مستعدة للمخاطرة بحياتها وعبور الحدود البرية من الهند للعودة إلى بلادها في 16 ديسمبر، بعد رفض دكا إصدار جواز سفر جديد لها.",
      "src_ar": "رويترز",
-     "en": "Reuters: Nvidia chief executive Jensen Huang's interview with Congress will be under oath.",
+     "en": "Reuters: former Bangladeshi Prime Minister Sheikh Hasina says she is ready to risk death and cross the land border from India to return home on 16 December, after Dhaka declined to issue her a new passport.",
      "src_en": "Reuters"
     },
     {
-     "ar": "المقررة الأممية فرانشيسكا ألبانيزي تروي أنها احتُجزت في كوستاريكا وبقيت تحت حراسة مستمرة وحُرمت من الطعام والماء لأكثر من يوم ونصف.",
-     "src_ar": "الجزيرة",
-     "en": "UN special rapporteur Francesca Albanese says she was detained in Costa Rica, kept under constant guard and denied food and water for more than a day and a half, Al Jazeera reports.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الجزيرة: اندلاع حريق في كنيسة بقرية الطيبة شمال شرقي رام الله إثر هجوم مستوطنين، وسط كتابات عنصرية بالعبرية على الجدران.",
-     "src_ar": "الجزيرة",
-     "en": "Al Jazeera: a fire breaks out in a church in the village of Taybeh, north-east of Ramallah, after a settler attack, with racist Hebrew writing on the walls.",
-     "src_en": "Al Jazeera"
+     "ar": "رويترز: شركة إل 3 هاريس تعزو توقف الرحلات الجوية على مستوى الولايات المتحدة، الذي عطّل أكثر من 18 ألف رحلة و1.5 مليون مسافر، إلى «عدم توافق» جهاز توجيه ركّبته مع جهاز آخر.",
+     "src_ar": "رويترز",
+     "en": "Reuters: L3Harris, which installed a key router behind the nationwide ground stop that disrupted more than 18,000 US flights and 1.5 million passengers, blames \"incompatibility\" with another type of router.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -64,22 +52,22 @@
    },
    "items": [
     {
-     "ar": "رويترز: البنوك الأمريكية تقترض 65 مليار دولار من تسهيل إعادة الشراء لدى الفيدرالي مع ضغوط التمويل في نهاية الشهر.",
+     "ar": "رويترز: الصين تفرض ضوابط تصدير على بعض الروبوتات ذات الأرجل والمنتجات المرتبطة بها، وأسهم كبرى شركات الروبوتات تهبط بشدة.",
      "src_ar": "رويترز",
-     "en": "Reuters: US banks tap the Fed's repo facility for $65 billion as month-end funding pressure weighs.",
+     "en": "Reuters: China will impose export controls on certain legged robots and related items, sending shares of major robot makers sharply lower.",
      "src_en": "Reuters"
     },
     {
-     "ar": "رويترز: تراجع أسعار المنازل في أستراليا يتعمق في نوفمبر مع أسوأ هبوط للسوق منذ 40 عاما، دون مؤشرات على قرب نهاية الانخفاض المستمر منذ ثمانية أشهر.",
+     "ar": "رويترز، حصريا: طيران آسيا يرتب شروط ائتمان وسداد محسّنة مع بتروناس ومشغل المطارات في ماليزيا للحد من ضغوط التدفق النقدي.",
      "src_ar": "رويترز",
-     "en": "Reuters: Australia's home price slump deepened in November, its worst downturn in 40 years, with few signs the eight-month slide is nearing an end.",
+     "en": "Reuters, exclusive: AirAsia arranges improved credit and repayment terms with Malaysia's state energy firm Petronas and its airport operator to ease cash flow pressure.",
      "src_en": "Reuters"
     },
     {
-     "ar": "سي إن بي سي عربية، نقلا عن بيانات الفيدرالي: العائد الفعلي على سندات الشركات الأمريكية الأقل تصنيفا (CCC أو أدنى) يبلغ نحو 18.7%، وهو الأعلى منذ أبريل 2020.",
-     "src_ar": "CNBC عربية",
-     "en": "CNBC Arabia, citing Federal Reserve data: the effective yield on the lowest-rated US corporate bonds (CCC or below) is about 18.7%, the highest since April 2020.",
-     "src_en": "CNBC Arabia"
+     "ar": "رويترز: بوسطن تنضم إلى موجة دعاوى تقول إن صفقات الأسهم الخاصة رفعت أسعار شاحنات الإطفاء.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Boston joins a wave of lawsuits claiming private equity deals inflated firetruck prices.",
+     "src_en": "Reuters"
     }
    ]
   },
