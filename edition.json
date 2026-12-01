@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T07:00",
+ "id": "2026-12-01T08:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "title": {
@@ -14,45 +14,45 @@
    },
    "items": [
     {
-     "ar": "وول ستريت جورنال: إيران تهاجم القاطرات البحرية العاملة في مضيق هرمز لردع فرق الإنقاذ، وبيانات كبلر تظهر 55 هجوما إيرانيا على السفن منذ بداية أكتوبر و146 حادثا بحريا في المضيق منذ بدء الصراع.",
-     "src_ar": "العربية عاجل",
-     "en": "The Wall Street Journal reports that Iran is attacking the tugboats that keep the Strait of Hormuz open to deter rescue crews, and Kpler data show 55 Iranian attacks on ships since the start of October and 146 maritime incidents in the strait since the conflict began, Al Arabiya Breaking News reports.",
-     "src_en": "Al Arabiya Breaking News"
-    },
-    {
-     "ar": "التحالف: اعتراض وتدمير صاروخي كروز أطلقهما الحوثيون باتجاه الرياض، وست مسيّرات في المنطقة الشرقية بالسعودية، وأي محاولة لاستهداف المدنيين ستواجه برد حازم.",
-     "src_ar": "الجزيرة والعربية عاجل",
-     "en": "The coalition says it intercepted and destroyed two cruise missiles launched by the Houthis toward Riyadh and six drones over Saudi Arabia's Eastern Province, and that attempts to target civilians will be met with a firm response.",
-     "src_en": "Al Jazeera and Al Arabiya Breaking News"
-    },
-    {
-     "ar": "كبير موظفي البيت الأبيض ستيفن ميلر: عدم توفير الإنفاق الدفاعي اللازم قد يضعف قدرتنا على مواجهة التهديدات، وعلى الجمهوريين في الكونغرس تجاوز خلافاتهم لتجنب إغلاق حكومي.",
+     "ar": "الجزيرة: الولايات المتحدة تعتمد مسار الضغوط غير المعلنة لدفع إسرائيل نحو زيادة تدفق المساعدات الإنسانية إلى غزة مع اقتراب فصل الشتاء.",
      "src_ar": "الجزيرة",
-     "en": "White House chief of staff Stephen Miller says failing to fund defence could weaken the ability to face outside threats, and that congressional Republicans must set aside their differences to avoid a government shutdown, Al Jazeera reports.",
+     "en": "Al Jazeera: the United States is using undeclared pressure to push Israel to increase the flow of humanitarian aid into Gaza as winter approaches.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "رويترز: متمردون يسيطرون على بلدة رئيسية في شرق الكونغو في دفعة جديدة ضد الجيش.",
-     "src_ar": "رويترز",
-     "en": "Reuters: rebels take a key town in eastern Congo in a renewed push against the army.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز: مسؤول صيني كبير يلتقي وفدا من حزب الكومينتانغ التايواني ويكرر الدعوة إلى «إعادة التوحيد»، بحسب الإعلام الرسمي.",
-     "src_ar": "رويترز",
-     "en": "Reuters: a senior Chinese official meets a delegation from Taiwan's Kuomintang and repeats a call for \"reunification\", state media says.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز: وزير الصحة الأمريكي روبرت إف كينيدي الابن يقول إن سارة برينر ستتولى قريبا منصب القائم بأعمال مفوض إدارة الغذاء والدواء.",
-     "src_ar": "رويترز",
-     "en": "Reuters: US Health Secretary Robert F. Kennedy Jr. says Sara Brenner will soon become acting commissioner of the Food and Drug Administration.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الجزيرة: محكمة فرنسية تدين النائبة في البرلمان الأوروبي ريما حسن بتهمة «تمجيد الإرهاب» بسبب منشور محذوف.",
+     "ar": "المتحدث باسم الخارجية الإيرانية يرد على وزير الخزانة الأمريكي بشأن تراجع الريال: بيسنت يتفاخر بالمعاناة الاقتصادية للشعب الإيراني، خالطا بين المشقة الجماعية والنصر السياسي.",
      "src_ar": "الجزيرة",
-     "en": "A French court convicts MEP Rima Hassan of \"glorifying terrorism\" over a deleted post, Al Jazeera reports.",
+     "en": "Iran's foreign ministry spokesman, answering the US Treasury secretary on the rial's slide, says Bessent is boasting about the Iranian people's economic suffering, confusing collective hardship with political victory, Al Jazeera reports.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزيرة خارجية كندا: الهجوم السيبراني أوقف نظاما جديدا للتصدير، والاشتباه في جهات خبيثة تقف وراءه، وبلومبرغ تقول إن كندا أوقفت خدمات حكومية.",
+     "src_ar": "العربية عاجل",
+     "en": "Canada's foreign minister says the cyberattack halted a new export system and that malicious actors are suspected, while Bloomberg reports Canada has suspended government services, according to Al Arabiya Breaking News.",
+     "src_en": "Al Arabiya Breaking News"
+    },
+    {
+     "ar": "رويترز: سماع دوي انفجارات في كييف خلال الساعات الأولى من صباح اليوم، ومستشفى في المدينة يكافح للإبقاء على الإضاءة مع تفاقم الضربات الروسية.",
+     "src_ar": "رويترز",
+     "en": "Reuters: explosions are heard in Kyiv in the early hours of the morning, and a hospital in the city races to keep its lights on as Russian strikes worsen.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز: مقابلة الرئيس التنفيذي لإنفيديا جنسن هوانغ مع الكونغرس ستكون تحت القسم.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Nvidia chief executive Jensen Huang's interview with Congress will be under oath.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "المقررة الأممية فرانشيسكا ألبانيزي تروي أنها احتُجزت في كوستاريكا وبقيت تحت حراسة مستمرة وحُرمت من الطعام والماء لأكثر من يوم ونصف.",
+     "src_ar": "الجزيرة",
+     "en": "UN special rapporteur Francesca Albanese says she was detained in Costa Rica, kept under constant guard and denied food and water for more than a day and a half, Al Jazeera reports.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الجزيرة: اندلاع حريق في كنيسة بقرية الطيبة شمال شرقي رام الله إثر هجوم مستوطنين، وسط كتابات عنصرية بالعبرية على الجدران.",
+     "src_ar": "الجزيرة",
+     "en": "Al Jazeera: a fire breaks out in a church in the village of Taybeh, north-east of Ramallah, after a settler attack, with racist Hebrew writing on the walls.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -64,22 +64,22 @@
    },
    "items": [
     {
-     "ar": "الذهب يهبط 1% في المعاملات الفورية إلى نحو 3,589.33 دولار للأونصة.",
-     "src_ar": "سي إن بي سي عربية والعربية عاجل",
-     "en": "Spot gold falls 1% to about $3,589.33 an ounce.",
-     "src_en": "CNBC Arabia and Al Arabiya Breaking News"
-    },
-    {
-     "ar": "سي إن بي سي عربية، نقلا عن رويترز: اليابان والكويت تتفقان على توسيع مشروع تخزين النفط الخام المشترك إلى نحو 4 ملايين برميل.",
-     "src_ar": "CNBC عربية",
-     "en": "CNBC Arabia, citing Reuters: Japan and Kuwait Petroleum agree to expand their joint crude oil storage project to about 4 million barrels.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "رويترز: دعوى جماعية بتهمة تثبيت الأسعار ضد تجار وقود أمريكيين وشركة برمجيات تسعير.",
+     "ar": "رويترز: البنوك الأمريكية تقترض 65 مليار دولار من تسهيل إعادة الشراء لدى الفيدرالي مع ضغوط التمويل في نهاية الشهر.",
      "src_ar": "رويترز",
-     "en": "Reuters: US gas retailers and a pricing software company are hit with a price-fixing class action.",
+     "en": "Reuters: US banks tap the Fed's repo facility for $65 billion as month-end funding pressure weighs.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز: تراجع أسعار المنازل في أستراليا يتعمق في نوفمبر مع أسوأ هبوط للسوق منذ 40 عاما، دون مؤشرات على قرب نهاية الانخفاض المستمر منذ ثمانية أشهر.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Australia's home price slump deepened in November, its worst downturn in 40 years, with few signs the eight-month slide is nearing an end.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "سي إن بي سي عربية، نقلا عن بيانات الفيدرالي: العائد الفعلي على سندات الشركات الأمريكية الأقل تصنيفا (CCC أو أدنى) يبلغ نحو 18.7%، وهو الأعلى منذ أبريل 2020.",
+     "src_ar": "CNBC عربية",
+     "en": "CNBC Arabia, citing Federal Reserve data: the effective yield on the lowest-rated US corporate bonds (CCC or below) is about 18.7%, the highest since April 2020.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
