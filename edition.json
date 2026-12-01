@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T11:00",
+ "id": "2026-12-01T12:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "11:00 AM",
- "cairo": "9:00 AM",
+ "uae": "12:00 PM",
+ "cairo": "10:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,40 @@
    },
    "items": [
     {
-     "ar": "زيلينسكي: لدينا معلومات عن احتمال شن روسيا هجوما صاروخيا يستهدف كييف ومدنا أخرى، والجهات المعنية في كييف بدأت إغلاق طرق وجسور.",
+     "ar": "وزير الخارجية المصري بدر عبد العاطي يبحث هاتفيا مع نظيره الإيراني عباس عراقجي جهود خفض التصعيد ودعم المسار السياسي.",
+     "src_ar": "العربية مصر",
+     "en": "Egyptian Foreign Minister Badr Abdelatty discusses efforts to de-escalate and support the political track in a phone call with his Iranian counterpart Abbas Araghchi.",
+     "src_en": "Al Arabiya Egypt"
+    },
+    {
+     "ar": "بحرية الحرس الثوري: انفجار في ناقلتي نفط مخالفتين اصطدمتا بألغام أثناء عبورهما قبالة مسندم العمانية فجر اليوم، وتسنيم تقول إنهما حاولتا العبور عبر ممر جنوبي تعتبره إيران غير مصرح به.",
+     "src_ar": "الجزيرة ورويترز",
+     "en": "The Revolutionary Guard navy says two violating oil tankers exploded after hitting mines while crossing off Oman's Musandam at dawn today, and Tasnim says they tried to transit via a southern lane Iran considers unauthorised, according to Al Jazeera and Reuters.",
+     "src_en": "Al Jazeera and Reuters"
+    },
+    {
+     "ar": "عمدة كييف: الجسور في العاصمة هي الأهداف الرئيسية للهجوم الروسي المحتمل.",
      "src_ar": "سكاي نيوز عربية عاجل",
-     "en": "Zelensky says Ukraine has information that Russia may launch a missile attack on Kyiv and other cities, and that authorities in Kyiv have begun closing roads and bridges.",
+     "en": "Kyiv's mayor says bridges in the capital are the main targets of a possible Russian attack.",
      "src_en": "Sky News Arabia Breaking News"
     },
     {
-     "ar": "وزارة الدفاع الروسية: قواتنا قصفت سفينة شحن في البحر الأسود كانت تنقل بضائع ذات استخدام مزدوج لصالح الجيش الأوكراني.",
+     "ar": "رويترز: تحليل يظهر أن محاولات الطائرات المسيّرة الأوكرانية على موسكو تسببت في اضطراب كبير في مطاراتها خلال الأشهر الماضية، وخفّضت عدد الرحلات.",
      "src_ar": "رويترز",
-     "en": "Russia's defence ministry says its forces struck a cargo ship in the Black Sea that was carrying dual-use goods for the Ukrainian army, Reuters reports.",
+     "en": "Reuters: an analysis shows attempted Ukrainian drone attacks on Moscow have seriously disrupted the capital's airports in recent months, cutting the number of flights, especially over the summer.",
      "src_en": "Reuters"
     },
     {
-     "ar": "مكتب جادي آيزنكوت يعلن أنه أجرى اتصالا هاتفيا مع ترمب، وحزب يشار يقول إنهما ناقشا الملف الإيراني ونزع سلاح حماس.",
-     "src_ar": "رويترز والعربية عاجل",
-     "en": "Gadi Eisenkot's office says he held a phone call with Trump, and his Yashar party says they discussed the Iran file and disarming Hamas, Reuters and Al Arabiya Breaking News report.",
-     "src_en": "Reuters and Al Arabiya Breaking News"
+     "ar": "رويترز: قضاة الأمن القومي في هونغ كونغ يؤجلون حتى ستة أشهر حكما بشأن طلب الحكومة مصادرة أصول بقيمة 15.71 مليون دولار من قطب الإعلام المسجون جيمي لاي.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Hong Kong national security judges delay by up to six months a ruling on a government bid to seize $15.71 million in assets from jailed media tycoon Jimmy Lai.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "غزة تستقبل منخفضا جويا بـ200 ألف خيمة مهترئة ومنظومة صحية منهكة، وتحذيرات أممية من غرق مئات الآلاف من النازحين، وتفنيد لمزاعم الاحتلال بإدخال المساعدات.",
+     "ar": "الجزيرة: اعتقال وزير الصناعة العراقي السابق خالد بتال بشبهات فساد تتعلق بمنح تراخيص لإنشاء معامل تُستخدم في تهريب النفط، بحسب وكالة الأنباء العراقية.",
      "src_ar": "الجزيرة",
-     "en": "Gaza faces a low-pressure weather system with 200,000 worn-out tents and an exhausted health system, as the UN warns that hundreds of thousands of displaced people could be flooded, and Israel's claims about letting aid in are disputed, Al Jazeera reports.",
+     "en": "Al Jazeera: Iraq's former industry minister Khaled Battal is arrested on corruption suspicions over licences for plants used in oil smuggling, Iraq's news agency reports.",
      "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "رويترز: تقرير جديد للأمم المتحدة يظهر أن التقدم في التنمية البشرية تباطأ إلى أدنى مستوى تاريخي خارج سنوات جائحة كوفيد، مع تخلف أفقر البلدان أكثر عن الركب.",
-     "src_ar": "رويترز",
-     "en": "Reuters: a new UN report shows progress in human development has slowed to a historic low outside the Covid years, leaving the poorest countries further behind.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -52,28 +58,28 @@
    },
    "items": [
     {
-     "ar": "وزارة المالية المصرية: العجز الكلي للموازنة في الربع الأول من العام المالي الحالي ينخفض إلى 2% من الناتج المحلي مقابل 2.4% قبل عام، والإيرادات الضريبية ترتفع نحو 24.2% إلى نحو 703 مليارات جنيه.",
-     "src_ar": "الشرق بلومبرغ والعربية Business",
-     "en": "Egypt's finance ministry says the budget deficit in the first quarter of the fiscal year narrowed to 2% of GDP from 2.4% a year earlier, and tax revenue rose about 24.2% to roughly 703 billion pounds.",
-     "src_en": "Asharq Bloomberg and Al Arabiya Business"
-    },
-    {
-     "ar": "مسؤول حكومي للشرق بلومبرغ: مصر تستقبل مليوني برميل نفط خام عراقي على شحنتين خلال أسبوعين بقيمة نحو 200 مليون دولار، وتصل الشحنة الأولى غدا الأربعاء.",
+     "ar": "الشرق بلومبرغ: فوائد الدين في مصر ترتفع نحو 8.5% في الربع الأول من العام المالي إلى نحو 754.57 مليار جنيه، وتلتهم نحو 90.4% من إجمالي الإيرادات العامة.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "A government official tells Asharq Bloomberg that Egypt will receive two million barrels of Iraqi crude in two shipments over two weeks, worth about $200 million, with the first shipment arriving tomorrow, Wednesday.",
+     "en": "Asharq Bloomberg: Egypt's debt interest rises about 8.5% in the first quarter of the fiscal year to roughly 754.57 billion pounds, eating up about 90.4% of total budget revenue.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "الشرق بلومبرغ: صادرات مواد البناء والصناعات المعدنية المصرية تتراجع 22% إلى 10.05 مليار دولار في أول 10 شهور من العام.",
+     "ar": "الشرق بلومبرغ: صادرات مصر من الحديد والصلب تتراجع 9% إلى 1.432 مليار دولار، وصادرات الحلي والأحجار الكريمة تهبط 42% إلى 3.9 مليار دولار في أول 10 شهور من 2026.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Asharq Bloomberg: Egypt's exports of building materials and metal industries fall 22% to $10.05 billion in the first 10 months of the year.",
+     "en": "Asharq Bloomberg: Egypt's iron and steel exports fall 9% to $1.432 billion, and its jewellery and gemstone exports drop 42% to $3.9 billion, in the first 10 months of 2026.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "سي إن بي سي عربية: صادرات كوريا الجنوبية تقفز 100.2% على أساس سنوي في نوفمبر إلى مستوى قياسي عند 121.6 مليار دولار، وتتجاوز تريليون دولار في 2026 للمرة الأولى.",
-     "src_ar": "CNBC عربية",
-     "en": "CNBC Arabia: South Korea's exports jump 100.2% year on year in November to a record $121.6 billion, and annual exports pass $1 trillion for the first time in 2026.",
-     "src_en": "CNBC Arabia"
+     "ar": "الشرق بلومبرغ: مصر والعراق تدرسان إقامة تجارة حرة متوازنة، ومصر تدرس تخصيص منطقة استثمارية أو حرة للمستثمرين العراقيين.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Asharq Bloomberg: Egypt and Iraq are studying balanced free trade, and Egypt is considering an investment or free zone for Iraqi investors.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "الاقتصاد التركي ينمو 3% على أساس سنوي في الربع الثالث متجاوزا التوقعات.",
+     "src_ar": "العربية Business وCNBC عربية",
+     "en": "Turkey's economy grows 3% year on year in the third quarter, beating expectations.",
+     "src_en": "Al Arabiya Business and CNBC Arabia"
     }
    ]
   },
