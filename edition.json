@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T03:00",
+ "id": "2026-12-01T04:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "3:00 AM",
- "cairo": "1:00 AM",
+ "uae": "4:00 AM",
+ "cairo": "2:00 AM",
  "sections": [
   {
    "title": {
@@ -14,39 +14,33 @@
    },
    "items": [
     {
-     "ar": "ماكرون لبوليتيكو: على ترامب ألا يتدخل في الانتخابات الفرنسية، وأنا لم أتدخل أبدا في السياسة الأمريكية.",
-     "src_ar": "العربية عاجل والجزيرة",
-     "en": "Macron tells Politico that Trump should stay out of French elections, saying he has never interfered in US politics.",
-     "src_en": "Al Arabiya Breaking News and Al Jazeera"
+     "ar": "بريطانيا: فرع بنك سباه الإيراني سيخضع للإدارة القضائية لأنه على وشك الإفلاس، وبنك إنجلترا يستبعد تعافيه، والمالية البريطانية تقول إنه لم يضطلع بأي دور في نظامها المالي.",
+     "src_ar": "العربية عاجل",
+     "en": "Britain says the UK branch of Iran's Sepah bank will go into judicial administration because it is close to insolvency, the Bank of England says it is unlikely to recover, and the UK finance ministry says it played no role in the British financial system.",
+     "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "القناة 12 الإسرائيلية: آيزنكوت وبينيت يجتمعان حاليا للتوصل إلى اتفاق لتشكيل حكومة ائتلافية.",
+     "ar": "مسؤول بالبيت الأبيض للجزيرة: أعضاء مجلس السلام أطلعوا ترامب على التقدم في تنفيذ خطته في غزة، وترامب ملتزم بأجندة المجلس ونزع سلاح حماس وإنشاء قوة استقرار.",
      "src_ar": "الجزيرة",
-     "en": "Israel's Channel 12 says Eisenkot and Bennett are meeting now to try to reach a deal to form a coalition government.",
+     "en": "A White House official tells Al Jazeera that Board of Peace members briefed Trump on progress in implementing his Gaza plan, and that Trump is committed to the board's agenda, disarming Hamas and creating a stabilisation force.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "رويترز عن مصادر: مرشحة كوستاريكا ريبيكا جرينسبان، المتصدرة في سباق الأمين العام للأمم المتحدة، تلقت صوتي اعتراض من دول دائمة العضوية، فيما قلصت الإماراتية لانا نسيبة الاعتراضات عليها من ثلاثة إلى واحد.",
-     "src_ar": "رويترز",
-     "en": "Reuters, citing sources, says Costa Rica's Rebeca Grynspan, the front-runner for UN secretary-general, drew two objections from permanent Security Council members, while the UAE's Lana Nusseibeh cut the objections to her from three to one.",
-     "src_en": "Reuters"
+     "ar": "القناة 13 الإسرائيلية: رئيس الشاباك يدعو إلى خفض فوري للمساعدات الإنسانية لغزة زاعما أن السكان \"يأكلون جيدا\"، ويطالب بتغيير آلية إدخال البضائع وتشديد التفتيش.",
+     "src_ar": "الجزيرة",
+     "en": "Israel's Channel 13 reports that the Shin Bet chief is calling for an immediate cut in humanitarian aid to Gaza, claiming residents are \"eating well\", and for a change in how goods are let in and tighter inspections.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "رويترز: قاض أمريكي يوقف مؤقتا تنفيذ حكم الإعدام بنضال حسن مرتكب هجوم فورت هود.",
-     "src_ar": "الجزيرة ورويترز",
-     "en": "Reuters: a US judge temporarily halts the execution of Fort Hood shooter Nidal Hasan.",
-     "src_en": "Al Jazeera and Reuters"
+     "ar": "الكنيست يقر في القراءة الأولى بأغلبية 60 صوتا مقابل 43 مشروع قانون لإلغاء إجراء \"يسيّس\" تعيين القضاة بمن فيهم قضاة المحكمة العليا، ولا يزال يتطلب القراءتين الثانية والثالثة.",
+     "src_ar": "الجزيرة",
+     "en": "Israel's Knesset passes in a first reading, by 60 votes to 43, a bill to scrap a procedure it says \"politicises\" the appointment of judges, including Supreme Court judges, and it still needs a second and third reading, AFP reports.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "الرئيس البولندي يستخدم الفيتو ضد مشروعي قانونين بشأن الإجهاض، مما يُبقي الحظر شبه الكامل.",
+     "ar": "رويترز: رئيس أنثروبيك أمودي يعرض خطة لوضع \"حد أقصى للسرعة\" لتحسين الذكاء الاصطناعي لنفسه.",
      "src_ar": "رويترز",
-     "en": "Poland's president vetoes abortion bills, preserving the near-total ban.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز: الوكالة الألمانية للأمن السيبراني تفحص ادعاء بكسر تشفير RSA-2048.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Germany's cybersecurity agency is examining a claim that RSA-2048 encryption was cracked.",
+     "en": "Reuters: Anthropic CEO Amodei outlines a plan to put a \"speed limit\" on AI improving itself.",
      "src_en": "Reuters"
     }
    ]
@@ -58,27 +52,33 @@
    },
    "items": [
     {
-     "ar": "البورصات العالمية تسجل أقوى أسبوع منذ 2023 بمكاسب 4.8% بقيادة أسهم الذكاء الاصطناعي.",
-     "src_ar": "العربية Business",
-     "en": "Global stocks post their strongest week since 2023, up 4.8%, led by AI shares.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "أسهم إنفيديا تخسر 1.25 تريليون دولار في نوفمبر، وسهم أنثروبيك يغلق فوق 100 دولار لأول مرة، وإس آند بي 500 يسجل ثالث خسارة شهرية تواليا.",
-     "src_ar": "CNBC عربية",
-     "en": "Nvidia shares lose 1.25 trillion dollars in November, Anthropic closes above 100 dollars for the first time, and the S&P 500 posts a third straight monthly loss.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "إل في إم إتش تستبدل الرئيس التنفيذي لأكبر علاماتها لويس فيتون مع تراجع المبيعات.",
+     "ar": "رويترز: هبوط عملة وورلد ليبرتي فاينانشال الرقمية أكثر من 60% في ثلاثة أيام يرفع خسائر المستثمرين في المشروع المدعوم من عائلة ترامب إلى 1.84 مليار دولار.",
      "src_ar": "رويترز",
-     "en": "LVMH replaces the CEO of its biggest brand, Louis Vuitton, as sales slide.",
+     "en": "Reuters: a drop of more than 60% in World Liberty Financial's crypto token in three days pushes total investor losses in the Trump family-backed venture to 1.84 billion dollars, by Reuters estimates.",
      "src_en": "Reuters"
     },
     {
-     "ar": "أكسنتشر تشتري حصة الأغلبية في شركة آي إيه في التابعة لفولكسفاغن.",
+     "ar": "إدارة معلومات الطاقة الأمريكية: إنتاج الخام الأمريكي والطلب على النفط ارتفعا في سبتمبر.",
      "src_ar": "رويترز",
-     "en": "Accenture is to buy a majority stake in Volkswagen's IAV.",
+     "en": "The US Energy Information Administration says US crude output and oil demand rose in September.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "مجموعة الطيران نورس أتلانتيك تتقدم بطلب الإفلاس.",
+     "src_ar": "رويترز",
+     "en": "Airline group Norse Atlantic files for bankruptcy.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "شركة ناشئة للرقائق نيوكور تجمع أكثر من 200 مليون دولار بتقييم 2.2 مليار دولار لبناء معالج جديد.",
+     "src_ar": "رويترز",
+     "en": "Chip startup Nuvacore raises more than 200 million dollars at a 2.2 billion dollar valuation to build a new CPU.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "الاتحاد الدولي للنقل الجوي يطلق تحقيقا في سلوك العمل بعد اتهامات تتعلق بويلي والش.",
+     "src_ar": "رويترز",
+     "en": "The International Air Transport Association launches an investigation into workplace conduct after allegations involving Willie Walsh.",
      "src_en": "Reuters"
     }
    ]
