@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T16:00",
+ "id": "2026-12-01T17:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "4:00 PM",
- "cairo": "2:00 PM",
+ "uae": "5:00 PM",
+ "cairo": "3:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,28 @@
    },
    "items": [
     {
-     "ar": "الحرس الثوري الإيراني: أعددنا خططا عملياتية لمواجهة الحصار الأمريكي وسنبدأ بتنفيذها قريبا.",
+     "ar": "وزير النقل المصري كامل الوزير أمام مجلس النواب في جلسة مناقشة حادث دائري الوراق: مستعدون لتحمل المسؤولية إذا ثبت أننا سبب الحادث.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's transport minister Kamel al-Wazir tells parliament, in the session on the Warraq ring road crash, that the ministry is ready to bear responsibility if it is proven to be the cause.",
+     "src_en": "Al Arabiya Egypt"
+    },
+    {
+     "ar": "حزب «يشار» بزعامة آيزنكوت يعلن التوصل إلى اتفاق ائتلافي مع بينيت ولابيد لتشكيل حكومة جديدة، وآيزنكوت يقول إنه سيعرضها على الكنيست في أسرع وقت ممكن.",
+     "src_ar": "رويترز والعربية عاجل",
+     "en": "Eisenkot's Yashar party says it has reached a coalition deal with Bennett and Lapid to form a new government, and Eisenkot says he will present it to the Knesset as soon as possible.",
+     "src_en": "Reuters and Al Arabiya Breaking News"
+    },
+    {
+     "ar": "وزير خارجية بريطانيا: على إسرائيل التوقف عن فرض عقاب جماعي على سكان غزة، والوضع الإنساني هناك أزمة مخزية كان يمكن تجنبها، ونريد انسحابا إسرائيليا وسنعمل مع مجلس السلام لنزع سلاح حماس.",
      "src_ar": "العربية عاجل",
-     "en": "Iran's Revolutionary Guard says it has prepared operational plans to counter the US blockade and will begin carrying them out soon.",
+     "en": "Britain's foreign secretary says Israel must stop imposing collective punishment on Gaza's residents, calls the humanitarian situation a shameful crisis that could have been avoided, and says the UK wants an Israeli withdrawal and will work with the Board of Peace to disarm Hamas.",
      "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "زيلينسكي: روسيا أطلقت على أوكرانيا 4 صواريخ باليستية و36 صاروخ كروز واستهدفت جسرا في منطقة تشيركاسي، وإعلام أوكراني يتحدث عن 4 قتلى و20 جريحا في كييف.",
+     "ar": "لبنان: احتكاك بين أنصار حزب الله والجيش عند مدخل الضاحية الجنوبية قبيل جلسة الحكومة التي ستبحث إحالة ملف «متفجرات ضهر البيدر» إلى المجلس العدلي.",
      "src_ar": "العربية عاجل وسكاي نيوز عربية عاجل",
-     "en": "Zelensky says Russia fired 4 ballistic missiles and 36 cruise missiles at Ukraine and targeted a bridge in the Cherkasy region, while Ukrainian media report 4 dead and 20 injured in Kyiv.",
+     "en": "Lebanon: Hezbollah supporters and the army clash at the entrance to Beirut's southern suburbs ahead of a government session that will consider referring the \"Dahr al-Baydar explosives\" file to the judicial council.",
      "src_en": "Al Arabiya Breaking News and Sky News Arabia Breaking News"
-    },
-    {
-     "ar": "الأمين العام لحلف الناتو مارك روته يقول لروسيا «نحن أقوى منكم»، ويصف الأنباء عن تطوير روسيا سلاحا نوويا للاستخدام في الفضاء بأنها مثيرة للقلق البالغ.",
-     "src_ar": "سكاي نيوز عربية عاجل",
-     "en": "NATO Secretary General Mark Rutte tells Russia \"we are stronger than you\" and calls reports that Russia is developing a nuclear weapon for use in space a matter of grave concern.",
-     "src_en": "Sky News Arabia Breaking News"
-    },
-    {
-     "ar": "لبنان: حزب الله يحشد أنصاره للتظاهر احتجاجا على عزم الحكومة بحث قضية «متفجرات ضهر البيدر»، والجيش ينتشر عند مدخل الضاحية الجنوبية، ومصادر لبنانية تقول إن الحكومة لن تتراجع.",
-     "src_ar": "سكاي نيوز عربية عاجل والعربية عاجل",
-     "en": "Lebanon: Hezbollah mobilises supporters to protest the government's plan to discuss the \"Dahr al-Baydar explosives\" case, the army deploys at the entrance to Beirut's southern suburbs, and Lebanese sources say the government will not back down.",
-     "src_en": "Sky News Arabia Breaking News and Al Arabiya Breaking News"
-    },
-    {
-     "ar": "السودان: انشقاق العقيد محمد وداعة خاطر حامد، قائد في الفرقة الثالثة بالدعم السريع ومسؤول عن 10 مجموعات قيادية في غرب دارفور.",
-     "src_ar": "العربية عاجل",
-     "en": "Sudan: Colonel Mohamed Wadaa Khater Hamed, a commander in the Rapid Support Forces' third division responsible for 10 command groups in West Darfur, defects.",
-     "src_en": "Al Arabiya Breaking News"
     }
    ]
   },
@@ -52,33 +46,21 @@
    },
    "items": [
     {
-     "ar": "الشرق بلومبرغ: البنك المركزي المصري يسحب 672.6 مليار جنيه من فائض السيولة من 17 بنكا في عطاء الوديعة الأسبوعية بعائد ثابت 20.5%.",
+     "ar": "رويترز: «فورد» توقف إنتاج السيارات في ألمانيا بعد نحو قرن، و«فولكس فاغن» تقول إن «فورد» أبلغتها بأن مشروعات التعاون بينهما قد تتأثر بإعادة التموضع في أوروبا.",
+     "src_ar": "رويترز وCNBC عربية",
+     "en": "Reuters: Ford stops car production in Germany after nearly a century, and Volkswagen says Ford told it that their joint projects may be affected by its repositioning in Europe.",
+     "src_en": "Reuters and CNBC Arabia"
+    },
+    {
+     "ar": "الشرق بلومبرغ: رجل الأعمال المصري نجيب ساويرس يقول إن ارتفاع الدين العام في مصر مقلق، وإن القطاع الخاص لا يعرف بعد ملامح الخريطة الاقتصادية بعد انتهاء برنامج صندوق النقد، ويتوقع ارتفاع الذهب مجددا إذا وُقّع اتفاق سلام بين أمريكا وإيران.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Asharq Bloomberg: Egypt's central bank withdraws 672.6 billion pounds of excess liquidity from 17 banks in its weekly deposit tender at a fixed yield of 20.5%.",
+     "en": "Asharq Bloomberg: Egyptian businessman Naguib Sawiris says Egypt's rising public debt is worrying and the private sector still does not know the economic map after the IMF programme ends, and he expects gold to rise again if a US-Iran peace deal is signed.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "أمين عام غرفة التجارة الدولية في مصر علاء عز: نستهدف جذب استثمارات أجنبية مباشرة جديدة من الصين وتركيا بنحو 5 مليارات دولار.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "The secretary general of the International Chamber of Commerce in Egypt, Alaa Ezz, says the aim is to attract about $5 billion in new foreign direct investment from China and Turkey.",
-     "src_en": "Asharq Bloomberg"
-    },
-    {
-     "ar": "قطر للطاقة توقع اتفاقية لتوريد 400 ألف طن سنويا من الغاز الطبيعي المسال إلى شركة «غوجارات إنيرجي» الهندية اعتبارا من 2028 ولمدة 10 أعوام.",
-     "src_ar": "CNBC عربية",
-     "en": "QatarEnergy signs a deal to supply 400,000 tonnes a year of liquefied natural gas to India's Gujarat Energy for 10 years starting in 2028.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "أجور الشحن البحري تتجه للانخفاض خلال العامين المقبلين بسبب طفرة قياسية في طلبات بناء ناقلات النفط العملاقة ودخول سفن جديدة الخدمة، رغم استمرار اضطرابات الملاحة.",
-     "src_ar": "الجزيرة",
-     "en": "Sea freight rates are heading lower over the next two years, driven by a record surge in orders for supertankers and new ships entering service, despite continuing shipping disruption, Al Jazeera reports.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "صندوق الاستثمارات العامة السعودي يخصص كامل متحصلات برنامج التمويل الأخضر، البالغة 10.92 مليار دولار، لتمويل 119 مشروعا مؤهلا.",
+     "ar": "بوتين: نمو الناتج المحلي الإجمالي لروسيا 0.8% في تسعة أشهر، ومن المتوقع أن يقترب التضخم من المستهدف البالغ 4% بحلول نهاية العام المقبل.",
      "src_ar": "العربية Business وCNBC عربية",
-     "en": "Saudi Arabia's Public Investment Fund allocates the full $10.92 billion proceeds of its green financing programme to 119 eligible projects.",
+     "en": "Putin says Russia's GDP grew 0.8% in nine months and inflation is expected to approach the 4% target by the end of next year.",
      "src_en": "Al Arabiya Business and CNBC Arabia"
     }
    ]
@@ -88,7 +70,26 @@
     "ar": "رياضة",
     "en": "Sport"
    },
-   "items": []
+   "items": [
+    {
+     "ar": "برشلونة يعلن إصابة فرينكي دي يونغ في ساقه اليسرى، وفيل جول يتحدث عن إصابة في عضلة الساق.",
+     "src_ar": "beIN سبورتس وفيل جول",
+     "en": "Barcelona announce an injury to Frenkie de Jong's left leg, with FilGoal reporting it is in the calf muscle.",
+     "src_en": "beIN SPORTS and FilGoal"
+    },
+    {
+     "ar": "مدرب مانشستر سيتي ماريسكا: من المهم للرياضة توضيح مسألة لمسة اليد بعد رفض استئناف الفريق إثر مراجعة الفيديو في التعادل 2-2 مع أرسنال، والنادي يطالب بإجابات عن 5 قرارات مثيرة للجدل.",
+     "src_ar": "رويترز وجلف نيوز",
+     "en": "Manchester City coach Maresca says it is important for the sport to clarify the handball issue after the club's appeal was rejected following a video review in the 2-2 draw at Arsenal, and the club demands answers over five controversial calls.",
+     "src_en": "Reuters and Gulf News"
+    },
+    {
+     "ar": "بعثة الزمالك تصل الجزائر تمهيدا لمواجهة مولودية الجزائر في دوري أبطال إفريقيا.",
+     "src_ar": "فيل جول",
+     "en": "Zamalek's squad arrives in Algeria ahead of the match against MC Alger in the African Champions League.",
+     "src_en": "FilGoal"
+    }
+   ]
   }
  ]
 }
