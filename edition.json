@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T22:00",
+ "id": "2026-12-01T23:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "10:00 PM",
- "cairo": "8:00 PM",
+ "uae": "11:00 PM",
+ "cairo": "9:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "لبنان: السفارة الأمريكية في بيروت ترحب بإحالة قضية ضهر البيدر إلى المجلس العدلي، ووزير الخارجية يقول إن الحكومة أثبتت أنها لا تخضع للابتزاز، ووزير الإعلام يقول إن وزيري حركة أمل اعترضا على القرار وإن الإحالة لا تعني صدور قرار قضائي.",
-     "src_ar": "الجزيرة والعربية عاجل وسكاي نيوز عربية",
-     "en": "Lebanon: the US embassy in Beirut welcomes the referral of the Dahr al-Baydar case to the judicial council, the foreign minister says the government proved it does not bow to blackmail, and the information minister says Amal's two ministers objected and that the referral does not mean a judicial ruling has been issued.",
-     "src_en": "Al Jazeera, Al Arabiya Breaking News and Sky News Arabia"
+     "ar": "رئيس وزراء لبنان يؤكد مقتل جندي دهسا خلال احتجاجات أنصار حزب الله على طريق مطار بيروت، ويصفه بالعمل الإجرامي ويقول إن الفاعل سينال العقاب.",
+     "src_ar": "العربية عاجل والجزيرة وسكاي نيوز عربية",
+     "en": "Lebanon's prime minister confirms a soldier was killed after being run over during Hezbollah supporters' protest on the Beirut airport road, calls it a criminal act and says the perpetrator will be punished.",
+     "src_en": "Al Arabiya Breaking News, Al Jazeera and Sky News Arabia"
     },
     {
-     "ar": "ترمب: لا نسعى إلى اتفاق مع إيران، وإيران لم تلتزم بما كان ينبغي لها فعله، وإن تغيرت القيادة في إيران فسيكون ذلك أمرا جيدا.",
-     "src_ar": "سكاي نيوز عربية والعربية عاجل",
-     "en": "Trump says the US is not seeking a deal with Iran, that Iran has not done what it should have, and that a change of leadership in Iran would be a good thing.",
-     "src_en": "Sky News Arabia and Al Arabiya Breaking News"
-    },
-    {
-     "ar": "رئيس البرلمان الإيراني: نحن من سيحدد جغرافيا الحرب المقبلة.",
+     "ar": "سنتكوم للعربية إنجليزي: إيران لم تكسر الحصار المفروض عليها منذ 7 أشهر، وإيران لا تسيطر على مضيق هرمز، وعبرت كميات قياسية من النفط الخام عبره الشهر الماضي.",
      "src_ar": "العربية عاجل",
-     "en": "Iran's parliament speaker says Iran will be the one to decide the geography of the next war.",
+     "en": "The US Central Command tells Al Arabiya English that Iran has not broken the blockade imposed on it for 7 months, that Iran does not control the Strait of Hormuz, and that record amounts of crude oil crossed it last month.",
      "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "رويترز: صحيفة إندبندنت تذكر أن الممثل البريطاني مايكل كين توفي عن 93 عاما.",
-     "src_ar": "رويترز",
-     "en": "Reuters: The Independent reports that British actor Michael Caine has died at 93.",
-     "src_en": "Reuters"
+     "ar": "القناة 12 الإسرائيلية: آيزنكوت يعتزم الإعلان اليوم أو غدا عن نجاحه في تشكيل الحكومة، بينما يشارك وزير الطاقة إيلي كوهين في تجمع احتجاجي أمام الكنيست رفضا لها.",
+     "src_ar": "العربية عاجل والجزيرة",
+     "en": "Israel's Channel 12 says Eisenkot intends to announce today or tomorrow that he has formed a government, while Energy Minister Eli Cohen joins a protest outside the Knesset against it.",
+     "src_en": "Al Arabiya Breaking News and Al Jazeera"
+    },
+    {
+     "ar": "نائب مصري خلال جلسة مجلس النواب لمناقشة حادث الوراق: البرلمان أصبح منزوع الرقابة فلتفعل الحكومة ما تشاء.",
+     "src_ar": "العربية مصر",
+     "en": "An Egyptian MP says during the House session on the Warraq accident that parliament has been stripped of oversight, so the government can do as it likes.",
+     "src_en": "Al Arabiya Egypt"
     }
    ]
   },
@@ -46,22 +46,22 @@
    },
    "items": [
     {
-     "ar": "نجيب ساويرس يستهدف دخول قطاع مراكز البيانات في مصر، ولم يحدد بعد أي شركاته ستتولى النشاط الجديد.",
+     "ar": "سيمافور: إدارة ترمب تدرس الاستحواذ على حصة في إنفيديا.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Naguib Sawiris aims to enter the data centre sector in Egypt, and has not yet said which of his companies will run the new business.",
+     "en": "Semafor reports that the Trump administration is considering taking a stake in Nvidia.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "الدولار يرتفع 0.5% مقابل الين إلى 160.39 بعد أن سجل أعلى مستوى منذ 31 يوليو عند 160.42، مع استمرار فجوة الفائدة الواسعة بين اليابان والولايات المتحدة.",
-     "src_ar": "العربية Business وسي إن بي سي عربية",
-     "en": "The dollar rises 0.5% against the yen to 160.39 after touching 160.42, its highest since July 31, as the wide interest rate gap between Japan and the US keeps pressing the yen.",
-     "src_en": "Al Arabiya Business and CNBC Arabia"
+     "ar": "عدد الوظائف الشاغرة في الولايات المتحدة يرتفع على نحو غير متوقع في أكتوبر إلى أعلى مستوى منذ نحو عامين ونصف العام.",
+     "src_ar": "رويترز وسي إن بي سي عربية",
+     "en": "US job openings unexpectedly rise in October to their highest level in nearly two and a half years.",
+     "src_en": "Reuters and CNBC Arabia"
     },
     {
-     "ar": "عقارات مصر تصطدم بضعف القدرة الشرائية: مبيعات الوحدات ترتفع 4% بينما قيمتها تزيد 2% فقط، وأسعار تتراجع في بعض المناطق.",
-     "src_ar": "العربية Business",
-     "en": "Egypt's property market runs into weak purchasing power: unit sales rise 4% while their value rises only 2%, and prices fall in some areas.",
-     "src_en": "Al Arabiya Business"
+     "ar": "شركات وساطة في وول ستريت تتوقع أن يرفع الاحتياطي الفيدرالي الفائدة في 2027 مع استمرار التضخم.",
+     "src_ar": "رويترز",
+     "en": "Wall Street brokerages expect the Federal Reserve to raise rates in 2027 as inflation persists.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -72,22 +72,16 @@
    },
    "items": [
     {
-     "ar": "المنتخب الجزائري للناشئين يفشل في التأهل لثمن نهائي كأس العالم تحت 17 عاما بخسارته 2-0 أمام فنزويلا.",
-     "src_ar": "beIN سبورتس",
-     "en": "Algeria's under-17 team fail to reach the World Cup last 16 after losing 2-0 to Venezuela.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "مصطفى محمد في التشكيل الأساسي لفريق كونياسبور أمام كاراباك إدمان يوردو في كأس تركيا.",
+     "ar": "بيراميدز يتقدم على مودرن سبورت 2-0 في الشوط الأول بكأس عاصمة مصر، بهدفي عودة الفاخوري وأحمد عبد القادر، وشجار بين الجهازين الفنيين في الملعب.",
      "src_ar": "فيل جول",
-     "en": "Mostafa Mohamed is in Konyaspor's starting line-up against Karabuk Idmanyurdu in the Turkish Cup.",
+     "en": "Pyramids lead Modern Sport 2-0 at half-time in the Egypt Capital Cup, with goals from Awda Al-Fakhouri and Ahmed Abdel Qader, and a scuffle between the two technical staffs at the stadium.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "مدرب تشيلسي ألونسو يؤكد أن ويسلي فوفانا يحظى بدعم النادي الكامل، ويرفض استبعاده من مواجهة كريستال بالاس يوم الأربعاء.",
-     "src_ar": "رويترز",
-     "en": "Chelsea coach Alonso says Wesley Fofana has the club's full support and rejects calls to drop him for Wednesday's match against Crystal Palace.",
-     "src_en": "Reuters"
+     "ar": "الأهلي يبلغ أحمد رضا بالاستغناء عنه.",
+     "src_ar": "فيل جول",
+     "en": "Al Ahly tell Ahmed Reda they are letting him go.",
+     "src_en": "FilGoal"
     }
    ]
   }
