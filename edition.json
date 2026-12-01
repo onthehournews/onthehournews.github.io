@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T10:00",
+ "id": "2026-12-01T11:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "10:00 AM",
- "cairo": "8:00 AM",
+ "uae": "11:00 AM",
+ "cairo": "9:00 AM",
  "sections": [
   {
    "title": {
@@ -14,15 +14,33 @@
    },
    "items": [
     {
-     "ar": "«إيجاس» المصرية تبحث مع «إيني» الإيطالية حفر بئرين جديدتين في حقل ظهر.",
-     "src_ar": "العربية مصر والعربية Business",
-     "en": "Egypt's EGAS is discussing with Italy's Eni the drilling of two new wells in the Zohr field.",
-     "src_en": "Al Arabiya Egypt and Al Arabiya Business"
+     "ar": "زيلينسكي: لدينا معلومات عن احتمال شن روسيا هجوما صاروخيا يستهدف كييف ومدنا أخرى، والجهات المعنية في كييف بدأت إغلاق طرق وجسور.",
+     "src_ar": "سكاي نيوز عربية عاجل",
+     "en": "Zelensky says Ukraine has information that Russia may launch a missile attack on Kyiv and other cities, and that authorities in Kyiv have begun closing roads and bridges.",
+     "src_en": "Sky News Arabia Breaking News"
     },
     {
-     "ar": "حاكم منطقة زابوريجيا الأوكرانية: هجوم روسي أصاب مبنى سكنيا من ثلاثة طوابق في مدينة زابوريجيا فجر اليوم، وأسفر عن مقتل رجل وإصابة امرأتين.",
+     "ar": "وزارة الدفاع الروسية: قواتنا قصفت سفينة شحن في البحر الأسود كانت تنقل بضائع ذات استخدام مزدوج لصالح الجيش الأوكراني.",
      "src_ar": "رويترز",
-     "en": "The governor of Ukraine's Zaporizhzhia region says a Russian attack hit a three-storey residential building in Zaporizhzhia city early today, killing a man and wounding two women, Reuters reports.",
+     "en": "Russia's defence ministry says its forces struck a cargo ship in the Black Sea that was carrying dual-use goods for the Ukrainian army, Reuters reports.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "مكتب جادي آيزنكوت يعلن أنه أجرى اتصالا هاتفيا مع ترمب، وحزب يشار يقول إنهما ناقشا الملف الإيراني ونزع سلاح حماس.",
+     "src_ar": "رويترز والعربية عاجل",
+     "en": "Gadi Eisenkot's office says he held a phone call with Trump, and his Yashar party says they discussed the Iran file and disarming Hamas, Reuters and Al Arabiya Breaking News report.",
+     "src_en": "Reuters and Al Arabiya Breaking News"
+    },
+    {
+     "ar": "غزة تستقبل منخفضا جويا بـ200 ألف خيمة مهترئة ومنظومة صحية منهكة، وتحذيرات أممية من غرق مئات الآلاف من النازحين، وتفنيد لمزاعم الاحتلال بإدخال المساعدات.",
+     "src_ar": "الجزيرة",
+     "en": "Gaza faces a low-pressure weather system with 200,000 worn-out tents and an exhausted health system, as the UN warns that hundreds of thousands of displaced people could be flooded, and Israel's claims about letting aid in are disputed, Al Jazeera reports.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رويترز: تقرير جديد للأمم المتحدة يظهر أن التقدم في التنمية البشرية تباطأ إلى أدنى مستوى تاريخي خارج سنوات جائحة كوفيد، مع تخلف أفقر البلدان أكثر عن الركب.",
+     "src_ar": "رويترز",
+     "en": "Reuters: a new UN report shows progress in human development has slowed to a historic low outside the Covid years, leaving the poorest countries further behind.",
      "src_en": "Reuters"
     }
    ]
@@ -34,34 +52,28 @@
    },
    "items": [
     {
-     "ar": "أسعار النفط ترتفع أكثر من 1.5% وسط مخاوف نقص الإمدادات مع استمرار الهجمات على السفن في مضيق هرمز: برنت 91.95 دولار للبرميل وغرب تكساس 83.73 دولار.",
+     "ar": "وزارة المالية المصرية: العجز الكلي للموازنة في الربع الأول من العام المالي الحالي ينخفض إلى 2% من الناتج المحلي مقابل 2.4% قبل عام، والإيرادات الضريبية ترتفع نحو 24.2% إلى نحو 703 مليارات جنيه.",
+     "src_ar": "الشرق بلومبرغ والعربية Business",
+     "en": "Egypt's finance ministry says the budget deficit in the first quarter of the fiscal year narrowed to 2% of GDP from 2.4% a year earlier, and tax revenue rose about 24.2% to roughly 703 billion pounds.",
+     "src_en": "Asharq Bloomberg and Al Arabiya Business"
+    },
+    {
+     "ar": "مسؤول حكومي للشرق بلومبرغ: مصر تستقبل مليوني برميل نفط خام عراقي على شحنتين خلال أسبوعين بقيمة نحو 200 مليون دولار، وتصل الشحنة الأولى غدا الأربعاء.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "A government official tells Asharq Bloomberg that Egypt will receive two million barrels of Iraqi crude in two shipments over two weeks, worth about $200 million, with the first shipment arriving tomorrow, Wednesday.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "الشرق بلومبرغ: صادرات مواد البناء والصناعات المعدنية المصرية تتراجع 22% إلى 10.05 مليار دولار في أول 10 شهور من العام.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Asharq Bloomberg: Egypt's exports of building materials and metal industries fall 22% to $10.05 billion in the first 10 months of the year.",
+     "src_en": "Asharq Bloomberg"
+    },
+    {
+     "ar": "سي إن بي سي عربية: صادرات كوريا الجنوبية تقفز 100.2% على أساس سنوي في نوفمبر إلى مستوى قياسي عند 121.6 مليار دولار، وتتجاوز تريليون دولار في 2026 للمرة الأولى.",
      "src_ar": "CNBC عربية",
-     "en": "Oil rises more than 1.5% on supply worries as attacks on ships in the Strait of Hormuz continue: Brent at $91.95 a barrel and WTI at $83.73.",
+     "en": "CNBC Arabia: South Korea's exports jump 100.2% year on year in November to a record $121.6 billion, and annual exports pass $1 trillion for the first time in 2026.",
      "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "مسح لـ«سي إن بي سي عربية»: القيمة السوقية للبورصات الخليجية ارتفعت 5%، أي نحو 176 مليار دولار، في نوفمبر لتصل إلى 3.93 تريليون دولار.",
-     "src_ar": "CNBC عربية",
-     "en": "A CNBC Arabia survey finds the combined market value of Gulf bourses rose 5%, about $176 billion, in November to $3.93 trillion.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "أبوظبي الوطنية للاستثمار والتطوير تعلن إتمام التسوية النهائية لمديونيتها لدى بنك أبوظبي الأول، وتغلق بذلك ملف دين قائم منذ 2016.",
-     "src_ar": "CNBC عربية",
-     "en": "Abu Dhabi National Investment and Development (ADID) says it has completed the final settlement of its debt to First Abu Dhabi Bank, closing a debt file open since 2016.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "العربية بزنس: إقراض البنوك للقطاع الخاص في السعودية يتجاوز 887 مليار دولار بنهاية أكتوبر.",
-     "src_ar": "العربية Business",
-     "en": "Al Arabiya Business: bank lending to the private sector in Saudi Arabia tops $887 billion at the end of October.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "العربية بزنس: «أنابيب الشرق» توقع عقودا مع «أرامكو» بقيمة تتجاوز 123.9 مليون دولار.",
-     "src_ar": "العربية Business",
-     "en": "Al Arabiya Business: Eastern Pipes signs contracts with Aramco worth more than $123.9 million.",
-     "src_en": "Al Arabiya Business"
     }
    ]
   },
