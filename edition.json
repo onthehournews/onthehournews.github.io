@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T19:00",
+ "id": "2026-12-01T20:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "7:00 PM",
- "cairo": "5:00 PM",
+ "uae": "8:00 PM",
+ "cairo": "6:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "وزير البترول المصري أمام النواب: ناقلة حادث الوراق مرخصة وسرعتها لم تتجاوز 66 كم/ساعة، ووزير النقل يقول إن 5.6 مليار جنيه مخصصة لاستكمال أعمال تطوير الطريق الدائري.",
-     "src_ar": "العربية مصر والشرق بلومبرغ",
-     "en": "Egypt's petroleum minister tells parliament the tanker in the Warraq accident was licensed and its speed did not exceed 66 km/h, while the transport minister says EGP 5.6 billion is set aside to finish the remaining ring road works.",
-     "src_en": "Al Arabiya Egypt and Asharq Bloomberg"
+     "ar": "وزيرة التضامن الاجتماعي المصرية أمام النواب: إجمالي الدعم المقدم لمتضرري حادث دائري الوراق 536 مليونا و399 ألف جنيه، وبدء تسليم سيارات جديدة تعويضا عينيا لعدد من المتضررين.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's social solidarity minister tells parliament that total support for those affected by the Warraq ring road accident stands at EGP 536.399 million, and that delivery of new cars as in-kind compensation has begun for some of them.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "غوتيريش: على الولايات المتحدة النظر في حل يسمح لإيران بتخصيب محدود لليورانيوم مع حرية الملاحة، ويصف تصرفات إيران بما فيها قصف المنطقة بأنها غير مقبولة.",
-     "src_ar": "سي إن بي سي عربية والعربية عاجل",
-     "en": "UN chief Guterres says the US should consider a deal allowing Iran limited uranium enrichment alongside freedom of navigation, and calls Iran's actions, including bombing the region, unacceptable.",
-     "src_en": "CNBC Arabia and Al Arabiya Breaking News"
+     "ar": "رئيس البرلمان الإيراني: الحصار البحري في قواعد القانون الدولي أشد قسوة من الحرب العسكرية، ونحن في حالة حرب، وإن لم نحسم حالة اللاحرب واللاسلم فسيؤدي ذلك إلى الاستنزاف.",
+     "src_ar": "الجزيرة والعربية عاجل",
+     "en": "Iran's parliament speaker says a naval blockade is harsher than military war under international rules, that Iran is in a state of war, and that failing to settle the \"no war, no peace\" situation will lead to attrition.",
+     "src_en": "Al Jazeera and Al Arabiya Breaking News"
     },
     {
-     "ar": "ترمب للقناة 12 الإسرائيلية: مكالمتي مع آيزنكوت جيدة جدا وهو يعطيني انطباعا بأنه شخص جيد، وأكسيوس تنقل عن مصدر إسرائيلي أن ترمب تحدث مع نتنياهو قبل المكالمة.",
+     "ar": "أكسيوس عن مصدر إسرائيلي: آيزنكوت أكد لترمب أنه سيواصل تنفيذ الخطة الأمريكية بشأن غزة ويدعم الاتفاقات التي توصل إليها نتنياهو مع واشنطن، وأكد التزامه بالشراكة مع الولايات المتحدة في الحرب مع إيران.",
      "src_ar": "الجزيرة",
-     "en": "Trump tells Israel's Channel 12 his call with Eisenkot was very good and that he seems like a good person, and Axios cites an Israeli source saying Trump spoke with Netanyahu before the call.",
+     "en": "Axios cites an Israeli source saying Eisenkot told Trump he will keep implementing the US plan for Gaza, backs the agreements Netanyahu reached with Washington, and is committed to partnership with the US in the war with Iran.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "روسيا تعلن طرد الملحق العسكري الدنماركي، وتقول إن الخطوة رد فعل، والدفاع الروسية تقول إنها استهدفت جسرا في منطقة تشيركاسي وسط أوكرانيا.",
-     "src_ar": "رويترز والعربية عاجل",
-     "en": "Russia says it has expelled Denmark's military attaché in a reaction move, and the Russian defence ministry says it struck a bridge in Ukraine's Cherkasy region.",
-     "src_en": "Reuters and Al Arabiya Breaking News"
+     "ar": "تشاك شومر يفوز بمنصب زعيم الديمقراطيين في مجلس الشيوخ الأمريكي بانتخاب زملائه له.",
+     "src_ar": "الجزيرة والعربية عاجل",
+     "en": "Chuck Schumer is re-elected by fellow Democrats as their leader in the US Senate.",
+     "src_en": "Al Jazeera and Al Arabiya Breaking News"
     }
    ]
   },
@@ -46,22 +46,22 @@
    },
    "items": [
     {
-     "ar": "خام برنت يرتفع 4% إلى 94.28 دولار للبرميل مع استمرار مخاوف إمدادات الشرق الأوسط، بعد أن بددت الهجمات على سفن في مضيق هرمز أثر مؤشرات على تحسن الإمدادات.",
-     "src_ar": "سي إن بي سي عربية والعربية عاجل",
-     "en": "Brent futures rise 4% to $94.28 a barrel as Middle East supply worries persist, after attacks on ships in the Strait of Hormuz erased signs of improving supply.",
-     "src_en": "CNBC Arabia and Al Arabiya Breaking News"
+     "ar": "هاشم السيد: الهيئة القومية للتأمين الاجتماعي والبريد المصري اشترتا نصف حصة الطرح العام في بنك القاهرة.",
+     "src_ar": "الشرق بلومبرغ",
+     "en": "Hashem El-Sayed, head of Egypt's state-owned companies unit, says the National Organization for Social Insurance and Egypt Post bought half of the public offering in Banque du Caire.",
+     "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "وول ستريت تفتتح أولى جلسات ديسمبر على ارتفاع مع استمرار تعافي أسهم الذكاء الاصطناعي بعد موجة بيع قاسية في نوفمبر.",
-     "src_ar": "العربية Business وسي إن بي سي عربية",
-     "en": "Wall Street opens the first session of December higher as AI-linked stocks keep recovering after a hard selloff in November.",
-     "src_en": "Al Arabiya Business and CNBC Arabia"
+     "ar": "عائد سندات الخزانة الأمريكية لأجل 10 سنوات يتجاوز 5% مع عودة المستثمرين إلى الأسهم وارتفاع أسعار النفط.",
+     "src_ar": "العربية Business",
+     "en": "The US 10-year Treasury yield rises above 5% as investors return to stocks and oil prices climb.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "أسهم مصفاة دانغوتي النيجيرية تقفز 30% في أول أيام الطرح العام، وهو أكبر طرح أولي في أفريقيا.",
-     "src_ar": "رويترز",
-     "en": "Shares of Nigeria's Dangote refinery jump 30% on their debut in what Reuters calls a record IPO for Africa.",
-     "src_en": "Reuters"
+     "ar": "الاتحاد الأوروبي يوسع رسوم الكربون لتشمل 417 منتجا إضافيا اعتبارا من 2028.",
+     "src_ar": "العربية Business",
+     "en": "The EU extends its carbon levy to 417 additional products from 2028.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -72,22 +72,22 @@
    },
    "items": [
     {
-     "ar": "بوريرام يونايتد يحقق انتصاره الأول في دوري أبطال آسيا للنخبة بفوزه 1-0 على كيوتو سانغا.",
-     "src_ar": "beIN سبورتس",
-     "en": "Buriram United win their first AFC Champions League Elite match, beating Kyoto Sanga 1-0.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "برشلونة تحرك بالفعل لضم المغربي ياسر زابيري.",
+     "ar": "منتخب مصر تحت 17 عاما يتأخر أمام كولومبيا بهدف في الشوط الأول بدور الـ32 لكأس العالم، سجله موسكيرا برأسية.",
      "src_ar": "فيل جول",
-     "en": "Barcelona have already moved to sign Morocco's Yassir Zabiri.",
+     "en": "Egypt's under-17 team trail Colombia 1-0 at half-time in the World Cup round of 32, Moscuera scoring with a header.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "كيميتش يتعرض للطرد بعد شد شعر لاعب هامبورج.",
-     "src_ar": "فيل جول",
-     "en": "Kimmich is sent off after pulling a Hamburg player's hair.",
-     "src_en": "FilGoal"
+     "ar": "منتخب اليابان للناشئين يفوز 3-0 على كوريا الجنوبية ويتأهل إلى دور الـ16 في كأس العالم تحت 17 عاما، وينتظر الفائز من مباراة مصر وكولومبيا.",
+     "src_ar": "beIN سبورتس وفيل جول",
+     "en": "Japan's under-17s beat South Korea 3-0 to reach the last 16 of the World Cup, and will face the winner of Egypt v Colombia.",
+     "src_en": "beIN SPORTS and FilGoal"
+    },
+    {
+     "ar": "السباحة الأمريكية جريتشن والش تحطم رقمها القياسي العالمي في 50 مترا فراشة للسيدات في الأحواض القصيرة بتسجيل 23.62 ثانية في قبل نهائي بطولة العالم في بكين.",
+     "src_ar": "رويترز",
+     "en": "American swimmer Gretchen Walsh breaks her own short-course world record in the women's 50m butterfly, clocking 23.62 seconds in the world championships semi-final in Beijing.",
+     "src_en": "Reuters"
     }
    ]
   }
