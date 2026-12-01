@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T02:00",
+  "id": "2026-12-02T03:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,28 @@
       },
       "items": [
         {
-          "ar": "وزير النقل كامل الوزير: التحقيقات المعلنة كشفت أن السبب المباشر لحريق الوراق هو سلوك قائد السيارة الملاكي وتنقله بين الحارات بسرعة كبيرة، ويجب التعامل مع الحادث على أساس الحقائق الرسمية وليس الانطباعات.",
+          "ar": "وزير السياحة والآثار شريف فتحي يوجه بفتح تحقيق عاجل بشأن الصور المتداولة للفعالية التي أقيمت خلال الساعات الماضية في معابد الكرنك بالأقصر، للوقوف على ملابساتها ومراجعة الموافقات الخاصة بها، خاصة ما يتعلق بمحتواها وتوقيت إقامتها.",
           "src_ar": "العربية مصر",
-          "en": "Transport Minister Kamel al-Wazir says the published investigations showed the direct cause of the Warraq fire was the behaviour of the private car's driver, who switched lanes at high speed, and that the accident must be handled on the basis of official facts, not impressions.",
+          "en": "Tourism and Antiquities Minister Sherif Fathy orders an urgent investigation into photos circulating of an event held in recent hours at the Karnak temples in Luxor, to establish what happened and review its approvals, especially its content and timing.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "السعودية: تدمير منصتين لإطلاق الصواريخ الباليستية وإحباط عملية هجوم صاروخي وشيك.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Saudi Arabia says two ballistic missile launch platforms were destroyed and an imminent missile attack was foiled.",
-          "src_en": "Sky News Arabia"
+          "ar": "مصرع شخص وإصابة 12 آخرين في حادث تصادم بين عدد من السيارات على طريق الفيوم الصحراوي، ونقل الضحايا إلى المستشفى.",
+          "src_ar": "العربية مصر",
+          "en": "One person is killed and 12 others injured in a collision involving several cars on the Fayoum desert road, and the victims are taken to hospital.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مصدر عسكري لبناني للجزيرة: السائق الذي دهس جندياً عند طريق المطار لم يكن من المشاركين في الاحتجاجات.",
+          "ar": "رويترز: الصين اختبرت مؤخراً سلاحاً فضائياً في مدار الأرض أثار قلق المسؤولين الأميركيين، ويتعلق الاختبار بمهاجمة قمر اصطناعي باستخدام صاروخ أو مقذوف.",
           "src_ar": "الجزيرة",
-          "en": "A Lebanese military source tells Al Jazeera that the driver who ran over a soldier on the airport road was not one of the protesters.",
+          "en": "Reuters: China recently tested a space weapon in Earth orbit that worried US officials, and the test involved attacking a satellite with a missile or projectile.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزير الأمن القومي الإسرائيلي إيتمار بن غفير يهاجم قادة معسكر التغيير خلال مظاهرة رافضة للتحالف مع الأحزاب العربية.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli National Security Minister Itamar Ben-Gvir attacks the leaders of the change camp at a demonstration against an alliance with Arab parties.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "ترمب: ندعم جهود رئيس وزراء العراق لبسط سلطة الدولة على كل أراضيها، ولوقف تهريب النفط وإنهاء الفساد وحصر السلاح بيد الدولة.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Trump says Washington backs the Iraqi prime minister's efforts to extend state authority over all Iraqi territory, stop oil smuggling, end corruption and keep weapons in the hands of the state.",
-          "src_en": "Sky News Arabia"
+          "ar": "مقدما تشريع بمجلس الشيوخ الأميركي يستهدف منع اتفاقية تعاون نووي مدني مع السعودية يقولان إن المجلس سيصوت عليه خلال أيام، ويصفان الاتفاقية بأنها \"إشارة انطلاق لسباق تسلح نووي\" في الشرق الأوسط.",
+          "src_ar": "رويترز",
+          "en": "The sponsors of a US Senate bill aimed at blocking a civil nuclear cooperation agreement with Saudi Arabia say the Senate will vote on it within days, and call the agreement a \"starting gun for a nuclear arms race\" in the Middle East.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -52,16 +46,22 @@
       },
       "items": [
         {
-          "ar": "أغلقت مؤشرات وول ستريت على ارتفاع يوم الثلاثاء لتبدأ ديسمبر على أساس أكثر ثباتاً، مع استمرار تعافي أسهم الذكاء الاصطناعي بعد موجة بيع قاسية الشهر الماضي، وصعد ناسداك 1.3%.",
-          "src_ar": "العربية Business",
-          "en": "Wall Street indexes close higher on Tuesday to start December on firmer footing, as AI-linked stocks keep recovering from last month's heavy selloff, with the Nasdaq up 1.3%.",
-          "src_en": "Al Arabiya Business"
+          "ar": "الدولار يصعد للجلسة الرابعة على التوالي ويسجل أعلى مستوى في نحو 21 شهراً، بدعم من قوة الاقتصاد الأميركي وارتفاع أسعار النفط بنحو 5%، بحسب رويترز.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The dollar rises for a fourth straight session to its highest in about 21 months, backed by the strength of the US economy and an oil price rise of about 5%, according to Reuters.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الاتحاد الأوروبي يقدم حزمة تمويل بقيمة 433 مليون يورو لمجموعة فودافون لتوسيع شبكات الاتصالات في 5 دول أفريقية، بحسب البنك الأوروبي للاستثمار.",
-          "src_ar": "رويترز وسي إن بي سي عربية",
-          "en": "The European Union will provide a 433 million euro financing package to Vodafone to expand telecom networks in five African countries, according to the European Investment Bank.",
-          "src_en": "Reuters and CNBC Arabia"
+          "ar": "جمعية السيارات الأميركية: متوسط أسعار البنزين ينخفض إلى أقل من 3.50 دولار للغالون للمرة الأولى منذ حرب إيران.",
+          "src_ar": "الجزيرة",
+          "en": "The American Automobile Association says the average price of gasoline falls below $3.50 a gallon for the first time since the Iran war.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الإمارات العالمية للألمنيوم تستعيد تشغيل 75% من عمليات مصهر الطويلة للألومينا، الذي تأثر بهجوم إيراني في أواخر مارس.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Emirates Global Aluminium restores 75% of operations at its Al Taweelah alumina facility, which was hit by an Iranian attack in late March.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,22 +72,22 @@
       },
       "items": [
         {
-          "ar": "شباب بلوزداد الجزائري يحسم تأهله إلى دور المجموعات من كأس الكونفدرالية.",
+          "ar": "قطر تقترب من استضافة السوبر المصري.",
           "src_ar": "فيل جول",
-          "en": "Algeria's Shabab Belouizdad secure qualification for the Confederation Cup group stage.",
+          "en": "Qatar is close to hosting the Egyptian Super Cup.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "تايغر وودز يعود إلى المنافسة بعد عامين، متجاوزاً الإصابات والمتاعب القانونية، ويستعد لخوض بطولة هيرو العالمية للغولف في جزر البهاما.",
-          "src_ar": "جلف نيوز",
-          "en": "Tiger Woods returns to competitive golf after two years, overcoming injuries and legal troubles, ready to play the Hero World Challenge in the Bahamas.",
-          "src_en": "Gulf News"
+          "ar": "كوفنتري سيتي يعود إلى سكة الانتصارات بالفوز على ضيفه إبسويتش تاون 2-0 في افتتاح الجولة 13 من الدوري الإنجليزي الممتاز.",
+          "src_ar": "beIN سبورتس",
+          "en": "Coventry City return to winning ways, beating visitors Ipswich Town 2-0 in the opening match of round 13 of the Premier League.",
+          "src_en": "beIN SPORTS"
         },
         {
-          "ar": "مصدر مطلع لرويترز: مبيعات تذاكر كأس العالم للسيدات 2027 في البرازيل بلغت 450 ألف تذكرة خلال أول ثلاث ساعات ونصف من المرحلة الأولى للبيع يوم الثلاثاء.",
-          "src_ar": "رويترز",
-          "en": "A source tells Reuters that ticket sales for the 2027 Women's World Cup in Brazil reached 450,000 in the first three and a half hours of the first sales phase on Tuesday.",
-          "src_en": "Reuters"
+          "ar": "سول كامبل، نجم آرسنال السابق، ينال أرفع تكريم فردي تمنحه رابطة الدوري الإنجليزي الممتاز بانضمامه إلى قاعة المشاهير.",
+          "src_ar": "beIN سبورتس",
+          "en": "Former Arsenal star Sol Campbell receives the highest individual honour given by the Premier League by joining its Hall of Fame.",
+          "src_en": "beIN SPORTS"
         }
       ]
     }
