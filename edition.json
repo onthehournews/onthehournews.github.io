@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T17:00",
+ "id": "2026-12-01T18:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "5:00 PM",
- "cairo": "3:00 PM",
+ "uae": "6:00 PM",
+ "cairo": "4:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "وزير النقل المصري كامل الوزير أمام مجلس النواب في جلسة مناقشة حادث دائري الوراق: مستعدون لتحمل المسؤولية إذا ثبت أننا سبب الحادث.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's transport minister Kamel al-Wazir tells parliament, in the session on the Warraq ring road crash, that the ministry is ready to bear responsibility if it is proven to be the cause.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "أمام مجلس النواب في جلسة حادث الوراق: وزير النقل كامل الوزير يقول إن الوزارة ليست مسؤولة عن حادث الطريق الدائري وإن نحو 20% من سيارات الملاكي و28% من سيارات النقل أقدم من 25 سنة، ووزير الصحة يقول إن 57 حالة أُخليت من موقع الحادث خلال أول ساعتين.",
+     "src_ar": "الشرق بلومبرغ والعربية مصر",
+     "en": "In parliament's session on the Warraq crash, transport minister Kamel al-Wazir says the ministry is not responsible for the ring road accident and that about 20% of private cars and 28% of trucks are older than 25 years, while the health minister says 57 cases were evacuated from the site in the first two hours.",
+     "src_en": "Asharq Bloomberg and Al Arabiya Egypt"
     },
     {
-     "ar": "حزب «يشار» بزعامة آيزنكوت يعلن التوصل إلى اتفاق ائتلافي مع بينيت ولابيد لتشكيل حكومة جديدة، وآيزنكوت يقول إنه سيعرضها على الكنيست في أسرع وقت ممكن.",
-     "src_ar": "رويترز والعربية عاجل",
-     "en": "Eisenkot's Yashar party says it has reached a coalition deal with Bennett and Lapid to form a new government, and Eisenkot says he will present it to the Knesset as soon as possible.",
-     "src_en": "Reuters and Al Arabiya Breaking News"
+     "ar": "لبنان: مصدر حكومي يقول للجزيرة إن مجلس الوزراء يتجه لإحالة قضية «متفجرات ضهر البيدر» إلى المجلس العدلي، بعد أن حشد حزب الله أنصاره للتظاهر قبل الجلسة.",
+     "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
+     "en": "Lebanon: a government source tells Al Jazeera that the cabinet is heading to refer the \"Dahr al-Baydar explosives\" case to the judicial council, after Hezbollah mobilised supporters to protest before the session.",
+     "src_en": "Al Jazeera and Sky News Arabia Breaking News"
     },
     {
-     "ar": "وزير خارجية بريطانيا: على إسرائيل التوقف عن فرض عقاب جماعي على سكان غزة، والوضع الإنساني هناك أزمة مخزية كان يمكن تجنبها، ونريد انسحابا إسرائيليا وسنعمل مع مجلس السلام لنزع سلاح حماس.",
-     "src_ar": "العربية عاجل",
-     "en": "Britain's foreign secretary says Israel must stop imposing collective punishment on Gaza's residents, calls the humanitarian situation a shameful crisis that could have been avoided, and says the UK wants an Israeli withdrawal and will work with the Board of Peace to disarm Hamas.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "وزير الأمن القومي الإسرائيلي: بدء اعتماد الزي الأحمر للأسرى الفلسطينيين المحكومين بالإعدام وتفعيل جناح خاص لهم، وإيداع قدري سمارة فيه بعد اتهامه بقتل مستوطن.",
+     "src_ar": "الجزيرة",
+     "en": "Israel's national security minister says red uniforms are being introduced for Palestinian prisoners sentenced to death and a special wing is being activated for them, with Qadri Samara placed there after being accused of killing a settler.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "لبنان: احتكاك بين أنصار حزب الله والجيش عند مدخل الضاحية الجنوبية قبيل جلسة الحكومة التي ستبحث إحالة ملف «متفجرات ضهر البيدر» إلى المجلس العدلي.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية عاجل",
-     "en": "Lebanon: Hezbollah supporters and the army clash at the entrance to Beirut's southern suburbs ahead of a government session that will consider referring the \"Dahr al-Baydar explosives\" file to the judicial council.",
-     "src_en": "Al Arabiya Breaking News and Sky News Arabia Breaking News"
+     "ar": "مقتل 5 أشخاص في هجوم روسي بالصواريخ والمسيّرات على منطقة سكنية في كييف، ورويترز: الهجوم ألحق أضرارا بمقر إقامة السفير البريطاني دون إصابات.",
+     "src_ar": "الجزيرة ورويترز",
+     "en": "Five people are killed in a Russian missile and drone attack on a residential area of Kyiv, and Reuters reports the attack damaged the British ambassador's residence with no injuries.",
+     "src_en": "Al Jazeera and Reuters"
     }
    ]
   },
@@ -46,22 +46,22 @@
    },
    "items": [
     {
-     "ar": "رويترز: «فورد» توقف إنتاج السيارات في ألمانيا بعد نحو قرن، و«فولكس فاغن» تقول إن «فورد» أبلغتها بأن مشروعات التعاون بينهما قد تتأثر بإعادة التموضع في أوروبا.",
-     "src_ar": "رويترز وCNBC عربية",
-     "en": "Reuters: Ford stops car production in Germany after nearly a century, and Volkswagen says Ford told it that their joint projects may be affected by its repositioning in Europe.",
-     "src_en": "Reuters and CNBC Arabia"
+     "ar": "رئيس إنفيديا جنسن هوانغ في بيانه قبل جلسة الكونغرس المغلقة: الشركة امتثلت لقوانين مراقبة الصادرات ولم تبع رقائق خاضعة للقيود لأي طرف اعتقدت أنه سيحولها إلى الصين، وينفي تقديم معلومات حساسة لأليس هوانغ، ويقول إن على أمريكا الفوز في سباق الذكاء الاصطناعي.",
+     "src_ar": "العربية Business والعربية عاجل",
+     "en": "Nvidia chief Jensen Huang says in his statement before the closed-door congressional hearing that the company complied with export control laws and did not sell restricted chips to anyone it believed would divert them to China, denies giving sensitive information to Alice Huang, and says America must win the AI race.",
+     "src_en": "Al Arabiya Business and Al Arabiya Breaking News"
     },
     {
-     "ar": "الشرق بلومبرغ: رجل الأعمال المصري نجيب ساويرس يقول إن ارتفاع الدين العام في مصر مقلق، وإن القطاع الخاص لا يعرف بعد ملامح الخريطة الاقتصادية بعد انتهاء برنامج صندوق النقد، ويتوقع ارتفاع الذهب مجددا إذا وُقّع اتفاق سلام بين أمريكا وإيران.",
-     "src_ar": "الشرق بلومبرغ",
-     "en": "Asharq Bloomberg: Egyptian businessman Naguib Sawiris says Egypt's rising public debt is worrying and the private sector still does not know the economic map after the IMF programme ends, and he expects gold to rise again if a US-Iran peace deal is signed.",
-     "src_en": "Asharq Bloomberg"
+     "ar": "مصر تستعد لإطلاق حزمة ثالثة من التسهيلات الضريبية.",
+     "src_ar": "العربية Business",
+     "en": "Egypt is preparing to launch a third package of tax facilitations.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "بوتين: نمو الناتج المحلي الإجمالي لروسيا 0.8% في تسعة أشهر، ومن المتوقع أن يقترب التضخم من المستهدف البالغ 4% بحلول نهاية العام المقبل.",
-     "src_ar": "العربية Business وCNBC عربية",
-     "en": "Putin says Russia's GDP grew 0.8% in nine months and inflation is expected to approach the 4% target by the end of next year.",
-     "src_en": "Al Arabiya Business and CNBC Arabia"
+     "ar": "معهد بلاك روك للاستثمار يرفع تصنيف الأسهم الأمريكية إلى «زيادة الوزن» من «محايد» في توقعاته لعام 2027، بعد أن أتاحت موجة التراجع الأخيرة في أسهم التكنولوجيا فرصة للشراء.",
+     "src_ar": "العربية Business",
+     "en": "The BlackRock Investment Institute upgrades US equities to \"overweight\" from \"neutral\" in its 2027 outlook, after the recent tech selloff created a buying opportunity.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -72,21 +72,15 @@
    },
    "items": [
     {
-     "ar": "برشلونة يعلن إصابة فرينكي دي يونغ في ساقه اليسرى، وفيل جول يتحدث عن إصابة في عضلة الساق.",
-     "src_ar": "beIN سبورتس وفيل جول",
-     "en": "Barcelona announce an injury to Frenkie de Jong's left leg, with FilGoal reporting it is in the calf muscle.",
-     "src_en": "beIN SPORTS and FilGoal"
-    },
-    {
-     "ar": "مدرب مانشستر سيتي ماريسكا: من المهم للرياضة توضيح مسألة لمسة اليد بعد رفض استئناف الفريق إثر مراجعة الفيديو في التعادل 2-2 مع أرسنال، والنادي يطالب بإجابات عن 5 قرارات مثيرة للجدل.",
-     "src_ar": "رويترز وجلف نيوز",
-     "en": "Manchester City coach Maresca says it is important for the sport to clarify the handball issue after the club's appeal was rejected following a video review in the 2-2 draw at Arsenal, and the club demands answers over five controversial calls.",
-     "src_en": "Reuters and Gulf News"
-    },
-    {
-     "ar": "بعثة الزمالك تصل الجزائر تمهيدا لمواجهة مولودية الجزائر في دوري أبطال إفريقيا.",
+     "ar": "منتخب مصر تحت 17 عاما يواجه كولومبيا في دور الـ32 لكأس العالم.",
      "src_ar": "فيل جول",
-     "en": "Zamalek's squad arrives in Algeria ahead of the match against MC Alger in the African Champions League.",
+     "en": "Egypt's under-17 team faces Colombia in the round of 32 of the World Cup.",
+     "src_en": "FilGoal"
+    },
+    {
+     "ar": "جيسون ويلكوكس يترك منصبه مديرا لقطاع كرة القدم في مانشستر يونايتد.",
+     "src_ar": "فيل جول",
+     "en": "Jason Wilcox leaves his post as football director at Manchester United.",
      "src_en": "FilGoal"
     }
    ]
