@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T15:00",
+ "id": "2026-12-01T16:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "3:00 PM",
- "cairo": "1:00 PM",
+ "uae": "4:00 PM",
+ "cairo": "2:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "رئيس مجلس النواب المصري هشام بدوي: حادث منطقة الوراق وما خلفه من ضحايا ومصابين يفرض مسؤولية على الجميع بالوقوف على الحقيقة وتحديد المسؤوليات.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's House speaker Hisham Badawi says the Warraq accident and its toll of dead and injured places a responsibility on everyone to establish the truth and determine who is responsible.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "الخارجية القطرية: نعمل على إحياء مسار التفاوض بين واشنطن وطهران، وندين اعتداءات المستوطنين على كنائس في الضفة الغربية ونطالب الحكومة الإسرائيلية بإيقافها، ومن المؤسف استخدام المساعدات وسيلة ضغط في غزة.",
-     "src_ar": "الجزيرة والعربية عاجل",
-     "en": "Qatar's foreign ministry says it is working to revive the negotiating track between Washington and Tehran, condemns settler attacks on churches in the West Bank and calls on Israel's government to stop them, and calls it regrettable that aid is being used as a pressure tool in Gaza.",
-     "src_en": "Al Jazeera and Al Arabiya Breaking News"
-    },
-    {
-     "ar": "عمدة كييف: قتيلان في هجمات روسية على العاصمة الأوكرانية.",
+     "ar": "الحرس الثوري الإيراني: أعددنا خططا عملياتية لمواجهة الحصار الأمريكي وسنبدأ بتنفيذها قريبا.",
      "src_ar": "العربية عاجل",
-     "en": "Kyiv's mayor says two people were killed in Russian attacks on the Ukrainian capital.",
+     "en": "Iran's Revolutionary Guard says it has prepared operational plans to counter the US blockade and will begin carrying them out soon.",
      "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "مراسل سكاي نيوز عربية: مفاوضات حزب آيزنكوت وحزب بينيت أفضت إلى اتفاق يمنح بينيت حقائب المالية والخارجية والمواصلات.",
+     "ar": "زيلينسكي: روسيا أطلقت على أوكرانيا 4 صواريخ باليستية و36 صاروخ كروز واستهدفت جسرا في منطقة تشيركاسي، وإعلام أوكراني يتحدث عن 4 قتلى و20 جريحا في كييف.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية عاجل",
+     "en": "Zelensky says Russia fired 4 ballistic missiles and 36 cruise missiles at Ukraine and targeted a bridge in the Cherkasy region, while Ukrainian media report 4 dead and 20 injured in Kyiv.",
+     "src_en": "Al Arabiya Breaking News and Sky News Arabia Breaking News"
+    },
+    {
+     "ar": "الأمين العام لحلف الناتو مارك روته يقول لروسيا «نحن أقوى منكم»، ويصف الأنباء عن تطوير روسيا سلاحا نوويا للاستخدام في الفضاء بأنها مثيرة للقلق البالغ.",
      "src_ar": "سكاي نيوز عربية عاجل",
-     "en": "Sky News Arabia's correspondent says talks between Eisenkot's party and Bennett's party produced a deal giving Bennett the finance, foreign and transport portfolios.",
+     "en": "NATO Secretary General Mark Rutte tells Russia \"we are stronger than you\" and calls reports that Russia is developing a nuclear weapon for use in space a matter of grave concern.",
      "src_en": "Sky News Arabia Breaking News"
     },
     {
-     "ar": "الجيش الإسرائيلي يعلن استكمال إقامة خندق وساتر ترابي على امتداد «الخط الأصفر» في الجزء الجنوبي من قطاع غزة.",
-     "src_ar": "الجزيرة",
-     "en": "The Israeli army says it has finished building a trench and an earth berm along the \"yellow line\" in the southern part of the Gaza Strip.",
-     "src_en": "Al Jazeera"
+     "ar": "لبنان: حزب الله يحشد أنصاره للتظاهر احتجاجا على عزم الحكومة بحث قضية «متفجرات ضهر البيدر»، والجيش ينتشر عند مدخل الضاحية الجنوبية، ومصادر لبنانية تقول إن الحكومة لن تتراجع.",
+     "src_ar": "سكاي نيوز عربية عاجل والعربية عاجل",
+     "en": "Lebanon: Hezbollah mobilises supporters to protest the government's plan to discuss the \"Dahr al-Baydar explosives\" case, the army deploys at the entrance to Beirut's southern suburbs, and Lebanese sources say the government will not back down.",
+     "src_en": "Sky News Arabia Breaking News and Al Arabiya Breaking News"
+    },
+    {
+     "ar": "السودان: انشقاق العقيد محمد وداعة خاطر حامد، قائد في الفرقة الثالثة بالدعم السريع ومسؤول عن 10 مجموعات قيادية في غرب دارفور.",
+     "src_ar": "العربية عاجل",
+     "en": "Sudan: Colonel Mohamed Wadaa Khater Hamed, a commander in the Rapid Support Forces' third division responsible for 10 command groups in West Darfur, defects.",
+     "src_en": "Al Arabiya Breaking News"
     }
    ]
   },
@@ -52,34 +52,34 @@
    },
    "items": [
     {
-     "ar": "الرئيس التنفيذي لـ«هاباج لويد»: نخطط للعودة الكاملة إلى قناة السويس في الربع الأول من 2027.",
-     "src_ar": "CNBC عربية والعربية Business",
-     "en": "The chief executive of Hapag-Lloyd says the company plans a full return to the Suez Canal in the first quarter of 2027.",
-     "src_en": "CNBC Arabia and Al Arabiya Business"
-    },
-    {
-     "ar": "مصر تعتزم حسم اختيار المطور لمشروع تطوير أرض الحزب الوطني في ميدان التحرير خلال ديسمبر، وأمام اللجنة عرضان: أحدهما من مطور مدرج في البورصة المصرية والآخر من تحالف يضم مطورا وشركة إنشاءات كبرى، بحسب مصادر.",
+     "ar": "الشرق بلومبرغ: البنك المركزي المصري يسحب 672.6 مليار جنيه من فائض السيولة من 17 بنكا في عطاء الوديعة الأسبوعية بعائد ثابت 20.5%.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Egypt plans to pick a developer for the former National Democratic Party land in Tahrir Square this December, with two bids on the table: one from a developer listed on the Egyptian bourse and one from a consortium of a developer and a major construction firm, sources tell Asharq Bloomberg.",
+     "en": "Asharq Bloomberg: Egypt's central bank withdraws 672.6 billion pounds of excess liquidity from 17 banks in its weekly deposit tender at a fixed yield of 20.5%.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "الشرق بلومبرغ: رئيس بنك التعمير والإسكان يحيى أبو الفتوح يقول إن الفقاعة العقارية غير موجودة بشكل كبير في السوق المصرية لوجود تمويل مستدام من البنوك، ورئيس شركة مدينة مصر عبدالله سلام يرى أن تباطؤ النمو العقاري لا يعني انهيار السوق.",
+     "ar": "أمين عام غرفة التجارة الدولية في مصر علاء عز: نستهدف جذب استثمارات أجنبية مباشرة جديدة من الصين وتركيا بنحو 5 مليارات دولار.",
      "src_ar": "الشرق بلومبرغ",
-     "en": "Asharq Bloomberg: Housing and Development Bank chief Yahya Abu al-Fotouh says there is largely no real-estate bubble in Egypt because banks provide sustained financing, and Madinet Masr chief Abdullah Salam says slower property growth does not mean the market is collapsing.",
+     "en": "The secretary general of the International Chamber of Commerce in Egypt, Alaa Ezz, says the aim is to attract about $5 billion in new foreign direct investment from China and Turkey.",
      "src_en": "Asharq Bloomberg"
     },
     {
-     "ar": "التضخم في منطقة اليورو يتباطأ إلى 3.7% في نوفمبر، أقل من التوقعات.",
+     "ar": "قطر للطاقة توقع اتفاقية لتوريد 400 ألف طن سنويا من الغاز الطبيعي المسال إلى شركة «غوجارات إنيرجي» الهندية اعتبارا من 2028 ولمدة 10 أعوام.",
+     "src_ar": "CNBC عربية",
+     "en": "QatarEnergy signs a deal to supply 400,000 tonnes a year of liquefied natural gas to India's Gujarat Energy for 10 years starting in 2028.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "أجور الشحن البحري تتجه للانخفاض خلال العامين المقبلين بسبب طفرة قياسية في طلبات بناء ناقلات النفط العملاقة ودخول سفن جديدة الخدمة، رغم استمرار اضطرابات الملاحة.",
+     "src_ar": "الجزيرة",
+     "en": "Sea freight rates are heading lower over the next two years, driven by a record surge in orders for supertankers and new ships entering service, despite continuing shipping disruption, Al Jazeera reports.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "صندوق الاستثمارات العامة السعودي يخصص كامل متحصلات برنامج التمويل الأخضر، البالغة 10.92 مليار دولار، لتمويل 119 مشروعا مؤهلا.",
      "src_ar": "العربية Business وCNBC عربية",
-     "en": "Eurozone inflation slows to 3.7% in November, below expectations.",
+     "en": "Saudi Arabia's Public Investment Fund allocates the full $10.92 billion proceeds of its green financing programme to 119 eligible projects.",
      "src_en": "Al Arabiya Business and CNBC Arabia"
-    },
-    {
-     "ar": "رويترز نقلا عن بلومبرغ نيوز: من المتوقع تعيين كريستين لاغارد هذا الأسبوع رئيسة للمنتدى الاقتصادي العالمي بعد مغادرتها البنك المركزي الأوروبي.",
-     "src_ar": "رويترز",
-     "en": "Reuters, citing Bloomberg News: Christine Lagarde is expected to be named head of the World Economic Forum this week, after leaving the European Central Bank.",
-     "src_en": "Reuters"
     }
    ]
   },
