@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T01:00",
+  "id": "2026-12-02T02:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,34 @@
       },
       "items": [
         {
-          "ar": "متحدث الخارجية المصرية: أمن البحر الأحمر مسؤولية حصرية للدول المشاطئة، وإثيوبيا تحاول الحصول على منفذ بحري عنوة، ومصر تعترف بوحدة أراضي الصومال وترفض المساس بها، وخاضت تجارب من إضاعة الوقت في التفاوض مع أديس أبابا.",
-          "src_ar": "العربية عاجل",
-          "en": "Egypt's foreign ministry spokesman says Red Sea security is the exclusive responsibility of the coastal states, that Ethiopia is trying to force its way to a sea outlet, that Egypt recognises Somalia's territorial integrity and rejects any violation of it, and that Egypt has been through experiences of wasted time in negotiating with Ethiopia.",
-          "src_en": "Al Arabiya Breaking News"
+          "ar": "وزير النقل كامل الوزير: التحقيقات المعلنة كشفت أن السبب المباشر لحريق الوراق هو سلوك قائد السيارة الملاكي وتنقله بين الحارات بسرعة كبيرة، ويجب التعامل مع الحادث على أساس الحقائق الرسمية وليس الانطباعات.",
+          "src_ar": "العربية مصر",
+          "en": "Transport Minister Kamel al-Wazir says the published investigations showed the direct cause of the Warraq fire was the behaviour of the private car's driver, who switched lanes at high speed, and that the accident must be handled on the basis of official facts, not impressions.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "متحدث الخارجية الأميركية: ترمب يمتلك كل الخيارات للتعامل مع إيران، وقد حاول أكثر من مرة استخدام الدبلوماسية، والنفط يتدفق عبر مضيق هرمز، وواشنطن تعمل على قطع تمويل وكلاء إيران في المنطقة.",
-          "src_ar": "العربية عاجل",
-          "en": "A US State Department spokesman says Trump has all options for dealing with Iran, that he tried diplomacy more than once, that oil is flowing through the Strait of Hormuz, and that Washington is working to cut off funding for Iran's proxies in the region.",
-          "src_en": "Al Arabiya Breaking News"
+          "ar": "السعودية: تدمير منصتين لإطلاق الصواريخ الباليستية وإحباط عملية هجوم صاروخي وشيك.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Saudi Arabia says two ballistic missile launch platforms were destroyed and an imminent missile attack was foiled.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "غوتيريش: قرار الإدارة الأميركية شن هجوم على إيران في فبراير كان \"خطأً واضحاً في التقدير\"، لكنه يرى احتمالات للتوصل إلى اتفاق بين واشنطن وطهران.",
-          "src_ar": "رويترز",
-          "en": "UN Secretary-General Guterres says the US administration's decision to attack Iran in February was a \"clear misjudgment\", but that he sees chances of a deal between Washington and Tehran.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان ونائب رئيس مجلس الوزراء القطري ووزير الدولة لشؤون الدفاع الشيخ سعود بن عبدالرحمن آل ثاني يوقعان في الرياض اتفاقية تعاون دفاعي بين البلدين.",
-          "src_ar": "الجزيرة والعربية عاجل",
-          "en": "Saudi Defence Minister Prince Khalid bin Salman and Qatar's deputy prime minister and minister of state for defence, Sheikh Saud bin Abdulrahman Al Thani, sign a defence cooperation agreement between the two countries in Riyadh.",
-          "src_en": "Al Jazeera and Al Arabiya Breaking News"
-        },
-        {
-          "ar": "غادي آيزنكوت يوقع اتفاقيات ائتلافية مع أحزاب معسكر التغيير تضمن له 48 مقعداً في الكنيست، تمهيداً لإعلان تشكيل الحكومة الإسرائيلية.",
+          "ar": "مصدر عسكري لبناني للجزيرة: السائق الذي دهس جندياً عند طريق المطار لم يكن من المشاركين في الاحتجاجات.",
           "src_ar": "الجزيرة",
-          "en": "Gadi Eisenkot signs coalition agreements with the parties of the change camp, securing 48 seats in the Knesset, ahead of announcing the formation of Israel's government.",
+          "en": "A Lebanese military source tells Al Jazeera that the driver who ran over a soldier on the airport road was not one of the protesters.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "وزير الأمن القومي الإسرائيلي إيتمار بن غفير يهاجم قادة معسكر التغيير خلال مظاهرة رافضة للتحالف مع الأحزاب العربية.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli National Security Minister Itamar Ben-Gvir attacks the leaders of the change camp at a demonstration against an alliance with Arab parties.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ترمب: ندعم جهود رئيس وزراء العراق لبسط سلطة الدولة على كل أراضيها، ولوقف تهريب النفط وإنهاء الفساد وحصر السلاح بيد الدولة.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Trump says Washington backs the Iraqi prime minister's efforts to extend state authority over all Iraqi territory, stop oil smuggling, end corruption and keep weapons in the hands of the state.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -52,16 +52,16 @@
       },
       "items": [
         {
-          "ar": "ارتفعت أسهم سيريبراس سيستمز أكثر من 19% يوم الثلاثاء بعد إعلان شركة رقائق الذكاء الاصطناعي شراكة متعددة السنوات مع منافستها إنفيديا.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Cerebras Systems shares rise more than 19% on Tuesday after the AI chip maker announces a multi-year partnership with its rival Nvidia.",
-          "src_en": "CNBC Arabia"
+          "ar": "أغلقت مؤشرات وول ستريت على ارتفاع يوم الثلاثاء لتبدأ ديسمبر على أساس أكثر ثباتاً، مع استمرار تعافي أسهم الذكاء الاصطناعي بعد موجة بيع قاسية الشهر الماضي، وصعد ناسداك 1.3%.",
+          "src_ar": "العربية Business",
+          "en": "Wall Street indexes close higher on Tuesday to start December on firmer footing, as AI-linked stocks keep recovering from last month's heavy selloff, with the Nasdaq up 1.3%.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "قناة السويس تشهد لأول مرة عبور سفينة الحاويات العملاقة \"روتردام إكسبرس\" عبر الممر الملاحي.",
-          "src_ar": "العربية مصر",
-          "en": "The Suez Canal sees the giant container ship Rotterdam Express transit the waterway for the first time.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الاتحاد الأوروبي يقدم حزمة تمويل بقيمة 433 مليون يورو لمجموعة فودافون لتوسيع شبكات الاتصالات في 5 دول أفريقية، بحسب البنك الأوروبي للاستثمار.",
+          "src_ar": "رويترز وسي إن بي سي عربية",
+          "en": "The European Union will provide a 433 million euro financing package to Vodafone to expand telecom networks in five African countries, according to the European Investment Bank.",
+          "src_en": "Reuters and CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,22 @@
       },
       "items": [
         {
-          "ar": "بيراميدز أول المتأهلين إلى ربع نهائي كأس عاصمة مصر بعد فوزه على مودرن سبورت 4-2، في الفوز رقم 20 على التوالي في جميع المسابقات.",
+          "ar": "شباب بلوزداد الجزائري يحسم تأهله إلى دور المجموعات من كأس الكونفدرالية.",
           "src_ar": "فيل جول",
-          "en": "Pyramids become the first team into the Egypt Capital Cup quarter-finals after beating Modern Sport 4-2, their 20th straight win in all competitions.",
+          "en": "Algeria's Shabab Belouizdad secure qualification for the Confederation Cup group stage.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "رئيس الجهاز الطبي في الأهلي أحمد جاب الله: توفيق محمد، ظهير الفريق الأيسر، يعاني من آلام في الركبة ويخضع خلال الأيام المقبلة لجلسات علاج طبيعي وتأهيل.",
-          "src_ar": "العربية مصر",
-          "en": "Al Ahly's medical chief Ahmed Gabal Allah says left-back Tawfik Mohamed has knee pain and will undergo physiotherapy and rehabilitation sessions in the coming days.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "تايغر وودز يعود إلى المنافسة بعد عامين، متجاوزاً الإصابات والمتاعب القانونية، ويستعد لخوض بطولة هيرو العالمية للغولف في جزر البهاما.",
+          "src_ar": "جلف نيوز",
+          "en": "Tiger Woods returns to competitive golf after two years, overcoming injuries and legal troubles, ready to play the Hero World Challenge in the Bahamas.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "مصدر مطلع لرويترز: مبيعات تذاكر كأس العالم للسيدات 2027 في البرازيل بلغت 450 ألف تذكرة خلال أول ثلاث ساعات ونصف من المرحلة الأولى للبيع يوم الثلاثاء.",
+          "src_ar": "رويترز",
+          "en": "A source tells Reuters that ticket sales for the 2027 Women's World Cup in Brazil reached 450,000 in the first three and a half hours of the first sales phase on Tuesday.",
+          "src_en": "Reuters"
         }
       ]
     }
