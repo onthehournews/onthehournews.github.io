@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T18:00",
+ "id": "2026-12-01T19:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "6:00 PM",
- "cairo": "4:00 PM",
+ "uae": "7:00 PM",
+ "cairo": "5:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "أمام مجلس النواب في جلسة حادث الوراق: وزير النقل كامل الوزير يقول إن الوزارة ليست مسؤولة عن حادث الطريق الدائري وإن نحو 20% من سيارات الملاكي و28% من سيارات النقل أقدم من 25 سنة، ووزير الصحة يقول إن 57 حالة أُخليت من موقع الحادث خلال أول ساعتين.",
-     "src_ar": "الشرق بلومبرغ والعربية مصر",
-     "en": "In parliament's session on the Warraq crash, transport minister Kamel al-Wazir says the ministry is not responsible for the ring road accident and that about 20% of private cars and 28% of trucks are older than 25 years, while the health minister says 57 cases were evacuated from the site in the first two hours.",
-     "src_en": "Asharq Bloomberg and Al Arabiya Egypt"
+     "ar": "وزير البترول المصري أمام النواب: ناقلة حادث الوراق مرخصة وسرعتها لم تتجاوز 66 كم/ساعة، ووزير النقل يقول إن 5.6 مليار جنيه مخصصة لاستكمال أعمال تطوير الطريق الدائري.",
+     "src_ar": "العربية مصر والشرق بلومبرغ",
+     "en": "Egypt's petroleum minister tells parliament the tanker in the Warraq accident was licensed and its speed did not exceed 66 km/h, while the transport minister says EGP 5.6 billion is set aside to finish the remaining ring road works.",
+     "src_en": "Al Arabiya Egypt and Asharq Bloomberg"
     },
     {
-     "ar": "لبنان: مصدر حكومي يقول للجزيرة إن مجلس الوزراء يتجه لإحالة قضية «متفجرات ضهر البيدر» إلى المجلس العدلي، بعد أن حشد حزب الله أنصاره للتظاهر قبل الجلسة.",
-     "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
-     "en": "Lebanon: a government source tells Al Jazeera that the cabinet is heading to refer the \"Dahr al-Baydar explosives\" case to the judicial council, after Hezbollah mobilised supporters to protest before the session.",
-     "src_en": "Al Jazeera and Sky News Arabia Breaking News"
+     "ar": "غوتيريش: على الولايات المتحدة النظر في حل يسمح لإيران بتخصيب محدود لليورانيوم مع حرية الملاحة، ويصف تصرفات إيران بما فيها قصف المنطقة بأنها غير مقبولة.",
+     "src_ar": "سي إن بي سي عربية والعربية عاجل",
+     "en": "UN chief Guterres says the US should consider a deal allowing Iran limited uranium enrichment alongside freedom of navigation, and calls Iran's actions, including bombing the region, unacceptable.",
+     "src_en": "CNBC Arabia and Al Arabiya Breaking News"
     },
     {
-     "ar": "وزير الأمن القومي الإسرائيلي: بدء اعتماد الزي الأحمر للأسرى الفلسطينيين المحكومين بالإعدام وتفعيل جناح خاص لهم، وإيداع قدري سمارة فيه بعد اتهامه بقتل مستوطن.",
+     "ar": "ترمب للقناة 12 الإسرائيلية: مكالمتي مع آيزنكوت جيدة جدا وهو يعطيني انطباعا بأنه شخص جيد، وأكسيوس تنقل عن مصدر إسرائيلي أن ترمب تحدث مع نتنياهو قبل المكالمة.",
      "src_ar": "الجزيرة",
-     "en": "Israel's national security minister says red uniforms are being introduced for Palestinian prisoners sentenced to death and a special wing is being activated for them, with Qadri Samara placed there after being accused of killing a settler.",
+     "en": "Trump tells Israel's Channel 12 his call with Eisenkot was very good and that he seems like a good person, and Axios cites an Israeli source saying Trump spoke with Netanyahu before the call.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مقتل 5 أشخاص في هجوم روسي بالصواريخ والمسيّرات على منطقة سكنية في كييف، ورويترز: الهجوم ألحق أضرارا بمقر إقامة السفير البريطاني دون إصابات.",
-     "src_ar": "الجزيرة ورويترز",
-     "en": "Five people are killed in a Russian missile and drone attack on a residential area of Kyiv, and Reuters reports the attack damaged the British ambassador's residence with no injuries.",
-     "src_en": "Al Jazeera and Reuters"
+     "ar": "روسيا تعلن طرد الملحق العسكري الدنماركي، وتقول إن الخطوة رد فعل، والدفاع الروسية تقول إنها استهدفت جسرا في منطقة تشيركاسي وسط أوكرانيا.",
+     "src_ar": "رويترز والعربية عاجل",
+     "en": "Russia says it has expelled Denmark's military attaché in a reaction move, and the Russian defence ministry says it struck a bridge in Ukraine's Cherkasy region.",
+     "src_en": "Reuters and Al Arabiya Breaking News"
     }
    ]
   },
@@ -46,22 +46,22 @@
    },
    "items": [
     {
-     "ar": "رئيس إنفيديا جنسن هوانغ في بيانه قبل جلسة الكونغرس المغلقة: الشركة امتثلت لقوانين مراقبة الصادرات ولم تبع رقائق خاضعة للقيود لأي طرف اعتقدت أنه سيحولها إلى الصين، وينفي تقديم معلومات حساسة لأليس هوانغ، ويقول إن على أمريكا الفوز في سباق الذكاء الاصطناعي.",
-     "src_ar": "العربية Business والعربية عاجل",
-     "en": "Nvidia chief Jensen Huang says in his statement before the closed-door congressional hearing that the company complied with export control laws and did not sell restricted chips to anyone it believed would divert them to China, denies giving sensitive information to Alice Huang, and says America must win the AI race.",
-     "src_en": "Al Arabiya Business and Al Arabiya Breaking News"
+     "ar": "خام برنت يرتفع 4% إلى 94.28 دولار للبرميل مع استمرار مخاوف إمدادات الشرق الأوسط، بعد أن بددت الهجمات على سفن في مضيق هرمز أثر مؤشرات على تحسن الإمدادات.",
+     "src_ar": "سي إن بي سي عربية والعربية عاجل",
+     "en": "Brent futures rise 4% to $94.28 a barrel as Middle East supply worries persist, after attacks on ships in the Strait of Hormuz erased signs of improving supply.",
+     "src_en": "CNBC Arabia and Al Arabiya Breaking News"
     },
     {
-     "ar": "مصر تستعد لإطلاق حزمة ثالثة من التسهيلات الضريبية.",
-     "src_ar": "العربية Business",
-     "en": "Egypt is preparing to launch a third package of tax facilitations.",
-     "src_en": "Al Arabiya Business"
+     "ar": "وول ستريت تفتتح أولى جلسات ديسمبر على ارتفاع مع استمرار تعافي أسهم الذكاء الاصطناعي بعد موجة بيع قاسية في نوفمبر.",
+     "src_ar": "العربية Business وسي إن بي سي عربية",
+     "en": "Wall Street opens the first session of December higher as AI-linked stocks keep recovering after a hard selloff in November.",
+     "src_en": "Al Arabiya Business and CNBC Arabia"
     },
     {
-     "ar": "معهد بلاك روك للاستثمار يرفع تصنيف الأسهم الأمريكية إلى «زيادة الوزن» من «محايد» في توقعاته لعام 2027، بعد أن أتاحت موجة التراجع الأخيرة في أسهم التكنولوجيا فرصة للشراء.",
-     "src_ar": "العربية Business",
-     "en": "The BlackRock Investment Institute upgrades US equities to \"overweight\" from \"neutral\" in its 2027 outlook, after the recent tech selloff created a buying opportunity.",
-     "src_en": "Al Arabiya Business"
+     "ar": "أسهم مصفاة دانغوتي النيجيرية تقفز 30% في أول أيام الطرح العام، وهو أكبر طرح أولي في أفريقيا.",
+     "src_ar": "رويترز",
+     "en": "Shares of Nigeria's Dangote refinery jump 30% on their debut in what Reuters calls a record IPO for Africa.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -72,15 +72,21 @@
    },
    "items": [
     {
-     "ar": "منتخب مصر تحت 17 عاما يواجه كولومبيا في دور الـ32 لكأس العالم.",
+     "ar": "بوريرام يونايتد يحقق انتصاره الأول في دوري أبطال آسيا للنخبة بفوزه 1-0 على كيوتو سانغا.",
+     "src_ar": "beIN سبورتس",
+     "en": "Buriram United win their first AFC Champions League Elite match, beating Kyoto Sanga 1-0.",
+     "src_en": "beIN SPORTS"
+    },
+    {
+     "ar": "برشلونة تحرك بالفعل لضم المغربي ياسر زابيري.",
      "src_ar": "فيل جول",
-     "en": "Egypt's under-17 team faces Colombia in the round of 32 of the World Cup.",
+     "en": "Barcelona have already moved to sign Morocco's Yassir Zabiri.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "جيسون ويلكوكس يترك منصبه مديرا لقطاع كرة القدم في مانشستر يونايتد.",
+     "ar": "كيميتش يتعرض للطرد بعد شد شعر لاعب هامبورج.",
      "src_ar": "فيل جول",
-     "en": "Jason Wilcox leaves his post as football director at Manchester United.",
+     "en": "Kimmich is sent off after pulling a Hamburg player's hair.",
      "src_en": "FilGoal"
     }
    ]
