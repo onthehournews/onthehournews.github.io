@@ -1,11 +1,11 @@
 {
- "id": "2026-12-01T04:00",
+ "id": "2026-12-01T05:00",
  "date": {
   "ar": "الثلاثاء 1 ديسمبر 2026",
   "en": "Tuesday 1 December 2026"
  },
- "uae": "4:00 AM",
- "cairo": "2:00 AM",
+ "uae": "5:00 AM",
+ "cairo": "3:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "بريطانيا: فرع بنك سباه الإيراني سيخضع للإدارة القضائية لأنه على وشك الإفلاس، وبنك إنجلترا يستبعد تعافيه، والمالية البريطانية تقول إنه لم يضطلع بأي دور في نظامها المالي.",
+     "ar": "المبعوث الأمريكي جاريد كوشنر: مناقشات إيجابية للغاية بشأن الأمن في أوكرانيا بعد الحرب، ونقترب من رؤية مشتركة لترتيبات أمنية مستقرة، ولا يزال أمامنا كثير من العمل لتحويل التقدم إلى سلام دائم.",
+     "src_ar": "الجزيرة",
+     "en": "US envoy Jared Kushner says discussions on Ukraine's post-war security are very positive and that the sides are close to a shared vision for stable security arrangements, with much work left to turn progress into lasting peace.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "العربية: مسؤول في البيت الأبيض يقول إن حكومة تكنوقراط ستُشكَّل في غزة لتحسين ظروف الحياة ووضع أسس الإعمار.",
      "src_ar": "العربية عاجل",
-     "en": "Britain says the UK branch of Iran's Sepah bank will go into judicial administration because it is close to insolvency, the Bank of England says it is unlikely to recover, and the UK finance ministry says it played no role in the British financial system.",
+     "en": "A White House official says a technocratic government will be formed in Gaza to improve living conditions and lay the groundwork for reconstruction, according to Al Arabiya.",
      "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "مسؤول بالبيت الأبيض للجزيرة: أعضاء مجلس السلام أطلعوا ترامب على التقدم في تنفيذ خطته في غزة، وترامب ملتزم بأجندة المجلس ونزع سلاح حماس وإنشاء قوة استقرار.",
-     "src_ar": "الجزيرة",
-     "en": "A White House official tells Al Jazeera that Board of Peace members briefed Trump on progress in implementing his Gaza plan, and that Trump is committed to the board's agenda, disarming Hamas and creating a stabilisation force.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "القناة 13 الإسرائيلية: رئيس الشاباك يدعو إلى خفض فوري للمساعدات الإنسانية لغزة زاعما أن السكان \"يأكلون جيدا\"، ويطالب بتغيير آلية إدخال البضائع وتشديد التفتيش.",
-     "src_ar": "الجزيرة",
-     "en": "Israel's Channel 13 reports that the Shin Bet chief is calling for an immediate cut in humanitarian aid to Gaza, claiming residents are \"eating well\", and for a change in how goods are let in and tighter inspections.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الكنيست يقر في القراءة الأولى بأغلبية 60 صوتا مقابل 43 مشروع قانون لإلغاء إجراء \"يسيّس\" تعيين القضاة بمن فيهم قضاة المحكمة العليا، ولا يزال يتطلب القراءتين الثانية والثالثة.",
-     "src_ar": "الجزيرة",
-     "en": "Israel's Knesset passes in a first reading, by 60 votes to 43, a bill to scrap a procedure it says \"politicises\" the appointment of judges, including Supreme Court judges, and it still needs a second and third reading, AFP reports.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "رويترز: رئيس أنثروبيك أمودي يعرض خطة لوضع \"حد أقصى للسرعة\" لتحسين الذكاء الاصطناعي لنفسه.",
+     "ar": "رويترز، نقلا عن بلومبرغ: استبعاد سبيس إكس وشركات أخرى من عقود برمجيات القبة الذهبية.",
      "src_ar": "رويترز",
-     "en": "Reuters: Anthropic CEO Amodei outlines a plan to put a \"speed limit\" on AI improving itself.",
+     "en": "Reuters, citing Bloomberg News: SpaceX and others are cut from Golden Dome software contracts.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "السيناتور الديمقراطي كريس فان هولين يطالب الرئيس التنفيذي لإنفيديا بتقديم إجابات أمام الكونغرس عن تصدير الرقائق المتقدمة إلى الصين.",
+     "src_ar": "الجزيرة",
+     "en": "Democratic Senator Chris Van Hollen demands that Nvidia's chief executive give Congress answers on exports of advanced chips to China.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "القيادة العسكرية الجنوبية الأمريكية: مقتل 6 مهربي مخدرات في قصف استهدف زورقا في الكاريبي.",
+     "src_ar": "الجزيرة",
+     "en": "US Southern Command says six drug smugglers were killed in a strike on a boat in the Caribbean.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -52,33 +52,27 @@
    },
    "items": [
     {
-     "ar": "رويترز: هبوط عملة وورلد ليبرتي فاينانشال الرقمية أكثر من 60% في ثلاثة أيام يرفع خسائر المستثمرين في المشروع المدعوم من عائلة ترامب إلى 1.84 مليار دولار.",
+     "ar": "الجزيرة: اضطرابات مضيق هرمز تعيد تشكيل صناعة ناقلات النفط وترفع العوائد اليومية للإيجار إلى 1.4 مليون دولار.",
+     "src_ar": "الجزيرة",
+     "en": "Disruption in the Strait of Hormuz is reshaping the oil tanker industry and pushing daily charter rates to $1.4 million, Al Jazeera reports.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مؤسسة التمويل الدولية تطلق تسهيلا جديدا للتأمين الائتماني بقيمة 7 مليارات دولار بمشاركة 22 شركة تأمين عالمية، وهو من أكبر تسهيلاتها.",
+     "src_ar": "CNBC عربية",
+     "en": "The International Finance Corporation launches a new $7 billion credit insurance facility with 22 global insurers sharing the risk, one of its largest.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "رويترز: مبيعات «سايبر مانداي» الأمريكية ستتجاوز 15 مليار دولار رغم التضخم، بدعم من الأجهزة الجديدة.",
      "src_ar": "رويترز",
-     "en": "Reuters: a drop of more than 60% in World Liberty Financial's crypto token in three days pushes total investor losses in the Trump family-backed venture to 1.84 billion dollars, by Reuters estimates.",
+     "en": "Reuters: US Cyber Monday sales are set to top $15 billion despite inflation, helped by new gadgets.",
      "src_en": "Reuters"
     },
     {
-     "ar": "إدارة معلومات الطاقة الأمريكية: إنتاج الخام الأمريكي والطلب على النفط ارتفعا في سبتمبر.",
+     "ar": "رويترز: المزارعون الأمريكيون لن يحصلوا على مساعدات الوقود حتى 2027، بحسب وكالة المزارع.",
      "src_ar": "رويترز",
-     "en": "The US Energy Information Administration says US crude output and oil demand rose in September.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "مجموعة الطيران نورس أتلانتيك تتقدم بطلب الإفلاس.",
-     "src_ar": "رويترز",
-     "en": "Airline group Norse Atlantic files for bankruptcy.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "شركة ناشئة للرقائق نيوكور تجمع أكثر من 200 مليون دولار بتقييم 2.2 مليار دولار لبناء معالج جديد.",
-     "src_ar": "رويترز",
-     "en": "Chip startup Nuvacore raises more than 200 million dollars at a 2.2 billion dollar valuation to build a new CPU.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الاتحاد الدولي للنقل الجوي يطلق تحقيقا في سلوك العمل بعد اتهامات تتعلق بويلي والش.",
-     "src_ar": "رويترز",
-     "en": "The International Air Transport Association launches an investigation into workplace conduct after allegations involving Willie Walsh.",
+     "en": "Reuters: US farmers will not receive fuel aid until 2027, the farm agency says.",
      "src_en": "Reuters"
     }
    ]
