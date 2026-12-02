@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T10:00",
+  "id": "2026-12-02T11:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,34 @@
       },
       "items": [
         {
-          "ar": "رئيس الدولة يهنئ حكام الإمارات وشعبها والمقيمين على أرضها بعيد الاتحاد الـ55، مؤكداً أن الإمارات أثبتت هذا العام ما تتمتع به من قوة ومنعة، وما يرتكز عليه نموذجها من أسس راسخة وتلاحم مجتمعي قوي وكفاءة مؤسسات وجاهزية للتعامل مع مختلف التحديات.",
-          "src_ar": "وكالة أنباء الإمارات (وام)",
-          "en": "The UAE President congratulates the country's rulers, people and residents on the 55th Eid Al Etihad, affirming that the UAE has proven this year its strength and resilience, and the firm foundations, strong social cohesion, institutional efficiency and readiness to face all challenges on which its model rests.",
-          "src_en": "Emirates News Agency (WAM)"
+          "ar": "المنخفض الجوي يغرق عشرات خيام النازحين في مناطق متفرقة من قطاع غزة، والدفاع المدني يقول إنه تلقى نحو 25 نداء استغاثة منذ فجر اليوم ويعمل بإمكانيات معدومة متوقعاً ساعات صعبة للغاية، فيما تحذر بلدية غزة من انهيار عشرات المباني الآيلة للسقوط على ساكنيها من النازحين.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The weather depression floods dozens of displaced people's tents across the Gaza Strip, and the civil defence says it has received about 25 distress calls since dawn and is working with no resources, expecting very hard hours ahead, while Gaza's municipality warns that dozens of dilapidated buildings could collapse on the displaced people sheltering in them.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "القوات الحكومية اليمنية تقول إن طيرانها الحربي دمر مخازن ومقار تابعة لجماعة الحوثي في معسكر ماس شمالي مأرب، واستهدف بأربع غارات تحركات وإمدادات للجماعة جنوب غربي المحافظة.",
-          "src_ar": "الجزيرة والعربية عاجل",
-          "en": "Yemeni government forces say their warplanes destroyed Houthi stores and positions in the Mas camp north of Marib and targeted the group's movements and supplies with four strikes southwest of the province.",
-          "src_en": "Al Jazeera and Al Arabiya Breaking News"
-        },
-        {
-          "ar": "الجيش الإسرائيلي يقول إنه بدأ عملية ضد 6 بؤر استيطانية في الضفة الغربية يقول إنها تشكل منطلقاً لأعمال عنف متطرفة وجرائم كراهية، وتشمل العملية إجراءات إنفاذ قانون ومصادرة معدات واعتقالات.",
+          "ar": "التهاب السحايا يفتك برضّع غزة، مع تسجيل أكثر من 530 إصابة منذ منتصف أكتوبر.",
           "src_ar": "الجزيرة",
-          "en": "The Israeli army says it has begun an operation against six settlement outposts in the West Bank that it says serve as launch points for extremist violence and hate crimes, involving law-enforcement measures, equipment confiscation and arrests.",
+          "en": "Meningitis is killing infants in Gaza, with more than 530 cases recorded since mid-October.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رويترز: وزير الخارجية الأميركي ماركو روبيو يواجه أسئلة صعبة لدى لقائه الحلفاء في بروكسل اليوم، وسط استياء من تعامل واشنطن مع حرب أوكرانيا المستمرة منذ نحو خمس سنوات واحتمال خفض القوات الأميركية في أوروبا.",
-          "src_ar": "رويترز",
-          "en": "Reuters: US Secretary of State Marco Rubio faces tough questions as he meets allies in Brussels today, amid frustration over Washington's handling of the nearly five-year-old Ukraine war and a potential US troop reduction in Europe.",
-          "src_en": "Reuters"
+          "ar": "البيت الأبيض يقول إن لوتنيك سيدلي بشهادته بشأن صادرات إنفيديا أمام لجنة في مجلس الشيوخ، فيما تترقب الأسواق جلسة استماع علنية يوم الخميس بعد استجواب مغلق لهوانغ استمر أكثر من 11 ساعة.",
+          "src_ar": "رويترز والعربية Business",
+          "en": "The White House says Lutnick will testify about Nvidia exports before a Senate committee, as markets await a public hearing on Thursday after Huang's closed-door questioning that lasted more than 11 hours.",
+          "src_en": "Reuters and Al Arabiya Business"
         },
         {
-          "ar": "الهدوء يعود إلى شوارع بيروت ومحيطها بعد جهود بذلها الجيش اللبناني طوال ساعات الليل لفتح الطرقات التي قطعها مناصرو حزب الله.",
-          "src_ar": "الجزيرة",
-          "en": "Calm returns to the streets of Beirut and its surroundings after the Lebanese army worked through the night to reopen roads blocked by Hezbollah supporters.",
-          "src_en": "Al Jazeera"
+          "ar": "مسؤول روسي يقول إن 3 أشخاص قتلوا في ضربة أوكرانية على منطقة بريانسك.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "A Russian official says three people were killed in a Ukrainian strike on the Bryansk region.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "الرئيس الصيني يعلن التوصل إلى اتفاقات \"هامة\" خلال زيارة زعيم كوريا الشمالية إلى بكين.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "China's president announces that \"important\" agreements were reached during the North Korean leader's visit to Beijing.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -52,22 +52,22 @@
       },
       "items": [
         {
-          "ar": "معركة على الطيارين في مصر، والحد الأقصى للدخل الشهري يقفز إلى 22 ألف دولار.",
-          "src_ar": "العربية Business",
-          "en": "A battle for pilots in Egypt as the maximum monthly income jumps to $22,000.",
-          "src_en": "Al Arabiya Business"
+          "ar": "مصر تخطط لتوسعة محطة محولات بغداد في جنوب سيناء بتكلفة 1.5 مليار جنيه لتعزيز الربط الكهربائي مع الأردن والعراق، بهدف زيادة قدرة الربط إلى 2000 ميغاواط بحلول منتصف 2027.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "Egypt plans to expand the Baghdad substation in South Sinai at a cost of 1.5 billion pounds to boost electricity interconnection with Jordan and Iraq, aiming to raise capacity to 2,000 megawatts by mid-2027.",
+          "src_en": "Asharq Bloomberg"
         },
         {
-          "ar": "رويترز في حصري: تينسنت وعلي بابا وبايتدانس تحول جزءاً من ميزانياتها لعام 2027 من رقائق إنفيديا وخدمات الحوسبة إلى بدائل محلية، مع تهديد القيود الأميركية الجديدة مصدراً رئيسياً لقدرات المعالجة لطموحاتها في الذكاء الاصطناعي.",
-          "src_ar": "رويترز",
-          "en": "Reuters exclusive: Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives, as new US restrictions threaten a key source of processing power for their AI ambitions.",
-          "src_en": "Reuters"
+          "ar": "معهد التمويل الدولي يتوقع انكماش الاقتصاد الإيراني بنحو 9% في العام المالي 2026-2027 مع انخفاض صادرات البترول، بعد تراجع الناتج المحلي الحقيقي 10% في الربع الثاني.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The Institute of International Finance expects Iran's economy to contract by about 9% in fiscal 2026-2027 as oil exports fall, after real GDP dropped 10% in the second quarter.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "رويترز: الشركات الأميركية تشحن كمية قياسية بلغت 12 مليون طن من الغاز الطبيعي المسال في نوفمبر، مدفوعة بالطلب القوي من أوروبا وبرودة الطقس على ساحل الخليج وزيادة الإنتاج من منشآت التصدير الموسعة حديثاً.",
-          "src_ar": "رويترز",
-          "en": "Reuters: US companies shipped a record 12 million tonnes of liquefied natural gas in November, driven by strong demand from Europe, colder weather along the Gulf Coast and higher output from recently expanded export facilities.",
-          "src_en": "Reuters"
+          "ar": "من إنتاج 3.45 مليار درهم خلال عام كامل في 1971 إلى تحقيق القيمة نفسها في نحو 12 ساعة اليوم: مسيرة التنمية الاقتصادية في الإمارات، مع توقعات بتجاوز الناتج المحلي الإجمالي 2.43 تريليون درهم في 2026.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "The UAE's economic journey: from producing 3.45 billion dirhams in a full year in 1971 to generating the same value in about 12 hours today, with GDP expected to exceed 2.43 trillion dirhams in 2026.",
+          "src_en": "Dubai Media Office"
         }
       ]
     },
@@ -76,7 +76,14 @@
         "ar": "رياضة",
         "en": "Sport"
       },
-      "items": []
+      "items": [
+        {
+          "ar": "نيمار يقول إنه لم يرغب يوماً في مغادرة باريس سان جيرمان، ويشير إلى أن تدهور علاقته مع كيليان مبابي فاقم النهاية الصعبة لفترته مع النادي الفرنسي قبل انتقاله إلى الهلال السعودي.",
+          "src_ar": "رويترز",
+          "en": "Neymar says he never wanted to leave Paris Saint-Germain, adding that the deterioration of his relationship with Kylian Mbappé worsened the difficult end of his spell at the French club before his move to Saudi Arabia's Al Hilal.",
+          "src_en": "Reuters"
+        }
+      ]
     }
   ]
 }
