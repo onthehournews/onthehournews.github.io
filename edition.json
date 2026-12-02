@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T03:00",
+  "id": "2026-12-02T04:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "title": {
@@ -14,28 +14,34 @@
       },
       "items": [
         {
-          "ar": "وزير السياحة والآثار شريف فتحي يوجه بفتح تحقيق عاجل بشأن الصور المتداولة للفعالية التي أقيمت خلال الساعات الماضية في معابد الكرنك بالأقصر، للوقوف على ملابساتها ومراجعة الموافقات الخاصة بها، خاصة ما يتعلق بمحتواها وتوقيت إقامتها.",
+          "ar": "وفاة وارن بافيت، المستثمر الأميركي الأسطوري، عن 96 عاماً، بحسب ما أعلنته شركة بيركشاير هاثاواي.",
+          "src_ar": "رويترز والعربية Business وسي إن بي سي عربية وسكاي نيوز عربية",
+          "en": "Warren Buffett, the legendary American investor, has died aged 96, according to Berkshire Hathaway.",
+          "src_en": "Reuters, Al Arabiya Business, CNBC Arabia and Sky News Arabia"
+        },
+        {
+          "ar": "حادث طريق الفيوم الصحراوي: تصادم 16 سيارة بينها أتوبيس، والأجهزة المختصة ترفع آثار الحادث وسط تواجد مكثف للإسعاف، بعد إعلان مصرع شخص وإصابة 12 آخرين.",
           "src_ar": "العربية مصر",
-          "en": "Tourism and Antiquities Minister Sherif Fathy orders an urgent investigation into photos circulating of an event held in recent hours at the Karnak temples in Luxor, to establish what happened and review its approvals, especially its content and timing.",
+          "en": "Fayoum desert road crash: 16 vehicles, including a bus, collided, and the authorities are clearing the scene with a heavy ambulance presence, after one death and 12 injuries were reported.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مصرع شخص وإصابة 12 آخرين في حادث تصادم بين عدد من السيارات على طريق الفيوم الصحراوي، ونقل الضحايا إلى المستشفى.",
-          "src_ar": "العربية مصر",
-          "en": "One person is killed and 12 others injured in a collision involving several cars on the Fayoum desert road, and the victims are taken to hospital.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مجلس النواب الأميركي يقر تشريعاً كبيراً لتسريع الموافقات على محطات الكهرباء وخطوط النقل ومراكز البيانات، وترمب يصف إقرار الكونغرس قانون القدرة على تحمل التكاليف بأنه أبرز إنجاز تشريعي مشترك منذ عقود.",
+          "src_ar": "رويترز والجزيرة",
+          "en": "The US House passes a major bill to speed approvals for power plants, transmission lines and data centres, and Trump calls Congress's passage of the affordability bill the most significant joint legislative achievement in decades.",
+          "src_en": "Reuters and Al Jazeera"
         },
         {
-          "ar": "رويترز: الصين اختبرت مؤخراً سلاحاً فضائياً في مدار الأرض أثار قلق المسؤولين الأميركيين، ويتعلق الاختبار بمهاجمة قمر اصطناعي باستخدام صاروخ أو مقذوف.",
-          "src_ar": "الجزيرة",
-          "en": "Reuters: China recently tested a space weapon in Earth orbit that worried US officials, and the test involved attacking a satellite with a missile or projectile.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مقدما تشريع بمجلس الشيوخ الأميركي يستهدف منع اتفاقية تعاون نووي مدني مع السعودية يقولان إن المجلس سيصوت عليه خلال أيام، ويصفان الاتفاقية بأنها \"إشارة انطلاق لسباق تسلح نووي\" في الشرق الأوسط.",
+          "ar": "روبيو: إنفيديا وافقت على التعاون الكامل مع أي تحقيق في ما إذا كانت رقائقها المتطورة قد حولت إلى الصين.",
           "src_ar": "رويترز",
-          "en": "The sponsors of a US Senate bill aimed at blocking a civil nuclear cooperation agreement with Saudi Arabia say the Senate will vote on it within days, and call the agreement a \"starting gun for a nuclear arms race\" in the Middle East.",
+          "en": "Rubio says Nvidia has agreed to cooperate fully with any investigation into whether its advanced chips were diverted to China.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "مصادر محلية يمنية للجزيرة: غارات جوية تستهدف مواقع في مدينة الحديدة.",
+          "src_ar": "الجزيرة",
+          "en": "Local Yemeni sources tell Al Jazeera that air strikes are hitting sites in the city of Hodeidah.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -46,21 +52,15 @@
       },
       "items": [
         {
-          "ar": "الدولار يصعد للجلسة الرابعة على التوالي ويسجل أعلى مستوى في نحو 21 شهراً، بدعم من قوة الاقتصاد الأميركي وارتفاع أسعار النفط بنحو 5%، بحسب رويترز.",
+          "ar": "مؤشر داو جونز يسجل سادس مكاسب يومية على التوالي، وS&P 500 ثالث مكاسب يومية على التوالي، مع انتعاش قوي لأسهم العملات المشفرة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The dollar rises for a fourth straight session to its highest in about 21 months, backed by the strength of the US economy and an oil price rise of about 5%, according to Reuters.",
+          "en": "The Dow Jones posts its sixth straight daily gain and the S&P 500 its third, with a strong rebound in crypto stocks.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "جمعية السيارات الأميركية: متوسط أسعار البنزين ينخفض إلى أقل من 3.50 دولار للغالون للمرة الأولى منذ حرب إيران.",
-          "src_ar": "الجزيرة",
-          "en": "The American Automobile Association says the average price of gasoline falls below $3.50 a gallon for the first time since the Iran war.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الإمارات العالمية للألمنيوم تستعيد تشغيل 75% من عمليات مصهر الطويلة للألومينا، الذي تأثر بهجوم إيراني في أواخر مارس.",
+          "ar": "مصادر في السوق عن معهد البترول الأميركي: مخزونات النفط الخام الأميركية انخفضت بينما ارتفعت مخزونات الوقود خلال الأسبوع الماضي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Emirates Global Aluminium restores 75% of operations at its Al Taweelah alumina facility, which was hit by an Iranian attack in late March.",
+          "en": "Market sources citing the American Petroleum Institute say US crude inventories fell while fuel inventories rose last week.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,22 +72,10 @@
       },
       "items": [
         {
-          "ar": "قطر تقترب من استضافة السوبر المصري.",
-          "src_ar": "فيل جول",
-          "en": "Qatar is close to hosting the Egyptian Super Cup.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "كوفنتري سيتي يعود إلى سكة الانتصارات بالفوز على ضيفه إبسويتش تاون 2-0 في افتتاح الجولة 13 من الدوري الإنجليزي الممتاز.",
-          "src_ar": "beIN سبورتس",
-          "en": "Coventry City return to winning ways, beating visitors Ipswich Town 2-0 in the opening match of round 13 of the Premier League.",
-          "src_en": "beIN SPORTS"
-        },
-        {
-          "ar": "سول كامبل، نجم آرسنال السابق، ينال أرفع تكريم فردي تمنحه رابطة الدوري الإنجليزي الممتاز بانضمامه إلى قاعة المشاهير.",
-          "src_ar": "beIN سبورتس",
-          "en": "Former Arsenal star Sol Campbell receives the highest individual honour given by the Premier League by joining its Hall of Fame.",
-          "src_en": "beIN SPORTS"
+          "ar": "غريم سميث يبدي اهتمامه بانضمام إم إس دوني إلى بطولة SA20 بعد اعتزاله الدوري الهندي، فيما يلمح آلان دونالد إلى مشاركة محتملة لفيرات كوهلي مستقبلاً.",
+          "src_ar": "جلف نيوز",
+          "en": "Graeme Smith expresses interest in MS Dhoni joining the SA20 after his IPL retirement, while Allan Donald hints at Virat Kohli's possible future involvement.",
+          "src_en": "Gulf News"
         }
       ]
     }
