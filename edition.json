@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T08:00",
+  "id": "2026-12-02T09:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "title": {
@@ -14,33 +14,33 @@
       },
       "items": [
         {
-          "ar": "نتنياهو يقول إنه وافق على التنازل عن المركز الأول لصالح آيزنكوت من أجل تشكيل حكومة وحدة، مضيفاً أن \"مستقبل دولة إسرائيل أهم بالنسبة إلي وإليكم من أي منصب\".",
+          "ar": "نواب أميركيون يبدون تشككاً في إجابات الرئيس التنفيذي لإنفيديا جنسن هوانغ خلال جلسة مغلقة بشأن علاقته بامرأة يُشتبه بأنها جاسوسة لبكين وبوصول رقائق متقدمة إلى الصين، ويقولون إن ردوده كشفت فهماً ضعيفاً لمخاوف الأمن القومي، فيما وصف ترامب نفي هوانغ علمه بأن أليس هوانغ جاسوسة صينية بأنه \"تصريح مهم\" وقال إنه وجد روايته جديرة بالتصديق، بينما قال نائب ديمقراطي إن ترامب طلب من الشركة التبرع بـ25 مليون دولار لمشروع قاعة احتفالات البيت الأبيض.",
+          "src_ar": "الجزيرة ورويترز وسي إن بي سي عربية",
+          "en": "US lawmakers say they are skeptical of Nvidia chief Jensen Huang's answers in a closed-door hearing about his affair with an alleged Beijing spy and advanced chips reaching China, saying his responses showed a deep misunderstanding of national security concerns, while Trump called Huang's denial that he knew Alice Huang was a Chinese spy \"an important statement\" and said he found his account credible, and a Democratic lawmaker said Trump asked the company to donate $25 million to the White House ballroom project.",
+          "src_en": "Al Jazeera, Reuters and CNBC Arabia"
+        },
+        {
+          "ar": "حاكم مقاطعة روستوف الروسية يقول إن سفينتين تجاريتين كانتا راسيتين في ميناء آزوف تضررتا جراء هجوم أوكراني.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The governor of Russia's Rostov region says two commercial ships moored in the port of Azov were damaged in a Ukrainian attack.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "رويترز عن محامٍ ورجل فرّ من المبنى: حريق يندلع في منشأة بجمهورية أفريقيا الوسطى تؤوي مهاجرين رحّلتهم الولايات المتحدة، مما أدى إلى إصابة عدة أشخاص قفزوا من النوافذ هرباً من النيران.",
+          "src_ar": "رويترز",
+          "en": "Reuters, citing a lawyer and a man who fled the building: a fire broke out at a facility in the Central African Republic housing migrants deported from the US, injuring several people who jumped out of windows to escape.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "غضب في الهند بعد وفاة طفلين مسلمين وسط اتهامات باستهدافهما بسبب هويتهما الدينية.",
           "src_ar": "الجزيرة",
-          "en": "Netanyahu says he agreed to give up the top spot to Eisenkot in order to form a unity government, adding that \"the future of the State of Israel is more important to me and to you than any position\".",
+          "en": "Anger in India after the death of two Muslim children amid accusations they were targeted because of their religious identity.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رويترز: حرائق تستهدف مسجدين في جنوب ولاية تكساس في هجمات حرق متعمد يشتبه بها، ومنظمة إسلامية تعرض مكافأة قدرها 10 آلاف دولار لمن يدلي بمعلومات تقود إلى اعتقال الفاعلين.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "Fires tore through two mosques in South Texas in suspected arson attacks, and a Muslim civil rights organization is offering a $10,000 reward for information leading to the arrest of the perpetrators.",
-          "src_en": "Al Jazeera and Reuters"
-        },
-        {
-          "ar": "رويترز: المديرة المالية لإنفيديا تقول إن \"كل شيء على ما يرام\"، فيما ينفي الرئيس التنفيذي جنسن هوانغ مشاركة أسرار الشركة.",
+          "ar": "رويترز عن محاميه: محكمة الاستئناف التايلاندية تؤيد حكماً بتبرئة رئيس الوزراء السابق الملياردير تاكسين شيناواترا من تهمة إهانة النظام الملكي.",
           "src_ar": "رويترز",
-          "en": "Reuters: Nvidia's CFO says \"everything is intact\" as chief executive Jensen Huang denies sharing the company's secrets.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "رويترز: وزارة الخارجية الأميركية تهنئ تايوان على انتخابات نهاية الأسبوع، وتقول إن على شعبها أن يمارس حقوقه الديمقراطية بعيداً عن ترهيب الصين وإكراهها.",
-          "src_ar": "رويترز",
-          "en": "Reuters: the US State Department congratulates Taiwan on last weekend's election, saying its people must be able to exercise their democratic rights free from Chinese intimidation and coercion.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "رويترز: مجلس النواب الأميركي يقر مشروع قانون بارز لتصاريح مشروعات الطاقة.",
-          "src_ar": "رويترز",
-          "en": "Reuters: the US House passes a landmark energy permitting bill.",
+          "en": "Reuters, citing his lawyer: Thailand's Court of Appeal upholds the acquittal of billionaire former premier Thaksin Shinawatra on a charge of insulting the country's powerful monarchy.",
           "src_en": "Reuters"
         }
       ]
@@ -52,16 +52,22 @@
       },
       "items": [
         {
-          "ar": "البنك المركزي الأوروبي يحذر من تصاعد الهجمات السيبرانية التي تستهدف بنوك منطقة اليورو.",
+          "ar": "مصر تعتزم سداد 380 مليون دولار لشركات البترول الأجنبية خلال ديسمبر ويناير.",
+          "src_ar": "العربية Business",
+          "en": "Egypt plans to repay $380 million to foreign petroleum companies during December and January.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "شركة تشالنجر: أصحاب العمل في الولايات المتحدة أعلنوا إلغاء 121,401 وظيفة منذ بداية عام 2026 مشيرين إلى الذكاء الاصطناعي كسبب، وهو أكثر من ضعف عدد الوظائف الملغاة في عام 2025 بأكمله وقدره 54,836 وظيفة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The European Central Bank warns of rising cyberattacks targeting eurozone banks.",
+          "en": "US employers have announced 121,401 job cuts since the start of 2026 citing artificial intelligence as the reason, more than double the 54,836 cut in all of 2025, according to Challenger.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الرئيس التنفيذي لبورصة يورونكست ستيفان بوجناه يحذر من تسرع البورصات الأوروبية في محاكاة نظيراتها الأميركية بتمديد التداول إلى قرابة 24 ساعة يومياً.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Euronext chief executive Stéphane Boujnah warns European exchanges against rushing to copy their US peers by extending trading to nearly 24 hours a day.",
-          "src_en": "CNBC Arabia"
+          "ar": "رويترز عن مصادر، في حصري: البرازيل تدرس إبرام اتفاقية تجارية منفردة مع كندا في ابتعاد عن تكتل ميركوسور.",
+          "src_ar": "رويترز",
+          "en": "Reuters exclusive, citing sources: Brazil eyes a solo trade deal with Canada, breaking with Mercosur.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,10 +78,10 @@
       },
       "items": [
         {
-          "ar": "رويترز: دوري البيسبول الأميركي يعلن \"الإغلاق\" وإيقاف اللاعبين بعد فشل أشهر من المفاوضات مع نقابة اللاعبين في التوصل إلى اتفاقية جماعية جديدة، في أزمة قد تهدد موسم 2027.",
-          "src_ar": "رويترز",
-          "en": "Reuters: Major League Baseball says it will lock out players after months of negotiations with the players' union failed to produce a new collective bargaining agreement, a high-stakes standoff that could put the 2027 season at risk.",
-          "src_en": "Reuters"
+          "ar": "مسفر: زلاتكو مطالب بالمنافسة على لقب كأس آسيا 2027 والتأهل إلى مونديال 2030، و3 لاعبين مرشحون لارتداء قميص \"الأبيض\" هم تراوري وسياكا وبلاسيوس تحت الأضواء.",
+          "src_ar": "الإمارات اليوم",
+          "en": "UAE football: Zlatko is required to compete for the 2027 Asian Cup title and qualify for the 2030 World Cup, with three candidates for the national team shirt in the spotlight.",
+          "src_en": "Emirates Today"
         }
       ]
     }
