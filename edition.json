@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T21:00",
+  "id": "2026-12-02T22:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "title": {
@@ -14,40 +14,34 @@
       },
       "items": [
         {
-          "ar": "الخارجية الأميركية تحذر رعاياها من تزايد خطر الهجمات المسلحة واحتمال إغلاق المجال الجوي في الخليج.",
+          "ar": "وزارة التضامن الاجتماعي تسلّم السيارات البديلة لمتضرري حادث حريق الوراق، ووفد من لاعبي الأهلي وجهازه الفني يزور مستشفى أهل مصر للاطمئنان على مصابي الحادث.",
+          "src_ar": "العربية مصر وفيل جول",
+          "en": "The Ministry of Social Solidarity delivers replacement cars to victims of the Warraq fire accident, and a delegation of Al Ahly players and technical staff visits Ahl Masr hospital to check on the injured.",
+          "src_en": "Al Arabiya Egypt and FilGoal"
+        },
+        {
+          "ar": "السعودية تعلن تدمير منصة لإطلاق الصواريخ الباليستية في محافظة حجة استخدمتها ميليشيا الحوثي في محاولة اعتدائها على جازان اليوم، وبعثتها لدى مجلس الأمن تحذر من خطورة استمرار تدفق الأسلحة إلى الميليشيا.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل",
+          "en": "Saudi Arabia announces the destruction of a ballistic missile launch platform in Hajjah governorate that the Houthi militia used in today's attempted attack on Jazan, and its UN Security Council mission warns of the danger of continued arms flows to the militia.",
+          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
+        },
+        {
+          "ar": "أنصار حزب الله يتجمعون في شوارع بيروت ويغلقون عدداً منها ويشعلون النيران قرب مداخل السراي الحكومي، والجيش اللبناني يغلق طرقاً مؤدية إلى مناطق قريبة من الضاحية احترازياً.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل",
+          "en": "Hezbollah supporters gather in Beirut streets, closing several of them and setting fires near the entrances of the Grand Serail, as the Lebanese army closes roads leading to areas near the southern suburbs as a precaution.",
+          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
+        },
+        {
+          "ar": "تحليل صور أقمار صناعية أجرته وحدة المصادر المفتوحة في الجزيرة يكشف امتداد سواتر إسرائيلية بطول 42 كيلومتراً في غزة، يقع أكثر من نصفها غرب الخط الأصفر.",
           "src_ar": "الجزيرة",
-          "en": "The US State Department warns its citizens of a rising risk of armed attacks and a possible closure of Gulf airspace.",
+          "en": "A satellite image analysis by Al Jazeera's open-source unit reveals Israeli earthworks stretching 42 kilometres in Gaza, more than half of them west of the Yellow Line.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "عمدة كييف: 8 قتلى و47 مصاباً حصيلة الهجوم الروسي على العاصمة، و6 قتلى في هجوم استهدف محطة حافلات في خاركيف، ووكالة فرانس برس تتحدث عن تضرر واجهة السفارة الألمانية في كييف دون إصابات.",
-          "src_ar": "سكاي نيوز عربية ورويترز والعربية عاجل والجزيرة",
-          "en": "Kyiv's mayor reports 8 killed and 47 injured in the Russian attack on the capital, 6 killed in a strike on a bus station in Kharkiv, and AFP reports damage to the German embassy's facade with no injuries.",
-          "src_en": "Sky News Arabia, Reuters, Al Arabiya Breaking News and Al Jazeera"
-        },
-        {
-          "ar": "الجيش الليبي يعلن نتائج تحقيقاته الأولية في هجوم بنغازي: نُفذ بزوارق مسيّرة انطلقت من الساحل الألباني بمشاركة مباشرة من عناصر عسكرية أوكرانية متمركزة غرب ليبيا، وأسفر عن مقتل اثنين من منتسبي القوات المسلحة وتضرر البنية التحتية للقاعدة البحرية.",
-          "src_ar": "العربية عاجل وسكاي نيوز عربية",
-          "en": "Libya's army announces its preliminary findings on the Benghazi attack: it was carried out with unmanned boats launched from the Albanian coast with direct participation of Ukrainian military elements based in western Libya, killing two members of the armed forces and damaging the naval base's infrastructure.",
-          "src_en": "Al Arabiya Breaking News and Sky News Arabia"
-        },
-        {
-          "ar": "الشرطة البريطانية تعلن القبض على شخصين للاشتباه في ارتكابهما جرائم بموجب قانون الأمن القومي تتعلق بإيران.",
-          "src_ar": "العربية عاجل وسكاي نيوز عربية",
-          "en": "British police announce the arrest of two people on suspicion of committing offences under the National Security Act related to Iran.",
-          "src_en": "Al Arabiya Breaking News and Sky News Arabia"
-        },
-        {
-          "ar": "غوتيريش: أكثر من 19 مليون شخص في السودان يواجهون انعداماً حاداً في الأمن الغذائي، وشح الأمطار وضعف المحاصيل يفاقمان آثار القتال المتواصل في دارفور وكردفان والنيل الأزرق.",
-          "src_ar": "الجزيرة والعربية عاجل",
-          "en": "Guterres says more than 19 million people in Sudan face acute food insecurity, with scarce rainfall and poor harvests worsening the impact of the ongoing fighting in Darfur, Kordofan and Blue Nile.",
-          "src_en": "Al Jazeera and Al Arabiya Breaking News"
-        },
-        {
-          "ar": "رئيس الدولة وحكام الإمارات والشيوخ يشهدون الاحتفال الرسمي بعيد الاتحاد الـ55 تحت شعار «انتماء وولاء»، ورئيس الدولة يقدم إلى حكام الإمارات الإصدار التذكاري لوسام زايد تقديراً لمسيرة عطائهم الوطنية.",
-          "src_ar": "وكالة أنباء الإمارات (وام) ودبي ميديا أوفيس",
-          "en": "The UAE President, rulers and sheikhs attend the official 55th Eid Al Etihad celebration under the slogan \"Belonging and Loyalty\", and the President presents the rulers with a commemorative edition of the Order of Zayed in recognition of their service to the nation.",
-          "src_en": "Emirates News Agency (WAM) and Dubai Media Office"
+          "ar": "آيزنكوت: التقيت نتنياهو الليلة الماضية وهو لا يريد الوحدة واستخدم خطاباً تحريضياً خطيراً بعد لقائي به، ونتنياهو يؤكد أن عرضه ما زال قائماً بشأن التناوب على تشكيل الحكومة.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل والجزيرة",
+          "en": "Eisenkot says he met Netanyahu last night and that he does not want unity and used dangerous inciting rhetoric after their meeting, while Netanyahu insists his rotation offer to form a government still stands.",
+          "src_en": "Sky News Arabia, Al Arabiya Breaking News and Al Jazeera"
         }
       ]
     },
@@ -58,16 +52,16 @@
       },
       "items": [
         {
-          "ar": "فورد تستدعي 704 آلاف سيارة من طرازي «برونكو» و«إسكيب» في الولايات المتحدة بسبب عيب قد يتسبب في تسرب أول أكسيد الكربون.",
-          "src_ar": "رويترز",
-          "en": "Ford recalls 704,000 Bronco and Escape SUVs in the United States over a defect that could cause carbon monoxide leaks.",
-          "src_en": "Reuters"
+          "ar": "ظهور بنزين مصري في محطات سان بطرسبرغ وسط أزمة وقود في روسيا.",
+          "src_ar": "العربية Business",
+          "en": "Egyptian petrol appears in St Petersburg stations amid Russia's fuel crisis.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "صافي الربح المجمع لشركة مصر لتأمينات الحياة يقفز نحو 319% على أساس سنوي إلى 2.3 مليار جنيه في الربع الثالث من العام الحالي، وإيرادات عقود التأمين ترتفع 8.7% إلى 1.34 مليار جنيه.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Misr Life Insurance's consolidated net profit jumps about 319% year on year to 2.3 billion pounds in the third quarter of this year, with insurance contract revenue up 8.7% to 1.34 billion pounds.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "12 ساعة استجواب لرئيس إنفيديا في الكونغرس وسط اتهامات بالتغاضي عن مخاطر أمنية مرتبطة بالصين، وترامب يفكر في حصة أميركية بالشركة.",
+          "src_ar": "العربية Business وسي إن بي سي عربية",
+          "en": "Nvidia's CEO faces a 12-hour congressional grilling amid accusations of overlooking China-linked security risks, as Trump considers a US stake in the company.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         }
       ]
     },
@@ -78,16 +72,16 @@
       },
       "items": [
         {
-          "ar": "سيراميكا كليوباترا يكتسح غزل المحلة بثلاثية نظيفة في الدوري المصري الممتاز، بينها هدف من ركلة جزاء في الوقت بدل الضائع.",
+          "ar": "سيراميكا كليوباترا يفوز على غزل المحلة بثلاثية نظيفة في كأس عاصمة مصر ويضيف 3 نقاط لرصيده.",
           "src_ar": "فيل جول",
-          "en": "Ceramica Cleopatra sweep Ghazl El-Mahalla 3-0 in the Egyptian Premier League, including a stoppage-time penalty.",
+          "en": "Ceramica Cleopatra beat Ghazl El-Mahalla 3-0 in the Capital of Egypt Cup to add three points to their tally.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "مصدر بنادي فلامنغو يؤكد أن جورجينيو سيخضع لجلسة تأديبية أمام اتحاد أميركا الجنوبية لكرة القدم الأسبوع المقبل، بعدما جاءت عينته إيجابية لمدرّ للبول قبل مباراتي الدور قبل النهائي.",
-          "src_ar": "رويترز",
-          "en": "A Flamengo source confirms Jorginho will face a CONMEBOL disciplinary hearing next week after his sample tested positive for a diuretic before the two semi-final matches.",
-          "src_en": "Reuters"
+          "ar": "اتحاد السلة يستدعي الأخوين أحمد ومودي الجارحي وعمر طارق من الأهلي ومالك ياسر لاعب الاتحاد للتحقيق على خلفية أحداث نهائي دوري المرتبط.",
+          "src_ar": "فيل جول",
+          "en": "The basketball federation summons Al Ahly's Ahmed and Moody El-Garhi and Omar Tarek, along with Ittihad's Malek Yasser, for investigation over incidents at the reserves league final.",
+          "src_en": "FilGoal"
         }
       ]
     }
