@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T13:00",
+  "id": "2026-12-02T14:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "title": {
@@ -14,40 +14,40 @@
       },
       "items": [
         {
-          "ar": "الأمطار تغرق شوارع القاهرة الجديدة وتسبب صعوبة في حركة السيارات.",
+          "ar": "مركز تغير المناخ والأرصاد الجوية في مصر يحذران من أمطار متواصلة لمدة أسبوع وبرودة شديدة ليلاً.",
           "src_ar": "العربية مصر",
-          "en": "Rain floods the streets of New Cairo and disrupts traffic.",
+          "en": "Egypt's climate change and meteorological centers warn of continuous rain for a week and severe cold at night.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الإمارات تقرر الانسحاب من المجموعة الرباعية بشأن السودان بأثر فوري بعد مشاورات مع الشركاء، مؤكدة أن انخراطها سيقتصر على الجانب الإنساني حصراً ودعمها الكامل وغير المشروط لكل جهد إقليمي ودولي يرمي إلى إنهاء النزاع.",
-          "src_ar": "وكالة أنباء الإمارات ورويترز",
-          "en": "The UAE decides to withdraw from the Quad group on Sudan with immediate effect after consultations with partners, affirming that its engagement will be limited exclusively to the humanitarian side and its full, unconditional support for every regional and international effort to end the conflict.",
-          "src_en": "Emirates News Agency (WAM) and Reuters"
+          "ar": "ترمب، رداً على سؤال للعربية بشأن إيران: يمكننا إنهاء الأمر بمجرد أن نرغب في ذلك، بينما يقول وزير الدفاع الإسرائيلي إن شن هجوم أميركي إسرائيلي على إيران ضروري.",
+          "src_ar": "العربية Business",
+          "en": "Trump, asked by Al Arabiya about Iran, says 'we can end it as soon as we want', while Israel's defence minister says launching a US-Israeli attack on Iran is necessary.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "بريطانيا تفرض حزمة عقوبات جديدة على روسيا تشمل ما وصفته بأنه ضابط في المخابرات العسكرية الروسية و16 كياناً، بينها خمس شركات تشارك في تطوير منظومة الأقمار الصناعية (راسفيت)، وتستهدف شبكات تقنية ومالية تساعد آلة الحرب الروسية.",
-          "src_ar": "رويترز",
-          "en": "Britain announces a new round of sanctions on Russia covering what it described as a Russian military intelligence officer and 16 entities, including five companies involved in developing the Rasvet satellite system, and targeting tech and finance networks that help drive the Kremlin's war machine.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "عمدة خاركييف: 6 قتلى في هجوم روسي على محطة حافلات في المدينة.",
+          "ar": "أنور قرقاش: قرار الإمارات الانسحاب الفوري من الرباعية بشأن السودان يأتي في إطار التباين حول أولويات الحل، وللإمارات رؤية واضحة في مقدمتها الوقف الفوري وغير المشروط لإطلاق النار، وأن مستقبل السودان ملك لشعبه وحده في ظل الحفاظ على سيادته ووحدة أراضيه.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Kharkiv's mayor says six people were killed in a Russian attack on a bus station in the city.",
+          "en": "Anwar Gargash says the UAE's immediate withdrawal from the Quad on Sudan comes amid divergence over the priorities of a solution, adding that the UAE has a clear vision topped by an immediate and unconditional ceasefire, and that Sudan's future belongs to its people alone while preserving its sovereignty and territorial integrity.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "مصدر فلسطيني: إسرائيل وافقت على دخول الدفعة الأولى من القوات متعددة الجنسيات إلى قطاع غزة لتتمركز في نقاط عسكرية على طول الخط الأصفر، وإعداد قوائم من 11 ألف عنصر من أبناء القطاع للتدريب في مصر للعمل ضمن القوات الشرطية.",
+          "ar": "وكالة فرانس برس: انقطاع الكهرباء بالكامل عن مدينة تشيرنيهيف الأوكرانية إثر ضربة روسية.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "A Palestinian source says Israel has agreed to the entry of the first batch of multinational forces into the Gaza Strip, to be stationed at military points along the Yellow Line, and that lists of 11,000 Gazans have been prepared for training in Egypt to work within the police force.",
+          "en": "Agence France-Presse: a complete power outage in the Ukrainian city of Chernihiv after a Russian strike.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "المدير العام لوزارة الصحة في غزة يوجه نداءً عاجلاً إلى قطر لإمداد القطاع بالوقود، مؤكداً أنها كانت دائماً في حالة إسعاف دائم للمنظومة الصحية.",
-          "src_ar": "الجزيرة",
-          "en": "The director general of Gaza's health ministry makes an urgent appeal to Qatar to supply the Strip with fuel, saying it has always been in a state of permanent support for the health system.",
-          "src_en": "Al Jazeera"
+          "ar": "المكتب الإعلامي الحكومي في غزة: غرق نحو 20 ألف خيمة تؤوي نازحين حتى الآن مع اشتداد المنخفض الجوي، ومدير مجمع الشفاء الطبي يقول إن كميات أمطار غير مسبوقة أغرقت القطاع خلال 4 ساعات وغمرت أقساماً داخل المستشفى.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Gaza's government media office says about 20,000 tents sheltering displaced people have flooded so far as the weather depression intensifies, and the director of Al-Shifa medical complex says unprecedented rainfall flooded the Strip within four hours and submerged departments inside the hospital.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "البنتاغون: الصين أجرت تجربة على سلاح جديد في الفضاء.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل",
+          "en": "The Pentagon says China has conducted a test of a new weapon in space.",
+          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
         }
       ]
     },
@@ -58,22 +58,22 @@
       },
       "items": [
         {
-          "ar": "البورصة المصرية توقف التداول على سهمي موبكو وأبو قير للأسمدة لحين الرد على استفساراتها بشأن صفقة استحواذ محتملة بين الشركتين.",
-          "src_ar": "سي إن بي سي عربية والعربية Business",
-          "en": "The Egyptian Exchange suspends trading in Mobco and Abu Qir Fertilizers shares pending a response to its inquiries about a potential acquisition deal between the two companies.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
+          "ar": "سهم موبكو يقفز 7.57% وأبو قير للأسمدة يرتفع 4.5% بعد استئناف التداول عليهما في البورصة المصرية.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "Mobco shares jump 7.57% and Abu Qir Fertilizers rises 4.5% after trading in both resumes on the Egyptian Exchange.",
+          "src_en": "Asharq Bloomberg"
         },
         {
-          "ar": "متوسط الأجر الأسبوعي للعاملين في مصر يرتفع إلى 1935.6 جنيه في الربع الثالث مقابل 1795.5 جنيه في الربع الثاني، بزيادة نحو 140 جنيهاً خلال ثلاثة أشهر.",
-          "src_ar": "العربية مصر",
-          "en": "The average weekly wage of workers in Egypt rises to 1,935.6 pounds in the third quarter from 1,795.5 pounds in the second quarter, an increase of about 140 pounds in three months.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "سعر الدولار في مصر يستعيد مستوياته القياسية.",
+          "src_ar": "العربية مصر والعربية Business",
+          "en": "The dollar price in Egypt returns to its record levels.",
+          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
         },
         {
-          "ar": "الرئيس الفرنسي ماكرون يدعو أوروبا إلى تقليص اعتمادها على شركات التكنولوجيا الأميركية وتنويع مصادر إمداداتها، محذراً من الاعتماد المتزايد على معالجات إنفيديا المستخدمة في تطبيقات الذكاء الاصطناعي.",
-          "src_ar": "العربية Business",
-          "en": "French President Macron urges Europe to reduce its reliance on US technology companies and diversify its supply sources, warning against the growing dependence on Nvidia processors used in AI applications.",
-          "src_en": "Al Arabiya Business"
+          "ar": "عجز الميزان التجاري السلعي المصري يرتفع 43% على أساس سنوي في أول 10 أشهر من 2026 إلى 39.3 مليار دولار.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "Egypt's merchandise trade deficit rises 43% year on year in the first ten months of 2026 to $39.3 billion.",
+          "src_en": "Asharq Bloomberg"
         }
       ]
     },
@@ -84,10 +84,10 @@
       },
       "items": [
         {
-          "ar": "الاتحاد الكوري الجنوبي لكرة القدم يعلن تعيين روبرت مورينو مدرباً دائماً للمنتخب الوطني حتى نهائيات كأس آسيا العام المقبل.",
-          "src_ar": "رويترز",
-          "en": "South Korea's football association announces the appointment of Robert Moreno as permanent coach of the national team until next year's Asian Cup finals.",
-          "src_en": "Reuters"
+          "ar": "تريزيجيه يغيب عن حفل الاتحاد الإفريقي لكرة القدم (كاف) لجوائز الأفضل في إفريقيا المقام اليوم الأربعاء.",
+          "src_ar": "فيل جول",
+          "en": "Trezeguet misses the CAF Best in Africa awards ceremony held today, Wednesday.",
+          "src_en": "FilGoal"
         }
       ]
     }
