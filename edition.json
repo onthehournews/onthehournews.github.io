@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T06:00",
+  "id": "2026-12-02T07:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "title": {
@@ -14,40 +14,40 @@
       },
       "items": [
         {
-          "ar": "القوات الحكومية اليمنية: 19 غارة جوية تستهدف مواقع الحوثيين وتجمعاتهم وإمداداتهم في تعز ولحج، ومصادر العربية: الغارات على جنوب مأرب هي الأعنف منذ بدء التصعيد في أغسطس.",
-          "src_ar": "الجزيرة والعربية عاجل",
-          "en": "Yemeni government forces say 19 air strikes hit Houthi positions, gatherings and supplies in Taiz and Lahj, and Al Arabiya Breaking News sources say the strikes on southern Marib are the heaviest since the escalation began in August.",
-          "src_en": "Al Jazeera and Al Arabiya Breaking News"
+          "ar": "بعد جلسة الاستماع: النواب الأميركي يقول إن رئيس إنفيديا أقر للمرة الأولى بوجود عمليات تسريب للرقائق إلى الصين، ونائب جمهوري يتهمه بتجاهل متعمد لقضايا الرقائق والأمن القومي، وقد يستدعي المجلس بعض أعضاء مجلس إدارة الشركة، فيما تؤكد إنفيديا مواصلة التعاون الكامل مع الكونغرس.",
+          "src_ar": "العربية عاجل وسي إن بي سي عربية",
+          "en": "After the hearing, the US House says Nvidia's chief acknowledged for the first time that chips have leaked to China, a Republican lawmaker accuses him of deliberately ignoring chip and national security issues, and the House may summon some of the company's board members, while Nvidia says it will keep cooperating fully with Congress.",
+          "src_en": "Al Arabiya Breaking News and CNBC Arabia"
         },
         {
-          "ar": "انتهاء استجواب الكونغرس لرئيس إنفيديا جنسن هوانغ بعد جلسة استمرت نحو 12 ساعة.",
-          "src_ar": "العربية عاجل",
-          "en": "Congress finishes questioning Nvidia chief Jensen Huang after a session lasting nearly 12 hours.",
-          "src_en": "Al Arabiya Breaking News"
-        },
-        {
-          "ar": "انتهاء اجتماع قادة معسكر التغيير برئاسة آيزنكوت لبحث تشكيل الحكومة الإسرائيلية الجديدة، ونتنياهو يحذر من مشاركة من وصفهم بأعداء إسرائيل.",
+          "ar": "بلومبرغ عن مصادر: السلطات الأميركية وجهت مؤخراً مذكرات استدعاء قضائية لإنفيديا بشأن عمليات تهريب محتملة إلى الصين، والشركة ليست محور التحقيقات بل يُنظر إليها كشاهد، والنيابة العامة طلبت منها معلومات عن قضيتين.",
           "src_ar": "الجزيرة",
-          "en": "A meeting of change-camp leaders chaired by Eisenkot to discuss forming Israel's new government ends, and Netanyahu warns against the participation of those he calls enemies of Israel.",
+          "en": "Bloomberg, citing sources, says US authorities recently issued subpoenas to Nvidia over possible smuggling to China, that the company is not the focus of the investigations but is seen as a witness, and that prosecutors asked it for information on two cases.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الدبلوماسية الإكوادورية ماريا فرناندا إسبينوسا تنسحب من السباق على منصب الأمين العام المقبل للأمم المتحدة لتسهيل التوصل إلى توافق بشأن خليفة أنطونيو غوتيريش.",
+          "ar": "وول ستريت جورنال عن مصادر: إيران تستخدم مسارات برية وبحرية لتهريب النفط والوقود لتجاوز الحصار البحري الأميركي، وناقلات النفط الخام الكبيرة توقفت لكنها لا تزال توصل منتجات أخرى إلى الأسواق.",
+          "src_ar": "الجزيرة",
+          "en": "The Wall Street Journal, citing sources, says Iran is using land and sea routes to smuggle oil and fuel around the US naval blockade, and that large crude tankers have stopped but Iran is still getting other products to markets.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "جاريد كوشنر يقول إن المفاوضين أحرزوا \"الكثير من التقدم\" بعد إحاطة أعضاء مجلس الشيوخ بجهود إنهاء الحرب في أوكرانيا، فيما قال ديمقراطيون حضروا إنهم لا يزالون يفتقرون إلى الثقة بالإدارة.",
           "src_ar": "رويترز",
-          "en": "Ecuadorian diplomat Maria Fernanda Espinosa withdraws from the race to be the next UN secretary-general, saying she is doing so to ease consensus on a successor to Antonio Guterres.",
+          "en": "Jared Kushner says negotiators have made \"a lot of progress\" after briefing senators on efforts to end the war in Ukraine, though Democrats who attended said they still lack faith in the administration.",
           "src_en": "Reuters"
         },
         {
-          "ar": "الخارجية الكندية: مساهماتنا الأخيرة لأوكرانيا تشمل 80 مليون دولار لأنظمة استشعار متطورة لتعزيز الدفاع الجوي و30 مليون دولار للملابس والمعدات الشتوية.",
+          "ar": "نتنياهو: قيادات الأحزاب العربية تسعى لإقامة دولة فلسطينية على أنقاض إسرائيل.",
           "src_ar": "الجزيرة",
-          "en": "Canada's foreign ministry says its recent contributions to Ukraine include $80 million for advanced sensor systems to strengthen air defence and $30 million for winter clothing and equipment.",
+          "en": "Netanyahu says the leaders of the Arab parties are seeking a Palestinian state on the ruins of Israel.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قاضي هجرة أميركي يقضي بإمكانية ترحيل باحث مناصر لفلسطين في جامعة جورجتاون.",
-          "src_ar": "الجزيرة",
-          "en": "A US immigration judge rules that a pro-Palestinian researcher at Georgetown University can be deported.",
-          "src_en": "Al Jazeera"
+          "ar": "الإمارات تشدد قواعد الذكاء الاصطناعي لمنع إساءة استخدام الرموز الوطنية والتزييف العميق والمحتوى المسيء، بما يضمن الالتزام بمعايير الإعلام والتقاليد المحلية.",
+          "src_ar": "جلف نيوز",
+          "en": "The UAE tightens AI rules to prevent misuse of national symbols, deepfakes and offensive content, ensuring compliance with media standards and local traditions.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -58,15 +58,21 @@
       },
       "items": [
         {
-          "ar": "حصول بي بي على ترخيص للتنقيب عن الغاز في المياه البحرية قبالة فنزويلا.",
-          "src_ar": "رويترز",
-          "en": "BP is granted a licence for offshore gas exploration in Venezuela.",
-          "src_en": "Reuters"
+          "ar": "الأسعار الفورية للذهب تنخفض 1% لتصل إلى 3573 دولاراً للأونصة.",
+          "src_ar": "العربية عاجل",
+          "en": "Spot gold falls 1% to $3,573 an ounce.",
+          "src_en": "Al Arabiya Breaking News"
         },
         {
-          "ar": "ولاية كاليفورنيا ترفع دعوى على وحدة بايلوت التابعة لبيركشاير بدعوى التلاعب بأسعار الوقود.",
+          "ar": "الطلب العالمي على السفر الجوي يتراجع 0.3% في أكتوبر 2026 للشهر الثالث على التوالي، وفقاً للاتحاد الدولي للنقل الجوي إياتا.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Global air travel demand falls 0.3% in October 2026 for a third straight month, according to the International Air Transport Association (IATA).",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أمازون تتعاقد مع شركة لايلا ساينسز الناشئة للذكاء الاصطناعي لاكتشاف مواد جديدة في صفقة تصل قيمتها إلى 100 مليون دولار.",
           "src_ar": "رويترز",
-          "en": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices.",
+          "en": "Amazon taps AI startup Lila Sciences to find new materials in a deal worth up to $100 million.",
           "src_en": "Reuters"
         }
       ]
