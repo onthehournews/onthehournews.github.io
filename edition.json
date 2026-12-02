@@ -1,83 +1,95 @@
 {
-  "id": "2026-12-03T01:00",
-  "date": {
-    "ar": "الخميس 3 ديسمبر 2026",
-    "en": "Thursday 3 December 2026"
-  },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
-  "sections": [
+ "id": "2026-12-03T02:00",
+ "date": {
+  "ar": "الخميس 3 ديسمبر 2026",
+  "en": "Thursday 3 December 2026"
+ },
+ "uae": "2:00 AM",
+ "cairo": "12:00 AM",
+ "sections": [
+  {
+   "title": {
+    "ar": "",
+    "en": ""
+   },
+   "items": [
     {
-      "title": {
-        "ar": "",
-        "en": ""
-      },
-      "items": [
-        {
-          "ar": "مواجهات بين أنصار حزب الله وقوات الأمن اللبنانية في بيروت بعد تظاهرهم احتجاجاً على إحالة قضية شحنة متفجرات ضهر البيدر إلى المجلس العدلي، ووزير العدل اللبناني يقول إن القضية تمس الأمن الوطني، وإن دعم دولة خارجية لمنظمة غير رسمية ومدّها بالسلاح اعتداء.",
-          "src_ar": "الجزيرة والعربية عاجل",
-          "en": "Clashes break out between Hezbollah supporters and Lebanese security forces in Beirut after they demonstrated against the referral of the Dahr al-Baidar explosives shipment case to the Judicial Council, and Lebanon's justice minister says the case touches national security and that a foreign state supporting and arming an unofficial organisation is an aggression.",
-          "src_en": "Al Jazeera and Al Arabiya Breaking News"
-        },
-        {
-          "ar": "أمطار غزيرة تغرق خيام النازحين في غزة وتدفع آلاف العائلات إلى المبيت في الشوارع وسط انعدام خيارات الإيواء.",
-          "src_ar": "الجزيرة",
-          "en": "Heavy rain floods the tents of displaced people in Gaza and pushes thousands of families to sleep in the streets amid an absence of shelter options.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "المبعوث الأميركي توم براك: لا إجراء بشأن تقديم مساعدات عسكرية أميركية لسوريا قبل استكمال المفاوضات بين الحكومتين وستخضع بعدها لدراسة كل حالة على حدة، وقرار ترمب يعزز عملياتها ضد داعش والقاعدة وحزب الله وحلفاء إيران.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية عاجل",
-          "en": "US envoy Tom Barrack says no action will be taken on providing US military assistance to Syria before negotiations between the two governments are completed, with each case studied individually thereafter, and that Trump's decision strengthens its operations against ISIS, Al-Qaeda, Hezbollah and Iran's allies.",
-          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya Breaking News"
-        }
-      ]
+     "ar": "اللجنة المصرية في غزة تدفع بمعدات لإنقاذ مخيمات النازحين من الغرق بعد المنخفض الجوي الذي ضرب القطاع وأغرق الخيام.",
+     "src_ar": "العربية مصر",
+     "en": "The Egyptian committee in Gaza deploys equipment to rescue displaced people's camps from flooding after the low-pressure system that hit the Strip and swamped tents.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-      "title": {
-        "ar": "اقتصاد",
-        "en": "Economy"
-      },
-      "items": [
-        {
-          "ar": "خام برنت يصعد 0.57% إلى 95.33 دولار للبرميل عند التسوية، ويواصل النفط ارتفاعه بعد قفزة تجاوزت 4 دولارات في الجلسة السابقة، مع موجة جديدة من الهجمات على الشحنات عبر مضيق هرمز تزيد القلق بشأن الإمدادات.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Brent crude climbs 0.57% to settle at $95.33 a barrel as oil extends its rise after a jump of more than $4 in the previous session, with a new wave of attacks on shipments through the Strait of Hormuz deepening supply concerns.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "ميلوني: اعتباراً من 1 يناير 2027 سيكون لكل طفل يولد في إيطاليا حساب ادخار تودع فيه الدولة 100 يورو سنوياً حتى بلوغه 18 عاماً.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Meloni says that from 1 January 2027 every child born in Italy will have a savings account into which the state deposits 100 euros a year until they turn 18.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "حصاد أسماك الدنيس ضمن المرحلة الأولى لمشروع الأقفاص السمكية في بورسعيد، بإنتاج مستهدف يبلغ نحو 120 طناً سنوياً.",
-          "src_ar": "العربية مصر",
-          "en": "Sea bream is harvested in the first phase of the Port Said fish cage farming project, with a targeted output of around 120 tonnes a year.",
-          "src_en": "Al Arabiya Egypt"
-        }
-      ]
+     "ar": "رئيس هيئة الأركان العامة للقوات المسلحة الإيرانية علي عبد اللهي: طهران ستستهدف البنية التحتية للطاقة في أنحاء المنطقة، بما في ذلك محطات تصدير النفط، إذا تعرضت البنية التحتية للطاقة الإيرانية لهجوم.",
+     "src_ar": "رويترز",
+     "en": "Chief of Staff of Iran's armed forces Ali Abdollahi says Tehran will target energy infrastructure across the region, including oil export terminals, if Iran's energy infrastructure is attacked.",
+     "src_en": "Reuters"
     },
     {
-      "title": {
-        "ar": "رياضة",
-        "en": "Sport"
-      },
-      "items": [
-        {
-          "ar": "«كاف» يعلن جوائز الأفضل في إفريقيا لعام 2026: المغرب أفضل منتخب، وصنداونز الجنوب إفريقي أفضل نادٍ، والمغربي محمد وهبي أفضل مدرب، وياسين بونو أفضل حارس للمرة الثانية توالياً، والجنوب إفريقي تيبوهو موكوينا أفضل لاعب داخل القارة متفوقاً على تريزيجيه، والإيفواري يان ديوماندي أفضل لاعب شاب.",
-          "src_ar": "فيل جول وbeIN سبورتس والعربية مصر",
-          "en": "CAF announces its 2026 awards: Morocco best national team, South Africa's Sundowns best club, Morocco's Mohamed Wahbi best coach, Yassine Bounou best goalkeeper for the second year running, South Africa's Teboho Mokoena best Africa-based player ahead of Trezeguet, and Ivory Coast's Yan Diomande best young player.",
-          "src_en": "FilGoal, beIN SPORTS and Al Arabiya Egypt"
-        },
-        {
-          "ar": "الاتحاد الدولي لألعاب القوى يتمسك بالحظر المفروض على الرياضيين من روسيا وبيلاروس رغم الضغوط المتزايدة على الاتحادات الرياضية لإعادة النظر في سياساتها.",
-          "src_ar": "رويترز",
-          "en": "World Athletics maintains its ban on athletes from Russia and Belarus despite growing pressure on sports federations to reconsider their policies.",
-          "src_en": "Reuters"
-        }
-      ]
+     "ar": "قوات شرق ليبيا تعلن مقتل اثنين من منتسبيها في هجوم بمسيّرة استهدف سفناً روسية، وتؤكد رفضها امتداد حرب أوكرانيا إلى أراضيها ومياهها، بينما تسلّم الخارجية الروسية سفيري ألبانيا وليبيا احتجاجاً على استخدام أوكرانيا أراضي البلدين لشن هجوم بزوارق مسيّرة على سفن روسية في بنغازي.",
+     "src_ar": "الجزيرة",
+     "en": "Eastern Libyan forces announce two of their members were killed in a drone attack targeting Russian ships and affirm their rejection of the Ukraine war extending to their territory and waters, while Russia's foreign ministry hands the ambassadors of Albania and Libya a protest over Ukraine's use of their territory to launch a drone-boat attack on Russian ships in Benghazi.",
+     "src_en": "Al Jazeera"
     }
-  ]
+   ]
+  },
+  {
+   "title": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "items": [
+    {
+     "ar": "وول ستريت تغلق على تباين مع تجدد ضغوط البيع على أسهم الذكاء الاصطناعي؛ ناسداك يتراجع 0.45% وستاندرد آند بورز 500 يصعد 0.11%، وأسهم إنفيديا تهبط نحو 3% فاقدة حوالي 120 مليار دولار من قيمتها السوقية في يوم واحد قبيل شهادة رئيسها التنفيذي أمام مجلس الشيوخ الأميركي.",
+     "src_ar": "سي إن بي سي عربية والعربية Business",
+     "en": "Wall Street closes mixed with renewed selling pressure on AI stocks; the Nasdaq falls 0.45% and the S&P 500 rises 0.11%, and Nvidia shares drop about 3%, losing around $120 billion in market value in one day ahead of its CEO's testimony before the US Senate.",
+     "src_en": "CNBC Arabia and Al Arabiya Business"
+    },
+    {
+     "ar": "غوغل تستثمر 17 مليار دولار في حرم جديد لمراكز البيانات في ولاية جورجيا الأميركية.",
+     "src_ar": "رويترز",
+     "en": "Google is to invest $17 billion in a new data center campus in the US state of Georgia.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "حسابات مصدرين في قطاع النفط تكشف لرويترز عن انخفاض إنتاج البنزين اليومي في روسيا خلال نوفمبر بنسبة 24% مقارنة بالشهر السابق.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Accounts from two oil industry sources reveal to Reuters a 24% drop in Russia's daily gasoline output in November compared with the previous month.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "رئيس مجموعة \"بيك الباتروس\" المصرية للفنادق كامل أبو علي: نستهدف مضاعفة غرفنا في المغرب إلى نحو 7000 غرفة بحلول 2030، تاريخ استضافة البلاد كأس العالم، عبر الاستحواذ على فنادق قائمة وتجديدها.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Kamel Abou Ali, head of Egypt's Pickalbatros Hotels Group, says the group targets more than doubling its rooms in Morocco to around 7,000 by 2030, when the country hosts the World Cup, through acquiring and renovating existing hotels.",
+     "src_en": "Asharq Bloomberg Egypt"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "ar": "المغربي أشرف حكيمي يحتفظ بجائزة أفضل لاعب في أفريقيا للعام الثاني توالياً في حفل «كاف» 2026، معادلاً رقم محمد صلاح الذي توّج بها مرتين عامي 2017 و2018.",
+     "src_ar": "رويترز وفيل جول وbeIN سبورتس",
+     "en": "Morocco's Achraf Hakimi retains the African Player of the Year award for the second year running at the 2026 CAF awards, equalling Mohamed Salah's tally of two wins in 2017 and 2018.",
+     "src_en": "Reuters, FilGoal and beIN SPORTS"
+    },
+    {
+     "ar": "مصدر من الأهلي: مؤشرات إيجابية بشأن إصابة أحمد أبو العلا \"بيبو\" لاعب كرة السلة بالنادي.",
+     "src_ar": "فيل جول",
+     "en": "A source at Al Ahly says there are positive indications regarding the injury of the club's basketball player Ahmed Abou El-Ala \"Bebo\".",
+     "src_en": "FilGoal"
+    },
+    {
+     "ar": "مانشستر سيتي يحافظ على وصافة الدوري الإنجليزي بفوزه على ليدز 2-0، وتشيلسي يقلب تأخره أمام كريستال بالاس إلى فوز قاتل 2-1، وليفربول يحسم انتصاراً في الوقت القاتل على سندرلاند 2-1.",
+     "src_ar": "فيل جول وbeIN سبورتس",
+     "en": "Manchester City stay second in the Premier League with a 2-0 win over Leeds, Chelsea turn a deficit against Crystal Palace into a late 2-1 win, and Liverpool seal a stoppage-time 2-1 victory over Sunderland.",
+     "src_en": "FilGoal and beIN SPORTS"
+    }
+   ]
+  }
+ ]
 }
