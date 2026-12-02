@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T11:00",
+  "id": "2026-12-02T12:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,40 @@
       },
       "items": [
         {
-          "ar": "المنخفض الجوي يغرق عشرات خيام النازحين في مناطق متفرقة من قطاع غزة، والدفاع المدني يقول إنه تلقى نحو 25 نداء استغاثة منذ فجر اليوم ويعمل بإمكانيات معدومة متوقعاً ساعات صعبة للغاية، فيما تحذر بلدية غزة من انهيار عشرات المباني الآيلة للسقوط على ساكنيها من النازحين.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The weather depression floods dozens of displaced people's tents across the Gaza Strip, and the civil defence says it has received about 25 distress calls since dawn and is working with no resources, expecting very hard hours ahead, while Gaza's municipality warns that dozens of dilapidated buildings could collapse on the displaced people sheltering in them.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "الحرس الثوري الإيراني يقول إن النيران اشتعلت في ناقلتي نفط بعد انفجارهما إثر اصطدامهما بألغام بحرية في مضيق هرمز ليل أمس.",
+          "src_ar": "الجزيرة ورويترز",
+          "en": "Iran's Revolutionary Guard navy says fire broke out in two oil tankers after they exploded on hitting sea mines in the Strait of Hormuz last night.",
+          "src_en": "Al Jazeera and Reuters"
         },
         {
-          "ar": "التهاب السحايا يفتك برضّع غزة، مع تسجيل أكثر من 530 إصابة منذ منتصف أكتوبر.",
+          "ar": "أعضاء ديمقراطيون في مجلس الشيوخ الأميركي يقترحون تعديلاً تشريعياً لوقف تمويل العمليات العسكرية الهجومية التي تنفذها الولايات المتحدة ضد إيران دون موافقة الكونغرس.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Democratic US senators propose a legislative amendment to stop funding offensive military operations carried out by the United States against Iran without congressional approval.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "وسائل إعلام إيرانية: غرق سفينة شحن قادمة من روسيا تحمل 2800 طن من الذرة في منطقة الرسو بميناء أنزلي شمالي إيران بسبب مشكلة فنية وعاصفة، وفقدان طاقمها المؤلف من 15 شخصاً.",
+          "src_ar": "رويترز وسكاي نيوز عربية",
+          "en": "Iranian media: a cargo ship arriving from Russia carrying 2,800 tonnes of corn sank in the anchorage area of Anzali port in northern Iran because of a technical problem and a storm, and its 15-member crew is missing.",
+          "src_en": "Reuters and Sky News Arabia"
+        },
+        {
+          "ar": "الدفاع المدني في غزة يقول إن أكثر من 2000 مبنى مهددة بالانهيار في مناطق عدة بالقطاع مع تعمق المنخفض الجوي، محذراً من غرق مناطق إيواء بأكملها مع زيادة هطول الأمطار.",
           "src_ar": "الجزيرة",
-          "en": "Meningitis is killing infants in Gaza, with more than 530 cases recorded since mid-October.",
+          "en": "Gaza's civil defence says more than 2,000 buildings are at risk of collapse in several areas of the Strip as the weather depression deepens, warning that entire shelter areas could flood as rainfall increases.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "البيت الأبيض يقول إن لوتنيك سيدلي بشهادته بشأن صادرات إنفيديا أمام لجنة في مجلس الشيوخ، فيما تترقب الأسواق جلسة استماع علنية يوم الخميس بعد استجواب مغلق لهوانغ استمر أكثر من 11 ساعة.",
-          "src_ar": "رويترز والعربية Business",
-          "en": "The White House says Lutnick will testify about Nvidia exports before a Senate committee, as markets await a public hearing on Thursday after Huang's closed-door questioning that lasted more than 11 hours.",
-          "src_en": "Reuters and Al Arabiya Business"
+          "ar": "وسائل إعلام إسرائيلية: الجيش يهدم 6 بؤر استيطانية ويعتقل 14 مستوطناً خلال عملية مفاجئة في الضفة الغربية.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli media: the army demolishes six settlement outposts and arrests 14 settlers in a surprise operation in the West Bank.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مسؤول روسي يقول إن 3 أشخاص قتلوا في ضربة أوكرانية على منطقة بريانسك.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "A Russian official says three people were killed in a Ukrainian strike on the Bryansk region.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "الرئيس الصيني يعلن التوصل إلى اتفاقات \"هامة\" خلال زيارة زعيم كوريا الشمالية إلى بكين.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "China's president announces that \"important\" agreements were reached during the North Korean leader's visit to Beijing.",
-          "src_en": "Sky News Arabia"
+          "ar": "أولياء أمور من ثماني ولايات أميركية يقاضون شركة غوغل مطالبين بإزالة أدوات الذكاء الاصطناعي جيميني من المنتجات التعليمية، مشيرين إلى ضرر على صحة الطلاب وبيئات التعلم.",
+          "src_ar": "رويترز وجلف نيوز",
+          "en": "Parents from eight US states sue Google demanding the removal of its Gemini AI from education products, citing harm to students' well-being and learning environments.",
+          "src_en": "Reuters and Gulf News"
         }
       ]
     },
@@ -52,22 +58,22 @@
       },
       "items": [
         {
-          "ar": "مصر تخطط لتوسعة محطة محولات بغداد في جنوب سيناء بتكلفة 1.5 مليار جنيه لتعزيز الربط الكهربائي مع الأردن والعراق، بهدف زيادة قدرة الربط إلى 2000 ميغاواط بحلول منتصف 2027.",
+          "ar": "الشرق بلومبرغ عن ثلاثة أشخاص مطلعين: عمرو أبو العنين، الرئيس التنفيذي لشركة سي آي كابيتال لإدارة الأصول، يتجه لتولي منصب الرئيس التنفيذي لصندوق مصر السيادي.",
           "src_ar": "الشرق بلومبرغ",
-          "en": "Egypt plans to expand the Baghdad substation in South Sinai at a cost of 1.5 billion pounds to boost electricity interconnection with Jordan and Iraq, aiming to raise capacity to 2,000 megawatts by mid-2027.",
+          "en": "Asharq Bloomberg, citing three people familiar with the matter: CI Capital asset management chief Amr Abou El-Enein is set to become chief executive of Egypt's sovereign wealth fund.",
           "src_en": "Asharq Bloomberg"
         },
         {
-          "ar": "معهد التمويل الدولي يتوقع انكماش الاقتصاد الإيراني بنحو 9% في العام المالي 2026-2027 مع انخفاض صادرات البترول، بعد تراجع الناتج المحلي الحقيقي 10% في الربع الثاني.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Institute of International Finance expects Iran's economy to contract by about 9% in fiscal 2026-2027 as oil exports fall, after real GDP dropped 10% in the second quarter.",
-          "src_en": "CNBC Arabia"
+          "ar": "مجموعة دانغوتي تعتزم استثمار 15 مليار دولار في قطاع التعدين.",
+          "src_ar": "العربية Business",
+          "en": "The Dangote Group plans to invest $15 billion in the mining sector.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "من إنتاج 3.45 مليار درهم خلال عام كامل في 1971 إلى تحقيق القيمة نفسها في نحو 12 ساعة اليوم: مسيرة التنمية الاقتصادية في الإمارات، مع توقعات بتجاوز الناتج المحلي الإجمالي 2.43 تريليون درهم في 2026.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "The UAE's economic journey: from producing 3.45 billion dirhams in a full year in 1971 to generating the same value in about 12 hours today, with GDP expected to exceed 2.43 trillion dirhams in 2026.",
-          "src_en": "Dubai Media Office"
+          "ar": "رابطة موزعي السيارات والتنقل في تركيا: مبيعات سيارات الركاب والمركبات التجارية الخفيفة تنخفض 29.3% على أساس سنوي في نوفمبر إلى 94,019 وحدة.",
+          "src_ar": "رويترز",
+          "en": "Turkey's automotive distributors association says passenger car and light commercial vehicle sales fell 29.3% year on year in November to 94,019 units.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,9 +84,9 @@
       },
       "items": [
         {
-          "ar": "نيمار يقول إنه لم يرغب يوماً في مغادرة باريس سان جيرمان، ويشير إلى أن تدهور علاقته مع كيليان مبابي فاقم النهاية الصعبة لفترته مع النادي الفرنسي قبل انتقاله إلى الهلال السعودي.",
+          "ar": "السلطات المحلية تفرض غرامات مالية باهظة على متسابقين بينهم أوليفر بيس وفلوريان فيرميرش بعد تجاوزهم الإشارة الحمراء عند معبر للسكك الحديدية خلال سباق فلاندرز للدراجات.",
           "src_ar": "رويترز",
-          "en": "Neymar says he never wanted to leave Paris Saint-Germain, adding that the deterioration of his relationship with Kylian Mbappé worsened the difficult end of his spell at the French club before his move to Saudi Arabia's Al Hilal.",
+          "en": "Local authorities impose heavy fines on riders, including Oliver Pes and Florian Vermeersch, after they crossed a red light at a railway crossing during the Flanders cycling race.",
           "src_en": "Reuters"
         }
       ]
