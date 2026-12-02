@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T04:00",
+  "id": "2026-12-02T05:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,40 @@
       },
       "items": [
         {
-          "ar": "وفاة وارن بافيت، المستثمر الأميركي الأسطوري، عن 96 عاماً، بحسب ما أعلنته شركة بيركشاير هاثاواي.",
-          "src_ar": "رويترز والعربية Business وسي إن بي سي عربية وسكاي نيوز عربية",
-          "en": "Warren Buffett, the legendary American investor, has died aged 96, according to Berkshire Hathaway.",
-          "src_en": "Reuters, Al Arabiya Business, CNBC Arabia and Sky News Arabia"
-        },
-        {
-          "ar": "حادث طريق الفيوم الصحراوي: تصادم 16 سيارة بينها أتوبيس، والأجهزة المختصة ترفع آثار الحادث وسط تواجد مكثف للإسعاف، بعد إعلان مصرع شخص وإصابة 12 آخرين.",
+          "ar": "وزارة الداخلية المصرية تعلن بدء تشغيل منظومة إلكترونية لرصد سير سيارات النقل على يسار الطريق بالطريق الدائري اعتباراً من اليوم، على أن تعمم تباعاً على باقي الطرق.",
           "src_ar": "العربية مصر",
-          "en": "Fayoum desert road crash: 16 vehicles, including a bus, collided, and the authorities are clearing the scene with a heavy ambulance presence, after one death and 12 injuries were reported.",
+          "en": "Egypt's Interior Ministry says an electronic system to monitor trucks driving on the left of the road begins operating on the Ring Road from today, and will be rolled out to other roads in turn.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مجلس النواب الأميركي يقر تشريعاً كبيراً لتسريع الموافقات على محطات الكهرباء وخطوط النقل ومراكز البيانات، وترمب يصف إقرار الكونغرس قانون القدرة على تحمل التكاليف بأنه أبرز إنجاز تشريعي مشترك منذ عقود.",
-          "src_ar": "رويترز والجزيرة",
-          "en": "The US House passes a major bill to speed approvals for power plants, transmission lines and data centres, and Trump calls Congress's passage of the affordability bill the most significant joint legislative achievement in decades.",
-          "src_en": "Reuters and Al Jazeera"
-        },
-        {
-          "ar": "روبيو: إنفيديا وافقت على التعاون الكامل مع أي تحقيق في ما إذا كانت رقائقها المتطورة قد حولت إلى الصين.",
-          "src_ar": "رويترز",
-          "en": "Rubio says Nvidia has agreed to cooperate fully with any investigation into whether its advanced chips were diverted to China.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "مصادر محلية يمنية للجزيرة: غارات جوية تستهدف مواقع في مدينة الحديدة.",
+          "ar": "روبيو يرحب بقرار الحكومة اللبنانية إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، ويدعو كل الفصائل في لبنان إلى دعم مؤسسات الدولة ورفض أي محاولة لشلها أو تقويضها بالعنف أو التهديد بالفتنة.",
           "src_ar": "الجزيرة",
-          "en": "Local Yemeni sources tell Al Jazeera that air strikes are hitting sites in the city of Hodeidah.",
+          "en": "Rubio welcomes the Lebanese government's decision to refer the Dahr al-Baydar explosives case to the judicial council, and calls on all factions in Lebanon to back state institutions and reject any attempt to paralyse or undermine them through violence or threats of strife.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ترمب يوقع إعلاناً يؤكد انتهاء الحرب بين أذربيجان وأرمينيا، ويقول إنه يتيح للولايات المتحدة التعامل التجاري مع البلدين.",
+          "src_ar": "الجزيرة",
+          "en": "Trump signs a declaration confirming the end of the war between Azerbaijan and Armenia, saying it lets the United States trade with both countries.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الرئيس الأذربيجاني إلهام علييف يقول إن الرئيس الإيراني أقر بأن أموال بلاده بدأت تنفد، متحدثاً عن تدهور الأوضاع الاقتصادية في إيران وارتفاع التضخم وتراجع قيمة العملة.",
+          "src_ar": "الجزيرة",
+          "en": "Azerbaijan's president Ilham Aliyev says Iran's president has admitted his country's money is starting to run out, describing worsening economic conditions in Iran, rising inflation and a falling currency.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مجلس النواب الأميركي يقر بأغلبية ساحقة مشروع قانون يلزم بالإفراج عن مزيد من ملفات إبستين، ويحتاج الإجراء إلى موافقة مجلس الشيوخ وتوقيع ترمب ليصبح قانوناً.",
+          "src_ar": "الجزيرة",
+          "en": "The US House passes by an overwhelming majority a bill requiring the release of more Epstein files, and the measure still needs Senate approval and Trump's signature to become law.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "عدد سكان دبي يبلغ 4.847 مليون نسمة في نهاية نوفمبر 2026، بزيادة نحو 267 ألف نسمة منذ بداية العام، بحسب إحصاءات رسمية.",
+          "src_ar": "جلف نيوز",
+          "en": "Dubai's population reached 4.847 million at the end of November 2026, adding nearly 267,000 residents since the start of the year, official statistics show.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -52,16 +58,22 @@
       },
       "items": [
         {
-          "ar": "مؤشر داو جونز يسجل سادس مكاسب يومية على التوالي، وS&P 500 ثالث مكاسب يومية على التوالي، مع انتعاش قوي لأسهم العملات المشفرة.",
+          "ar": "صادرات الغاز الطبيعي المسال الأميركية تسجل مستوى قياسياً بلغ 12.06 مليون طن في نوفمبر، متجاوزة الرقم القياسي السابق البالغ 11.4 مليون طن في مارس، وفق بيانات مجموعة بورصات لندن.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The Dow Jones posts its sixth straight daily gain and the S&P 500 its third, with a strong rebound in crypto stocks.",
+          "en": "US liquefied natural gas exports hit a record 12.06 million tonnes in November, beating the previous record of 11.4 million tonnes in March, according to London Stock Exchange Group data.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "مصادر في السوق عن معهد البترول الأميركي: مخزونات النفط الخام الأميركية انخفضت بينما ارتفعت مخزونات الوقود خلال الأسبوع الماضي.",
+          "ar": "مؤشر نيكاي الياباني يفتتح تعاملات الأربعاء على ارتفاع 0.54%، وسط ترجيحات باستمرار الزخم الإيجابي لأسهم التكنولوجيا وأشباه الموصلات.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Market sources citing the American Petroleum Institute say US crude inventories fell while fuel inventories rose last week.",
+          "en": "Japan's Nikkei opens Wednesday trading up 0.54%, with expectations that the positive momentum in technology and semiconductor stocks will continue.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أمازون تقلص وظائف الموظفين الإداريين في عدة وحدات بينما تستضيف الشركة فعاليات AWS.",
+          "src_ar": "رويترز",
+          "en": "Amazon cuts white-collar jobs across several units as the company hosts its AWS event.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -70,14 +82,7 @@
         "ar": "رياضة",
         "en": "Sport"
       },
-      "items": [
-        {
-          "ar": "غريم سميث يبدي اهتمامه بانضمام إم إس دوني إلى بطولة SA20 بعد اعتزاله الدوري الهندي، فيما يلمح آلان دونالد إلى مشاركة محتملة لفيرات كوهلي مستقبلاً.",
-          "src_ar": "جلف نيوز",
-          "en": "Graeme Smith expresses interest in MS Dhoni joining the SA20 after his IPL retirement, while Allan Donald hints at Virat Kohli's possible future involvement.",
-          "src_en": "Gulf News"
-        }
-      ]
+      "items": []
     }
   ]
 }
