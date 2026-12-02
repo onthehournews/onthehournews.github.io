@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T15:00",
+  "id": "2026-12-02T16:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "title": {
@@ -14,39 +14,39 @@
       },
       "items": [
         {
-          "ar": "بورسعيد تستقبل السفينة السياحية العملاقة MSC Lirica وعلى متنها قرابة 2500 سائح من جنسيات مختلفة.",
+          "ar": "رئيس الوزراء المصري مصطفى مدبولي يؤكد أن ملف الحد من حوادث الطرق هو الأولوية القصوى للحكومة، تزامناً مع انقلاب شاحنة مواد بترولية على محور حسب الله الكفراوي بالمقطم، ونفي وزارة البترول صحة صور متداولة قالت إنها لحوادث سيارات نقل وقود.",
           "src_ar": "العربية مصر",
-          "en": "Port Said welcomes the giant cruise ship MSC Lirica with about 2,500 tourists of different nationalities on board.",
+          "en": "Egyptian Prime Minister Mostafa Madbouly says reducing road accidents is the government's top priority, as a petroleum-products truck overturned on the Hesp Allah El-Kafrawy axis in Mokattam, while the Petroleum Ministry denied that circulating photos show fuel-transport truck accidents.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "روبيو: اقتصاد إيران يواجه مشكلات هائلة ووضعه يزداد سوءاً كل أسبوع، ونحتفظ بحق التصدي لأي تهديدات وشيكة تستهدف قواتنا في المنطقة.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية عاجل",
-          "en": "Rubio says Iran's economy faces enormous problems that worsen every week, and that the United States reserves the right to counter any imminent threats targeting its forces in the region.",
-          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya Breaking News"
-        },
-        {
-          "ar": "وزير خارجية ألمانيا: قررنا إرسال مقاتلات إلى إستونيا لحماية المجال الجوي لدول البلطيق.",
+          "ar": "رئيس الأركان الإيراني يهدد بضرب البنية التحتية في المنطقة إذا تم استهداف مصافي النفط الإيرانية.",
           "src_ar": "العربية عاجل",
-          "en": "Germany's foreign minister says Berlin has decided to send fighter jets to Estonia to protect the airspace of the Baltic states.",
+          "en": "Iran's armed forces chief of staff threatens to strike infrastructure in the region if Iranian oil refineries are targeted.",
           "src_en": "Al Arabiya Breaking News"
         },
         {
-          "ar": "وزارة الصحة في غزة: مياه الأمطار تغرق مرافق وأقساماً في المستشفيات نتيجة الدمار الواسع الذي لحق بالبنية التحتية، وغرق قسمي الطوارئ والأشعة في مجمع ناصر الطبي بخان يونس.",
-          "src_ar": "الجزيرة",
-          "en": "Gaza's health ministry says rainwater has flooded facilities and departments in hospitals because of the wide destruction of infrastructure, and the emergency and radiology departments at Nasser medical complex in Khan Younis have flooded.",
-          "src_en": "Al Jazeera"
+          "ar": "وزارة الخزانة الأميركية تقول إن حملة العقوبات على إيران حققت أهدافها ونجحت خلال 100 يوم في وقف تجارة النفط الإيرانية، فيما قال وزير الخارجية ماركو روبيو إن واشنطن لا ترى سبباً لاتخاذ إجراء عسكري ضد إيران في الوقت الحالي في ظل تدهور اقتصادها.",
+          "src_ar": "العربية عاجل وسكاي نيوز عربية ورويترز",
+          "en": "The US Treasury says its sanctions campaign on Iran has achieved its goals, halting Iranian oil trade within 100 days, while Secretary of State Marco Rubio says Washington sees no reason for military action against Iran at this time given its deteriorating economy.",
+          "src_en": "Al Arabiya Breaking News, Sky News Arabia and Reuters"
         },
         {
-          "ar": "المنظمة الدولية للهجرة: مقتل أكثر من 100 شخص على متن قارب مهاجرين قبالة سواحل موريتانيا.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The International Organization for Migration says more than 100 people were killed on a migrant boat off the coast of Mauritania.",
-          "src_en": "Sky News Arabia"
+          "ar": "التحالف يعلن اعتراض وتدمير طائرة مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض، فيما قالت مصادر إن الطيران الحربي دمر نفقاً عسكرياً للجماعة في محافظة إب.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل",
+          "en": "The Coalition announces intercepting and destroying a drone launched by the Houthis toward the Riyadh area, while sources say warplanes destroyed a military tunnel belonging to the group in Ibb province.",
+          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
         },
         {
-          "ar": "بابا الفاتيكان ليو يعبر عن تعاطفه الشديد مع المسيحيين الفلسطينيين في أعقاب هجمات شنها مستوطنون إسرائيليون على كنائس في الضفة الغربية المحتلة.",
+          "ar": "الأمين العام للجامعة العربية والأمين العام لمجلس التعاون الخليجي يؤكدان دعم الحكومة اللبنانية في بسط سلطتها والحفاظ على الأمن، معربين عن القلق إزاء أعمال الفوضى والشغب التي شهدها الشارع اللبناني.",
+          "src_ar": "العربية عاجل",
+          "en": "The secretaries-general of the Arab League and the GCC affirm support for the Lebanese government in extending its authority and maintaining security, voicing concern over the chaos and rioting seen in Lebanese streets.",
+          "src_en": "Al Arabiya Breaking News"
+        },
+        {
+          "ar": "وفاة المستثمر الأميركي الشهير وارن بافيت، الرئيس التنفيذي السابق لشركة بيركشاير هاثاواي، عن 96 عاماً.",
           "src_ar": "رويترز",
-          "en": "Pope Leo expresses deep sympathy with Palestinian Christians following attacks by Israeli settlers on churches in the occupied West Bank.",
+          "en": "Famed American investor Warren Buffett, the former CEO of Berkshire Hathaway, has died at the age of 96.",
           "src_en": "Reuters"
         }
       ]
@@ -58,22 +58,16 @@
       },
       "items": [
         {
-          "ar": "صندوق الاستثمارات العامة السعودي يوقع اتفاقية ملزمة للاكتتاب بحصة 25% في شركة البحر الأحمر للألمنيوم الصناعية، لتسريع تطوير مجمع متكامل لإنتاج الألمنيوم في ينبع.",
+          "ar": "مصر تسعى لإطلاق كيان عملاق في قطاع الأسمدة عبر دمج شركتي موبكو وأبو قير للأسمدة.",
           "src_ar": "العربية Business",
-          "en": "Saudi Arabia's Public Investment Fund signs a binding agreement to subscribe to a 25% stake in Red Sea Aluminum Industrial Company, to accelerate the development of an integrated aluminium production complex in Yanbu.",
+          "en": "Egypt seeks to launch a giant fertilizers entity by merging MOPCO and Abu Qir Fertilizers.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "حوادث القطارات في مصر ترتفع 9.8% على أساس سنوي إلى نحو 784 حادثة أسفرت عن 235 إصابة جسيمة و458 حالة وفاة، وزيادة حوادث مسؤولية هيئة السكك الحديدية 77.3% في أول 10 أشهر من العام.",
-          "src_ar": "الشرق بلومبرغ",
-          "en": "Train accidents in Egypt rise 9.8% year on year to about 784 accidents that left 235 serious injuries and 458 deaths, with accidents under the railway authority's responsibility up 77.3% in the first ten months of the year.",
-          "src_en": "Asharq Bloomberg"
-        },
-        {
-          "ar": "مجموعة LVMH تجري تغييرات إدارية لمواجهة تباطؤ المبيعات، من بينها تعيين داميان بيرتران رئيساً تنفيذياً، وقد تتضمن استراتيجيتها الجديدة مراجعة وخفض الأسعار.",
-          "src_ar": "العربية Business",
-          "en": "LVMH makes management changes to counter slowing sales, including appointing Damien Bertrand as chief executive, and its new strategy may include reviewing and cutting prices.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أبل تفوز بالإجماع في استئناف أمام المحكمة العليا البريطانية ضد حكم كان يلزمها بدفع 502 مليون دولار لشركة أوبتيس بزعم انتهاك براءات اختراع.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Apple unanimously wins its appeal before the UK Supreme Court against a ruling that had ordered it to pay $502 million to Optis over alleged patent infringement.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -84,10 +78,16 @@
       },
       "items": [
         {
-          "ar": "حسني عبد ربه يكشف عن مستجدات في ملف الاستثمار بالنادي الإسماعيلي خلال الفترة المقبلة.",
+          "ar": "هناء حمزة تقول إن الأهلي لم ينفذ حكم إعادة عضويتها في النادي، مضيفة أن علاقتها بالعامري فاروق كانت أقوى من علاقة الإدارة الحالية به.",
           "src_ar": "فيل جول",
-          "en": "Hosny Abd Rabo reveals developments in the investment file at Ismaily SC for the coming period.",
+          "en": "Hana Hamza says Al Ahly has not implemented the ruling reinstating her club membership, adding that her relationship with El-Amry Farouk was stronger than the current board's.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "نادي النصر السعودي يعلن غياب إنييغو مارتينيث نحو أسبوعين بكدمة في الركبة، وكينغسلي كومان أربعة أسابيع بإصابة في عضلات الفخذ الخلفية.",
+          "src_ar": "beIN سبورتس",
+          "en": "Saudi club Al-Nassr announces Inigo Martinez will be out for about two weeks with a knee bruise and Kingsley Coman for four weeks with a hamstring injury.",
+          "src_en": "beIN SPORTS"
         }
       ]
     }
