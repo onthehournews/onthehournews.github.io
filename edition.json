@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T03:00",
+ "id": "2026-12-03T04:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "3:00 AM",
- "cairo": "1:00 AM",
+ "uae": "4:00 AM",
+ "cairo": "2:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,22 @@
    },
    "items": [
     {
-     "ar": "نيويورك تايمز عن مسؤولين: مخزون الجيش الأميركي من بعض الصواريخ التي يستخدمها لإسقاط مسيّرات إيران بدأ ينفد، مع اعتراض ما معدله 12 مسيّرة إيرانية فوق مضيق هرمز يومياً، ووزير الخارجية ماركو روبيو يقول إن النقص العالمي في الصواريخ الاعتراضية يفرض زيادة القدرات الإنتاجية، وإن واشنطن تعمل على تأمين صواريخ اعتراضية لأوكرانيا من مخزونات دول أوروبية.",
+     "ar": "نيويورك تايمز عن مسؤولين أميركيين: نتنياهو ومسؤولون إسرائيليون يضغطون على واشنطن لتصعيد الحرب ضد إيران، ونتنياهو يدرس حملة أوسع لتدمير البنية التحتية للطاقة في إيران، وتشمل خططه استهداف مواقع نووية وكيميائية إيرانية.",
      "src_ar": "الجزيرة",
-     "en": "The New York Times cites officials as saying the US Army's stockpile of some missiles used to down Iranian drones is starting to run out, with an average of 12 Iranian drones intercepted over the Strait of Hormuz daily, and Secretary of State Marco Rubio says the global shortage of interceptor missiles requires increasing production capacity, and that Washington is working to secure interceptors for Ukraine from European countries' stocks.",
+     "en": "The New York Times cites US officials as saying Netanyahu and Israeli officials are pressing Washington to escalate the war against Iran, and that Netanyahu is considering a wider campaign to destroy Iran's energy infrastructure, with his plans including targeting Iranian nuclear and chemical sites.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزير الخارجية الأوكراني يبدي أسفه لنظيره الليبي في طرابلس على هجوم بنغازي، مبرراً إياه بظروف بلاده ومؤكداً احترام سيادة ليبيا.",
-     "src_ar": "الجزيرة",
-     "en": "Ukraine's foreign minister expresses regret to his Libyan counterpart in Tripoli over the Benghazi attack, justifying it by his country's circumstances and affirming respect for Libya's sovereignty.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "واشنطن بوست عن مصادر: ترمب استطلع آراء أصدقاء ومستشارين بشأن استبدال وزير الحرب بيت هيغسيث، ومتحدث باسم الوزير يقول إنه يعتزم البقاء في منصبه طوال ولاية ترمب.",
-     "src_ar": "الجزيرة",
-     "en": "The Washington Post cites sources as saying Trump has sounded out friends and advisers about replacing War Secretary Pete Hegseth, and a spokesperson for the secretary says he intends to remain in post for Trump's full term.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "مجلس الشيوخ الأميركي يوافق بالإجماع على مقترح للإفراج عن مزيد من الملفات المتعلقة بالمجرم المدان الراحل جيفري إبستين، ويتبقى قرار ترمب بالتوقيع عليه.",
+     "ar": "مراسل لرويترز يفيد بسماع دوي مرتفع في الرياض ورؤية دخان قرب أحد المباني في حي العليا وسط العاصمة السعودية.",
      "src_ar": "رويترز",
-     "en": "The US Senate unanimously approves a proposal to release more files related to the late convicted sex offender Jeffrey Epstein, leaving President Trump to decide whether to sign it.",
+     "en": "A Reuters reporter reports hearing a loud blast in Riyadh and seeing smoke near a building in the Olaya district of the central Saudi capital.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "مصرع أكثر من 200 مهاجر سنغالي، بينهم نساء وأطفال، قبالة موريتانيا خلال إبحارهم نحو جزر الكناري، في حصيلة تتجاوز ما أعلن سابقاً، والرئيس السنغالي بشيرو ديوماي فاي يصف الحادثة بالمأساة ويتعهد بتحري الحقيقة.",
+     "src_ar": "الجزيرة",
+     "en": "More than 200 Senegalese migrants, including women and children, die off Mauritania while sailing to the Canary Islands, a toll higher than previously announced, and Senegal's President Bassirou Diomaye Faye calls the incident a tragedy and vows to establish the truth.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -46,36 +40,16 @@
    },
    "items": [
     {
-     "ar": "ظهور بنزين مصري في محطات التعبئة بمدينة سان بطرسبرغ وسط أزمة الوقود التي تشهدها روسيا.",
-     "src_ar": "العربية مصر",
-     "en": "Egyptian gasoline appears at filling stations in St Petersburg amid the fuel crisis gripping Russia.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "باستثمارات تبلغ مليار دولار، توقيع عقود تطوير أرض الحزب الوطني المنحل بميدان التحرير لإقامة مشروع فندقي.",
-     "src_ar": "العربية مصر",
-     "en": "Contracts worth $1 billion are signed to develop the dissolved National Party's land in Tahrir Square for a hotel project.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "\"فيسترا\" و\"دايموندباك\" تؤسسان مشروعاً مشتركاً بقيمة 2.3 مليار دولار لبناء مشروع طاقة في تكساس لتغذية مركز بيانات للذكاء الاصطناعي.",
+     "ar": "\"سيتي غروب\" يضيف توقعاً برفع الاحتياطي الفيدرالي أسعار الفائدة في يناير بعد سلسلة من البيانات المتشددة.",
      "src_ar": "رويترز",
-     "en": "Vistra and Diamondback form a $2.3 billion joint venture to build a Texas power project feeding an AI data center.",
+     "en": "Citigroup adds an expectation of a Federal Reserve rate hike in January after a run of hawkish data.",
      "src_en": "Reuters"
-    }
-   ]
-  },
-  {
-   "title": {
-    "ar": "رياضة",
-    "en": "Sport"
-   },
-   "items": [
+    },
     {
-     "ar": "أرسنال يكتفي بالتعادل 1-1 مع برينتفورد ويحتفظ بصدارة الدوري الإنجليزي برصيد 30 نقطة، ونيوكاسل يفوز على مانشستر يونايتد 2-1 ليبقى الأخير في المركز قبل الأخير بثماني نقاط، وبرشلونة يعزز صدارته للدوري الإسباني بفوزه على أتلتيكو مدريد 2-1.",
-     "src_ar": "فيل جول وbeIN سبورتس",
-     "en": "Arsenal settle for a 1-1 draw with Brentford and keep the Premier League lead on 30 points, Newcastle beat Manchester United 2-1 to leave them second from bottom on eight points, and Barcelona strengthen their La Liga lead with a 2-1 win over Atletico Madrid.",
-     "src_en": "FilGoal and beIN SPORTS"
+     "ar": "البنزين الأميركي يهبط 20%، لكن الديزل لا يزال أعلى 50% من مستويات ما قبل الحرب وقد يحمل صدمة تضخمية مؤجلة إلى أسعار الغذاء والسلع عبر تكاليف الإنتاج والنقل.",
+     "src_ar": "العربية Business",
+     "en": "US gasoline falls 20%, but diesel remains 50% above pre-war levels and may carry a delayed inflationary shock to food and goods prices through production and transport costs.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   }
