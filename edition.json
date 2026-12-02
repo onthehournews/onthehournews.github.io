@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T12:00",
+  "id": "2026-12-02T13:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "title": {
@@ -14,40 +14,40 @@
       },
       "items": [
         {
-          "ar": "الحرس الثوري الإيراني يقول إن النيران اشتعلت في ناقلتي نفط بعد انفجارهما إثر اصطدامهما بألغام بحرية في مضيق هرمز ليل أمس.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "Iran's Revolutionary Guard navy says fire broke out in two oil tankers after they exploded on hitting sea mines in the Strait of Hormuz last night.",
-          "src_en": "Al Jazeera and Reuters"
+          "ar": "الأمطار تغرق شوارع القاهرة الجديدة وتسبب صعوبة في حركة السيارات.",
+          "src_ar": "العربية مصر",
+          "en": "Rain floods the streets of New Cairo and disrupts traffic.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعضاء ديمقراطيون في مجلس الشيوخ الأميركي يقترحون تعديلاً تشريعياً لوقف تمويل العمليات العسكرية الهجومية التي تنفذها الولايات المتحدة ضد إيران دون موافقة الكونغرس.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Democratic US senators propose a legislative amendment to stop funding offensive military operations carried out by the United States against Iran without congressional approval.",
-          "src_en": "CNBC Arabia"
+          "ar": "الإمارات تقرر الانسحاب من المجموعة الرباعية بشأن السودان بأثر فوري بعد مشاورات مع الشركاء، مؤكدة أن انخراطها سيقتصر على الجانب الإنساني حصراً ودعمها الكامل وغير المشروط لكل جهد إقليمي ودولي يرمي إلى إنهاء النزاع.",
+          "src_ar": "وكالة أنباء الإمارات ورويترز",
+          "en": "The UAE decides to withdraw from the Quad group on Sudan with immediate effect after consultations with partners, affirming that its engagement will be limited exclusively to the humanitarian side and its full, unconditional support for every regional and international effort to end the conflict.",
+          "src_en": "Emirates News Agency (WAM) and Reuters"
         },
         {
-          "ar": "وسائل إعلام إيرانية: غرق سفينة شحن قادمة من روسيا تحمل 2800 طن من الذرة في منطقة الرسو بميناء أنزلي شمالي إيران بسبب مشكلة فنية وعاصفة، وفقدان طاقمها المؤلف من 15 شخصاً.",
-          "src_ar": "رويترز وسكاي نيوز عربية",
-          "en": "Iranian media: a cargo ship arriving from Russia carrying 2,800 tonnes of corn sank in the anchorage area of Anzali port in northern Iran because of a technical problem and a storm, and its 15-member crew is missing.",
-          "src_en": "Reuters and Sky News Arabia"
+          "ar": "بريطانيا تفرض حزمة عقوبات جديدة على روسيا تشمل ما وصفته بأنه ضابط في المخابرات العسكرية الروسية و16 كياناً، بينها خمس شركات تشارك في تطوير منظومة الأقمار الصناعية (راسفيت)، وتستهدف شبكات تقنية ومالية تساعد آلة الحرب الروسية.",
+          "src_ar": "رويترز",
+          "en": "Britain announces a new round of sanctions on Russia covering what it described as a Russian military intelligence officer and 16 entities, including five companies involved in developing the Rasvet satellite system, and targeting tech and finance networks that help drive the Kremlin's war machine.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "الدفاع المدني في غزة يقول إن أكثر من 2000 مبنى مهددة بالانهيار في مناطق عدة بالقطاع مع تعمق المنخفض الجوي، محذراً من غرق مناطق إيواء بأكملها مع زيادة هطول الأمطار.",
+          "ar": "عمدة خاركييف: 6 قتلى في هجوم روسي على محطة حافلات في المدينة.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Kharkiv's mayor says six people were killed in a Russian attack on a bus station in the city.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "مصدر فلسطيني: إسرائيل وافقت على دخول الدفعة الأولى من القوات متعددة الجنسيات إلى قطاع غزة لتتمركز في نقاط عسكرية على طول الخط الأصفر، وإعداد قوائم من 11 ألف عنصر من أبناء القطاع للتدريب في مصر للعمل ضمن القوات الشرطية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "A Palestinian source says Israel has agreed to the entry of the first batch of multinational forces into the Gaza Strip, to be stationed at military points along the Yellow Line, and that lists of 11,000 Gazans have been prepared for training in Egypt to work within the police force.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "المدير العام لوزارة الصحة في غزة يوجه نداءً عاجلاً إلى قطر لإمداد القطاع بالوقود، مؤكداً أنها كانت دائماً في حالة إسعاف دائم للمنظومة الصحية.",
           "src_ar": "الجزيرة",
-          "en": "Gaza's civil defence says more than 2,000 buildings are at risk of collapse in several areas of the Strip as the weather depression deepens, warning that entire shelter areas could flood as rainfall increases.",
+          "en": "The director general of Gaza's health ministry makes an urgent appeal to Qatar to supply the Strip with fuel, saying it has always been in a state of permanent support for the health system.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وسائل إعلام إسرائيلية: الجيش يهدم 6 بؤر استيطانية ويعتقل 14 مستوطناً خلال عملية مفاجئة في الضفة الغربية.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli media: the army demolishes six settlement outposts and arrests 14 settlers in a surprise operation in the West Bank.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أولياء أمور من ثماني ولايات أميركية يقاضون شركة غوغل مطالبين بإزالة أدوات الذكاء الاصطناعي جيميني من المنتجات التعليمية، مشيرين إلى ضرر على صحة الطلاب وبيئات التعلم.",
-          "src_ar": "رويترز وجلف نيوز",
-          "en": "Parents from eight US states sue Google demanding the removal of its Gemini AI from education products, citing harm to students' well-being and learning environments.",
-          "src_en": "Reuters and Gulf News"
         }
       ]
     },
@@ -58,22 +58,22 @@
       },
       "items": [
         {
-          "ar": "الشرق بلومبرغ عن ثلاثة أشخاص مطلعين: عمرو أبو العنين، الرئيس التنفيذي لشركة سي آي كابيتال لإدارة الأصول، يتجه لتولي منصب الرئيس التنفيذي لصندوق مصر السيادي.",
-          "src_ar": "الشرق بلومبرغ",
-          "en": "Asharq Bloomberg, citing three people familiar with the matter: CI Capital asset management chief Amr Abou El-Enein is set to become chief executive of Egypt's sovereign wealth fund.",
-          "src_en": "Asharq Bloomberg"
+          "ar": "البورصة المصرية توقف التداول على سهمي موبكو وأبو قير للأسمدة لحين الرد على استفساراتها بشأن صفقة استحواذ محتملة بين الشركتين.",
+          "src_ar": "سي إن بي سي عربية والعربية Business",
+          "en": "The Egyptian Exchange suspends trading in Mobco and Abu Qir Fertilizers shares pending a response to its inquiries about a potential acquisition deal between the two companies.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
         },
         {
-          "ar": "مجموعة دانغوتي تعتزم استثمار 15 مليار دولار في قطاع التعدين.",
+          "ar": "متوسط الأجر الأسبوعي للعاملين في مصر يرتفع إلى 1935.6 جنيه في الربع الثالث مقابل 1795.5 جنيه في الربع الثاني، بزيادة نحو 140 جنيهاً خلال ثلاثة أشهر.",
+          "src_ar": "العربية مصر",
+          "en": "The average weekly wage of workers in Egypt rises to 1,935.6 pounds in the third quarter from 1,795.5 pounds in the second quarter, an increase of about 140 pounds in three months.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "الرئيس الفرنسي ماكرون يدعو أوروبا إلى تقليص اعتمادها على شركات التكنولوجيا الأميركية وتنويع مصادر إمداداتها، محذراً من الاعتماد المتزايد على معالجات إنفيديا المستخدمة في تطبيقات الذكاء الاصطناعي.",
           "src_ar": "العربية Business",
-          "en": "The Dangote Group plans to invest $15 billion in the mining sector.",
+          "en": "French President Macron urges Europe to reduce its reliance on US technology companies and diversify its supply sources, warning against the growing dependence on Nvidia processors used in AI applications.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "رابطة موزعي السيارات والتنقل في تركيا: مبيعات سيارات الركاب والمركبات التجارية الخفيفة تنخفض 29.3% على أساس سنوي في نوفمبر إلى 94,019 وحدة.",
-          "src_ar": "رويترز",
-          "en": "Turkey's automotive distributors association says passenger car and light commercial vehicle sales fell 29.3% year on year in November to 94,019 units.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -84,9 +84,9 @@
       },
       "items": [
         {
-          "ar": "السلطات المحلية تفرض غرامات مالية باهظة على متسابقين بينهم أوليفر بيس وفلوريان فيرميرش بعد تجاوزهم الإشارة الحمراء عند معبر للسكك الحديدية خلال سباق فلاندرز للدراجات.",
+          "ar": "الاتحاد الكوري الجنوبي لكرة القدم يعلن تعيين روبرت مورينو مدرباً دائماً للمنتخب الوطني حتى نهائيات كأس آسيا العام المقبل.",
           "src_ar": "رويترز",
-          "en": "Local authorities impose heavy fines on riders, including Oliver Pes and Florian Vermeersch, after they crossed a red light at a railway crossing during the Flanders cycling race.",
+          "en": "South Korea's football association announces the appointment of Robert Moreno as permanent coach of the national team until next year's Asian Cup finals.",
           "src_en": "Reuters"
         }
       ]
