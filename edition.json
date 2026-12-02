@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T20:00",
+  "id": "2026-12-02T21:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "title": {
@@ -14,28 +14,40 @@
       },
       "items": [
         {
-          "ar": "تحذيرات في مصر من استمرار تقلبات الطقس أسبوعاً كاملاً، مع توقعات بانخفاض درجات الحرارة 7 درجات والتعرض لصدمات حرارية، واستمرار فرص سقوط الأمطار.",
-          "src_ar": "العربية مصر",
-          "en": "Warnings in Egypt of continued weather fluctuations for a full week, with temperatures expected to drop by 7 degrees amid thermal shock risks, as chances of rain persist.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الخارجية الأميركية تحذر رعاياها من تزايد خطر الهجمات المسلحة واحتمال إغلاق المجال الجوي في الخليج.",
+          "src_ar": "الجزيرة",
+          "en": "The US State Department warns its citizens of a rising risk of armed attacks and a possible closure of Gulf airspace.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "كبير الديمقراطيين بلجنة القوات المسلحة بمجلس النواب الأميركي آدم سميث يدعو إلى وقف الحرب مع إيران، فيما قال وزير الخزانة الأميركي إن الوقت حان ليدفع النظام الإيراني الثمن، مؤكداً أن عملية «المنبوذ الاقتصادي» قطعت شبكات تحويل الأموال إلى طهران.",
+          "ar": "عمدة كييف: 8 قتلى و47 مصاباً حصيلة الهجوم الروسي على العاصمة، و6 قتلى في هجوم استهدف محطة حافلات في خاركيف، ووكالة فرانس برس تتحدث عن تضرر واجهة السفارة الألمانية في كييف دون إصابات.",
+          "src_ar": "سكاي نيوز عربية ورويترز والعربية عاجل والجزيرة",
+          "en": "Kyiv's mayor reports 8 killed and 47 injured in the Russian attack on the capital, 6 killed in a strike on a bus station in Kharkiv, and AFP reports damage to the German embassy's facade with no injuries.",
+          "src_en": "Sky News Arabia, Reuters, Al Arabiya Breaking News and Al Jazeera"
+        },
+        {
+          "ar": "الجيش الليبي يعلن نتائج تحقيقاته الأولية في هجوم بنغازي: نُفذ بزوارق مسيّرة انطلقت من الساحل الألباني بمشاركة مباشرة من عناصر عسكرية أوكرانية متمركزة غرب ليبيا، وأسفر عن مقتل اثنين من منتسبي القوات المسلحة وتضرر البنية التحتية للقاعدة البحرية.",
+          "src_ar": "العربية عاجل وسكاي نيوز عربية",
+          "en": "Libya's army announces its preliminary findings on the Benghazi attack: it was carried out with unmanned boats launched from the Albanian coast with direct participation of Ukrainian military elements based in western Libya, killing two members of the armed forces and damaging the naval base's infrastructure.",
+          "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+        },
+        {
+          "ar": "الشرطة البريطانية تعلن القبض على شخصين للاشتباه في ارتكابهما جرائم بموجب قانون الأمن القومي تتعلق بإيران.",
+          "src_ar": "العربية عاجل وسكاي نيوز عربية",
+          "en": "British police announce the arrest of two people on suspicion of committing offences under the National Security Act related to Iran.",
+          "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+        },
+        {
+          "ar": "غوتيريش: أكثر من 19 مليون شخص في السودان يواجهون انعداماً حاداً في الأمن الغذائي، وشح الأمطار وضعف المحاصيل يفاقمان آثار القتال المتواصل في دارفور وكردفان والنيل الأزرق.",
           "src_ar": "الجزيرة والعربية عاجل",
-          "en": "Adam Smith, the top Democrat on the US House Armed Services Committee, calls for ending the war with Iran, as the US Treasury Secretary says it is time for the Iranian regime to pay the price, stressing that the \"Economic Pariah\" operation has cut off money-transfer networks to Tehran.",
+          "en": "Guterres says more than 19 million people in Sudan face acute food insecurity, with scarce rainfall and poor harvests worsening the impact of the ongoing fighting in Darfur, Kordofan and Blue Nile.",
           "src_en": "Al Jazeera and Al Arabiya Breaking News"
         },
         {
-          "ar": "رئيس بلدية كييف: حصيلة الهجوم الروسي على المدينة ترتفع إلى 6 قتلى و34 جريحاً والهجوم ما زال مستمراً، ووزير الدفاع الأوكراني يقول إن مسيّرة روسية أصابت موقعاً ملاصقاً لمدخل السفارة الألمانية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Kyiv's mayor says the toll from the Russian attack on the city has risen to 6 killed and 34 injured with the attack still ongoing, and Ukraine's defence minister says a Russian drone hit a site adjacent to the entrance of the German embassy.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "السعودية تعلن اعتراض صاروخ باليستي أطلقه الحوثيون باتجاه جازان، والقوات الحكومية اليمنية تقول إنها نفذت 854 عملية استهداف لمواقع الجماعة وحيّدت 109 من قياداتها وعناصرها.",
-          "src_ar": "سكاي نيوز عربية والعربية عاجل",
-          "en": "Saudi Arabia announces it intercepted a ballistic missile launched by the Houthis toward Jazan, and Yemen's government forces say they carried out 854 targeting operations against the group's positions, neutralising 109 of its leaders and members.",
-          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
+          "ar": "رئيس الدولة وحكام الإمارات والشيوخ يشهدون الاحتفال الرسمي بعيد الاتحاد الـ55 تحت شعار «انتماء وولاء»، ورئيس الدولة يقدم إلى حكام الإمارات الإصدار التذكاري لوسام زايد تقديراً لمسيرة عطائهم الوطنية.",
+          "src_ar": "وكالة أنباء الإمارات (وام) ودبي ميديا أوفيس",
+          "en": "The UAE President, rulers and sheikhs attend the official 55th Eid Al Etihad celebration under the slogan \"Belonging and Loyalty\", and the President presents the rulers with a commemorative edition of the Order of Zayed in recognition of their service to the nation.",
+          "src_en": "Emirates News Agency (WAM) and Dubai Media Office"
         }
       ]
     },
@@ -46,10 +58,16 @@
       },
       "items": [
         {
-          "ar": "مجلس الوزراء المصري يمدد الإعفاء من رسم الجُعل حتى نهاية 2028 لتشجيع شركات الطيران ودعم السياحة الوافدة.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's cabinet extends the exemption from the JAA fee until the end of 2028 to encourage airlines and support inbound tourism.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "فورد تستدعي 704 آلاف سيارة من طرازي «برونكو» و«إسكيب» في الولايات المتحدة بسبب عيب قد يتسبب في تسرب أول أكسيد الكربون.",
+          "src_ar": "رويترز",
+          "en": "Ford recalls 704,000 Bronco and Escape SUVs in the United States over a defect that could cause carbon monoxide leaks.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "صافي الربح المجمع لشركة مصر لتأمينات الحياة يقفز نحو 319% على أساس سنوي إلى 2.3 مليار جنيه في الربع الثالث من العام الحالي، وإيرادات عقود التأمين ترتفع 8.7% إلى 1.34 مليار جنيه.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Misr Life Insurance's consolidated net profit jumps about 319% year on year to 2.3 billion pounds in the third quarter of this year, with insurance contract revenue up 8.7% to 1.34 billion pounds.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -60,16 +78,16 @@
       },
       "items": [
         {
-          "ar": "مدير الكرة بنادي شباب بلوزداد الجزائري: كأس الكونفدرالية الأفريقية ستخطف الأضواء هذا الموسم بوجود الأهلي.",
+          "ar": "سيراميكا كليوباترا يكتسح غزل المحلة بثلاثية نظيفة في الدوري المصري الممتاز، بينها هدف من ركلة جزاء في الوقت بدل الضائع.",
           "src_ar": "فيل جول",
-          "en": "CR Belouizdad's sporting director says this season's CAF Confederation Cup will steal the spotlight with Al Ahly in it.",
+          "en": "Ceramica Cleopatra sweep Ghazl El-Mahalla 3-0 in the Egyptian Premier League, including a stoppage-time penalty.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "سيراميكا كليوباترا ينهي الشوط الأول متقدماً على غزل المحلة بهدفين نظيفين في الدوري المصري الممتاز.",
-          "src_ar": "فيل جول",
-          "en": "Ceramica Cleopatra end the first half two goals up against Ghazl El-Mahalla in the Egyptian Premier League.",
-          "src_en": "FilGoal"
+          "ar": "مصدر بنادي فلامنغو يؤكد أن جورجينيو سيخضع لجلسة تأديبية أمام اتحاد أميركا الجنوبية لكرة القدم الأسبوع المقبل، بعدما جاءت عينته إيجابية لمدرّ للبول قبل مباراتي الدور قبل النهائي.",
+          "src_ar": "رويترز",
+          "en": "A Flamengo source confirms Jorginho will face a CONMEBOL disciplinary hearing next week after his sample tested positive for a diuretic before the two semi-final matches.",
+          "src_en": "Reuters"
         }
       ]
     }
