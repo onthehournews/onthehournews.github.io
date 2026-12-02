@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T00:00",
+  "id": "2026-12-03T01:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,22 @@
       },
       "items": [
         {
-          "ar": "الأرصاد الجوية المصرية تؤكد استمرار حالة عدم الاستقرار الجوي وفرص الأمطار حتى القاهرة الكبرى.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's meteorological authority confirms the weather instability and chances of rain will continue, reaching as far as Greater Cairo.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "الخارجية الأميركية تشير إلى جهود إيرانية لاستهداف المسؤولين الحكوميين الأميركيين والمنشآت التابعة للحكومة الأميركية في المنطقة، وتدعو رعاياها لتوخي الحيطة بسبب تزايد خطر هجمات الحوثيين، والقيادة المركزية الأميركية تنفي للجزيرة اصطدام سفن بألغام إيرانية وتؤكد خلو مسارات العبور الرئيسية من الألغام.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "The US State Department points to Iranian efforts to target US government officials and facilities in the region and urges its citizens to be cautious over the rising risk of Houthi attacks, as US Central Command denies to Al Jazeera that ships have struck Iranian mines and confirms the main transit routes are clear of mines.",
-          "src_en": "Sky News Arabia and Al Jazeera"
-        },
-        {
-          "ar": "منظمة الصحة العالمية تحذر من خطر كبير لانتشار أمراض وأوبئة جديدة في غزة مع دخول الشتاء، قائلة إن نحو مليون شخص يعيشون في مخيمات تدمرها الفيضانات والرياح، ونائب رئيس بلديات غزة يتحدث عن تضرر أكثر من 40 ألف خيمة نازحين إثر المنخفض الجوي.",
+          "ar": "مواجهات بين أنصار حزب الله وقوات الأمن اللبنانية في بيروت بعد تظاهرهم احتجاجاً على إحالة قضية شحنة متفجرات ضهر البيدر إلى المجلس العدلي، ووزير العدل اللبناني يقول إن القضية تمس الأمن الوطني، وإن دعم دولة خارجية لمنظمة غير رسمية ومدّها بالسلاح اعتداء.",
           "src_ar": "الجزيرة والعربية عاجل",
-          "en": "The World Health Organization warns of a major risk of new diseases and epidemics spreading in Gaza as winter sets in, saying around a million people live in camps being destroyed by floods and winds, and the deputy head of Gaza's municipalities says more than 40,000 displacement tents were damaged by the depression.",
+          "en": "Clashes break out between Hezbollah supporters and Lebanese security forces in Beirut after they demonstrated against the referral of the Dahr al-Baidar explosives shipment case to the Judicial Council, and Lebanon's justice minister says the case touches national security and that a foreign state supporting and arming an unofficial organisation is an aggression.",
           "src_en": "Al Jazeera and Al Arabiya Breaking News"
         },
         {
-          "ar": "اشتباكات بين مناصري حزب الله والجيش والقوى الأمنية عند المدخل الخلفي للسراي الحكومي وسط بيروت، وقطع شارع الحمرا الرئيسي، واعتداءات على صحافيين وسائق شاحنة، قبل أن يعود الهدوء إلى محيط السراي مساءً.",
-          "src_ar": "سكاي نيوز عربية والعربية عاجل والجزيرة",
-          "en": "Clashes erupt between Hezbollah supporters and the army and security forces at the Grand Serail's back entrance in central Beirut, with the main Hamra street cut and journalists and a truck driver assaulted, before calm returns to the Serail area in the evening.",
-          "src_en": "Sky News Arabia, Al Arabiya Breaking News and Al Jazeera"
+          "ar": "أمطار غزيرة تغرق خيام النازحين في غزة وتدفع آلاف العائلات إلى المبيت في الشوارع وسط انعدام خيارات الإيواء.",
+          "src_ar": "الجزيرة",
+          "en": "Heavy rain floods the tents of displaced people in Gaza and pushes thousands of families to sleep in the streets amid an absence of shelter options.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "نفتالي بينيت رئيس تحالف «معا» الإسرائيلي يرفض المشاركة في حكومة تدعمها القائمة المشتركة، ويقول إنه لن يدعم حكومة أقلية خاصة إن وُجدت بدائل أخرى.",
-          "src_ar": "العربية عاجل وسكاي نيوز عربية",
-          "en": "Naftali Bennett, head of Israel's \"Together\" alliance, refuses to take part in a government backed by the Joint List and says he will not support a minority government, especially if other alternatives exist.",
-          "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+          "ar": "المبعوث الأميركي توم براك: لا إجراء بشأن تقديم مساعدات عسكرية أميركية لسوريا قبل استكمال المفاوضات بين الحكومتين وستخضع بعدها لدراسة كل حالة على حدة، وقرار ترمب يعزز عملياتها ضد داعش والقاعدة وحزب الله وحلفاء إيران.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية عاجل",
+          "en": "US envoy Tom Barrack says no action will be taken on providing US military assistance to Syria before negotiations between the two governments are completed, with each case studied individually thereafter, and that Trump's decision strengthens its operations against ISIS, Al-Qaeda, Hezbollah and Iran's allies.",
+          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya Breaking News"
         }
       ]
     },
@@ -52,16 +40,22 @@
       },
       "items": [
         {
-          "ar": "العقود الآجلة للخام الأميركي تصعد 0.67% إلى 86.99 دولار للبرميل عند التسوية، مع تسبب موجة جديدة من الهجمات على الشحنات عبر مضيق هرمز في تفاقم المخاوف بشأن الإمدادات.",
+          "ar": "خام برنت يصعد 0.57% إلى 95.33 دولار للبرميل عند التسوية، ويواصل النفط ارتفاعه بعد قفزة تجاوزت 4 دولارات في الجلسة السابقة، مع موجة جديدة من الهجمات على الشحنات عبر مضيق هرمز تزيد القلق بشأن الإمدادات.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "US crude futures climb 0.67% to settle at $86.99 a barrel as a new wave of attacks on shipments through the Strait of Hormuz deepens supply fears.",
+          "en": "Brent crude climbs 0.57% to settle at $95.33 a barrel as oil extends its rise after a jump of more than $4 in the previous session, with a new wave of attacks on shipments through the Strait of Hormuz deepening supply concerns.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "رئيس شركة إنفيديا جنسن هوانغ يتراجع عن نفي وصول رقائق إلى الصين خلال استجوابه أمام الكونغرس، وسط تساؤلات بشأن تعاملات شركته وعلاقتها بإدارة ترمب.",
-          "src_ar": "الجزيرة",
-          "en": "Nvidia CEO Jensen Huang backtracks on denying that chips reached China during his congressional grilling, amid questions over his company's dealings and its relationship with the Trump administration.",
-          "src_en": "Al Jazeera"
+          "ar": "ميلوني: اعتباراً من 1 يناير 2027 سيكون لكل طفل يولد في إيطاليا حساب ادخار تودع فيه الدولة 100 يورو سنوياً حتى بلوغه 18 عاماً.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Meloni says that from 1 January 2027 every child born in Italy will have a savings account into which the state deposits 100 euros a year until they turn 18.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "حصاد أسماك الدنيس ضمن المرحلة الأولى لمشروع الأقفاص السمكية في بورسعيد، بإنتاج مستهدف يبلغ نحو 120 طناً سنوياً.",
+          "src_ar": "العربية مصر",
+          "en": "Sea bream is harvested in the first phase of the Port Said fish cage farming project, with a targeted output of around 120 tonnes a year.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -72,22 +66,16 @@
       },
       "items": [
         {
-          "ar": "المغرب يتوج بجائزة أفضل منتخب في إفريقيا، وياسين بونو يفوز بجائزة أفضل حارس مرمى في القارة للمرة الثانية توالياً، والإيفواري يان ديوماندي يحصد جائزة أفضل لاعب شاب في حفل جوائز الاتحاد الإفريقي لكرة القدم.",
-          "src_ar": "فيل جول وbeIN سبورتس",
-          "en": "Morocco win the award for Africa's best national team, Yassine Bounou takes the continent's best goalkeeper award for the second year running, and Ivory Coast's Yan Diomande wins best young player at the CAF Awards ceremony.",
-          "src_en": "FilGoal and beIN SPORTS"
+          "ar": "«كاف» يعلن جوائز الأفضل في إفريقيا لعام 2026: المغرب أفضل منتخب، وصنداونز الجنوب إفريقي أفضل نادٍ، والمغربي محمد وهبي أفضل مدرب، وياسين بونو أفضل حارس للمرة الثانية توالياً، والجنوب إفريقي تيبوهو موكوينا أفضل لاعب داخل القارة متفوقاً على تريزيجيه، والإيفواري يان ديوماندي أفضل لاعب شاب.",
+          "src_ar": "فيل جول وbeIN سبورتس والعربية مصر",
+          "en": "CAF announces its 2026 awards: Morocco best national team, South Africa's Sundowns best club, Morocco's Mohamed Wahbi best coach, Yassine Bounou best goalkeeper for the second year running, South Africa's Teboho Mokoena best Africa-based player ahead of Trezeguet, and Ivory Coast's Yan Diomande best young player.",
+          "src_en": "FilGoal, beIN SPORTS and Al Arabiya Egypt"
         },
         {
-          "ar": "سامي قمصان يجتمع بمحمد الشناوي ويبلغه بعدم الاعتماد على سياسة التدوير في مركز حراسة مرمى الأهلي كما كان متفقاً عليه سابقاً، مع وعد بالمشاركة في الوقت المناسب وفقاً لرؤيته.",
-          "src_ar": "فيل جول",
-          "en": "Sami Komsan meets Mohamed El-Shenawy and tells him the rotation policy in Al Ahly's goalkeeping position will not be applied as previously agreed, promising him playing time at the right moment according to his vision.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "ريال مدريد يستعيد توازنه في الدوري الإسباني ويحقق فوزاً كبيراً على مستضيفه ريال سوسيداد برباعية نظيفة.",
-          "src_ar": "beIN سبورتس",
-          "en": "Real Madrid regain their balance in the Spanish league with a big 4-0 win away at Real Sociedad.",
-          "src_en": "beIN SPORTS"
+          "ar": "الاتحاد الدولي لألعاب القوى يتمسك بالحظر المفروض على الرياضيين من روسيا وبيلاروس رغم الضغوط المتزايدة على الاتحادات الرياضية لإعادة النظر في سياساتها.",
+          "src_ar": "رويترز",
+          "en": "World Athletics maintains its ban on athletes from Russia and Belarus despite growing pressure on sports federations to reconsider their policies.",
+          "src_en": "Reuters"
         }
       ]
     }
