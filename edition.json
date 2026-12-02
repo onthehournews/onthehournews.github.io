@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T07:00",
+  "id": "2026-12-02T08:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "title": {
@@ -14,40 +14,34 @@
       },
       "items": [
         {
-          "ar": "بعد جلسة الاستماع: النواب الأميركي يقول إن رئيس إنفيديا أقر للمرة الأولى بوجود عمليات تسريب للرقائق إلى الصين، ونائب جمهوري يتهمه بتجاهل متعمد لقضايا الرقائق والأمن القومي، وقد يستدعي المجلس بعض أعضاء مجلس إدارة الشركة، فيما تؤكد إنفيديا مواصلة التعاون الكامل مع الكونغرس.",
-          "src_ar": "العربية عاجل وسي إن بي سي عربية",
-          "en": "After the hearing, the US House says Nvidia's chief acknowledged for the first time that chips have leaked to China, a Republican lawmaker accuses him of deliberately ignoring chip and national security issues, and the House may summon some of the company's board members, while Nvidia says it will keep cooperating fully with Congress.",
-          "src_en": "Al Arabiya Breaking News and CNBC Arabia"
-        },
-        {
-          "ar": "بلومبرغ عن مصادر: السلطات الأميركية وجهت مؤخراً مذكرات استدعاء قضائية لإنفيديا بشأن عمليات تهريب محتملة إلى الصين، والشركة ليست محور التحقيقات بل يُنظر إليها كشاهد، والنيابة العامة طلبت منها معلومات عن قضيتين.",
+          "ar": "نتنياهو يقول إنه وافق على التنازل عن المركز الأول لصالح آيزنكوت من أجل تشكيل حكومة وحدة، مضيفاً أن \"مستقبل دولة إسرائيل أهم بالنسبة إلي وإليكم من أي منصب\".",
           "src_ar": "الجزيرة",
-          "en": "Bloomberg, citing sources, says US authorities recently issued subpoenas to Nvidia over possible smuggling to China, that the company is not the focus of the investigations but is seen as a witness, and that prosecutors asked it for information on two cases.",
+          "en": "Netanyahu says he agreed to give up the top spot to Eisenkot in order to form a unity government, adding that \"the future of the State of Israel is more important to me and to you than any position\".",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وول ستريت جورنال عن مصادر: إيران تستخدم مسارات برية وبحرية لتهريب النفط والوقود لتجاوز الحصار البحري الأميركي، وناقلات النفط الخام الكبيرة توقفت لكنها لا تزال توصل منتجات أخرى إلى الأسواق.",
-          "src_ar": "الجزيرة",
-          "en": "The Wall Street Journal, citing sources, says Iran is using land and sea routes to smuggle oil and fuel around the US naval blockade, and that large crude tankers have stopped but Iran is still getting other products to markets.",
-          "src_en": "Al Jazeera"
+          "ar": "رويترز: حرائق تستهدف مسجدين في جنوب ولاية تكساس في هجمات حرق متعمد يشتبه بها، ومنظمة إسلامية تعرض مكافأة قدرها 10 آلاف دولار لمن يدلي بمعلومات تقود إلى اعتقال الفاعلين.",
+          "src_ar": "الجزيرة ورويترز",
+          "en": "Fires tore through two mosques in South Texas in suspected arson attacks, and a Muslim civil rights organization is offering a $10,000 reward for information leading to the arrest of the perpetrators.",
+          "src_en": "Al Jazeera and Reuters"
         },
         {
-          "ar": "جاريد كوشنر يقول إن المفاوضين أحرزوا \"الكثير من التقدم\" بعد إحاطة أعضاء مجلس الشيوخ بجهود إنهاء الحرب في أوكرانيا، فيما قال ديمقراطيون حضروا إنهم لا يزالون يفتقرون إلى الثقة بالإدارة.",
+          "ar": "رويترز: المديرة المالية لإنفيديا تقول إن \"كل شيء على ما يرام\"، فيما ينفي الرئيس التنفيذي جنسن هوانغ مشاركة أسرار الشركة.",
           "src_ar": "رويترز",
-          "en": "Jared Kushner says negotiators have made \"a lot of progress\" after briefing senators on efforts to end the war in Ukraine, though Democrats who attended said they still lack faith in the administration.",
+          "en": "Reuters: Nvidia's CFO says \"everything is intact\" as chief executive Jensen Huang denies sharing the company's secrets.",
           "src_en": "Reuters"
         },
         {
-          "ar": "نتنياهو: قيادات الأحزاب العربية تسعى لإقامة دولة فلسطينية على أنقاض إسرائيل.",
-          "src_ar": "الجزيرة",
-          "en": "Netanyahu says the leaders of the Arab parties are seeking a Palestinian state on the ruins of Israel.",
-          "src_en": "Al Jazeera"
+          "ar": "رويترز: وزارة الخارجية الأميركية تهنئ تايوان على انتخابات نهاية الأسبوع، وتقول إن على شعبها أن يمارس حقوقه الديمقراطية بعيداً عن ترهيب الصين وإكراهها.",
+          "src_ar": "رويترز",
+          "en": "Reuters: the US State Department congratulates Taiwan on last weekend's election, saying its people must be able to exercise their democratic rights free from Chinese intimidation and coercion.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "الإمارات تشدد قواعد الذكاء الاصطناعي لمنع إساءة استخدام الرموز الوطنية والتزييف العميق والمحتوى المسيء، بما يضمن الالتزام بمعايير الإعلام والتقاليد المحلية.",
-          "src_ar": "جلف نيوز",
-          "en": "The UAE tightens AI rules to prevent misuse of national symbols, deepfakes and offensive content, ensuring compliance with media standards and local traditions.",
-          "src_en": "Gulf News"
+          "ar": "رويترز: مجلس النواب الأميركي يقر مشروع قانون بارز لتصاريح مشروعات الطاقة.",
+          "src_ar": "رويترز",
+          "en": "Reuters: the US House passes a landmark energy permitting bill.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -58,22 +52,16 @@
       },
       "items": [
         {
-          "ar": "الأسعار الفورية للذهب تنخفض 1% لتصل إلى 3573 دولاراً للأونصة.",
-          "src_ar": "العربية عاجل",
-          "en": "Spot gold falls 1% to $3,573 an ounce.",
-          "src_en": "Al Arabiya Breaking News"
-        },
-        {
-          "ar": "الطلب العالمي على السفر الجوي يتراجع 0.3% في أكتوبر 2026 للشهر الثالث على التوالي، وفقاً للاتحاد الدولي للنقل الجوي إياتا.",
+          "ar": "البنك المركزي الأوروبي يحذر من تصاعد الهجمات السيبرانية التي تستهدف بنوك منطقة اليورو.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Global air travel demand falls 0.3% in October 2026 for a third straight month, according to the International Air Transport Association (IATA).",
+          "en": "The European Central Bank warns of rising cyberattacks targeting eurozone banks.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أمازون تتعاقد مع شركة لايلا ساينسز الناشئة للذكاء الاصطناعي لاكتشاف مواد جديدة في صفقة تصل قيمتها إلى 100 مليون دولار.",
-          "src_ar": "رويترز",
-          "en": "Amazon taps AI startup Lila Sciences to find new materials in a deal worth up to $100 million.",
-          "src_en": "Reuters"
+          "ar": "الرئيس التنفيذي لبورصة يورونكست ستيفان بوجناه يحذر من تسرع البورصات الأوروبية في محاكاة نظيراتها الأميركية بتمديد التداول إلى قرابة 24 ساعة يومياً.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Euronext chief executive Stéphane Boujnah warns European exchanges against rushing to copy their US peers by extending trading to nearly 24 hours a day.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -82,7 +70,14 @@
         "ar": "رياضة",
         "en": "Sport"
       },
-      "items": []
+      "items": [
+        {
+          "ar": "رويترز: دوري البيسبول الأميركي يعلن \"الإغلاق\" وإيقاف اللاعبين بعد فشل أشهر من المفاوضات مع نقابة اللاعبين في التوصل إلى اتفاقية جماعية جديدة، في أزمة قد تهدد موسم 2027.",
+          "src_ar": "رويترز",
+          "en": "Reuters: Major League Baseball says it will lock out players after months of negotiations with the players' union failed to produce a new collective bargaining agreement, a high-stakes standoff that could put the 2027 season at risk.",
+          "src_en": "Reuters"
+        }
+      ]
     }
   ]
 }
