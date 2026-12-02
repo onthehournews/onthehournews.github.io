@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T19:00",
+  "id": "2026-12-02T20:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,28 @@
       },
       "items": [
         {
-          "ar": "محافظة كفر الشيخ تعطل الدراسة غداً الخميس في جميع المدارس الحكومية والخاصة والمعاهد الأزهرية، وتؤجل الامتحانات إلى الأحد 6 ديسمبر، بسبب سوء الأحوال الجوية وسقوط الأمطار.",
+          "ar": "تحذيرات في مصر من استمرار تقلبات الطقس أسبوعاً كاملاً، مع توقعات بانخفاض درجات الحرارة 7 درجات والتعرض لصدمات حرارية، واستمرار فرص سقوط الأمطار.",
           "src_ar": "العربية مصر",
-          "en": "Kafr El-Sheikh governorate suspends classes tomorrow, Thursday, in all public and private schools and Al-Azhar institutes, and postpones exams to Sunday, 6 December, because of bad weather and rainfall.",
+          "en": "Warnings in Egypt of continued weather fluctuations for a full week, with temperatures expected to drop by 7 degrees amid thermal shock risks, as chances of rain persist.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وزارة الخزانة الأميركية تقطع علاقات المراسلة المصرفية الأميركية وتحرم فروع يونايتد بنك ليمتد في الإمارات من الوصول للدولار، بتهمة تسهيل معاملات بمئات الملايين من الدولارات لمساعدة إيران في الالتفاف على العقوبات.",
-          "src_ar": "رويترز",
-          "en": "The US Treasury cuts US correspondent banking ties and denies United Bank Limited's branches in the UAE access to the dollar, over accusations they facilitated hundreds of millions of dollars in transactions to help Iran evade sanctions.",
-          "src_en": "Reuters"
+          "ar": "كبير الديمقراطيين بلجنة القوات المسلحة بمجلس النواب الأميركي آدم سميث يدعو إلى وقف الحرب مع إيران، فيما قال وزير الخزانة الأميركي إن الوقت حان ليدفع النظام الإيراني الثمن، مؤكداً أن عملية «المنبوذ الاقتصادي» قطعت شبكات تحويل الأموال إلى طهران.",
+          "src_ar": "الجزيرة والعربية عاجل",
+          "en": "Adam Smith, the top Democrat on the US House Armed Services Committee, calls for ending the war with Iran, as the US Treasury Secretary says it is time for the Iranian regime to pay the price, stressing that the \"Economic Pariah\" operation has cut off money-transfer networks to Tehran.",
+          "src_en": "Al Jazeera and Al Arabiya Breaking News"
         },
         {
-          "ar": "الخارجية الروسية تستدعي سفيري ألبانيا وليبيا وتقدم احتجاجاً شديد اللهجة، قائلة إن أوكرانيا استخدمت أراضي البلدين لإطلاق زوارق مسيّرة هاجمت كورفيتاً روسياً في بنغازي، وإن عسكريين أوكرانيين تحكموا في الزوارق بالتعاون مع قوات تابعة للناتو.",
-          "src_ar": "الجزيرة والعربية عاجل وسكاي نيوز عربية ورويترز",
-          "en": "Russia's foreign ministry summons the ambassadors of Albania and Libya with a strong protest, saying Ukraine used the two countries' territory to launch drone boats that attacked a Russian corvette in Benghazi, and that Ukrainian servicemen controlled the boats in cooperation with NATO-affiliated forces.",
-          "src_en": "Al Jazeera, Al Arabiya Breaking News, Sky News Arabia and Reuters"
+          "ar": "رئيس بلدية كييف: حصيلة الهجوم الروسي على المدينة ترتفع إلى 6 قتلى و34 جريحاً والهجوم ما زال مستمراً، ووزير الدفاع الأوكراني يقول إن مسيّرة روسية أصابت موقعاً ملاصقاً لمدخل السفارة الألمانية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Kyiv's mayor says the toll from the Russian attack on the city has risen to 6 killed and 34 injured with the attack still ongoing, and Ukraine's defence minister says a Russian drone hit a site adjacent to the entrance of the German embassy.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "مراسل الجزيرة: صاروخ روسي يصيب مبنى قرب السفارة الألمانية في كييف، ومقتل 4 أشخاص على الأقل في الهجوم الصاروخي، وفرق الدفاع المدني تعمل على إخماد الحريق.",
-          "src_ar": "الجزيرة",
-          "en": "Al Jazeera's correspondent reports a Russian missile hit a building near the German embassy in Kyiv, killing at least 4 people, as civil defense teams work to extinguish the fire.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الهلال الأحمر المصري يطلق قافلة \"زاد العزة.. من مصر إلى غزة\" رقم 325، محملة بأطنان من المساعدات الإنسانية والإغاثية، وسط تقلبات الطقس وسقوط الأمطار داخل القطاع.",
-          "src_ar": "العربية مصر",
-          "en": "The Egyptian Red Crescent launches its 325th \"Zad Al-Ezza.. from Egypt to Gaza\" convoy, loaded with tons of humanitarian and relief aid, amid the weather fluctuations and rainfall inside the Strip.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "السعودية تعلن اعتراض صاروخ باليستي أطلقه الحوثيون باتجاه جازان، والقوات الحكومية اليمنية تقول إنها نفذت 854 عملية استهداف لمواقع الجماعة وحيّدت 109 من قياداتها وعناصرها.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل",
+          "en": "Saudi Arabia announces it intercepted a ballistic missile launched by the Houthis toward Jazan, and Yemen's government forces say they carried out 854 targeting operations against the group's positions, neutralising 109 of its leaders and members.",
+          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
         }
       ]
     },
@@ -52,16 +46,10 @@
       },
       "items": [
         {
-          "ar": "صندوق مصر السيادي يوقع اتفاقيتين لتطوير مشروعات في السياحة والضيافة الفاخرة: شراكة مع مجموعة طلعت مصطفى لتطوير أرض المقر السابق للحزب الوطني على النيل قرب ميدان التحرير، وأخرى مع شركة أيكونيا التابعة لسامكريت لإعادة تطوير المقر السابق لوزارة التجارة والصناعة في غاردن سيتي.",
-          "src_ar": "الشرق بلومبرغ وسي إن بي سي عربية",
-          "en": "Egypt's sovereign fund signs two agreements to develop luxury tourism and hospitality projects: a partnership with Talaat Moustafa Group to develop the former ruling party's Nile-side plot near Tahrir Square, and another with Samcrete's Iconia to redevelop the former trade and industry ministry building in Garden City.",
-          "src_en": "Asharq Bloomberg and CNBC Arabia"
-        },
-        {
-          "ar": "فورد تعتزم وقف إنتاج السيارات في ألمانيا بحلول منتصف 2028، مع الاستغناء عن نحو 2300 وظيفة، عازية القرار إلى ارتفاع التكاليف ومنافسة الشركات الصينية وقواعد الاتحاد الأوروبي.",
-          "src_ar": "رويترز",
-          "en": "Ford plans to cease car production in Germany by mid-2028 with the loss of around 2,300 jobs, citing high costs, competition from Chinese rivals and European Union regulation.",
-          "src_en": "Reuters"
+          "ar": "مجلس الوزراء المصري يمدد الإعفاء من رسم الجُعل حتى نهاية 2028 لتشجيع شركات الطيران ودعم السياحة الوافدة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's cabinet extends the exemption from the JAA fee until the end of 2028 to encourage airlines and support inbound tourism.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -72,22 +60,16 @@
       },
       "items": [
         {
-          "ar": "المندوه يحدد موعد حل أزمة المستحقات في الزمالك، ويقول إنه ليس من المستحيل حل أزمة إيقاف القيد في يناير.",
+          "ar": "مدير الكرة بنادي شباب بلوزداد الجزائري: كأس الكونفدرالية الأفريقية ستخطف الأضواء هذا الموسم بوجود الأهلي.",
           "src_ar": "فيل جول",
-          "en": "El-Mandouh sets a date for resolving Zamalek's dues crisis, and says solving the registration suspension crisis in January is not impossible.",
+          "en": "CR Belouizdad's sporting director says this season's CAF Confederation Cup will steal the spotlight with Al Ahly in it.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "رفض استئناف ريال مدريد ضد طرد جود بيلينجهام، ولن يشارك اللاعب أمام ريال سوسيداد.",
+          "ar": "سيراميكا كليوباترا ينهي الشوط الأول متقدماً على غزل المحلة بهدفين نظيفين في الدوري المصري الممتاز.",
           "src_ar": "فيل جول",
-          "en": "Real Madrid's appeal against Jude Bellingham's red card is rejected, and the player will not feature against Real Sociedad.",
+          "en": "Ceramica Cleopatra end the first half two goals up against Ghazl El-Mahalla in the Egyptian Premier League.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "تايغر وودز يستعد للعودة إلى منافسات الغولف عبر بطولة هيرو وورلد تشالنج بعد غياب عامين.",
-          "src_ar": "جلف نيوز",
-          "en": "Tiger Woods gears up for his golf comeback at the Hero World Challenge after a two-year absence.",
-          "src_en": "Gulf News"
         }
       ]
     }
