@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T09:00",
+  "id": "2026-12-02T10:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,34 @@
       },
       "items": [
         {
-          "ar": "نواب أميركيون يبدون تشككاً في إجابات الرئيس التنفيذي لإنفيديا جنسن هوانغ خلال جلسة مغلقة بشأن علاقته بامرأة يُشتبه بأنها جاسوسة لبكين وبوصول رقائق متقدمة إلى الصين، ويقولون إن ردوده كشفت فهماً ضعيفاً لمخاوف الأمن القومي، فيما وصف ترامب نفي هوانغ علمه بأن أليس هوانغ جاسوسة صينية بأنه \"تصريح مهم\" وقال إنه وجد روايته جديرة بالتصديق، بينما قال نائب ديمقراطي إن ترامب طلب من الشركة التبرع بـ25 مليون دولار لمشروع قاعة احتفالات البيت الأبيض.",
-          "src_ar": "الجزيرة ورويترز وسي إن بي سي عربية",
-          "en": "US lawmakers say they are skeptical of Nvidia chief Jensen Huang's answers in a closed-door hearing about his affair with an alleged Beijing spy and advanced chips reaching China, saying his responses showed a deep misunderstanding of national security concerns, while Trump called Huang's denial that he knew Alice Huang was a Chinese spy \"an important statement\" and said he found his account credible, and a Democratic lawmaker said Trump asked the company to donate $25 million to the White House ballroom project.",
-          "src_en": "Al Jazeera, Reuters and CNBC Arabia"
+          "ar": "رئيس الدولة يهنئ حكام الإمارات وشعبها والمقيمين على أرضها بعيد الاتحاد الـ55، مؤكداً أن الإمارات أثبتت هذا العام ما تتمتع به من قوة ومنعة، وما يرتكز عليه نموذجها من أسس راسخة وتلاحم مجتمعي قوي وكفاءة مؤسسات وجاهزية للتعامل مع مختلف التحديات.",
+          "src_ar": "وكالة أنباء الإمارات (وام)",
+          "en": "The UAE President congratulates the country's rulers, people and residents on the 55th Eid Al Etihad, affirming that the UAE has proven this year its strength and resilience, and the firm foundations, strong social cohesion, institutional efficiency and readiness to face all challenges on which its model rests.",
+          "src_en": "Emirates News Agency (WAM)"
         },
         {
-          "ar": "حاكم مقاطعة روستوف الروسية يقول إن سفينتين تجاريتين كانتا راسيتين في ميناء آزوف تضررتا جراء هجوم أوكراني.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The governor of Russia's Rostov region says two commercial ships moored in the port of Azov were damaged in a Ukrainian attack.",
-          "src_en": "Sky News Arabia"
+          "ar": "القوات الحكومية اليمنية تقول إن طيرانها الحربي دمر مخازن ومقار تابعة لجماعة الحوثي في معسكر ماس شمالي مأرب، واستهدف بأربع غارات تحركات وإمدادات للجماعة جنوب غربي المحافظة.",
+          "src_ar": "الجزيرة والعربية عاجل",
+          "en": "Yemeni government forces say their warplanes destroyed Houthi stores and positions in the Mas camp north of Marib and targeted the group's movements and supplies with four strikes southwest of the province.",
+          "src_en": "Al Jazeera and Al Arabiya Breaking News"
         },
         {
-          "ar": "رويترز عن محامٍ ورجل فرّ من المبنى: حريق يندلع في منشأة بجمهورية أفريقيا الوسطى تؤوي مهاجرين رحّلتهم الولايات المتحدة، مما أدى إلى إصابة عدة أشخاص قفزوا من النوافذ هرباً من النيران.",
-          "src_ar": "رويترز",
-          "en": "Reuters, citing a lawyer and a man who fled the building: a fire broke out at a facility in the Central African Republic housing migrants deported from the US, injuring several people who jumped out of windows to escape.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "غضب في الهند بعد وفاة طفلين مسلمين وسط اتهامات باستهدافهما بسبب هويتهما الدينية.",
+          "ar": "الجيش الإسرائيلي يقول إنه بدأ عملية ضد 6 بؤر استيطانية في الضفة الغربية يقول إنها تشكل منطلقاً لأعمال عنف متطرفة وجرائم كراهية، وتشمل العملية إجراءات إنفاذ قانون ومصادرة معدات واعتقالات.",
           "src_ar": "الجزيرة",
-          "en": "Anger in India after the death of two Muslim children amid accusations they were targeted because of their religious identity.",
+          "en": "The Israeli army says it has begun an operation against six settlement outposts in the West Bank that it says serve as launch points for extremist violence and hate crimes, involving law-enforcement measures, equipment confiscation and arrests.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رويترز عن محاميه: محكمة الاستئناف التايلاندية تؤيد حكماً بتبرئة رئيس الوزراء السابق الملياردير تاكسين شيناواترا من تهمة إهانة النظام الملكي.",
+          "ar": "رويترز: وزير الخارجية الأميركي ماركو روبيو يواجه أسئلة صعبة لدى لقائه الحلفاء في بروكسل اليوم، وسط استياء من تعامل واشنطن مع حرب أوكرانيا المستمرة منذ نحو خمس سنوات واحتمال خفض القوات الأميركية في أوروبا.",
           "src_ar": "رويترز",
-          "en": "Reuters, citing his lawyer: Thailand's Court of Appeal upholds the acquittal of billionaire former premier Thaksin Shinawatra on a charge of insulting the country's powerful monarchy.",
+          "en": "Reuters: US Secretary of State Marco Rubio faces tough questions as he meets allies in Brussels today, amid frustration over Washington's handling of the nearly five-year-old Ukraine war and a potential US troop reduction in Europe.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "الهدوء يعود إلى شوارع بيروت ومحيطها بعد جهود بذلها الجيش اللبناني طوال ساعات الليل لفتح الطرقات التي قطعها مناصرو حزب الله.",
+          "src_ar": "الجزيرة",
+          "en": "Calm returns to the streets of Beirut and its surroundings after the Lebanese army worked through the night to reopen roads blocked by Hezbollah supporters.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -52,21 +52,21 @@
       },
       "items": [
         {
-          "ar": "مصر تعتزم سداد 380 مليون دولار لشركات البترول الأجنبية خلال ديسمبر ويناير.",
+          "ar": "معركة على الطيارين في مصر، والحد الأقصى للدخل الشهري يقفز إلى 22 ألف دولار.",
           "src_ar": "العربية Business",
-          "en": "Egypt plans to repay $380 million to foreign petroleum companies during December and January.",
+          "en": "A battle for pilots in Egypt as the maximum monthly income jumps to $22,000.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "شركة تشالنجر: أصحاب العمل في الولايات المتحدة أعلنوا إلغاء 121,401 وظيفة منذ بداية عام 2026 مشيرين إلى الذكاء الاصطناعي كسبب، وهو أكثر من ضعف عدد الوظائف الملغاة في عام 2025 بأكمله وقدره 54,836 وظيفة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US employers have announced 121,401 job cuts since the start of 2026 citing artificial intelligence as the reason, more than double the 54,836 cut in all of 2025, according to Challenger.",
-          "src_en": "CNBC Arabia"
+          "ar": "رويترز في حصري: تينسنت وعلي بابا وبايتدانس تحول جزءاً من ميزانياتها لعام 2027 من رقائق إنفيديا وخدمات الحوسبة إلى بدائل محلية، مع تهديد القيود الأميركية الجديدة مصدراً رئيسياً لقدرات المعالجة لطموحاتها في الذكاء الاصطناعي.",
+          "src_ar": "رويترز",
+          "en": "Reuters exclusive: Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives, as new US restrictions threaten a key source of processing power for their AI ambitions.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "رويترز عن مصادر، في حصري: البرازيل تدرس إبرام اتفاقية تجارية منفردة مع كندا في ابتعاد عن تكتل ميركوسور.",
+          "ar": "رويترز: الشركات الأميركية تشحن كمية قياسية بلغت 12 مليون طن من الغاز الطبيعي المسال في نوفمبر، مدفوعة بالطلب القوي من أوروبا وبرودة الطقس على ساحل الخليج وزيادة الإنتاج من منشآت التصدير الموسعة حديثاً.",
           "src_ar": "رويترز",
-          "en": "Reuters exclusive, citing sources: Brazil eyes a solo trade deal with Canada, breaking with Mercosur.",
+          "en": "Reuters: US companies shipped a record 12 million tonnes of liquefied natural gas in November, driven by strong demand from Europe, colder weather along the Gulf Coast and higher output from recently expanded export facilities.",
           "src_en": "Reuters"
         }
       ]
@@ -76,14 +76,7 @@
         "ar": "رياضة",
         "en": "Sport"
       },
-      "items": [
-        {
-          "ar": "مسفر: زلاتكو مطالب بالمنافسة على لقب كأس آسيا 2027 والتأهل إلى مونديال 2030، و3 لاعبين مرشحون لارتداء قميص \"الأبيض\" هم تراوري وسياكا وبلاسيوس تحت الأضواء.",
-          "src_ar": "الإمارات اليوم",
-          "en": "UAE football: Zlatko is required to compete for the 2027 Asian Cup title and qualify for the 2030 World Cup, with three candidates for the national team shirt in the spotlight.",
-          "src_en": "Emirates Today"
-        }
-      ]
+      "items": []
     }
   ]
 }
