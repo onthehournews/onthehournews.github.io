@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T16:00",
+  "id": "2026-12-02T17:00",
   "date": {
     "ar": "الأربعاء 2 ديسمبر 2026",
     "en": "Wednesday 2 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "title": {
@@ -14,40 +14,34 @@
       },
       "items": [
         {
-          "ar": "رئيس الوزراء المصري مصطفى مدبولي يؤكد أن ملف الحد من حوادث الطرق هو الأولوية القصوى للحكومة، تزامناً مع انقلاب شاحنة مواد بترولية على محور حسب الله الكفراوي بالمقطم، ونفي وزارة البترول صحة صور متداولة قالت إنها لحوادث سيارات نقل وقود.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Prime Minister Mostafa Madbouly says reducing road accidents is the government's top priority, as a petroleum-products truck overturned on the Hesp Allah El-Kafrawy axis in Mokattam, while the Petroleum Ministry denied that circulating photos show fuel-transport truck accidents.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وحدة المصادر المفتوحة في شبكة الجزيرة ترصد تنفيذ القوات الجوية الأميركية أكثر من 200 رحلة شحن عسكري نحو الشرق الأوسط خلال نوفمبر الماضي بمعدل رحلة كل 3 ساعات ونصف تقريباً، وأعمال بناء وإعادة تأهيل داخل مجمع بارشين العسكري الصناعي جنوب شرقي طهران.",
+          "src_ar": "الجزيرة",
+          "en": "Al Jazeera's open-source unit detects more than 200 US Air Force military cargo flights to the Middle East during November, about one every three and a half hours, and construction and rehabilitation work inside the Parchin military-industrial complex southeast of Tehran.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "رئيس الأركان الإيراني يهدد بضرب البنية التحتية في المنطقة إذا تم استهداف مصافي النفط الإيرانية.",
-          "src_ar": "العربية عاجل",
-          "en": "Iran's armed forces chief of staff threatens to strike infrastructure in the region if Iranian oil refineries are targeted.",
-          "src_en": "Al Arabiya Breaking News"
-        },
-        {
-          "ar": "وزارة الخزانة الأميركية تقول إن حملة العقوبات على إيران حققت أهدافها ونجحت خلال 100 يوم في وقف تجارة النفط الإيرانية، فيما قال وزير الخارجية ماركو روبيو إن واشنطن لا ترى سبباً لاتخاذ إجراء عسكري ضد إيران في الوقت الحالي في ظل تدهور اقتصادها.",
-          "src_ar": "العربية عاجل وسكاي نيوز عربية ورويترز",
-          "en": "The US Treasury says its sanctions campaign on Iran has achieved its goals, halting Iranian oil trade within 100 days, while Secretary of State Marco Rubio says Washington sees no reason for military action against Iran at this time given its deteriorating economy.",
-          "src_en": "Al Arabiya Breaking News, Sky News Arabia and Reuters"
-        },
-        {
-          "ar": "التحالف يعلن اعتراض وتدمير طائرة مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض، فيما قالت مصادر إن الطيران الحربي دمر نفقاً عسكرياً للجماعة في محافظة إب.",
+          "ar": "السعودية تعلن اعتراض وتدمير طائرة مسيّرة أطلقها الحوثيون باتجاه جنوب المملكة، فيما قالت القوات المسلحة اليمنية إن 22 غارة استهدفت تحركات للجماعة في شمال وجنوب مأرب ودمرت مخازن وآليات.",
           "src_ar": "سكاي نيوز عربية والعربية عاجل",
-          "en": "The Coalition announces intercepting and destroying a drone launched by the Houthis toward the Riyadh area, while sources say warplanes destroyed a military tunnel belonging to the group in Ibb province.",
+          "en": "Saudi Arabia announces intercepting and destroying a drone launched by the Houthis toward the south of the Kingdom, while the Yemeni armed forces say 22 airstrikes targeted the group's movements in northern and southern Marib, destroying stores and vehicles.",
           "src_en": "Sky News Arabia and Al Arabiya Breaking News"
         },
         {
-          "ar": "الأمين العام للجامعة العربية والأمين العام لمجلس التعاون الخليجي يؤكدان دعم الحكومة اللبنانية في بسط سلطتها والحفاظ على الأمن، معربين عن القلق إزاء أعمال الفوضى والشغب التي شهدها الشارع اللبناني.",
-          "src_ar": "العربية عاجل",
-          "en": "The secretaries-general of the Arab League and the GCC affirm support for the Lebanese government in extending its authority and maintaining security, voicing concern over the chaos and rioting seen in Lebanese streets.",
-          "src_en": "Al Arabiya Breaking News"
+          "ar": "سقوط شظايا مسيّرة على مقر إقامة السفير البريطاني في كييف وسط تأكيدات على سلامته وسلامة جميع الموظفين.",
+          "src_ar": "الجزيرة",
+          "en": "Drone debris falls on the residence of the British ambassador in Kyiv, amid confirmations that he and all staff are safe.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "وفاة المستثمر الأميركي الشهير وارن بافيت، الرئيس التنفيذي السابق لشركة بيركشاير هاثاواي، عن 96 عاماً.",
-          "src_ar": "رويترز",
-          "en": "Famed American investor Warren Buffett, the former CEO of Berkshire Hathaway, has died at the age of 96.",
-          "src_en": "Reuters"
+          "ar": "وزارة الصحة في غزة تعلن خطة الطوارئ القصوى وتحذر من شلل تام للمستشفيات مع استمرار المنخفض الجوي الذي أغرق نحو 20 ألف خيمة للنازحين جنوبي القطاع.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza's health ministry declares its maximum emergency plan and warns of a total paralysis of hospitals as the depression continues, after flooding about 20,000 displacement tents in the south of the Strip.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "وكالة فرانس برس: درجات الحرارة في نوفمبر الماضي تجاوزت مستويات ما قبل الثورة الصناعية بأكثر من درجتين مئويتين للمرة الأولى.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Agence France-Presse says last November's temperatures exceeded pre-industrial levels by more than two degrees Celsius for the first time.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -58,16 +52,16 @@
       },
       "items": [
         {
-          "ar": "مصر تسعى لإطلاق كيان عملاق في قطاع الأسمدة عبر دمج شركتي موبكو وأبو قير للأسمدة.",
+          "ar": "وزير التخطيط والتنمية الاقتصادية المصري يستعرض أمام مجلس الوزراء ملامح البرنامج الوطني للتحول الاقتصادي (2027-2030) تمهيداً لإطلاقه، مستهدفاً اقتصاداً أكثر تنافسية يقوده القطاع الخاص ويعزز الصادرات وفرص العمل.",
           "src_ar": "العربية Business",
-          "en": "Egypt seeks to launch a giant fertilizers entity by merging MOPCO and Abu Qir Fertilizers.",
+          "en": "Egypt's planning and economic development minister presents to the cabinet the outlines of the National Economic Transformation Program (2027-2030) ahead of its launch, targeting a more competitive, private-sector-led economy that boosts exports and jobs.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أبل تفوز بالإجماع في استئناف أمام المحكمة العليا البريطانية ضد حكم كان يلزمها بدفع 502 مليون دولار لشركة أوبتيس بزعم انتهاك براءات اختراع.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Apple unanimously wins its appeal before the UK Supreme Court against a ruling that had ordered it to pay $502 million to Optis over alleged patent infringement.",
-          "src_en": "CNBC Arabia"
+          "ar": "هيئة المجتمعات العمرانية الجديدة في مصر توافق على تخصيص 61 قطعة أرض في 17 مدينة جديدة لشركات، بنظام البيع بالدولار الأميركي من خارج البلاد.",
+          "src_ar": "العربية Business",
+          "en": "Egypt's New Urban Communities Authority approves allocating 61 land plots in 17 new cities to companies, sold in US dollars from abroad.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,16 +72,22 @@
       },
       "items": [
         {
-          "ar": "هناء حمزة تقول إن الأهلي لم ينفذ حكم إعادة عضويتها في النادي، مضيفة أن علاقتها بالعامري فاروق كانت أقوى من علاقة الإدارة الحالية به.",
+          "ar": "المندوه: فريق الكرة بالزمالك يساوي مليارات الدولارات، ولم تكن هناك عروض استثمارية جادة لشركة الكرة.",
           "src_ar": "فيل جول",
-          "en": "Hana Hamza says Al Ahly has not implemented the ruling reinstating her club membership, adding that her relationship with El-Amry Farouk was stronger than the current board's.",
+          "en": "El-Mandouh says Zamalek's football team is worth billions of dollars, and that there have been no serious investment offers for the football company.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "نادي النصر السعودي يعلن غياب إنييغو مارتينيث نحو أسبوعين بكدمة في الركبة، وكينغسلي كومان أربعة أسابيع بإصابة في عضلات الفخذ الخلفية.",
-          "src_ar": "beIN سبورتس",
-          "en": "Saudi club Al-Nassr announces Inigo Martinez will be out for about two weeks with a knee bruise and Kingsley Coman for four weeks with a hamstring injury.",
-          "src_en": "beIN SPORTS"
+          "ar": "استمرار غياب حمزة عبد الكريم عن قائمة برشلونة بسبب الإصابة، ويخرج من لقاء أتلتيكو مدريد مساء اليوم.",
+          "src_ar": "فيل جول",
+          "en": "Hamza Abdel Karim continues to miss Barcelona's squad through injury and is out of this evening's Atletico Madrid match.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "نادي شباب الأهلي الإماراتي يعين الإسباني ميشيل غونثاليث مديراً فنياً جديداً للفريق خلفاً لجارديم.",
+          "src_ar": "beIN سبورتس والإمارات اليوم",
+          "en": "UAE club Shabab Al Ahli appoints Spaniard Michel Gonzalez as the team's new head coach, succeeding Jardim.",
+          "src_en": "beIN SPORTS and Emirates Today"
         }
       ]
     }
