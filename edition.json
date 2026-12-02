@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-02T23:00",
+  "id": "2026-12-03T00:00",
   "date": {
-    "ar": "الأربعاء 2 ديسمبر 2026",
-    "en": "Wednesday 2 December 2026"
+    "ar": "الخميس 3 ديسمبر 2026",
+    "en": "Thursday 3 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,34 @@
       },
       "items": [
         {
-          "ar": "محافظ الإسكندرية يقرر تعطيل الدراسة غداً الخميس في جميع المدارس والمعاهد الأزهرية وتأجيل الامتحانات بسبب سوء الأحوال الجوية.",
+          "ar": "الأرصاد الجوية المصرية تؤكد استمرار حالة عدم الاستقرار الجوي وفرص الأمطار حتى القاهرة الكبرى.",
           "src_ar": "العربية مصر",
-          "en": "Alexandria's governor suspends classes tomorrow, Thursday, in all schools and Al-Azhar institutes and postpones exams because of bad weather.",
+          "en": "Egypt's meteorological authority confirms the weather instability and chances of rain will continue, reaching as far as Greater Cairo.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الخارجية الإيرانية تدعو جميع الدول إلى الامتناع عن أي مساندة أو مشاركة في «الإجراءات العدوانية الأميركية» ضدها وتحذر من تبعات المشاركة في الحصار البحري عليها، وإصابة ناقلة غاز مسال بمقذوف في مضيق هرمز بحسب هيئة العمليات البحرية البريطانية.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "Iran's foreign ministry calls on all states to refrain from any support for or participation in \"aggressive US measures\" against it and warns of the consequences of joining the naval blockade on it, as an LNG tanker is hit by a projectile in the Strait of Hormuz, according to the UK maritime operations agency.",
-          "src_en": "Al Jazeera and Reuters"
+          "ar": "الخارجية الأميركية تشير إلى جهود إيرانية لاستهداف المسؤولين الحكوميين الأميركيين والمنشآت التابعة للحكومة الأميركية في المنطقة، وتدعو رعاياها لتوخي الحيطة بسبب تزايد خطر هجمات الحوثيين، والقيادة المركزية الأميركية تنفي للجزيرة اصطدام سفن بألغام إيرانية وتؤكد خلو مسارات العبور الرئيسية من الألغام.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "The US State Department points to Iranian efforts to target US government officials and facilities in the region and urges its citizens to be cautious over the rising risk of Houthi attacks, as US Central Command denies to Al Jazeera that ships have struck Iranian mines and confirms the main transit routes are clear of mines.",
+          "src_en": "Sky News Arabia and Al Jazeera"
         },
         {
-          "ar": "مناصرو حزب الله يلقون مفرقعات نارية باتجاه القوى الأمنية على الطريق الرابط بين بيروت والضاحية الجنوبية والمطار، وإصابة جندي لبناني، وسط انتشار كثيف للجيش لتأمين فتح الطرق.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية عاجل",
-          "en": "Hezbollah supporters throw firecrackers at security forces on the road linking Beirut to the southern suburbs and the airport, injuring a Lebanese soldier, amid a heavy army deployment to keep roads open.",
-          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya Breaking News"
+          "ar": "منظمة الصحة العالمية تحذر من خطر كبير لانتشار أمراض وأوبئة جديدة في غزة مع دخول الشتاء، قائلة إن نحو مليون شخص يعيشون في مخيمات تدمرها الفيضانات والرياح، ونائب رئيس بلديات غزة يتحدث عن تضرر أكثر من 40 ألف خيمة نازحين إثر المنخفض الجوي.",
+          "src_ar": "الجزيرة والعربية عاجل",
+          "en": "The World Health Organization warns of a major risk of new diseases and epidemics spreading in Gaza as winter sets in, saying around a million people live in camps being destroyed by floods and winds, and the deputy head of Gaza's municipalities says more than 40,000 displacement tents were damaged by the depression.",
+          "src_en": "Al Jazeera and Al Arabiya Breaking News"
         },
         {
-          "ar": "تحذير من انهيار كامل للمنظومة الصحية في غزة نتيجة توقف إمدادات الوقود عن المستشفيات والمراكز الصحية، وتضرر أكثر من 20 ألف خيمة بسبب الأمطار الغزيرة والمنخفض الجوي.",
-          "src_ar": "مركز الأخبار",
-          "en": "Warnings of a complete collapse of Gaza's health system as fuel supplies to hospitals and health centres stop, with more than 20,000 tents damaged by heavy rain and the weather depression.",
-          "src_en": "Oman News Center"
+          "ar": "اشتباكات بين مناصري حزب الله والجيش والقوى الأمنية عند المدخل الخلفي للسراي الحكومي وسط بيروت، وقطع شارع الحمرا الرئيسي، واعتداءات على صحافيين وسائق شاحنة، قبل أن يعود الهدوء إلى محيط السراي مساءً.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل والجزيرة",
+          "en": "Clashes erupt between Hezbollah supporters and the army and security forces at the Grand Serail's back entrance in central Beirut, with the main Hamra street cut and journalists and a truck driver assaulted, before calm returns to the Serail area in the evening.",
+          "src_en": "Sky News Arabia, Al Arabiya Breaking News and Al Jazeera"
         },
         {
-          "ar": "آيزنكوت يقترب من تشكيل حكومة أقلية بعد انتخابات أكتوبر دون أن يضمن بعد دعم الأحزاب الدينية المتشددة، ويديعوت أحرونوت: معسكر التغيير يدرس تشكيل حكومة مؤقتة لنحو 30 يوماً ثم التوجه لانتخابات جديدة.",
-          "src_ar": "رويترز والجزيرة",
-          "en": "Eisenkot moves closer to forming a minority government after the October elections without yet securing the support of the hardline religious parties, and Yedioth Ahronoth reports the change camp is considering a roughly 30-day temporary government before new elections.",
-          "src_en": "Reuters and Al Jazeera"
+          "ar": "نفتالي بينيت رئيس تحالف «معا» الإسرائيلي يرفض المشاركة في حكومة تدعمها القائمة المشتركة، ويقول إنه لن يدعم حكومة أقلية خاصة إن وُجدت بدائل أخرى.",
+          "src_ar": "العربية عاجل وسكاي نيوز عربية",
+          "en": "Naftali Bennett, head of Israel's \"Together\" alliance, refuses to take part in a government backed by the Joint List and says he will not support a minority government, especially if other alternatives exist.",
+          "src_en": "Al Arabiya Breaking News and Sky News Arabia"
         }
       ]
     },
@@ -52,22 +52,16 @@
       },
       "items": [
         {
-          "ar": "فورد توسع استدعاء سياراتها من طرازي «برونكو» و«إسكيب» إلى نحو 800 ألف سيارة عالمياً بسبب عيب قد يتسبب في تسرب أول أكسيد الكربون، رُبط بوفاتين.",
-          "src_ar": "رويترز",
-          "en": "Ford expands its recall of Bronco and Escape SUVs to nearly 800,000 vehicles globally over a defect that may cause carbon monoxide leaks, potentially tied to two deaths.",
-          "src_en": "Reuters"
+          "ar": "العقود الآجلة للخام الأميركي تصعد 0.67% إلى 86.99 دولار للبرميل عند التسوية، مع تسبب موجة جديدة من الهجمات على الشحنات عبر مضيق هرمز في تفاقم المخاوف بشأن الإمدادات.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US crude futures climb 0.67% to settle at $86.99 a barrel as a new wave of attacks on shipments through the Strait of Hormuz deepens supply fears.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "كريستين لاغارد تستعد لمغادرة البنك المركزي الأوروبي مبكراً لقيادة المنتدى الاقتصادي العالمي في دافوس، الذي يستعد لتعديل قواعده لانتخابها رئيسة للمنتدى.",
-          "src_ar": "العربية Business",
-          "en": "Christine Lagarde prepares to leave the European Central Bank early to lead the World Economic Forum in Davos, which is preparing to amend its rules to elect her as its chair.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "مجموعة بيك الباتروس المصرية تستهدف الوصول إلى 7000 غرفة فندقية في المغرب بحلول 2030.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's Pickalbatros group targets 7,000 hotel rooms in Morocco by 2030.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "رئيس شركة إنفيديا جنسن هوانغ يتراجع عن نفي وصول رقائق إلى الصين خلال استجوابه أمام الكونغرس، وسط تساؤلات بشأن تعاملات شركته وعلاقتها بإدارة ترمب.",
+          "src_ar": "الجزيرة",
+          "en": "Nvidia CEO Jensen Huang backtracks on denying that chips reached China during his congressional grilling, amid questions over his company's dealings and its relationship with the Trump administration.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,16 +72,22 @@
       },
       "items": [
         {
-          "ar": "التعادل السلبي يحسم الشوط الأول بين ريال سوسيداد وريال مدريد في الدوري الإسباني.",
+          "ar": "المغرب يتوج بجائزة أفضل منتخب في إفريقيا، وياسين بونو يفوز بجائزة أفضل حارس مرمى في القارة للمرة الثانية توالياً، والإيفواري يان ديوماندي يحصد جائزة أفضل لاعب شاب في حفل جوائز الاتحاد الإفريقي لكرة القدم.",
+          "src_ar": "فيل جول وbeIN سبورتس",
+          "en": "Morocco win the award for Africa's best national team, Yassine Bounou takes the continent's best goalkeeper award for the second year running, and Ivory Coast's Yan Diomande wins best young player at the CAF Awards ceremony.",
+          "src_en": "FilGoal and beIN SPORTS"
+        },
+        {
+          "ar": "سامي قمصان يجتمع بمحمد الشناوي ويبلغه بعدم الاعتماد على سياسة التدوير في مركز حراسة مرمى الأهلي كما كان متفقاً عليه سابقاً، مع وعد بالمشاركة في الوقت المناسب وفقاً لرؤيته.",
           "src_ar": "فيل جول",
-          "en": "The first half between Real Sociedad and Real Madrid ends goalless in the Spanish league.",
+          "en": "Sami Komsan meets Mohamed El-Shenawy and tells him the rotation policy in Al Ahly's goalkeeping position will not be applied as previously agreed, promising him playing time at the right moment according to his vision.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "سيلتك يعلن تشكيله لمواجهة دندي مع استمرار غياب هيثم حسن عن الفريق.",
-          "src_ar": "فيل جول",
-          "en": "Celtic announce their lineup to face Dundee with Hitham Hassan still absent from the team.",
-          "src_en": "FilGoal"
+          "ar": "ريال مدريد يستعيد توازنه في الدوري الإسباني ويحقق فوزاً كبيراً على مستضيفه ريال سوسيداد برباعية نظيفة.",
+          "src_ar": "beIN سبورتس",
+          "en": "Real Madrid regain their balance in the Spanish league with a big 4-0 win away at Real Sociedad.",
+          "src_en": "beIN SPORTS"
         }
       ]
     }
