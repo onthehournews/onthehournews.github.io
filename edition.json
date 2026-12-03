@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T23:00",
+ "id": "2026-12-04T00:00",
  "date": {
-  "ar": "الخميس 3 ديسمبر 2026",
-  "en": "Thursday 3 December 2026"
+  "ar": "الجمعة 4 ديسمبر 2026",
+  "en": "Friday 4 December 2026"
  },
- "uae": "11:00 PM",
- "cairo": "9:00 PM",
+ "uae": "12:00 AM",
+ "cairo": "10:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,28 @@
    },
    "items": [
     {
-     "ar": "مصر تشكل لجنة للوقاية من الفساد بقرار رئاسي تضع أسهم المسؤولين وقروضهم وتعاملاتهم مع الشركات الخاصة ووظائفهم بعد مغادرة المنصب تحت مراقبتها.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Egypt forms an anti-corruption committee by presidential decree that places officials' shares, loans, dealings with private companies and post-office jobs under its watch.",
-     "src_en": "Asharq Bloomberg Egypt"
-    },
-    {
-     "ar": "المطرب محمد منير يرقد في العناية المركزة بأحد مستشفيات السادس من أكتوبر بعد تعرضه لأزمة صحية طارئة خلال الساعات الماضية.",
+     "ar": "وزير السياحة والآثار شريف فتحي يوجه بتشكيل لجنة أثرية علمية وفريق من المرممين لمعاينة تماثيل الكباش بميدان التحرير، بعد تعرض أحدها لمحاولة تخريب من جانب شخص ضبطته الأجهزة الأمنية.",
      "src_ar": "العربية مصر",
-     "en": "Singer Mohamed Mounir is in intensive care at a hospital in 6th of October City after suffering a sudden health crisis in the past hours.",
+     "en": "Tourism and Antiquities Minister Sherif Fathy orders a specialised archaeological committee and a Supreme Council of Antiquities restoration team to inspect the ram statues in Tahrir Square, after one of them was subjected to a vandalism attempt by a person whom security forces arrested.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "بجهود أبوظبي، المها العربي يخرج عالمياً من فئة الأنواع المهددة بالانقراض.",
-     "src_ar": "وكالة أنباء الإمارات (وام)",
-     "en": "Thanks to Abu Dhabi's efforts, the Arabian oryx exits the endangered-species category globally.",
-     "src_en": "Emirates News Agency (WAM)"
+     "ar": "احتفالات عيد الاتحاد في مهرجان الشيخ زايد تجذب 100 ألف زائر بعروض مبهرة وألعاب نارية.",
+     "src_ar": "جلف نيوز",
+     "en": "Eid Al Etihad celebrations at the Sheikh Zayed Festival draw 100,000 visitors with spectacular performances and fireworks.",
+     "src_en": "Gulf News"
     },
     {
-     "ar": "وزير الدفاع الألماني يعلن أن بلاده ستزود أوكرانيا بمزيد من صواريخ الدفاع الجوي عقب الهجمات الأخيرة.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية",
-     "en": "Germany's defense minister announces his country will supply Ukraine with more air-defense missiles following the recent attacks.",
-     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+     "ar": "رئيس أركان الجيش البولندي يحذر نظراءه في حلف الناتو من نقص أنظمة الدفاع الجوي لدى الحلف، ويناشدهم تقديم المساعدة عقب اختراق ثلاثة صواريخ كروز روسية.",
+     "src_ar": "الجزيرة",
+     "en": "The Polish army chief of staff warns his NATO counterparts of a shortage of air-defense systems in the alliance, and appeals for help after a recent breach by three Russian cruise missiles.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "رئيس وزراء لبنان نواف سلام للعربية: كنا سنؤجل إحالة متفجرات ضهر البيدر لكن اكتشفنا مزيداً من الشحنات، وسنتعامل بحزم مع نقل المتفجرات بشكل مخالف لقرارات الحكومة، فيما قطع مناصرو حزب الله طريق المطار القديم في بيروت بالإطارات المشتعلة.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية",
-     "en": "Lebanese PM Nawaf Salam tells Al Arabiya: we were going to postpone referring the Dahr Al-Baidar explosives file but discovered more shipments, and we will deal firmly with explosives transfers violating government decisions, while Hezbollah supporters cut Beirut's old airport road with burning tires.",
-     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+     "ar": "مدير مجمع ناصر الطبي أحمد الفرا: المجمع يخدم نحو مليون نازح في خان يونس وهو القلعة الصحية الأخيرة في قطاع غزة.",
+     "src_ar": "الجزيرة",
+     "en": "Nasser Medical Complex director Ahmed Al-Farra: the complex serves about one million displaced people in Khan Younis and is the last health stronghold in the Gaza Strip.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -52,16 +46,22 @@
    },
    "items": [
     {
-     "ar": "معهد إدارة التوريدات الأميركي: نشاط قطاع الخدمات يسجل أعلى مستوى له منذ الفترة التي سبقت الحرب مع إيران.",
+     "ar": "أسعار النفط تهبط عند التسوية: العقود الآجلة لخام برنت تتراجع 2.51% إلى 92.94 دولاراً للبرميل، والخام الأميركي ينخفض 3.02% إلى 84.36 دولاراً.",
+     "src_ar": "العربية Business",
+     "en": "Oil prices fall at settlement: Brent crude futures drop 2.51% to $92.94 a barrel, and US crude falls 3.02% to $84.36.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "الدولار يرتفع لليوم السادس على التوالي مع استمرار التوقعات برفع الاحتياطي الفدرالي معدلات الفائدة الأسبوع المقبل، والتراجع في سوق العملات المشفرة الذي زاد جاذبيته كملاذ آمن.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "The US Institute for Supply Management says services-sector activity hit its highest level since the period before the war with Iran.",
+     "en": "The dollar rises for a sixth straight day as expectations persist of a Federal Reserve rate hike next week, and the crypto-market slump boosts its appeal as a safe haven.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "باستثمارات تبلغ نحو مليار ريال عُماني، بدء الأعمال الإنشائية بمشروعي المسفاة والدقم لإنتاج الكهرباء بطاقة إجمالية تصل إلى نحو 2600 ميجاواط.",
-     "src_ar": "مركز الأخبار",
-     "en": "With investments of about 1 billion Omani riyals, construction begins on the Al-Musfah and Duqm power-generation projects with a total capacity of about 2,600 megawatts.",
-     "src_en": "Oman News Center"
+     "ar": "أسهم شركة Strategy تتكبد خسائر حادة مع تسبب المخاوف من تشفير الحوسبة الكمومية في انخفاض سعر البتكوين بنحو 30% عن متوسط السعر الذي اشترت به الشركة العملة المشفرة.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Strategy shares take heavy losses as quantum-computing encryption fears push bitcoin about 30% below the company's average purchase price for the cryptocurrency.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -72,21 +72,21 @@
    },
    "items": [
     {
-     "ar": "وزير الرياضة جوهر نبيل يلتقي تركي آل الشيخ لمناقشة آفاق الاستثمار في المجال الرياضي.",
+     "ar": "عمر مرموش يقود هجوم توتنهام لمواجهة فولهام في الدوري الإنجليزي الممتاز.",
      "src_ar": "فيل جول",
-     "en": "Sports Minister Gohar Nabil meets Turki Al-Sheikh to discuss prospects for investment in sports.",
+     "en": "Omar Marmoush leads Tottenham's attack against Fulham in the Premier League.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "محمد صلاح يبدأ استعداداته تحت الأمطار لمباراة فريقه طرابزون سبور أمام كوروم في الدوري التركي.",
-     "src_ar": "يلا كورة",
-     "en": "Mohamed Salah begins preparations in the rain for his club Trabzonspor's match against Corum in the Turkish league.",
-     "src_en": "Yallakora"
+     "ar": "الهلال يواصل حصد الانتصارات بتغلبه على الدرعية 3-0 ويعزز موقعه في صدارة الدوري السعودي.",
+     "src_ar": "beIN سبورتس",
+     "en": "Al-Hilal keeps up its winning run by beating Al-Diriyah 3-0, strengthening its lead at the top of the Saudi league.",
+     "src_en": "beIN Sports"
     },
     {
-     "ar": "نادي الخلود يمنع كريستيانو رونالدو من مزاملة ميسي في مهرجان اعتزال كارلوس تيفيز.",
+     "ar": "الأرجنتين وإسبانيا وإيطاليا تتأهل إلى ربع نهائي كأس العالم للناشئين تحت 17 عاماً بعد مباريات دور الـ16.",
      "src_ar": "يلا كورة",
-     "en": "Al-Kholood club prevents Cristiano Ronaldo from joining Messi at Carlos Tevez's farewell celebration.",
+     "en": "Argentina, Spain and Italy advance to the quarter-finals of the U-17 World Cup after the round-of-16 matches.",
      "src_en": "Yallakora"
     }
    ]
