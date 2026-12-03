@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T17:00",
+  "id": "2026-12-03T18:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "title": {
@@ -14,28 +14,34 @@
       },
       "items": [
         {
-          "ar": "أول رحلة جوية مباشرة بين مصر وسوريا منذ سنوات: طائرة تابعة لشركة \"إير كايرو\" المصرية تصل إلى مطار دمشق الدولي قادمة من القاهرة.",
+          "ar": "وزير الخارجية بدر عبد العاطي يطالب نظيره الهولندي توم بيريندسن بتوفير السلطات الهولندية الحماية اللازمة والكاملة لمقر السفارة المصرية في لاهاي.",
+          "src_ar": "العربية مصر",
+          "en": "Foreign Minister Badr Abdelatty asks his Dutch counterpart Tom Berendsen for the Dutch authorities to provide the necessary and full protection for the Egyptian embassy headquarters in The Hague.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "ترامب عبر تروث سوشيال: نوجه ضربات قاصمة لإيران من خلال فرض أقوى حصار بحري في التاريخ دون حاجة لاستخدام قوة عسكرية كبيرة، ويمكننا إنهاء الحرب معها بسرعة كبيرة، نافياً ما ذكرته واشنطن بوست عن سعيه لاستبدال وزير الحرب بيت هيغسيث ومؤكداً رضاه التام عن أدائه.",
+          "src_ar": "الجزيرة والعربية عاجل وسكاي نيوز عربية",
+          "en": "Trump via Truth Social: We are dealing crushing blows to Iran through the strongest naval blockade in history without the need to use major military force, and we can end the war with it very quickly, denying a Washington Post report that he seeks to replace War Secretary Pete Hegseth and affirming full satisfaction with his performance.",
+          "src_en": "Al Jazeera, Al Arabiya Breaking News and Sky News Arabia"
+        },
+        {
+          "ar": "غارات جوية مكثفة تستهدف محافظات صنعاء وتعز وإب، تزامناً مع أنباء عن قصف مدفعي وصاروخي على مناطق حدودية في صعدة، والقوات الحكومية اليمنية تنشر مشاهد قالت إنها لاستهداف مواقع وتحركات للحوثيين جنوبي مأرب.",
           "src_ar": "الجزيرة",
-          "en": "The first direct flight between Egypt and Syria in years: a plane belonging to Egypt's Air Cairo arrives at Damascus International Airport from Cairo.",
+          "en": "Intensive airstrikes target the governorates of Sanaa, Taiz and Ibb, coinciding with reports of artillery and missile shelling on border areas in Saada, and Yemeni government forces release footage they said shows strikes on Houthi sites and movements in southern Marib.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مصادر يمنية: 9 غارات تستهدف تجمعات حوثية في المخا غربي تعز، وضربات على شبكة اتصالات عسكرية للحوثيين في جبل حشور جنوب مدينة إب.",
-          "src_ar": "العربية عاجل",
-          "en": "Yemeni sources: 9 airstrikes target Houthi gatherings in Mocha west of Taiz, and strikes on a Houthi military communications network in Jabal Hashur south of Ibb.",
-          "src_en": "Al Arabiya Breaking News"
-        },
-        {
-          "ar": "زلزال بقوة 5.7 درجات يضرب تركيا، ومسؤولون محليون يؤكدون عدم وقوع خسائر بشرية أو أضرار حتى اللحظة.",
-          "src_ar": "الجزيرة والعربية عاجل وسكاي نيوز عربية ورويترز",
-          "en": "A 5.7-magnitude earthquake strikes Turkey, with local officials confirming no casualties or damage so far.",
-          "src_en": "Al Jazeera, Al Arabiya Breaking News, Sky News Arabia and Reuters"
-        },
-        {
-          "ar": "السيول تغرق 67 مخيماً وتودي بحياة طفل جنوبي غزة وفق لجنة طوارئ الشتاء، والمفوضية الأوروبية تؤكد بقاء أكثر من 150 ألف خيمة خارج القطاع بسبب القيود.",
+          "ar": "وزارة الصحة في قطاع غزة تعلن توقف المولد الكهربائي الرئيسي في محطة الإسعاف المركزية نتيجة نفاد الوقود، وتوقف محطة الأكسجين المركزية عن الإنتاج.",
           "src_ar": "الجزيرة",
-          "en": "Floods submerge 67 camps and kill a child in southern Gaza according to the Winter Emergency Committee, and the European Commission confirms more than 150,000 tents remain outside the Strip due to restrictions.",
+          "en": "Gaza's Health Ministry announces the main generator at the central ambulance station has stopped due to fuel depletion, and the central oxygen station has halted production.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الجيش الإسرائيلي يعلن اغتيال قياديين اثنين في حماس شاركا في هجوم السابع من أكتوبر، بغارتين على النصيرات وجباليا.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل",
+          "en": "The Israeli army announces the assassination of two Hamas leaders who participated in the October 7 attack, in two strikes on Nuseirat and Jabalia.",
+          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
         }
       ]
     },
@@ -46,22 +52,16 @@
       },
       "items": [
         {
-          "ar": "مجلس إدارة صندوق مصر السيادي للاستثمار والتنمية يقرر تعيين عمرو أبو العينين رئيساً تنفيذياً للصندوق، على أن يتسلم مهام عمله بدءاً من 13 ديسمبر.",
+          "ar": "البتكوين تعمق خسائرها إلى 13.66% متداولة عند 51 ألف دولار، متجهة لتكبد أكبر خسارة يومية منذ نوفمبر 2022.",
+          "src_ar": "العربية Business والجزيرة",
+          "en": "Bitcoin deepens its losses to 13.66%, trading at $51,000 and heading for its biggest daily loss since November 2022.",
+          "src_en": "Al Arabiya Business and Al Jazeera"
+        },
+        {
+          "ar": "تونس تخطط لتوسيع مطار تونس قرطاج الدولي بتكلفة مليار دولار، بهدف رفع طاقته الاستيعابية السنوية من 5 ملايين إلى 18.5 مليون مسافر.",
           "src_ar": "سي إن بي سي عربية ورويترز",
-          "en": "The board of Egypt's Sovereign Fund for Investment and Development appoints Amr Aboul-Enein as CEO, to take up his duties starting 13 December.",
+          "en": "Tunisia plans to expand Tunis-Carthage International Airport at a cost of $1 billion, aiming to raise its annual capacity from 5 million to 18.5 million passengers.",
           "src_en": "CNBC Arabia and Reuters"
-        },
-        {
-          "ar": "البنك المركزي المصري يخفض توقعاته لمتوسط التضخم العام خلال العام المالي الحالي إلى 13%.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The Central Bank of Egypt cuts its average headline inflation forecast for the current fiscal year to 13%.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "مؤشر مديري المشتريات الرئيسي في قطر يرتفع إلى 46.8 نقطة في نوفمبر مقابل 46.3 في أكتوبر، لكنه يبقى دون مستوى الخمسين الفاصل بين النمو والانكماش.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Qatar's headline PMI rises to 46.8 points in November from 46.3 in October, but remains below the 50 mark separating growth from contraction.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,22 @@
       },
       "items": [
         {
-          "ar": "قائمة الأهلي لمواجهة أسكو دي كارا التوجولي في الكونفيدرالية الأفريقية: غياب حمزة علاء بنزلة برد حادة وتوفيق محمد وسفيان بنجديدة، وعودة أحمد نبيل كوكا.",
-          "src_ar": "فيل جول ويلا كورة",
-          "en": "Al Ahly's squad to face Togo's ASKO de Kara in the CAF Confederation Cup: Hamza Alaa out with a severe cold along with Tawfik Mohamed and Sofiane Benjdida, and Ahmed Nabil Koka returns.",
-          "src_en": "FilGoal and Yallakora"
+          "ar": "الدوري المصري: فاركو ينهي شوطه الأول متقدماً على الإسماعيلي بهدفين دون رد.",
+          "src_ar": "فيل جول",
+          "en": "Egyptian league: Pharco end their first half leading Ismaily 2-0.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "انطلاق النسخة الثامنة عشرة من سباق جائزة الاتحاد للطيران الكبرى للفورمولا 1 في أبوظبي وسط ترقب لأرقام قياسية جديدة.",
-          "src_ar": "وكالة أنباء الإمارات (وام)",
-          "en": "The 18th edition of the Etihad Airways Abu Dhabi Formula 1 Grand Prix kicks off in Abu Dhabi amid anticipation of new records.",
-          "src_en": "Emirates News Agency (WAM)"
+          "ar": "أكثر من نصف مليون طلب في 6 دقائق: مباراة الزمالك ومولودية الجزائر في دوري أبطال أفريقيا تسجل رقماً قياسياً في الطلب على التذاكر.",
+          "src_ar": "يلا كورة",
+          "en": "More than half a million requests in 6 minutes: Zamalek's CAF Champions League match against Mouloudia Algiers sets a ticket-demand record.",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "برشلونة يعلن تعرض لامين يامال لإصابة عضلية في الفخذ اليمنى، على أن يعود للتدريبات بعد عطلة الميلاد.",
+          "src_ar": "beIN سبورتس وفيل جول ويلا كورة",
+          "en": "Barcelona announce Lamine Yamal has suffered a muscle injury in his right thigh, and will return to training after the Christmas break.",
+          "src_en": "beIN SPORTS, FilGoal and Yallakora"
         }
       ]
     }
