@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T14:00",
+  "id": "2026-12-03T15:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "title": {
@@ -14,28 +14,34 @@
       },
       "items": [
         {
-          "ar": "شابة مصرية تلقى حتفها في ولاية لويزيانا الأمريكية بعد أن هاجمتها كلابها الثلاثة من فصيلة الراعي الألماني رغم اتصالها بخدمات الطوارئ، والشرطة تحقق في ملابسات الهجوم.",
-          "src_ar": "جلف نيوز",
-          "en": "A young Egyptian woman is killed in the US state of Louisiana after her three German shepherds attacked her despite her call to emergency services, and police are investigating the circumstances of the attack.",
-          "src_en": "Gulf News"
+          "ar": "قائد قوة الاستقرار الدولية في غزة يعلن أن الانتشار الأولي لقواته سيبدأ في قطاع رفح عبر مهام عسكرية بسيطة تهدف إلى ضمان أمن القوات، ويمكن استقبال ما يصل إلى 500 جندي خلال الستين يوماً المقبلة، واصفاً نزع السلاح بأنه مهمة معقدة للغاية.",
+          "src_ar": "الجزيرة والعربية عاجل وسكاي نيوز عربية",
+          "en": "The commander of the International Stabilization Force in Gaza announces that the initial deployment of his forces will begin in the Rafah sector through simple military tasks to ensure force security, and that up to 500 soldiers can be received over the next sixty days, describing disarmament as a very complex mission.",
+          "src_en": "Al Jazeera, Al Arabiya Breaking News and Sky News Arabia"
         },
         {
-          "ar": "خالد بن محمد بن زايد يرأس \"مؤتمر الأمم المتحدة للمياه 2026\" عن جانب الإمارات، والذي يُعقد في أبوظبي خلال الفترة من 8 إلى 10 ديسمبر بالشراكة مع السنغال.",
-          "src_ar": "وكالة أنباء الإمارات (وام)",
-          "en": "Khaled bin Mohamed bin Zayed chairs the \"UN Water Conference 2026\" on behalf of the UAE, to be held in Abu Dhabi from 8 to 10 December in partnership with Senegal.",
-          "src_en": "Emirates News Agency (WAM)"
+          "ar": "المتحدث العسكري للقوات المسلحة المصرية يعلن إحباط قوات حرس الحدود محاولة تهريب كميات كبيرة من المواد المخدرة كانت مخبأة داخل إحدى الحاويات.",
+          "src_ar": "العربية مصر",
+          "en": "The spokesman for the Egyptian Armed Forces announces that border guard forces foiled an attempt to smuggle large quantities of narcotics hidden inside a container.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وزارة الدفاع الروسية تعلن السيطرة على بلدة يوريفكا في دونيتسك، فيما تتصاعد الهجمات الأوكرانية بالطائرات المسيّرة لتتجاوز 900 مسيّرة خلال الأيام الأخيرة، وأعلن عمدة موسكو إسقاط أكثر من 500 مسيّرة كانت متجهة نحو العاصمة.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "Russia's Defense Ministry announces the capture of the town of Yurivka in Donetsk, as Ukrainian drone attacks escalate to more than 900 drones in recent days, and Moscow's mayor announces the downing of more than 500 drones heading toward the capital.",
-          "src_en": "Sky News Arabia and Al Jazeera"
+          "ar": "وزير الدفاع الإسرائيلي يسرائيل كاتس يتهم إيران بتطوير صواريخ محمّلة برؤوس كيميائية تحتوي على غازات قاتلة باتجاه إسرائيل، ويقول إن الجيش مستعد ومتأهب لتنفيذ ضربة على إيران، مؤكداً الحاجة إلى التعاون مع أمريكا للقضاء على قدرتها على تطوير أسلحة كيميائية.",
+          "src_ar": "سكاي نيوز عربية والعربية عاجل",
+          "en": "Israeli Defense Minister Israel Katz accuses Iran of developing missiles loaded with chemical warheads containing lethal gases aimed at Israel, and says the army is ready and on alert to carry out a strike on Iran, stressing the need for cooperation with America to eliminate its ability to develop chemical weapons.",
+          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
         },
         {
-          "ar": "شاحنة أُوقفت على الطريق الرابط بين بيروت ووادي البقاع كانت تحمل 780 كيلوغراماً من المتفجرات بحسب مسؤولين قضائيين، وسط اتهامات توجَّه لحزب الله بالتخطيط لاغتيالات، بينما يتظاهر أنصاره لليوم الثاني احتجاجاً على إحالة القضية إلى المجلس العدلي.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "A truck stopped on the road linking Beirut and the Bekaa Valley was carrying 780 kilograms of explosives according to judicial officials, amid accusations directed at Hezbollah of planning assassinations, while its supporters protest for a second day against referring the case to the Judicial Council.",
-          "src_en": "Al Jazeera and Reuters"
+          "ar": "الكرملين يقول إن نص محادثات ماكرون وبيرنهام يؤكد خططهما لحرب نووية ضد روسيا، ويحذّر بولندا من مغبة إسقاط المسيّرات والصواريخ الروسية في أجواء أوكرانيا، مؤكداً أنه سيرد في تلك الحالة.",
+          "src_ar": "العربية عاجل وسكاي نيوز عربية",
+          "en": "The Kremlin says the text of the Macron-Burnham talks confirms their plans for a nuclear war against Russia, and warns Poland against shooting down Russian drones and missiles over Ukraine, vowing to respond in that case.",
+          "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+        },
+        {
+          "ar": "روسيا تشن هجمات على مدينة خاركيف الأوكرانية وتستهدف سفن شحن قرب أوديسا.",
+          "src_ar": "رويترز",
+          "en": "Russia launches strikes on the Ukrainian city of Kharkiv and targets cargo vessels near Odesa.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -46,28 +52,22 @@
       },
       "items": [
         {
-          "ar": "مصر توقع اتفاقية مع شركة \"بيكر هيوز\" الأمريكية لخدمات الطاقة، تستهدف رفع إنتاجية 100 بئر قائمة في الصحراء الشرقية والغربية خلال عام واحد.",
-          "src_ar": "سي إن بي سي عربية والشرق بلومبرغ مصر",
-          "en": "Egypt signs an agreement with US energy services company Baker Hughes aimed at raising the productivity of 100 existing wells in the Eastern and Western deserts within one year.",
-          "src_en": "CNBC Arabia and Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "إيرادات هيئة قناة السويس تتضاعف بنسبة 105% في نوفمبر إلى 780 مليون دولار مقارنة بـ380 مليون دولار في الشهر نفسه من العام الماضي.",
+          "ar": "روسيا تتجاوز الصين كأكبر دائن لمصر في الدين الحكومي متوسط وطويل الأجل بمستحقات تبلغ 7.9 مليار دولار.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Suez Canal Authority revenues double by 105% in November to $780 million, compared with $380 million in the same month last year.",
+          "en": "Russia surpasses China as Egypt's largest creditor in medium- and long-term government debt, with dues of $7.9 billion.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "البتكوين تهوي بأكثر من 8% وتفقد مستويات 54 ألف دولار، مسجلة أدنى مستوياتها منذ سبتمبر 2024 وسط تفاقم خسائر العملات المشفرة.",
-          "src_ar": "العربية Business والعربية عاجل والشرق بلومبرغ مصر",
-          "en": "Bitcoin plunges more than 8% and loses the $54,000 level, hitting its lowest since September 2024 amid deepening cryptocurrency losses.",
-          "src_en": "Al Arabiya Business, Al Arabiya Breaking News and Asharq Bloomberg Egypt"
+          "ar": "البتكوين تهوي بنحو 10% إلى 53.6 ألف دولار مسجلة أدنى مستوياتها منذ سبتمبر 2024، وتتبخّر 148 مليار دولار من سوق العملات المشفرة خلال 22 ساعة.",
+          "src_ar": "سي إن بي سي عربية والعربية وسكاي نيوز عربية",
+          "en": "Bitcoin plunges about 10% to $53,600, its lowest since September 2024, with $148 billion wiped from the cryptocurrency market in 22 hours.",
+          "src_en": "CNBC Arabia, Al Arabiya and Sky News Arabia"
         },
         {
-          "ar": "الرئيس الإندونيسي برابوو سوبيانتو يقول إن بلاده اكتشفت احتياطيات جديدة من العناصر الأرضية النادرة تتجاوز قيمتها 200 مليار دولار.",
-          "src_ar": "رويترز وسي إن بي سي عربية",
-          "en": "Indonesian President Prabowo Subianto says his country has discovered new rare earth element reserves worth more than $200 billion.",
-          "src_en": "Reuters and CNBC Arabia"
+          "ar": "أسعار خام الأورال الروسي عند التحميل من موانئ غرب البلاد تنخفض بنحو 30% في نوفمبر، بحسب مصادر في قطاع النفط وحسابات رويترز.",
+          "src_ar": "رويترز",
+          "en": "Prices of Russian Urals crude at loading from western ports fall by about 30% in November, according to oil industry sources and Reuters calculations.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,16 +78,16 @@
       },
       "items": [
         {
-          "ar": "استبعاد متكرر وحذف صور النادي.. يلا كورة تستعرض ما حدث بين المصري هيثم حسن وناديه سلتيك الأسكتلندي خلال 4 أشهر.",
-          "src_ar": "يلا كورة",
-          "en": "Repeated exclusion and deleting the club's photos: Yallakora reviews what happened between Egyptian Haisam Hassan and his Scottish club Celtic over four months.",
-          "src_en": "Yallakora"
+          "ar": "رئيس رابطة الأندية المصرية أحمد دياب يكشف موعد انتهاء الدوري هذا الموسم، ويقول إن هناك تنسيقاً مستمراً مع اتحاد الكرة والجهاز الفني بشأن إقامة معسكر إضافي لمنتخب مصر في مارس.",
+          "src_ar": "فيل جول ويلا كورة",
+          "en": "Egyptian Clubs Association president Ahmed Diab reveals the end date of this season's league, and says there is ongoing coordination with the football association and the technical staff about an additional camp for the Egypt national team in March.",
+          "src_en": "FilGoal and Yallakora"
         },
         {
-          "ar": "ماكس فيرستابن يطمح إلى فوز قياسي سادس على حلبة مرسى ياس في ختام جائزة أبوظبي الكبرى، وسط صراع بين ريد بول وماكلارين على جائزة مالية قدرها 10.8 ملايين دولار.",
-          "src_ar": "جلف نيوز",
-          "en": "Max Verstappen eyes a record sixth win at Yas Marina Circuit at the Abu Dhabi Grand Prix finale, as Red Bull battles McLaren for $10.8 million in prize money.",
-          "src_en": "Gulf News"
+          "ar": "غياب حمدان وجاد عن قائمة بيراميدز لمواجهة حوريا كوناكري الغيني في دوري أبطال أفريقيا.",
+          "src_ar": "يلا كورة",
+          "en": "Hamdan and Gad are absent from Pyramids' squad to face Guinea's Horoya in the CAF Champions League.",
+          "src_en": "Yallakora"
         }
       ]
     }
