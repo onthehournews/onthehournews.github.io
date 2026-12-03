@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T04:00",
+ "id": "2026-12-03T05:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "4:00 AM",
- "cairo": "2:00 AM",
+ "uae": "5:00 AM",
+ "cairo": "3:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,22 @@
    },
    "items": [
     {
-     "ar": "نيويورك تايمز عن مسؤولين أميركيين: نتنياهو ومسؤولون إسرائيليون يضغطون على واشنطن لتصعيد الحرب ضد إيران، ونتنياهو يدرس حملة أوسع لتدمير البنية التحتية للطاقة في إيران، وتشمل خططه استهداف مواقع نووية وكيميائية إيرانية.",
+     "ar": "سي إن إن عن منصة تانكر تراكرز لتتبع حركة الناقلات: إيران احتجزت 5 سفن أجنبية في مضيق هرمز منذ اندلاع الحرب.",
      "src_ar": "الجزيرة",
-     "en": "The New York Times cites US officials as saying Netanyahu and Israeli officials are pressing Washington to escalate the war against Iran, and that Netanyahu is considering a wider campaign to destroy Iran's energy infrastructure, with his plans including targeting Iranian nuclear and chemical sites.",
+     "en": "CNN cites the Tanker Trackers platform as saying Iran has seized 5 foreign ships in the Strait of Hormuz since the war began.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مراسل لرويترز يفيد بسماع دوي مرتفع في الرياض ورؤية دخان قرب أحد المباني في حي العليا وسط العاصمة السعودية.",
+     "ar": "التحالف الذي تقوده السعودية يعلن اعتراض وتدمير صاروخ كروز أطلقه الحوثيون من اليمن باتجاه الرياض، مع سقوط شظايا الاعتراض على أحد الأبراج المكتبية ومباشرة الجهات المختصة للموقع، في ظل استمرار الأعمال القتالية بين المملكة والجماعة المتحالفة مع إيران.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية والجزيرة ورويترز",
+     "en": "The Saudi-led coalition announces the interception and destruction of a cruise missile launched by the Houthis from Yemen toward Riyadh, with interception shrapnel falling on an office tower and the competent authorities attending the scene, amid continuing hostilities between the Kingdom and the Iran-allied group.",
+     "src_en": "Al Arabiya Breaking News, Sky News Arabia, Al Jazeera and Reuters"
+    },
+    {
+     "ar": "وزير الخارجية الأميركي ماركو روبيو يحذر خلال اجتماع الناتو في بروكسل من أن حرب روسيا وأوكرانيا تهدد بالامتداد إلى صراع أوسع يشكل مخاطر \"لا تكاد تُتصور\".",
      "src_ar": "رويترز",
-     "en": "A Reuters reporter reports hearing a loud blast in Riyadh and seeing smoke near a building in the Olaya district of the central Saudi capital.",
+     "en": "US Secretary of State Marco Rubio warns at the NATO meeting in Brussels that the Russia-Ukraine war threatens to spill over into a broader conflict posing 'almost unimaginable' dangers.",
      "src_en": "Reuters"
-    },
-    {
-     "ar": "مصرع أكثر من 200 مهاجر سنغالي، بينهم نساء وأطفال، قبالة موريتانيا خلال إبحارهم نحو جزر الكناري، في حصيلة تتجاوز ما أعلن سابقاً، والرئيس السنغالي بشيرو ديوماي فاي يصف الحادثة بالمأساة ويتعهد بتحري الحقيقة.",
-     "src_ar": "الجزيرة",
-     "en": "More than 200 Senegalese migrants, including women and children, die off Mauritania while sailing to the Canary Islands, a toll higher than previously announced, and Senegal's President Bassirou Diomaye Faye calls the incident a tragedy and vows to establish the truth.",
-     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -40,16 +40,10 @@
    },
    "items": [
     {
-     "ar": "\"سيتي غروب\" يضيف توقعاً برفع الاحتياطي الفيدرالي أسعار الفائدة في يناير بعد سلسلة من البيانات المتشددة.",
-     "src_ar": "رويترز",
-     "en": "Citigroup adds an expectation of a Federal Reserve rate hike in January after a run of hawkish data.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "البنزين الأميركي يهبط 20%، لكن الديزل لا يزال أعلى 50% من مستويات ما قبل الحرب وقد يحمل صدمة تضخمية مؤجلة إلى أسعار الغذاء والسلع عبر تكاليف الإنتاج والنقل.",
-     "src_ar": "العربية Business",
-     "en": "US gasoline falls 20%, but diesel remains 50% above pre-war levels and may carry a delayed inflationary shock to food and goods prices through production and transport costs.",
-     "src_en": "Al Arabiya Business"
+     "ar": "مؤشر نيكاي 225 الياباني يواصل التحرك فوق مستوى 60 ألف نقطة، مسجلاً 60776 نقطة في التعاملات المبكرة بارتفاع نحو 0.24% قرب مستوياته القياسية.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Japan's Nikkei 225 continues trading above the 60,000-point level, recording 60,776 points in early trade, up about 0.24%, near its record levels.",
+     "src_en": "CNBC Arabia"
     }
    ]
   }
