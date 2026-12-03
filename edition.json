@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T06:00",
+ "id": "2026-12-03T07:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "6:00 AM",
- "cairo": "4:00 AM",
+ "uae": "7:00 AM",
+ "cairo": "5:00 AM",
  "sections": [
   {
    "title": {
@@ -14,54 +14,34 @@
    },
    "items": [
     {
-     "ar": "الدفاع المدني السعودي: 4 مصابين جراء سقوط شظايا اعتراض صاروخ كروز أطلقته مليشيا الحوثي باتجاه الرياض على أحد الأبراج المكتبية.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية والجزيرة",
-     "en": "Saudi Civil Defense says 4 people were injured when shrapnel from the interception of a Houthi cruise missile fired toward Riyadh fell on an office tower.",
-     "src_en": "Al Arabiya Breaking News, Sky News Arabia and Al Jazeera"
+     "ar": "المصابون الأربعة في سقوط شظايا اعتراض صاروخ الحوثي على برج مكتبي في الرياض هم مواطنان سعوديان ومقيمان من الجنسية المصرية، وإصاباتهم تراوحت بين طفيفة ومتوسطة.",
+     "src_ar": "جلف نيوز والعربية عاجل وسكاي نيوز عربية والجزيرة",
+     "en": "The four people injured by shrapnel from the interception of the Houthi missile on a Riyadh office tower are two Saudi nationals and two Egyptian residents, with injuries ranging from minor to moderate.",
+     "src_en": "Gulf News, Al Arabiya Breaking News, Sky News Arabia and Al Jazeera"
     },
     {
-     "ar": "وزير الخارجية الأميركي ماركو روبيو يحذر من دعوات مشرعين ديمقراطيين إلى قطع التمويل العسكري لإنهاء الصراع مع إيران، ويقول إن ذلك قد يشجع طهران على مهاجمة القوات الأميركية.",
+     "ar": "وزير الخزانة الأميركي: الحملة الاقتصادية لعزل إيران حققت نجاحاً غير مسبوق وسنواصل عزلها وتقليص قدرتها على دعم وكلائها، والولايات المتحدة بدأت تتجاوز صدمة الطاقة مع تراجع أسعار البنزين والديزل، ووكيلة الوزارة تؤكد للجزيرة استمرار تضييق الخناق على شرايين تمويل طهران.",
      "src_ar": "الجزيرة",
-     "en": "US Secretary of State Marco Rubio warns against Democratic lawmakers' calls to cut military funding to end the conflict with Iran, saying it could encourage Tehran to attack US forces.",
+     "en": "The US Treasury Secretary says the economic campaign to isolate Iran has achieved unprecedented success and that Washington will continue isolating it and reducing its ability to support its proxies, adding that the US is moving past the energy shock as gasoline and diesel prices fall, and a Treasury undersecretary tells Al Jazeera the squeeze on Tehran's funding lifelines continues.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "تاس عن سفارة روسيا في واشنطن: احتجاز صحفي روسي يعمل لصالح القناة الأولى الروسية في الولايات المتحدة.",
-     "src_ar": "الجزيرة",
-     "en": "TASS cites Russia's embassy in Washington as saying a Russian journalist working for Russia's Channel One has been detained in the United States.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "القوات المسلحة اليمنية: مسيّرة تابعة لميليشيا الحوثي تستهدف خيمة أسرة نازحة في محافظة لحج وتقتل 4 أطفال وتصيب 6 من أفراد الأسرة.",
-     "src_ar": "العربية عاجل",
-     "en": "The Yemeni armed forces say a Houthi drone targeted the tent of a displaced family in Lahj governorate, killing 4 children and injuring 6 family members.",
-     "src_en": "Al Arabiya Breaking News"
-    }
-   ]
-  },
-  {
-   "title": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "items": [
-    {
-     "ar": "الفضة تسجل واحدة من أكبر حالات التشبع البيعي في أكثر من أربعة عقود.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Silver records one of its largest oversold readings in more than four decades.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "اليورو الرقمي يواجه غموضاً بعد حذف البنك المركزي الأوروبي الإشارة إلى عام 2029 كموعد مستهدف لإطلاق العملة، مع تعثر المفاوضات بين البرلمان الأوروبي وحكومات الاتحاد بشأن التشريع المنظم للمشروع.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "The digital euro faces uncertainty after the European Central Bank removed the reference to 2029 as the targeted launch date, with negotiations between the European Parliament and EU governments over the project's legislation stalling.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "الحكومة الأميركية تصدر أول تعريف فدرالي للأغذية فائقة التصنيع ضمن توجهات إدارة ترمب الصحية.",
+     "ar": "حصيلة الهجمات الروسية على أوكرانيا ترتفع إلى 21 قتيلاً على الأقل مع تضرر السفارة الألمانية ودار الأوبرا الوطنية التاريخية في كييف، وزيلينسكي يصفها بـ\"عمل إرهابي روسي حقير\"، ويقول إن قواته أوقفت تقدماً روسياً نحو زابوريجيا واستعادت مئات الكيلومترات المربعة هذا العام.",
      "src_ar": "رويترز",
-     "en": "The US government issues its first federal definition of ultra-processed foods as part of the Trump administration's health agenda.",
+     "en": "The toll of Russian attacks on Ukraine rises to at least 21 killed, with the German embassy and Kyiv's historic national opera house damaged, and Zelensky calls it a 'despicable act of Russian terror', saying his forces halted a Russian advance toward Zaporizhzhia and regained hundreds of square kilometres this year.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "محكمة استئناف اتحادية تسمح للجيش الأميركي بالمضي قدماً في تنفيذ حكم الإعدام بحق نضال حسن، المدان بقتل 13 شخصاً في قاعدة فورت هود عام 2009، في تراجع عن قرار محكمة أدنى أوقف التنفيذ في وقت سابق هذا الأسبوع.",
+     "src_ar": "رويترز والجزيرة",
+     "en": "A federal appeals court allows the US military to proceed with the execution of Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009, reversing a lower court decision that had halted it earlier this week.",
+     "src_en": "Reuters and Al Jazeera"
+    },
+    {
+     "ar": "سنتكوم تتعهد بإنفاذ صارم للحصار في وقت حققت فيه طهران مليار دولار من صادرات الوقود رغم الحصار المفروض عليها.",
+     "src_ar": "جلف نيوز",
+     "en": "CENTCOM vows strict enforcement of the blockade as Tehran earns $1 billion from fuel exports despite the siege imposed on it.",
+     "src_en": "Gulf News"
     }
    ]
   }
