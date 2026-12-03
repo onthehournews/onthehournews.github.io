@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T22:00",
+ "id": "2026-12-03T23:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "10:00 PM",
- "cairo": "8:00 PM",
+ "uae": "11:00 PM",
+ "cairo": "9:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "وزارة الخارجية الإيرانية: واشنطن انتهكت ميثاق الأمم المتحدة عبر اللجوء إلى القوة والعقوبات والحصار البحري.",
-     "src_ar": "الجزيرة",
-     "en": "Iran's Foreign Ministry: Washington has violated the UN Charter by resorting to force, sanctions and the naval blockade.",
-     "src_en": "Al Jazeera"
+     "ar": "مصر تشكل لجنة للوقاية من الفساد بقرار رئاسي تضع أسهم المسؤولين وقروضهم وتعاملاتهم مع الشركات الخاصة ووظائفهم بعد مغادرة المنصب تحت مراقبتها.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Egypt forms an anti-corruption committee by presidential decree that places officials' shares, loans, dealings with private companies and post-office jobs under its watch.",
+     "src_en": "Asharq Bloomberg Egypt"
     },
     {
-     "ar": "التحالف يعلن تدمير مسيرة أطلقتها المليشيا الحوثية باتجاه المنطقة الجنوبية في السعودية، والسعودية تؤكد اعتراضها وتدميرها.",
-     "src_ar": "الجزيرة وسكاي نيوز عربية",
-     "en": "The Coalition announces the destruction of a drone launched by the Houthi militia toward Saudi Arabia's southern region, with Saudi Arabia confirming it was intercepted and destroyed.",
-     "src_en": "Al Jazeera and Sky News Arabia"
+     "ar": "المطرب محمد منير يرقد في العناية المركزة بأحد مستشفيات السادس من أكتوبر بعد تعرضه لأزمة صحية طارئة خلال الساعات الماضية.",
+     "src_ar": "العربية مصر",
+     "en": "Singer Mohamed Mounir is in intensive care at a hospital in 6th of October City after suffering a sudden health crisis in the past hours.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "البنك المركزي الباكستاني: المخاوف والإجراءات المتعلقة بعمليات يونايتد بنك ليمتد في الإمارات لا تؤثر على العمليات المحلية للبنك الذي يتمتع بأساسيات مالية سليمة ورأس مال كاف.",
-     "src_ar": "رويترز",
-     "en": "Pakistan's central bank says the concerns and measures related to United Bank Limited's operations in the UAE do not affect the bank's local operations, which enjoy sound fundamentals and adequate capital.",
-     "src_en": "Reuters"
+     "ar": "بجهود أبوظبي، المها العربي يخرج عالمياً من فئة الأنواع المهددة بالانقراض.",
+     "src_ar": "وكالة أنباء الإمارات (وام)",
+     "en": "Thanks to Abu Dhabi's efforts, the Arabian oryx exits the endangered-species category globally.",
+     "src_en": "Emirates News Agency (WAM)"
     },
     {
-     "ar": "مصادر العربية: وفد إيراني يضم مسؤولاً مالياً في الخارجية وصل بيروت عن طريق العراق في مهمة إنقاذ لحزب الله وللوساطة بين بري والحزب، فيما يستقدم حزب الله مئات السيارات والدراجات النارية لتحركات في بيروت والضاحية رفضاً لإحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
+     "ar": "وزير الدفاع الألماني يعلن أن بلاده ستزود أوكرانيا بمزيد من صواريخ الدفاع الجوي عقب الهجمات الأخيرة.",
      "src_ar": "العربية عاجل وسكاي نيوز عربية",
-     "en": "Al Arabiya sources: an Iranian delegation including a Foreign Ministry finance official arrived in Beirut via Iraq on a rescue mission for Hezbollah and to mediate between Berri and the party, while Hezbollah brings in hundreds of cars and motorbikes for mobilizations in Beirut and the southern suburb against referring the Dahr Al-Baidar explosives file to the Judicial Council.",
+     "en": "Germany's defense minister announces his country will supply Ukraine with more air-defense missiles following the recent attacks.",
      "src_en": "Al Arabiya Breaking News and Sky News Arabia"
     },
     {
-     "ar": "قائد القوة الدولية في غزة يعلن نشر الدفعة الأولى من القوات البالغ عددها 500 جندي خلال الستين يوماً القادمة، والأمم المتحدة تحذر من أن ثلثي سكان القطاع يعيشون في خيام وأماكن إيواء مؤقتة وتطالب بإدخال الخيام والمضخات والآليات فوراً قبل تجدد الفيضانات.",
-     "src_ar": "الجزيرة",
-     "en": "The commander of the international force in Gaza announces the deployment of the first batch of 500 troops within the next sixty days, while the UN warns that two-thirds of the Strip's population live in tents and temporary shelters and demands the immediate entry of tents, pumps and machinery before floods renew.",
-     "src_en": "Al Jazeera"
+     "ar": "رئيس وزراء لبنان نواف سلام للعربية: كنا سنؤجل إحالة متفجرات ضهر البيدر لكن اكتشفنا مزيداً من الشحنات، وسنتعامل بحزم مع نقل المتفجرات بشكل مخالف لقرارات الحكومة، فيما قطع مناصرو حزب الله طريق المطار القديم في بيروت بالإطارات المشتعلة.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية",
+     "en": "Lebanese PM Nawaf Salam tells Al Arabiya: we were going to postpone referring the Dahr Al-Baidar explosives file but discovered more shipments, and we will deal firmly with explosives transfers violating government decisions, while Hezbollah supporters cut Beirut's old airport road with burning tires.",
+     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
     }
    ]
   },
@@ -52,16 +52,16 @@
    },
    "items": [
     {
-     "ar": "مصر تتوقع تدفقات بالعملة الأجنبية بقيمة 11.3 مليار دولار خلال الفترة من سبتمبر 2026 حتى أغسطس 2027 من صرف قروض خارجية متعاقد عليها وإيرادات قناة السويس، وفق بيانات البنك المركزي.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt expects foreign-currency inflows worth $11.3 billion between September 2026 and August 2027 from contracted foreign loan disbursements and Suez Canal revenues, according to central bank data.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "معهد إدارة التوريدات الأميركي: نشاط قطاع الخدمات يسجل أعلى مستوى له منذ الفترة التي سبقت الحرب مع إيران.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "The US Institute for Supply Management says services-sector activity hit its highest level since the period before the war with Iran.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "القيمة الإجمالية لسوق العملات المشفرة تهبط دون تريليوني دولار بعد تراجع بتكوين بنحو 14% خلال التعاملات، وسط مخاوف أثارها نداء شركات تكنولوجيا أميركية لتعزيز تقنيات التشفير.",
-     "src_ar": "رويترز وسي إن بي سي عربية",
-     "en": "The total value of the crypto market falls below $2 trillion after Bitcoin dropped about 14% during trading, amid fears sparked by an unusual call from US tech companies to strengthen encryption technologies.",
-     "src_en": "Reuters and CNBC Arabia"
+     "ar": "باستثمارات تبلغ نحو مليار ريال عُماني، بدء الأعمال الإنشائية بمشروعي المسفاة والدقم لإنتاج الكهرباء بطاقة إجمالية تصل إلى نحو 2600 ميجاواط.",
+     "src_ar": "مركز الأخبار",
+     "en": "With investments of about 1 billion Omani riyals, construction begins on the Al-Musfah and Duqm power-generation projects with a total capacity of about 2,600 megawatts.",
+     "src_en": "Oman News Center"
     }
    ]
   },
@@ -72,22 +72,22 @@
    },
    "items": [
     {
-     "ar": "لجنة الحكام في مصر تقر بصحة هدف عدي الدباغ وترفض تحليل أي حالة من مباراة الأهلي وبيراميدز بسبب إدارتها بطاقم حكام أجنبي.",
+     "ar": "وزير الرياضة جوهر نبيل يلتقي تركي آل الشيخ لمناقشة آفاق الاستثمار في المجال الرياضي.",
      "src_ar": "فيل جول",
-     "en": "Egypt's referees committee confirms the validity of Adel Al-Dabbagh's goal and refuses to review any incident from the Al Ahly vs Pyramids match because it was officiated by a foreign refereeing crew.",
+     "en": "Sports Minister Gohar Nabil meets Turki Al-Sheikh to discuss prospects for investment in sports.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "الدوري الإماراتي: الجزيرة يتغلب على العين 2-1 في \"كلاسيكو أبوظبي\" ويصبح على بعد نقطة من الصدارة، والوصل يحسم مواجهته مع الوحدة بالنتيجة ذاتها.",
-     "src_ar": "وكالة أنباء الإمارات (وام) والإمارات اليوم",
-     "en": "UAE league: Al Jazira beat Al Ain 2-1 in the 'Abu Dhabi Classico' to move within a point of the summit, while Al Wasl beat Al Wahda by the same score.",
-     "src_en": "Emirates News Agency (WAM) and Emarat Al Youm"
+     "ar": "محمد صلاح يبدأ استعداداته تحت الأمطار لمباراة فريقه طرابزون سبور أمام كوروم في الدوري التركي.",
+     "src_ar": "يلا كورة",
+     "en": "Mohamed Salah begins preparations in the rain for his club Trabzonspor's match against Corum in the Turkish league.",
+     "src_en": "Yallakora"
     },
     {
-     "ar": "صحيفة سبورت: حمزة عبد الكريم لاعب برشلونة تعرض لإصابة قوية في منطقة الفخذ ستبعده عن الملاعب لعدة أسابيع.",
-     "src_ar": "فيل جول",
-     "en": "Sport newspaper reports Barcelona's Egyptian youngster Hamza Abdel Karim has suffered a strong thigh injury that will keep him out for several weeks.",
-     "src_en": "FilGoal"
+     "ar": "نادي الخلود يمنع كريستيانو رونالدو من مزاملة ميسي في مهرجان اعتزال كارلوس تيفيز.",
+     "src_ar": "يلا كورة",
+     "en": "Al-Kholood club prevents Cristiano Ronaldo from joining Messi at Carlos Tevez's farewell celebration.",
+     "src_en": "Yallakora"
     }
    ]
   }
