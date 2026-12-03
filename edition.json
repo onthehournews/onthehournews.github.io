@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T21:00",
+ "id": "2026-12-03T22:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "9:00 PM",
- "cairo": "7:00 PM",
+ "uae": "10:00 PM",
+ "cairo": "8:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "القيادة المركزية الأميركية تؤكد مواصلة فرض حصار صارم على السفن التجارية التي تحاول دخول موانئ إيران أو مغادرتها، وإجبار 163 سفينة على تغيير مسارها حتى الثالث من ديسمبر، فيما نقلت وكالة مهر عن الجيش الإيراني إسقاط مسيرة أميركية في المنطقة الوسطى وتأكيد نائب منسق الجيش أن طهران كانت وما زالت مستعدة للحرب.",
+     "ar": "وزارة الخارجية الإيرانية: واشنطن انتهكت ميثاق الأمم المتحدة عبر اللجوء إلى القوة والعقوبات والحصار البحري.",
      "src_ar": "الجزيرة",
-     "en": "US Central Command affirms it continues to enforce a strict blockade on commercial ships trying to enter or leave Iranian ports, forcing 163 vessels to change course by December 3, while Mehr agency quotes the Iranian army as saying it downed a US drone in the central region and its deputy coordinator affirming Tehran was and remains ready for war.",
+     "en": "Iran's Foreign Ministry: Washington has violated the UN Charter by resorting to force, sanctions and the naval blockade.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "جماعة الحوثي تعلن استهداف مطار الملك خالد و\"هدفاً حساساً\" في الرياض ومحطة ضخ في خط أنابيب النفط السعودي وقواعد عسكرية في جازان وعسير ومحطة كهرباء الشقيق جنوب غرب المملكة، وتؤكد وقوع أضرار.",
-     "src_ar": "سكاي نيوز عربية والجزيرة",
-     "en": "The Houthis announce targeting King Khalid Airport and a 'sensitive target' in Riyadh, a pumping station on the Saudi oil pipeline, military bases in Jazan and Asir and the Al-Shuqaiq power station in the southwest of the Kingdom, affirming damage was caused.",
-     "src_en": "Sky News Arabia and Al Jazeera"
+     "ar": "التحالف يعلن تدمير مسيرة أطلقتها المليشيا الحوثية باتجاه المنطقة الجنوبية في السعودية، والسعودية تؤكد اعتراضها وتدميرها.",
+     "src_ar": "الجزيرة وسكاي نيوز عربية",
+     "en": "The Coalition announces the destruction of a drone launched by the Houthi militia toward Saudi Arabia's southern region, with Saudi Arabia confirming it was intercepted and destroyed.",
+     "src_en": "Al Jazeera and Sky News Arabia"
     },
     {
-     "ar": "خالد بن محمد بن زايد يلتقي رئيس مجموعة البنك الدولي ويبحثان آفاق تعزيز التعاون الاقتصادي والتنموي ودور الاستثمار والابتكار في تعزيز التنويع الاقتصادي.",
-     "src_ar": "وكالة أنباء الإمارات (وام)",
-     "en": "Khaled bin Mohamed bin Zayed meets the president of the World Bank Group; they discuss prospects for strengthening economic and development cooperation and the role of investment and innovation in economic diversification.",
-     "src_en": "Emirates News Agency (WAM)"
+     "ar": "البنك المركزي الباكستاني: المخاوف والإجراءات المتعلقة بعمليات يونايتد بنك ليمتد في الإمارات لا تؤثر على العمليات المحلية للبنك الذي يتمتع بأساسيات مالية سليمة ورأس مال كاف.",
+     "src_ar": "رويترز",
+     "en": "Pakistan's central bank says the concerns and measures related to United Bank Limited's operations in the UAE do not affect the bank's local operations, which enjoy sound fundamentals and adequate capital.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "وزير خارجية ألمانيا: استهداف سفارتنا في كييف هدفه نشر الخوف.",
-     "src_ar": "العربية عاجل",
-     "en": "Germany's foreign minister: the targeting of our embassy in Kyiv aims to spread fear.",
-     "src_en": "Al Arabiya Breaking News"
+     "ar": "مصادر العربية: وفد إيراني يضم مسؤولاً مالياً في الخارجية وصل بيروت عن طريق العراق في مهمة إنقاذ لحزب الله وللوساطة بين بري والحزب، فيما يستقدم حزب الله مئات السيارات والدراجات النارية لتحركات في بيروت والضاحية رفضاً لإحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية",
+     "en": "Al Arabiya sources: an Iranian delegation including a Foreign Ministry finance official arrived in Beirut via Iraq on a rescue mission for Hezbollah and to mediate between Berri and the party, while Hezbollah brings in hundreds of cars and motorbikes for mobilizations in Beirut and the southern suburb against referring the Dahr Al-Baidar explosives file to the Judicial Council.",
+     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
     },
     {
-     "ar": "فرنسا توجه الاتهام للواء السوري السابق في نظام الأسد بسام الحسن على خلفية الهجوم الكيميائي بالغوطة، والنيابة الفرنسية لمكافحة الإرهاب تؤكد فتح تحقيق معه في شبهات التواطؤ في جرائم حرب مع بقائه قيد الاحتجاز.",
-     "src_ar": "الجزيرة وسكاي نيوز عربية والعربية عاجل",
-     "en": "France charges former Assad-regime general Bassam Al-Hassan over the Ghouta chemical attack; the French anti-terror prosecutor confirms an investigation into complicity in war crimes, with Al-Hassan remaining in custody.",
-     "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya Breaking News"
+     "ar": "قائد القوة الدولية في غزة يعلن نشر الدفعة الأولى من القوات البالغ عددها 500 جندي خلال الستين يوماً القادمة، والأمم المتحدة تحذر من أن ثلثي سكان القطاع يعيشون في خيام وأماكن إيواء مؤقتة وتطالب بإدخال الخيام والمضخات والآليات فوراً قبل تجدد الفيضانات.",
+     "src_ar": "الجزيرة",
+     "en": "The commander of the international force in Gaza announces the deployment of the first batch of 500 troops within the next sixty days, while the UN warns that two-thirds of the Strip's population live in tents and temporary shelters and demands the immediate entry of tents, pumps and machinery before floods renew.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -52,16 +52,16 @@
    },
    "items": [
     {
-     "ar": "مصر ترجئ تطبيق البرنامج الوطني للتحول الاقتصادي إلى مطلع 2027.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Egypt postpones implementation of the National Economic Transformation Program to early 2027.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "مصر تتوقع تدفقات بالعملة الأجنبية بقيمة 11.3 مليار دولار خلال الفترة من سبتمبر 2026 حتى أغسطس 2027 من صرف قروض خارجية متعاقد عليها وإيرادات قناة السويس، وفق بيانات البنك المركزي.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt expects foreign-currency inflows worth $11.3 billion between September 2026 and August 2027 from contracted foreign loan disbursements and Suez Canal revenues, according to central bank data.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "مصر تواجه التزامات بالعملة الأجنبية بقيمة 31.83 مليار دولار خلال الفترة من سبتمبر 2026 حتى أغسطس 2027، وفق بيانات البنك المركزي.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt faces foreign-currency obligations worth $31.83 billion between September 2026 and August 2027, according to central bank data.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "القيمة الإجمالية لسوق العملات المشفرة تهبط دون تريليوني دولار بعد تراجع بتكوين بنحو 14% خلال التعاملات، وسط مخاوف أثارها نداء شركات تكنولوجيا أميركية لتعزيز تقنيات التشفير.",
+     "src_ar": "رويترز وسي إن بي سي عربية",
+     "en": "The total value of the crypto market falls below $2 trillion after Bitcoin dropped about 14% during trading, amid fears sparked by an unusual call from US tech companies to strengthen encryption technologies.",
+     "src_en": "Reuters and CNBC Arabia"
     }
    ]
   },
@@ -72,22 +72,22 @@
    },
    "items": [
     {
-     "ar": "مارسيل كولر عن عرض الأهلي: لم أتلق أي شيء ملموس، وفي حال وجود عرض رسمي من النادي سنقوم بدراسته ومناقشته.",
+     "ar": "لجنة الحكام في مصر تقر بصحة هدف عدي الدباغ وترفض تحليل أي حالة من مباراة الأهلي وبيراميدز بسبب إدارتها بطاقم حكام أجنبي.",
      "src_ar": "فيل جول",
-     "en": "Marcel Koller on the Al Ahly offer: I have received nothing concrete; if there is an official offer from the club, we will study and discuss it.",
+     "en": "Egypt's referees committee confirms the validity of Adel Al-Dabbagh's goal and refuses to review any incident from the Al Ahly vs Pyramids match because it was officiated by a foreign refereeing crew.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "الدوري الإماراتي: الجزيرة يعزز تقدمه على ضيفه العين بهدفين دون رد في مباراة جارية.",
-     "src_ar": "يلا كورة",
-     "en": "UAE league: Al Jazira extend their lead over Al Ain to 2-0 in a match in progress.",
-     "src_en": "Yallakora"
+     "ar": "الدوري الإماراتي: الجزيرة يتغلب على العين 2-1 في \"كلاسيكو أبوظبي\" ويصبح على بعد نقطة من الصدارة، والوصل يحسم مواجهته مع الوحدة بالنتيجة ذاتها.",
+     "src_ar": "وكالة أنباء الإمارات (وام) والإمارات اليوم",
+     "en": "UAE league: Al Jazira beat Al Ain 2-1 in the 'Abu Dhabi Classico' to move within a point of the summit, while Al Wasl beat Al Wahda by the same score.",
+     "src_en": "Emirates News Agency (WAM) and Emarat Al Youm"
     },
     {
-     "ar": "منتخب المغرب يغادر كأس العالم للناشئين تحت 17 عاماً من ثمن النهائي بالخسارة أمام البرازيل 0-2، والبرازيل تواجه إيطاليا في ربع النهائي.",
-     "src_ar": "beIN سبورتس",
-     "en": "Morocco leave the U-17 World Cup in the round of 16 with a 2-0 loss to Brazil, who face Italy in the quarter-finals.",
-     "src_en": "beIN SPORTS"
+     "ar": "صحيفة سبورت: حمزة عبد الكريم لاعب برشلونة تعرض لإصابة قوية في منطقة الفخذ ستبعده عن الملاعب لعدة أسابيع.",
+     "src_ar": "فيل جول",
+     "en": "Sport newspaper reports Barcelona's Egyptian youngster Hamza Abdel Karim has suffered a strong thigh injury that will keep him out for several weeks.",
+     "src_en": "FilGoal"
     }
    ]
   }
