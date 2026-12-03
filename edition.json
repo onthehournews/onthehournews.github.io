@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T16:00",
+  "id": "2026-12-03T17:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,28 @@
       },
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يحيّي أبناء مصر من القادرين باختلاف في اليوم العالمي للأشخاص ذوي الإعاقة، مؤكداً التزام الدولة بدعمهم وتأهيلهم وتمكينهم، والإعلان عن اكتمال قاموس لغة الإشارة في مصر.",
-          "src_ar": "رئاسة الجمهورية والعربية مصر",
-          "en": "President Abdel Fattah El-Sisi salutes Egypt's 'capable of difference' on the International Day of Persons with Disabilities, stressing the state's commitment to supporting, rehabilitating and empowering them, and announcing the completion of Egypt's sign language dictionary.",
-          "src_en": "Egyptian Presidency and Al Arabiya Egypt"
-        },
-        {
-          "ar": "بحرية الحرس الثوري الإيراني تعلن اشتعال النيران في ناقلة نفط شرقي مضيق هرمز رغم مرافقة مقاتلات أمريكية لها، والجيش الإيراني يعلن إسقاط مسيّرة أمريكية غربي المضيق.",
+          "ar": "أول رحلة جوية مباشرة بين مصر وسوريا منذ سنوات: طائرة تابعة لشركة \"إير كايرو\" المصرية تصل إلى مطار دمشق الدولي قادمة من القاهرة.",
           "src_ar": "الجزيرة",
-          "en": "Iran's Revolutionary Guard navy announces a fire aboard an oil tanker east of the Strait of Hormuz despite US fighter jets escorting it, and the Iranian army announces the downing of an American drone west of the strait.",
+          "en": "The first direct flight between Egypt and Syria in years: a plane belonging to Egypt's Air Cairo arrives at Damascus International Airport from Cairo.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزارة الدفاع السعودية تعلن استشهاد وإصابة ضباط من منتسبي وزارة الدفاع السورية أثناء تدريب بحري مشترك في أحد المعسكرات البحرية بالمملكة، وتشكيل لجنة تحقيق مشتركة مع سوريا للوقوف على أسباب الحادث.",
-          "src_ar": "الجزيرة والعربية عاجل ورويترز",
-          "en": "The Saudi Ministry of Defense announces the death and injury of officers from the Syrian Ministry of Defense during joint naval training at a naval camp in the Kingdom, and the formation of a joint investigation committee with Syria to determine the causes of the accident.",
-          "src_en": "Al Jazeera, Al Arabiya Breaking News and Reuters"
+          "ar": "مصادر يمنية: 9 غارات تستهدف تجمعات حوثية في المخا غربي تعز، وضربات على شبكة اتصالات عسكرية للحوثيين في جبل حشور جنوب مدينة إب.",
+          "src_ar": "العربية عاجل",
+          "en": "Yemeni sources: 9 airstrikes target Houthi gatherings in Mocha west of Taiz, and strikes on a Houthi military communications network in Jabal Hashur south of Ibb.",
+          "src_en": "Al Arabiya Breaking News"
         },
         {
-          "ar": "الجيش الأوكراني يعلن استهداف مصفاة نفط في جمهورية تتارستان الروسية، فيما توقع هجمات روسية قتلى في زابوروجيا وكييف وتستهدف سفينتين في البحر الأسود.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "The Ukrainian army announces it targeted an oil refinery in Russia's Tatarstan republic, while Russian attacks kill people in Zaporizhzhia and Kyiv and target two vessels in the Black Sea.",
-          "src_en": "Sky News Arabia and Al Jazeera"
+          "ar": "زلزال بقوة 5.7 درجات يضرب تركيا، ومسؤولون محليون يؤكدون عدم وقوع خسائر بشرية أو أضرار حتى اللحظة.",
+          "src_ar": "الجزيرة والعربية عاجل وسكاي نيوز عربية ورويترز",
+          "en": "A 5.7-magnitude earthquake strikes Turkey, with local officials confirming no casualties or damage so far.",
+          "src_en": "Al Jazeera, Al Arabiya Breaking News, Sky News Arabia and Reuters"
         },
         {
-          "ar": "الإعلام الأمني العراقي يعلن استكمال انسحاب آخر فرقة عسكرية للجيش من بغداد بعد نحو 20 عاماً من أداء مهامها، وتولي وزارة الداخلية مسؤوليات الأمن الداخلي في المحافظات.",
-          "src_ar": "العربية عاجل وسكاي نيوز عربية",
-          "en": "Iraqi security media announce the completion of the withdrawal of the army's last military division from Baghdad after nearly 20 years of service, with the Ministry of Interior taking over internal security responsibilities in the provinces.",
-          "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+          "ar": "السيول تغرق 67 مخيماً وتودي بحياة طفل جنوبي غزة وفق لجنة طوارئ الشتاء، والمفوضية الأوروبية تؤكد بقاء أكثر من 150 ألف خيمة خارج القطاع بسبب القيود.",
+          "src_ar": "الجزيرة",
+          "en": "Floods submerge 67 camps and kill a child in southern Gaza according to the Winter Emergency Committee, and the European Commission confirms more than 150,000 tents remain outside the Strip due to restrictions.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -52,22 +46,22 @@
       },
       "items": [
         {
-          "ar": "الين الياباني يهبط إلى أدنى مستوى في 4 أشهر مسجلاً 160 يناً للدولار، وسط ترقب لاجتماع ياباني أمريكي قد يمهد لتدخل مشترك لدعم العملة.",
-          "src_ar": "الجزيرة",
-          "en": "The Japanese yen falls to a 4-month low of 160 per dollar, amid anticipation of a Japanese-American meeting that could pave the way for joint intervention to support the currency.",
-          "src_en": "Al Jazeera"
+          "ar": "مجلس إدارة صندوق مصر السيادي للاستثمار والتنمية يقرر تعيين عمرو أبو العينين رئيساً تنفيذياً للصندوق، على أن يتسلم مهام عمله بدءاً من 13 ديسمبر.",
+          "src_ar": "سي إن بي سي عربية ورويترز",
+          "en": "The board of Egypt's Sovereign Fund for Investment and Development appoints Amr Aboul-Enein as CEO, to take up his duties starting 13 December.",
+          "src_en": "CNBC Arabia and Reuters"
         },
         {
-          "ar": "بيانات فورتكسا لتتبع السفن: صادرات النفط من الخليج تجاوزت في نوفمبر 80% من مستواها قبل حرب إيران.",
-          "src_ar": "العربية Business",
-          "en": "Vortexa ship-tracking data: Gulf oil exports in November exceeded 80% of their level before the Iran war.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "الرقابة المالية المصرية: 3 شركات حكومية جديدة تستعد لطرح أسهمها في البورصة، وطرح أول شركة بترول قد يستغرق 7 أو 8 أشهر.",
+          "ar": "البنك المركزي المصري يخفض توقعاته لمتوسط التضخم العام خلال العام المالي الحالي إلى 13%.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's Financial Regulatory Authority: 3 new state-owned companies are preparing to list their shares on the stock exchange, and the first petroleum company listing may take 7 or 8 months.",
+          "en": "The Central Bank of Egypt cuts its average headline inflation forecast for the current fiscal year to 13%.",
           "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "مؤشر مديري المشتريات الرئيسي في قطر يرتفع إلى 46.8 نقطة في نوفمبر مقابل 46.3 في أكتوبر، لكنه يبقى دون مستوى الخمسين الفاصل بين النمو والانكماش.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Qatar's headline PMI rises to 46.8 points in November from 46.3 in October, but remains below the 50 mark separating growth from contraction.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +72,16 @@
       },
       "items": [
         {
-          "ar": "منتخب مصر للسيدات لكرة اليد يهزم منتخب بنين في بطولة كأس الأمم الأفريقية.",
-          "src_ar": "يلا كورة",
-          "en": "Egypt's women's handball national team defeats Benin at the African Nations Championship.",
-          "src_en": "Yallakora"
+          "ar": "قائمة الأهلي لمواجهة أسكو دي كارا التوجولي في الكونفيدرالية الأفريقية: غياب حمزة علاء بنزلة برد حادة وتوفيق محمد وسفيان بنجديدة، وعودة أحمد نبيل كوكا.",
+          "src_ar": "فيل جول ويلا كورة",
+          "en": "Al Ahly's squad to face Togo's ASKO de Kara in the CAF Confederation Cup: Hamza Alaa out with a severe cold along with Tawfik Mohamed and Sofiane Benjdida, and Ahmed Nabil Koka returns.",
+          "src_en": "FilGoal and Yallakora"
+        },
+        {
+          "ar": "انطلاق النسخة الثامنة عشرة من سباق جائزة الاتحاد للطيران الكبرى للفورمولا 1 في أبوظبي وسط ترقب لأرقام قياسية جديدة.",
+          "src_ar": "وكالة أنباء الإمارات (وام)",
+          "en": "The 18th edition of the Etihad Airways Abu Dhabi Formula 1 Grand Prix kicks off in Abu Dhabi amid anticipation of new records.",
+          "src_en": "Emirates News Agency (WAM)"
         }
       ]
     }
