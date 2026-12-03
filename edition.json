@@ -1,95 +1,95 @@
 {
-  "id": "2026-12-03T18:00",
-  "date": {
-    "ar": "الخميس 3 ديسمبر 2026",
-    "en": "Thursday 3 December 2026"
-  },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
-  "sections": [
+ "id": "2026-12-03T19:00",
+ "date": {
+  "ar": "الخميس 3 ديسمبر 2026",
+  "en": "Thursday 3 December 2026"
+ },
+ "uae": "7:00 PM",
+ "cairo": "5:00 PM",
+ "sections": [
+  {
+   "title": {
+    "ar": "",
+    "en": ""
+   },
+   "items": [
     {
-      "title": {
-        "ar": "",
-        "en": ""
-      },
-      "items": [
-        {
-          "ar": "وزير الخارجية بدر عبد العاطي يطالب نظيره الهولندي توم بيريندسن بتوفير السلطات الهولندية الحماية اللازمة والكاملة لمقر السفارة المصرية في لاهاي.",
-          "src_ar": "العربية مصر",
-          "en": "Foreign Minister Badr Abdelatty asks his Dutch counterpart Tom Berendsen for the Dutch authorities to provide the necessary and full protection for the Egyptian embassy headquarters in The Hague.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "ترامب عبر تروث سوشيال: نوجه ضربات قاصمة لإيران من خلال فرض أقوى حصار بحري في التاريخ دون حاجة لاستخدام قوة عسكرية كبيرة، ويمكننا إنهاء الحرب معها بسرعة كبيرة، نافياً ما ذكرته واشنطن بوست عن سعيه لاستبدال وزير الحرب بيت هيغسيث ومؤكداً رضاه التام عن أدائه.",
-          "src_ar": "الجزيرة والعربية عاجل وسكاي نيوز عربية",
-          "en": "Trump via Truth Social: We are dealing crushing blows to Iran through the strongest naval blockade in history without the need to use major military force, and we can end the war with it very quickly, denying a Washington Post report that he seeks to replace War Secretary Pete Hegseth and affirming full satisfaction with his performance.",
-          "src_en": "Al Jazeera, Al Arabiya Breaking News and Sky News Arabia"
-        },
-        {
-          "ar": "غارات جوية مكثفة تستهدف محافظات صنعاء وتعز وإب، تزامناً مع أنباء عن قصف مدفعي وصاروخي على مناطق حدودية في صعدة، والقوات الحكومية اليمنية تنشر مشاهد قالت إنها لاستهداف مواقع وتحركات للحوثيين جنوبي مأرب.",
-          "src_ar": "الجزيرة",
-          "en": "Intensive airstrikes target the governorates of Sanaa, Taiz and Ibb, coinciding with reports of artillery and missile shelling on border areas in Saada, and Yemeni government forces release footage they said shows strikes on Houthi sites and movements in southern Marib.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وزارة الصحة في قطاع غزة تعلن توقف المولد الكهربائي الرئيسي في محطة الإسعاف المركزية نتيجة نفاد الوقود، وتوقف محطة الأكسجين المركزية عن الإنتاج.",
-          "src_ar": "الجزيرة",
-          "en": "Gaza's Health Ministry announces the main generator at the central ambulance station has stopped due to fuel depletion, and the central oxygen station has halted production.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الجيش الإسرائيلي يعلن اغتيال قياديين اثنين في حماس شاركا في هجوم السابع من أكتوبر، بغارتين على النصيرات وجباليا.",
-          "src_ar": "سكاي نيوز عربية والعربية عاجل",
-          "en": "The Israeli army announces the assassination of two Hamas leaders who participated in the October 7 attack, in two strikes on Nuseirat and Jabalia.",
-          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
-        }
-      ]
+     "ar": "أربعة مسؤولين سوريين لرويترز: غارة جوية شنها الحوثيون قتلت عدداً من كبار الضباط العسكريين السوريين المنتشرين ضمن مهمة في السعودية.",
+     "src_ar": "رويترز",
+     "en": "Four Syrian officials tell Reuters that an airstrike carried out by the Houthis killed a number of senior Syrian military officers deployed on a mission in Saudi Arabia.",
+     "src_en": "Reuters"
     },
     {
-      "title": {
-        "ar": "اقتصاد",
-        "en": "Economy"
-      },
-      "items": [
-        {
-          "ar": "البتكوين تعمق خسائرها إلى 13.66% متداولة عند 51 ألف دولار، متجهة لتكبد أكبر خسارة يومية منذ نوفمبر 2022.",
-          "src_ar": "العربية Business والجزيرة",
-          "en": "Bitcoin deepens its losses to 13.66%, trading at $51,000 and heading for its biggest daily loss since November 2022.",
-          "src_en": "Al Arabiya Business and Al Jazeera"
-        },
-        {
-          "ar": "تونس تخطط لتوسيع مطار تونس قرطاج الدولي بتكلفة مليار دولار، بهدف رفع طاقته الاستيعابية السنوية من 5 ملايين إلى 18.5 مليون مسافر.",
-          "src_ar": "سي إن بي سي عربية ورويترز",
-          "en": "Tunisia plans to expand Tunis-Carthage International Airport at a cost of $1 billion, aiming to raise its annual capacity from 5 million to 18.5 million passengers.",
-          "src_en": "CNBC Arabia and Reuters"
-        }
-      ]
+     "ar": "وزارة الخارجية القطرية تدين اعتداء جماعة الحوثي على مدينة الرياض الذي أصاب 4 أشخاص، وتؤكد تضامنها مع السعودية ووقوفها إلى جانبها في ما تتخذه من إجراءات للحفاظ على أمنها.",
+     "src_ar": "الجزيرة",
+     "en": "Qatar's Foreign Ministry condemns the Houthi attack on Riyadh that injured 4 people, affirming its solidarity with Saudi Arabia and its support for the measures it takes to preserve its security.",
+     "src_en": "Al Jazeera"
     },
     {
-      "title": {
-        "ar": "رياضة",
-        "en": "Sport"
-      },
-      "items": [
-        {
-          "ar": "الدوري المصري: فاركو ينهي شوطه الأول متقدماً على الإسماعيلي بهدفين دون رد.",
-          "src_ar": "فيل جول",
-          "en": "Egyptian league: Pharco end their first half leading Ismaily 2-0.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "أكثر من نصف مليون طلب في 6 دقائق: مباراة الزمالك ومولودية الجزائر في دوري أبطال أفريقيا تسجل رقماً قياسياً في الطلب على التذاكر.",
-          "src_ar": "يلا كورة",
-          "en": "More than half a million requests in 6 minutes: Zamalek's CAF Champions League match against Mouloudia Algiers sets a ticket-demand record.",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "برشلونة يعلن تعرض لامين يامال لإصابة عضلية في الفخذ اليمنى، على أن يعود للتدريبات بعد عطلة الميلاد.",
-          "src_ar": "beIN سبورتس وفيل جول ويلا كورة",
-          "en": "Barcelona announce Lamine Yamal has suffered a muscle injury in his right thigh, and will return to training after the Christmas break.",
-          "src_en": "beIN SPORTS, FilGoal and Yallakora"
-        }
-      ]
+     "ar": "فلاي دبي تستأنف رحلاتها إلى إسرائيل بعد أكثر من شهرين من تعليقها، عقب ما وصفته الإمارات بأنه محاولة لتنفيذ هجوم انتحاري من مساعد طيار يعمل لدى الشركة.",
+     "src_ar": "رويترز",
+     "en": "flydubai resumes its flights to Israel after more than two months of suspension, following what the UAE described as an attempted suicide attack by a first officer working for the airline.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "وزارة الدفاع الروسية تعلن استهداف محطات كهرباء ومركز لمعالجة البيانات يعمل لصالح الجيش الأوكراني في كييف، فيما تطال ضربات روسية خاركيف.",
+     "src_ar": "العربية عاجل ورويترز",
+     "en": "Russia's Defense Ministry announces it targeted power stations and a data-processing center working for the Ukrainian army in Kyiv, while Russian strikes hit Kharkiv.",
+     "src_en": "Al Arabiya Breaking News and Reuters"
+    },
+    {
+     "ar": "المتحدث باسم الدفاع المدني في غزة: لم نتمكن من تلبية معظم نداءات الاستغاثة خلال المنخفض الجوي بسبب نقص الإمكانات والمعدات.",
+     "src_ar": "الجزيرة",
+     "en": "Gaza's civil defense spokesman: We were unable to answer most distress calls during the weather depression due to a lack of capabilities and equipment.",
+     "src_en": "Al Jazeera"
     }
-  ]
+   ]
+  },
+  {
+   "title": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "items": [
+    {
+     "ar": "الحكومة المصرية تستهدف دعم تحول 5 شركات ناشئة على الأقل إلى شركات مليارية خلال السنوات الخمس المقبلة عبر مبادرة \"دولة الابتكار\" وبرنامج \"قمم\" وصندوق لتمويل الشركات الناشئة بمساهمات محلية وأجنبية.",
+     "src_ar": "العربية Business",
+     "en": "The Egyptian government targets helping at least 5 startups become billion-dollar companies over the next five years through the 'Nation of Innovation' initiative, the 'Qimam' program and a startup fund with local and foreign contributions.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "طلبات إعانة البطالة الأميركية الجديدة تنخفض 10 آلاف طلب إلى 181 ألفاً الأسبوع الماضي، بأكثر مما كان متوقعاً، في إشارة إلى استقرار سوق العمل.",
+     "src_ar": "العربية Business",
+     "en": "New US jobless claims fell by 10,000 to 181,000 last week, more than expected, in a sign of a stable labor market.",
+     "src_en": "Al Arabiya Business"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "items": [
+    {
+     "ar": "النادي الأهلي يعلن رفض المحكمة الفيدرالية السويسرية الطعن المقدم من بيراميدز على حكم المحكمة الرياضية الدولية \"كاس\"، بأحقية الأهلي في لقب الدوري موسم 2024-2025.",
+     "src_ar": "العربية مصر وفيل جول ويلا كورة",
+     "en": "Al Ahly announces the Swiss Federal Court has rejected Pyramids' appeal against the Court of Arbitration for Sport ruling confirming Al Ahly's right to the 2024-2025 league title.",
+     "src_en": "Al Arabiya Egypt, FilGoal and Yallakora"
+    },
+    {
+     "ar": "الدوري المصري: فاركو يفوز على الإسماعيلي بهدفين دون رد، ليتجمد رصيد الإسماعيلي عند 14 نقطة في المركز السادس عشر.",
+     "src_ar": "فيل جول ويلا كورة",
+     "en": "Egyptian league: Pharco beat Ismaily 2-0, leaving Ismaily 16th on 14 points.",
+     "src_en": "FilGoal and Yallakora"
+    },
+    {
+     "ar": "مدرب الزمالك معتمد جمال قبل مواجهة مولودية الجزائر في دوري أبطال أفريقيا: مواجهة المولودية أصعب من الإفريقي، وهدفنا الفوز بكل بطولة نشارك بها.",
+     "src_ar": "العربية مصر ويلا كورة",
+     "en": "Zamalek coach Moatamed Gamal before facing Algeria's Mouloudia in the CAF Champions League: the Mouloudia clash is tougher than the previous round, and our goal is to win every competition we enter.",
+     "src_en": "Al Arabiya Egypt and Yallakora"
+    }
+   ]
+  }
+ ]
 }
