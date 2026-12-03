@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T09:00",
+  "id": "2026-12-03T10:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "title": {
@@ -14,28 +14,28 @@
       },
       "items": [
         {
-          "ar": "رئيس البرلمان الإيراني محمد باقر قاليباف يحذر من أن منع إيران من تصدير نفطها يعني عجز دول المنطقة عن تصدير نفطها أيضاً مع استمرار الحصار الأميركي وتوالي حوادث الناقلات في مضيق هرمز، وتتوعد طهران بتدمير البنية التحتية للطاقة في المنطقة إذا تعرضت منشآتها لهجوم.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "Iranian parliament speaker Mohammad Bagher Qalibaf warns that preventing Iran from exporting its oil means regional countries will also be unable to export theirs, as the US blockade continues and tanker incidents multiply in the Strait of Hormuz, and Tehran threatens to destroy regional energy infrastructure if its own facilities are attacked.",
-          "src_en": "Al Jazeera and Reuters"
+          "ar": "الدفاع الروسية تعلن تدمير 918 مسيّرة أوكرانية فوق عدة مناطق ليلاً، وعمدة موسكو يقول إن 520 مسيّرة استهدفت العاصمة وضواحيها منذ مساء أمس، دُمّرت 66 منها وأُسقط الباقي بعيداً عن المدينة.",
+          "src_ar": "سكاي نيوز عربية والعربية والجزيرة عن تاس",
+          "en": "The Russian Defense Ministry announces the destruction of 918 Ukrainian drones over several regions overnight, and Moscow's mayor says 520 drones targeted the capital and its suburbs since yesterday evening, 66 of which were destroyed and the rest downed away from the city.",
+          "src_en": "Sky News Arabia, Al Arabiya and Al Jazeera, citing TASS"
         },
         {
-          "ar": "جماعة الحوثيين تعلن تعرض صنعاء وتعز و8 محافظات يمنية أخرى لغارات جوية خلال الساعات الأربع والعشرين الماضية.",
-          "src_ar": "الجزيرة",
-          "en": "The Houthi group announces that Sanaa, Taiz and 8 other Yemeni provinces came under airstrikes over the past 24 hours.",
-          "src_en": "Al Jazeera"
+          "ar": "السلطات الأوكرانية: مقتل 6 أشخاص جراء هجمات روسية استهدفت مدينة زابوريجيا ومحيطها.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Ukrainian authorities: 6 people killed in Russian attacks targeting the city of Zaporizhzhia and its surroundings.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "الولايات المتحدة تهدد بوقف تمويل وكالة الأغذية التابعة للأمم المتحدة بسبب تعيين متنازع عليه.",
-          "src_ar": "رويترز",
-          "en": "The United States threatens to withhold funding from the UN food agency over a disputed appointment.",
-          "src_en": "Reuters"
+          "ar": "الدفاع الروسية تعلن استهداف سفينتي شحن تحملان أسلحة في البحر الأسود.",
+          "src_ar": "العربية",
+          "en": "The Russian Defense Ministry announces it targeted two cargo ships carrying weapons in the Black Sea.",
+          "src_en": "Al Arabiya"
         },
         {
-          "ar": "إندونيسيا: مقتل 6 أشخاص بينهم ضابط شرطة بعد احتجاجات بذكرى إعلان استقلال بابوا الغربية شرقي البلاد، بحسب ما أعلنته الشرطة.",
-          "src_ar": "الجزيرة",
-          "en": "Indonesia: 6 people killed, including a police officer, after protests marking the anniversary of West Papua's declaration of independence in the country's east, according to police.",
-          "src_en": "Al Jazeera"
+          "ar": "الولايات المتحدة تحث مواطنيها في الكويت والشرق الأوسط على توخي اليقظة وسط تصاعد التهديدات الأمنية المرتبطة بإيران وقوات الحوثيين.",
+          "src_ar": "جلف نيوز",
+          "en": "The United States urges its citizens in Kuwait and the Middle East to stay vigilant amid rising security threats linked to Iran and Houthi forces.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -46,21 +46,27 @@
       },
       "items": [
         {
-          "ar": "انخفاض مؤشر مديري المشتريات في السعودية إلى 52.3 نقطة في نوفمبر مسجلاً أدنى مستوى في 7 أشهر، بينما استقر المؤشر في الكويت عند 52.9 نقطة مع ارتفاع الإنتاج للشهر الخامس على التوالي.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi Arabia's purchasing managers' index falls to 52.3 points in November, its lowest in 7 months, while Kuwait's index holds steady at 52.9 points with output rising for a fifth consecutive month.",
-          "src_en": "CNBC Arabia"
+          "ar": "مؤشر مديري المشتريات في مصر يتراجع إلى 46.4 نقطة في نوفمبر مع تسارع انكماش نشاط القطاع الخاص غير النفطي وهبوط الطلبات الجديدة بأسرع وتيرة منذ 4 سنوات.",
+          "src_ar": "الشرق بلومبرغ مصر وسي إن بي سي عربية",
+          "en": "Egypt's purchasing managers' index falls to 46.4 points in November as non-oil private sector contraction accelerates and new orders fall at their fastest pace in 4 years.",
+          "src_en": "Asharq Bloomberg Egypt and CNBC Arabia"
         },
         {
-          "ar": "أسعار النفط تستقر في تعاملات الخميس وسط تصاعد المخاوف بشأن الإمدادات من الشرق الأوسط: برنت عند 95.28 دولاراً للبرميل وغرب تكساس الوسيط عند 86.98 دولاراً.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices steady in Thursday trading amid rising concerns over Middle East supplies: Brent at $95.28 a barrel and WTI at $86.98.",
-          "src_en": "CNBC Arabia"
+          "ar": "مصر تعتزم زيادة معدلات تكرير النفط 19.6% في الربع الأول من 2027.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt plans to raise oil refining rates by 19.6% in the first quarter of 2027.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "«أوبن إيه آي» تتراجع عن خطتها لقطع وصول «جروك بيلد» المملوكة لـ«سبيس إكس» إلى نماذجها.",
+          "ar": "ارتفاع أسعار السكر في مصر 30% ليسجل الطن 26 ألف جنيه من المصنع.",
+          "src_ar": "العربية مصر",
+          "en": "Sugar prices in Egypt rise 30%, with the ton recording 26,000 pounds ex-factory.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "رويترز عن مصادر: «إكسون موبيل» تفحص مشروعاً نفطياً كبيراً في فنزويلا تملك روسيا حصة فيه.",
           "src_ar": "رويترز",
-          "en": "OpenAI reverses its plan to cut SpaceX-owned Grok Build's access to its models.",
+          "en": "Reuters, citing sources: Exxon Mobil inspects a large oil project in Venezuela in which Russia holds a stake.",
           "src_en": "Reuters"
         }
       ]
