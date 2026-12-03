@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T20:00",
+ "id": "2026-12-03T21:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "8:00 PM",
- "cairo": "6:00 PM",
+ "uae": "9:00 PM",
+ "cairo": "7:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "مجلس الوزراء يعلن تصدر مصر الدول العربية في مؤشر الثقة والقبول لاستخدام أنظمة الذكاء الاصطناعي، وفق دراسة عالمية لجامعة ملبورن بالتعاون مع KPMG.",
-     "src_ar": "العربية مصر",
-     "en": "The Egyptian cabinet announces Egypt tops Arab countries in the index of trust and acceptance of AI systems, per a global study by the University of Melbourne with KPMG.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "القيادة المركزية الأميركية تؤكد مواصلة فرض حصار صارم على السفن التجارية التي تحاول دخول موانئ إيران أو مغادرتها، وإجبار 163 سفينة على تغيير مسارها حتى الثالث من ديسمبر، فيما نقلت وكالة مهر عن الجيش الإيراني إسقاط مسيرة أميركية في المنطقة الوسطى وتأكيد نائب منسق الجيش أن طهران كانت وما زالت مستعدة للحرب.",
+     "src_ar": "الجزيرة",
+     "en": "US Central Command affirms it continues to enforce a strict blockade on commercial ships trying to enter or leave Iranian ports, forcing 163 vessels to change course by December 3, while Mehr agency quotes the Iranian army as saying it downed a US drone in the central region and its deputy coordinator affirming Tehran was and remains ready for war.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "مصرف الإمارات المركزي يرصد مخالفات لإجراءات مكافحة غسل الأموال وتمويل الإرهاب في فروع \"يونايتد بنك ليمتد\" الباكستاني بالدولة بعد تفتيش خاص، ويلزم البنك بإجراءات قانونية بحق موظفين على صلة بالمخالفات، مع استمرار عمل الفروع بشكل طبيعي.",
-     "src_ar": "وكالة أنباء الإمارات (وام) ورويترز وجلف نيوز",
-     "en": "The UAE Central Bank uncovers anti-money-laundering and terror-financing procedural violations at the UAE branches of Pakistan's United Bank Limited after a special inspection, obliging the bank to take legal action against implicated employees, while branches continue to operate normally.",
-     "src_en": "Emirates News Agency (WAM), Reuters and Gulf News"
+     "ar": "جماعة الحوثي تعلن استهداف مطار الملك خالد و\"هدفاً حساساً\" في الرياض ومحطة ضخ في خط أنابيب النفط السعودي وقواعد عسكرية في جازان وعسير ومحطة كهرباء الشقيق جنوب غرب المملكة، وتؤكد وقوع أضرار.",
+     "src_ar": "سكاي نيوز عربية والجزيرة",
+     "en": "The Houthis announce targeting King Khalid Airport and a 'sensitive target' in Riyadh, a pumping station on the Saudi oil pipeline, military bases in Jazan and Asir and the Al-Shuqaiq power station in the southwest of the Kingdom, affirming damage was caused.",
+     "src_en": "Sky News Arabia and Al Jazeera"
     },
     {
-     "ar": "القوات الحكومية اليمنية تعلن خوض مواجهات ضارية ضد الحوثيين في مأرب وإسقاط مسيرات انتحارية وتدمير منصة صواريخ وأسلحة ثقيلة في تعز، مع تحييد 327 من قيادات وعناصر الميليشيا في 1021 عملية استهداف.",
-     "src_ar": "الجزيرة والعربية عاجل",
-     "en": "Yemen's government forces announce fierce clashes with the Houthis in Marib, downing suicide drones and destroying a missile platform and heavy weapons in Taiz, with 327 militia leaders and members neutralized in 1,021 targeting operations.",
-     "src_en": "Al Jazeera and Al Arabiya Breaking News"
+     "ar": "خالد بن محمد بن زايد يلتقي رئيس مجموعة البنك الدولي ويبحثان آفاق تعزيز التعاون الاقتصادي والتنموي ودور الاستثمار والابتكار في تعزيز التنويع الاقتصادي.",
+     "src_ar": "وكالة أنباء الإمارات (وام)",
+     "en": "Khaled bin Mohamed bin Zayed meets the president of the World Bank Group; they discuss prospects for strengthening economic and development cooperation and the role of investment and innovation in economic diversification.",
+     "src_en": "Emirates News Agency (WAM)"
     },
     {
-     "ar": "عمدة كييف يعلن فرض حالة الحداد العام غداً عقب ارتفاع حصيلة ضحايا الضربات الروسية التي استهدفت مناطق عدة في المدينة.",
-     "src_ar": "الجزيرة ورويترز",
-     "en": "Kyiv's mayor declares a day of public mourning tomorrow after the death toll from Russian strikes that hit several areas of the city rose.",
-     "src_en": "Al Jazeera and Reuters"
+     "ar": "وزير خارجية ألمانيا: استهداف سفارتنا في كييف هدفه نشر الخوف.",
+     "src_ar": "العربية عاجل",
+     "en": "Germany's foreign minister: the targeting of our embassy in Kyiv aims to spread fear.",
+     "src_en": "Al Arabiya Breaking News"
     },
     {
-     "ar": "موسكو تستدعي سفيري فرنسا وبريطانيا بعد اتهام الكرملين للبلدين بالتخطيط لحرب نووية ضد روسيا.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية",
-     "en": "Moscow summons the ambassadors of France and Britain after the Kremlin accused the two countries of planning a nuclear war against Russia.",
-     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
+     "ar": "فرنسا توجه الاتهام للواء السوري السابق في نظام الأسد بسام الحسن على خلفية الهجوم الكيميائي بالغوطة، والنيابة الفرنسية لمكافحة الإرهاب تؤكد فتح تحقيق معه في شبهات التواطؤ في جرائم حرب مع بقائه قيد الاحتجاز.",
+     "src_ar": "الجزيرة وسكاي نيوز عربية والعربية عاجل",
+     "en": "France charges former Assad-regime general Bassam Al-Hassan over the Ghouta chemical attack; the French anti-terror prosecutor confirms an investigation into complicity in war crimes, with Al-Hassan remaining in custody.",
+     "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya Breaking News"
     }
    ]
   },
@@ -52,16 +52,16 @@
    },
    "items": [
     {
-     "ar": "مصر وإيطاليا توقعان اتفاقية الشريحة الرابعة من برنامج مبادلة الديون من أجل التنمية بقيمة 7 ملايين يورو.",
+     "ar": "مصر ترجئ تطبيق البرنامج الوطني للتحول الاقتصادي إلى مطلع 2027.",
      "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Egypt and Italy sign the fourth-tranche agreement of the debt-swap-for-development program, worth 7 million euros.",
+     "en": "Egypt postpones implementation of the National Economic Transformation Program to early 2027.",
      "src_en": "Asharq Bloomberg Egypt"
     },
     {
-     "ar": "رئيس إنفيديا جنسن هوانغ يقر خلال شهادته أمام الكونغرس بتهريب رقائق إلكترونية حساسة من إنتاج الشركة إلى الخارج، فيما تراجعت الأسهم الأميركية بقيادة إنفيديا وسط مخاوف من تهديد الذكاء الاصطناعي لأرباح التكنولوجيا.",
-     "src_ar": "سكاي نيوز عربية والعربية Business وCNBC عربية",
-     "en": "Nvidia CEO Jensen Huang admits in testimony before Congress that sensitive chips made by the company were smuggled abroad, while US stocks fell led by Nvidia amid fears AI threatens tech profits.",
-     "src_en": "Sky News Arabia, Al Arabiya Business and CNBC Arabia"
+     "ar": "مصر تواجه التزامات بالعملة الأجنبية بقيمة 31.83 مليار دولار خلال الفترة من سبتمبر 2026 حتى أغسطس 2027، وفق بيانات البنك المركزي.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt faces foreign-currency obligations worth $31.83 billion between September 2026 and August 2027, according to central bank data.",
+     "src_en": "Al Arabiya Egypt"
     }
    ]
   },
@@ -72,22 +72,22 @@
    },
    "items": [
     {
-     "ar": "مصدر ليلا كورة: الاتحاد الدولي للكرة الطائرة يوقف قيد نادي الزمالك بسبب مستحقات اللاعب كاتيتش.",
+     "ar": "مارسيل كولر عن عرض الأهلي: لم أتلق أي شيء ملموس، وفي حال وجود عرض رسمي من النادي سنقوم بدراسته ومناقشته.",
+     "src_ar": "فيل جول",
+     "en": "Marcel Koller on the Al Ahly offer: I have received nothing concrete; if there is an official offer from the club, we will study and discuss it.",
+     "src_en": "FilGoal"
+    },
+    {
+     "ar": "الدوري الإماراتي: الجزيرة يعزز تقدمه على ضيفه العين بهدفين دون رد في مباراة جارية.",
      "src_ar": "يلا كورة",
-     "en": "A source tells Yallakora the International Volleyball Federation has suspended Zamalek's player registration over dues owed to player Katich.",
+     "en": "UAE league: Al Jazira extend their lead over Al Ain to 2-0 in a match in progress.",
      "src_en": "Yallakora"
     },
     {
-     "ar": "الدوري الإماراتي: الجزيرة يتقدم على ضيفه العين بهدف دون رد في مباراة جارية.",
-     "src_ar": "يلا كورة",
-     "en": "UAE league: Al Jazira lead Al Ain 1-0 in a match in progress.",
-     "src_en": "Yallakora"
-    },
-    {
-     "ar": "عبد الرزاق حمد الله ينهي احتكار عمر السومة لصدارة هدافي الدوري السعودي عبر التاريخ بضربة رأس.",
-     "src_ar": "يلا كورة",
-     "en": "Abderrazak Hamdallah ends Omar Al-Somah's monopoly of the Saudi league's all-time top-scorer spot with a header.",
-     "src_en": "Yallakora"
+     "ar": "منتخب المغرب يغادر كأس العالم للناشئين تحت 17 عاماً من ثمن النهائي بالخسارة أمام البرازيل 0-2، والبرازيل تواجه إيطاليا في ربع النهائي.",
+     "src_ar": "beIN سبورتس",
+     "en": "Morocco leave the U-17 World Cup in the round of 16 with a 2-0 loss to Brazil, who face Italy in the quarter-finals.",
+     "src_en": "beIN SPORTS"
     }
    ]
   }
