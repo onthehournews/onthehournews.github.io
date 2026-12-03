@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T11:00",
+  "id": "2026-12-03T12:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "title": {
@@ -14,22 +14,28 @@
       },
       "items": [
         {
-          "ar": "وزير الخزانة الأميركي: حملة واشنطن لعزل إيران اقتصادياً الأكبر من نوعها، وتداعياتها أجبرت طهران على خفض رواتب الموظفين 30% وتقنين الكهرباء والتدفئة.",
+          "ar": "وزارة السياحة والآثار تتسلم قطعتين أثريتين مستردتين من المملكة المتحدة، في مراسم أُقيمت الثلاثاء ضمن جهود الدولة لاستعادة الآثار المهربة إلى الخارج وبالتنسيق مع السفارة المصرية في لندن.",
+          "src_ar": "العربية مصر",
+          "en": "The Ministry of Tourism and Antiquities receives two recovered antiquities from the United Kingdom, in a ceremony held on Tuesday as part of the state's efforts to recover smuggled antiquities, in coordination with the Egyptian embassy in London.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "القوات الحكومية اليمنية تعلن تنفيذ غارات جوية دقيقة ومكثفة استهدفت مواقع وإمدادات وتمركزات للحوثيين في جبهات محافظتي لحج وتعز.",
           "src_ar": "الجزيرة",
-          "en": "The US Treasury Secretary says Washington's campaign to isolate Iran economically is the largest of its kind, and its repercussions have forced Tehran to cut government employee salaries by 30% and ration electricity and heating.",
+          "en": "Yemeni government forces announce precise and intensive airstrikes targeting Houthi positions, supplies and deployments on the Lahij and Taiz fronts.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رئيس الدولة وحكام الإمارات يوقّعون الوثيقة الوطنية لسردية الاتحاد، لتكون مرجعية وطنية موحدة وموثوقة لقصة قيام دولة الإمارات تحفظ الذاكرة الوطنية وتوثّق رؤية الشيخ زايد ودوره مع الحكام في قيام الاتحاد.",
-          "src_ar": "وكالة أنباء الإمارات (وام) وجلف نيوز",
-          "en": "The UAE President and the Rulers of the Emirates sign the National Document on the Narrative of the Union, as a unified and trusted national reference for the story of the UAE's founding that preserves national memory and documents Sheikh Zayed's vision and role with his fellow Rulers in establishing the Union.",
-          "src_en": "Emirates News Agency (WAM) and Gulf News"
+          "ar": "6 نواب من حزب «بياحد» يعلنون مواصلة المفاوضات لتشكيل حكومة إسرائيلية برئاسة آيزنكوت رغم قرار رئيس الحزب بينيت، وسط تقديرات بأن آيزنكوت سيطلب تمديد مهلة تشكيل الحكومة أسبوعين إضافيين.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "6 lawmakers from the Beyahad party announce they will continue negotiations to form an Israeli government under Eisenkot despite party leader Bennett's decision, amid estimates that Eisenkot will seek a two-week extension of the government-formation deadline.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "لجنة طوارئ الشتاء في غزة: تضرر 67 موقعاً ومخيماً للنازحين جراء تجمعات المياه والسيول ما أثر على نحو 5 آلاف أسرة، مع غرق نحو 20 ألف خيمة وأقسام داخل المستشفيات، والمنخفض الجوي يهدد حياة أكثر من مليون ونصف مليون فلسطيني.",
-          "src_ar": "الجزيرة",
-          "en": "Gaza's winter emergency committee: 67 displacement sites and camps damaged by water pooling and floods, affecting about 5,000 families, with some 20,000 tents flooded and hospital sections swamped, as the depression threatens the lives of more than one and a half million Palestinians.",
-          "src_en": "Al Jazeera"
+          "ar": "مسؤولون: عدد القتلى جراء الاحتجاجات التي تحولت إلى أعمال شغب في عدة مناطق ببابوا في إندونيسيا يرتفع إلى 10، مع استمرار التوترات.",
+          "src_ar": "رويترز",
+          "en": "Officials: the death toll from protests that turned into riots in several areas of Papua, Indonesia, rises to 10, amid continuing tensions.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -40,28 +46,22 @@
       },
       "items": [
         {
-          "ar": "مسؤول مصري: «بترومين» السعودية تعتزم استثمار 2.5 مليار جنيه في مصر خلال 2027.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "An Egyptian official: Saudi Arabia's Petromin plans to invest 2.5 billion pounds in Egypt during 2027.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "أسعار النفط تتراجع بعد مكاسب استمرت ثلاثة أيام: برنت يهبط 0.8% إلى 94.57 دولاراً للبرميل وغرب تكساس الوسيط يتراجع أيضاً، وسط مخاوف بشأن إمدادات الشرق الأوسط.",
+          "ar": "الرئيس التنفيذي لوحدة الشركات المملوكة للدولة في مصر يتوقع طرح شركة جديدة من قطاع الصناعات المعدنية في البورصة خلال يناير، ويقول إنه يحلم برؤية البنك الأهلي وبنك مصر على شاشة التداول.",
           "src_ar": "العربية Business",
-          "en": "Oil prices fall after three days of gains: Brent down 0.8% to $94.57 a barrel and WTI also lower, amid concerns over Middle East supplies.",
+          "en": "The CEO of Egypt's state-owned companies unit expects a new metal-industries company to list on the stock exchange in January, and says he dreams of seeing the National Bank of Egypt and Banque Misr on the trading screen.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أسعار البتكوين تتراجع 5% إلى مستويات 56 ألف دولار.",
+          "ar": "المصارف السعودية تمنح قروضاً عقارية تتجاوز 261 مليار دولار بنهاية الربع الثالث.",
           "src_ar": "العربية Business",
-          "en": "Bitcoin prices fall 5% to around $56,000.",
+          "en": "Saudi banks grant mortgage loans exceeding $261 billion by the end of the third quarter.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "كوريا الجنوبية توافق على زيادة قياسية في ميزانية العام المقبل إلى 619 مليار دولار.",
-          "src_ar": "العربية Business",
-          "en": "South Korea approves a record budget increase to $619 billion for next year.",
-          "src_en": "Al Arabiya Business"
+          "ar": "مسح: عجز الميزان السياحي لقطر يتسع خلال النصف الأول من 2026 إلى نحو 12.3 مليار ريال، مع تفوق إنفاق سكان البلاد على السياحة في الخارج على إيرادات الزوار القادمين.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "A survey shows Qatar's tourism balance deficit widening to about 12.3 billion riyals in the first half of 2026, as residents' spending on travel abroad continues to outpace revenue from incoming visitors.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
