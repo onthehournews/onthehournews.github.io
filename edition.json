@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T01:00",
+ "id": "2026-12-04T02:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "1:00 AM",
- "cairo": "11:00 PM",
+ "uae": "2:00 AM",
+ "cairo": "12:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "تدفقات جديدة للأموال الساخنة تدخل السوق المصرية.",
+     "ar": "الداخلية المصرية تكشف ملابسات فيديو تسلق أحد الأشخاص تمثالاً من تماثيل الكباش بميدان التحرير وإضرامه النيران في قطعة قماش كانت بحوزته، والفحص أظهر أن الشخص يعاني اضطراباً.",
      "src_ar": "العربية مصر",
-     "en": "New hot-money inflows enter the Egyptian market.",
+     "en": "Egypt's Interior Ministry reveals the details of a video showing a person climbing one of the ram statues in Tahrir Square and setting fire to a piece of cloth he had with him; examination showed the person suffers from a disorder.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "هزاع بن زايد يشهد عرض \"بالعز معمورة\" بمناسبة عيد الاتحاد الـ55.",
-     "src_ar": "وكالة أنباء الإمارات (وام)",
-     "en": "Hazza bin Zayed attends the \"Bil Ezz Mamoura\" show on the occasion of the 55th Eid Al Etihad.",
-     "src_en": "Emirates News Agency (WAM)"
-    },
-    {
-     "ar": "وزير الخارجية الألماني يوهان فاديفول، رداً على قصف روسيا محيط سفارة برلين في كييف: يجب أن تعلم روسيا أننا لن نرضخ للترهيب لا الآن ولا في المستقبل.",
+     "ar": "بعد 100 يوم على وصف طهران بـ\"المنبوذ الاقتصادي\"، تساؤلات حول ما إذا كانت واشنطن قد نجحت في كسر إرادة إيران.",
      "src_ar": "الجزيرة",
-     "en": "German Foreign Minister Johann Wadephul, responding to Russia's shelling of the area around Berlin's embassy in Kyiv: Russia must know that we will not bow to intimidation, not now and not in the future.",
+     "en": "One hundred days after Tehran was dubbed the \"economic outcast\", questions over whether Washington has succeeded in breaking Iran's will.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الحكومة اللبنانية تحيل قضية شاحنة المتفجرات إلى المجلس العدلي وحزب الله يرفض القرار.",
-     "src_ar": "الجزيرة",
-     "en": "The Lebanese government refers the explosives truck case to the Judicial Council, and Hezbollah rejects the decision.",
-     "src_en": "Al Jazeera"
+     "ar": "\"سالك\" دبي تتيح التجديد الآلي لإعفاءات رسوم العبور لأصحاب الهمم بما يضمن خدمة أكثر سلاسة واستقلالية.",
+     "src_ar": "جلف نيوز",
+     "en": "Dubai's Salik introduces automated toll-fee exemption renewals for People of Determination, ensuring smoother service and greater independence.",
+     "src_en": "Gulf News"
     },
     {
-     "ar": "غوتيريش يندد بضربة بطائرة مسيّرة استهدفت مبنى يقيم فيه موظفون في الأمم المتحدة وعاملون في منظمات إغاثة دولية بمدينة نيالا في السودان، ويطالب بمحاسبة المسؤولين عن الهجمات على العاملين في المجال الإنساني.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Guterres condemns a drone strike that targeted a building housing UN staff and international relief workers in Nyala, Sudan, and calls for accountability for attacks on humanitarian workers.",
-     "src_en": "Sky News Arabia"
+     "ar": "ألمانيا تقدم احتجاجاً لدى السفير الروسي على الهجوم \"الخطير والاستفزازي\" قرب سفارتها في كييف.",
+     "src_ar": "رويترز",
+     "en": "Germany lodges a protest with the Russian envoy over the \"dangerous, provocative\" attack near its embassy in Kyiv.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "حزب \"يشار\" الإسرائيلي: آيزنكوت وشركاؤه مستعدون لتشكيل حكومة جديدة في أقرب وقت ممكن.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية",
+     "en": "Israel's Yashar party: Eisenkot and his partners are ready to form a new government as soon as possible.",
+     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
     }
    ]
   },
@@ -52,16 +52,16 @@
    },
    "items": [
     {
-     "ar": "\"تسلا\" و\"سبيس إكس\" تعتزمان الإعلان عن اندماجهما بحلول أعياد الميلاد، وفقاً لشبكة سي إن بي سي.",
-     "src_ar": "العربية Business",
-     "en": "Tesla and SpaceX plan to announce their merger by Christmas, according to CNBC.",
-     "src_en": "Al Arabiya Business"
+     "ar": "وول ستريت تغلق على تباين مع استيعاب المستثمرين ضغوط البيع على أسهم إنفيديا والمخاوف من تهديد الذكاء الاصطناعي للبنية التحتية للأمن السيبراني: ناسداك يرتفع 0.34% وداو جونز يتراجع نحو 0.2%.",
+     "src_ar": "العربية Business وسي إن بي سي عربية",
+     "en": "Wall Street closes mixed as investors absorb selling pressure on Nvidia shares and fears that AI could threaten cybersecurity infrastructure: Nasdaq rises 0.34% and Dow Jones falls about 0.2%.",
+     "src_en": "Al Arabiya Business and CNBC Arabia"
     },
     {
-     "ar": "ثروة المليارديرات في العالم تزيد بنحو 25% في عام 2026 إلى مستوى قياسي عند 19.7 تريليون دولار، وفق دراسة لمصرف UBS السويسري.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "The world's billionaires' wealth grows by about 25% in 2026 to a record $19.7 trillion, according to a study by Swiss bank UBS.",
-     "src_en": "CNBC Arabia"
+     "ar": "بيتكوين تهبط بنحو 14% إلى 50,861 دولاراً في الثالث من ديسمبر، مسجلة أدنى مستوى لها منذ عامين، وإيثر تتراجع 4.44% إلى 1,583 دولاراً.",
+     "src_ar": "الجزيرة",
+     "en": "Bitcoin tumbles about 14% to $50,861 on 3 December, its lowest level in two years, while ether falls 4.44% to $1,583.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -72,22 +72,22 @@
    },
    "items": [
     {
-     "ar": "كأس رابطة الأندية المصرية: المقاولون العرب يفوز على بترول أسيوط 2-0، والتعادل يحسم مباراة الاتحاد السكندري وطلائع الجيش.",
+     "ar": "عمر مرموش يصنع هدف التعادل لتوتنهام أمام فولهام في ديربي لندن، والمباراة تنتهي 1-1 في الدوري الإنجليزي الممتاز.",
+     "src_ar": "فيل جول وbeIN سبورتس",
+     "en": "Omar Marmoush sets up Tottenham's equaliser against Fulham in the London derby, and the match ends 1-1 in the Premier League.",
+     "src_en": "FilGoal and beIN Sports"
+    },
+    {
+     "ar": "سفارة مصر في الجزائر تعلن توفير تذاكر مجانية لأبناء الجالية لمباراة الزمالك ومولودية الجزائر في دوري أبطال أفريقيا.",
      "src_ar": "يلا كورة",
-     "en": "Egyptian League Cup: Al-Mokawloon Al-Arab beat Petrojet 2-0, while a draw settles the match between Al-Ittihad Al-Iskandaria and Tala'ea El-Gaish.",
+     "en": "Egypt's embassy in Algeria announces free tickets for community members for the Zamalek vs Mouloudia Alger match in the CAF Champions League.",
      "src_en": "Yallakora"
     },
     {
-     "ar": "بعثة الأهلي تصل إلى توجو استعداداً لمواجهة أسكو دي كارا في كأس الكونفيدرالية الأفريقية.",
+     "ar": "ترتيب مجموعات كأس رابطة الأندية المصرية بعد الجولة الثالثة: الأهلي في الصدارة والزمالك في القاع.",
      "src_ar": "يلا كورة",
-     "en": "Al Ahly's delegation arrives in Togo ahead of facing ASKO Kara in the CAF Confederation Cup.",
+     "en": "Egyptian League Cup group standings after the third round: Al Ahly on top and Zamalek at the bottom.",
      "src_en": "Yallakora"
-    },
-    {
-     "ar": "عمر مرموش يقود هجوم توتنهام الذي يتأخر أمام فولهام بهدف مينوز في الشوط الأول من مباراتهما في الدوري الإنجليزي الممتاز.",
-     "src_ar": "فيل جول",
-     "en": "Omar Marmoush leads the attack for Tottenham, who trail Fulham by a Muniz goal in the first half of their Premier League match.",
-     "src_en": "FilGoal"
     }
    ]
   }
