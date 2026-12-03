@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T07:00",
+ "id": "2026-12-03T08:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,48 @@
    },
    "items": [
     {
-     "ar": "المصابون الأربعة في سقوط شظايا اعتراض صاروخ الحوثي على برج مكتبي في الرياض هم مواطنان سعوديان ومقيمان من الجنسية المصرية، وإصاباتهم تراوحت بين طفيفة ومتوسطة.",
-     "src_ar": "جلف نيوز والعربية عاجل وسكاي نيوز عربية والجزيرة",
-     "en": "The four people injured by shrapnel from the interception of the Houthi missile on a Riyadh office tower are two Saudi nationals and two Egyptian residents, with injuries ranging from minor to moderate.",
-     "src_en": "Gulf News, Al Arabiya Breaking News, Sky News Arabia and Al Jazeera"
-    },
-    {
-     "ar": "وزير الخزانة الأميركي: الحملة الاقتصادية لعزل إيران حققت نجاحاً غير مسبوق وسنواصل عزلها وتقليص قدرتها على دعم وكلائها، والولايات المتحدة بدأت تتجاوز صدمة الطاقة مع تراجع أسعار البنزين والديزل، ووكيلة الوزارة تؤكد للجزيرة استمرار تضييق الخناق على شرايين تمويل طهران.",
+     "ar": "بوليتيكو عن مصادر: جمهوريون في مجلس الشيوخ الأميركي منفتحون على وقف العمليات ضد إيران مقابل تمويل طارئ لتعويض الذخائر.",
      "src_ar": "الجزيرة",
-     "en": "The US Treasury Secretary says the economic campaign to isolate Iran has achieved unprecedented success and that Washington will continue isolating it and reducing its ability to support its proxies, adding that the US is moving past the energy shock as gasoline and diesel prices fall, and a Treasury undersecretary tells Al Jazeera the squeeze on Tehran's funding lifelines continues.",
+     "en": "Politico cites sources as saying Senate Republicans are open to halting operations against Iran in exchange for emergency funding to replenish munitions.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "حصيلة الهجمات الروسية على أوكرانيا ترتفع إلى 21 قتيلاً على الأقل مع تضرر السفارة الألمانية ودار الأوبرا الوطنية التاريخية في كييف، وزيلينسكي يصفها بـ\"عمل إرهابي روسي حقير\"، ويقول إن قواته أوقفت تقدماً روسياً نحو زابوريجيا واستعادت مئات الكيلومترات المربعة هذا العام.",
-     "src_ar": "رويترز",
-     "en": "The toll of Russian attacks on Ukraine rises to at least 21 killed, with the German embassy and Kyiv's historic national opera house damaged, and Zelensky calls it a 'despicable act of Russian terror', saying his forces halted a Russian advance toward Zaporizhzhia and regained hundreds of square kilometres this year.",
-     "src_en": "Reuters"
+     "ar": "التحالف الذي تقوده السعودية يعلن تدمير صاروخ كروز و3 مسيّرات حوثية كانت متجهة إلى الرياض والمنطقتين الغربية والجنوبية، بالإضافة إلى صاروخ باليستي نحو جازان.",
+     "src_ar": "الجزيرة",
+     "en": "The Saudi-led coalition announces the destruction of a cruise missile and 3 Houthi drones heading toward Riyadh and the western and southern regions, in addition to a ballistic missile toward Jazan.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "محكمة استئناف اتحادية تسمح للجيش الأميركي بالمضي قدماً في تنفيذ حكم الإعدام بحق نضال حسن، المدان بقتل 13 شخصاً في قاعدة فورت هود عام 2009، في تراجع عن قرار محكمة أدنى أوقف التنفيذ في وقت سابق هذا الأسبوع.",
-     "src_ar": "رويترز والجزيرة",
-     "en": "A federal appeals court allows the US military to proceed with the execution of Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009, reversing a lower court decision that had halted it earlier this week.",
-     "src_en": "Reuters and Al Jazeera"
-    },
-    {
-     "ar": "سنتكوم تتعهد بإنفاذ صارم للحصار في وقت حققت فيه طهران مليار دولار من صادرات الوقود رغم الحصار المفروض عليها.",
+     "ar": "جلف نيوز: رجال دين في قم يمنحون مجتبى خامنئي مكانة دينية أعلى رغم غيابه الممتد منذ تسعة أشهر.",
      "src_ar": "جلف نيوز",
-     "en": "CENTCOM vows strict enforcement of the blockade as Tehran earns $1 billion from fuel exports despite the siege imposed on it.",
+     "en": "Gulf News: clerics in Qom grant Mojtaba Khamenei a higher religious standing despite his nine-month absence.",
      "src_en": "Gulf News"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "items": [
+    {
+     "ar": "الذهب يتراجع 0.4% إلى 3645 دولاراً للأونصة بعد قفزة تجاوزت 2% في الجلسة السابقة، والفضة تصعد 3% إلى 45.85 دولاراً، والأسواق ترجح رفع الفائدة الأميركية 25 نقطة أساس في الاجتماع المقبل وتترقب تقرير الوظائف غداً.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Gold falls 0.4% to $3,645 an ounce after a jump of more than 2% in the previous session, and silver climbs 3% to $45.85, as markets price in a 25-basis-point US rate hike at the next meeting and await tomorrow's jobs report.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "أرقام قياسية للإنفاق في عطلة عيد الشكر والجمعة السوداء والإثنين الإلكتروني في الولايات المتحدة، والإنفاق عبر الإنترنت يبلغ 13.1 مليار دولار في الجمعة السوداء بزيادة 11.1% على أساس سنوي وفق أدوبي أناليتكس.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Record spending over Thanksgiving, Black Friday and Cyber Monday in the United States, with online spending reaching $13.1 billion on Black Friday, up 11.1% year on year, according to Adobe Analytics.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "\"كونتيننتال ريسورسز\" الأميركية توقع اتفاقية لتقاسم إنتاج النفط الخام الثقيل في منطقة أياكوتشو 2 ضمن حزام أورينوكو النفطي في فنزويلا.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "US company Continental Resources signs an agreement to share heavy crude production in the Ayacucho 2 area within Venezuela's Orinoco oil belt.",
+     "src_en": "CNBC Arabia"
     }
    ]
   }
