@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T05:00",
+ "id": "2026-12-03T06:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "5:00 AM",
- "cairo": "3:00 AM",
+ "uae": "6:00 AM",
+ "cairo": "4:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,28 @@
    },
    "items": [
     {
-     "ar": "سي إن إن عن منصة تانكر تراكرز لتتبع حركة الناقلات: إيران احتجزت 5 سفن أجنبية في مضيق هرمز منذ اندلاع الحرب.",
+     "ar": "الدفاع المدني السعودي: 4 مصابين جراء سقوط شظايا اعتراض صاروخ كروز أطلقته مليشيا الحوثي باتجاه الرياض على أحد الأبراج المكتبية.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية والجزيرة",
+     "en": "Saudi Civil Defense says 4 people were injured when shrapnel from the interception of a Houthi cruise missile fired toward Riyadh fell on an office tower.",
+     "src_en": "Al Arabiya Breaking News, Sky News Arabia and Al Jazeera"
+    },
+    {
+     "ar": "وزير الخارجية الأميركي ماركو روبيو يحذر من دعوات مشرعين ديمقراطيين إلى قطع التمويل العسكري لإنهاء الصراع مع إيران، ويقول إن ذلك قد يشجع طهران على مهاجمة القوات الأميركية.",
      "src_ar": "الجزيرة",
-     "en": "CNN cites the Tanker Trackers platform as saying Iran has seized 5 foreign ships in the Strait of Hormuz since the war began.",
+     "en": "US Secretary of State Marco Rubio warns against Democratic lawmakers' calls to cut military funding to end the conflict with Iran, saying it could encourage Tehran to attack US forces.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "التحالف الذي تقوده السعودية يعلن اعتراض وتدمير صاروخ كروز أطلقه الحوثيون من اليمن باتجاه الرياض، مع سقوط شظايا الاعتراض على أحد الأبراج المكتبية ومباشرة الجهات المختصة للموقع، في ظل استمرار الأعمال القتالية بين المملكة والجماعة المتحالفة مع إيران.",
-     "src_ar": "العربية عاجل وسكاي نيوز عربية والجزيرة ورويترز",
-     "en": "The Saudi-led coalition announces the interception and destruction of a cruise missile launched by the Houthis from Yemen toward Riyadh, with interception shrapnel falling on an office tower and the competent authorities attending the scene, amid continuing hostilities between the Kingdom and the Iran-allied group.",
-     "src_en": "Al Arabiya Breaking News, Sky News Arabia, Al Jazeera and Reuters"
+     "ar": "تاس عن سفارة روسيا في واشنطن: احتجاز صحفي روسي يعمل لصالح القناة الأولى الروسية في الولايات المتحدة.",
+     "src_ar": "الجزيرة",
+     "en": "TASS cites Russia's embassy in Washington as saying a Russian journalist working for Russia's Channel One has been detained in the United States.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزير الخارجية الأميركي ماركو روبيو يحذر خلال اجتماع الناتو في بروكسل من أن حرب روسيا وأوكرانيا تهدد بالامتداد إلى صراع أوسع يشكل مخاطر \"لا تكاد تُتصور\".",
-     "src_ar": "رويترز",
-     "en": "US Secretary of State Marco Rubio warns at the NATO meeting in Brussels that the Russia-Ukraine war threatens to spill over into a broader conflict posing 'almost unimaginable' dangers.",
-     "src_en": "Reuters"
+     "ar": "القوات المسلحة اليمنية: مسيّرة تابعة لميليشيا الحوثي تستهدف خيمة أسرة نازحة في محافظة لحج وتقتل 4 أطفال وتصيب 6 من أفراد الأسرة.",
+     "src_ar": "العربية عاجل",
+     "en": "The Yemeni armed forces say a Houthi drone targeted the tent of a displaced family in Lahj governorate, killing 4 children and injuring 6 family members.",
+     "src_en": "Al Arabiya Breaking News"
     }
    ]
   },
@@ -40,10 +46,22 @@
    },
    "items": [
     {
-     "ar": "مؤشر نيكاي 225 الياباني يواصل التحرك فوق مستوى 60 ألف نقطة، مسجلاً 60776 نقطة في التعاملات المبكرة بارتفاع نحو 0.24% قرب مستوياته القياسية.",
+     "ar": "الفضة تسجل واحدة من أكبر حالات التشبع البيعي في أكثر من أربعة عقود.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Japan's Nikkei 225 continues trading above the 60,000-point level, recording 60,776 points in early trade, up about 0.24%, near its record levels.",
+     "en": "Silver records one of its largest oversold readings in more than four decades.",
      "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "اليورو الرقمي يواجه غموضاً بعد حذف البنك المركزي الأوروبي الإشارة إلى عام 2029 كموعد مستهدف لإطلاق العملة، مع تعثر المفاوضات بين البرلمان الأوروبي وحكومات الاتحاد بشأن التشريع المنظم للمشروع.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "The digital euro faces uncertainty after the European Central Bank removed the reference to 2029 as the targeted launch date, with negotiations between the European Parliament and EU governments over the project's legislation stalling.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "الحكومة الأميركية تصدر أول تعريف فدرالي للأغذية فائقة التصنيع ضمن توجهات إدارة ترمب الصحية.",
+     "src_ar": "رويترز",
+     "en": "The US government issues its first federal definition of ultra-processed foods as part of the Trump administration's health agenda.",
+     "src_en": "Reuters"
     }
    ]
   }
