@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T03:00",
+ "id": "2026-12-04T04:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "3:00 AM",
- "cairo": "1:00 AM",
+ "uae": "4:00 AM",
+ "cairo": "2:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,28 @@
    },
    "items": [
     {
-     "ar": "55 لعبة إلكترونية في حب الإمارات: هدية رقمية من حمدان العامري تقرّب الأجيال من تاريخ الوطن وجوهره في عيد الاتحاد الـ55.",
-     "src_ar": "الإمارات اليوم",
-     "en": "55 games in love of the UAE: a digital gift from Hamdan Al-Amiri brings generations closer to the nation's history and essence on the 55th Eid Al Etihad.",
-     "src_en": "Emarat Al Youm"
-    },
-    {
-     "ar": "روبيو يقول لنظرائه في حلف الناتو إن روسيا لم تكن جادة بشأن التفاوض على تسوية لحربها ضد أوكرانيا، فيما يعلن ويتكوف أنه وكوشنر عقدا اجتماعاً مع مستشاري الأمن القومي في بريطانيا وفرنسا وألمانيا.",
-     "src_ar": "رويترز وقناة الجزيرة",
-     "en": "Rubio tells his NATO counterparts that Russia has not been serious about negotiating a settlement to its war against Ukraine, while Witkoff announces he and Kushner held a meeting with the national security advisers of Britain, France and Germany.",
-     "src_en": "Reuters and Al Jazeera"
-    },
-    {
-     "ar": "مواجهات بين القوى الأمنية اللبنانية ومحتجين مناصرين لحزب الله في منطقة زقاق البلاط قرب السراي الحكومي في بيروت، والقوى الأمنية تطلق قنابل الغاز لتفريقهم.",
+     "ar": "وزير الدفاع الباكستاني خواجة محمد آصف: التطورات في اليمن وإرسال قوات باكستانية إلى السعودية لن يؤثرا في علاقات بلاده مع إيران.",
      "src_ar": "الجزيرة",
-     "en": "Clashes between Lebanese security forces and pro-Hezbollah protesters in the Zuqaq Al-Blat area near the government headquarters in Beirut, with security forces firing tear gas to disperse them.",
+     "en": "Pakistani Defence Minister Khawaja Muhammad Asif: the developments in Yemen and the sending of Pakistani troops to Saudi Arabia will not affect his country's relations with Iran.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "خيام تغرق ومستشفيات بلا وقود: منخفض جوي جديد يضاعف مأساة النازحين في غزة.",
+     "ar": "الشرطة الجزائرية تفكك شبكة إجرامية عابرة للحدود وتوقف 39 من عناصرها بتهمة تنظيم الهجرة غير الشرعية.",
      "src_ar": "الجزيرة",
-     "en": "Tents flooded and hospitals without fuel: a new weather depression deepens the tragedy of the displaced in Gaza.",
+     "en": "Algerian police dismantle a cross-border criminal network and arrest 39 of its members on charges of organising illegal migration.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "زلزال بقوة 5.5 درجة يضرب وسط تركيا، وفق إدارة الكوارث والطوارئ التركية (آفاد).",
+     "ar": "ميتيو فرانس: عام 2026 هو أشد الأعوام حرارة في فرنسا منذ بدء تسجيل البيانات.",
      "src_ar": "رويترز",
-     "en": "A magnitude 5.5 earthquake strikes central Turkey, according to the country's disaster agency AFAD.",
+     "en": "Meteo France: 2026 is the hottest year in France since records began.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "بطل العالم في فورمولا 1 سبع مرات لويس هاميلتون يدعو إلى إجراءات إنسانية عاجلة لمواجهة الأزمة في قطاع غزة.",
+     "src_ar": "العربية مصر",
+     "en": "Seven-time Formula 1 world champion Lewis Hamilton calls for urgent humanitarian action to confront the crisis in the Gaza Strip.",
+     "src_en": "Al Arabiya Egypt"
     }
    ]
   },
@@ -52,15 +46,21 @@
    },
    "items": [
     {
-     "ar": "ترمب يوقع قانوناً واسعاً لتسريع تصاريح مشاريع البنية التحتية والطاقة في الولايات المتحدة.",
+     "ar": "حصة العمال من الدخل في الاقتصاد الأميركي تهبط إلى 49.6% في سابقة تاريخية منذ 1929، بينما تستحوذ أرباح الشركات على حصة قياسية.",
+     "src_ar": "العربية Business",
+     "en": "Workers' share of income in the US economy falls to 49.6%, a historic first since 1929, while corporate profits take a record share.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "\"بي بي\" تنشئ صندوقاً بقيمة 6 مليارات دولار يستثمر في سندات الخزانة الأميركية لطي صفحة تسرب \"ديبووتر هورايزون\" النفطي.",
      "src_ar": "رويترز",
-     "en": "Trump signs a sweeping permitting bill into law to speed construction of energy and infrastructure projects in the United States.",
+     "en": "BP sets up a $6 billion fund investing in US Treasuries to draw a line under the Deepwater Horizon oil spill.",
      "src_en": "Reuters"
     },
     {
-     "ar": "احتياطيات الذهب الفعلية لدى البنك المركزي التركي تنخفض بمقدار 63.69 طن في أسبوع، بالقياس على المعايير الدولية.",
+     "ar": "غرامة أوروبية محتملة بمليارات اليورو تلوح أمام ميتا بعد اتهامات بالتقصير في مكافحة عمليات الاحتيال على فيسبوك وإنستغرام.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "The Turkish central bank's effective gold reserves fall by 63.69 tons in one week, measured against international standards.",
+     "en": "A potential European fine of billions of euros looms over Meta after accusations of failing to combat fraud on Facebook and Instagram.",
      "src_en": "CNBC Arabia"
     }
    ]
@@ -72,22 +72,22 @@
    },
    "items": [
     {
-     "ar": "ضياء السيد يعتذر إلى نادي المنصورة وجماهيره بعد الأحداث التي شهدتها مباراة المنصورة والسكة الحديد.",
+     "ar": "رئيس الاتحاد المصري لكرة القدم هاني أبوريدة يوجه بمتابعة الحالة الصحية للاعب الأهلي ومنتخب مصر السابق حسين أمين والتكفل بعلاجه.",
+     "src_ar": "العربية مصر",
+     "en": "Egyptian Football Association president Hany Abo Rida directs that the health of former Al Ahly and Egypt player Hussein Amin be followed up and his treatment covered.",
+     "src_en": "Al Arabiya Egypt"
+    },
+    {
+     "ar": "حسام المندوه: عجز ميزانية الزمالك بسبب المصروفات الخاصة بقضايا كرة القدم أمر استثنائي، وأرض النادي في مدينة 6 أكتوبر ستكون مصدر دخل.",
      "src_ar": "فيل جول",
-     "en": "Ziad El-Sayed apologises to Mansoura club and its fans after the incidents that marred the Mansoura vs El-Sekka El-Hadid match.",
+     "en": "Hossam El-Mandouh: Zamalek's budget deficit due to football-case expenses is exceptional, and the club's land in 6th of October City will be a source of income.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "شقيقة حسين أمين، لاعب الأهلي ومنتخب الشباب السابق، تكشف أنه مر بأزمة نفسية أثرت عليه ويخضع للعلاج النفسي منذ 12 عاماً.",
-     "src_ar": "فيل جول",
-     "en": "The sister of Hussein Amin, former Al Ahly and youth national team player, reveals he went through a psychological crisis and has been receiving psychiatric treatment for 12 years.",
-     "src_en": "FilGoal"
-    },
-    {
-     "ar": "في اليوم الدولي للأشخاص ذوي الإعاقة، قائد توتنهام فان دي فين يرسم لوحة إنسانية بمرافقة أحد الأطفال على كرسي متحرك إلى أرض الملعب.",
-     "src_ar": "beIN سبورتس",
-     "en": "On the International Day of Persons with Disabilities, Tottenham captain Van de Ven paints a humanitarian picture by accompanying a child in a wheelchair onto the pitch.",
-     "src_en": "beIN Sports"
+     "ar": "الزمالك يختتم استعداداته لمباراة مولودية الجزائر في دوري أبطال أفريقيا بجلسة تحفيزية وتدريبات خططية.",
+     "src_ar": "يلا كورة",
+     "en": "Zamalek wraps up preparations for the Mouloudia Alger match in the CAF Champions League with a motivational session and tactical drills.",
+     "src_en": "Yallakora"
     }
    ]
   }
