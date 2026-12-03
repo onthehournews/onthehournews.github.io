@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T13:00",
+  "id": "2026-12-03T14:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "title": {
@@ -14,28 +14,28 @@
       },
       "items": [
         {
-          "ar": "تصادم مروع يشعل النيران في عدد من السيارات بمحافظة مطروح ويسفر عن سقوط ضحايا.",
-          "src_ar": "العربية مصر",
-          "en": "A horrific collision sets several cars ablaze in Matrouh governorate, leaving casualties.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "شابة مصرية تلقى حتفها في ولاية لويزيانا الأمريكية بعد أن هاجمتها كلابها الثلاثة من فصيلة الراعي الألماني رغم اتصالها بخدمات الطوارئ، والشرطة تحقق في ملابسات الهجوم.",
+          "src_ar": "جلف نيوز",
+          "en": "A young Egyptian woman is killed in the US state of Louisiana after her three German shepherds attacked her despite her call to emergency services, and police are investigating the circumstances of the attack.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "الحرس الثوري الإيراني يعلن اصطدام ناقلة نفط بألغام في مضيق هرمز ما أدى إلى انفجارها واشتعال النيران فيها، بينما ترصد وحدة المصادر المفتوحة في الجزيرة تعرض 10 سفن تجارية وناقلات لهجمات خلال 10 أيام في المضيق.",
-          "src_ar": "العربية ورويترز والجزيرة",
-          "en": "Iran's Revolutionary Guard announces that an oil tanker hit mines in the Strait of Hormuz, causing it to explode and catch fire, while Al Jazeera's open-source unit counts 10 commercial ships and tankers attacked in 10 days in the strait.",
-          "src_en": "Al Arabiya, Reuters and Al Jazeera"
+          "ar": "خالد بن محمد بن زايد يرأس \"مؤتمر الأمم المتحدة للمياه 2026\" عن جانب الإمارات، والذي يُعقد في أبوظبي خلال الفترة من 8 إلى 10 ديسمبر بالشراكة مع السنغال.",
+          "src_ar": "وكالة أنباء الإمارات (وام)",
+          "en": "Khaled bin Mohamed bin Zayed chairs the \"UN Water Conference 2026\" on behalf of the UAE, to be held in Abu Dhabi from 8 to 10 December in partnership with Senegal.",
+          "src_en": "Emirates News Agency (WAM)"
         },
         {
-          "ar": "القوات الحكومية اليمنية تعلن تدمير مركز قيادة وتجمعات وعتاد قتالي للحوثيين عبر سلسلة ضربات جوية على جبهات الربيعي والأقروض والضباب وصبر الموادم والشمايتين، وإعلام حوثي يقول إن قصفاً جوياً استهدف مصنعاً للطلاء والكيماويات في تعز وأشعل حريقاً فيه.",
-          "src_ar": "الجزيرة",
-          "en": "Yemeni government forces announce the destruction of a Houthi command center, gatherings and combat equipment in a series of airstrikes on the al-Rubai'i, al-Aqrudh, al-Dabab, Sabr al-Mawadim and al-Shamayatayn fronts, and Houthi media says an airstrike hit a paint and chemicals factory in Taiz, setting it ablaze.",
-          "src_en": "Al Jazeera"
+          "ar": "وزارة الدفاع الروسية تعلن السيطرة على بلدة يوريفكا في دونيتسك، فيما تتصاعد الهجمات الأوكرانية بالطائرات المسيّرة لتتجاوز 900 مسيّرة خلال الأيام الأخيرة، وأعلن عمدة موسكو إسقاط أكثر من 500 مسيّرة كانت متجهة نحو العاصمة.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Russia's Defense Ministry announces the capture of the town of Yurivka in Donetsk, as Ukrainian drone attacks escalate to more than 900 drones in recent days, and Moscow's mayor announces the downing of more than 500 drones heading toward the capital.",
+          "src_en": "Sky News Arabia and Al Jazeera"
         },
         {
-          "ar": "ألمانيا تستدعي السفير الروسي لديها غداة ضربة ألحقت أضراراً بسفارتها في كييف، وحصيلة الهجوم الروسي على مركز تجاري في العاصمة الأوكرانية ترتفع إلى 4 قتلى و12 مصاباً.",
-          "src_ar": "سكاي نيوز عربية والعربية",
-          "en": "Germany summons the Russian ambassador a day after a strike damaged its embassy in Kyiv, and the toll of the Russian attack on a Kyiv shopping center rises to 4 killed and 12 injured.",
-          "src_en": "Sky News Arabia and Al Arabiya"
+          "ar": "شاحنة أُوقفت على الطريق الرابط بين بيروت ووادي البقاع كانت تحمل 780 كيلوغراماً من المتفجرات بحسب مسؤولين قضائيين، وسط اتهامات توجَّه لحزب الله بالتخطيط لاغتيالات، بينما يتظاهر أنصاره لليوم الثاني احتجاجاً على إحالة القضية إلى المجلس العدلي.",
+          "src_ar": "الجزيرة ورويترز",
+          "en": "A truck stopped on the road linking Beirut and the Bekaa Valley was carrying 780 kilograms of explosives according to judicial officials, amid accusations directed at Hezbollah of planning assassinations, while its supporters protest for a second day against referring the case to the Judicial Council.",
+          "src_en": "Al Jazeera and Reuters"
         }
       ]
     },
@@ -46,22 +46,28 @@
       },
       "items": [
         {
-          "ar": "السعودية تحوّل وديعة بقيمة 5 مليارات دولار لدى البنك المركزي المصري من قصيرة الأجل إلى طويلة الأجل حتى سبتمبر 2028، على أن تُسدد على أقساط شهرية متساوية بدءاً من أبريل 2027.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Saudi Arabia converts a $5 billion deposit at the Central Bank of Egypt from short-term to long-term until September 2028, to be repaid in equal monthly installments starting April 2027.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "مصر توقع اتفاقية مع شركة \"بيكر هيوز\" الأمريكية لخدمات الطاقة، تستهدف رفع إنتاجية 100 بئر قائمة في الصحراء الشرقية والغربية خلال عام واحد.",
+          "src_ar": "سي إن بي سي عربية والشرق بلومبرغ مصر",
+          "en": "Egypt signs an agreement with US energy services company Baker Hughes aimed at raising the productivity of 100 existing wells in the Eastern and Western deserts within one year.",
+          "src_en": "CNBC Arabia and Asharq Bloomberg Egypt"
         },
         {
-          "ar": "سهم «مصر لتأمينات الحياة» يرتفع نحو 3% في أول جلسة تداول له بالبورصة المصرية، بعد طرح حصة 15% من أسهم الشركة بسعر 12.8 جنيه للسهم وبقيمة إجمالية 9.6 مليار جنيه.",
-          "src_ar": "الشرق بلومبرغ مصر وسي إن بي سي عربية",
-          "en": "Misr Life Insurance shares rise about 3% in their first trading session on the Egyptian Exchange, after the company floated a 15% stake at 12.8 pounds per share in an offering worth 9.6 billion pounds.",
-          "src_en": "Asharq Bloomberg Egypt and CNBC Arabia"
+          "ar": "إيرادات هيئة قناة السويس تتضاعف بنسبة 105% في نوفمبر إلى 780 مليون دولار مقارنة بـ380 مليون دولار في الشهر نفسه من العام الماضي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Suez Canal Authority revenues double by 105% in November to $780 million, compared with $380 million in the same month last year.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "معدل التضخم في تركيا يرتفع إلى 30.08% على أساس سنوي خلال نوفمبر، بما يتماشى تقريباً مع التوقعات، مدفوعاً بارتفاع أسعار المواد الغذائية.",
-          "src_ar": "سي إن بي سي عربية والعربية Business",
-          "en": "Turkey's inflation rate rises to 30.08% year on year in November, roughly in line with expectations, driven by higher food prices.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
+          "ar": "البتكوين تهوي بأكثر من 8% وتفقد مستويات 54 ألف دولار، مسجلة أدنى مستوياتها منذ سبتمبر 2024 وسط تفاقم خسائر العملات المشفرة.",
+          "src_ar": "العربية Business والعربية عاجل والشرق بلومبرغ مصر",
+          "en": "Bitcoin plunges more than 8% and loses the $54,000 level, hitting its lowest since September 2024 amid deepening cryptocurrency losses.",
+          "src_en": "Al Arabiya Business, Al Arabiya Breaking News and Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "الرئيس الإندونيسي برابوو سوبيانتو يقول إن بلاده اكتشفت احتياطيات جديدة من العناصر الأرضية النادرة تتجاوز قيمتها 200 مليار دولار.",
+          "src_ar": "رويترز وسي إن بي سي عربية",
+          "en": "Indonesian President Prabowo Subianto says his country has discovered new rare earth element reserves worth more than $200 billion.",
+          "src_en": "Reuters and CNBC Arabia"
         }
       ]
     },
@@ -72,16 +78,16 @@
       },
       "items": [
         {
-          "ar": "مباريات اليوم في الدوري المصري: فاركو يواجه الإسماعيلي، وطلائع الجيش يستضيف الاتحاد السكندري، وبترول أسيوط أمام المقاولون العرب.",
-          "src_ar": "فيل جول",
-          "en": "Today's Egyptian league matches: Pharco face Ismaily, Talaea El Gaish host Al Ittihad Al Iskandary, and Petro Asyut take on Al Mokawloon Al Arab.",
-          "src_en": "FilGoal"
+          "ar": "استبعاد متكرر وحذف صور النادي.. يلا كورة تستعرض ما حدث بين المصري هيثم حسن وناديه سلتيك الأسكتلندي خلال 4 أشهر.",
+          "src_ar": "يلا كورة",
+          "en": "Repeated exclusion and deleting the club's photos: Yallakora reviews what happened between Egyptian Haisam Hassan and his Scottish club Celtic over four months.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "لامين يامال يحطم رقم كيليان مبابي خلال مباراة برشلونة وأتلتيكو مدريد في الدوري الإسباني.",
-          "src_ar": "يلا كورة",
-          "en": "Lamine Yamal breaks Kylian Mbappé's record during Barcelona's match against Atlético Madrid in La Liga.",
-          "src_en": "Yallakora"
+          "ar": "ماكس فيرستابن يطمح إلى فوز قياسي سادس على حلبة مرسى ياس في ختام جائزة أبوظبي الكبرى، وسط صراع بين ريد بول وماكلارين على جائزة مالية قدرها 10.8 ملايين دولار.",
+          "src_ar": "جلف نيوز",
+          "en": "Max Verstappen eyes a record sixth win at Yas Marina Circuit at the Abu Dhabi Grand Prix finale, as Red Bull battles McLaren for $10.8 million in prize money.",
+          "src_en": "Gulf News"
         }
       ]
     }
