@@ -1,63 +1,69 @@
 {
- "id": "2026-12-03T08:00",
- "date": {
-  "ar": "الخميس 3 ديسمبر 2026",
-  "en": "Thursday 3 December 2026"
- },
- "uae": "8:00 AM",
- "cairo": "6:00 AM",
- "sections": [
-  {
-   "title": {
-    "ar": "",
-    "en": ""
-   },
-   "items": [
-    {
-     "ar": "بوليتيكو عن مصادر: جمهوريون في مجلس الشيوخ الأميركي منفتحون على وقف العمليات ضد إيران مقابل تمويل طارئ لتعويض الذخائر.",
-     "src_ar": "الجزيرة",
-     "en": "Politico cites sources as saying Senate Republicans are open to halting operations against Iran in exchange for emergency funding to replenish munitions.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "التحالف الذي تقوده السعودية يعلن تدمير صاروخ كروز و3 مسيّرات حوثية كانت متجهة إلى الرياض والمنطقتين الغربية والجنوبية، بالإضافة إلى صاروخ باليستي نحو جازان.",
-     "src_ar": "الجزيرة",
-     "en": "The Saudi-led coalition announces the destruction of a cruise missile and 3 Houthi drones heading toward Riyadh and the western and southern regions, in addition to a ballistic missile toward Jazan.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "جلف نيوز: رجال دين في قم يمنحون مجتبى خامنئي مكانة دينية أعلى رغم غيابه الممتد منذ تسعة أشهر.",
-     "src_ar": "جلف نيوز",
-     "en": "Gulf News: clerics in Qom grant Mojtaba Khamenei a higher religious standing despite his nine-month absence.",
-     "src_en": "Gulf News"
-    }
-   ]
+  "id": "2026-12-03T09:00",
+  "date": {
+    "ar": "الخميس 3 ديسمبر 2026",
+    "en": "Thursday 3 December 2026"
   },
-  {
-   "title": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "items": [
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
+  "sections": [
     {
-     "ar": "الذهب يتراجع 0.4% إلى 3645 دولاراً للأونصة بعد قفزة تجاوزت 2% في الجلسة السابقة، والفضة تصعد 3% إلى 45.85 دولاراً، والأسواق ترجح رفع الفائدة الأميركية 25 نقطة أساس في الاجتماع المقبل وتترقب تقرير الوظائف غداً.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Gold falls 0.4% to $3,645 an ounce after a jump of more than 2% in the previous session, and silver climbs 3% to $45.85, as markets price in a 25-basis-point US rate hike at the next meeting and await tomorrow's jobs report.",
-     "src_en": "CNBC Arabia"
+      "title": {
+        "ar": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "ar": "رئيس البرلمان الإيراني محمد باقر قاليباف يحذر من أن منع إيران من تصدير نفطها يعني عجز دول المنطقة عن تصدير نفطها أيضاً مع استمرار الحصار الأميركي وتوالي حوادث الناقلات في مضيق هرمز، وتتوعد طهران بتدمير البنية التحتية للطاقة في المنطقة إذا تعرضت منشآتها لهجوم.",
+          "src_ar": "الجزيرة ورويترز",
+          "en": "Iranian parliament speaker Mohammad Bagher Qalibaf warns that preventing Iran from exporting its oil means regional countries will also be unable to export theirs, as the US blockade continues and tanker incidents multiply in the Strait of Hormuz, and Tehran threatens to destroy regional energy infrastructure if its own facilities are attacked.",
+          "src_en": "Al Jazeera and Reuters"
+        },
+        {
+          "ar": "جماعة الحوثيين تعلن تعرض صنعاء وتعز و8 محافظات يمنية أخرى لغارات جوية خلال الساعات الأربع والعشرين الماضية.",
+          "src_ar": "الجزيرة",
+          "en": "The Houthi group announces that Sanaa, Taiz and 8 other Yemeni provinces came under airstrikes over the past 24 hours.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الولايات المتحدة تهدد بوقف تمويل وكالة الأغذية التابعة للأمم المتحدة بسبب تعيين متنازع عليه.",
+          "src_ar": "رويترز",
+          "en": "The United States threatens to withhold funding from the UN food agency over a disputed appointment.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "إندونيسيا: مقتل 6 أشخاص بينهم ضابط شرطة بعد احتجاجات بذكرى إعلان استقلال بابوا الغربية شرقي البلاد، بحسب ما أعلنته الشرطة.",
+          "src_ar": "الجزيرة",
+          "en": "Indonesia: 6 people killed, including a police officer, after protests marking the anniversary of West Papua's declaration of independence in the country's east, according to police.",
+          "src_en": "Al Jazeera"
+        }
+      ]
     },
     {
-     "ar": "أرقام قياسية للإنفاق في عطلة عيد الشكر والجمعة السوداء والإثنين الإلكتروني في الولايات المتحدة، والإنفاق عبر الإنترنت يبلغ 13.1 مليار دولار في الجمعة السوداء بزيادة 11.1% على أساس سنوي وفق أدوبي أناليتكس.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Record spending over Thanksgiving, Black Friday and Cyber Monday in the United States, with online spending reaching $13.1 billion on Black Friday, up 11.1% year on year, according to Adobe Analytics.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "\"كونتيننتال ريسورسز\" الأميركية توقع اتفاقية لتقاسم إنتاج النفط الخام الثقيل في منطقة أياكوتشو 2 ضمن حزام أورينوكو النفطي في فنزويلا.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "US company Continental Resources signs an agreement to share heavy crude production in the Ayacucho 2 area within Venezuela's Orinoco oil belt.",
-     "src_en": "CNBC Arabia"
+      "title": {
+        "ar": "اقتصاد",
+        "en": "Economy"
+      },
+      "items": [
+        {
+          "ar": "انخفاض مؤشر مديري المشتريات في السعودية إلى 52.3 نقطة في نوفمبر مسجلاً أدنى مستوى في 7 أشهر، بينما استقر المؤشر في الكويت عند 52.9 نقطة مع ارتفاع الإنتاج للشهر الخامس على التوالي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Saudi Arabia's purchasing managers' index falls to 52.3 points in November, its lowest in 7 months, while Kuwait's index holds steady at 52.9 points with output rising for a fifth consecutive month.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أسعار النفط تستقر في تعاملات الخميس وسط تصاعد المخاوف بشأن الإمدادات من الشرق الأوسط: برنت عند 95.28 دولاراً للبرميل وغرب تكساس الوسيط عند 86.98 دولاراً.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oil prices steady in Thursday trading amid rising concerns over Middle East supplies: Brent at $95.28 a barrel and WTI at $86.98.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "«أوبن إيه آي» تتراجع عن خطتها لقطع وصول «جروك بيلد» المملوكة لـ«سبيس إكس» إلى نماذجها.",
+          "src_ar": "رويترز",
+          "en": "OpenAI reverses its plan to cut SpaceX-owned Grok Build's access to its models.",
+          "src_en": "Reuters"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
