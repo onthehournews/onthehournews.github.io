@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T15:00",
+  "id": "2026-12-03T16:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "title": {
@@ -14,34 +14,34 @@
       },
       "items": [
         {
-          "ar": "قائد قوة الاستقرار الدولية في غزة يعلن أن الانتشار الأولي لقواته سيبدأ في قطاع رفح عبر مهام عسكرية بسيطة تهدف إلى ضمان أمن القوات، ويمكن استقبال ما يصل إلى 500 جندي خلال الستين يوماً المقبلة، واصفاً نزع السلاح بأنه مهمة معقدة للغاية.",
-          "src_ar": "الجزيرة والعربية عاجل وسكاي نيوز عربية",
-          "en": "The commander of the International Stabilization Force in Gaza announces that the initial deployment of his forces will begin in the Rafah sector through simple military tasks to ensure force security, and that up to 500 soldiers can be received over the next sixty days, describing disarmament as a very complex mission.",
-          "src_en": "Al Jazeera, Al Arabiya Breaking News and Sky News Arabia"
+          "ar": "الرئيس عبد الفتاح السيسي يحيّي أبناء مصر من القادرين باختلاف في اليوم العالمي للأشخاص ذوي الإعاقة، مؤكداً التزام الدولة بدعمهم وتأهيلهم وتمكينهم، والإعلان عن اكتمال قاموس لغة الإشارة في مصر.",
+          "src_ar": "رئاسة الجمهورية والعربية مصر",
+          "en": "President Abdel Fattah El-Sisi salutes Egypt's 'capable of difference' on the International Day of Persons with Disabilities, stressing the state's commitment to supporting, rehabilitating and empowering them, and announcing the completion of Egypt's sign language dictionary.",
+          "src_en": "Egyptian Presidency and Al Arabiya Egypt"
         },
         {
-          "ar": "المتحدث العسكري للقوات المسلحة المصرية يعلن إحباط قوات حرس الحدود محاولة تهريب كميات كبيرة من المواد المخدرة كانت مخبأة داخل إحدى الحاويات.",
-          "src_ar": "العربية مصر",
-          "en": "The spokesman for the Egyptian Armed Forces announces that border guard forces foiled an attempt to smuggle large quantities of narcotics hidden inside a container.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "بحرية الحرس الثوري الإيراني تعلن اشتعال النيران في ناقلة نفط شرقي مضيق هرمز رغم مرافقة مقاتلات أمريكية لها، والجيش الإيراني يعلن إسقاط مسيّرة أمريكية غربي المضيق.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's Revolutionary Guard navy announces a fire aboard an oil tanker east of the Strait of Hormuz despite US fighter jets escorting it, and the Iranian army announces the downing of an American drone west of the strait.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزير الدفاع الإسرائيلي يسرائيل كاتس يتهم إيران بتطوير صواريخ محمّلة برؤوس كيميائية تحتوي على غازات قاتلة باتجاه إسرائيل، ويقول إن الجيش مستعد ومتأهب لتنفيذ ضربة على إيران، مؤكداً الحاجة إلى التعاون مع أمريكا للقضاء على قدرتها على تطوير أسلحة كيميائية.",
-          "src_ar": "سكاي نيوز عربية والعربية عاجل",
-          "en": "Israeli Defense Minister Israel Katz accuses Iran of developing missiles loaded with chemical warheads containing lethal gases aimed at Israel, and says the army is ready and on alert to carry out a strike on Iran, stressing the need for cooperation with America to eliminate its ability to develop chemical weapons.",
-          "src_en": "Sky News Arabia and Al Arabiya Breaking News"
+          "ar": "وزارة الدفاع السعودية تعلن استشهاد وإصابة ضباط من منتسبي وزارة الدفاع السورية أثناء تدريب بحري مشترك في أحد المعسكرات البحرية بالمملكة، وتشكيل لجنة تحقيق مشتركة مع سوريا للوقوف على أسباب الحادث.",
+          "src_ar": "الجزيرة والعربية عاجل ورويترز",
+          "en": "The Saudi Ministry of Defense announces the death and injury of officers from the Syrian Ministry of Defense during joint naval training at a naval camp in the Kingdom, and the formation of a joint investigation committee with Syria to determine the causes of the accident.",
+          "src_en": "Al Jazeera, Al Arabiya Breaking News and Reuters"
         },
         {
-          "ar": "الكرملين يقول إن نص محادثات ماكرون وبيرنهام يؤكد خططهما لحرب نووية ضد روسيا، ويحذّر بولندا من مغبة إسقاط المسيّرات والصواريخ الروسية في أجواء أوكرانيا، مؤكداً أنه سيرد في تلك الحالة.",
+          "ar": "الجيش الأوكراني يعلن استهداف مصفاة نفط في جمهورية تتارستان الروسية، فيما توقع هجمات روسية قتلى في زابوروجيا وكييف وتستهدف سفينتين في البحر الأسود.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "The Ukrainian army announces it targeted an oil refinery in Russia's Tatarstan republic, while Russian attacks kill people in Zaporizhzhia and Kyiv and target two vessels in the Black Sea.",
+          "src_en": "Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "الإعلام الأمني العراقي يعلن استكمال انسحاب آخر فرقة عسكرية للجيش من بغداد بعد نحو 20 عاماً من أداء مهامها، وتولي وزارة الداخلية مسؤوليات الأمن الداخلي في المحافظات.",
           "src_ar": "العربية عاجل وسكاي نيوز عربية",
-          "en": "The Kremlin says the text of the Macron-Burnham talks confirms their plans for a nuclear war against Russia, and warns Poland against shooting down Russian drones and missiles over Ukraine, vowing to respond in that case.",
+          "en": "Iraqi security media announce the completion of the withdrawal of the army's last military division from Baghdad after nearly 20 years of service, with the Ministry of Interior taking over internal security responsibilities in the provinces.",
           "src_en": "Al Arabiya Breaking News and Sky News Arabia"
-        },
-        {
-          "ar": "روسيا تشن هجمات على مدينة خاركيف الأوكرانية وتستهدف سفن شحن قرب أوديسا.",
-          "src_ar": "رويترز",
-          "en": "Russia launches strikes on the Ukrainian city of Kharkiv and targets cargo vessels near Odesa.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -52,22 +52,22 @@
       },
       "items": [
         {
-          "ar": "روسيا تتجاوز الصين كأكبر دائن لمصر في الدين الحكومي متوسط وطويل الأجل بمستحقات تبلغ 7.9 مليار دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Russia surpasses China as Egypt's largest creditor in medium- and long-term government debt, with dues of $7.9 billion.",
-          "src_en": "CNBC Arabia"
+          "ar": "الين الياباني يهبط إلى أدنى مستوى في 4 أشهر مسجلاً 160 يناً للدولار، وسط ترقب لاجتماع ياباني أمريكي قد يمهد لتدخل مشترك لدعم العملة.",
+          "src_ar": "الجزيرة",
+          "en": "The Japanese yen falls to a 4-month low of 160 per dollar, amid anticipation of a Japanese-American meeting that could pave the way for joint intervention to support the currency.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "البتكوين تهوي بنحو 10% إلى 53.6 ألف دولار مسجلة أدنى مستوياتها منذ سبتمبر 2024، وتتبخّر 148 مليار دولار من سوق العملات المشفرة خلال 22 ساعة.",
-          "src_ar": "سي إن بي سي عربية والعربية وسكاي نيوز عربية",
-          "en": "Bitcoin plunges about 10% to $53,600, its lowest since September 2024, with $148 billion wiped from the cryptocurrency market in 22 hours.",
-          "src_en": "CNBC Arabia, Al Arabiya and Sky News Arabia"
+          "ar": "بيانات فورتكسا لتتبع السفن: صادرات النفط من الخليج تجاوزت في نوفمبر 80% من مستواها قبل حرب إيران.",
+          "src_ar": "العربية Business",
+          "en": "Vortexa ship-tracking data: Gulf oil exports in November exceeded 80% of their level before the Iran war.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أسعار خام الأورال الروسي عند التحميل من موانئ غرب البلاد تنخفض بنحو 30% في نوفمبر، بحسب مصادر في قطاع النفط وحسابات رويترز.",
-          "src_ar": "رويترز",
-          "en": "Prices of Russian Urals crude at loading from western ports fall by about 30% in November, according to oil industry sources and Reuters calculations.",
-          "src_en": "Reuters"
+          "ar": "الرقابة المالية المصرية: 3 شركات حكومية جديدة تستعد لطرح أسهمها في البورصة، وطرح أول شركة بترول قد يستغرق 7 أو 8 أشهر.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt's Financial Regulatory Authority: 3 new state-owned companies are preparing to list their shares on the stock exchange, and the first petroleum company listing may take 7 or 8 months.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -78,15 +78,9 @@
       },
       "items": [
         {
-          "ar": "رئيس رابطة الأندية المصرية أحمد دياب يكشف موعد انتهاء الدوري هذا الموسم، ويقول إن هناك تنسيقاً مستمراً مع اتحاد الكرة والجهاز الفني بشأن إقامة معسكر إضافي لمنتخب مصر في مارس.",
-          "src_ar": "فيل جول ويلا كورة",
-          "en": "Egyptian Clubs Association president Ahmed Diab reveals the end date of this season's league, and says there is ongoing coordination with the football association and the technical staff about an additional camp for the Egypt national team in March.",
-          "src_en": "FilGoal and Yallakora"
-        },
-        {
-          "ar": "غياب حمدان وجاد عن قائمة بيراميدز لمواجهة حوريا كوناكري الغيني في دوري أبطال أفريقيا.",
+          "ar": "منتخب مصر للسيدات لكرة اليد يهزم منتخب بنين في بطولة كأس الأمم الأفريقية.",
           "src_ar": "يلا كورة",
-          "en": "Hamdan and Gad are absent from Pyramids' squad to face Guinea's Horoya in the CAF Champions League.",
+          "en": "Egypt's women's handball national team defeats Benin at the African Nations Championship.",
           "src_en": "Yallakora"
         }
       ]
