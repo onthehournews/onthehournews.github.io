@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-03T12:00",
+  "id": "2026-12-03T13:00",
   "date": {
     "ar": "الخميس 3 ديسمبر 2026",
     "en": "Thursday 3 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "title": {
@@ -14,28 +14,28 @@
       },
       "items": [
         {
-          "ar": "وزارة السياحة والآثار تتسلم قطعتين أثريتين مستردتين من المملكة المتحدة، في مراسم أُقيمت الثلاثاء ضمن جهود الدولة لاستعادة الآثار المهربة إلى الخارج وبالتنسيق مع السفارة المصرية في لندن.",
+          "ar": "تصادم مروع يشعل النيران في عدد من السيارات بمحافظة مطروح ويسفر عن سقوط ضحايا.",
           "src_ar": "العربية مصر",
-          "en": "The Ministry of Tourism and Antiquities receives two recovered antiquities from the United Kingdom, in a ceremony held on Tuesday as part of the state's efforts to recover smuggled antiquities, in coordination with the Egyptian embassy in London.",
+          "en": "A horrific collision sets several cars ablaze in Matrouh governorate, leaving casualties.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "القوات الحكومية اليمنية تعلن تنفيذ غارات جوية دقيقة ومكثفة استهدفت مواقع وإمدادات وتمركزات للحوثيين في جبهات محافظتي لحج وتعز.",
+          "ar": "الحرس الثوري الإيراني يعلن اصطدام ناقلة نفط بألغام في مضيق هرمز ما أدى إلى انفجارها واشتعال النيران فيها، بينما ترصد وحدة المصادر المفتوحة في الجزيرة تعرض 10 سفن تجارية وناقلات لهجمات خلال 10 أيام في المضيق.",
+          "src_ar": "العربية ورويترز والجزيرة",
+          "en": "Iran's Revolutionary Guard announces that an oil tanker hit mines in the Strait of Hormuz, causing it to explode and catch fire, while Al Jazeera's open-source unit counts 10 commercial ships and tankers attacked in 10 days in the strait.",
+          "src_en": "Al Arabiya, Reuters and Al Jazeera"
+        },
+        {
+          "ar": "القوات الحكومية اليمنية تعلن تدمير مركز قيادة وتجمعات وعتاد قتالي للحوثيين عبر سلسلة ضربات جوية على جبهات الربيعي والأقروض والضباب وصبر الموادم والشمايتين، وإعلام حوثي يقول إن قصفاً جوياً استهدف مصنعاً للطلاء والكيماويات في تعز وأشعل حريقاً فيه.",
           "src_ar": "الجزيرة",
-          "en": "Yemeni government forces announce precise and intensive airstrikes targeting Houthi positions, supplies and deployments on the Lahij and Taiz fronts.",
+          "en": "Yemeni government forces announce the destruction of a Houthi command center, gatherings and combat equipment in a series of airstrikes on the al-Rubai'i, al-Aqrudh, al-Dabab, Sabr al-Mawadim and al-Shamayatayn fronts, and Houthi media says an airstrike hit a paint and chemicals factory in Taiz, setting it ablaze.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "6 نواب من حزب «بياحد» يعلنون مواصلة المفاوضات لتشكيل حكومة إسرائيلية برئاسة آيزنكوت رغم قرار رئيس الحزب بينيت، وسط تقديرات بأن آيزنكوت سيطلب تمديد مهلة تشكيل الحكومة أسبوعين إضافيين.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "6 lawmakers from the Beyahad party announce they will continue negotiations to form an Israeli government under Eisenkot despite party leader Bennett's decision, amid estimates that Eisenkot will seek a two-week extension of the government-formation deadline.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "مسؤولون: عدد القتلى جراء الاحتجاجات التي تحولت إلى أعمال شغب في عدة مناطق ببابوا في إندونيسيا يرتفع إلى 10، مع استمرار التوترات.",
-          "src_ar": "رويترز",
-          "en": "Officials: the death toll from protests that turned into riots in several areas of Papua, Indonesia, rises to 10, amid continuing tensions.",
-          "src_en": "Reuters"
+          "ar": "ألمانيا تستدعي السفير الروسي لديها غداة ضربة ألحقت أضراراً بسفارتها في كييف، وحصيلة الهجوم الروسي على مركز تجاري في العاصمة الأوكرانية ترتفع إلى 4 قتلى و12 مصاباً.",
+          "src_ar": "سكاي نيوز عربية والعربية",
+          "en": "Germany summons the Russian ambassador a day after a strike damaged its embassy in Kyiv, and the toll of the Russian attack on a Kyiv shopping center rises to 4 killed and 12 injured.",
+          "src_en": "Sky News Arabia and Al Arabiya"
         }
       ]
     },
@@ -46,22 +46,42 @@
       },
       "items": [
         {
-          "ar": "الرئيس التنفيذي لوحدة الشركات المملوكة للدولة في مصر يتوقع طرح شركة جديدة من قطاع الصناعات المعدنية في البورصة خلال يناير، ويقول إنه يحلم برؤية البنك الأهلي وبنك مصر على شاشة التداول.",
-          "src_ar": "العربية Business",
-          "en": "The CEO of Egypt's state-owned companies unit expects a new metal-industries company to list on the stock exchange in January, and says he dreams of seeing the National Bank of Egypt and Banque Misr on the trading screen.",
-          "src_en": "Al Arabiya Business"
+          "ar": "السعودية تحوّل وديعة بقيمة 5 مليارات دولار لدى البنك المركزي المصري من قصيرة الأجل إلى طويلة الأجل حتى سبتمبر 2028، على أن تُسدد على أقساط شهرية متساوية بدءاً من أبريل 2027.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Saudi Arabia converts a $5 billion deposit at the Central Bank of Egypt from short-term to long-term until September 2028, to be repaid in equal monthly installments starting April 2027.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "المصارف السعودية تمنح قروضاً عقارية تتجاوز 261 مليار دولار بنهاية الربع الثالث.",
-          "src_ar": "العربية Business",
-          "en": "Saudi banks grant mortgage loans exceeding $261 billion by the end of the third quarter.",
-          "src_en": "Al Arabiya Business"
+          "ar": "سهم «مصر لتأمينات الحياة» يرتفع نحو 3% في أول جلسة تداول له بالبورصة المصرية، بعد طرح حصة 15% من أسهم الشركة بسعر 12.8 جنيه للسهم وبقيمة إجمالية 9.6 مليار جنيه.",
+          "src_ar": "الشرق بلومبرغ مصر وسي إن بي سي عربية",
+          "en": "Misr Life Insurance shares rise about 3% in their first trading session on the Egyptian Exchange, after the company floated a 15% stake at 12.8 pounds per share in an offering worth 9.6 billion pounds.",
+          "src_en": "Asharq Bloomberg Egypt and CNBC Arabia"
         },
         {
-          "ar": "مسح: عجز الميزان السياحي لقطر يتسع خلال النصف الأول من 2026 إلى نحو 12.3 مليار ريال، مع تفوق إنفاق سكان البلاد على السياحة في الخارج على إيرادات الزوار القادمين.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "A survey shows Qatar's tourism balance deficit widening to about 12.3 billion riyals in the first half of 2026, as residents' spending on travel abroad continues to outpace revenue from incoming visitors.",
-          "src_en": "CNBC Arabia"
+          "ar": "معدل التضخم في تركيا يرتفع إلى 30.08% على أساس سنوي خلال نوفمبر، بما يتماشى تقريباً مع التوقعات، مدفوعاً بارتفاع أسعار المواد الغذائية.",
+          "src_ar": "سي إن بي سي عربية والعربية Business",
+          "en": "Turkey's inflation rate rises to 30.08% year on year in November, roughly in line with expectations, driven by higher food prices.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "رياضة",
+        "en": "Sport"
+      },
+      "items": [
+        {
+          "ar": "مباريات اليوم في الدوري المصري: فاركو يواجه الإسماعيلي، وطلائع الجيش يستضيف الاتحاد السكندري، وبترول أسيوط أمام المقاولون العرب.",
+          "src_ar": "فيل جول",
+          "en": "Today's Egyptian league matches: Pharco face Ismaily, Talaea El Gaish host Al Ittihad Al Iskandary, and Petro Asyut take on Al Mokawloon Al Arab.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "لامين يامال يحطم رقم كيليان مبابي خلال مباراة برشلونة وأتلتيكو مدريد في الدوري الإسباني.",
+          "src_ar": "يلا كورة",
+          "en": "Lamine Yamal breaks Kylian Mbappé's record during Barcelona's match against Atlético Madrid in La Liga.",
+          "src_en": "Yallakora"
         }
       ]
     }
