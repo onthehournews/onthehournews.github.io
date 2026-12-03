@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T00:00",
+ "id": "2026-12-04T01:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "12:00 AM",
- "cairo": "10:00 PM",
+ "uae": "1:00 AM",
+ "cairo": "11:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,34 @@
    },
    "items": [
     {
-     "ar": "وزير السياحة والآثار شريف فتحي يوجه بتشكيل لجنة أثرية علمية وفريق من المرممين لمعاينة تماثيل الكباش بميدان التحرير، بعد تعرض أحدها لمحاولة تخريب من جانب شخص ضبطته الأجهزة الأمنية.",
+     "ar": "تدفقات جديدة للأموال الساخنة تدخل السوق المصرية.",
      "src_ar": "العربية مصر",
-     "en": "Tourism and Antiquities Minister Sherif Fathy orders a specialised archaeological committee and a Supreme Council of Antiquities restoration team to inspect the ram statues in Tahrir Square, after one of them was subjected to a vandalism attempt by a person whom security forces arrested.",
+     "en": "New hot-money inflows enter the Egyptian market.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "احتفالات عيد الاتحاد في مهرجان الشيخ زايد تجذب 100 ألف زائر بعروض مبهرة وألعاب نارية.",
-     "src_ar": "جلف نيوز",
-     "en": "Eid Al Etihad celebrations at the Sheikh Zayed Festival draw 100,000 visitors with spectacular performances and fireworks.",
-     "src_en": "Gulf News"
+     "ar": "هزاع بن زايد يشهد عرض \"بالعز معمورة\" بمناسبة عيد الاتحاد الـ55.",
+     "src_ar": "وكالة أنباء الإمارات (وام)",
+     "en": "Hazza bin Zayed attends the \"Bil Ezz Mamoura\" show on the occasion of the 55th Eid Al Etihad.",
+     "src_en": "Emirates News Agency (WAM)"
     },
     {
-     "ar": "رئيس أركان الجيش البولندي يحذر نظراءه في حلف الناتو من نقص أنظمة الدفاع الجوي لدى الحلف، ويناشدهم تقديم المساعدة عقب اختراق ثلاثة صواريخ كروز روسية.",
+     "ar": "وزير الخارجية الألماني يوهان فاديفول، رداً على قصف روسيا محيط سفارة برلين في كييف: يجب أن تعلم روسيا أننا لن نرضخ للترهيب لا الآن ولا في المستقبل.",
      "src_ar": "الجزيرة",
-     "en": "The Polish army chief of staff warns his NATO counterparts of a shortage of air-defense systems in the alliance, and appeals for help after a recent breach by three Russian cruise missiles.",
+     "en": "German Foreign Minister Johann Wadephul, responding to Russia's shelling of the area around Berlin's embassy in Kyiv: Russia must know that we will not bow to intimidation, not now and not in the future.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مدير مجمع ناصر الطبي أحمد الفرا: المجمع يخدم نحو مليون نازح في خان يونس وهو القلعة الصحية الأخيرة في قطاع غزة.",
+     "ar": "الحكومة اللبنانية تحيل قضية شاحنة المتفجرات إلى المجلس العدلي وحزب الله يرفض القرار.",
      "src_ar": "الجزيرة",
-     "en": "Nasser Medical Complex director Ahmed Al-Farra: the complex serves about one million displaced people in Khan Younis and is the last health stronghold in the Gaza Strip.",
+     "en": "The Lebanese government refers the explosives truck case to the Judicial Council, and Hezbollah rejects the decision.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "غوتيريش يندد بضربة بطائرة مسيّرة استهدفت مبنى يقيم فيه موظفون في الأمم المتحدة وعاملون في منظمات إغاثة دولية بمدينة نيالا في السودان، ويطالب بمحاسبة المسؤولين عن الهجمات على العاملين في المجال الإنساني.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Guterres condemns a drone strike that targeted a building housing UN staff and international relief workers in Nyala, Sudan, and calls for accountability for attacks on humanitarian workers.",
+     "src_en": "Sky News Arabia"
     }
    ]
   },
@@ -46,21 +52,15 @@
    },
    "items": [
     {
-     "ar": "أسعار النفط تهبط عند التسوية: العقود الآجلة لخام برنت تتراجع 2.51% إلى 92.94 دولاراً للبرميل، والخام الأميركي ينخفض 3.02% إلى 84.36 دولاراً.",
+     "ar": "\"تسلا\" و\"سبيس إكس\" تعتزمان الإعلان عن اندماجهما بحلول أعياد الميلاد، وفقاً لشبكة سي إن بي سي.",
      "src_ar": "العربية Business",
-     "en": "Oil prices fall at settlement: Brent crude futures drop 2.51% to $92.94 a barrel, and US crude falls 3.02% to $84.36.",
+     "en": "Tesla and SpaceX plan to announce their merger by Christmas, according to CNBC.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "الدولار يرتفع لليوم السادس على التوالي مع استمرار التوقعات برفع الاحتياطي الفدرالي معدلات الفائدة الأسبوع المقبل، والتراجع في سوق العملات المشفرة الذي زاد جاذبيته كملاذ آمن.",
+     "ar": "ثروة المليارديرات في العالم تزيد بنحو 25% في عام 2026 إلى مستوى قياسي عند 19.7 تريليون دولار، وفق دراسة لمصرف UBS السويسري.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "The dollar rises for a sixth straight day as expectations persist of a Federal Reserve rate hike next week, and the crypto-market slump boosts its appeal as a safe haven.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "أسهم شركة Strategy تتكبد خسائر حادة مع تسبب المخاوف من تشفير الحوسبة الكمومية في انخفاض سعر البتكوين بنحو 30% عن متوسط السعر الذي اشترت به الشركة العملة المشفرة.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Strategy shares take heavy losses as quantum-computing encryption fears push bitcoin about 30% below the company's average purchase price for the cryptocurrency.",
+     "en": "The world's billionaires' wealth grows by about 25% in 2026 to a record $19.7 trillion, according to a study by Swiss bank UBS.",
      "src_en": "CNBC Arabia"
     }
    ]
@@ -72,22 +72,22 @@
    },
    "items": [
     {
-     "ar": "عمر مرموش يقود هجوم توتنهام لمواجهة فولهام في الدوري الإنجليزي الممتاز.",
-     "src_ar": "فيل جول",
-     "en": "Omar Marmoush leads Tottenham's attack against Fulham in the Premier League.",
-     "src_en": "FilGoal"
-    },
-    {
-     "ar": "الهلال يواصل حصد الانتصارات بتغلبه على الدرعية 3-0 ويعزز موقعه في صدارة الدوري السعودي.",
-     "src_ar": "beIN سبورتس",
-     "en": "Al-Hilal keeps up its winning run by beating Al-Diriyah 3-0, strengthening its lead at the top of the Saudi league.",
-     "src_en": "beIN Sports"
-    },
-    {
-     "ar": "الأرجنتين وإسبانيا وإيطاليا تتأهل إلى ربع نهائي كأس العالم للناشئين تحت 17 عاماً بعد مباريات دور الـ16.",
+     "ar": "كأس رابطة الأندية المصرية: المقاولون العرب يفوز على بترول أسيوط 2-0، والتعادل يحسم مباراة الاتحاد السكندري وطلائع الجيش.",
      "src_ar": "يلا كورة",
-     "en": "Argentina, Spain and Italy advance to the quarter-finals of the U-17 World Cup after the round-of-16 matches.",
+     "en": "Egyptian League Cup: Al-Mokawloon Al-Arab beat Petrojet 2-0, while a draw settles the match between Al-Ittihad Al-Iskandaria and Tala'ea El-Gaish.",
      "src_en": "Yallakora"
+    },
+    {
+     "ar": "بعثة الأهلي تصل إلى توجو استعداداً لمواجهة أسكو دي كارا في كأس الكونفيدرالية الأفريقية.",
+     "src_ar": "يلا كورة",
+     "en": "Al Ahly's delegation arrives in Togo ahead of facing ASKO Kara in the CAF Confederation Cup.",
+     "src_en": "Yallakora"
+    },
+    {
+     "ar": "فولهام يتقدم على توتنهام بقيادة عمر مرموش بهدف مينوز في الشوط الأول من مباراتهما في الدوري الإنجليزي الممتاز.",
+     "src_ar": "فيل جول",
+     "en": "Fulham lead Tottenham, captained in attack by Omar Marmoush, by a Muniz goal in the first half of their Premier League match.",
+     "src_en": "FilGoal"
     }
    ]
   }
