@@ -1,11 +1,11 @@
 {
- "id": "2026-12-03T19:00",
+ "id": "2026-12-03T20:00",
  "date": {
   "ar": "الخميس 3 ديسمبر 2026",
   "en": "Thursday 3 December 2026"
  },
- "uae": "7:00 PM",
- "cairo": "5:00 PM",
+ "uae": "8:00 PM",
+ "cairo": "6:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "أربعة مسؤولين سوريين لرويترز: غارة جوية شنها الحوثيون قتلت عدداً من كبار الضباط العسكريين السوريين المنتشرين ضمن مهمة في السعودية.",
-     "src_ar": "رويترز",
-     "en": "Four Syrian officials tell Reuters that an airstrike carried out by the Houthis killed a number of senior Syrian military officers deployed on a mission in Saudi Arabia.",
-     "src_en": "Reuters"
+     "ar": "مجلس الوزراء يعلن تصدر مصر الدول العربية في مؤشر الثقة والقبول لاستخدام أنظمة الذكاء الاصطناعي، وفق دراسة عالمية لجامعة ملبورن بالتعاون مع KPMG.",
+     "src_ar": "العربية مصر",
+     "en": "The Egyptian cabinet announces Egypt tops Arab countries in the index of trust and acceptance of AI systems, per a global study by the University of Melbourne with KPMG.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "وزارة الخارجية القطرية تدين اعتداء جماعة الحوثي على مدينة الرياض الذي أصاب 4 أشخاص، وتؤكد تضامنها مع السعودية ووقوفها إلى جانبها في ما تتخذه من إجراءات للحفاظ على أمنها.",
-     "src_ar": "الجزيرة",
-     "en": "Qatar's Foreign Ministry condemns the Houthi attack on Riyadh that injured 4 people, affirming its solidarity with Saudi Arabia and its support for the measures it takes to preserve its security.",
-     "src_en": "Al Jazeera"
+     "ar": "مصرف الإمارات المركزي يرصد مخالفات لإجراءات مكافحة غسل الأموال وتمويل الإرهاب في فروع \"يونايتد بنك ليمتد\" الباكستاني بالدولة بعد تفتيش خاص، ويلزم البنك بإجراءات قانونية بحق موظفين على صلة بالمخالفات، مع استمرار عمل الفروع بشكل طبيعي.",
+     "src_ar": "وكالة أنباء الإمارات (وام) ورويترز وجلف نيوز",
+     "en": "The UAE Central Bank uncovers anti-money-laundering and terror-financing procedural violations at the UAE branches of Pakistan's United Bank Limited after a special inspection, obliging the bank to take legal action against implicated employees, while branches continue to operate normally.",
+     "src_en": "Emirates News Agency (WAM), Reuters and Gulf News"
     },
     {
-     "ar": "فلاي دبي تستأنف رحلاتها إلى إسرائيل بعد أكثر من شهرين من تعليقها، عقب ما وصفته الإمارات بأنه محاولة لتنفيذ هجوم انتحاري من مساعد طيار يعمل لدى الشركة.",
-     "src_ar": "رويترز",
-     "en": "flydubai resumes its flights to Israel after more than two months of suspension, following what the UAE described as an attempted suicide attack by a first officer working for the airline.",
-     "src_en": "Reuters"
+     "ar": "القوات الحكومية اليمنية تعلن خوض مواجهات ضارية ضد الحوثيين في مأرب وإسقاط مسيرات انتحارية وتدمير منصة صواريخ وأسلحة ثقيلة في تعز، مع تحييد 327 من قيادات وعناصر الميليشيا في 1021 عملية استهداف.",
+     "src_ar": "الجزيرة والعربية عاجل",
+     "en": "Yemen's government forces announce fierce clashes with the Houthis in Marib, downing suicide drones and destroying a missile platform and heavy weapons in Taiz, with 327 militia leaders and members neutralized in 1,021 targeting operations.",
+     "src_en": "Al Jazeera and Al Arabiya Breaking News"
     },
     {
-     "ar": "وزارة الدفاع الروسية تعلن استهداف محطات كهرباء ومركز لمعالجة البيانات يعمل لصالح الجيش الأوكراني في كييف، فيما تطال ضربات روسية خاركيف.",
-     "src_ar": "العربية عاجل ورويترز",
-     "en": "Russia's Defense Ministry announces it targeted power stations and a data-processing center working for the Ukrainian army in Kyiv, while Russian strikes hit Kharkiv.",
-     "src_en": "Al Arabiya Breaking News and Reuters"
+     "ar": "عمدة كييف يعلن فرض حالة الحداد العام غداً عقب ارتفاع حصيلة ضحايا الضربات الروسية التي استهدفت مناطق عدة في المدينة.",
+     "src_ar": "الجزيرة ورويترز",
+     "en": "Kyiv's mayor declares a day of public mourning tomorrow after the death toll from Russian strikes that hit several areas of the city rose.",
+     "src_en": "Al Jazeera and Reuters"
     },
     {
-     "ar": "المتحدث باسم الدفاع المدني في غزة: لم نتمكن من تلبية معظم نداءات الاستغاثة خلال المنخفض الجوي بسبب نقص الإمكانات والمعدات.",
-     "src_ar": "الجزيرة",
-     "en": "Gaza's civil defense spokesman: We were unable to answer most distress calls during the weather depression due to a lack of capabilities and equipment.",
-     "src_en": "Al Jazeera"
+     "ar": "موسكو تستدعي سفيري فرنسا وبريطانيا بعد اتهام الكرملين للبلدين بالتخطيط لحرب نووية ضد روسيا.",
+     "src_ar": "العربية عاجل وسكاي نيوز عربية",
+     "en": "Moscow summons the ambassadors of France and Britain after the Kremlin accused the two countries of planning a nuclear war against Russia.",
+     "src_en": "Al Arabiya Breaking News and Sky News Arabia"
     }
    ]
   },
@@ -52,16 +52,16 @@
    },
    "items": [
     {
-     "ar": "الحكومة المصرية تستهدف دعم تحول 5 شركات ناشئة على الأقل إلى شركات مليارية خلال السنوات الخمس المقبلة عبر مبادرة \"دولة الابتكار\" وبرنامج \"قمم\" وصندوق لتمويل الشركات الناشئة بمساهمات محلية وأجنبية.",
-     "src_ar": "العربية Business",
-     "en": "The Egyptian government targets helping at least 5 startups become billion-dollar companies over the next five years through the 'Nation of Innovation' initiative, the 'Qimam' program and a startup fund with local and foreign contributions.",
-     "src_en": "Al Arabiya Business"
+     "ar": "مصر وإيطاليا توقعان اتفاقية الشريحة الرابعة من برنامج مبادلة الديون من أجل التنمية بقيمة 7 ملايين يورو.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Egypt and Italy sign the fourth-tranche agreement of the debt-swap-for-development program, worth 7 million euros.",
+     "src_en": "Asharq Bloomberg Egypt"
     },
     {
-     "ar": "طلبات إعانة البطالة الأميركية الجديدة تنخفض 10 آلاف طلب إلى 181 ألفاً الأسبوع الماضي، بأكثر مما كان متوقعاً، في إشارة إلى استقرار سوق العمل.",
-     "src_ar": "العربية Business",
-     "en": "New US jobless claims fell by 10,000 to 181,000 last week, more than expected, in a sign of a stable labor market.",
-     "src_en": "Al Arabiya Business"
+     "ar": "رئيس إنفيديا جنسن هوانغ يقر خلال شهادته أمام الكونغرس بتهريب رقائق إلكترونية حساسة من إنتاج الشركة إلى الخارج، فيما تراجعت الأسهم الأميركية بقيادة إنفيديا وسط مخاوف من تهديد الذكاء الاصطناعي لأرباح التكنولوجيا.",
+     "src_ar": "سكاي نيوز عربية والعربية Business وCNBC عربية",
+     "en": "Nvidia CEO Jensen Huang admits in testimony before Congress that sensitive chips made by the company were smuggled abroad, while US stocks fell led by Nvidia amid fears AI threatens tech profits.",
+     "src_en": "Sky News Arabia, Al Arabiya Business and CNBC Arabia"
     }
    ]
   },
@@ -72,22 +72,22 @@
    },
    "items": [
     {
-     "ar": "النادي الأهلي يعلن رفض المحكمة الفيدرالية السويسرية الطعن المقدم من بيراميدز على حكم المحكمة الرياضية الدولية \"كاس\"، بأحقية الأهلي في لقب الدوري موسم 2024-2025.",
-     "src_ar": "العربية مصر وفيل جول ويلا كورة",
-     "en": "Al Ahly announces the Swiss Federal Court has rejected Pyramids' appeal against the Court of Arbitration for Sport ruling confirming Al Ahly's right to the 2024-2025 league title.",
-     "src_en": "Al Arabiya Egypt, FilGoal and Yallakora"
+     "ar": "مصدر ليلا كورة: الاتحاد الدولي للكرة الطائرة يوقف قيد نادي الزمالك بسبب مستحقات اللاعب كاتيتش.",
+     "src_ar": "يلا كورة",
+     "en": "A source tells Yallakora the International Volleyball Federation has suspended Zamalek's player registration over dues owed to player Katich.",
+     "src_en": "Yallakora"
     },
     {
-     "ar": "الدوري المصري: فاركو يفوز على الإسماعيلي بهدفين دون رد، ليتجمد رصيد الإسماعيلي عند 14 نقطة في المركز السادس عشر.",
-     "src_ar": "فيل جول ويلا كورة",
-     "en": "Egyptian league: Pharco beat Ismaily 2-0, leaving Ismaily 16th on 14 points.",
-     "src_en": "FilGoal and Yallakora"
+     "ar": "الدوري الإماراتي: الجزيرة يتقدم على ضيفه العين بهدف دون رد في مباراة جارية.",
+     "src_ar": "يلا كورة",
+     "en": "UAE league: Al Jazira lead Al Ain 1-0 in a match in progress.",
+     "src_en": "Yallakora"
     },
     {
-     "ar": "مدرب الزمالك معتمد جمال قبل مواجهة مولودية الجزائر في دوري أبطال أفريقيا: مواجهة المولودية أصعب من الإفريقي، وهدفنا الفوز بكل بطولة نشارك بها.",
-     "src_ar": "العربية مصر ويلا كورة",
-     "en": "Zamalek coach Moatamed Gamal before facing Algeria's Mouloudia in the CAF Champions League: the Mouloudia clash is tougher than the previous round, and our goal is to win every competition we enter.",
-     "src_en": "Al Arabiya Egypt and Yallakora"
+     "ar": "عبد الرزاق حمد الله ينهي احتكار عمر السومة لصدارة هدافي الدوري السعودي عبر التاريخ بضربة رأس.",
+     "src_ar": "يلا كورة",
+     "en": "Abderrazak Hamdallah ends Omar Al-Somah's monopoly of the Saudi league's all-time top-scorer spot with a header.",
+     "src_en": "Yallakora"
     }
    ]
   }
