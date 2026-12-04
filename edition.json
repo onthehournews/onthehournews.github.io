@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T22:00",
+ "id": "2026-12-04T23:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "10:00 PM",
- "cairo": "8:00 PM",
+ "uae": "11:00 PM",
+ "cairo": "9:00 PM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,34 @@
    },
    "items": [
     {
-     "ar": "الرئيس الإيراني مسعود بزشكيان: طهران مستعدة للحوار مع الولايات المتحدة وتصر على التوصل إلى حل سلمي لنزاعها معها، وذلك خلال قمة منظمة التعاون الاقتصادي في إيران. وأضاف أن مضيقي هرمز وباب المندب كانا مفتوحين.",
-     "src_ar": "مركز الأخبار، الجزيرة",
-     "en": "Iranian President Masoud Pezeshkian: Tehran is ready for dialogue with the United States and insists on a peaceful resolution of its dispute with it, speaking at the Economic Cooperation Organization summit in Iran. He added that the Strait of Hormuz and Bab el-Mandeb were open.",
-     "src_en": "News Center, Al Jazeera"
+     "ar": "محافظ البحيرة جاكلين عازر تقرر تعطيل الدراسة غداً السبت 5 ديسمبر في جميع المدارس الحكومية والخاصة والمعاهد الأزهرية بالمحافظة، بسبب توقعات بموجة من الطقس السيئ والأمطار الغزيرة.",
+     "src_ar": "العربية مصر",
+     "en": "Beheira governor Jacqueline Azer suspends classes tomorrow, Saturday 5 December, in all public and private schools and Azhar institutes in the governorate, because of an expected wave of bad weather and heavy rain.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "الجيش الإسرائيلي: قضينا على المسلحين الستة في المنطقة الأمنية جنوبي سوريا، وانتهى الحادث دون إصابات بين قواتنا، ونعتبر النظام السوري مسؤولاً عما يجري على أراضيه.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة",
-     "en": "The Israeli army: we killed the six gunmen in the security zone in southern Syria, the incident ended with no casualties among our forces, and we hold the Syrian government responsible for what happens on its territory.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia, Al Jazeera"
+     "ar": "مسؤول أميركي لموقع أكسيوس: لا مفاوضات أو محادثات جارية حالياً بين الولايات المتحدة وإيران.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "A US official told Axios: there are no negotiations or talks currently under way between the United States and Iran.",
+     "src_en": "Sky News Arabia Urgent"
     },
     {
-     "ar": "أنصار حزب الله يواصلون الاحتجاجات في بيروت وعدة مناطق لبنانية، وإصابة جندي لبناني إثر إلقاء قنبلة على الجيش، بحسب سكاي نيوز عربية. ووزيرا الداخلية والعدل اللبنانيان: سنطبق القانون لحماية جميع المواطنين، وحرية التعبير يجب أن تبقى تحت سقف القانون.",
-     "src_ar": "سكاي نيوز عربية، العربية عاجل، رويترز",
-     "en": "Hezbollah supporters continue protests in Beirut and several Lebanese regions, and a Lebanese soldier is injured after a bomb is thrown at the army, according to Sky News Arabia. Lebanon's interior and justice ministers: we will apply the law to protect all citizens, and freedom of expression must stay within the law.",
-     "src_en": "Sky News Arabia, Al Arabiya Urgent, Reuters"
+     "ar": "الحكم على مستشار ترامب السابق جون بولتون بالسجن 6 أشهر في قضية الاحتفاظ بوثائق سرية. وترامب: لم يخدم بلاده كما ينبغي واستحق السجن.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية، رويترز",
+     "en": "Former Trump adviser John Bolton is sentenced to six months in prison in the classified documents case. Trump: he did not serve his country as he should have and deserved prison.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia, Reuters"
+    },
+    {
+     "ar": "رئيس بلدية كييف: سقوط مسيّرة روسية في منطقة مفتوحة وسط العاصمة الأوكرانية ووقوع إصابات.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "Kyiv's mayor: a Russian drone fell in an open area in the centre of the Ukrainian capital, causing injuries.",
+     "src_en": "Sky News Arabia Urgent"
+    },
+    {
+     "ar": "المتحدث باسم وزارة الصحة في غزة زاهر الوحيدي: 250 طفلاً مصاباً بالسكري بحاجة ماسة إلى أقلام الإنسولين، والبدائل المتاحة غير آمنة وقد تعرضهم لمضاعفات صحية خطيرة.",
+     "src_ar": "الجزيرة",
+     "en": "Gaza health ministry spokesman Zaher al-Wahidi: 250 children with diabetes urgently need insulin pens, and the available alternatives are unsafe and could cause serious complications.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -40,28 +52,16 @@
    },
    "items": [
     {
-     "ar": "المنتدى الاقتصادي العالمي: مجلس الأمناء يصوت لصالح عرض منصب الرئيس على كريستين لاغارد، ومن المتوقع أن تبدأ مهامها في النصف الثاني من مارس.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "World Economic Forum: the board of trustees votes to offer the presidency to Christine Lagarde, who is expected to start in the second half of March.",
-     "src_en": "CNBC Arabia"
+     "ar": "بيتكوين تهبط دون 50 ألف دولار للمرة الأولى منذ أغسطس 2024، وتسجل نحو 49,500 دولاراً بتراجع وصل إلى 7.8% خلال تداولات الجمعة.",
+     "src_ar": "الجزيرة، العربية Business",
+     "en": "Bitcoin falls below $50,000 for the first time since August 2024, hitting about $49,500 after a drop of as much as 7.8% in Friday trading.",
+     "src_en": "Al Jazeera, Al Arabiya Business"
     },
     {
-     "ar": "خمس بورصات أميركية تتجه إلى إتاحة التداول 23 ساعة يومياً اعتباراً من الأحد 6 ديسمبر 2026.",
-     "src_ar": "العربية Business",
-     "en": "Five US exchanges are moving to allow 23 hours of trading a day starting Sunday, 6 December 2026.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "رويترز: إنفيديا قد تؤجل تقريرها المالي الفصلي، بحسب موقع سيمافور.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Nvidia is likely to delay its quarterly financial report, Semafor reports.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز: إس كيه هاينكس تتخلى عن مصنع رقائق في نيويورك بأكثر من 45 مليار دولار، بحسب مصادر.",
-     "src_ar": "رويترز",
-     "en": "Reuters: SK Hynix drops a New York chip factory worth more than $45 billion, sources say.",
-     "src_en": "Reuters"
+     "ar": "مايكروسوفت تعرض حزم خروج طوعي على 60 ألف موظف مع زيادة استثماراتها في الذكاء الاصطناعي، وتتوقع أن يقبلها أقل من 3 آلاف.",
+     "src_ar": "جلف نيوز",
+     "en": "Microsoft offers voluntary buyouts to 60,000 employees amid AI investments, and expects fewer than 3,000 to accept.",
+     "src_en": "Gulf News"
     }
    ]
   },
@@ -72,15 +72,15 @@
    },
    "items": [
     {
-     "ar": "يلا كورة: ماذا قدم حوريا الغيني، المتخصص في مواجهة العرب، قبل مواجهة بيراميدز هذا الموسم؟",
-     "src_ar": "يلا كورة",
-     "en": "Yallakora: what has Guinea's Horoya, who specialise in facing Arab clubs, done this season ahead of the clash with Pyramids?",
-     "src_en": "Yallakora"
+     "ar": "معتمد جمال يعلن تشكيل الزمالك لمواجهة مولودية الجزائر في التاسعة مساء اليوم بدوري أبطال إفريقيا: شيكو بانزا يقود الهجوم إلى جانب أحمد شريف.",
+     "src_ar": "العربية مصر",
+     "en": "Moutamad Gamal announces Zamalek's line-up for tonight's 9pm Champions League clash with Mouloudia Alger: Chico Banza leads the attack alongside Ahmed Sherif.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "في الجول: مسار يواصل التربع على القمة، والإسماعيلي في المركز الـ16 برصيد 14 نقطة في الدوري المصري.",
+     "ar": "هدف رونالدو في مرمى القادسية هو الهدف رقم 988 في مسيرته الاحترافية، ويتبقى 12 هدفاً على الهدف رقم 1000.",
      "src_ar": "في الجول",
-     "en": "FilGoal: Masar stays on top, and Ismaily are 16th with 14 points in the Egyptian league.",
+     "en": "Ronaldo's goal against Al Qadsiah is number 988 of his professional career, leaving 12 to reach 1,000.",
      "src_en": "FilGoal"
     }
    ]
