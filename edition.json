@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T11:00",
+ "id": "2026-12-04T12:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "11:00 AM",
- "cairo": "9:00 AM",
+ "uae": "12:00 PM",
+ "cairo": "10:00 AM",
  "sections": [
   {
    "title": {
@@ -14,16 +14,28 @@
    },
    "items": [
     {
-     "ar": "القوات الحكومية اليمنية تعلن تنفيذ 12 غارة جوية على مواقع ومخازن أسلحة لجماعة الحوثي في محافظة تعز، ومحافظ تعز يطلق نداء استغاثة لفتح ممرات إنسانية مع موجات نزوح كبيرة.",
-     "src_ar": "الجزيرة",
-     "en": "Yemeni government forces say they carried out 12 airstrikes on Houthi sites and weapons depots in Taiz province, as the governor of Taiz issues a distress call to open humanitarian corridors amid large displacement waves.",
-     "src_en": "Al Jazeera"
+     "ar": "وكالة تاس: مركز الأبحاث النووية الروسية في ساروف يبلغ عن حالة طارئة في أحد المواقع، دون أن تشكل خطراً على المواطنين.",
+     "src_ar": "سكاي نيوز عربية عاجل، العربية عاجل",
+     "en": "TASS: Russia's nuclear research center in Sarov reports an emergency at one of its sites, saying it poses no danger to citizens.",
+     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "الشرطة الإندونيسية تعلن مقتل 62 شخصاً على الأقل في أعمال الشغب التي شهدتها منطقة بابوا خلال الأيام القليلة الماضية.",
-     "src_ar": "رويترز، الجزيرة",
-     "en": "Indonesian police say at least 62 people were killed in the riots that hit the Papua region over the past few days.",
-     "src_en": "Reuters, Al Jazeera"
+     "ar": "مقتل 4 أشخاص في هجوم بمسيرة أوكرانية على خيرسون.",
+     "src_ar": "العربية عاجل",
+     "en": "Four people are killed in a Ukrainian drone attack on Kherson.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "باريس تستدعي القائم بالأعمال الروسي على خلفية قضية \"الاتصال المسرب\"، ووزير الخارجية الفرنسي يؤكد أن الرسائل التي أشارت إليها روسيا بين ماكرون وبيرنهام زائفة.",
+     "src_ar": "العربية عاجل",
+     "en": "Paris summons the Russian chargé d'affaires over the \"leaked call\" affair, and the French foreign minister says the messages Russia referred to between Macron and Burnham are fake.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "الجيش اللبناني: إصابة 3 عسكريين في إلقاء قنبلة يدوية باتجاه دورية تابعة له.",
+     "src_ar": "سكاي نيوز عربية عاجل",
+     "en": "The Lebanese army says three soldiers were wounded when a grenade was thrown at one of its patrols.",
+     "src_en": "Sky News Arabia Urgent"
     }
    ]
   },
@@ -34,15 +46,21 @@
    },
    "items": [
     {
-     "ar": "وول ستريت جورنال عن مصادر مطلعة: أوبن إيه آي تنهي نوفمبر بمعدل إيرادات سنوي نحو 50 مليار دولار، أقل بنحو 20% من توقعاتها الداخلية للربع الرابع، والعقود المستقبلية لناسداك تتراجع نحو 2.3%.",
+     "ar": "فاينانشال تايمز: الولايات المتحدة تهدد دولاً كبرى في مجال الشحن بفرض عقوبات على سفنها وبضائعها إذا أيدت اقتراحاً بفرض ضريبة كربون عالمية على النقل البحري، قيد النقاش في المنظمة البحرية الدولية.",
      "src_ar": "رويترز، سي إن بي سي عربية",
-     "en": "The Wall Street Journal, citing informed sources: OpenAI ends November at an annualized revenue of about $50 billion, roughly 20% below its internal Q4 expectations, and Nasdaq futures fall about 2.3%.",
+     "en": "The Financial Times: the United States threatens major shipping nations with sanctions on their ships and cargo if they back a proposed global carbon tax on maritime transport, under discussion at the International Maritime Organization.",
      "src_en": "Reuters, CNBC Arabia"
     },
     {
-     "ar": "افتتاحية حمراء للأسواق الإماراتية في مستهل تعاملات الجمعة، ومؤشر سوق دبي يفقد مستوى 6700 نقطة.",
+     "ar": "البنك المركزي الهندي يرفع الفائدة 50 نقطة أساس مع تشديد معركته ضد التضخم، والأسهم والروبية ترتفعان بينما تهبط السندات.",
+     "src_ar": "رويترز",
+     "en": "India's central bank raises rates by 50 basis points as it intensifies its inflation fight; stocks and the rupee rise while bonds fall.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "استكمال الإغلاق المالي لمشروعي المسفاة والدقم لإنتاج الكهرباء في عمان وبدء الأعمال الإنشائية، باستثمارات إجمالية نحو مليار ريال وطاقة إنتاجية تصل إلى نحو 2600 ميغاواط.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "UAE markets open in the red at the start of Friday trading, with the Dubai market index losing the 6,700-point level.",
+     "en": "Financial close is completed for the Al-Musfaah and Duqm power projects in Oman and construction begins, with total investments of about 1 billion rials and a combined capacity of about 2,600 MW.",
      "src_en": "CNBC Arabia"
     }
    ]
@@ -54,9 +72,9 @@
    },
    "items": [
     {
-     "ar": "قناة الأهلي تفتح النار على لجنة الحكام بعد إقرارها بصحة هدف عدي الدباغ.",
+     "ar": "يلا كورة: كشف سبب استبعاد منصف بن جديدة من قائمة الأهلي لمباراته المقبلة في الكونفدرالية، وتطورات في ملف السوبر.",
      "src_ar": "يلا كورة",
-     "en": "Al Ahly's channel opens fire on the referees committee after it acknowledged the validity of Oday Al-Dabbagh's goal.",
+     "en": "Yallakora: the reason behind Moncef Ben Jdida's exclusion from Al Ahly's squad for their next Confederation Cup match is revealed, along with developments in the Super file.",
      "src_en": "Yallakora"
     }
    ]
