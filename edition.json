@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T16:00",
+ "id": "2026-12-04T17:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "4:00 PM",
- "cairo": "2:00 PM",
+ "uae": "5:00 PM",
+ "cairo": "3:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,28 @@
    },
    "items": [
     {
-     "ar": "سقوط سقف قاعة أفراح على الحضور في الإسكندرية بسبب أمطار \"نوة قاسم\"، وأمطار غزيرة تضرب مصر مع تحذيرات من أعمدة الإنارة.",
+     "ar": "وزارة الإسكان المصرية تعلن تحديث آليات طرح الأراضي الاستثمارية بالمدن الجديدة اعتباراً من ديسمبر 2026، بخفض نسبة جدية الحجز إلى 10% للشركات المصرية و5% للشركات الأجنبية.",
      "src_ar": "العربية مصر",
-     "en": "The roof of a wedding hall collapses on guests in Alexandria because of the \"Qasim\" storm rains, and heavy rain hits Egypt with warnings about lamp posts.",
+     "en": "Egypt's Housing Ministry announces updated mechanisms for offering investment land in the new cities from December 2026, cutting the reservation deposit to 10% for Egyptian companies and 5% for foreign companies.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "أنصار حزب الله يقطعون طريق مطار رفيق الحريري الدولي في بيروت بشاحنات، ومواجهات مع القوى الأمنية في محيط السراي الحكومي، والجيش اللبناني يوقف شخصين من مثيري الشغب. وحزب الله: سنقطع يد من يتعرض لعناصره وسلاحه.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية عاجل، الجزيرة",
-     "en": "Hezbollah supporters block the road to Beirut's Rafic Hariri International Airport with trucks, and clash with security forces around the Government Serail. The Lebanese army detains two rioters. Hezbollah says it will \"cut off the hand\" of anyone who targets its members or weapons.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
+     "ar": "غرق التجمع الخامس يطيح بمسؤول مصري، وإحالته إلى التحقيق.",
+     "src_ar": "العربية مصر",
+     "en": "Flooding in Fifth Settlement ousts an Egyptian official, who is referred for investigation.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "رويترز: قراصنة مرتبطون بإيران يقولون إنهم استولوا على بيانات نزلاء بمراكز احتجاز أميركية وأرسلوا تهديدات بوجود قنابل، ومسؤولون في تكساس وأيوا وأوكلاهوما أكدوا اختراق البيانات.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية عاجل",
-     "en": "Reuters: Iran-linked hackers say they seized data on inmates at US detention centers and sent bomb threats. Officials in Texas, Iowa and Oklahoma confirmed the data breaches.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
+     "ar": "تصاعد المواجهات بين أنصار حزب الله والقوى الأمنية قرب السراي الحكومي في بيروت: القوى الأمنية تطلق قنابل مسيلة للدموع، ومراسلة سكاي نيوز عربية تتحدث عن إطلاق نار مباشر من أحد المباني باتجاه الأجهزة الأمنية. والجيش اللبناني أوقف 3 من المناصرين، بحسب مراسلة العربية.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية عاجل، العربية عاجل",
+     "en": "Clashes escalate between Hezbollah supporters and security forces near the Government Serail in Beirut: security forces fire tear gas, and a Sky News Arabia correspondent reports direct fire from a building toward security units. The Lebanese army has detained 3 supporters, according to an Al Arabiya correspondent.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "الإمارات تدين استهداف جماعة الحوثي لمدينة الرياض، الذي تسبب في إصابة عدة أشخاص، وتعده انتهاكاً صارخاً لسيادة السعودية وتهديداً لأمنها واستقرارها.",
-     "src_ar": "وكالة أنباء الإمارات (وام)، سكاي نيوز عربية عاجل",
-     "en": "The UAE condemns the Houthi group's targeting of Riyadh, which injured several people, calling it a flagrant violation of Saudi sovereignty and a threat to its security and stability.",
-     "src_en": "Emirates News Agency (WAM), Sky News Arabia Urgent"
-    },
-    {
-     "ar": "وزير الخارجية الأوكراني: الشركات الروسية اضطرت إلى إغلاق 20 ألف بئر نفطي هذا العام بسبب ضرباتنا بعيدة المدى. والمفوضية الأوروبية تصرف تمويلاً جديداً لأوكرانيا بقيمة 1.8 مليار يورو لشراء مسيّرات وذخائر.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية عاجل",
-     "en": "Ukraine's foreign minister: Russian companies were forced to close 20,000 oil wells this year because of long-range strikes. The European Commission releases new funding of 1.8 billion euros for Ukraine to buy drones and ammunition.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "السلطات الروسية: الحريق في مركز الأبحاث النووية في ساروف ناجم عن انفجار في منشأة ذخائر، والكرملين يعلن السيطرة عليه.",
-     "src_ar": "العربية عاجل",
-     "en": "Russian authorities: the fire at the Sarov nuclear research center was caused by an explosion at an ammunition facility, and the Kremlin says it has been brought under control.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "رويترز: كوريا الجنوبية تقول إن أول غواصة نووية لكوريا الشمالية في المرحلة النهائية من البناء.",
+     "src_ar": "رويترز",
+     "en": "Reuters: South Korea says North Korea's first nuclear-powered submarine is in its final stage of construction.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -58,16 +46,22 @@
    },
    "items": [
     {
-     "ar": "مكاسب جماعية للأسواق الإماراتية في ختام تعاملات الأسبوع، ومؤشر سوق دبي يغلق أعلى مستوى 6750 نقطة.",
+     "ar": "بتكوين تتراجع 1.7% إلى نحو 51.5 ألف دولار، مقتربة من حاجز 50 ألف دولار للمرة الأولى منذ أكثر من عامين، وفق بيانات كوين ميتريكس.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "UAE markets post broad gains at the close of the week, with the Dubai index closing above 6,750 points.",
+     "en": "Bitcoin falls 1.7% to about $51,500, nearing the $50,000 mark for the first time in more than two years, according to CoinMetrics data.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "ثاني أكبر شركة لتجميع بتكوين تدرس بيع جزء من حيازاتها.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "The second-largest bitcoin accumulating company is considering selling part of its holdings.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "فيتش تتوقع تدهوراً طفيفاً في جودة أصول بنوك الشرق الأوسط في 2027.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Fitch expects a slight deterioration in the asset quality of Middle East banks in 2027.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "صندوق الثروة السيادي النرويجي، الأكبر عالمياً، يعلن اتفاقاً للاستحواذ على حصة 97% في محفظة تضم 3 مراكز تسوق في المملكة المتحدة.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Norway's sovereign wealth fund, the world's largest, announces a deal to acquire a 97% stake in a portfolio of 3 shopping centers in the UK.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -78,16 +72,16 @@
    },
    "items": [
     {
-     "ar": "في الجول: الأهلي يعرض على الصربي ديان ستانكوفيتش 100 ألف يورو لتدريب الفريق.",
+     "ar": "في الجول: اتحاد السلة يوقع عقوبات على الأهلي والاتحاد بعد أحداث نهائي دوري المرتبط.",
      "src_ar": "في الجول",
-     "en": "FilGoal: Al Ahly offers Serbian Dejan Stankovic 100,000 euros to coach the team.",
+     "en": "FilGoal: the basketball federation imposes sanctions on Al Ahly and Al Ittihad after the incidents in the Murtabet league final.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "beIN سبورتس: ريال مدريد يمدد عقد فيديريكو فالفيردي حتى عام 2031.",
-     "src_ar": "beIN سبورتس",
-     "en": "beIN Sports: Real Madrid extend Federico Valverde's contract until 2031.",
-     "src_en": "beIN Sports"
+     "ar": "في الجول، قرعة الدور الخامس من كأس تركيا: كونيا بقيادة مصطفى محمد يواجه عمرانيسبور من الدرجة الثانية.",
+     "src_ar": "في الجول",
+     "en": "FilGoal, Turkish Cup fifth-round draw: Konya, led by Mostafa Mohamed, face second-tier Umraniyespor.",
+     "src_en": "FilGoal"
     }
    ]
   }
