@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T04:00",
+ "id": "2026-12-04T05:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "4:00 AM",
- "cairo": "2:00 AM",
+ "uae": "5:00 AM",
+ "cairo": "3:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "وزير الدفاع الباكستاني خواجة محمد آصف: التطورات في اليمن وإرسال قوات باكستانية إلى السعودية لن يؤثرا في علاقات بلاده مع إيران.",
-     "src_ar": "الجزيرة",
-     "en": "Pakistani Defence Minister Khawaja Muhammad Asif: the developments in Yemen and the sending of Pakistani troops to Saudi Arabia will not affect his country's relations with Iran.",
-     "src_en": "Al Jazeera"
+     "ar": "التحالف: الدفاعات الجوية السعودية تعترض وتدمر صاروخ كروز أطلقته الميليشيا الحوثية بمنطقة الرياض، وتؤكد أن الاستهدافات المتعمدة للمدنيين والأعيان المدنية سيتم الرد عليها بحزم.",
+     "src_ar": "الجزيرة والعربية وسكاي نيوز عربية",
+     "en": "The Coalition: Saudi air defenses intercept and destroy a cruise missile launched by the Houthi militia over the Riyadh area, stressing that deliberate targeting of civilians and civilian objects will be met with a firm response.",
+     "src_en": "Al Jazeera, Al Arabiya and Sky News Arabia"
     },
     {
-     "ar": "الشرطة الجزائرية تفكك شبكة إجرامية عابرة للحدود وتوقف 39 من عناصرها بتهمة تنظيم الهجرة غير الشرعية.",
-     "src_ar": "الجزيرة",
-     "en": "Algerian police dismantle a cross-border criminal network and arrest 39 of its members on charges of organising illegal migration.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "ميتيو فرانس: عام 2026 هو أشد الأعوام حرارة في فرنسا منذ بدء تسجيل البيانات.",
+     "ar": "قائد قوة حفظ سلام دولية مدعومة من الولايات المتحدة يقول إن القوة ستدخل قطاع غزة خلال 60 يوماً.",
      "src_ar": "رويترز",
-     "en": "Meteo France: 2026 is the hottest year in France since records began.",
+     "en": "The commander of a US-backed international peacekeeping force says the force will enter Gaza within 60 days.",
      "src_en": "Reuters"
     },
     {
-     "ar": "بطل العالم في فورمولا 1 سبع مرات لويس هاميلتون يدعو إلى إجراءات إنسانية عاجلة لمواجهة الأزمة في قطاع غزة.",
-     "src_ar": "العربية مصر",
-     "en": "Seven-time Formula 1 world champion Lewis Hamilton calls for urgent humanitarian action to confront the crisis in the Gaza Strip.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "إثيوبيا تقر تعديلات دستورية تشمل الانتقال من النظام البرلماني إلى النظام الرئاسي وإلغاء حق الأقاليم في الانفصال عن الدولة.",
+     "src_ar": "الجزيرة",
+     "en": "Ethiopia approves constitutional amendments including a shift from a parliamentary to a presidential system and the removal of regions' right to secede from the state.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الأمين العام للأمم المتحدة أنطونيو غوتيريش يعرب عن صدمته إزاء غارة يشتبه في تنفيذها بمسيرة على نزل إنساني بجنوب دارفور، ويؤكد عدم إصابة موظفين، ويبدي قلقه من تزايد ضحايا الهجمات.",
+     "src_ar": "الجزيرة",
+     "en": "UN Secretary-General Antonio Guterres expresses shock at a suspected drone strike on a humanitarian residence in South Darfur, confirms no staff were injured, and voices concern over rising attack casualties.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -46,22 +46,28 @@
    },
    "items": [
     {
-     "ar": "حصة العمال من الدخل في الاقتصاد الأميركي تهبط إلى 49.6% في سابقة تاريخية منذ 1929، بينما تستحوذ أرباح الشركات على حصة قياسية.",
-     "src_ar": "العربية Business",
-     "en": "Workers' share of income in the US economy falls to 49.6%, a historic first since 1929, while corporate profits take a record share.",
-     "src_en": "Al Arabiya Business"
+     "ar": "اتصال هاتفي بين الرئيس الأميركي دونالد ترمب ورئيس مجلس الاحتياطي الفدرالي كيفن وارش يفتح باباً جديداً للنقاش حول مستقبل معدلات الفائدة، وأرقام الاقتصاد الأميركي كانت محور الحديث.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "A phone call between US President Donald Trump and Federal Reserve Chair Kevin Warsh opens a new debate over the future of interest rates, with US economic figures at the center of the discussion.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "\"بي بي\" تنشئ صندوقاً بقيمة 6 مليارات دولار يستثمر في سندات الخزانة الأميركية لطي صفحة تسرب \"ديبووتر هورايزون\" النفطي.",
+     "ar": "شركة كوغنيشن الناشئة للذكاء الاصطناعي تبلغ قيمتها 78 مليار دولار في جولة تمويل بقيمة 3 مليارات دولار.",
      "src_ar": "رويترز",
-     "en": "BP sets up a $6 billion fund investing in US Treasuries to draw a line under the Deepwater Horizon oil spill.",
+     "en": "AI startup Cognition is valued at $78 billion in a $3 billion funding round.",
      "src_en": "Reuters"
     },
     {
-     "ar": "غرامة أوروبية محتملة بمليارات اليورو تلوح أمام ميتا بعد اتهامات بالتقصير في مكافحة عمليات الاحتيال على فيسبوك وإنستغرام.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "A potential European fine of billions of euros looms over Meta after accusations of failing to combat fraud on Facebook and Instagram.",
-     "src_en": "CNBC Arabia"
+     "ar": "هيونداي تضخ ملياري دولار في مصنع كهربائي جديد ينتج 200 ألف سيارة سنوياً، رغم تباطؤ الطلب واشتعال المنافسة الصينية.",
+     "src_ar": "العربية Business",
+     "en": "Hyundai pumps $2 billion into a new electric plant producing 200,000 cars a year, despite slowing demand and intensifying Chinese competition.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "دعوى قضائية تطالب باسترداد 31 مليار دولار من الولايات المتحدة عن الرسوم الجمركية العالمية التي انتهى العمل بها.",
+     "src_ar": "رويترز",
+     "en": "A lawsuit seeks $31 billion in refunds from the United States over expired global tariffs.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -72,21 +78,9 @@
    },
    "items": [
     {
-     "ar": "رئيس الاتحاد المصري لكرة القدم هاني أبوريدة يوجه بمتابعة الحالة الصحية للاعب الأهلي ومنتخب مصر السابق حسين أمين والتكفل بعلاجه.",
-     "src_ar": "العربية مصر",
-     "en": "Egyptian Football Association president Hany Abo Rida directs that the health of former Al Ahly and Egypt player Hussein Amin be followed up and his treatment covered.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "حسام المندوه: عجز ميزانية الزمالك بسبب المصروفات الخاصة بقضايا كرة القدم أمر استثنائي، وأرض النادي في مدينة 6 أكتوبر ستكون مصدر دخل.",
-     "src_ar": "فيل جول",
-     "en": "Hossam El-Mandouh: Zamalek's budget deficit due to football-case expenses is exceptional, and the club's land in 6th of October City will be a source of income.",
-     "src_en": "FilGoal"
-    },
-    {
-     "ar": "الزمالك يختتم استعداداته لمباراة مولودية الجزائر في دوري أبطال أفريقيا بجلسة تحفيزية وتدريبات خططية.",
+     "ar": "قبل مواجهة مولودية الجزائر في دوري أبطال أفريقيا، الزمالك يعلن شكوى لاعبيه آدم كايد وأحمد الجفالي من الإصابة.",
      "src_ar": "يلا كورة",
-     "en": "Zamalek wraps up preparations for the Mouloudia Alger match in the CAF Champions League with a motivational session and tactical drills.",
+     "en": "Ahead of the Mouloudia Alger clash in the CAF Champions League, Zamalek announces that players Adam Kaied and Ahmed El-Gafaly are complaining of injuries.",
      "src_en": "Yallakora"
     }
    ]
