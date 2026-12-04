@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T18:00",
+ "id": "2026-12-04T19:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "6:00 PM",
- "cairo": "4:00 PM",
+ "uae": "7:00 PM",
+ "cairo": "5:00 PM",
  "sections": [
   {
    "title": {
@@ -14,27 +14,27 @@
    },
    "items": [
     {
-     "ar": "الرئيس اللبناني يناقش هاتفياً مع وزيري الدفاع والداخلية وقائد الجيش الأوضاع في بيروت، ويشدد على سلامة المتظاهرين ومنع التعدي على الأشخاص والممتلكات. والجيش اللبناني أعاد فتح عدة نقاط على طريق مطار رفيق الحريري، بحسب مراسلة العربية.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية",
-     "en": "The Lebanese president discusses the situation in Beirut by phone with the defense and interior ministers and the army commander, stressing the safety of protesters and preventing attacks on people and property. The Lebanese army has reopened several points on the Rafic Hariri Airport road, according to an Al Arabiya correspondent.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia"
+     "ar": "القوات المسلحة اليمنية: نفذنا 792 عملية استهداف ضد ميليشيا الحوثي خلال الساعات الماضية، وتحييد 81 من قياداتها وعناصرها، بضربات في تعز والضالع وشبوة ومأرب والجوف. والمتحدث العسكري باسم الحوثيين يعلن تنفيذ هجمات ضد أهداف في جازان وعسير والرياض.",
+     "src_ar": "العربية عاجل، الجزيرة",
+     "en": "Yemen's armed forces: we carried out 792 targeting operations against the Houthi militia in recent hours and neutralized 81 of its leaders and members, with strikes in Taiz, Dhale, Shabwa, Marib and Al Jawf. The Houthis' military spokesman announces attacks on targets in Jazan, Asir and Riyadh.",
+     "src_en": "Al Arabiya Urgent, Al Jazeera"
     },
     {
-     "ar": "ترمب: يجب أن يستمر جنسن هوانغ في منصبه رئيساً لشركة إنفيديا، ولا أريد خسارته.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية",
-     "en": "Trump: Jensen Huang should stay on as Nvidia's chief executive, and I do not want to lose him.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia"
-    },
-    {
-     "ar": "رويترز: روسيا توسع مواقع عسكرية قرب فنلندا مع تصاعد التوتر مع أوروبا.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Russia expands military sites near Finland as tensions with Europe mount.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "وزارة الصحة في غزة تحذر من تداعيات وقف إمدادات السولار على عمل المستشفيات، وتقول إن تأخر الإمدادات يعرّض حياة مئات المرضى والجرحى والأطفال الخدّج للخطر.",
+     "ar": "توقف المسارات الرئيسية لمطار رفيق الحريري الدولي في بيروت، ومحتجون من أنصار حزب الله يشعلون إطارات عند تقاطع جسر جلالا في البقاع شرقي لبنان.",
      "src_ar": "الجزيرة",
-     "en": "Gaza's Health Ministry warns of the impact of the halt in diesel supplies on hospitals, saying the delay endangers the lives of hundreds of patients, wounded people and premature babies.",
+     "en": "The main routes to Rafic Hariri International Airport in Beirut come to a halt, and Hezbollah supporters set tires on fire at the Jalala Bridge junction in the Bekaa, in eastern Lebanon.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزير الدفاع الإسرائيلي: قواتنا قتلت 4 مسلحين على الأقل في المنطقة الأمنية جنوبي سوريا، ولن ننسحب منها. والخارجية السورية: فتحنا قنوات اتصال عاجلة مع واشنطن والوسطاء، وملتزمون بضبط الأمن على طول خط فض الاشتباك.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة",
+     "en": "Israel's defense minister: our forces killed at least 4 gunmen in the security zone in southern Syria, and we will not withdraw from it. Syria's foreign ministry: we opened urgent contact channels with Washington and mediators, and we are committed to keeping security along the disengagement line.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia, Al Jazeera"
+    },
+    {
+     "ar": "آيزنكوت: أعمل على تشكيل حكومة واسعة وعرضها على الكنيست الأسبوع المقبل.",
+     "src_ar": "الجزيرة",
+     "en": "Eisenkot: I am working to form a broad government and present it to the Knesset next week.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -46,22 +46,16 @@
    },
    "items": [
     {
-     "ar": "الوظائف غير الزراعية في الولايات المتحدة تنخفض بمقدار 6 آلاف وظيفة في نوفمبر بشكل غير متوقع، مقابل توقعات بإضافة نحو 90 ألفاً، ومعدل البطالة 4.0%. والذهب يقلص خسائره في المعاملات الفورية.",
-     "src_ar": "سي إن بي سي عربية، العربية Business",
-     "en": "US nonfarm payrolls unexpectedly fall by 6,000 jobs in November, against expectations of about 90,000 added, and the unemployment rate is 4.0%. Gold trims its losses in spot trading.",
-     "src_en": "CNBC Arabia, Al Arabiya Business"
-    },
-    {
-     "ar": "البنك الدولي يتوقع ارتفاع أسعار السلع الغذائية 10% في 2026 و7% في 2027.",
-     "src_ar": "العربية Business",
-     "en": "The World Bank expects food commodity prices to rise 10% in 2026 and 7% in 2027.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "مجموعة CMA CGM الفرنسية تطلق أعمال إنشاء أكبر محطة للطاقة الشمسية في لبنان، بقدرة 15 ميغاواط في عكار.",
+     "ar": "وول ستريت تتباين في آخر جلسات الأسبوع بعد بيانات الوظائف غير الزراعية، مع انخفاض أسهم إنفيديا.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "France's CMA CGM group starts construction of Lebanon's largest solar power plant, with a capacity of 15 megawatts in Akkar.",
+     "en": "Wall Street is mixed in the week's last session after the nonfarm payrolls data, with Nvidia shares falling.",
      "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "رويترز: بنك اليابان المركزي يرى مخاطر تضخم متزايدة، لكن دون دوامة أجور وأسعار، بحسب مصادر.",
+     "src_ar": "رويترز",
+     "en": "Reuters: the Bank of Japan sees rising inflation risks but no wage-price spiral, sources say.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -72,16 +66,22 @@
    },
    "items": [
     {
-     "ar": "في الجول: حمزة علاء يلحق ببعثة الأهلي في توجو بعد تخلفه عنها لظروف صحية.",
-     "src_ar": "في الجول، يلا كورة",
-     "en": "FilGoal: Hamza Alaa joins Al Ahly's delegation in Togo after missing the trip for health reasons.",
-     "src_en": "FilGoal, Yallakora"
+     "ar": "في الجول: لجنة الحكام تفتح تحقيقاً في واقعة مباراة ديروط وبلدية المحلة لاتخاذ القرار المناسب بعد لقطة ركلة الجزاء.",
+     "src_ar": "في الجول",
+     "en": "FilGoal: the referees committee opens an investigation into the Deirout and Baladiyat El Mahalla match to decide the appropriate action after the penalty incident.",
+     "src_en": "FilGoal"
     },
     {
-     "ar": "في الجول: ركلة جزاء تثير اعتراض الفريقين، إذ ينسحب ديروط بعد احتساب ركلة لبلدية المحلة، ثم يتراجع الحكم عن قراره في غياب تقنية الفيديو.",
-     "src_ar": "في الجول",
-     "en": "FilGoal: a penalty stirs objections from both teams, as Deirout withdraws after a penalty is given to Baladiyat El Mahalla, then the referee reverses his decision without video technology.",
-     "src_en": "FilGoal"
+     "ar": "يلا كورة: مصطفى فوزي يعود إلى تدريبات الشرقية إنبي بعد الاطمئنان عليه عقب أزمته الصحية.",
+     "src_ar": "يلا كورة",
+     "en": "Yallakora: Mostafa Fawzy returns to Sharqia Enppi training after being checked on following his health scare.",
+     "src_en": "Yallakora"
+    },
+    {
+     "ar": "في الجول، يلا كورة: تري نيوني يوقع عقداً طويل الأمد مع ليفربول.",
+     "src_ar": "في الجول، يلا كورة",
+     "en": "FilGoal, Yallakora: Trey Nyoni signs a long-term contract with Liverpool.",
+     "src_en": "FilGoal, Yallakora"
     }
    ]
   }
