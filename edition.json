@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T07:00",
+ "id": "2026-12-04T08:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,27 @@
    },
    "items": [
     {
-     "ar": "وزير الخارجية الأميركي ماركو روبيو يحذر من دعوات مشرّعين ديمقراطيين إلى قطع التمويل العسكري من أجل إنهاء الصراع مع إيران.",
-     "src_ar": "الجزيرة",
-     "en": "US Secretary of State Marco Rubio warns against calls by Democratic lawmakers to cut military funding in order to end the conflict with Iran.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "بحرية الحرس الثوري الإيراني: حماية المقاتلات الأميركية لا تضمن سلامة السفن في مضيق هرمز، وتحذّر من سلوك المسارات غير المصرح بها.",
-     "src_ar": "الجزيرة",
-     "en": "Iran's Revolutionary Guard navy says protection by US fighter jets does not guarantee the safety of ships in the Strait of Hormuz, and warns against using unauthorized routes.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "ترامب يزعم أن الولايات المتحدة \"تضرب إيران بقوة\" بحصار بحري، وسط تساؤلات حول قدرة واشنطن على إنهاء الصراع سريعاً.",
+     "ar": "أمطار وانخفاض في درجات الحرارة ورياح تصل سرعتها إلى 45 كم/س وضباب متوقعة في الإمارات بين 4 و8 ديسمبر، مع تراجع الحرارة إلى 10 درجات مئوية في المناطق الجبلية.",
      "src_ar": "جلف نيوز",
-     "en": "Trump claims the US is \"kicking the hell out of Iran\" with a naval blockade, raising questions over whether Washington can end the conflict quickly.",
+     "en": "Rain, falling temperatures, winds of up to 45 km/h and fog are expected in the UAE between 4 and 8 December, with temperatures dropping to 10°C in mountainous areas.",
      "src_en": "Gulf News"
     },
     {
-     "ar": "ارتفاع حصيلة ضحايا حادث الفجيرة إلى 15 بعد وفاة إماراتية متأثرة بإصابتها عقب 20 يوماً في العناية المركزة، والتحقيقات تشير إلى عطل في فرامل الشاحنة.",
-     "src_ar": "جلف نيوز",
-     "en": "Death toll in the Fujairah crash rises to 15 after an Emirati woman dies of her injuries following 20 days in intensive care; investigations point to a truck brake malfunction.",
-     "src_en": "Gulf News"
+     "ar": "راقصة باليه أوكرانية تتعهد بمواصلة الرقص بعد هجوم بطائرة روسية مسيّرة.",
+     "src_ar": "رويترز",
+     "en": "A Ukrainian ballerina vows to dance on after a Russian drone attack.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "مقتل شخصين وإصابة آخرين في غارة جوية استهدفت حي الفروسية بمحافظة صنعاء، وفق وسائل إعلام تابعة للحوثيين.",
+     "ar": "المرشح الرئاسي الفنزويلي السابق إدموندو غونزاليس يعود إلى البلاد بعد عامين من مغادرته إلى إسبانيا، ويُعد من أبرز رموز المعارضة.",
      "src_ar": "الجزيرة",
-     "en": "Two people killed and others wounded in an air strike on the al-Furusiya district in Sanaa governorate, according to Houthi-affiliated media.",
+     "en": "Former Venezuelan presidential candidate Edmundo Gonzalez returns home after two years in Spain; he is one of the opposition's most prominent figures.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الديمقراطي جيك جونسون يفوز بمقعد الدائرة الأولى في مينيسوتا بعد إعادة فرز الأصوات، رافعاً مقاعد حزبه في مجلس النواب الأميركي إلى 260 مقعداً.",
+     "src_ar": "الجزيرة",
+     "en": "Democrat Jake Johnson wins Minnesota's first district seat after a recount, raising his party's seats in the US House to 260.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -52,21 +46,21 @@
    },
    "items": [
     {
-     "ar": "سهم أنثروبيك يسجل مستوى قياسياً مع تلاشي تراجع ما بعد الطرح العام.",
-     "src_ar": "رويترز",
-     "en": "Anthropic hits a record high as its post-IPO slump fades.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "نيكاي يرتفع للجلسة السابعة على التوالي متجهاً لأطول سلسلة مكاسب منذ يونيو، ويخترق مستوى 62 ألف نقطة بدعم من أسهم التكنولوجيا.",
+     "ar": "الفضة تتراجع نحو 3% في المعاملات الفورية إلى 44.52 دولاراً للأونصة، مع ضغوط بيعية على سوق المعادن النفيسة.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "The Nikkei rises for a seventh straight session, heading for its longest winning streak since June and breaking above 62,000 points on tech gains.",
+     "en": "Silver falls about 3% in spot trading to $44.52 an ounce, as selling pressure hits the precious metals market.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "عمال بومباردييه قرب مونتريال يرفضون عقداً مبدئياً ثانياً مع الشركة الكندية المصنعة للطائرات الخاصة، وفق نقابتهم.",
+     "ar": "مرسيدس بنز ونقابة عمال السيارات الأميركية تدعمان نسخة معدلة من تشريع لحظر المركبات الصينية في الولايات المتحدة.",
      "src_ar": "رويترز",
-     "en": "Bombardier workers near Montreal vote to reject a second tentative contract with the Canadian private jet maker, their union says.",
+     "en": "Mercedes-Benz and the UAW back revised legislation to ban Chinese vehicles in the United States.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "دور داش: هجوم مدعوم بالذكاء الاصطناعي كشف معلومات الاتصال الخاصة بالمستخدمين.",
+     "src_ar": "رويترز",
+     "en": "DoorDash says an AI-powered attack exposed user contact information.",
      "src_en": "Reuters"
     }
    ]
@@ -78,9 +72,9 @@
    },
    "items": [
     {
-     "ar": "غياب متكرر ونقص هجومي حاد.. يلا كورة تستعرض كيف وضع هيثم حسن مدرب سيلتك في ورطة.",
+     "ar": "مصدر مقرب من أحمد رضا ليلا كورة: علاقته ممتازة مع زملائه في الأهلي، ولم يتم إخطاره بالرحيل.",
      "src_ar": "يلا كورة",
-     "en": "Frequent absence and a sharp attacking shortage: Yallakora looks at how Haitham Hassan has put Celtic's coach in a predicament.",
+     "en": "A source close to Ahmed Reda tells Yallakora his relationship with his Al Ahly teammates is excellent and he has not been notified of any departure.",
      "src_en": "Yallakora"
     }
    ]
