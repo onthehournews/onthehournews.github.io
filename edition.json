@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T09:00",
+ "id": "2026-12-04T10:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "9:00 AM",
- "cairo": "7:00 AM",
+ "uae": "10:00 AM",
+ "cairo": "8:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,28 @@
    },
    "items": [
     {
-     "ar": "بعد توقف دام 15 عاماً.. أول رحلة من القاهرة إلى دمشق.",
-     "src_ar": "العربية مصر",
-     "en": "After a 15-year halt, the first flight from Cairo to Damascus.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "بدء ترميم تمثال \"الكباش\" في ميدان التحرير بالقاهرة بعد تعرضه للتخريب.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Restoration begins on a \"ram\" statue in Cairo's Tahrir Square after it was vandalized.",
+     "src_en": "Emarat Al Youm"
     },
     {
-     "ar": "الرئيس التنفيذي لإنفيديا يعرب عن أسفه لاستخدام رقائق شركته في تدريب قمر صناعي صيني استعانت به إيران لاستهداف القوات الأميركية.",
-     "src_ar": "الجزيرة",
-     "en": "Nvidia's CEO expresses regret that his company's chips were used to train a Chinese satellite that Iran used to target US forces.",
-     "src_en": "Al Jazeera"
+     "ar": "وزارة الدفاع الروسية: استهدفنا محطات فرعية للكهرباء في منطقة كييف ودنيبرو بأوكرانيا.",
+     "src_ar": "سكاي نيوز عربية",
+     "en": "Russia's Defence Ministry says it targeted electricity substations in the Kyiv and Dnipro areas of Ukraine.",
+     "src_en": "Sky News Arabia"
     },
     {
-     "ar": "الخارجية الصينية تؤكد تقديم احتجاج رسمي إلى طوكيو بسبب انتهاك اليابان للمجالين الجوي والبحري للصين، وتطالبها بوقف استفزازاتها في المنطقة.",
-     "src_ar": "الجزيرة",
-     "en": "China's Foreign Ministry says it has lodged a formal protest with Tokyo over Japan's violation of China's airspace and waters, and demands that it stop its provocations in the region.",
-     "src_en": "Al Jazeera"
+     "ar": "وفاة 15 شخصاً على الأقل في ولاية أوديشا شرقي الهند بعد تناولهم مشروبات كحولية يُشتبه في أنها مغشوشة، وفق مسؤولين حكوميين، فيما أفادت وسائل إعلام محلية بحصيلة أعلى.",
+     "src_ar": "رويترز",
+     "en": "At least 15 people die in India's eastern state of Odisha after consuming suspected fake liquor, two government officials say, while local media report a higher toll.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "محكمة أسرة يابانية تعترف بزواج مثليين أُبرم في الخارج، في حكم قد يكون الأول من نوعه، بحسب محامي الزوجين.",
+     "src_ar": "رويترز",
+     "en": "A Japanese family court recognizes a same-sex marriage performed abroad, in what the couple's lawyers say could be the first ruling of its kind.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -40,22 +46,28 @@
    },
    "items": [
     {
-     "ar": "ديون الأسر الأميركية تقفز إلى مستوى قياسي جديد عند 19.1 تريليون دولار خلال الربع الثالث، بزيادة فصلية قدرها 334 مليار دولار هي الأكبر منذ الربع الرابع من 2022.",
+     "ar": "الذهب يهبط 2% إلى 3658 دولاراً للأونصة، والفضة تهبط 5% إلى 43.6 دولار للأونصة.",
+     "src_ar": "العربية عاجل",
+     "en": "Gold falls 2% to $3,658 an ounce, and silver falls 5% to $43.6 an ounce.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "الدولار يرتفع إلى أعلى مستوى في 21 شهراً، متجهاً لأطول سلسلة مكاسب أسبوعية منذ نحو عامين، وسط توقعات بتوجه أكثر تشديداً للسياسة النقدية الأميركية.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "US household debt jumps to a new record of $19.1 trillion in the third quarter, a quarterly rise of $334 billion, the largest since the fourth quarter of 2022.",
+     "en": "The dollar rises to its highest level in 21 months, heading for its longest weekly winning streak in nearly two years, amid expectations of tighter US monetary policy.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "سلسلة متاجر وولورثس الأسترالية تعلن تعرضها لحادث سيبراني أدى إلى وصول غير مصرح به إلى قاعدة بيانات تضم نحو 14 مليون سجل لأعضائها وعملائها في أستراليا.",
-     "src_ar": "الجزيرة",
-     "en": "Australian retailer Woolworths says it suffered a cyber incident that led to unauthorized access to a database of about 14 million records of its members and customers in Australia.",
-     "src_en": "Al Jazeera"
+     "ar": "علي بابا وبايت دانس قدمتا ملاحظات للإدارة الأميركية بشأن الشروط التي تعتزم واشنطن فرضها على مبيعات رقائق إنفيديا للذكاء الاصطناعي إلى الصين.",
+     "src_ar": "رويترز",
+     "en": "Alibaba and ByteDance gave feedback to the Trump administration on the conditions Washington plans to impose on sales of Nvidia AI chips to China.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "رولز-رويس تستبدل جزءاً معيباً في بعض محركات ترنت 7000 التي تشغّل طائرات إيرباص إيه 330.",
-     "src_ar": "رويترز",
-     "en": "Rolls-Royce replaces a faulty part on some Trent 7000 engines powering Airbus A330s.",
-     "src_en": "Reuters"
+     "ar": "ماسك: سيارات تسلا ذاتية القيادة ستجوب طرق العالم بحلول 2027، وإنه واثق بنسبة 99% من ذلك.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Musk: Tesla's self-driving cars will roam the world's roads by 2027, and he is 99% confident of it.",
+     "src_en": "Emarat Al Youm"
     }
    ]
   },
@@ -66,9 +78,9 @@
    },
    "items": [
     {
-     "ar": "صراع الصدارة يبدأ مبكراً.. الزمالك في اختبار صعب أمام مولودية الجزائر في دوري أبطال أفريقيا.",
+     "ar": "وفق برنامج \"خط النص\" على يلا كورة: لاعبو الأهلي طلبوا من وائل جمعة عدم التعامل مع أحمد رضا.",
      "src_ar": "يلا كورة",
-     "en": "The battle for the top spot starts early: Zamalek face a tough test against Mouloudia Alger in the CAF Champions League.",
+     "en": "According to Yallakora's \"Khat El-Nos\" show: Al Ahly players asked Wael Gomaa not to deal with Ahmed Reda.",
      "src_en": "Yallakora"
     }
    ]
