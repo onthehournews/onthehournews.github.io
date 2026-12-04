@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T20:00",
+ "id": "2026-12-04T21:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "8:00 PM",
- "cairo": "6:00 PM",
+ "uae": "9:00 PM",
+ "cairo": "7:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "رئيس وزراء باكستان من طهران: ندعو إيران وأميركا إلى محادثات في إسلام آباد، ونجدد عرض الوساطة بهدف خفض التوتر.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية، رويترز",
-     "en": "Pakistan's prime minister, speaking from Tehran: we call on Iran and the US to hold talks in Islamabad, and we renew our offer of mediation to lower tensions.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia, Reuters"
+     "ar": "رئيس البرلمان الإيراني: قدمنا رداً منطقياً وحاسماً للجانب الأميركي وأبلغناه بوجوب قبول شروطنا السبعة قبل أي محادثات. ووزير الخارجية الإيراني عباس عراقجي: إيران خرجت مرفوعة الرأس من حرب استمرت عامين.",
+     "src_ar": "الجزيرة",
+     "en": "Iran's parliament speaker: we gave a logical and decisive response to the US side and told it that our 7 conditions must be accepted before any talks. Iranian Foreign Minister Abbas Araghchi: Iran came out with its head held high from a two-year war.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "الجيش اللبناني: إصابة 5 عسكريين وتضرر آليات عسكرية خلال الاحتجاجات، وتوقيف 11 شخصاً في زقاق البلاط وطريق المطار، وفتح تحقيق مع من أوقفوا. وحزب الله ينظم احتجاجات واسعة لليوم الرابع على التوالي.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة",
-     "en": "The Lebanese army: 5 soldiers were injured and military vehicles damaged during the protests, 11 people were detained in Zuqaq al-Blat and on the airport road, and an investigation has been opened. Hezbollah is organizing wide protests for the fourth day in a row.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia, Al Jazeera"
+     "ar": "الجيش الإسرائيلي: أحبطنا هجوماً كبيراً في الجولان، وبحسب هيئة البث الإسرائيلية فإن تقديرات الجيش تشير إلى أن الخلية عملت بتوجيه من إيران. والجيش الإسرائيلي يقر بإصابة إحدى مروحياته في الاشتباك قرب خط وقف إطلاق النار.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية عاجل، الجزيرة",
+     "en": "The Israeli army: we foiled a major attack in the Golan, and according to the Israeli Broadcasting Authority, the army's assessments indicate the cell acted under Iranian direction. The Israeli army acknowledges that one of its helicopters was hit in the clash near the ceasefire line.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
     },
     {
-     "ar": "ترامب يستبعد حضور بوتين قمة مجموعة العشرين التي تستضيفها ميامي هذا الشهر، ويتوقع أن يمثله مسؤول رفيع المستوى.",
-     "src_ar": "مركز الأخبار",
-     "en": "Trump rules out Putin attending the G20 summit hosted by Miami this month, and expects a senior official to represent him.",
-     "src_en": "News Center"
+     "ar": "الرئيس اللبناني جوزيف عون: اعتمدنا الدبلوماسية سبيلاً لإنهاء الاحتلال الإسرائيلي، وإسرائيل تواصل اعتداءاتها وتحتل أجزاء من أرضنا، ونمضي في بسط سلطة الدولة وحصر السلاح بيد مؤسساتها الشرعية.",
+     "src_ar": "العربية عاجل، الجزيرة، سكاي نيوز عربية",
+     "en": "Lebanese President Joseph Aoun: we adopted diplomacy as the way to end the Israeli occupation, Israel continues its attacks and occupies parts of our land, and we are moving to extend the state's authority and keep weapons in the hands of its legitimate institutions.",
+     "src_en": "Al Arabiya Urgent, Al Jazeera, Sky News Arabia"
     },
     {
-     "ar": "رويترز: رئيس مجلس النواب اللبناني نبيه بري نأى بنفسه عن حليفه حزب الله هذا الأسبوع، مع تشديد الحكومة موقفها بشأن نزع السلاح.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Lebanese parliament speaker Nabih Berri distanced himself from his ally Hezbollah this week, as the government hardened its stance on disarmament.",
-     "src_en": "Reuters"
+     "ar": "لافروف يترأس وفد روسيا إلى قمة مجموعة العشرين في الولايات المتحدة، بحسب إنترفاكس.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية",
+     "en": "Lavrov will head Russia's delegation to the G20 summit in the United States, according to Interfax.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia"
     }
    ]
   },
@@ -46,21 +46,21 @@
    },
    "items": [
     {
-     "ar": "صادرات الصناعات الغذائية المصرية تسجل مستوى قياسياً، والفراولة تتصدر القائمة.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Egyptian food industry exports hit a record level, with strawberries topping the list.",
-     "src_en": "Asharq Bloomberg Egypt"
-    },
-    {
-     "ar": "المتعاملون يتوقعون بشكل متزايد رفع الفائدة الأميركية بنصف نقطة مئوية بدلاً من ربع نقطة، مع تزايد الأدلة على متانة سوق العمل.",
+     "ar": "منظمة التعاون الاقتصادي والتنمية تحذر من تآكل هوامش الأمان التي تحمي الاقتصاد العالمي من الصدمات.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Traders increasingly expect a half-point rise in US interest rates instead of a quarter-point, as evidence grows of a resilient labor market.",
+     "en": "The OECD warns that the safety margins protecting the global economy from shocks are eroding.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "رويترز: شركات صينية للذكاء الاصطناعي توقف خطط الطرح العام الأولي بعد سقوط رئيس الحزب في شنغهاي، بحسب مصادر.",
+     "ar": "شركتان أميركيتان تقاضيان الحكومة الفيدرالية لاسترداد 31 مليار دولار من رسوم ترمب الجمركية، بعد حكم قضائي بعدم قانونيتها.",
+     "src_ar": "الجزيرة",
+     "en": "Two US companies sue the federal government to recover $31 billion in Trump tariffs, after a court ruling that they were unlawful.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رويترز: تسلا تطلق ترقية للقيادة المساعدة في الصين في اختراق تنظيمي.",
      "src_ar": "رويترز",
-     "en": "Reuters: Chinese AI firms halt IPO plans after the downfall of Shanghai's party chief, sources say.",
+     "en": "Reuters: Tesla rolls out an assisted-driving upgrade in China in a regulatory breakthrough.",
      "src_en": "Reuters"
     }
    ]
@@ -72,15 +72,21 @@
    },
    "items": [
     {
-     "ar": "في الجول: وكيل محمود حسن تريزيجيه: تريزيجيه لم يرغب في السفر إلى نيجيريا بسبب التزامه المهني مع ناديه.",
+     "ar": "يلا كورة: مولودية الجزائر يعلن خوض مباراة الزمالك بالقميص التاريخي للنادي.",
+     "src_ar": "يلا كورة",
+     "en": "Yallakora: Mouloudia Alger announces it will play the Zamalek match in the club's historic jersey.",
+     "src_en": "Yallakora"
+    },
+    {
+     "ar": "في الجول: أليو ديانج تعرض لتمزق في العضلة الخلفية وقد يبتعد عن الملاعب لمدة تتراوح بين شهر وشهر ونصف.",
      "src_ar": "في الجول",
-     "en": "FilGoal: Mahmoud Hassan \"Trezeguet\"'s agent says Trezeguet did not want to travel to Nigeria because of his professional commitment to his club.",
+     "en": "FilGoal: Aliou Dieng suffered a hamstring tear and may be out for between one month and a month and a half.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "يلا كورة: عبد الله السعيد يطارد رقماً قياسياً أمام مولودية الجزائر.",
+     "ar": "يلا كورة: محمد شريف يقود الزوراء لوصافة الدوري العراقي بهدف رائع على حساب أربيل.",
      "src_ar": "يلا كورة",
-     "en": "Yallakora: Abdullah El Said chases a record against Mouloudia Alger.",
+     "en": "Yallakora: Mohamed Sherif leads Al Zawraa to second place in the Iraqi league with a great goal against Erbil.",
      "src_en": "Yallakora"
     }
    ]
