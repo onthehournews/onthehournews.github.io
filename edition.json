@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T19:00",
+ "id": "2026-12-04T20:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "7:00 PM",
- "cairo": "5:00 PM",
+ "uae": "8:00 PM",
+ "cairo": "6:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "القوات المسلحة اليمنية: نفذنا 792 عملية استهداف ضد ميليشيا الحوثي خلال الساعات الماضية، وتحييد 81 من قياداتها وعناصرها، بضربات في تعز والضالع وشبوة ومأرب والجوف. والمتحدث العسكري باسم الحوثيين يعلن تنفيذ هجمات ضد أهداف في جازان وعسير والرياض.",
-     "src_ar": "العربية عاجل، الجزيرة",
-     "en": "Yemen's armed forces: we carried out 792 targeting operations against the Houthi militia in recent hours and neutralized 81 of its leaders and members, with strikes in Taiz, Dhale, Shabwa, Marib and Al Jawf. The Houthis' military spokesman announces attacks on targets in Jazan, Asir and Riyadh.",
-     "src_en": "Al Arabiya Urgent, Al Jazeera"
+     "ar": "رئيس وزراء باكستان من طهران: ندعو إيران وأميركا إلى محادثات في إسلام آباد، ونجدد عرض الوساطة بهدف خفض التوتر.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية، رويترز",
+     "en": "Pakistan's prime minister, speaking from Tehran: we call on Iran and the US to hold talks in Islamabad, and we renew our offer of mediation to lower tensions.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia, Reuters"
     },
     {
-     "ar": "توقف المسارات الرئيسية لمطار رفيق الحريري الدولي في بيروت، ومحتجون من أنصار حزب الله يشعلون إطارات عند تقاطع جسر جلالا في البقاع شرقي لبنان.",
-     "src_ar": "الجزيرة",
-     "en": "The main routes to Rafic Hariri International Airport in Beirut come to a halt, and Hezbollah supporters set tires on fire at the Jalala Bridge junction in the Bekaa, in eastern Lebanon.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "وزير الدفاع الإسرائيلي: قواتنا قتلت 4 مسلحين على الأقل في المنطقة الأمنية جنوبي سوريا، ولن ننسحب منها. والخارجية السورية: فتحنا قنوات اتصال عاجلة مع واشنطن والوسطاء، وملتزمون بضبط الأمن على طول خط فض الاشتباك.",
+     "ar": "الجيش اللبناني: إصابة 5 عسكريين وتضرر آليات عسكرية خلال الاحتجاجات، وتوقيف 11 شخصاً في زقاق البلاط وطريق المطار، وفتح تحقيق مع من أوقفوا. وحزب الله ينظم احتجاجات واسعة لليوم الرابع على التوالي.",
      "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة",
-     "en": "Israel's defense minister: our forces killed at least 4 gunmen in the security zone in southern Syria, and we will not withdraw from it. Syria's foreign ministry: we opened urgent contact channels with Washington and mediators, and we are committed to keeping security along the disengagement line.",
+     "en": "The Lebanese army: 5 soldiers were injured and military vehicles damaged during the protests, 11 people were detained in Zuqaq al-Blat and on the airport road, and an investigation has been opened. Hezbollah is organizing wide protests for the fourth day in a row.",
      "src_en": "Al Arabiya Urgent, Sky News Arabia, Al Jazeera"
     },
     {
-     "ar": "آيزنكوت: أعمل على تشكيل حكومة واسعة وعرضها على الكنيست الأسبوع المقبل.",
-     "src_ar": "الجزيرة",
-     "en": "Eisenkot: I am working to form a broad government and present it to the Knesset next week.",
-     "src_en": "Al Jazeera"
+     "ar": "ترامب يستبعد حضور بوتين قمة مجموعة العشرين التي تستضيفها ميامي هذا الشهر، ويتوقع أن يمثله مسؤول رفيع المستوى.",
+     "src_ar": "مركز الأخبار",
+     "en": "Trump rules out Putin attending the G20 summit hosted by Miami this month, and expects a senior official to represent him.",
+     "src_en": "News Center"
+    },
+    {
+     "ar": "رويترز: رئيس مجلس النواب اللبناني نبيه بري نأى بنفسه عن حليفه حزب الله هذا الأسبوع، مع تشديد الحكومة موقفها بشأن نزع السلاح.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Lebanese parliament speaker Nabih Berri distanced himself from his ally Hezbollah this week, as the government hardened its stance on disarmament.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -46,15 +46,21 @@
    },
    "items": [
     {
-     "ar": "وول ستريت تتباين في آخر جلسات الأسبوع بعد بيانات الوظائف غير الزراعية، مع انخفاض أسهم إنفيديا.",
+     "ar": "صادرات الصناعات الغذائية المصرية تسجل مستوى قياسياً، والفراولة تتصدر القائمة.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Egyptian food industry exports hit a record level, with strawberries topping the list.",
+     "src_en": "Asharq Bloomberg Egypt"
+    },
+    {
+     "ar": "المتعاملون يتوقعون بشكل متزايد رفع الفائدة الأميركية بنصف نقطة مئوية بدلاً من ربع نقطة، مع تزايد الأدلة على متانة سوق العمل.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Wall Street is mixed in the week's last session after the nonfarm payrolls data, with Nvidia shares falling.",
+     "en": "Traders increasingly expect a half-point rise in US interest rates instead of a quarter-point, as evidence grows of a resilient labor market.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "رويترز: بنك اليابان المركزي يرى مخاطر تضخم متزايدة، لكن دون دوامة أجور وأسعار، بحسب مصادر.",
+     "ar": "رويترز: شركات صينية للذكاء الاصطناعي توقف خطط الطرح العام الأولي بعد سقوط رئيس الحزب في شنغهاي، بحسب مصادر.",
      "src_ar": "رويترز",
-     "en": "Reuters: the Bank of Japan sees rising inflation risks but no wage-price spiral, sources say.",
+     "en": "Reuters: Chinese AI firms halt IPO plans after the downfall of Shanghai's party chief, sources say.",
      "src_en": "Reuters"
     }
    ]
@@ -66,22 +72,16 @@
    },
    "items": [
     {
-     "ar": "في الجول: لجنة الحكام تفتح تحقيقاً في واقعة مباراة ديروط وبلدية المحلة لاتخاذ القرار المناسب بعد لقطة ركلة الجزاء.",
+     "ar": "في الجول: وكيل محمود حسن تريزيجيه: تريزيجيه لم يرغب في السفر إلى نيجيريا بسبب التزامه المهني مع ناديه.",
      "src_ar": "في الجول",
-     "en": "FilGoal: the referees committee opens an investigation into the Deirout and Baladiyat El Mahalla match to decide the appropriate action after the penalty incident.",
+     "en": "FilGoal: Mahmoud Hassan \"Trezeguet\"'s agent says Trezeguet did not want to travel to Nigeria because of his professional commitment to his club.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "يلا كورة: مصطفى فوزي يعود إلى تدريبات الشرقية إنبي بعد الاطمئنان عليه عقب أزمته الصحية.",
+     "ar": "يلا كورة: عبد الله السعيد يطارد رقماً قياسياً أمام مولودية الجزائر.",
      "src_ar": "يلا كورة",
-     "en": "Yallakora: Mostafa Fawzy returns to Sharqia Enppi training after being checked on following his health scare.",
+     "en": "Yallakora: Abdullah El Said chases a record against Mouloudia Alger.",
      "src_en": "Yallakora"
-    },
-    {
-     "ar": "في الجول، يلا كورة: تري نيوني يوقع عقداً طويل الأمد مع ليفربول.",
-     "src_ar": "في الجول، يلا كورة",
-     "en": "FilGoal, Yallakora: Trey Nyoni signs a long-term contract with Liverpool.",
-     "src_en": "FilGoal, Yallakora"
     }
    ]
   }
