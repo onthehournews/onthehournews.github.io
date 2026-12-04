@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T03:00",
+ "id": "2026-12-05T04:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "3:00 AM",
- "cairo": "1:00 AM",
+ "uae": "4:00 AM",
+ "cairo": "2:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,28 @@
    },
    "items": [
     {
-     "ar": "هيئة الأرصاد المصرية: استمرار فرص سقوط أمطار متوسطة وغزيرة على مناطق من السواحل الشمالية الغربية وشمال الوجه البحري على فترات متقطعة.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's Meteorological Authority: moderate to heavy rain is still possible, at intervals, over parts of the north-west coast and the northern Delta.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "وول ستريت جورنال: سقوط مقاتلة أميركية من طراز إف 16 قرب مضيق هرمز أمس الجمعة وإنقاذ طيارها بزورق أميركي مسيّر. ومصدر أميركي للجزيرة: نؤكد سقوط المقاتلة، وأسباب الحادث قيد التحقيق.",
+     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل، رويترز",
+     "en": "The Wall Street Journal: a US F-16 fighter went down near the Strait of Hormuz on Friday and its pilot was rescued by a US unmanned boat. A US source told Al Jazeera: we confirm the loss of the fighter, and the cause is under investigation.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent, Reuters"
     },
     {
-     "ar": "التحالف: اعتراض وتدمير صاروخ باليستي أطلقته ميليشيا الحوثي باتجاه منطقة الرياض، بعد إنذار مبكر أطلقه الدفاع المدني السعودي ثم أعلن زوال الخطر. ومصادر العربية: غارات على مواقع للحوثيين في صنعاء ولحج وجنوبي تعز.",
-     "src_ar": "الجزيرة، العربية عاجل، رويترز",
-     "en": "The coalition: air defences intercepted and destroyed a ballistic missile launched by the Houthi militia towards the Riyadh area, after Saudi civil defence issued an early warning and later said the danger had passed. Al Arabiya sources: strikes on Houthi sites in Sanaa, Lahij and south of Taiz.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Reuters"
+     "ar": "واشنطن بوست عن مسؤول: البنتاغون يتعامل مع سقوط الطائرة على أنه عملية إسقاط محتملة بصاروخ أرض جو إيراني. وترامب لفوكس نيوز: الطيار في حالة ممتازة ولا أحد يعرف بالضبط ما حدث للطائرة.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "The Washington Post, citing an official: the Pentagon is treating the crash as a possible shoot-down by an Iranian surface-to-air missile. Trump told Fox News: the pilot is in excellent condition and nobody knows exactly what happened to the plane.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "زيلينسكي: لا علاقة لأوكرانيا بانفجار معمل الأبحاث النووية الروسي في ساروف، وضرباتنا في نوفغورود كانت دقيقة ضد منشآت عسكرية بحتة، وحددنا أهدافاً جديدة للضربات بعيدة المدى في العمق الروسي.",
+     "ar": "ترامب عن نهاية الصراع مع إيران: إنهم في ورطة كبيرة.",
      "src_ar": "العربية عاجل",
-     "en": "Zelensky: Ukraine has nothing to do with the explosion at the Russian nuclear research lab in Sarov, our strikes in Novgorod were precise and against purely military sites, and we have identified new targets for long-range strikes deep inside Russia.",
+     "en": "Trump on the end of the conflict with Iran: they are in big trouble.",
      "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "رئيس الأركان الألماني: توغل ثلاثة صواريخ كروز روسية داخل بولندا قبل أسبوعين هجوم ورسالة واضحة موجهة إلى الغرب.",
+     "src_ar": "رويترز",
+     "en": "Germany's chief of staff: three Russian cruise missiles entering Poland two weeks ago were an attack and a clear message to the West.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -40,9 +46,15 @@
    },
    "items": [
     {
-     "ar": "إنفيديا تكشف أن رئيسها التنفيذي جنسن هوانغ وجاي بوري، الرئيس السابق لقطاع المبيعات، يخضعان لتحقيق مستقل بدأ الشهر الماضي، وأنها لن تتمكن من الالتزام بموعد تقديم تقريرها الفصلي وطلبت من هيئة الأوراق المالية والبورصات الأميركية تمديد المهلة.",
+     "ar": "رئيس وزراء إقليم بلوشستان: مسلحون هاجموا موقعاً في مشروع ريكو ديق للنحاس والذهب التابع لشركة باريك ماينينج جنوب شرقي باكستان.",
+     "src_ar": "رويترز",
+     "en": "The chief minister of Pakistan's Balochistan province: gunmen attacked a site at Barrick Mining's Reko Diq copper and gold project in the south-east of the province.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "واشنطن تحذر شركاتها من الاستثمار في الصين: ستة مراسيم صينية تثير مخاوف مصادرة الأصول وتسريب أسرار الأعمال، وقد تواجه شركات أميركية عقوبات حتى عند التزامها بالقوانين.",
      "src_ar": "العربية Business",
-     "en": "Nvidia discloses that CEO Jensen Huang and Jay Puri, its former head of sales, are under an independent investigation that began last month, and says it cannot meet the deadline for its quarterly report and has asked the US SEC for an extension.",
+     "en": "Washington warns US companies against investing in China: six Chinese decrees raise fears of asset seizures and leaks of business secrets, and US firms could face penalties even when they comply with the laws.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -54,15 +66,9 @@
    },
    "items": [
     {
-     "ar": "الزمالك ينفرد بصدارة المجموعة الثانية في دوري أبطال إفريقيا بعد فوزه 1-0 على مولودية الجزائر.",
-     "src_ar": "بي إن سبورتس",
-     "en": "Zamalek take sole top spot in Champions League Group 2 after their 1-0 win at Mouloudia Alger.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "عبدالله السعيد يصبح أكثر لاعب مشاركة في تاريخ البطولات الإفريقية للأندية بـ157 مباراة، بعد ظهوره مع الزمالك أمام مولودية الجزائر.",
+     "ar": "لاعب الزمالك أحمد ربيع بعد الفوز على مولودية الجزائر: نشكر الجماهير الجزائرية على حسن الاستقبال خلال اللقاء.",
      "src_ar": "في الجول",
-     "en": "Abdullah El Said becomes the most capped player in the history of African club competitions with 157 matches, after appearing for Zamalek against Mouloudia Alger.",
+     "en": "Zamalek's Ahmed Rabie after the win over Mouloudia Alger: we thank the Algerian fans for the good welcome during the match.",
      "src_en": "FilGoal"
     }
    ]
