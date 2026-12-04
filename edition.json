@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T15:00",
+ "id": "2026-12-04T16:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "3:00 PM",
- "cairo": "1:00 PM",
+ "uae": "4:00 PM",
+ "cairo": "2:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "وزير الصحة المصري: لجنة منظمة الصحة العالمية الإقليمية جددت اعترافها بخلو مصر من الحصبة والحصبة الألمانية ومتلازمة الحصبة الألمانية الخلقية، للعام الرابع على التوالي.",
+     "ar": "سقوط سقف قاعة أفراح على الحضور في الإسكندرية بسبب أمطار \"نوة قاسم\"، وأمطار غزيرة تضرب مصر مع تحذيرات من أعمدة الإنارة.",
      "src_ar": "العربية مصر",
-     "en": "Egypt's health minister: the WHO regional verification committee has renewed its recognition of Egypt as free of measles, rubella and congenital rubella syndrome, for the fourth year in a row.",
+     "en": "The roof of a wedding hall collapses on guests in Alexandria because of the \"Qasim\" storm rains, and heavy rain hits Egypt with warnings about lamp posts.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "رئيس سنغافورة يقوم بزيارة دولة إلى سلطنة عُمان ابتداءً من يوم الأحد القادم.",
-     "src_ar": "مركز الأخبار",
-     "en": "Singapore's president will make a state visit to Oman starting next Sunday.",
-     "src_en": "News Center"
+     "ar": "أنصار حزب الله يقطعون طريق مطار رفيق الحريري الدولي في بيروت بشاحنات، ومواجهات مع القوى الأمنية في محيط السراي الحكومي، والجيش اللبناني يوقف شخصين من مثيري الشغب. وحزب الله: سنقطع يد من يتعرض لعناصره وسلاحه.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية عاجل، الجزيرة",
+     "en": "Hezbollah supporters block the road to Beirut's Rafic Hariri International Airport with trucks, and clash with security forces around the Government Serail. The Lebanese army detains two rioters. Hezbollah says it will \"cut off the hand\" of anyone who targets its members or weapons.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
     },
     {
-     "ar": "زيلينسكي: استهدفنا بضربات بعيدة المدى أحد أكبر مصانع المتفجرات في روسيا ومركزاً للاستخبارات العسكرية الروسية وميناءً بحرياً في القرم.",
+     "ar": "رويترز: قراصنة مرتبطون بإيران يقولون إنهم استولوا على بيانات نزلاء بمراكز احتجاز أميركية وأرسلوا تهديدات بوجود قنابل، ومسؤولون في تكساس وأيوا وأوكلاهوما أكدوا اختراق البيانات.",
      "src_ar": "العربية عاجل، سكاي نيوز عربية عاجل",
-     "en": "Zelensky: long-range strikes hit one of Russia's largest explosives factories, a Russian military intelligence center and a naval port in Crimea.",
+     "en": "Reuters: Iran-linked hackers say they seized data on inmates at US detention centers and sent bomb threats. Officials in Texas, Iowa and Oklahoma confirmed the data breaches.",
      "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
     },
     {
-     "ar": "وزير الخارجية الفرنسي: حلفاء غربيون سيسعون اليوم لدفع خطط عقوبات مستقبلية على دول لا تزال سفنها تزود روسيا بمنتجات بترولية، وأسطول الظل الروسي يشكل تهديداً مباشراً لأمن أوروبا.",
-     "src_ar": "رويترز، سكاي نيوز عربية عاجل",
-     "en": "The French foreign minister: Western allies will seek today to push plans for future sanctions on countries whose ships still supply Russia with petroleum products, and Russia's shadow fleet is a direct threat to Europe's security.",
-     "src_en": "Reuters, Sky News Arabia Urgent"
+     "ar": "الإمارات تدين استهداف جماعة الحوثي لمدينة الرياض، الذي تسبب في إصابة عدة أشخاص، وتعده انتهاكاً صارخاً لسيادة السعودية وتهديداً لأمنها واستقرارها.",
+     "src_ar": "وكالة أنباء الإمارات (وام)، سكاي نيوز عربية عاجل",
+     "en": "The UAE condemns the Houthi group's targeting of Riyadh, which injured several people, calling it a flagrant violation of Saudi sovereignty and a threat to its security and stability.",
+     "src_en": "Emirates News Agency (WAM), Sky News Arabia Urgent"
     },
     {
-     "ar": "بدء تجمع أنصار حزب الله في منطقة زقاق البلاط في بيروت رفضاً لإحالة ملف انفجار شاحنة المتفجرات إلى المجلس العدلي، ورئيس الوزراء نواف سلام: لا تهاون مع قطع الطرقات والتعدي على الأملاك العامة.",
+     "ar": "وزير الخارجية الأوكراني: الشركات الروسية اضطرت إلى إغلاق 20 ألف بئر نفطي هذا العام بسبب ضرباتنا بعيدة المدى. والمفوضية الأوروبية تصرف تمويلاً جديداً لأوكرانيا بقيمة 1.8 مليار يورو لشراء مسيّرات وذخائر.",
      "src_ar": "العربية عاجل، سكاي نيوز عربية عاجل",
-     "en": "Hezbollah supporters begin gathering in Beirut's Zuqaq al-Blat area to reject referral of the explosives-truck case to the Judicial Council, and Prime Minister Nawaf Salam says there will be no tolerance for road closures or attacks on public property.",
+     "en": "Ukraine's foreign minister: Russian companies were forced to close 20,000 oil wells this year because of long-range strikes. The European Commission releases new funding of 1.8 billion euros for Ukraine to buy drones and ammunition.",
      "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
     },
     {
-     "ar": "حماس: مجلس السلام يتبنى رواية الاحتلال ويقلب الحقائق بما يجعله بوقاً للدعاية الصهيونية وتبرير العدوان على غزة.",
-     "src_ar": "الجزيرة",
-     "en": "Hamas: the Board of Peace adopts the occupation's narrative and twists the facts, making it a mouthpiece for Zionist propaganda and a justification for aggression on Gaza.",
-     "src_en": "Al Jazeera"
+     "ar": "السلطات الروسية: الحريق في مركز الأبحاث النووية في ساروف ناجم عن انفجار في منشأة ذخائر، والكرملين يعلن السيطرة عليه.",
+     "src_ar": "العربية عاجل",
+     "en": "Russian authorities: the fire at the Sarov nuclear research center was caused by an explosion at an ammunition facility, and the Kremlin says it has been brought under control.",
+     "src_en": "Al Arabiya Urgent"
     }
    ]
   },
@@ -58,16 +58,16 @@
    },
    "items": [
     {
-     "ar": "الدولار يتراجع 1.6% أمام الجنيه المصري خلال تعاملات الأسبوع الماضي، ليسجل 53.86 جنيهاً للشراء و54 جنيهاً للبيع.",
-     "src_ar": "العربية مصر",
-     "en": "The dollar falls 1.6% against the Egyptian pound over last week's trading, to 53.86 pounds to buy and 54 pounds to sell.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "مكاسب جماعية للأسواق الإماراتية في ختام تعاملات الأسبوع، ومؤشر سوق دبي يغلق أعلى مستوى 6750 نقطة.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "UAE markets post broad gains at the close of the week, with the Dubai index closing above 6,750 points.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "أسعار الغذاء العالمية تتراجع للشهر الثاني على التوالي في نوفمبر بقيادة انخفاض أسعار السكر والحبوب، رغم بقائها أعلى بكثير من مستواها قبل عام، بحسب الفاو.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Global food prices fall for a second month in a row in November, led by lower sugar and grain prices, though they remain well above their level a year ago, according to the FAO.",
-     "src_en": "CNBC Arabia"
+     "ar": "ثاني أكبر شركة لتجميع بتكوين تدرس بيع جزء من حيازاتها.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "The second-largest bitcoin accumulating company is considering selling part of its holdings.",
+     "src_en": "Asharq Bloomberg Egypt"
     }
    ]
   },
@@ -78,10 +78,16 @@
    },
    "items": [
     {
-     "ar": "يلا كورة، برنامج \"خط النص\": كريم رزق الله يوضح كواليس مصير مدربي الأهلي.",
-     "src_ar": "يلا كورة",
-     "en": "Yallakora, \"Khat El-Nos\" show: Karim Rizqallah explains the behind-the-scenes on the fate of Al Ahly's coaches.",
-     "src_en": "Yallakora"
+     "ar": "في الجول: الأهلي يعرض على الصربي ديان ستانكوفيتش 100 ألف يورو لتدريب الفريق.",
+     "src_ar": "في الجول",
+     "en": "FilGoal: Al Ahly offers Serbian Dejan Stankovic 100,000 euros to coach the team.",
+     "src_en": "FilGoal"
+    },
+    {
+     "ar": "beIN سبورتس: ريال مدريد يمدد عقد فيديريكو فالفيردي حتى عام 2031.",
+     "src_ar": "beIN سبورتس",
+     "en": "beIN Sports: Real Madrid extend Federico Valverde's contract until 2031.",
+     "src_en": "beIN Sports"
     }
    ]
   }
