@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T21:00",
+ "id": "2026-12-04T22:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "9:00 PM",
- "cairo": "7:00 PM",
+ "uae": "10:00 PM",
+ "cairo": "8:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,22 @@
    },
    "items": [
     {
-     "ar": "رئيس البرلمان الإيراني: قدمنا رداً منطقياً وحاسماً للجانب الأميركي وأبلغناه بوجوب قبول شروطنا السبعة قبل أي محادثات. ووزير الخارجية الإيراني عباس عراقجي: إيران خرجت مرفوعة الرأس من حرب استمرت عامين.",
-     "src_ar": "الجزيرة",
-     "en": "Iran's parliament speaker: we gave a logical and decisive response to the US side and told it that our 7 conditions must be accepted before any talks. Iranian Foreign Minister Abbas Araghchi: Iran came out with its head held high from a two-year war.",
-     "src_en": "Al Jazeera"
+     "ar": "الرئيس الإيراني مسعود بزشكيان: طهران مستعدة للحوار مع الولايات المتحدة وتصر على التوصل إلى حل سلمي لنزاعها معها، وذلك خلال قمة منظمة التعاون الاقتصادي في إيران. وأضاف أن مضيقي هرمز وباب المندب كانا مفتوحين.",
+     "src_ar": "مركز الأخبار، الجزيرة",
+     "en": "Iranian President Masoud Pezeshkian: Tehran is ready for dialogue with the United States and insists on a peaceful resolution of its dispute with it, speaking at the Economic Cooperation Organization summit in Iran. He added that the Strait of Hormuz and Bab el-Mandeb were open.",
+     "src_en": "News Center, Al Jazeera"
     },
     {
-     "ar": "الجيش الإسرائيلي: أحبطنا هجوماً كبيراً في الجولان، وبحسب هيئة البث الإسرائيلية فإن تقديرات الجيش تشير إلى أن الخلية عملت بتوجيه من إيران. والجيش الإسرائيلي يقر بإصابة إحدى مروحياته في الاشتباك قرب خط وقف إطلاق النار.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية عاجل، الجزيرة",
-     "en": "The Israeli army: we foiled a major attack in the Golan, and according to the Israeli Broadcasting Authority, the army's assessments indicate the cell acted under Iranian direction. The Israeli army acknowledges that one of its helicopters was hit in the clash near the ceasefire line.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
+     "ar": "الجيش الإسرائيلي: قضينا على المسلحين الستة في المنطقة الأمنية جنوبي سوريا، وانتهى الحادث دون إصابات بين قواتنا، ونعتبر النظام السوري مسؤولاً عما يجري على أراضيه.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة",
+     "en": "The Israeli army: we killed the six gunmen in the security zone in southern Syria, the incident ended with no casualties among our forces, and we hold the Syrian government responsible for what happens on its territory.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia, Al Jazeera"
     },
     {
-     "ar": "الرئيس اللبناني جوزيف عون: اعتمدنا الدبلوماسية سبيلاً لإنهاء الاحتلال الإسرائيلي، وإسرائيل تواصل اعتداءاتها وتحتل أجزاء من أرضنا، ونمضي في بسط سلطة الدولة وحصر السلاح بيد مؤسساتها الشرعية.",
-     "src_ar": "العربية عاجل، الجزيرة، سكاي نيوز عربية",
-     "en": "Lebanese President Joseph Aoun: we adopted diplomacy as the way to end the Israeli occupation, Israel continues its attacks and occupies parts of our land, and we are moving to extend the state's authority and keep weapons in the hands of its legitimate institutions.",
-     "src_en": "Al Arabiya Urgent, Al Jazeera, Sky News Arabia"
-    },
-    {
-     "ar": "لافروف يترأس وفد روسيا إلى قمة مجموعة العشرين في الولايات المتحدة، بحسب إنترفاكس.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية",
-     "en": "Lavrov will head Russia's delegation to the G20 summit in the United States, according to Interfax.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia"
+     "ar": "أنصار حزب الله يواصلون الاحتجاجات في بيروت وعدة مناطق لبنانية، وإصابة جندي لبناني إثر إلقاء قنبلة على الجيش، بحسب سكاي نيوز عربية. ووزيرا الداخلية والعدل اللبنانيان: سنطبق القانون لحماية جميع المواطنين، وحرية التعبير يجب أن تبقى تحت سقف القانون.",
+     "src_ar": "سكاي نيوز عربية، العربية عاجل، رويترز",
+     "en": "Hezbollah supporters continue protests in Beirut and several Lebanese regions, and a Lebanese soldier is injured after a bomb is thrown at the army, according to Sky News Arabia. Lebanon's interior and justice ministers: we will apply the law to protect all citizens, and freedom of expression must stay within the law.",
+     "src_en": "Sky News Arabia, Al Arabiya Urgent, Reuters"
     }
    ]
   },
@@ -46,21 +40,27 @@
    },
    "items": [
     {
-     "ar": "منظمة التعاون الاقتصادي والتنمية تحذر من تآكل هوامش الأمان التي تحمي الاقتصاد العالمي من الصدمات.",
+     "ar": "المنتدى الاقتصادي العالمي: مجلس الأمناء يصوت لصالح عرض منصب الرئيس على كريستين لاغارد، ومن المتوقع أن تبدأ مهامها في النصف الثاني من مارس.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "The OECD warns that the safety margins protecting the global economy from shocks are eroding.",
+     "en": "World Economic Forum: the board of trustees votes to offer the presidency to Christine Lagarde, who is expected to start in the second half of March.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "شركتان أميركيتان تقاضيان الحكومة الفيدرالية لاسترداد 31 مليار دولار من رسوم ترمب الجمركية، بعد حكم قضائي بعدم قانونيتها.",
-     "src_ar": "الجزيرة",
-     "en": "Two US companies sue the federal government to recover $31 billion in Trump tariffs, after a court ruling that they were unlawful.",
-     "src_en": "Al Jazeera"
+     "ar": "خمس بورصات أميركية تتجه إلى إتاحة التداول 23 ساعة يومياً اعتباراً من الأحد 6 ديسمبر 2026.",
+     "src_ar": "العربية Business",
+     "en": "Five US exchanges are moving to allow 23 hours of trading a day starting Sunday, 6 December 2026.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "رويترز: تسلا تطلق ترقية للقيادة المساعدة في الصين في اختراق تنظيمي.",
+     "ar": "رويترز: إنفيديا قد تؤجل تقريرها المالي الفصلي، بحسب موقع سيمافور.",
      "src_ar": "رويترز",
-     "en": "Reuters: Tesla rolls out an assisted-driving upgrade in China in a regulatory breakthrough.",
+     "en": "Reuters: Nvidia is likely to delay its quarterly financial report, Semafor reports.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز: إس كيه هاينكس تتخلى عن مصنع رقائق في نيويورك بأكثر من 45 مليار دولار، بحسب مصادر.",
+     "src_ar": "رويترز",
+     "en": "Reuters: SK Hynix drops a New York chip factory worth more than $45 billion, sources say.",
      "src_en": "Reuters"
     }
    ]
@@ -72,22 +72,16 @@
    },
    "items": [
     {
-     "ar": "يلا كورة: مولودية الجزائر يعلن خوض مباراة الزمالك بالقميص التاريخي للنادي.",
+     "ar": "يلا كورة: ماذا قدم حوريا الغيني، المتخصص في مواجهة العرب، قبل مواجهة بيراميدز هذا الموسم؟",
      "src_ar": "يلا كورة",
-     "en": "Yallakora: Mouloudia Alger announces it will play the Zamalek match in the club's historic jersey.",
+     "en": "Yallakora: what has Guinea's Horoya, who specialise in facing Arab clubs, done this season ahead of the clash with Pyramids?",
      "src_en": "Yallakora"
     },
     {
-     "ar": "في الجول: أليو ديانج تعرض لتمزق في العضلة الخلفية وقد يبتعد عن الملاعب لمدة تتراوح بين شهر وشهر ونصف.",
+     "ar": "في الجول: مسار يواصل التربع على القمة، والإسماعيلي في المركز الـ16 برصيد 14 نقطة في الدوري المصري.",
      "src_ar": "في الجول",
-     "en": "FilGoal: Aliou Dieng suffered a hamstring tear and may be out for between one month and a month and a half.",
+     "en": "FilGoal: Masar stays on top, and Ismaily are 16th with 14 points in the Egyptian league.",
      "src_en": "FilGoal"
-    },
-    {
-     "ar": "يلا كورة: محمد شريف يقود الزوراء لوصافة الدوري العراقي بهدف رائع على حساب أربيل.",
-     "src_ar": "يلا كورة",
-     "en": "Yallakora: Mohamed Sherif leads Al Zawraa to second place in the Iraqi league with a great goal against Erbil.",
-     "src_en": "Yallakora"
     }
    ]
   }
