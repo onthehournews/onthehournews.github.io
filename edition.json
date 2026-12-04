@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T10:00",
+ "id": "2026-12-04T11:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "10:00 AM",
- "cairo": "8:00 AM",
+ "uae": "11:00 AM",
+ "cairo": "9:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,16 @@
    },
    "items": [
     {
-     "ar": "بدء ترميم تمثال \"الكباش\" في ميدان التحرير بالقاهرة بعد تعرضه للتخريب.",
-     "src_ar": "الإمارات اليوم",
-     "en": "Restoration begins on a \"ram\" statue in Cairo's Tahrir Square after it was vandalized.",
-     "src_en": "Emarat Al Youm"
+     "ar": "القوات الحكومية اليمنية تعلن تنفيذ 12 غارة جوية على مواقع ومخازن أسلحة لجماعة الحوثي في محافظة تعز، ومحافظ تعز يطلق نداء استغاثة لفتح ممرات إنسانية مع موجات نزوح كبيرة.",
+     "src_ar": "الجزيرة",
+     "en": "Yemeni government forces say they carried out 12 airstrikes on Houthi sites and weapons depots in Taiz province, as the governor of Taiz issues a distress call to open humanitarian corridors amid large displacement waves.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزارة الدفاع الروسية: استهدفنا محطات فرعية للكهرباء في منطقة كييف ودنيبرو بأوكرانيا.",
-     "src_ar": "سكاي نيوز عربية",
-     "en": "Russia's Defence Ministry says it targeted electricity substations in the Kyiv and Dnipro areas of Ukraine.",
-     "src_en": "Sky News Arabia"
-    },
-    {
-     "ar": "وفاة 15 شخصاً على الأقل في ولاية أوديشا شرقي الهند بعد تناولهم مشروبات كحولية يُشتبه في أنها مغشوشة، وفق مسؤولين حكوميين، فيما أفادت وسائل إعلام محلية بحصيلة أعلى.",
-     "src_ar": "رويترز",
-     "en": "At least 15 people die in India's eastern state of Odisha after consuming suspected fake liquor, two government officials say, while local media report a higher toll.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "محكمة أسرة يابانية تعترف بزواج مثليين أُبرم في الخارج، في حكم قد يكون الأول من نوعه، بحسب محامي الزوجين.",
-     "src_ar": "رويترز",
-     "en": "A Japanese family court recognizes a same-sex marriage performed abroad, in what the couple's lawyers say could be the first ruling of its kind.",
-     "src_en": "Reuters"
+     "ar": "الشرطة الإندونيسية تعلن مقتل 62 شخصاً على الأقل في أعمال الشغب التي شهدتها منطقة بابوا خلال الأيام القليلة الماضية.",
+     "src_ar": "رويترز، الجزيرة",
+     "en": "Indonesian police say at least 62 people were killed in the riots that hit the Papua region over the past few days.",
+     "src_en": "Reuters, Al Jazeera"
     }
    ]
   },
@@ -46,28 +34,16 @@
    },
    "items": [
     {
-     "ar": "الذهب يهبط 2% إلى 3658 دولاراً للأونصة، والفضة تهبط 5% إلى 43.6 دولار للأونصة.",
-     "src_ar": "العربية عاجل",
-     "en": "Gold falls 2% to $3,658 an ounce, and silver falls 5% to $43.6 an ounce.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "وول ستريت جورنال عن مصادر مطلعة: أوبن إيه آي تنهي نوفمبر بمعدل إيرادات سنوي نحو 50 مليار دولار، أقل بنحو 20% من توقعاتها الداخلية للربع الرابع، والعقود المستقبلية لناسداك تتراجع نحو 2.3%.",
+     "src_ar": "رويترز، سي إن بي سي عربية",
+     "en": "The Wall Street Journal, citing informed sources: OpenAI ends November at an annualized revenue of about $50 billion, roughly 20% below its internal Q4 expectations, and Nasdaq futures fall about 2.3%.",
+     "src_en": "Reuters, CNBC Arabia"
     },
     {
-     "ar": "الدولار يرتفع إلى أعلى مستوى في 21 شهراً، متجهاً لأطول سلسلة مكاسب أسبوعية منذ نحو عامين، وسط توقعات بتوجه أكثر تشديداً للسياسة النقدية الأميركية.",
+     "ar": "افتتاحية حمراء للأسواق الإماراتية في مستهل تعاملات الجمعة، ومؤشر سوق دبي يفقد مستوى 6700 نقطة.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "The dollar rises to its highest level in 21 months, heading for its longest weekly winning streak in nearly two years, amid expectations of tighter US monetary policy.",
+     "en": "UAE markets open in the red at the start of Friday trading, with the Dubai market index losing the 6,700-point level.",
      "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "علي بابا وبايت دانس قدمتا ملاحظات للإدارة الأميركية بشأن الشروط التي تعتزم واشنطن فرضها على مبيعات رقائق إنفيديا للذكاء الاصطناعي إلى الصين.",
-     "src_ar": "رويترز",
-     "en": "Alibaba and ByteDance gave feedback to the Trump administration on the conditions Washington plans to impose on sales of Nvidia AI chips to China.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "ماسك: سيارات تسلا ذاتية القيادة ستجوب طرق العالم بحلول 2027، وإنه واثق بنسبة 99% من ذلك.",
-     "src_ar": "الإمارات اليوم",
-     "en": "Musk: Tesla's self-driving cars will roam the world's roads by 2027, and he is 99% confident of it.",
-     "src_en": "Emarat Al Youm"
     }
    ]
   },
@@ -78,9 +54,9 @@
    },
    "items": [
     {
-     "ar": "وفق برنامج \"خط النص\" على يلا كورة: لاعبو الأهلي طلبوا من وائل جمعة عدم التعامل مع أحمد رضا.",
+     "ar": "قناة الأهلي تفتح النار على لجنة الحكام بعد إقرارها بصحة هدف عدي الدباغ.",
      "src_ar": "يلا كورة",
-     "en": "According to Yallakora's \"Khat El-Nos\" show: Al Ahly players asked Wael Gomaa not to deal with Ahmed Reda.",
+     "en": "Al Ahly's channel opens fire on the referees committee after it acknowledged the validity of Oday Al-Dabbagh's goal.",
      "src_en": "Yallakora"
     }
    ]
