@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T23:00",
+ "id": "2026-12-05T00:00",
  "date": {
-  "ar": "الجمعة 4 ديسمبر 2026",
-  "en": "Friday 4 December 2026"
+  "ar": "السبت 5 ديسمبر 2026",
+  "en": "Saturday 5 December 2026"
  },
- "uae": "11:00 PM",
- "cairo": "9:00 PM",
+ "uae": "12:00 AM",
+ "cairo": "10:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "محافظ البحيرة جاكلين عازر تقرر تعطيل الدراسة غداً السبت 5 ديسمبر في جميع المدارس الحكومية والخاصة والمعاهد الأزهرية بالمحافظة، بسبب توقعات بموجة من الطقس السيئ والأمطار الغزيرة.",
+     "ar": "وزارة التضامن تواصل تسليم سيارات جديدة للمتضررين من حادث الدائري بالوراق، بينها 13 مركبة ملاكي وسيارة ربع نقل.",
      "src_ar": "العربية مصر",
-     "en": "Beheira governor Jacqueline Azer suspends classes tomorrow, Saturday 5 December, in all public and private schools and Azhar institutes in the governorate, because of an expected wave of bad weather and heavy rain.",
+     "en": "The Ministry of Social Solidarity continues handing over new vehicles to those affected by the Waraq ring road crash, including 13 private cars and a quarter-ton truck.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "مسؤول أميركي لموقع أكسيوس: لا مفاوضات أو محادثات جارية حالياً بين الولايات المتحدة وإيران.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "A US official told Axios: there are no negotiations or talks currently under way between the United States and Iran.",
-     "src_en": "Sky News Arabia Urgent"
+     "ar": "رئيس الدولة يستقبل ولي عهد البحرين ويبحث معه العلاقات الأخوية بين البلدين وسبل تعزيزها في مختلف المجالات.",
+     "src_ar": "وكالة أنباء الإمارات (وام)",
+     "en": "The UAE President receives the Crown Prince of Bahrain and discusses brotherly relations between the two countries and ways to strengthen them across various fields.",
+     "src_en": "Emirates News Agency (WAM)"
     },
     {
-     "ar": "الحكم على مستشار ترامب السابق جون بولتون بالسجن 6 أشهر في قضية الاحتفاظ بوثائق سرية. وترامب: لم يخدم بلاده كما ينبغي واستحق السجن.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية، رويترز",
-     "en": "Former Trump adviser John Bolton is sentenced to six months in prison in the classified documents case. Trump: he did not serve his country as he should have and deserved prison.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia, Reuters"
-    },
-    {
-     "ar": "رئيس بلدية كييف: سقوط مسيّرة روسية في منطقة مفتوحة وسط العاصمة الأوكرانية ووقوع إصابات.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "Kyiv's mayor: a Russian drone fell in an open area in the centre of the Ukrainian capital, causing injuries.",
-     "src_en": "Sky News Arabia Urgent"
-    },
-    {
-     "ar": "المتحدث باسم وزارة الصحة في غزة زاهر الوحيدي: 250 طفلاً مصاباً بالسكري بحاجة ماسة إلى أقلام الإنسولين، والبدائل المتاحة غير آمنة وقد تعرضهم لمضاعفات صحية خطيرة.",
+     "ar": "بحرية الحرس الثوري الإيراني: انفجار في ناقلة نفط مخالفة شرقي مضيق هرمز خلال محاولتها نقل حمولتها إلى سفينة أخرى.",
      "src_ar": "الجزيرة",
-     "en": "Gaza health ministry spokesman Zaher al-Wahidi: 250 children with diabetes urgently need insulin pens, and the available alternatives are unsafe and could cause serious complications.",
+     "en": "Iran's Revolutionary Guard navy: an explosion hit an oil tanker it called a violator, east of the Strait of Hormuz, as it tried to transfer its cargo to another ship.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "أكسيوس: واشنطن تعد مبادرة دولية لدعم الحكومة اللبنانية والجيش في تنفيذ القرارات بشأن حصر السلاح، وقد تعلن في وقت مبكر من الأسبوع المقبل.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "Axios: Washington is preparing an international initiative to support the Lebanese government and army in carrying out decisions on restricting weapons to the state, and it may be announced as early as next week.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "المحكمة العليا الأميركية تجيز تنفيذ حكم الإعدام بحق نضال حسن المتهم بقتل جنود أميركيين في إطلاق نار بقاعدة فورت هود.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، رويترز",
+     "en": "The US Supreme Court allows the execution of Nidal Hasan, who was convicted of killing US soldiers in the Fort Hood shooting, to go ahead.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Reuters"
     }
    ]
   },
@@ -52,16 +52,16 @@
    },
    "items": [
     {
-     "ar": "بيتكوين تهبط دون 50 ألف دولار للمرة الأولى منذ أغسطس 2024، وتسجل نحو 49,500 دولاراً بتراجع وصل إلى 7.8% خلال تداولات الجمعة.",
-     "src_ar": "الجزيرة، العربية Business",
-     "en": "Bitcoin falls below $50,000 for the first time since August 2024, hitting about $49,500 after a drop of as much as 7.8% in Friday trading.",
-     "src_en": "Al Jazeera, Al Arabiya Business"
+     "ar": "البيتكوين تهبط دون 49 ألف دولار لأول مرة منذ فبراير 2024.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Bitcoin falls below $49,000 for the first time since February 2024.",
+     "src_en": "Emarat Al Youm"
     },
     {
-     "ar": "مايكروسوفت تعرض حزم خروج طوعي على 60 ألف موظف مع زيادة استثماراتها في الذكاء الاصطناعي، وتتوقع أن يقبلها أقل من 3 آلاف.",
-     "src_ar": "جلف نيوز",
-     "en": "Microsoft offers voluntary buyouts to 60,000 employees amid AI investments, and expects fewer than 3,000 to accept.",
-     "src_en": "Gulf News"
+     "ar": "الملياردير النيجيري أليكو دانغوتي يدرس توسيع استثماراته في تكرير النفط إلى شمال أفريقيا، مع دراسة المغرب ومصر كموقعين محتملين لمصفاة عملاقة ثالثة.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Nigerian billionaire Aliko Dangote is considering expanding his oil refining investments to North Africa, weighing Morocco and Egypt as possible sites for a third giant refinery.",
+     "src_en": "Asharq Bloomberg Egypt"
     }
    ]
   },
@@ -72,15 +72,15 @@
    },
    "items": [
     {
-     "ar": "معتمد جمال يعلن تشكيل الزمالك لمواجهة مولودية الجزائر في التاسعة مساء اليوم بدوري أبطال إفريقيا: شيكو بانزا يقود الهجوم إلى جانب أحمد شريف.",
-     "src_ar": "العربية مصر",
-     "en": "Moutamad Gamal announces Zamalek's line-up for tonight's 9pm Champions League clash with Mouloudia Alger: Chico Banza leads the attack alongside Ahmed Sherif.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "نهاية الشوط الأول بالتعادل السلبي بين مولودية الجزائر والزمالك في دوري أبطال إفريقيا، وبانزا أهدر الهدف الأول بعد انفراده بحارس المولودية.",
+     "src_ar": "في الجول",
+     "en": "Half-time ends goalless between Mouloudia Alger and Zamalek in the Champions League, with Banza missing the first goal after being clean through on the Mouloudia keeper.",
+     "src_en": "FilGoal"
     },
     {
-     "ar": "هدف رونالدو في مرمى القادسية هو الهدف رقم 988 في مسيرته الاحترافية، ويتبقى 12 هدفاً على الهدف رقم 1000.",
+     "ar": "النصر يفوز على القادسية بهدف رونالدو وينتقل إلى المركز الثاني بفارق نقطتين عن الهلال في الدوري السعودي.",
      "src_ar": "في الجول",
-     "en": "Ronaldo's goal against Al Qadsiah is number 988 of his professional career, leaving 12 to reach 1,000.",
+     "en": "Al Nassr beat Al Qadsiah with a Ronaldo goal and move into second place, two points behind Al Hilal in the Saudi league.",
      "src_en": "FilGoal"
     }
    ]
