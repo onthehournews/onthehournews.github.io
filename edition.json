@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T13:00",
+ "id": "2026-12-04T14:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "1:00 PM",
- "cairo": "11:00 AM",
+ "uae": "2:00 PM",
+ "cairo": "12:00 PM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,40 @@
    },
    "items": [
     {
-     "ar": "وزير الخارجية المصري بدر عبد العاطي يبحث مع نظيره العماني في مسقط سبل تعزيز العلاقات الثنائية وزيادة التعاون الاقتصادي والاستثماري والتبادل التجاري.",
+     "ar": "منفذ إثيوبيا البحري يثير الجدل، وخبراء يوضحون الموقف المصري.",
      "src_ar": "العربية مصر",
-     "en": "Egyptian Foreign Minister Badr Abdelatty discusses with his Omani counterpart in Muscat ways to strengthen bilateral relations and boost economic, investment and trade cooperation.",
+     "en": "Ethiopia's sea outlet stirs controversy, and experts explain Egypt's position.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "أمين مجلس الأمن القومي الإيراني: مضيق هرمز سيظل مغلقاً حتى تلبية شروط طهران السبعة بالكامل.",
-     "src_ar": "الجزيرة",
-     "en": "Secretary of Iran's Supreme National Security Council: the Strait of Hormuz will stay closed until Tehran's seven conditions are fully met.",
-     "src_en": "Al Jazeera"
+     "ar": "التلفزيون الإيراني الرسمي عن بحرية الحرس الثوري: ثلاث ناقلات نفط اصطدمت بألغام بحرية في مضيق هرمز منذ مساء أمس.",
+     "src_ar": "رويترز، العربية عاجل",
+     "en": "Iranian state TV, citing the Revolutionary Guard navy: three oil tankers have hit sea mines in the Strait of Hormuz since last evening.",
+     "src_en": "Reuters, Al Arabiya Urgent"
     },
     {
-     "ar": "وزارة الطوارئ الروسية: مقتل 5 أشخاص في الحادث الذي وقع الخميس في مركز الأبحاث النووية بمدينة ساروف، والمستوى الإشعاعي في الموقع طبيعي.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية عاجل، العربية عاجل",
-     "en": "Russia's Emergencies Ministry: five people were killed in Thursday's accident at the nuclear research center in Sarov, and radiation levels at the site are normal.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
-    },
-    {
-     "ar": "الخارجية الروسية تستدعي سفير بريطانيا في موسكو على خلفية تقارير عن محادثة بين ماكرون وبيرنهام، ووزير الخارجية الفرنسي يصف استدعاء سفير بلاده بأنه سخيف وغير مقبول.",
-     "src_ar": "الجزيرة",
-     "en": "Russia's Foreign Ministry summons Britain's ambassador in Moscow over reports of a conversation between Macron and Burnham, and the French foreign minister calls the summoning of France's ambassador absurd and unacceptable.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "روسيا: استهدفنا سفينة محملة بالأسلحة ومحطات طاقة تدعم الصناعات الدفاعية الأوكرانية في غرب أوديسا.",
+     "ar": "الرئيس الإيراني: طهران لا تسعى إلى الحرب لكنها لن تستسلم أمام هجمات وضغوط واشنطن وتل أبيب.",
      "src_ar": "سكاي نيوز عربية عاجل",
-     "en": "Russia says it targeted a weapons-laden ship and power stations supporting Ukraine's defence industries in western Odesa.",
+     "en": "Iran's president: Tehran does not seek war but will not surrender to attacks and pressure from Washington and Tel Aviv.",
      "src_en": "Sky News Arabia Urgent"
     },
     {
-     "ar": "الجيش اللبناني يعزز انتشاره في بيروت تأهباً لتحركات مرتقبة لأنصار حزب الله.",
+     "ar": "الكرملين: لا نصدق نفي بريطانيا وفرنسا صحة النص المزعوم للمكالمة بين بيرنهام وماكرون، وأي محاولة لتقييد واردات الوقود الروسية تُعد قرصنة.",
      "src_ar": "سكاي نيوز عربية عاجل",
-     "en": "The Lebanese army reinforces its deployment in Beirut ahead of expected moves by Hezbollah supporters.",
+     "en": "The Kremlin: we do not believe Britain's and France's denial of the alleged text of the call between Burnham and Macron, and any attempt to restrict Russian fuel imports amounts to piracy.",
      "src_en": "Sky News Arabia Urgent"
     },
     {
-     "ar": "محكمة استئناف في سول تخفض عقوبة السجن الصادرة بحق الرئيس الكوري الجنوبي السابق يون سوك يول من 30 إلى 23 عاماً.",
-     "src_ar": "الجزيرة، رويترز",
-     "en": "A Seoul appeals court cuts the prison sentence of former South Korean president Yoon Suk Yeol from 30 to 23 years.",
-     "src_en": "Al Jazeera, Reuters"
+     "ar": "الدفاع المدني في غزة: غرق 67 مركز إيواء وانهيار مبانٍ بسبب الأمطار، وسط برد قارس وخيام عاجزة.",
+     "src_ar": "الجزيرة",
+     "en": "Gaza civil defence: 67 shelter centres flooded and buildings collapsed in the rain, amid bitter cold and tents that cannot cope.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "ارتفاع حصيلة ضحايا المشروبات الكحولية المغشوشة في ولاية أوديشا الهندية إلى 25 قتيلاً على الأقل.",
+     "src_ar": "رويترز",
+     "en": "The death toll from suspected fake liquor in India's Odisha state rises to at least 25.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -64,16 +58,16 @@
    },
    "items": [
     {
-     "ar": "المؤشر نيكي الياباني يهبط 2.7% اليوم الجمعة بعد أن أدى تقرير متشائم عن أوبن إيه آي إلى موجة بيع في أسهم الذكاء الاصطناعي، مع تقلب حاد في سهم سوفت بنك.",
-     "src_ar": "العربية Business",
-     "en": "Japan's Nikkei falls 2.7% on Friday after a pessimistic report on OpenAI triggered a sell-off in AI-linked stocks, with sharp swings in SoftBank shares.",
-     "src_en": "Al Arabiya Business"
+     "ar": "تعاملات العرب والأجانب في البورصة المصرية تسجل صافي بيع بقيمة 275.1 مليون جنيه خلال الأسبوع الماضي، وبلغ صافي مبيعات الأجانب 330.9 مليون جنيه.",
+     "src_ar": "العربية مصر",
+     "en": "Arab and foreign trading on the Egyptian Exchange recorded net selling of 275.1 million pounds last week, with foreigners' net sales at 330.9 million pounds.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "عملة WLFI المرتبطة بعائلة ترمب تنهار بأكثر من 50% خلال يوم، وملياردير يطالب بشطبها من منصات التداول، والشركة ترفض الاتهامات.",
-     "src_ar": "العربية Business",
-     "en": "The WLFI coin linked to the Trump family collapses more than 50% in a day, a billionaire calls for it to be delisted from trading platforms, and the company rejects the accusations.",
-     "src_en": "Al Arabiya Business"
+     "ar": "فيتش تعدل نظرتها المستقبلية لسلطنة عمان إلى إيجابية وتؤكد تصنيفها الائتماني عند BBB-.",
+     "src_ar": "سي إن بي سي عربية، العربية Business",
+     "en": "Fitch revises Oman's outlook to positive and affirms its credit rating at BBB-.",
+     "src_en": "CNBC Arabia, Al Arabiya Business"
     }
    ]
   },
@@ -84,15 +78,15 @@
    },
    "items": [
     {
-     "ar": "يلا كورة: ضربة مزدوجة لهجوم الزمالك، وكيف يواجه المدرب معتمد جمال أزمة الغيابات قبل مواجهة مولودية الجزائر.",
-     "src_ar": "يلا كورة",
-     "en": "Yallakora: a double blow for Zamalek's attack, and how coach Moatamad Gamal copes with the absences before the Mouloudia Alger match.",
-     "src_en": "Yallakora"
+     "ar": "أحمد فتحي عن العمل في الأهلي: إن شاء الله هشتغل في الأهلي، ولو كلموني هاخد شنطتي وأروح على طول.",
+     "src_ar": "في الجول",
+     "en": "Ahmed Fathy on working at Al Ahly: God willing I will work at Al Ahly, and if they call me I will take my bag and go straight away.",
+     "src_en": "FilGoal"
     },
     {
-     "ar": "يلا كورة: دي زيربي يوجه رسالة إلى عمر مرموش بعد التعادل مع فولهام: \"يمكنه تقديم المزيد\".",
+     "ar": "الزمالك: ميزانيتنا تعكس إنجازات اللاعبين، وصرف المستحقات في نهاية ديسمبر.",
      "src_ar": "يلا كورة",
-     "en": "Yallakora: De Zerbi sends a message to Omar Marmoush after the draw with Fulham: \"he can offer more\".",
+     "en": "Zamalek: our budget reflects the players' achievements, and dues will be paid at the end of December.",
      "src_en": "Yallakora"
     }
    ]
