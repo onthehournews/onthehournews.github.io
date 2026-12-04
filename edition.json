@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T12:00",
+ "id": "2026-12-04T13:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "12:00 PM",
- "cairo": "10:00 AM",
+ "uae": "1:00 PM",
+ "cairo": "11:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,46 @@
    },
    "items": [
     {
-     "ar": "وكالة تاس: مركز الأبحاث النووية الروسية في ساروف يبلغ عن حالة طارئة في أحد المواقع، دون أن تشكل خطراً على المواطنين.",
-     "src_ar": "سكاي نيوز عربية عاجل، العربية عاجل",
-     "en": "TASS: Russia's nuclear research center in Sarov reports an emergency at one of its sites, saying it poses no danger to citizens.",
-     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
+     "ar": "وزير الخارجية المصري بدر عبد العاطي يبحث مع نظيره العماني في مسقط سبل تعزيز العلاقات الثنائية وزيادة التعاون الاقتصادي والاستثماري والتبادل التجاري.",
+     "src_ar": "العربية مصر",
+     "en": "Egyptian Foreign Minister Badr Abdelatty discusses with his Omani counterpart in Muscat ways to strengthen bilateral relations and boost economic, investment and trade cooperation.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "مقتل 4 أشخاص في هجوم بمسيرة أوكرانية على خيرسون.",
-     "src_ar": "العربية عاجل",
-     "en": "Four people are killed in a Ukrainian drone attack on Kherson.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "أمين مجلس الأمن القومي الإيراني: مضيق هرمز سيظل مغلقاً حتى تلبية شروط طهران السبعة بالكامل.",
+     "src_ar": "الجزيرة",
+     "en": "Secretary of Iran's Supreme National Security Council: the Strait of Hormuz will stay closed until Tehran's seven conditions are fully met.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "باريس تستدعي القائم بالأعمال الروسي على خلفية قضية \"الاتصال المسرب\"، ووزير الخارجية الفرنسي يؤكد أن الرسائل التي أشارت إليها روسيا بين ماكرون وبيرنهام زائفة.",
-     "src_ar": "العربية عاجل",
-     "en": "Paris summons the Russian chargé d'affaires over the \"leaked call\" affair, and the French foreign minister says the messages Russia referred to between Macron and Burnham are fake.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "وزارة الطوارئ الروسية: مقتل 5 أشخاص في الحادث الذي وقع الخميس في مركز الأبحاث النووية بمدينة ساروف، والمستوى الإشعاعي في الموقع طبيعي.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية عاجل، العربية عاجل",
+     "en": "Russia's Emergencies Ministry: five people were killed in Thursday's accident at the nuclear research center in Sarov, and radiation levels at the site are normal.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "الجيش اللبناني: إصابة 3 عسكريين في إلقاء قنبلة يدوية باتجاه دورية تابعة له.",
+     "ar": "الخارجية الروسية تستدعي سفير بريطانيا في موسكو على خلفية تقارير عن محادثة بين ماكرون وبيرنهام، ووزير الخارجية الفرنسي يصف استدعاء سفير بلاده بأنه سخيف وغير مقبول.",
+     "src_ar": "الجزيرة",
+     "en": "Russia's Foreign Ministry summons Britain's ambassador in Moscow over reports of a conversation between Macron and Burnham, and the French foreign minister calls the summoning of France's ambassador absurd and unacceptable.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "روسيا: استهدفنا سفينة محملة بالأسلحة ومحطات طاقة تدعم الصناعات الدفاعية الأوكرانية في غرب أوديسا.",
      "src_ar": "سكاي نيوز عربية عاجل",
-     "en": "The Lebanese army says three soldiers were wounded when a grenade was thrown at one of its patrols.",
+     "en": "Russia says it targeted a weapons-laden ship and power stations supporting Ukraine's defence industries in western Odesa.",
      "src_en": "Sky News Arabia Urgent"
+    },
+    {
+     "ar": "الجيش اللبناني يعزز انتشاره في بيروت تأهباً لتحركات مرتقبة لأنصار حزب الله.",
+     "src_ar": "سكاي نيوز عربية عاجل",
+     "en": "The Lebanese army reinforces its deployment in Beirut ahead of expected moves by Hezbollah supporters.",
+     "src_en": "Sky News Arabia Urgent"
+    },
+    {
+     "ar": "محكمة استئناف في سول تخفض عقوبة السجن الصادرة بحق الرئيس الكوري الجنوبي السابق يون سوك يول من 30 إلى 23 عاماً.",
+     "src_ar": "الجزيرة، رويترز",
+     "en": "A Seoul appeals court cuts the prison sentence of former South Korean president Yoon Suk Yeol from 30 to 23 years.",
+     "src_en": "Al Jazeera, Reuters"
     }
    ]
   },
@@ -46,22 +64,16 @@
    },
    "items": [
     {
-     "ar": "فاينانشال تايمز: الولايات المتحدة تهدد دولاً كبرى في مجال الشحن بفرض عقوبات على سفنها وبضائعها إذا أيدت اقتراحاً بفرض ضريبة كربون عالمية على النقل البحري، قيد النقاش في المنظمة البحرية الدولية.",
-     "src_ar": "رويترز، سي إن بي سي عربية",
-     "en": "The Financial Times: the United States threatens major shipping nations with sanctions on their ships and cargo if they back a proposed global carbon tax on maritime transport, under discussion at the International Maritime Organization.",
-     "src_en": "Reuters, CNBC Arabia"
+     "ar": "المؤشر نيكي الياباني يهبط 2.7% اليوم الجمعة بعد أن أدى تقرير متشائم عن أوبن إيه آي إلى موجة بيع في أسهم الذكاء الاصطناعي، مع تقلب حاد في سهم سوفت بنك.",
+     "src_ar": "العربية Business",
+     "en": "Japan's Nikkei falls 2.7% on Friday after a pessimistic report on OpenAI triggered a sell-off in AI-linked stocks, with sharp swings in SoftBank shares.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "البنك المركزي الهندي يرفع الفائدة 50 نقطة أساس مع تشديد معركته ضد التضخم، والأسهم والروبية ترتفعان بينما تهبط السندات.",
-     "src_ar": "رويترز",
-     "en": "India's central bank raises rates by 50 basis points as it intensifies its inflation fight; stocks and the rupee rise while bonds fall.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "استكمال الإغلاق المالي لمشروعي المسفاة والدقم لإنتاج الكهرباء في عمان وبدء الأعمال الإنشائية، باستثمارات إجمالية نحو مليار ريال وطاقة إنتاجية تصل إلى نحو 2600 ميغاواط.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Financial close is completed for the Al-Musfaah and Duqm power projects in Oman and construction begins, with total investments of about 1 billion rials and a combined capacity of about 2,600 MW.",
-     "src_en": "CNBC Arabia"
+     "ar": "عملة WLFI المرتبطة بعائلة ترمب تنهار بأكثر من 50% خلال يوم، وملياردير يطالب بشطبها من منصات التداول، والشركة ترفض الاتهامات.",
+     "src_ar": "العربية Business",
+     "en": "The WLFI coin linked to the Trump family collapses more than 50% in a day, a billionaire calls for it to be delisted from trading platforms, and the company rejects the accusations.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -72,9 +84,15 @@
    },
    "items": [
     {
-     "ar": "يلا كورة: كشف سبب استبعاد منصف بن جديدة من قائمة الأهلي لمباراته المقبلة في الكونفدرالية، وتطورات في ملف السوبر.",
+     "ar": "يلا كورة: ضربة مزدوجة لهجوم الزمالك، وكيف يواجه المدرب معتمد جمال أزمة الغيابات قبل مواجهة مولودية الجزائر.",
      "src_ar": "يلا كورة",
-     "en": "Yallakora: the reason behind Moncef Ben Jdida's exclusion from Al Ahly's squad for their next Confederation Cup match is revealed, along with developments in the Super file.",
+     "en": "Yallakora: a double blow for Zamalek's attack, and how coach Moatamad Gamal copes with the absences before the Mouloudia Alger match.",
+     "src_en": "Yallakora"
+    },
+    {
+     "ar": "يلا كورة: دي زيربي يوجه رسالة إلى عمر مرموش بعد التعادل مع فولهام: \"يمكنه تقديم المزيد\".",
+     "src_ar": "يلا كورة",
+     "en": "Yallakora: De Zerbi sends a message to Omar Marmoush after the draw with Fulham: \"he can offer more\".",
      "src_en": "Yallakora"
     }
    ]
