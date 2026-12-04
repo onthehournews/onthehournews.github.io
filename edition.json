@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T06:00",
+ "id": "2026-12-04T07:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "6:00 AM",
- "cairo": "4:00 AM",
+ "uae": "7:00 AM",
+ "cairo": "5:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,34 @@
    },
    "items": [
     {
-     "ar": "وزارة الخارجية الروسية: احتجاز سلطات الهجرة الأميركية لمراسل القناة الأولى الروسية غير مبرر، وتلوّح بإجراءات إذا لم يُفرج عن الصحفي فوراً.",
-     "src_ar": "رويترز",
-     "en": "Russia's Foreign Ministry says the detention by US immigration authorities of a Russian Channel One reporter is unjustified, and signals it may respond if the journalist is not released immediately.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "غوتيريش: من غير المقبول أن يواجه الفلسطينيون في غزة شتاءهم الرابع وهم محرومون من المأوى ومن أبسط مقومات الحياة.",
+     "ar": "وزير الخارجية الأميركي ماركو روبيو يحذر من دعوات مشرّعين ديمقراطيين إلى قطع التمويل العسكري من أجل إنهاء الصراع مع إيران.",
      "src_ar": "الجزيرة",
-     "en": "Guterres: it is unacceptable for Palestinians in Gaza to face their fourth winter deprived of shelter and the most basic necessities of life.",
+     "en": "US Secretary of State Marco Rubio warns against calls by Democratic lawmakers to cut military funding in order to end the conflict with Iran.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزراء داخلية الاتحاد الأوروبي يتوصلون إلى اتفاق سياسي بشأن صندوق التضامن السنوي لعام 2027 الخاص بالهجرة واللجوء.",
+     "ar": "بحرية الحرس الثوري الإيراني: حماية المقاتلات الأميركية لا تضمن سلامة السفن في مضيق هرمز، وتحذّر من سلوك المسارات غير المصرح بها.",
      "src_ar": "الجزيرة",
-     "en": "EU interior ministers reach a political agreement on the 2027 annual solidarity fund for migration and asylum.",
+     "en": "Iran's Revolutionary Guard navy says protection by US fighter jets does not guarantee the safety of ships in the Strait of Hormuz, and warns against using unauthorized routes.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الصين تنقل الباحث الأميركي مين زين إلى منشأة احتجاز جنائي، وفق الخارجية الأميركية.",
-     "src_ar": "رويترز",
-     "en": "China moves US scholar Min Zin to a criminal detention facility, the US State Department says.",
-     "src_en": "Reuters"
+     "ar": "ترامب يزعم أن الولايات المتحدة \"تضرب إيران بقوة\" بحصار بحري، وسط تساؤلات حول قدرة واشنطن على إنهاء الصراع سريعاً.",
+     "src_ar": "جلف نيوز",
+     "en": "Trump claims the US is \"kicking the hell out of Iran\" with a naval blockade, raising questions over whether Washington can end the conflict quickly.",
+     "src_en": "Gulf News"
+    },
+    {
+     "ar": "ارتفاع حصيلة ضحايا حادث الفجيرة إلى 15 بعد وفاة إماراتية متأثرة بإصابتها عقب 20 يوماً في العناية المركزة، والتحقيقات تشير إلى عطل في فرامل الشاحنة.",
+     "src_ar": "جلف نيوز",
+     "en": "Death toll in the Fujairah crash rises to 15 after an Emirati woman dies of her injuries following 20 days in intensive care; investigations point to a truck brake malfunction.",
+     "src_en": "Gulf News"
+    },
+    {
+     "ar": "مقتل شخصين وإصابة آخرين في غارة جوية استهدفت حي الفروسية بمحافظة صنعاء، وفق وسائل إعلام تابعة للحوثيين.",
+     "src_ar": "الجزيرة",
+     "en": "Two people killed and others wounded in an air strike on the al-Furusiya district in Sanaa governorate, according to Houthi-affiliated media.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -46,28 +52,22 @@
    },
    "items": [
     {
-     "ar": "أبرز ما جاء في جلسة استجواب مجلس الشيوخ الأميركي للرئيس التنفيذي لإنفيديا جنسن هوانغ، في أول جلسة استماع علنية له أمام الكونغرس.",
+     "ar": "سهم أنثروبيك يسجل مستوى قياسياً مع تلاشي تراجع ما بعد الطرح العام.",
      "src_ar": "رويترز",
-     "en": "Takeaways from US senators' grilling of Nvidia CEO Jensen Huang, at his first public congressional hearing.",
+     "en": "Anthropic hits a record high as its post-IPO slump fades.",
      "src_en": "Reuters"
     },
     {
-     "ar": "شركة ديب سيك الصينية تضع قيوداً على نماذجها مفتوحة المصدر مع تصاعد المخاوف العالمية بشأن سلامة الذكاء الاصطناعي.",
-     "src_ar": "رويترز",
-     "en": "China's DeepSeek sets limits on open-source models as global AI safety fears mount.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "جي إي فيرنوفا تتوقع أن تتجاوز طلباتها المتراكمة 250 مليار دولار في 2027، وفق رئيسها التنفيذي.",
-     "src_ar": "رويترز",
-     "en": "GE Vernova sees its backlog topping $250 billion in 2027, its CEO says.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "سباق مع الوقت في واشنطن قبل انتهاء تمويل الوكالات الفدرالية في 11 ديسمبر، وسط مخاوف من إغلاق حكومي جديد ومفاوضات متسارعة بين الجمهوريين والديمقراطيين.",
+     "ar": "نيكاي يرتفع للجلسة السابعة على التوالي متجهاً لأطول سلسلة مكاسب منذ يونيو، ويخترق مستوى 62 ألف نقطة بدعم من أسهم التكنولوجيا.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "A race against time in Washington before federal agency funding expires on 11 December, amid fears of a new government shutdown and fast-moving talks between Republicans and Democrats.",
+     "en": "The Nikkei rises for a seventh straight session, heading for its longest winning streak since June and breaking above 62,000 points on tech gains.",
      "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "عمال بومباردييه قرب مونتريال يرفضون عقداً مبدئياً ثانياً مع الشركة الكندية المصنعة للطائرات الخاصة، وفق نقابتهم.",
+     "src_ar": "رويترز",
+     "en": "Bombardier workers near Montreal vote to reject a second tentative contract with the Canadian private jet maker, their union says.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -78,9 +78,9 @@
    },
    "items": [
     {
-     "ar": "كرة يد: يحيى خالد يتألق في فوز باريس سان جيرمان على فوكس برلين في دوري أبطال أوروبا.",
+     "ar": "غياب متكرر ونقص هجومي حاد.. يلا كورة تستعرض كيف وضع هيثم حسن مدرب سيلتك في ورطة.",
      "src_ar": "يلا كورة",
-     "en": "Handball: Yahia Khaled shines as Paris Saint-Germain beat Fuchse Berlin in the Champions League.",
+     "en": "Frequent absence and a sharp attacking shortage: Yallakora looks at how Haitham Hassan has put Celtic's coach in a predicament.",
      "src_en": "Yallakora"
     }
    ]
