@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T01:00",
+ "id": "2026-12-05T02:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "1:00 AM",
- "cairo": "11:00 PM",
+ "uae": "2:00 AM",
+ "cairo": "12:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,34 @@
    },
    "items": [
     {
-     "ar": "الديوان الأميري القطري: أمير قطر تلقى اتصالاً هاتفياً من الرئيس الأميركي دونالد ترامب، وبحثا خفض التصعيد في المنطقة والأمن البحري وحرية الملاحة والوضع في غزة.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "Qatar's Amiri Diwan: the Emir of Qatar received a phone call from US President Donald Trump, and they discussed easing tensions in the region, maritime security, freedom of navigation and the situation in Gaza.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent"
+     "ar": "مطار دمشق الدولي يستقبل أولى رحلات مصر للطيران وسط أجواء احتفالية وترحيب من الجانبين المصري والسوري.",
+     "src_ar": "العربية مصر",
+     "en": "Damascus International Airport receives EgyptAir's first flights in a festive atmosphere, with a welcome from both the Egyptian and Syrian sides.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "نيويورك تايمز عن مسؤولين أميركيين: قراصنة مرتبطون بالصين يرجح تورطهم في الاختراقات الأخيرة لشبكات حكومية حساسة، بينها شبكات مكتب التحقيقات الفيدرالي والاستخبارات.",
-     "src_ar": "الجزيرة، العربية عاجل",
-     "en": "The New York Times, citing US officials: China-linked hackers are the likely culprits in recent breaches of sensitive government networks, including those of the FBI and intelligence agencies.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent"
-    },
-    {
-     "ar": "عمدة كييف: مقتل شخص وإصابة 6 جراء هجمات روسية بصواريخ باليستية على العاصمة الأوكرانية.",
+     "ar": "صحيفة التلغراف البريطانية: إيران طلبت من بريطانيا المساعدة في كسر جمود المفاوضات مع أميركا، ومستشار الأمن القومي البريطاني تحدث مع مسؤولين إيرانيين والتقى نائب الرئيس الأميركي جيه دي فانس في واشنطن الخميس.",
      "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Kyiv's mayor: one person killed and six injured in Russian ballistic missile attacks on the Ukrainian capital.",
+     "en": "Britain's Telegraph: Iran asked Britain to help break the deadlock in negotiations with the US, and the British national security adviser spoke with Iranian officials and met US Vice President JD Vance in Washington on Thursday.",
      "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "الخارجية العمانية: وزير الخارجية يبحث مع نظيره الإيراني في طهران التطورات الإقليمية وانعكاساتها على أمن المنطقة.",
+     "src_ar": "الجزيرة، مركز الأخبار",
+     "en": "Oman's Foreign Ministry: the foreign minister discusses regional developments and their impact on regional security with his Iranian counterpart in Tehran.",
+     "src_en": "Al Jazeera, News Center"
+    },
+    {
+     "ar": "مصادر العربية: معلومات استخبارية عن مخطط لتنفيذ عمليات عدائية ضد السعودية بطائرات مسيّرة من العراق.",
+     "src_ar": "العربية عاجل",
+     "en": "Al Arabiya sources: intelligence indicates a plan to carry out hostile operations against Saudi Arabia with drones from Iraq.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "أميركا والاتحاد الأوروبي والناتو يدعون روسيا إلى إجراء مفاوضات بشأن أوكرانيا من دون إبطاء.",
+     "src_ar": "العربية عاجل",
+     "en": "The US, the European Union and NATO call on Russia to hold negotiations on Ukraine without delay.",
+     "src_en": "Al Arabiya Urgent"
     }
    ]
   },
@@ -40,21 +52,21 @@
    },
    "items": [
     {
-     "ar": "الملياردير النيجيري أليكو دانغوتي يدرس إنشاء مصفاة نفط في مصر بطاقة تصل إلى 700 ألف برميل يومياً، إلى جانب مجمع للبتروكيماويات.",
-     "src_ar": "العربية مصر، العربية Business",
-     "en": "Nigerian billionaire Aliko Dangote is studying building an oil refinery in Egypt with a capacity of up to 700,000 barrels a day, along with a petrochemicals complex.",
-     "src_en": "Al Arabiya Egypt, Al Arabiya Business"
+     "ar": "مؤشرات وول ستريت تتراجع بحدة في ختام تعاملات الجمعة مع قيادة إنفيديا موجة بيع في أسهم التكنولوجيا: إس آند بي 500 يهبط 1.47% وداو جونز نحو 400 نقطة.",
+     "src_ar": "العربية Business، سي إن بي سي عربية",
+     "en": "Wall Street indexes fall sharply at Friday's close as Nvidia leads a tech selloff: the S&P 500 drops 1.47% and the Dow about 400 points.",
+     "src_en": "Al Arabiya Business, CNBC Arabia"
     },
     {
-     "ar": "55 شركة تنضم إلى قائمة المصدرين المصريين وتضيف 57 منتجاً جديداً بقيمة 11 مليون دولار خلال 3 أشهر.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "55 companies join Egypt's list of exporters, adding 57 new products worth $11 million over three months.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "تي إس إم سي التايوانية تعلن استثمارات إضافية في أميركا بقيمة 100 مليار دولار خلال مراسم وضع حجر الأساس لمصنعها الخامس في فينيكس.",
+     "src_ar": "العربية عاجل، سي إن بي سي عربية",
+     "en": "Taiwan's TSMC announces an additional $100 billion investment in the US at the groundbreaking of its fifth plant in Phoenix.",
+     "src_en": "Al Arabiya Urgent, CNBC Arabia"
     },
     {
-     "ar": "أوبن إيه آي تدفع موظفيها إلى إعطاء الأولوية لزيادة الإيرادات على المدى القريب بدلاً من توسيع قاعدة المستخدمين، بحسب بلومبرغ.",
+     "ar": "سوق أبوظبي للأوراق المالية تتجه إلى إتاحة التداول على مدار الساعة في أوراق مالية مختارة خلال عام 2027.",
      "src_ar": "العربية Business",
-     "en": "OpenAI is pushing its staff to prioritise near-term revenue growth over expanding its user base, according to Bloomberg.",
+     "en": "Abu Dhabi Securities Exchange plans to offer round-the-clock trading in selected securities in 2027.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -66,10 +78,16 @@
    },
    "items": [
     {
-     "ar": "الزمالك يتقدم على مولودية الجزائر 1-0 في دوري أبطال إفريقيا بهدف أحمد شريف من ركلة جزاء في الدقيقة 51.",
-     "src_ar": "في الجول",
-     "en": "Zamalek lead Mouloudia Alger 1-0 in the Champions League through an Ahmed Sherif penalty in the 51st minute.",
-     "src_en": "FilGoal"
+     "ar": "الزمالك يفوز على مضيفه مولودية الجزائر 1-0 في الجولة الثانية من دور المجموعات بدوري أبطال إفريقيا، وأحمد شريف يتحدث عن ركلة الجزاء: نفذتها تحت الضغط.",
+     "src_ar": "العربية مصر، في الجول",
+     "en": "Zamalek beat hosts Mouloudia Alger 1-0 in the second round of the Champions League group stage, and Ahmed Sherif on his penalty: I took it under pressure.",
+     "src_en": "Al Arabiya Egypt, FilGoal"
+    },
+    {
+     "ar": "نجاح قائمة كامل أبو علي بالكامل في انتخابات النادي المصري، ليواصل رئاسة النادي.",
+     "src_ar": "في الجول، يلا كورة",
+     "en": "Kamel Abu Ali's list wins all seats in Al Masry club elections, and he stays on as club president.",
+     "src_en": "FilGoal, Yallakora"
     }
    ]
   }
