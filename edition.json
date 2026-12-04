@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T17:00",
+ "id": "2026-12-04T18:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "5:00 PM",
- "cairo": "3:00 PM",
+ "uae": "6:00 PM",
+ "cairo": "4:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "وزارة الإسكان المصرية تعلن تحديث آليات طرح الأراضي الاستثمارية بالمدن الجديدة اعتباراً من ديسمبر 2026، بخفض نسبة جدية الحجز إلى 10% للشركات المصرية و5% للشركات الأجنبية.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's Housing Ministry announces updated mechanisms for offering investment land in the new cities from December 2026, cutting the reservation deposit to 10% for Egyptian companies and 5% for foreign companies.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "الرئيس اللبناني يناقش هاتفياً مع وزيري الدفاع والداخلية وقائد الجيش الأوضاع في بيروت، ويشدد على سلامة المتظاهرين ومنع التعدي على الأشخاص والممتلكات. والجيش اللبناني أعاد فتح عدة نقاط على طريق مطار رفيق الحريري، بحسب مراسلة العربية.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية",
+     "en": "The Lebanese president discusses the situation in Beirut by phone with the defense and interior ministers and the army commander, stressing the safety of protesters and preventing attacks on people and property. The Lebanese army has reopened several points on the Rafic Hariri Airport road, according to an Al Arabiya correspondent.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia"
     },
     {
-     "ar": "غرق التجمع الخامس يطيح بمسؤول مصري، وإحالته إلى التحقيق.",
-     "src_ar": "العربية مصر",
-     "en": "Flooding in Fifth Settlement ousts an Egyptian official, who is referred for investigation.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "ترمب: يجب أن يستمر جنسن هوانغ في منصبه رئيساً لشركة إنفيديا، ولا أريد خسارته.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية",
+     "en": "Trump: Jensen Huang should stay on as Nvidia's chief executive, and I do not want to lose him.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia"
     },
     {
-     "ar": "تصاعد المواجهات بين أنصار حزب الله والقوى الأمنية قرب السراي الحكومي في بيروت: القوى الأمنية تطلق قنابل مسيلة للدموع، ومراسلة سكاي نيوز عربية تتحدث عن إطلاق نار مباشر من أحد المباني باتجاه الأجهزة الأمنية. والجيش اللبناني أوقف 3 من المناصرين، بحسب مراسلة العربية.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية عاجل، العربية عاجل",
-     "en": "Clashes escalate between Hezbollah supporters and security forces near the Government Serail in Beirut: security forces fire tear gas, and a Sky News Arabia correspondent reports direct fire from a building toward security units. The Lebanese army has detained 3 supporters, according to an Al Arabiya correspondent.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
-    },
-    {
-     "ar": "رويترز: كوريا الجنوبية تقول إن أول غواصة نووية لكوريا الشمالية في المرحلة النهائية من البناء.",
+     "ar": "رويترز: روسيا توسع مواقع عسكرية قرب فنلندا مع تصاعد التوتر مع أوروبا.",
      "src_ar": "رويترز",
-     "en": "Reuters: South Korea says North Korea's first nuclear-powered submarine is in its final stage of construction.",
+     "en": "Reuters: Russia expands military sites near Finland as tensions with Europe mount.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "وزارة الصحة في غزة تحذر من تداعيات وقف إمدادات السولار على عمل المستشفيات، وتقول إن تأخر الإمدادات يعرّض حياة مئات المرضى والجرحى والأطفال الخدّج للخطر.",
+     "src_ar": "الجزيرة",
+     "en": "Gaza's Health Ministry warns of the impact of the halt in diesel supplies on hospitals, saying the delay endangers the lives of hundreds of patients, wounded people and premature babies.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -46,21 +46,21 @@
    },
    "items": [
     {
-     "ar": "بتكوين تتراجع 1.7% إلى نحو 51.5 ألف دولار، مقتربة من حاجز 50 ألف دولار للمرة الأولى منذ أكثر من عامين، وفق بيانات كوين ميتريكس.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Bitcoin falls 1.7% to about $51,500, nearing the $50,000 mark for the first time in more than two years, according to CoinMetrics data.",
-     "src_en": "CNBC Arabia"
+     "ar": "الوظائف غير الزراعية في الولايات المتحدة تنخفض بمقدار 6 آلاف وظيفة في نوفمبر بشكل غير متوقع، مقابل توقعات بإضافة نحو 90 ألفاً، ومعدل البطالة 4.0%. والذهب يقلص خسائره في المعاملات الفورية.",
+     "src_ar": "سي إن بي سي عربية، العربية Business",
+     "en": "US nonfarm payrolls unexpectedly fall by 6,000 jobs in November, against expectations of about 90,000 added, and the unemployment rate is 4.0%. Gold trims its losses in spot trading.",
+     "src_en": "CNBC Arabia, Al Arabiya Business"
     },
     {
-     "ar": "فيتش تتوقع تدهوراً طفيفاً في جودة أصول بنوك الشرق الأوسط في 2027.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Fitch expects a slight deterioration in the asset quality of Middle East banks in 2027.",
-     "src_en": "CNBC Arabia"
+     "ar": "البنك الدولي يتوقع ارتفاع أسعار السلع الغذائية 10% في 2026 و7% في 2027.",
+     "src_ar": "العربية Business",
+     "en": "The World Bank expects food commodity prices to rise 10% in 2026 and 7% in 2027.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "صندوق الثروة السيادي النرويجي، الأكبر عالمياً، يعلن اتفاقاً للاستحواذ على حصة 97% في محفظة تضم 3 مراكز تسوق في المملكة المتحدة.",
+     "ar": "مجموعة CMA CGM الفرنسية تطلق أعمال إنشاء أكبر محطة للطاقة الشمسية في لبنان، بقدرة 15 ميغاواط في عكار.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Norway's sovereign wealth fund, the world's largest, announces a deal to acquire a 97% stake in a portfolio of 3 shopping centers in the UK.",
+     "en": "France's CMA CGM group starts construction of Lebanon's largest solar power plant, with a capacity of 15 megawatts in Akkar.",
      "src_en": "CNBC Arabia"
     }
    ]
@@ -72,15 +72,15 @@
    },
    "items": [
     {
-     "ar": "في الجول: اتحاد السلة يوقع عقوبات على الأهلي والاتحاد بعد أحداث نهائي دوري المرتبط.",
-     "src_ar": "في الجول",
-     "en": "FilGoal: the basketball federation imposes sanctions on Al Ahly and Al Ittihad after the incidents in the Murtabet league final.",
-     "src_en": "FilGoal"
+     "ar": "في الجول: حمزة علاء يلحق ببعثة الأهلي في توجو بعد تخلفه عنها لظروف صحية.",
+     "src_ar": "في الجول، يلا كورة",
+     "en": "FilGoal: Hamza Alaa joins Al Ahly's delegation in Togo after missing the trip for health reasons.",
+     "src_en": "FilGoal, Yallakora"
     },
     {
-     "ar": "في الجول، قرعة الدور الخامس من كأس تركيا: كونيا بقيادة مصطفى محمد يواجه عمرانيسبور من الدرجة الثانية.",
+     "ar": "في الجول: ركلة جزاء تثير اعتراض الفريقين، إذ ينسحب ديروط بعد احتساب ركلة لبلدية المحلة، ثم يتراجع الحكم عن قراره في غياب تقنية الفيديو.",
      "src_ar": "في الجول",
-     "en": "FilGoal, Turkish Cup fifth-round draw: Konya, led by Mostafa Mohamed, face second-tier Umraniyespor.",
+     "en": "FilGoal: a penalty stirs objections from both teams, as Deirout withdraws after a penalty is given to Baladiyat El Mahalla, then the referee reverses his decision without video technology.",
      "src_en": "FilGoal"
     }
    ]
