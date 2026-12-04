@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T08:00",
+ "id": "2026-12-04T09:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "8:00 AM",
- "cairo": "6:00 AM",
+ "uae": "9:00 AM",
+ "cairo": "7:00 AM",
  "sections": [
   {
    "title": {
@@ -14,27 +14,21 @@
    },
    "items": [
     {
-     "ar": "أمطار وانخفاض في درجات الحرارة ورياح تصل سرعتها إلى 45 كم/س وضباب متوقعة في الإمارات بين 4 و8 ديسمبر، مع تراجع الحرارة إلى 10 درجات مئوية في المناطق الجبلية.",
-     "src_ar": "جلف نيوز",
-     "en": "Rain, falling temperatures, winds of up to 45 km/h and fog are expected in the UAE between 4 and 8 December, with temperatures dropping to 10°C in mountainous areas.",
-     "src_en": "Gulf News"
+     "ar": "بعد توقف دام 15 عاماً.. أول رحلة من القاهرة إلى دمشق.",
+     "src_ar": "العربية مصر",
+     "en": "After a 15-year halt, the first flight from Cairo to Damascus.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "راقصة باليه أوكرانية تتعهد بمواصلة الرقص بعد هجوم بطائرة روسية مسيّرة.",
-     "src_ar": "رويترز",
-     "en": "A Ukrainian ballerina vows to dance on after a Russian drone attack.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "المرشح الرئاسي الفنزويلي السابق إدموندو غونزاليس يعود إلى البلاد بعد عامين من مغادرته إلى إسبانيا، ويُعد من أبرز رموز المعارضة.",
+     "ar": "الرئيس التنفيذي لإنفيديا يعرب عن أسفه لاستخدام رقائق شركته في تدريب قمر صناعي صيني استعانت به إيران لاستهداف القوات الأميركية.",
      "src_ar": "الجزيرة",
-     "en": "Former Venezuelan presidential candidate Edmundo Gonzalez returns home after two years in Spain; he is one of the opposition's most prominent figures.",
+     "en": "Nvidia's CEO expresses regret that his company's chips were used to train a Chinese satellite that Iran used to target US forces.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الديمقراطي جيك جونسون يفوز بمقعد الدائرة الأولى في مينيسوتا بعد إعادة فرز الأصوات، رافعاً مقاعد حزبه في مجلس النواب الأميركي إلى 260 مقعداً.",
+     "ar": "الخارجية الصينية تؤكد تقديم احتجاج رسمي إلى طوكيو بسبب انتهاك اليابان للمجالين الجوي والبحري للصين، وتطالبها بوقف استفزازاتها في المنطقة.",
      "src_ar": "الجزيرة",
-     "en": "Democrat Jake Johnson wins Minnesota's first district seat after a recount, raising his party's seats in the US House to 260.",
+     "en": "China's Foreign Ministry says it has lodged a formal protest with Tokyo over Japan's violation of China's airspace and waters, and demands that it stop its provocations in the region.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -46,21 +40,21 @@
    },
    "items": [
     {
-     "ar": "الفضة تتراجع نحو 3% في المعاملات الفورية إلى 44.52 دولاراً للأونصة، مع ضغوط بيعية على سوق المعادن النفيسة.",
+     "ar": "ديون الأسر الأميركية تقفز إلى مستوى قياسي جديد عند 19.1 تريليون دولار خلال الربع الثالث، بزيادة فصلية قدرها 334 مليار دولار هي الأكبر منذ الربع الرابع من 2022.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Silver falls about 3% in spot trading to $44.52 an ounce, as selling pressure hits the precious metals market.",
+     "en": "US household debt jumps to a new record of $19.1 trillion in the third quarter, a quarterly rise of $334 billion, the largest since the fourth quarter of 2022.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "مرسيدس بنز ونقابة عمال السيارات الأميركية تدعمان نسخة معدلة من تشريع لحظر المركبات الصينية في الولايات المتحدة.",
-     "src_ar": "رويترز",
-     "en": "Mercedes-Benz and the UAW back revised legislation to ban Chinese vehicles in the United States.",
-     "src_en": "Reuters"
+     "ar": "سلسلة متاجر وولورثس الأسترالية تعلن تعرضها لحادث سيبراني أدى إلى وصول غير مصرح به إلى قاعدة بيانات تضم نحو 14 مليون سجل لأعضائها وعملائها في أستراليا.",
+     "src_ar": "الجزيرة",
+     "en": "Australian retailer Woolworths says it suffered a cyber incident that led to unauthorized access to a database of about 14 million records of its members and customers in Australia.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "دور داش: هجوم مدعوم بالذكاء الاصطناعي كشف معلومات الاتصال الخاصة بالمستخدمين.",
+     "ar": "رولز-رويس تستبدل جزءاً معيباً في بعض محركات ترنت 7000 التي تشغّل طائرات إيرباص إيه 330.",
      "src_ar": "رويترز",
-     "en": "DoorDash says an AI-powered attack exposed user contact information.",
+     "en": "Rolls-Royce replaces a faulty part on some Trent 7000 engines powering Airbus A330s.",
      "src_en": "Reuters"
     }
    ]
@@ -72,9 +66,9 @@
    },
    "items": [
     {
-     "ar": "مصدر مقرب من أحمد رضا يلا كورة: علاقته ممتازة مع زملائه في الأهلي، ولم يتم إخطاره بالرحيل.",
+     "ar": "صراع الصدارة يبدأ مبكراً.. الزمالك في اختبار صعب أمام مولودية الجزائر في دوري أبطال أفريقيا.",
      "src_ar": "يلا كورة",
-     "en": "A source close to Ahmed Reda tells Yallakora his relationship with his Al Ahly teammates is excellent and he has not been notified of any departure.",
+     "en": "The battle for the top spot starts early: Zamalek face a tough test against Mouloudia Alger in the CAF Champions League.",
      "src_en": "Yallakora"
     }
    ]
