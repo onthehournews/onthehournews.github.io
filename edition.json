@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T02:00",
+ "id": "2026-12-05T03:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "2:00 AM",
- "cairo": "12:00 AM",
+ "uae": "3:00 AM",
+ "cairo": "1:00 AM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,21 @@
    },
    "items": [
     {
-     "ar": "مطار دمشق الدولي يستقبل أولى رحلات مصر للطيران وسط أجواء احتفالية وترحيب من الجانبين المصري والسوري.",
+     "ar": "هيئة الأرصاد المصرية: استمرار فرص سقوط أمطار متوسطة وغزيرة على مناطق من السواحل الشمالية الغربية وشمال الوجه البحري على فترات متقطعة.",
      "src_ar": "العربية مصر",
-     "en": "Damascus International Airport receives EgyptAir's first flights in a festive atmosphere, with a welcome from both the Egyptian and Syrian sides.",
+     "en": "Egypt's Meteorological Authority: moderate to heavy rain is still possible, at intervals, over parts of the north-west coast and the northern Delta.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "صحيفة التلغراف البريطانية: إيران طلبت من بريطانيا المساعدة في كسر جمود المفاوضات مع أميركا، ومستشار الأمن القومي البريطاني تحدث مع مسؤولين إيرانيين والتقى نائب الرئيس الأميركي جيه دي فانس في واشنطن الخميس.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Britain's Telegraph: Iran asked Britain to help break the deadlock in negotiations with the US, and the British national security adviser spoke with Iranian officials and met US Vice President JD Vance in Washington on Thursday.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
+     "ar": "التحالف: اعتراض وتدمير صاروخ باليستي أطلقته ميليشيا الحوثي باتجاه منطقة الرياض، بعد إنذار مبكر أطلقه الدفاع المدني السعودي ثم أعلن زوال الخطر. ومصادر العربية: غارات على مواقع للحوثيين في صنعاء ولحج وجنوبي تعز.",
+     "src_ar": "الجزيرة، العربية عاجل، رويترز",
+     "en": "The coalition: air defences intercepted and destroyed a ballistic missile launched by the Houthi militia towards the Riyadh area, after Saudi civil defence issued an early warning and later said the danger had passed. Al Arabiya sources: strikes on Houthi sites in Sanaa, Lahij and south of Taiz.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Reuters"
     },
     {
-     "ar": "الخارجية العمانية: وزير الخارجية يبحث مع نظيره الإيراني في طهران التطورات الإقليمية وانعكاساتها على أمن المنطقة.",
-     "src_ar": "الجزيرة، مركز الأخبار",
-     "en": "Oman's Foreign Ministry: the foreign minister discusses regional developments and their impact on regional security with his Iranian counterpart in Tehran.",
-     "src_en": "Al Jazeera, News Center"
-    },
-    {
-     "ar": "مصادر العربية: معلومات استخبارية عن مخطط لتنفيذ عمليات عدائية ضد السعودية بطائرات مسيّرة من العراق.",
+     "ar": "زيلينسكي: لا علاقة لأوكرانيا بانفجار معمل الأبحاث النووية الروسي في ساروف، وضرباتنا في نوفغورود كانت دقيقة ضد منشآت عسكرية بحتة، وحددنا أهدافاً جديدة للضربات بعيدة المدى في العمق الروسي.",
      "src_ar": "العربية عاجل",
-     "en": "Al Arabiya sources: intelligence indicates a plan to carry out hostile operations against Saudi Arabia with drones from Iraq.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "أميركا والاتحاد الأوروبي والناتو يدعون روسيا إلى إجراء مفاوضات بشأن أوكرانيا من دون إبطاء.",
-     "src_ar": "العربية عاجل",
-     "en": "The US, the European Union and NATO call on Russia to hold negotiations on Ukraine without delay.",
+     "en": "Zelensky: Ukraine has nothing to do with the explosion at the Russian nuclear research lab in Sarov, our strikes in Novgorod were precise and against purely military sites, and we have identified new targets for long-range strikes deep inside Russia.",
      "src_en": "Al Arabiya Urgent"
     }
    ]
@@ -52,21 +40,9 @@
    },
    "items": [
     {
-     "ar": "مؤشرات وول ستريت تتراجع بحدة في ختام تعاملات الجمعة مع قيادة إنفيديا موجة بيع في أسهم التكنولوجيا: إس آند بي 500 يهبط 1.47% وداو جونز نحو 400 نقطة.",
-     "src_ar": "العربية Business، سي إن بي سي عربية",
-     "en": "Wall Street indexes fall sharply at Friday's close as Nvidia leads a tech selloff: the S&P 500 drops 1.47% and the Dow about 400 points.",
-     "src_en": "Al Arabiya Business, CNBC Arabia"
-    },
-    {
-     "ar": "تي إس إم سي التايوانية تعلن استثمارات إضافية في أميركا بقيمة 100 مليار دولار خلال مراسم وضع حجر الأساس لمصنعها الخامس في فينيكس.",
-     "src_ar": "العربية عاجل، سي إن بي سي عربية",
-     "en": "Taiwan's TSMC announces an additional $100 billion investment in the US at the groundbreaking of its fifth plant in Phoenix.",
-     "src_en": "Al Arabiya Urgent, CNBC Arabia"
-    },
-    {
-     "ar": "سوق أبوظبي للأوراق المالية تتجه إلى إتاحة التداول على مدار الساعة في أوراق مالية مختارة خلال عام 2027.",
+     "ar": "إنفيديا تكشف أن رئيسها التنفيذي جنسن هوانغ وجاي بوري، الرئيس السابق لقطاع المبيعات، يخضعان لتحقيق مستقل بدأ الشهر الماضي، وأنها لن تتمكن من الالتزام بموعد تقديم تقريرها الفصلي وطلبت من هيئة الأوراق المالية والبورصات الأميركية تمديد المهلة.",
      "src_ar": "العربية Business",
-     "en": "Abu Dhabi Securities Exchange plans to offer round-the-clock trading in selected securities in 2027.",
+     "en": "Nvidia discloses that CEO Jensen Huang and Jay Puri, its former head of sales, are under an independent investigation that began last month, and says it cannot meet the deadline for its quarterly report and has asked the US SEC for an extension.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -78,16 +54,16 @@
    },
    "items": [
     {
-     "ar": "الزمالك يفوز على مضيفه مولودية الجزائر 1-0 في الجولة الثانية من دور المجموعات بدوري أبطال إفريقيا، وأحمد شريف يتحدث عن ركلة الجزاء: نفذتها تحت الضغط.",
-     "src_ar": "العربية مصر، في الجول",
-     "en": "Zamalek beat hosts Mouloudia Alger 1-0 in the second round of the Champions League group stage, and Ahmed Sherif on his penalty: I took it under pressure.",
-     "src_en": "Al Arabiya Egypt, FilGoal"
+     "ar": "الزمالك ينفرد بصدارة المجموعة الثانية في دوري أبطال إفريقيا بعد فوزه 1-0 على مولودية الجزائر.",
+     "src_ar": "بي إن سبورتس",
+     "en": "Zamalek take sole top spot in Champions League Group 2 after their 1-0 win at Mouloudia Alger.",
+     "src_en": "beIN SPORTS"
     },
     {
-     "ar": "نجاح قائمة كامل أبو علي بالكامل في انتخابات النادي المصري، ليواصل رئاسة النادي.",
-     "src_ar": "في الجول، يلا كورة",
-     "en": "Kamel Abu Ali's list wins all seats in Al Masry club elections, and he stays on as club president.",
-     "src_en": "FilGoal, Yallakora"
+     "ar": "عبدالله السعيد يصبح أكثر لاعب مشاركة في تاريخ البطولات الإفريقية للأندية بـ157 مباراة، بعد ظهوره مع الزمالك أمام مولودية الجزائر.",
+     "src_ar": "في الجول",
+     "en": "Abdullah El Said becomes the most capped player in the history of African club competitions with 157 matches, after appearing for Zamalek against Mouloudia Alger.",
+     "src_en": "FilGoal"
     }
    ]
   }
