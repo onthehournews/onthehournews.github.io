@@ -1,11 +1,11 @@
 {
- "id": "2026-12-04T05:00",
+ "id": "2026-12-04T06:00",
  "date": {
   "ar": "الجمعة 4 ديسمبر 2026",
   "en": "Friday 4 December 2026"
  },
- "uae": "5:00 AM",
- "cairo": "3:00 AM",
+ "uae": "6:00 AM",
+ "cairo": "4:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "التحالف: الدفاعات الجوية السعودية تعترض وتدمر صاروخ كروز أطلقته الميليشيا الحوثية بمنطقة الرياض، وتؤكد أن الاستهدافات المتعمدة للمدنيين والأعيان المدنية سيتم الرد عليها بحزم.",
-     "src_ar": "الجزيرة والعربية وسكاي نيوز عربية",
-     "en": "The Coalition: Saudi air defenses intercept and destroy a cruise missile launched by the Houthi militia over the Riyadh area, stressing that deliberate targeting of civilians and civilian objects will be met with a firm response.",
-     "src_en": "Al Jazeera, Al Arabiya and Sky News Arabia"
-    },
-    {
-     "ar": "قائد قوة حفظ سلام دولية مدعومة من الولايات المتحدة يقول إن القوة ستدخل قطاع غزة خلال 60 يوماً.",
+     "ar": "وزارة الخارجية الروسية: احتجاز سلطات الهجرة الأميركية لمراسل القناة الأولى الروسية غير مبرر، وتلوّح بإجراءات إذا لم يُفرج عن الصحفي فوراً.",
      "src_ar": "رويترز",
-     "en": "The commander of a US-backed international peacekeeping force says the force will enter Gaza within 60 days.",
+     "en": "Russia's Foreign Ministry says the detention by US immigration authorities of a Russian Channel One reporter is unjustified, and signals it may respond if the journalist is not released immediately.",
      "src_en": "Reuters"
     },
     {
-     "ar": "إثيوبيا تقر تعديلات دستورية تشمل الانتقال من النظام البرلماني إلى النظام الرئاسي وإلغاء حق الأقاليم في الانفصال عن الدولة.",
+     "ar": "غوتيريش: من غير المقبول أن يواجه الفلسطينيون في غزة شتاءهم الرابع وهم محرومون من المأوى ومن أبسط مقومات الحياة.",
      "src_ar": "الجزيرة",
-     "en": "Ethiopia approves constitutional amendments including a shift from a parliamentary to a presidential system and the removal of regions' right to secede from the state.",
+     "en": "Guterres: it is unacceptable for Palestinians in Gaza to face their fourth winter deprived of shelter and the most basic necessities of life.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الأمين العام للأمم المتحدة أنطونيو غوتيريش يعرب عن صدمته إزاء غارة يشتبه في تنفيذها بمسيرة على نزل إنساني بجنوب دارفور، ويؤكد عدم إصابة موظفين، ويبدي قلقه من تزايد ضحايا الهجمات.",
+     "ar": "وزراء داخلية الاتحاد الأوروبي يتوصلون إلى اتفاق سياسي بشأن صندوق التضامن السنوي لعام 2027 الخاص بالهجرة واللجوء.",
      "src_ar": "الجزيرة",
-     "en": "UN Secretary-General Antonio Guterres expresses shock at a suspected drone strike on a humanitarian residence in South Darfur, confirms no staff were injured, and voices concern over rising attack casualties.",
+     "en": "EU interior ministers reach a political agreement on the 2027 annual solidarity fund for migration and asylum.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الصين تنقل الباحث الأميركي مين زين إلى منشأة احتجاز جنائي، وفق الخارجية الأميركية.",
+     "src_ar": "رويترز",
+     "en": "China moves US scholar Min Zin to a criminal detention facility, the US State Department says.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -46,28 +46,28 @@
    },
    "items": [
     {
-     "ar": "اتصال هاتفي بين الرئيس الأميركي دونالد ترمب ورئيس مجلس الاحتياطي الفدرالي كيفن وارش يفتح باباً جديداً للنقاش حول مستقبل معدلات الفائدة، وأرقام الاقتصاد الأميركي كانت محور الحديث.",
+     "ar": "أبرز ما جاء في جلسة استجواب مجلس الشيوخ الأميركي للرئيس التنفيذي لإنفيديا جنسن هوانغ، في أول جلسة استماع علنية له أمام الكونغرس.",
+     "src_ar": "رويترز",
+     "en": "Takeaways from US senators' grilling of Nvidia CEO Jensen Huang, at his first public congressional hearing.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "شركة ديب سيك الصينية تضع قيوداً على نماذجها مفتوحة المصدر مع تصاعد المخاوف العالمية بشأن سلامة الذكاء الاصطناعي.",
+     "src_ar": "رويترز",
+     "en": "China's DeepSeek sets limits on open-source models as global AI safety fears mount.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "جي إي فيرنوفا تتوقع أن تتجاوز طلباتها المتراكمة 250 مليار دولار في 2027، وفق رئيسها التنفيذي.",
+     "src_ar": "رويترز",
+     "en": "GE Vernova sees its backlog topping $250 billion in 2027, its CEO says.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "سباق مع الوقت في واشنطن قبل انتهاء تمويل الوكالات الفدرالية في 11 ديسمبر، وسط مخاوف من إغلاق حكومي جديد ومفاوضات متسارعة بين الجمهوريين والديمقراطيين.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "A phone call between US President Donald Trump and Federal Reserve Chair Kevin Warsh opens a new debate over the future of interest rates, with US economic figures at the center of the discussion.",
+     "en": "A race against time in Washington before federal agency funding expires on 11 December, amid fears of a new government shutdown and fast-moving talks between Republicans and Democrats.",
      "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "شركة كوغنيشن الناشئة للذكاء الاصطناعي تبلغ قيمتها 78 مليار دولار في جولة تمويل بقيمة 3 مليارات دولار.",
-     "src_ar": "رويترز",
-     "en": "AI startup Cognition is valued at $78 billion in a $3 billion funding round.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "هيونداي تضخ ملياري دولار في مصنع كهربائي جديد ينتج 200 ألف سيارة سنوياً، رغم تباطؤ الطلب واشتعال المنافسة الصينية.",
-     "src_ar": "العربية Business",
-     "en": "Hyundai pumps $2 billion into a new electric plant producing 200,000 cars a year, despite slowing demand and intensifying Chinese competition.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "دعوى قضائية تطالب باسترداد 31 مليار دولار من الولايات المتحدة عن الرسوم الجمركية العالمية التي انتهى العمل بها.",
-     "src_ar": "رويترز",
-     "en": "A lawsuit seeks $31 billion in refunds from the United States over expired global tariffs.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -78,9 +78,9 @@
    },
    "items": [
     {
-     "ar": "قبل مواجهة مولودية الجزائر في دوري أبطال أفريقيا، الزمالك يعلن شكوى لاعبيه آدم كايد وأحمد الجفالي من الإصابة.",
+     "ar": "كرة يد: يحيى خالد يتألق في فوز باريس سان جيرمان على فوكس برلين في دوري أبطال أوروبا.",
      "src_ar": "يلا كورة",
-     "en": "Ahead of the Mouloudia Alger clash in the CAF Champions League, Zamalek announces that players Adam Kaied and Ahmed El-Gafaly are complaining of injuries.",
+     "en": "Handball: Yahia Khaled shines as Paris Saint-Germain beat Fuchse Berlin in the Champions League.",
      "src_en": "Yallakora"
     }
    ]
