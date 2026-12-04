@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T00:00",
+ "id": "2026-12-05T01:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "12:00 AM",
- "cairo": "10:00 PM",
+ "uae": "1:00 AM",
+ "cairo": "11:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,22 @@
    },
    "items": [
     {
-     "ar": "وزارة التضامن تواصل تسليم سيارات جديدة للمتضررين من حادث الدائري بالوراق، بينها 13 مركبة ملاكي وسيارة ربع نقل.",
-     "src_ar": "العربية مصر",
-     "en": "The Ministry of Social Solidarity continues handing over new vehicles to those affected by the Waraq ring road crash, including 13 private cars and a quarter-ton truck.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "الديوان الأميري القطري: أمير قطر تلقى اتصالاً هاتفياً من الرئيس الأميركي دونالد ترامب، وبحثا خفض التصعيد في المنطقة والأمن البحري وحرية الملاحة والوضع في غزة.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+     "en": "Qatar's Amiri Diwan: the Emir of Qatar received a phone call from US President Donald Trump, and they discussed easing tensions in the region, maritime security, freedom of navigation and the situation in Gaza.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent"
     },
     {
-     "ar": "رئيس الدولة يستقبل ولي عهد البحرين ويبحث معه العلاقات الأخوية بين البلدين وسبل تعزيزها في مختلف المجالات.",
-     "src_ar": "وكالة أنباء الإمارات (وام)",
-     "en": "The UAE President receives the Crown Prince of Bahrain and discusses brotherly relations between the two countries and ways to strengthen them across various fields.",
-     "src_en": "Emirates News Agency (WAM)"
+     "ar": "نيويورك تايمز عن مسؤولين أميركيين: قراصنة مرتبطون بالصين يرجح تورطهم في الاختراقات الأخيرة لشبكات حكومية حساسة، بينها شبكات مكتب التحقيقات الفيدرالي والاستخبارات.",
+     "src_ar": "الجزيرة، العربية عاجل",
+     "en": "The New York Times, citing US officials: China-linked hackers are the likely culprits in recent breaches of sensitive government networks, including those of the FBI and intelligence agencies.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent"
     },
     {
-     "ar": "بحرية الحرس الثوري الإيراني: انفجار في ناقلة نفط مخالفة شرقي مضيق هرمز خلال محاولتها نقل حمولتها إلى سفينة أخرى.",
-     "src_ar": "الجزيرة",
-     "en": "Iran's Revolutionary Guard navy: an explosion hit an oil tanker it called a violator, east of the Strait of Hormuz, as it tried to transfer its cargo to another ship.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "أكسيوس: واشنطن تعد مبادرة دولية لدعم الحكومة اللبنانية والجيش في تنفيذ القرارات بشأن حصر السلاح، وقد تعلن في وقت مبكر من الأسبوع المقبل.",
+     "ar": "عمدة كييف: مقتل شخص وإصابة 6 جراء هجمات روسية بصواريخ باليستية على العاصمة الأوكرانية.",
      "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Axios: Washington is preparing an international initiative to support the Lebanese government and army in carrying out decisions on restricting weapons to the state, and it may be announced as early as next week.",
+     "en": "Kyiv's mayor: one person killed and six injured in Russian ballistic missile attacks on the Ukrainian capital.",
      "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "المحكمة العليا الأميركية تجيز تنفيذ حكم الإعدام بحق نضال حسن المتهم بقتل جنود أميركيين في إطلاق نار بقاعدة فورت هود.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، رويترز",
-     "en": "The US Supreme Court allows the execution of Nidal Hasan, who was convicted of killing US soldiers in the Fort Hood shooting, to go ahead.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Reuters"
     }
    ]
   },
@@ -52,16 +40,22 @@
    },
    "items": [
     {
-     "ar": "البيتكوين تهبط دون 49 ألف دولار لأول مرة منذ فبراير 2024.",
-     "src_ar": "الإمارات اليوم",
-     "en": "Bitcoin falls below $49,000 for the first time since February 2024.",
-     "src_en": "Emarat Al Youm"
+     "ar": "الملياردير النيجيري أليكو دانغوتي يدرس إنشاء مصفاة نفط في مصر بطاقة تصل إلى 700 ألف برميل يومياً، إلى جانب مجمع للبتروكيماويات.",
+     "src_ar": "العربية مصر، العربية Business",
+     "en": "Nigerian billionaire Aliko Dangote is studying building an oil refinery in Egypt with a capacity of up to 700,000 barrels a day, along with a petrochemicals complex.",
+     "src_en": "Al Arabiya Egypt, Al Arabiya Business"
     },
     {
-     "ar": "الملياردير النيجيري أليكو دانغوتي يدرس توسيع استثماراته في تكرير النفط إلى شمال أفريقيا، مع دراسة المغرب ومصر كموقعين محتملين لمصفاة عملاقة ثالثة.",
+     "ar": "55 شركة تنضم إلى قائمة المصدرين المصريين وتضيف 57 منتجاً جديداً بقيمة 11 مليون دولار خلال 3 أشهر.",
      "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Nigerian billionaire Aliko Dangote is considering expanding his oil refining investments to North Africa, weighing Morocco and Egypt as possible sites for a third giant refinery.",
+     "en": "55 companies join Egypt's list of exporters, adding 57 new products worth $11 million over three months.",
      "src_en": "Asharq Bloomberg Egypt"
+    },
+    {
+     "ar": "أوبن إيه آي تدفع موظفيها إلى إعطاء الأولوية لزيادة الإيرادات على المدى القريب بدلاً من توسيع قاعدة المستخدمين، بحسب بلومبرغ.",
+     "src_ar": "العربية Business",
+     "en": "OpenAI is pushing its staff to prioritise near-term revenue growth over expanding its user base, according to Bloomberg.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -72,15 +66,9 @@
    },
    "items": [
     {
-     "ar": "نهاية الشوط الأول بالتعادل السلبي بين مولودية الجزائر والزمالك في دوري أبطال إفريقيا، وبانزا أهدر الهدف الأول بعد انفراده بحارس المولودية.",
+     "ar": "الزمالك يتقدم على مولودية الجزائر 1-0 في دوري أبطال إفريقيا بهدف أحمد شريف من ركلة جزاء في الدقيقة 51.",
      "src_ar": "في الجول",
-     "en": "Half-time ends goalless between Mouloudia Alger and Zamalek in the Champions League, with Banza missing the first goal after being clean through on the Mouloudia keeper.",
-     "src_en": "FilGoal"
-    },
-    {
-     "ar": "النصر يفوز على القادسية بهدف رونالدو وينتقل إلى المركز الثاني بفارق نقطتين عن الهلال في الدوري السعودي.",
-     "src_ar": "في الجول",
-     "en": "Al Nassr beat Al Qadsiah with a Ronaldo goal and move into second place, two points behind Al Hilal in the Saudi league.",
+     "en": "Zamalek lead Mouloudia Alger 1-0 in the Champions League through an Ahmed Sherif penalty in the 51st minute.",
      "src_en": "FilGoal"
     }
    ]
