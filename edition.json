@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T09:00",
+ "id": "2026-12-05T10:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "9:00 AM",
- "cairo": "7:00 AM",
+ "uae": "10:00 AM",
+ "cairo": "8:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,16 @@
    },
    "items": [
     {
-     "ar": "ترامب: حرب إيران ستنتهي قبل نهاية ولايتي الرئاسية.",
-     "src_ar": "الإمارات اليوم",
-     "en": "Trump: the Iran war will end before the end of my term.",
-     "src_en": "Emarat Al Youm"
-    },
-    {
-     "ar": "ترامب يعين مايكل والتس سفير الولايات المتحدة لدى الأمم المتحدة متحدثاً باسم البيت الأبيض اعتباراً من مطلع يناير، ويقول إنه سيعلن عن بديله في الأمم المتحدة في الوقت المناسب.",
-     "src_ar": "رويترز، العربية عاجل",
-     "en": "Trump names Michael Waltz, US ambassador to the United Nations, as White House press secretary from the start of January, and says he will announce a replacement at the UN in due course.",
-     "src_en": "Reuters, Al Arabiya Urgent"
-    },
-    {
-     "ar": "إضراب عام في إيطاليا يشمل النقل والتعليم والصحة احتجاجاً على غلاء المعيشة.",
+     "ar": "الرئيس الإيراني: واشنطن تسعى عبر الضغوط الاقتصادية إلى حرماننا من التعاون مع دول المنطقة.",
      "src_ar": "الجزيرة",
-     "en": "A general strike in Italy covering transport, education and health protests the high cost of living.",
+     "en": "Iran's president: Washington is using economic pressure to try to cut us off from cooperation with countries in the region.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رئيس الوزراء الباكستاني: تحرير الرهائن المحتجزين بعد الهجوم على منجم ريكو ديق أولوية قصوى.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "Pakistan's prime minister: freeing the hostages held after the attack on the mine is a top priority.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
     }
    ]
   },
@@ -40,10 +34,22 @@
    },
    "items": [
     {
-     "ar": "سي إن بي سي عربية: محضر استجواب مغلق لرئيس إنفيديا جنسن هوانغ يظهر أنه أجاب بعبارة \"لا أتذكر\" نحو 140 مرة و\"لا أعرف\" أكثر من 120 مرة.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "CNBC Arabia: the transcript of a closed-door questioning of Nvidia CEO Jensen Huang shows he answered \"I don't recall\" about 140 times and \"I don't know\" more than 120 times.",
-     "src_en": "CNBC Arabia"
+     "ar": "رويترز: الضغوط تتصاعد على وزير التجارة الأمريكي لوتنيك قبل جلسة استماع أمريكية بشأن إنفيديا ورقائق الصين.",
+     "src_ar": "رويترز",
+     "en": "Reuters: pressure mounts on US Commerce Secretary Lutnick ahead of a US hearing on Nvidia and China chips.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز: سهم شركة كارل آيكان يسجل أدنى مستوى قياسي بعد تقرير عن استعانة حاملي سنداتها بمستشارين وسط موجة بيع للديون.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Carl Icahn's firm hits a record low after a report that its bondholders hired advisers amid a debt selloff.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "95 مليون يورو تُحوَّل بعد مكالمة بصوت مزيف، ورئيس أكبر بنك في أمريكا يحذر من أن وكلاء الذكاء الاصطناعي قد يشعلون موجات سحب جماعي للودائع.",
+     "src_ar": "العربية Business",
+     "en": "95 million euros transferred after a call with a fake voice, and the head of America's biggest bank warns that AI agents could set off waves of mass deposit withdrawals.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -54,9 +60,9 @@
    },
    "items": [
     {
-     "ar": "الزمالك يحقق سابقة تاريخية في مجموعات دوري أبطال أفريقيا بعد فوزه على مولودية الجزائر.",
+     "ar": "ردود فعل الصحف الجزائرية على فوز الزمالك على مولودية الجزائر: \"ضربة موجعة في عقر داره\".",
      "src_ar": "يلا كورة",
-     "en": "Zamalek set a historic first in the CAF Champions League group stage after beating Mouloudia Alger.",
+     "en": "Reaction in the Algerian press to Zamalek's win over Mouloudia Alger: \"a painful blow at home\".",
      "src_en": "Yallakora"
     }
    ]
