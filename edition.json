@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T10:00",
+ "id": "2026-12-05T11:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "10:00 AM",
- "cairo": "8:00 AM",
+ "uae": "11:00 AM",
+ "cairo": "9:00 AM",
  "sections": [
   {
    "title": {
@@ -14,16 +14,28 @@
    },
    "items": [
     {
-     "ar": "الرئيس الإيراني: واشنطن تسعى عبر الضغوط الاقتصادية إلى حرماننا من التعاون مع دول المنطقة.",
+     "ar": "وكالة مهر الإيرانية: الدفاعات الجوية الإيرانية أسقطت مقاتلة أمريكية من طراز إف 16 فوق مضيق هرمز. وكانت القيادة المركزية الأمريكية قد أعلنت إنقاذ الطيار وقالت إن أسباب الحادث قيد التحقيق.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "Iran's Mehr news agency: Iranian air defences shot down a US F-16 over the Strait of Hormuz. US Central Command had announced the pilot's rescue and said the cause of the incident is under investigation.",
+     "src_en": "Sky News Arabia Urgent"
+    },
+    {
+     "ar": "مصادر لبنانية للعربية: الوفد الإيراني الذي جاء من طهران لم يلتق رئيس مجلس النواب نبيه بري وغادر لبنان، وبري رفض أي نقاش حول مشاركته في تصعيد الوضع، ووصفت المصادر فشل المهمة بأنه زلزال سياسي لنفوذ إيران في لبنان.",
+     "src_ar": "العربية عاجل",
+     "en": "Lebanese sources to Al Arabiya: the Iranian delegation that came from Tehran did not meet Speaker Nabih Berri and left Lebanon, Berri refused any discussion of joining an escalation, and the sources called the failed mission a political earthquake for Iran's influence in Lebanon.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "انطلاق أعمال النسخة الـ24 من منتدى الدوحة 2026 اليوم السبت على مدى يومين بمشاركة قادة دول وصناع سياسات وخبراء دوليين.",
      "src_ar": "الجزيرة",
-     "en": "Iran's president: Washington is using economic pressure to try to cut us off from cooperation with countries in the region.",
+     "en": "The 24th Doha Forum 2026 opens today, Saturday, over two days with the participation of heads of state, policymakers and international experts.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "رئيس الوزراء الباكستاني: تحرير الرهائن المحتجزين بعد الهجوم على منجم ريكو ديق أولوية قصوى.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Pakistan's prime minister: freeing the hostages held after the attack on the mine is a top priority.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
+     "ar": "جبل جيس يسجل أدنى درجة حرارة في الإمارات عند 8.7 درجة مئوية مع أمطار ورياح قوية تجلب أجواء أبرد إلى دبي وأبوظبي وإمارات أخرى.",
+     "src_ar": "جلف نيوز",
+     "en": "Jebel Jais records the UAE's lowest temperature at 8.7°C as rain and strong winds bring cooler conditions to Dubai, Abu Dhabi and other emirates.",
+     "src_en": "Gulf News"
     }
    ]
   },
@@ -34,22 +46,16 @@
    },
    "items": [
     {
-     "ar": "رويترز: الضغوط تتصاعد على وزير التجارة الأمريكي لوتنيك قبل جلسة استماع أمريكية بشأن إنفيديا ورقائق الصين.",
-     "src_ar": "رويترز",
-     "en": "Reuters: pressure mounts on US Commerce Secretary Lutnick ahead of a US hearing on Nvidia and China chips.",
-     "src_en": "Reuters"
+     "ar": "إنفيديا تعلن عن \"نقاط ضعف جوهرية\" في الرقابة الداخلية على التقارير المالية، مرتبطة بعلاقات غير مفصح عنها تخص رئيسها التنفيذي جنسن هوانغ ومسؤولاً سابقاً في قطاع المبيعات.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Nvidia discloses \"material weaknesses\" in its internal controls over financial reporting, linked to undisclosed relationships involving CEO Jensen Huang and a former sales executive.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "رويترز: سهم شركة كارل آيكان يسجل أدنى مستوى قياسي بعد تقرير عن استعانة حاملي سنداتها بمستشارين وسط موجة بيع للديون.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Carl Icahn's firm hits a record low after a report that its bondholders hired advisers amid a debt selloff.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "95 مليون يورو تُحوَّل بعد مكالمة بصوت مزيف، ورئيس أكبر بنك في أمريكا يحذر من أن وكلاء الذكاء الاصطناعي قد يشعلون موجات سحب جماعي للودائع.",
-     "src_ar": "العربية Business",
-     "en": "95 million euros transferred after a call with a fake voice, and the head of America's biggest bank warns that AI agents could set off waves of mass deposit withdrawals.",
-     "src_en": "Al Arabiya Business"
+     "ar": "اليابان والكويت تتفقان على تعزيز احتياطيات النفط.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Japan and Kuwait agree to strengthen oil reserves.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -60,9 +66,9 @@
    },
    "items": [
     {
-     "ar": "ردود فعل الصحف الجزائرية على فوز الزمالك على مولودية الجزائر: \"ضربة موجعة في عقر داره\".",
+     "ar": "بشرط واحد.. تركي آل الشيخ يفتح الباب لعودة مفاوضات الاستحواذ على ديربي كاونتي.",
      "src_ar": "يلا كورة",
-     "en": "Reaction in the Algerian press to Zamalek's win over Mouloudia Alger: \"a painful blow at home\".",
+     "en": "On one condition, Turki Al-Sheikh opens the door to resuming talks on a takeover of Derby County.",
      "src_en": "Yallakora"
     }
    ]
