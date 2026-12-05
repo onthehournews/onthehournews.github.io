@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T22:00",
+ "id": "2026-12-05T23:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "10:00 PM",
- "cairo": "8:00 PM",
+ "uae": "11:00 PM",
+ "cairo": "9:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "الرئيس السيسي ورئيس وزراء أيرلندا يبحثان استقدام العمالة المصرية المدربة وتنفيذ اتفاق وقف الحرب في غزة.",
+     "ar": "افتتاح مصنع جديد للإنتاج الحربي في مصر لتجميع محركات الديزل بقدرات تتجاوز 200 حصان، بهدف توطين الصناعة والتكنولوجيا محلياً.",
      "src_ar": "العربية مصر",
-     "en": "President El-Sisi and Ireland's prime minister discuss bringing in trained Egyptian workers and implementing the Gaza ceasefire agreement.",
+     "en": "A new military production factory opens in Egypt to assemble diesel engines with power above 200 horsepower, to localize industry and technology.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "تعطيل الدراسة غداً في جميع مدارس البحيرة لاستمرار موجة الطقس السيئ والأمطار، وانهيار عقار قديم في الإسكندرية مع الأمطار الغزيرة وإنقاذ سيدة دون إصابات.",
-     "src_ar": "العربية مصر",
-     "en": "Classes are suspended tomorrow in all Beheira schools because of the continuing bad weather and rain, and an old building collapses in Alexandria in the heavy rain, with a woman rescued unharmed.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "رئيس وزراء لبنان نواف سلام: المفرقعات المستخدمة في الاحتجاجات أعمال حربية، والاعتداءات على الجيش والقوى الأمنية ليست تظاهرات سلمية، وأكثر من 60 مصاباً في صفوف العسكريين منذ بدء التظاهرات.",
+     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "Lebanon's prime minister Nawaf Salam: the firecrackers used in the protests are acts of war, the attacks on the army and security forces are not peaceful demonstrations, and more than 60 military personnel have been injured since the protests began.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
     },
     {
-     "ar": "رئيس الوزراء وزير الخارجية القطري الشيخ محمد بن عبد الرحمن آل ثاني: هناك تطور في المحادثات بين واشنطن وطهران رغم استمرار التحديات.",
+     "ar": "وزير الداخلية اللبناني، بحسب الوكالة الوطنية للإعلام: المتظاهرون استخدموا رمانات يدوية، والمدعي العام التمييزي سيباشر تحقيقاته. وقائد قوى الأمن الداخلي: إصابة 30 عنصراً في الاشتباكات.",
+     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "Lebanon's interior minister, per the state news agency: protesters used hand grenades, and the cassation public prosecutor will start investigations. The Internal Security Forces commander: 30 members were injured in the clashes.",
+     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
+    },
+    {
+     "ar": "وزير الدفاع الإسرائيلي: عمل الجيش الإسرائيلي في المنطقة الآمنة داخل سوريا منع وقوع هجوم خطير في بلدات الجولان.",
      "src_ar": "الجزيرة",
-     "en": "Qatar's prime minister and foreign minister Sheikh Mohammed bin Abdulrahman Al Thani: there is progress in the talks between Washington and Tehran despite continuing challenges.",
+     "en": "Israel's defense minister: the Israeli army's operation in the safe zone inside Syria prevented a serious attack on Golan towns.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزراء خارجية باكستان والسعودية ومصر وتركيا بحثوا خلال اجتماع في الدوحة خفض التصعيد، بحسب الخارجية الباكستانية.",
+     "ar": "حماس تعلن استعدادها للتعاون مع قوات حفظ السلام الدولية.",
+     "src_ar": "مركز الأخبار",
+     "en": "Hamas announces its readiness to cooperate with international peacekeeping forces.",
+     "src_en": "News Center"
+    },
+    {
+     "ar": "وزير الخارجية الفرنسي جان نويل بارو: فرنسا تعتزم خفض التأشيرات السياحية للروس إلى النصف بحلول 2027.",
      "src_ar": "الجزيرة",
-     "en": "The foreign ministers of Pakistan, Saudi Arabia, Egypt and Turkey discussed de-escalation at a meeting in Doha, according to Pakistan's foreign ministry.",
+     "en": "French foreign minister Jean-Noel Barrot: France intends to halve tourist visas for Russians by 2027.",
      "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "مصدر أمني لبناني للعربية: إصابة 11 عسكرياً في مواجهات مع مناصري حزب الله، الذين أطلقوا مفرقعات وقنابل مولوتوف باتجاه القوى الأمنية في بيروت.",
-     "src_ar": "العربية عاجل، الجزيرة",
-     "en": "A Lebanese security source tells Al Arabiya: 11 soldiers injured in clashes with Hezbollah supporters, who fired fireworks and Molotov cocktails at security forces in Beirut.",
-     "src_en": "Al Arabiya Urgent, Al Jazeera"
-    },
-    {
-     "ar": "القناة 12 الإسرائيلية: نتنياهو وافق على تولي آيزنكوت رئاسة الحكومة أولاً ضمن اتفاق للتناوب، ويريد منصبي رئيس الحكومة البديل ووزير الدفاع خلال فترة التناوب.",
-     "src_ar": "العربية عاجل",
-     "en": "Israel's Channel 12: Netanyahu agreed to Eisenkot serving as prime minister first under a rotation deal, and wants the posts of alternate prime minister and defense minister during the rotation period.",
-     "src_en": "Al Arabiya Urgent"
     }
    ]
   },
@@ -58,16 +58,16 @@
    },
    "items": [
     {
-     "ar": "البنك المركزي المصري يتوقع تراجع متوسط التضخم إلى 13% خلال العام المالي 2026-2027 مقابل 13.3% العام الماضي.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Egypt's central bank expects average inflation to fall to 13% in fiscal year 2026-2027 from 13.3% last year.",
-     "src_en": "CNBC Arabia"
+     "ar": "الإدارة الوطنية الأمريكية لسلامة المرور على الطرق السريعة ترفض التماساً لسحب نحو 2.2 مليون سيارة تسلا.",
+     "src_ar": "رويترز",
+     "en": "The US National Highway Traffic Safety Administration rejects a petition to recall about 2.2 million Tesla vehicles.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "\"سوق اليوم الواحد\": مبادرة حكومية في مصر لمواجهة الغلاء وتوفير السلع الأساسية للمواطنين بأسعار مخفضة.",
-     "src_ar": "العربية مصر",
-     "en": "\"One-Day Market\": an Egyptian government initiative to counter high prices and provide basic goods to citizens at reduced prices.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "أوروبا تريد حماية سياراتها من الصين، لكن 70% من السيارات الكهربائية قد لا تستوفي شروط الدعم الجديدة.",
+     "src_ar": "العربية Business",
+     "en": "Europe wants to protect its cars from China, but 70% of electric cars may not meet the new subsidy conditions.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -78,16 +78,16 @@
    },
    "items": [
     {
-     "ar": "وصول بعثة الزمالك إلى القاهرة قادمة من الجزائر بعد مباراة مولودية الجزائر.",
-     "src_ar": "في الجول",
-     "en": "The Zamalek delegation arrives in Cairo from Algeria after the match against MC Alger.",
-     "src_en": "FilGoal"
+     "ar": "مانشستر يونايتد يفوز على كوفنتري سيتي 3-1 في الدوري الإنجليزي الممتاز، في فوزه الثاني هذا الموسم بحسب في الجول.",
+     "src_ar": "في الجول، beIN سبورتس",
+     "en": "Manchester United beat Coventry City 3-1 in the Premier League, their second league win of the season according to FilGoal.",
+     "src_en": "FilGoal, beIN SPORTS"
     },
     {
-     "ar": "مانشستر يونايتد 3 كوفنتري سيتي 1 بعد هدف جاك رودوني من ركلة جزاء في الدقيقة 53، وكان يونايتد متقدماً 3-0 في الشوط الأول.",
-     "src_ar": "في الجول",
-     "en": "Manchester United 3 Coventry City 1 after a Jack Rudoni penalty in the 53rd minute, with United 3-0 up at half-time.",
-     "src_en": "FilGoal"
+     "ar": "الرجاء المغربي يواصل انطلاقته المخيبة في دور مجموعات كأس الاتحاد الإفريقي بسقوطه 1-2 أمام بريميرو دي أغوستو.",
+     "src_ar": "beIN سبورتس",
+     "en": "Raja Casablanca continue their disappointing start in the CAF Confederation Cup group stage, losing 1-2 to Primeiro de Agosto.",
+     "src_en": "beIN SPORTS"
     }
    ]
   }
