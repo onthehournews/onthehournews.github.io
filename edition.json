@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T15:00",
+ "id": "2026-12-05T16:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "3:00 PM",
- "cairo": "1:00 PM",
+ "uae": "4:00 PM",
+ "cairo": "2:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,34 @@
    },
    "items": [
     {
-     "ar": "مصر تطالب إيران باحترام سيادة دول الخليج وتدعو طهران للحوار مع واشنطن.",
+     "ar": "وزير الخارجية المصري بدر عبد العاطي يلتقي رئيس مجلس الوزراء وزير خارجية قطر الشيخ محمد بن عبد الرحمن آل ثاني على هامش أعمال منتدى الدوحة.",
      "src_ar": "العربية مصر",
-     "en": "Egypt calls on Iran to respect the sovereignty of the Gulf states and urges Tehran to engage in dialogue with Washington.",
+     "en": "Egypt's foreign minister Badr Abdelatty meets Qatar's prime minister and foreign minister Sheikh Mohammed bin Abdulrahman Al Thani on the sidelines of the Doha Forum.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "رويترز عن هيئة عمليات التجارة البحرية البريطانية: ناقلة أصيبت بمقذوف مجهول أثناء رسوها على بعد 15 ميلاً بحرياً شرقي دبا في الإمارات.",
-     "src_ar": "رويترز",
-     "en": "Reuters, citing the UK Maritime Trade Operations authority: a tanker was hit by an unknown projectile while at anchor 15 nautical miles east of Dibba in the UAE.",
-     "src_en": "Reuters"
+     "ar": "حريق في مصنع بمنطقة مصفح في أبوظبي، والجهات المختصة تتعامل معه وتدعو الجمهور لمتابعة التحديثات الرسمية.",
+     "src_ar": "الإمارات اليوم، جلف نيوز",
+     "en": "A fire broke out at a factory in Abu Dhabi's Musaffah area, with the competent authorities responding and urging the public to follow official updates.",
+     "src_en": "Emarat Al Youm, Gulf News"
     },
     {
-     "ar": "مصر للطيران تستأنف رحلاتها بين القاهرة ودمشق بعد أكثر من 15 عاماً، على أن تستأنف خدماتها إلى حلب يوم غد الأحد.",
-     "src_ar": "جلف نيوز",
-     "en": "EgyptAir resumes flights between Cairo and Damascus after more than 15 years, with services to Aleppo restarting tomorrow, Sunday.",
-     "src_en": "Gulf News"
+     "ar": "مصادر من صنعاء: غارات جوية تستهدف العاصمة اليمنية ودوي 5 انفجارات عنيفة، وغارة تستهدف معسكر الحفا قرب جبل نقم.",
+     "src_ar": "العربية عاجل، الجزيرة",
+     "en": "Sources in Sanaa: airstrikes target the Yemeni capital with 5 violent explosions heard, and a raid hits the al-Hafa camp near Jabal Naqm.",
+     "src_en": "Al Arabiya Urgent, Al Jazeera"
     },
     {
-     "ar": "وزير الخارجية العماني يبحث مع نظيره الإيراني في طهران العلاقات الثنائية وتطورات المشهد الإقليمي وانعكاساته على أمن المنطقة ومصالح دولها.",
-     "src_ar": "مركز الأخبار",
-     "en": "Oman's foreign minister discusses with his Iranian counterpart in Tehran bilateral relations, regional developments and their impact on the region's security and interests.",
-     "src_en": "Oman News Center"
+     "ar": "الاتحاد الأوروبي: الهجمات الروسية الممنهجة على المدنيين في أوكرانيا قد ترقى إلى جرائم حرب.",
+     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "The European Union: Russia's systematic attacks on civilians in Ukraine may amount to war crimes.",
+     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "التحالف بقيادة السعودية: اعتراض وتدمير طائرة مسيّرة أطلقتها ميليشيا الحوثي باتجاه المنطقة الجنوبية.",
+     "ar": "الكرملين: عرض روسيا استقبال ممثلين أوروبيين في موسكو لا يزال قائماً، ويجب توضيح موقف الأوروبيين بشأن أوكرانيا قبل انضمامهم لأي مفاوضات.",
      "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "The Saudi-led coalition: a drone launched by the Houthi militia towards the southern region was intercepted and destroyed.",
+     "en": "The Kremlin: Russia's offer to host European representatives in Moscow still stands, and the Europeans' position on Ukraine must be clarified before they join any negotiations.",
      "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "رئيسة جهاز المخابرات البريطاني إم آي 6 بليز متريويلي تحذر من أوقات عصيبة قادمة: روسيا تصعد عملياتها في أوروبا، والذكاء الاصطناعي يسرع وتيرة الصراعات.",
-     "src_ar": "رويترز",
-     "en": "The head of Britain's MI6, Blaise Metreweli, warns of tough times ahead: Russia is escalating its operations in Europe, and AI is accelerating the pace of conflicts.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -58,16 +52,22 @@
    },
    "items": [
     {
-     "ar": "الرئيس التنفيذي للشركة المصرية للاتصالات: تدشين كابل بحري جديد اليوم بين شرم الشيخ ورأس غارب بطول 205 كيلومترات، والعمل على كابل مماثل يربط شرم الشيخ بطابا.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Telecom Egypt's CEO: a new 205-kilometre subsea cable between Sharm El Sheikh and Ras Gharib was inaugurated today, with work under way on a similar cable linking Sharm El Sheikh and Taba.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "رويترز: تي إس إم سي تقول إنها لم ترفع استثماراتها في مصنعها بولاية أريزونا الأمريكية.",
+     "src_ar": "رويترز",
+     "en": "Reuters: TSMC says it has not increased its investment in its Arizona factory.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "الإمارات: ميزانية الشؤون الاجتماعية ترتفع بنسبة 256.8% إلى 3.3 مليارات درهم لتطوير الدعم الأسري.",
-     "src_ar": "الإمارات اليوم",
-     "en": "UAE: the social affairs budget rises 256.8% to 3.3 billion dirhams to develop family support.",
-     "src_en": "Emarat Al Youm"
+     "ar": "سوق العملات المشفرة يشهد هبوطاً حاداً مع تراجع بيتكوين دون 50 ألف دولار لأول مرة منذ أغسطس 2024 إثر تحذير أمريكي من ثغرات التشفير.",
+     "src_ar": "الجزيرة",
+     "en": "The crypto market sees a sharp drop as bitcoin falls below $50,000 for the first time since August 2024 after a US warning about encryption vulnerabilities.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزارة الصناعة المصرية تطلق مبادرة \"شمس الصناعة\" لتمويل محطات طاقة شمسية بإجمالي 1000 ميغاوات على أسطح 7 آلاف مصنع.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Egypt's industry ministry launches the \"Sun of Industry\" initiative to finance solar power stations totalling 1,000 megawatts on the rooftops of 7,000 factories.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -78,16 +78,16 @@
    },
    "items": [
     {
-     "ar": "وكيل رامي ربيعة: العين لم يفتح باب مفاوضات تجديد عقد اللاعب في ظل ضغط المباريات، ويكشف حقيقة مفاوضات الأهلي لضمه في يناير.",
-     "src_ar": "في الجول، يلا كورة",
-     "en": "Rami Rabia's agent: Al Ain has not opened contract renewal talks with the player amid fixture congestion, and he reveals the truth about Al Ahly's negotiations to sign him in January.",
-     "src_en": "FilGoal, Yallakora"
+     "ar": "مدرب سيلتك يحسم الجدل حول مصير المحترف المصري هيثم حسن مع الفريق.",
+     "src_ar": "يلا كورة",
+     "en": "Celtic's coach settles the debate over the future of Egyptian professional Haytham Hassan with the club.",
+     "src_en": "Yallakora"
     },
     {
-     "ar": "الاتحاد السنغالي لكرة القدم يرسل خطاباً رسمياً إلى كاف احتجاجاً على جوائز الأفضل لعام 2026.",
-     "src_ar": "في الجول",
-     "en": "The Senegalese football federation sends an official letter to CAF protesting the 2026 Best awards.",
-     "src_en": "FilGoal"
+     "ar": "بيراميدز يستعد لمواجهة حوريا كوناكري في دوري أبطال أفريقيا.. تفاصيل الاجتماع الفني والقميص الأساسي للمباراة.",
+     "src_ar": "يلا كورة",
+     "en": "Pyramids prepare to face Horoya AC in the CAF Champions League: details of the technical meeting and the match's primary kit.",
+     "src_en": "Yallakora"
     }
    ]
   }
