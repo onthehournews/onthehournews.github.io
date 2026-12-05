@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T05:00",
+ "id": "2026-12-05T06:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "5:00 AM",
- "cairo": "3:00 AM",
+ "uae": "6:00 AM",
+ "cairo": "4:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "أسامة كمال عن حقيقة بيع محطة جبل الزيت: مصر لم تبع المحطة، وإنما منحت حق الانتفاع والإدارة لمدة 25 عاماً مقابل 420 مليون دولار.",
-     "src_ar": "العربية مصر",
-     "en": "Osama Kamal on reports that the Gebel El Zeit station was sold: Egypt did not sell the station, it granted usufruct and management rights for 25 years in return for $420 million.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "ترامب في كلمة بمنتدى ريغان للدفاع الوطني: دمرنا القوة الجوية والبحرية الإيرانية و90% من مصانع الأسلحة الإيرانية وأكثر من 13 ألف هدف عسكري، والحصار الاقتصادي كان فعالاً للغاية، ولن نسمح لإيران بامتلاك سلاح نووي.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
-     "en": "Trump, in a speech at the Reagan National Defense Forum: we destroyed Iran's air force and navy, 90% of its weapons factories and more than 13,000 military targets, the economic blockade was very effective, and we will not allow Iran to have a nuclear weapon.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
-    },
-    {
-     "ar": "ترامب لفوكس نيوز: إيران في ورطة كبيرة وتطلب منا حالياً تقديم خدمات مختلفة، وأريد التأكد من أن أي اتفاق معها سيكون دائماً وإلا فسنضربها مجدداً.",
+     "ar": "نيويورك تايمز عن مسؤول أمريكي: الجيش الأمريكي يعترض في البحر المتوسط نحو 12 طائرة مسيّرة إيرانية يومياً فوق مضيق هرمز.",
      "src_ar": "الجزيرة",
-     "en": "Trump told Fox News: Iran is in big trouble and is now asking us for various kinds of favours, and I want to make sure any deal with it is permanent, or we will strike it again.",
+     "en": "The New York Times, citing a US official: the US military intercepts about 12 Iranian drones a day over the Strait of Hormuz.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "نيويورك تايمز عن مسؤول: الأحوال الجوية لم تكن سبب سقوط طائرة إف 16 قرب مضيق هرمز، والطيار بقي في المياه أقل من ساعة قبل أن ينقذه الزورق المسيّر. وفوكس نيوز: لم يتضح بعد ما الذي تسبب في سقوطها.",
-     "src_ar": "الجزيرة، العربية عاجل",
-     "en": "The New York Times, citing an official: weather was not the cause of the F-16 crash near the Strait of Hormuz, and the pilot spent less than an hour in the water before the unmanned boat picked him up. Fox News: the cause is still unclear.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent"
+     "ar": "ترامب: يمكننا التحرك ضد إيران بسرعة كبيرة وفي وقت قريب جداً أو الانتظار قليلاً، وهدف الحرب إعادتها إلى طاولة المفاوضات ومنعها من تطوير أسلحة نووية، وتحقيق ذلك يتطلب تمويلاً من الكونغرس. وقال إن الضرر الذي لحق بقدرات إيران العسكرية سيحتاج سنوات لإعادة بنائه.",
+     "src_ar": "الجزيرة",
+     "en": "Trump: we can move against Iran very quickly and very soon, or wait a little. He said the war's aim is to bring Iran back to the negotiating table and stop it developing nuclear weapons, and that this requires funding from Congress. He said the damage to Iran's military capabilities will take years to rebuild.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "ترامب: لا أعتقد أن بوتين سيحضر قمة مجموعة العشرين في فلوريدا هذا الشهر، وروسيا تعلن أن لافروف سيرأس وفدها.",
+     "src_ar": "رويترز",
+     "en": "Trump says he does not think Putin will attend the G20 summit in Florida later this month, while Russia says Lavrov will lead its delegation.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز: الصين أطلقت سلاحاً فضائياً على صاروخ في اختبار غير مسبوق في الفضاء، وفق مصادر.",
+     "src_ar": "رويترز",
+     "en": "Reuters exclusive: China fired a satellite weapon at a missile in an unprecedented space test, sources say.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -46,16 +46,22 @@
    },
    "items": [
     {
-     "ar": "رويترز: مسلحون يحتجزون رهائن في مشروع باريك ماينينج في باكستان.",
+     "ar": "استثمارات شركة تي إس إم سي في الولايات المتحدة تقفز إلى 365 مليار دولار بعد إعلان ضخ 100 مليار دولار إضافية.",
+     "src_ar": "الشرق بلومبرغ مصر، الجزيرة",
+     "en": "TSMC's investment in the United States jumps to $365 billion after it announced a further $100 billion.",
+     "src_en": "Asharq Bloomberg Egypt, Al Jazeera"
+    },
+    {
+     "ar": "رويترز: كوش-تار الكندية في محادثات حصرية لشراء سلسلة كمبرلاند فارمز.",
      "src_ar": "رويترز",
-     "en": "Reuters: militants take hostages at Barrick Mining's project in Pakistan.",
+     "en": "Reuters: Canada's Couche-Tard is in exclusive talks to buy Cumberland Farms.",
      "src_en": "Reuters"
     },
     {
-     "ar": "الملياردير بيل أكمان يتوقع موجة صعود قوية في وول ستريت قبل نهاية 2026، وأن تقود صناديق التحوط الشراء، ويتوقع رفع الفائدة في ديسمبر.",
-     "src_ar": "العربية Business",
-     "en": "Billionaire Bill Ackman expects a strong rally on Wall Street before the end of 2026, possibly led by hedge funds buying, and expects an interest rate rise in December.",
-     "src_en": "Al Arabiya Business"
+     "ar": "لجنة الاستخبارات بمجلس النواب الأمريكي: الرئيس التنفيذي لإنفيديا جنسن هوانغ سيمثل أمامها في جلسة سرية يوم 10 ديسمبر.",
+     "src_ar": "الجزيرة",
+     "en": "The US House Intelligence Committee says Nvidia CEO Jensen Huang will appear before it in a closed session on 10 December.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -66,15 +72,15 @@
    },
    "items": [
     {
-     "ar": "باريس سان جيرمان يسجل هدفين في أول 30 دقيقة ويفوز 2-0 على مضيفه تولوز في الدوري الفرنسي.",
+     "ar": "بولونيا يفوز 1-0 على روما بهدف توماسو بوبيجا، ويلحق به أول هزيمة هذا الموسم في الدوري الإيطالي بعدما أهدر دونيل مالين ركلة جزاء.",
      "src_ar": "رويترز",
-     "en": "Paris Saint-Germain score twice in the first 30 minutes and win 2-0 at Toulouse in the French league.",
+     "en": "Bologna beat Roma 1-0 with a Tommaso Pobega goal, handing them their first Serie A defeat of the season after Donyell Malen missed a penalty.",
      "src_en": "Reuters"
     },
     {
-     "ar": "ميشيل بلاتيني يرفع دعوى مدنية ضد الفيفا في مرسيليا يطالب فيها بتعويض عن خسائر يقول إنه تكبدها.",
+     "ar": "بايرن ميونخ يفوز 1-0 على بادربورن ويستعيد صدارة الدوري الألماني، بفضل الحارس الثالث سفين أولرايش الذي اختير أفضل لاعب في المباراة.",
      "src_ar": "رويترز",
-     "en": "Michel Platini files a civil suit against FIFA in Marseille seeking compensation for losses he says he suffered.",
+     "en": "Bayern Munich beat Paderborn 1-0 to retake the top of the Bundesliga, thanks to third-choice goalkeeper Sven Ulreich, named man of the match.",
      "src_en": "Reuters"
     }
    ]
