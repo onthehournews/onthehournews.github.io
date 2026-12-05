@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T02:00",
+ "id": "2026-12-06T03:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "2:00 AM",
- "cairo": "12:00 AM",
+ "uae": "3:00 AM",
+ "cairo": "1:00 AM",
  "sections": [
   {
    "title": {
@@ -14,39 +14,15 @@
    },
    "items": [
     {
-     "ar": "وزارة التموين: الإعلان عن تفاصيل التحول من الدعم العيني إلى النقدي وقيمة الدعم قبل نهاية الشهر الجاري، بحسب المتحدث الرسمي باسم الوزارة.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's Supply Ministry: details of the shift from in-kind to cash subsidies, and the subsidy value, will be announced before the end of this month, according to the ministry's spokesman.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "وول ستريت جورنال: واشنطن تدرس احتمالات أخرى غير النيران الصديقة لسقوط مقاتلة \"إف-16\" قرب مضيق هرمز، وتحقق في مصير الزورق المسيّر الذي أنقذ الطيار.",
+     "src_ar": "العربية عاجل",
+     "en": "Wall Street Journal: Washington is looking at possibilities other than friendly fire for the F-16 that went down near the Strait of Hormuz, and is investigating the fate of the unmanned boat that rescued the pilot.",
+     "src_en": "Al Arabiya Urgent"
     },
     {
-     "ar": "وول ستريت جورنال: الولايات المتحدة تحقق في احتمال سقوط مقاتلة \"إف-16\" قرب إيران بنيران صديقة.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "Wall Street Journal: the United States is investigating the possibility that an F-16 fighter went down near Iran from friendly fire.",
-     "src_en": "Sky News Arabia Urgent"
-    },
-    {
-     "ar": "الناطق باسم القوات الحكومية اليمنية: استهدفنا تحشيدات وعربة قتالية ومخزناً للأسلحة والذخيرة وقيادات ميدانية للحوثيين ضمن عملية \"فجر اليمن\".",
+     "ar": "رئيس الوزراء العراقي علي فالح الزيدي والرئيس السوري أحمد الشرع يبحثان في اتصال هاتفي العلاقات الثنائية وسبل تعزيز التعاون وتطورات الأوضاع في المنطقة.",
      "src_ar": "الجزيرة",
-     "en": "Spokesman for Yemeni government forces: we targeted Houthi gatherings, a combat vehicle, a weapons and ammunition depot and field commanders as part of the \"Fajr Al-Yemen\" operation.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "رئيس جمهورية سنغافورة يصل إلى سلطنة عُمان في زيارة دولة تستغرق ثلاثة أيام.",
-     "src_ar": "مركز الأخبار",
-     "en": "Singapore's president arrives in Oman for a three-day state visit.",
-     "src_en": "News Center"
-    },
-    {
-     "ar": "إعلام إسرائيلي: نواب منشقون عن كتلة بينيت ينضمون إلى حزب \"يشار\" بزعامة آيزنكوت، وعدد مقاعده في الكنيست يرتفع إلى 27 بالتساوي مع الليكود.",
-     "src_ar": "الجزيرة، العربية عاجل",
-     "en": "Israeli media: MKs who split from Bennett's bloc join the Yashar party led by Eisenkot, lifting its Knesset seats to 27, level with Likud.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent"
-    },
-    {
-     "ar": "قوى الأمن الداخلي اللبنانية: إصابة 3 ضباط و26 عنصراً بعد إلقاء محتجين قنبلتين هجوميتين عليهم في بيروت.",
-     "src_ar": "الجزيرة",
-     "en": "Lebanon's Internal Security Forces: 3 officers and 26 members injured after protesters threw two grenades at them in Beirut.",
+     "en": "Iraqi prime minister Ali Falih al-Zaidi and Syrian president Ahmed al-Sharaa discuss bilateral ties, ways to boost cooperation and regional developments in a phone call.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -58,16 +34,16 @@
    },
    "items": [
     {
-     "ar": "الفدرالي الأمريكي يعقد اجتماعه الأخير في 2026 يومي 8 و9 ديسمبر، و93 خبيراً اقتصادياً استطلعت رويترز آراءهم يتوقعون رفع الفائدة 25 نقطة أساس.",
+     "ar": "قلق متزايد بين المستثمرين بعد تأخر إنفيديا في تقديم تقريرها الربعي 10-Q في الموعد المتوقع.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "The US Federal Reserve holds its last meeting of 2026 on 8 and 9 December, and 93 economists polled by Reuters expect a 25 basis point rate rise.",
+     "en": "Growing investor concern after Nvidia was late filing its quarterly 10-Q report on the expected date.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "الذهب قرب 3660 دولاراً بعد ارتفاع 1.4%، مع عودة المستثمرين إليه بعد اهتزاز وول ستريت بسبب الذكاء الاصطناعي.",
-     "src_ar": "العربية Business",
-     "en": "Gold is near $3,660 after a 1.4% rise, as investors return to it after AI shook Wall Street.",
-     "src_en": "Al Arabiya Business"
+     "ar": "مرسيدس تتوصل إلى اتفاق عمالي يبعد خيار إغلاق مصانعها في ألمانيا.",
+     "src_ar": "رويترز",
+     "en": "Mercedes reaches a labour deal that takes German site closures off the table.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -78,15 +54,21 @@
    },
    "items": [
     {
-     "ar": "في الظهور الأول ليس توروب مع يونيون برلين بعد رحيله عن الأهلي: يونيون يخسر 2-1 أمام هامبورج في الجولة 12 من الدوري الألماني.",
-     "src_ar": "في الجول",
-     "en": "In Jess Thorup's first game with Union Berlin after leaving Al Ahly, Union lose 2-1 to Hamburg in round 12 of the Bundesliga.",
-     "src_en": "FilGoal"
+     "ar": "الأهلي يبحث عن انتصار ثان على التوالي في المجموعة الأولى لكأس الكونفدرالية حين يحل ضيفاً على أسكو دو كارا في توغو.",
+     "src_ar": "beIN سبورتس",
+     "en": "Al Ahly look for a second straight win in Group 1 of the Confederation Cup when they visit ASKO de Kara in Togo.",
+     "src_en": "beIN SPORTS"
     },
     {
-     "ar": "إنتر ميلان يتعادل 4-4 مع مضيفه فروزينوني الصاعد حديثاً في الدوري الإيطالي بعد هدفين متأخرين.",
+     "ar": "بيراميدز متصدر المجموعة الرابعة يحل ضيفاً على حرية الغيني في الجولة الثانية من دوري أبطال أفريقيا.",
+     "src_ar": "beIN سبورتس",
+     "en": "Pyramids, leaders of Group 4, visit Horoya of Guinea in round 2 of the African Champions League.",
+     "src_en": "beIN SPORTS"
+    },
+    {
+     "ar": "مانشستر سيتي يهدر فرصة تقليص الفارق مع أرسنال متصدر الدوري الإنجليزي إلى نقطة، بالتعادل 1-1 مع مضيفه برنتفورد.",
      "src_ar": "رويترز",
-     "en": "Inter Milan draw 4-4 away at newly promoted Frosinone in Serie A after two late goals.",
+     "en": "Manchester City miss the chance to cut Premier League leaders Arsenal's lead to one point, drawing 1-1 away at Brentford.",
      "src_en": "Reuters"
     }
    ]
