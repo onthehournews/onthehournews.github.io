@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T07:00",
+ "id": "2026-12-05T08:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,16 @@
    },
    "items": [
     {
-     "ar": "مسؤولون أمريكيون: غارات أمريكية استهدفت مواقع صواريخ دفاعية إيرانية على طول مضيق هرمز.",
-     "src_ar": "العربية عاجل",
-     "en": "US officials: American strikes hit Iranian defensive missile sites along the Strait of Hormuz.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "القيادة المركزية الأمريكية: أنقذنا طيار المقاتلة إف 16 بنجاح بعدما قفز منها قرب سواحل سلطنة عُمان، وهو بحالة جيدة، وأسباب الحادث لا تزال قيد التحقيق.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "US Central Command: the F-16 pilot was rescued after ejecting near the coast of Oman and is in good condition, and the cause of the incident is still under investigation.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "ترامب: الصين تنفذ أكبر عملية لتعزيز قدراتها الدفاعية وأكثرها أهمية في العصر الحديث، ويجب أن تفوز الولايات المتحدة في سباق الذكاء الاصطناعي الفائق للحفاظ على تفوقها.",
-     "src_ar": "الجزيرة",
-     "en": "Trump: China is carrying out the largest and most significant defence build-up of the modern era, and the United States must win the race for superintelligent AI to keep its lead.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "المجلس الأوروبي يقرر فرض عقوبات جديدة على روسيا، ويؤكد أنه سيواصل اقتراح إجراءات إضافية لزيادة الضغط على موسكو ودفعها إلى مفاوضات جادة من أجل سلام دائم في أوكرانيا.",
-     "src_ar": "رويترز",
-     "en": "The European Council decides to impose new sanctions on Russia and says it will keep proposing further measures to pressure Moscow into serious negotiations for a lasting peace in Ukraine.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "مقتل 22 شخصاً في حريق اندلع داخل نفق شرقي الصين.",
-     "src_ar": "العربية عاجل",
-     "en": "22 people killed in a fire inside a tunnel in eastern China.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "التحالف: الدفاع الجوي اعترض ودمر طائرة مسيّرة أطلقتها ميليشيا الحوثي باتجاه منطقة الرياض. ورويترز: السعودية دمرت صاروخاً باليستياً أطلقه الحوثيون باتجاه المنطقة.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل، رويترز",
+     "en": "The coalition says air defences intercepted and destroyed a drone launched by the Houthi militia towards the Riyadh region. Reuters: Saudi Arabia destroyed a ballistic missile launched by the Houthis towards the region.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent, Reuters"
     }
    ]
   },
@@ -46,28 +34,22 @@
    },
    "items": [
     {
-     "ar": "بيتكوين تفقد أكثر من 16% من قيمتها في جلسة واحدة وتهبط إلى نحو 43.7 ألف دولار وفق بيانات كوين ميتريكس.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Bitcoin loses more than 16% of its value in a single session and falls to about $43,700, according to Coin Metrics data.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "رويترز: ترامب ميديا تحوّل 25 مليون دولار لتغطية مطالبة هامش من بلوكتشين دوت كوم، وفق مصدر.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Trump Media transfers $25 million to cover a margin call from Blockchain.com, a source says.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز: إكسون فحصت مشروعاً نفطياً رئيسياً في فنزويلا للصين حصة فيه، وفق مصادر.",
-     "src_ar": "رويترز",
-     "en": "Reuters exclusive: Exxon inspected a key Venezuelan oil project in which China has a stake, sources say.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "ذكاء أنثروبك الاصطناعي يكتشف ثغرات في تقنيات تشفير المستقبل والشركة تبلغ الحكومة الأمريكية، وتؤكد أنه لا يوجد تهديد فوري للأنظمة الحالية.",
+     "ar": "واردات الصين من الذهب بلغت 209 مليارات دولار في أول 10 أشهر من 2026، ولولاها كان الفائض التجاري الصيني تجاوز تريليون دولار في سبتمبر بدلاً من أكتوبر.",
      "src_ar": "العربية Business",
-     "en": "Anthropic's AI finds weaknesses in future encryption technologies and the company informs the US government, while stressing there is no immediate threat to current systems.",
+     "en": "China's gold imports reached $209 billion in the first 10 months of 2026, and without them China's trade surplus would have passed $1 trillion in September rather than October.",
      "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "رويترز: شركة إن آر جي إنرجي تكشف عن اختراق بيانات طال عملاء لها.",
+     "src_ar": "رويترز",
+     "en": "Reuters: NRG Energy discloses a data breach affecting customers.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز: غوغل وموزيلا تتجهان للتخلي عن معيار تشفير واسع الاستخدام بعد تحذير من وكالة الأمن القومي الأمريكية.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Google and Mozilla move to ditch a widely used cryptographic standard after an NSA warning.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -78,10 +60,10 @@
    },
    "items": [
     {
-     "ar": "كريستيانو رونالدو ونجله رونالدو جونيور يسجلان معاً مع النصر في اليوم نفسه، في لحظة لا تُنسى للأب والابن.",
-     "src_ar": "جلف نيوز",
-     "en": "Cristiano Ronaldo and his son Ronaldo Jr both scored for Al Nassr on the same day, a memorable moment for the father and son.",
-     "src_en": "Gulf News"
+     "ar": "معتمد جمال مدرب الزمالك: الزمالك يضع عينه على النهائي في أي بطولة.",
+     "src_ar": "يلا كورة",
+     "en": "Zamalek coach Moatamad Gamal: Zamalek has its eye on the final in any tournament.",
+     "src_en": "Yallakora"
     }
    ]
   }
