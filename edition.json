@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T19:00",
+ "id": "2026-12-05T20:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "7:00 PM",
- "cairo": "5:00 PM",
+ "uae": "8:00 PM",
+ "cairo": "6:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,34 @@
    },
    "items": [
     {
-     "ar": "وزير الخارجية بدر عبد العاطي: لا يجب المساواة بين الجيش السوداني والميليشيا، كما استعرض رؤية مصر لتعزيز الاستقرار في القرن الإفريقي.",
-     "src_ar": "العربية مصر",
-     "en": "Foreign Minister Badr Abdelatty: the Sudanese army must not be equated with the militia. He also outlined Egypt's vision for stability in the Horn of Africa.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "عراقجي: إيران مستعدة للعودة إلى الدبلوماسية مع الولايات المتحدة إذا وافقت واشنطن على إجراءات تطالب بها طهران، وقال إن المرشد الإيراني غير متاح لأسباب أمنية لكنه على اطلاع بمجريات الأمور في إيران.",
+     "src_ar": "رويترز، مركز الأخبار، الجزيرة",
+     "en": "Araghchi: Iran is ready to return to diplomacy with the United States if Washington agrees to measures Tehran is demanding. He said Iran's supreme leader is unavailable for security reasons but is kept informed of developments in Iran.",
+     "src_en": "Reuters, News Center, Al Jazeera"
     },
     {
-     "ar": "عراقجي في منتدى الدوحة: تواصلنا مع واشنطن 3 مرات وانتهى كل مرة بحرب، والمشكلة الرئيسية غياب الثقة، ولا حل عسكرياً ولا عبر العقوبات. وقال إن عقيدة إيران النووية لم تتغير، وإن إيران تريد إنهاء الحرب في لبنان ضمن اتفاق مؤقت مع الولايات المتحدة.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "Araghchi at the Doha Forum: we contacted Washington 3 times and each time it ended in war, the main problem is a lack of trust, and there is no military or sanctions solution. He said Iran's nuclear doctrine has not changed, and that Iran wants to end the war in Lebanon within an interim agreement with the United States.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent"
+     "ar": "غارات جوية تستهدف شركة النفط اليمنية في محطة الصباحة غرب صنعاء بعد إنذار التحالف بإخلاء الموقع، وسط أنباء عن انفجارات في غرب العاصمة اليمنية.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "Air strikes hit the Yemen Petroleum Company at the Sabaha station west of Sanaa after the coalition's warning to evacuate the site, amid reports of explosions in the west of the Yemeni capital.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "التحالف بقيادة السعودية يطلب من المدنيين إخلاء موقع شركة النفط اليمنية، محطة الصباحة المركزية في صنعاء، ضمن عملية الرد العسكري ضد الحوثيين.",
-     "src_ar": "العربية عاجل، الجزيرة، سكاي نيوز عربية-عاجل، رويترز",
-     "en": "The Saudi-led coalition asks civilians to evacuate the Yemen Petroleum Company site, the Sabaha central station in Sanaa, as part of its military response operation against the Houthis.",
-     "src_en": "Al Arabiya Urgent, Al Jazeera, Sky News Arabia Urgent, Reuters"
+     "ar": "نعيم قاسم يصف المرحلة في لبنان بـ\"المعركة الوجودية\" ويتهم الحكومة بالخضوع للضغوط الأمريكية والإسرائيلية، ويعتبر إحالة ملف ضهر البيدر إلى المجلس العدلي استجابة لطلب أمريكي صريح، ويتعهد بمزيد من الاحتجاجات.",
+     "src_ar": "الجزيرة، رويترز",
+     "en": "Naim Qassem describes the current stage in Lebanon as an \"existential battle\" and accuses the government of yielding to US and Israeli pressure. He calls the referral of the Dahr el-Baidar file to the Judicial Council a response to an explicit US request, and vows more protests.",
+     "src_en": "Al Jazeera, Reuters"
     },
     {
-     "ar": "الحوثيون يعلنون مهاجمة مواقع في جزيرة فرسان السعودية والمركز المالي في الرياض، ويهددون باستهداف مقر أرامكو في الرياض.",
-     "src_ar": "رويترز، الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "The Houthis say they attacked sites on Saudi Arabia's Farasan island and the financial center in Riyadh, and threaten to target Aramco's headquarters in Riyadh.",
-     "src_en": "Reuters, Al Jazeera, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "مناصرو حزب الله يغلقون طريق سليم سلام في بيروت بإشعال الإطارات والتجمهر.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "Hezbollah supporters close Salim Salam road in Beirut by burning tires and gathering in the area.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "وزراء خارجية دول أوروبية يتفقون في باريس على تكثيف اعتراض وتفتيش سفن \"أسطول الظل الروسي\"، وسط تأكيد بريطاني بفرض عقوبات إضافية.",
+     "ar": "وزير الدولة القطري لشؤون الطاقة سعد بن شريدة الكعبي في منتدى الدوحة: 2026 هو العام الأصعب في تاريخ قطاع الطاقة بالمنطقة.",
      "src_ar": "الجزيرة",
-     "en": "European foreign ministers agree in Paris to step up interception and inspection of \"Russian shadow fleet\" ships, as Britain confirms additional sanctions.",
+     "en": "Qatar's Minister of State for Energy Affairs Saad al-Kaabi at the Doha Forum: 2026 is the hardest year in the history of the region's energy sector.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "30 شخصاً على الأقل قتلوا وأُحرقت عشرات المنازل في هجمات مسلحين على قرى بولاية بلاتو وسط نيجيريا، بحسب رابطة شبان.",
+     "src_ar": "رويترز",
+     "en": "At least 30 people were killed and dozens of homes burned when gunmen attacked villages in Nigeria's central Plateau state, a youth group says.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -58,16 +52,16 @@
    },
    "items": [
     {
-     "ar": "اقتصادية قناة السويس تتعاقد مع شركة \"آنتيبوليوشن إيجيبت\" اليونانية لإنشاء مصنع لإدارة مخلفات السفن على مساحة 40 ألف متر شرق بورسعيد.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "The Suez Canal Economic Zone contracts Greek company Antipollution Egypt to build a ship-waste management plant on 40,000 square meters in East Port Said.",
-     "src_en": "Al Sharq Bloomberg Egypt"
+     "ar": "البنك الدولي يستهدف حزمة تمويل بقيمة 100 مليار دولار لدعم 78 من أفقر دول العالم خلال الفترة من يوليو 2028 إلى يونيو 2031.",
+     "src_ar": "رويترز، سي إن بي سي عربية",
+     "en": "The World Bank targets a $100 billion financing package to support 78 of the world's poorest countries from July 2028 to June 2031.",
+     "src_en": "Reuters, CNBC Arabia"
     },
     {
-     "ar": "ناسداك تبدأ تطبيق نظام التداول الجديد لمدة 23 ساعة يومياً بدلاً من 16 ساعة، على مدار 5 أيام أسبوعياً، اعتباراً من الأحد 6 ديسمبر.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Nasdaq begins its new 23-hour daily trading system instead of 16 hours, 5 days a week, starting Sunday 6 December.",
-     "src_en": "CNBC Arabia"
+     "ar": "بيتكوين تنخفض 13.8% إلى 41,399 دولاراً.",
+     "src_ar": "رويترز",
+     "en": "Bitcoin is down 13.8% at $41,399.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -78,16 +72,22 @@
    },
    "items": [
     {
-     "ar": "سامي قمصان: نحترم جميع المنافسين لكننا في الأهلي نلعب على الفوز وأن نكون رقم 1، ونقدّر جماهير الأهلي التي استقبلت البعثة في مطار لومي.",
+     "ar": "محمد الشناوي: لا توجد مباريات سهلة، وتعودنا على احترام الجميع.",
      "src_ar": "في الجول",
-     "en": "Sami Qamsan: we respect all competitors but at Al Ahly we play to win and to be number 1, and we deeply appreciate the Al Ahly fans who welcomed the delegation at Lome airport.",
+     "en": "Mohamed El Shenawy: there are no easy matches, and we are used to respecting everyone.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "تأجيل مباراة مانشستر يونايتد وكوفنتري سيتي في الدوري الإنجليزي الممتاز بعد احتجاجات عطلت انطلاق الفريق من كارينغتون.",
-     "src_ar": "في الجول، beIN سبورتس، جلف نيوز",
-     "en": "Premier League postpones Manchester United's match against Coventry City after protests disrupted the team's departure from Carrington.",
-     "src_en": "FilGoal, beIN SPORTS, Gulf News"
+     "ar": "مانشستر يونايتد يصل إلى ملعب أولد ترافورد استعداداً لمواجهة كوفنتري سيتي في الدوري الإنجليزي الممتاز، بعد تأجيل موعد انطلاق المباراة.",
+     "src_ar": "beIN سبورتس",
+     "en": "Manchester United arrive at Old Trafford for the Premier League match against Coventry City, after the kickoff time was postponed.",
+     "src_en": "beIN SPORTS"
+    },
+    {
+     "ar": "إسحاق حجار سائق ريد بُل يحجز أول مركز انطلاق في مسيرته بالفورمولا 1 بعد تصدره التجارب التأهيلية لجائزة أبوظبي الكبرى.",
+     "src_ar": "beIN سبورتس",
+     "en": "Red Bull's Isack Hadjar takes the first pole position of his Formula 1 career after topping qualifying for the Abu Dhabi Grand Prix.",
+     "src_en": "beIN SPORTS"
     }
    ]
   }
