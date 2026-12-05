@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T03:00",
+ "id": "2026-12-06T04:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "3:00 AM",
- "cairo": "1:00 AM",
+ "uae": "4:00 AM",
+ "cairo": "2:00 AM",
  "sections": [
   {
    "title": {
@@ -14,15 +14,21 @@
    },
    "items": [
     {
-     "ar": "وول ستريت جورنال: واشنطن تدرس احتمالات أخرى غير النيران الصديقة لسقوط مقاتلة \"إف-16\" قرب مضيق هرمز، وتحقق في مصير الزورق المسيّر الذي أنقذ الطيار.",
-     "src_ar": "العربية عاجل",
-     "en": "Wall Street Journal: Washington is looking at possibilities other than friendly fire for the F-16 that went down near the Strait of Hormuz, and is investigating the fate of the unmanned boat that rescued the pilot.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "الجزائر وواشنطن تبحثان تعزيز التعاون الأمني ومكافحة الإرهاب.",
+     "src_ar": "الجزيرة",
+     "en": "Algeria and Washington discuss strengthening security cooperation and counter-terrorism.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "رئيس الوزراء العراقي علي فالح الزيدي والرئيس السوري أحمد الشرع يبحثان في اتصال هاتفي العلاقات الثنائية وسبل تعزيز التعاون وتطورات الأوضاع في المنطقة.",
+     "ar": "الرئيس السنغالي يخصص طائرة عسكرية لإجلاء مهاجرين عالقين في موريتانيا والمغرب في أوضاع حرجة.",
      "src_ar": "الجزيرة",
-     "en": "Iraqi prime minister Ali Falih al-Zaidi and Syrian president Ahmed al-Sharaa discuss bilateral ties, ways to boost cooperation and regional developments in a phone call.",
+     "en": "Senegal's president assigns a military plane to evacuate migrants stranded in Mauritania and Morocco in critical conditions.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رئيس الوزراء العراقي علي الزيدي يزور ناحية العوجة ويعلن بدء عودة 500 عائلة نازحة إلى ديارها بعد نحو 12 عاماً.",
+     "src_ar": "الجزيرة",
+     "en": "Iraqi prime minister Ali al-Zaidi visits the Awja sub-district and announces the return of 500 displaced families to their homes after about 12 years.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -34,16 +40,16 @@
    },
    "items": [
     {
-     "ar": "قلق متزايد بين المستثمرين بعد تأخر إنفيديا في تقديم تقريرها الربعي 10-Q في الموعد المتوقع.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Growing investor concern after Nvidia was late filing its quarterly 10-Q report on the expected date.",
-     "src_en": "CNBC Arabia"
+     "ar": "أمريكا تستعد للتصويت على حظر السيارات الصينية، وحتى تصنيعها داخل الولايات المتحدة قد يصبح ممنوعاً.",
+     "src_ar": "العربية Business",
+     "en": "The US prepares to vote on a ban on Chinese cars, and even making them inside the United States could become prohibited.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "مرسيدس تتوصل إلى اتفاق عمالي يبعد خيار إغلاق مصانعها في ألمانيا.",
-     "src_ar": "رويترز",
-     "en": "Mercedes reaches a labour deal that takes German site closures off the table.",
-     "src_en": "Reuters"
+     "ar": "هوامش الربحية في القطاعات المرتبطة بالتكنولوجيا الأمريكية تسجل مستوى قياسياً بلغ 23.5% خلال آخر 12 شهراً.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Profit margins in US tech-related sectors hit a record 23.5% over the last 12 months.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -54,21 +60,15 @@
    },
    "items": [
     {
-     "ar": "الأهلي يبحث عن انتصار ثان على التوالي في المجموعة الأولى لكأس الكونفدرالية حين يحل ضيفاً على أسكو دو كارا في توغو.",
-     "src_ar": "beIN سبورتس",
-     "en": "Al Ahly look for a second straight win in Group 1 of the Confederation Cup when they visit ASKO de Kara in Togo.",
-     "src_en": "beIN SPORTS"
+     "ar": "حسام البدري لـ\"في الجول\" بعد بكائه عقب الفوز على الجيش الملكي في الكونفدرالية: أشكر الجماهير على تشجيعهم لي بعد المباراة بالغناء باسمي، وهو ما أثّر فيّ بشكل كبير.",
+     "src_ar": "في الجول",
+     "en": "Hossam El Badry to FilGoal after tearing up following the win over Royal Army in the Confederation Cup: I thank the fans for cheering me after the match by singing my name, which moved me greatly.",
+     "src_en": "FilGoal"
     },
     {
-     "ar": "بيراميدز متصدر المجموعة الرابعة يحل ضيفاً على حرية الغيني في الجولة الثانية من دوري أبطال أفريقيا.",
-     "src_ar": "beIN سبورتس",
-     "en": "Pyramids, leaders of Group 4, visit Horoya of Guinea in round 2 of the African Champions League.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "مانشستر سيتي يهدر فرصة تقليص الفارق مع أرسنال متصدر الدوري الإنجليزي إلى نقطة، بالتعادل 1-1 مع مضيفه برنتفورد.",
+     "ar": "برشلونة يحقق فوزه الثامن تواليا في كل المسابقات ويتغلب 4-1 على سيلتا فيجو في الدوري الإسباني، بهدفين لجافي وجوردون وثنائية لرافينيا.",
      "src_ar": "رويترز",
-     "en": "Manchester City miss the chance to cut Premier League leaders Arsenal's lead to one point, drawing 1-1 away at Brentford.",
+     "en": "Barcelona win their eighth straight game in all competitions, beating Celta Vigo 4-1 in La Liga with two goals from Gavi and Gordon between them and a brace from Raphinha.",
      "src_en": "Reuters"
     }
    ]
