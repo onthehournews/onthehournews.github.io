@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T21:00",
+ "id": "2026-12-05T22:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "9:00 PM",
- "cairo": "7:00 PM",
+ "uae": "10:00 PM",
+ "cairo": "8:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "محافظ الإسكندرية أيمن عطية يقرر تعطيل الدراسة غداً الأحد لاستمرار عدم استقرار الطقس.",
+     "ar": "الرئيس السيسي ورئيس وزراء أيرلندا يبحثان استقدام العمالة المصرية المدربة وتنفيذ اتفاق وقف الحرب في غزة.",
      "src_ar": "العربية مصر",
-     "en": "Alexandria governor Ayman Attia decides to suspend classes tomorrow, Sunday, because of continued unstable weather.",
+     "en": "President El-Sisi and Ireland's prime minister discuss bringing in trained Egyptian workers and implementing the Gaza ceasefire agreement.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "إصابات بين قوات الأمن في بيروت بقنبلة صوتية أطلقها مناصرو حزب الله، أثناء محاولة فتح طريق بشارة الخوري.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
-     "en": "Security personnel are injured in Beirut by a stun grenade thrown by Hezbollah supporters, during an attempt to reopen Bechara el-Khoury road.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
+     "ar": "تعطيل الدراسة غداً في جميع مدارس البحيرة لاستمرار موجة الطقس السيئ والأمطار، وانهيار عقار قديم في الإسكندرية مع الأمطار الغزيرة وإنقاذ سيدة دون إصابات.",
+     "src_ar": "العربية مصر",
+     "en": "Classes are suspended tomorrow in all Beheira schools because of the continuing bad weather and rain, and an old building collapses in Alexandria in the heavy rain, with a woman rescued unharmed.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "رئيس وزراء لبنان رداً على نعيم قاسم: قرار حظر أنشطة حزب الله وحصر السلاح قانوني ودستوري.",
-     "src_ar": "العربية عاجل",
-     "en": "Lebanon's prime minister, replying to Naim Qassem: the decision to ban Hezbollah's activities and restrict weapons to the state is legal and constitutional.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "القوات المسلحة اليمنية: نفذنا 553 عملية استهداف دقيقة ضد ميليشيا الحوثي في الساعات الأخيرة، وتحييد 121 من قياداتها وعناصرها.",
-     "src_ar": "العربية عاجل",
-     "en": "Yemeni armed forces: we carried out 553 precise targeting operations against the Houthi militia in recent hours, neutralizing 121 of its leaders and members.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "12 قتيلاً على الأقل في هجمات روسية على أوكرانيا خلال الليل ويوم السبت، بحسب مسؤولين أوكرانيين.",
-     "src_ar": "رويترز",
-     "en": "At least 12 people killed in Russian attacks on Ukraine overnight and on Saturday, Ukrainian officials say.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "إندبندنت تكشف عن 25 سفينة على الأقل عالقة في مضيق هرمز بعدما أجبر التصعيد العسكري والحصار البحري أطقمها على مغادرتها.",
+     "ar": "رئيس الوزراء وزير الخارجية القطري الشيخ محمد بن عبد الرحمن آل ثاني: هناك تطور في المحادثات بين واشنطن وطهران رغم استمرار التحديات.",
      "src_ar": "الجزيرة",
-     "en": "The Independent reveals at least 25 ships stranded in the Strait of Hormuz after military escalation and the naval blockade forced their crews to leave them.",
+     "en": "Qatar's prime minister and foreign minister Sheikh Mohammed bin Abdulrahman Al Thani: there is progress in the talks between Washington and Tehran despite continuing challenges.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزراء خارجية باكستان والسعودية ومصر وتركيا بحثوا خلال اجتماع في الدوحة خفض التصعيد، بحسب الخارجية الباكستانية.",
+     "src_ar": "الجزيرة",
+     "en": "The foreign ministers of Pakistan, Saudi Arabia, Egypt and Turkey discussed de-escalation at a meeting in Doha, according to Pakistan's foreign ministry.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مصدر أمني لبناني للعربية: إصابة 11 عسكرياً في مواجهات مع مناصري حزب الله، الذين أطلقوا مفرقعات وقنابل مولوتوف باتجاه القوى الأمنية في بيروت.",
+     "src_ar": "العربية عاجل، الجزيرة",
+     "en": "A Lebanese security source tells Al Arabiya: 11 soldiers injured in clashes with Hezbollah supporters, who fired fireworks and Molotov cocktails at security forces in Beirut.",
+     "src_en": "Al Arabiya Urgent, Al Jazeera"
+    },
+    {
+     "ar": "القناة 12 الإسرائيلية: نتنياهو وافق على تولي آيزنكوت رئاسة الحكومة أولاً ضمن اتفاق للتناوب، ويريد منصبي رئيس الحكومة البديل ووزير الدفاع خلال فترة التناوب.",
+     "src_ar": "العربية عاجل",
+     "en": "Israel's Channel 12: Netanyahu agreed to Eisenkot serving as prime minister first under a rotation deal, and wants the posts of alternate prime minister and defense minister during the rotation period.",
+     "src_en": "Al Arabiya Urgent"
     }
    ]
   },
@@ -58,16 +58,16 @@
    },
    "items": [
     {
-     "ar": "مصلحة الجمارك المصرية تمدد العمل بالاستثناء الممنوح لشحنات الترانزيت العابرة من وإلى مصر من شرط الحصول على الرقم التعريفي المسبق.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Egypt's Customs Authority extends the exemption granted to transit shipments to and from Egypt from the requirement to obtain the advance identification number.",
-     "src_en": "Al Sharq Bloomberg Egypt"
+     "ar": "البنك المركزي المصري يتوقع تراجع متوسط التضخم إلى 13% خلال العام المالي 2026-2027 مقابل 13.3% العام الماضي.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Egypt's central bank expects average inflation to fall to 13% in fiscal year 2026-2027 from 13.3% last year.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "شركة ترمب الإعلامية تبيع جزءاً من بيتكوين وتسدد ديوناً بـ883.5 مليون دولار بعد ضغوط من الدائنين.",
-     "src_ar": "العربية Business",
-     "en": "Trump Media sells part of its bitcoin and repays $883.5 million in debt after pressure from creditors.",
-     "src_en": "Al Arabiya Business"
+     "ar": "\"سوق اليوم الواحد\": مبادرة حكومية في مصر لمواجهة الغلاء وتوفير السلع الأساسية للمواطنين بأسعار مخفضة.",
+     "src_ar": "العربية مصر",
+     "en": "\"One-Day Market\": an Egyptian government initiative to counter high prices and provide basic goods to citizens at reduced prices.",
+     "src_en": "Al Arabiya Egypt"
     }
    ]
   },
@@ -78,15 +78,15 @@
    },
    "items": [
     {
-     "ar": "طبيب الأهلي: طاهر محمد طاهر يعاني من إعياء وارتفاع في درجة الحرارة.",
+     "ar": "وصول بعثة الزمالك إلى القاهرة قادمة من الجزائر بعد مباراة مولودية الجزائر.",
      "src_ar": "في الجول",
-     "en": "Al Ahly doctor: Taher Mohamed Taher is suffering from exhaustion and a high temperature.",
+     "en": "The Zamalek delegation arrives in Cairo from Algeria after the match against MC Alger.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "انطلاق مباراة مانشستر يونايتد وكوفنتري سيتي، وكونيا يسجل هدفين في الدقيقتين 8 و10.",
+     "ar": "مانشستر يونايتد 3 كوفنتري سيتي 1 بعد هدف جاك رودوني من ركلة جزاء في الدقيقة 53، وكان يونايتد متقدماً 3-0 في الشوط الأول.",
      "src_ar": "في الجول",
-     "en": "Manchester United vs Coventry City kicks off, and Cunha scores twice, in the 8th and 10th minutes.",
+     "en": "Manchester United 3 Coventry City 1 after a Jack Rudoni penalty in the 53rd minute, with United 3-0 up at half-time.",
      "src_en": "FilGoal"
     }
    ]
