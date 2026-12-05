@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T04:00",
+ "id": "2026-12-05T05:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "4:00 AM",
- "cairo": "2:00 AM",
+ "uae": "5:00 AM",
+ "cairo": "3:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "وول ستريت جورنال: سقوط مقاتلة أميركية من طراز إف 16 قرب مضيق هرمز أمس الجمعة وإنقاذ طيارها بزورق أميركي مسيّر. ومصدر أميركي للجزيرة: نؤكد سقوط المقاتلة، وأسباب الحادث قيد التحقيق.",
-     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل، رويترز",
-     "en": "The Wall Street Journal: a US F-16 fighter went down near the Strait of Hormuz on Friday and its pilot was rescued by a US unmanned boat. A US source told Al Jazeera: we confirm the loss of the fighter, and the cause is under investigation.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent, Reuters"
+     "ar": "أسامة كمال عن حقيقة بيع محطة جبل الزيت: مصر لم تبع المحطة، وإنما منحت حق الانتفاع والإدارة لمدة 25 عاماً مقابل 420 مليون دولار.",
+     "src_ar": "العربية مصر",
+     "en": "Osama Kamal on reports that the Gebel El Zeit station was sold: Egypt did not sell the station, it granted usufruct and management rights for 25 years in return for $420 million.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "واشنطن بوست عن مسؤول: البنتاغون يتعامل مع سقوط الطائرة على أنه عملية إسقاط محتملة بصاروخ أرض جو إيراني. وترامب لفوكس نيوز: الطيار في حالة ممتازة ولا أحد يعرف بالضبط ما حدث للطائرة.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "The Washington Post, citing an official: the Pentagon is treating the crash as a possible shoot-down by an Iranian surface-to-air missile. Trump told Fox News: the pilot is in excellent condition and nobody knows exactly what happened to the plane.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
+     "ar": "ترامب في كلمة بمنتدى ريغان للدفاع الوطني: دمرنا القوة الجوية والبحرية الإيرانية و90% من مصانع الأسلحة الإيرانية وأكثر من 13 ألف هدف عسكري، والحصار الاقتصادي كان فعالاً للغاية، ولن نسمح لإيران بامتلاك سلاح نووي.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
+     "en": "Trump, in a speech at the Reagan National Defense Forum: we destroyed Iran's air force and navy, 90% of its weapons factories and more than 13,000 military targets, the economic blockade was very effective, and we will not allow Iran to have a nuclear weapon.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
     },
     {
-     "ar": "ترامب عن نهاية الصراع مع إيران: إنهم في ورطة كبيرة.",
-     "src_ar": "العربية عاجل",
-     "en": "Trump on the end of the conflict with Iran: they are in big trouble.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "ترامب لفوكس نيوز: إيران في ورطة كبيرة وتطلب منا حالياً تقديم خدمات مختلفة، وأريد التأكد من أن أي اتفاق معها سيكون دائماً وإلا فسنضربها مجدداً.",
+     "src_ar": "الجزيرة",
+     "en": "Trump told Fox News: Iran is in big trouble and is now asking us for various kinds of favours, and I want to make sure any deal with it is permanent, or we will strike it again.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "رئيس الأركان الألماني: توغل ثلاثة صواريخ كروز روسية داخل بولندا قبل أسبوعين هجوم ورسالة واضحة موجهة إلى الغرب.",
-     "src_ar": "رويترز",
-     "en": "Germany's chief of staff: three Russian cruise missiles entering Poland two weeks ago were an attack and a clear message to the West.",
-     "src_en": "Reuters"
+     "ar": "نيويورك تايمز عن مسؤول: الأحوال الجوية لم تكن سبب سقوط طائرة إف 16 قرب مضيق هرمز، والطيار بقي في المياه أقل من ساعة قبل أن ينقذه الزورق المسيّر. وفوكس نيوز: لم يتضح بعد ما الذي تسبب في سقوطها.",
+     "src_ar": "الجزيرة، العربية عاجل",
+     "en": "The New York Times, citing an official: weather was not the cause of the F-16 crash near the Strait of Hormuz, and the pilot spent less than an hour in the water before the unmanned boat picked him up. Fox News: the cause is still unclear.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent"
     }
    ]
   },
@@ -46,15 +46,15 @@
    },
    "items": [
     {
-     "ar": "رئيس وزراء إقليم بلوشستان: مسلحون هاجموا موقعاً في مشروع ريكو ديق للنحاس والذهب التابع لشركة باريك ماينينج جنوب شرقي باكستان.",
+     "ar": "رويترز: مسلحون يحتجزون رهائن في مشروع باريك ماينينج في باكستان.",
      "src_ar": "رويترز",
-     "en": "The chief minister of Pakistan's Balochistan province: gunmen attacked a site at Barrick Mining's Reko Diq copper and gold project in the south-east of the province.",
+     "en": "Reuters: militants take hostages at Barrick Mining's project in Pakistan.",
      "src_en": "Reuters"
     },
     {
-     "ar": "واشنطن تحذر شركاتها من الاستثمار في الصين: ستة مراسيم صينية تثير مخاوف مصادرة الأصول وتسريب أسرار الأعمال، وقد تواجه شركات أميركية عقوبات حتى عند التزامها بالقوانين.",
+     "ar": "الملياردير بيل أكمان يتوقع موجة صعود قوية في وول ستريت قبل نهاية 2026، وأن تقود صناديق التحوط الشراء، ويتوقع رفع الفائدة في ديسمبر.",
      "src_ar": "العربية Business",
-     "en": "Washington warns US companies against investing in China: six Chinese decrees raise fears of asset seizures and leaks of business secrets, and US firms could face penalties even when they comply with the laws.",
+     "en": "Billionaire Bill Ackman expects a strong rally on Wall Street before the end of 2026, possibly led by hedge funds buying, and expects an interest rate rise in December.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -66,10 +66,16 @@
    },
    "items": [
     {
-     "ar": "لاعب الزمالك أحمد ربيع بعد الفوز على مولودية الجزائر: نشكر الجماهير الجزائرية على حسن الاستقبال خلال اللقاء.",
-     "src_ar": "في الجول",
-     "en": "Zamalek's Ahmed Rabie after the win over Mouloudia Alger: we thank the Algerian fans for the good welcome during the match.",
-     "src_en": "FilGoal"
+     "ar": "باريس سان جيرمان يسجل هدفين في أول 30 دقيقة ويفوز 2-0 على مضيفه تولوز في الدوري الفرنسي.",
+     "src_ar": "رويترز",
+     "en": "Paris Saint-Germain score twice in the first 30 minutes and win 2-0 at Toulouse in the French league.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "ميشيل بلاتيني يرفع دعوى مدنية ضد الفيفا في مرسيليا يطالب فيها بتعويض عن خسائر يقول إنه تكبدها.",
+     "src_ar": "رويترز",
+     "en": "Michel Platini files a civil suit against FIFA in Marseille seeking compensation for losses he says he suffered.",
+     "src_en": "Reuters"
     }
    ]
   }
