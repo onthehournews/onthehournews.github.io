@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T01:00",
+ "id": "2026-12-06T02:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "1:00 AM",
- "cairo": "11:00 PM",
+ "uae": "2:00 AM",
+ "cairo": "12:00 AM",
  "sections": [
   {
    "title": {
@@ -14,52 +14,40 @@
    },
    "items": [
     {
-     "ar": "انهيار جزئي لعقار قديم في الورديان بالإسكندرية دون إصابات، وهو الثاني خلال 24 ساعة بالتزامن مع نوة قاسم.",
+     "ar": "وزارة التموين: الإعلان عن تفاصيل التحول من الدعم العيني إلى النقدي وقيمة الدعم قبل نهاية الشهر الجاري، بحسب المتحدث الرسمي باسم الوزارة.",
      "src_ar": "العربية مصر",
-     "en": "Partial collapse of an old building in Alexandria's Wardian district with no injuries, the second within 24 hours as the Qasim storm hits.",
+     "en": "Egypt's Supply Ministry: details of the shift from in-kind to cash subsidies, and the subsidy value, will be announced before the end of this month, according to the ministry's spokesman.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "القيادة المركزية الأمريكية تعلن عبور المدمرة \"جون بول جونز\" مياه بحر العرب لدعم العمليات العسكرية الجارية في الشرق الأوسط.",
+     "ar": "وول ستريت جورنال: الولايات المتحدة تحقق في احتمال سقوط مقاتلة \"إف-16\" قرب إيران بنيران صديقة.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "Wall Street Journal: the United States is investigating the possibility that an F-16 fighter went down near Iran from friendly fire.",
+     "src_en": "Sky News Arabia Urgent"
+    },
+    {
+     "ar": "الناطق باسم القوات الحكومية اليمنية: استهدفنا تحشيدات وعربة قتالية ومخزناً للأسلحة والذخيرة وقيادات ميدانية للحوثيين ضمن عملية \"فجر اليمن\".",
      "src_ar": "الجزيرة",
-     "en": "US Central Command announces the destroyer USS John Paul Jones has crossed the Arabian Sea in support of ongoing military operations in the Middle East.",
+     "en": "Spokesman for Yemeni government forces: we targeted Houthi gatherings, a combat vehicle, a weapons and ammunition depot and field commanders as part of the \"Fajr Al-Yemen\" operation.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "التحالف يعلن تدمير منصتي إطلاق صواريخ باليستية في صنعاء وذمار، قال إنهما استخدمتا في الاعتداء على جازان والرياض.",
+     "ar": "رئيس جمهورية سنغافورة يصل إلى سلطنة عُمان في زيارة دولة تستغرق ثلاثة أيام.",
+     "src_ar": "مركز الأخبار",
+     "en": "Singapore's president arrives in Oman for a three-day state visit.",
+     "src_en": "News Center"
+    },
+    {
+     "ar": "إعلام إسرائيلي: نواب منشقون عن كتلة بينيت ينضمون إلى حزب \"يشار\" بزعامة آيزنكوت، وعدد مقاعده في الكنيست يرتفع إلى 27 بالتساوي مع الليكود.",
      "src_ar": "الجزيرة، العربية عاجل",
-     "en": "The coalition announces the destruction of two ballistic missile launch platforms in Sanaa and Dhamar, which it says were used in attacks on Jazan and Riyadh.",
+     "en": "Israeli media: MKs who split from Bennett's bloc join the Yashar party led by Eisenkot, lifting its Knesset seats to 27, level with Likud.",
      "src_en": "Al Jazeera, Al Arabiya Urgent"
     },
     {
-     "ar": "13 جامعة إماراتية ضمن تصنيف \"كيو إس ستارز\" العالمي.",
-     "src_ar": "الإمارات اليوم",
-     "en": "13 UAE universities make the global QS Stars rating.",
-     "src_en": "Emirates Al Youm"
-    },
-    {
-     "ar": "ألمانيا تتهم روسيا بتكثيف التخريب والتجسس في أوروبا لإضعاف الاتحاد الأوروبي والناتو، وتحذر من دلالات توغل صواريخ روسية في بولندا.",
+     "ar": "قوى الأمن الداخلي اللبنانية: إصابة 3 ضباط و26 عنصراً بعد إلقاء محتجين قنبلتين هجوميتين عليهم في بيروت.",
      "src_ar": "الجزيرة",
-     "en": "Germany accuses Russia of stepping up sabotage and espionage in Europe to weaken the EU and NATO, and warns of the implications of Russian missiles entering Poland.",
+     "en": "Lebanon's Internal Security Forces: 3 officers and 26 members injured after protesters threw two grenades at them in Beirut.",
      "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "ممثل مجلس السلام في غزة يحذّر من انهيار مسار اتفاق وقف إطلاق النار.",
-     "src_ar": "الجزيرة",
-     "en": "The Board of Peace representative for Gaza warns that the ceasefire agreement track could collapse.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "رئيس الإعلام الأمني العراقي للعربية: بغداد باتت خالية من القوات العسكرية لأول مرة منذ 20 عاماً، ولا نية لخطوات عسكرية ضد إقليم كردستان.",
-     "src_ar": "العربية عاجل",
-     "en": "Iraq's security media chief tells Al Arabiya: Baghdad is free of military forces for the first time in 20 years, and there is no intention of military steps against the Kurdistan region.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "مستشفى في روما: والد إيلون ماسك في العناية المركزة بعد نوبة إقفارية عابرة يشتبه بها.",
-     "src_ar": "رويترز",
-     "en": "A Rome hospital says Elon Musk's father is in intensive care after a suspected transient ischemic attack.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -70,9 +58,15 @@
    },
    "items": [
     {
-     "ar": "حصة العمال من الدخل الأمريكي تهبط إلى 49.6%، في سابقة تاريخية منذ 1929، فيما تستحوذ أرباح الشركات على حصة قياسية.",
+     "ar": "الفدرالي الأمريكي يعقد اجتماعه الأخير في 2026 يومي 8 و9 ديسمبر، و93 خبيراً اقتصادياً استطلعت رويترز آراءهم يتوقعون رفع الفائدة 25 نقطة أساس.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "The US Federal Reserve holds its last meeting of 2026 on 8 and 9 December, and 93 economists polled by Reuters expect a 25 basis point rate rise.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "الذهب قرب 3660 دولاراً بعد ارتفاع 1.4%، مع عودة المستثمرين إليه بعد اهتزاز وول ستريت بسبب الذكاء الاصطناعي.",
      "src_ar": "العربية Business",
-     "en": "Workers' share of US income falls to 49.6%, a first since 1929, as corporate profits take a record share.",
+     "en": "Gold is near $3,660 after a 1.4% rise, as investors return to it after AI shook Wall Street.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -84,10 +78,16 @@
    },
    "items": [
     {
-     "ar": "برشلونة يتقدم على سيلتا فيجو 1-0 بهدف جافي عند نهاية الشوط الأول.",
+     "ar": "في الظهور الأول ليس توروب مع يونيون برلين بعد رحيله عن الأهلي: يونيون يخسر 2-1 أمام هامبورج في الجولة 12 من الدوري الألماني.",
      "src_ar": "في الجول",
-     "en": "Barcelona lead Celta Vigo 1-0 at half-time through a goal from Gavi.",
+     "en": "In Jess Thorup's first game with Union Berlin after leaving Al Ahly, Union lose 2-1 to Hamburg in round 12 of the Bundesliga.",
      "src_en": "FilGoal"
+    },
+    {
+     "ar": "إنتر ميلان يتعادل 4-4 مع مضيفه فروزينوني الصاعد حديثاً في الدوري الإيطالي بعد هدفين متأخرين.",
+     "src_ar": "رويترز",
+     "en": "Inter Milan draw 4-4 away at newly promoted Frosinone in Serie A after two late goals.",
+     "src_en": "Reuters"
     }
    ]
   }
