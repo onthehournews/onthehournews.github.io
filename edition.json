@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T08:00",
+ "id": "2026-12-05T09:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "8:00 AM",
- "cairo": "6:00 AM",
+ "uae": "9:00 AM",
+ "cairo": "7:00 AM",
  "sections": [
   {
    "title": {
@@ -14,16 +14,22 @@
    },
    "items": [
     {
-     "ar": "القيادة المركزية الأمريكية: أنقذنا طيار المقاتلة إف 16 بنجاح بعدما قفز منها قرب سواحل سلطنة عُمان، وهو بحالة جيدة، وأسباب الحادث لا تزال قيد التحقيق.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "US Central Command: the F-16 pilot was rescued after ejecting near the coast of Oman and is in good condition, and the cause of the incident is still under investigation.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
+     "ar": "ترامب: حرب إيران ستنتهي قبل نهاية ولايتي الرئاسية.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Trump: the Iran war will end before the end of my term.",
+     "src_en": "Emarat Al Youm"
     },
     {
-     "ar": "التحالف: الدفاع الجوي اعترض ودمر طائرة مسيّرة أطلقتها ميليشيا الحوثي باتجاه منطقة الرياض. ورويترز: السعودية دمرت صاروخاً باليستياً أطلقه الحوثيون باتجاه المنطقة.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل، رويترز",
-     "en": "The coalition says air defences intercepted and destroyed a drone launched by the Houthi militia towards the Riyadh region. Reuters: Saudi Arabia destroyed a ballistic missile launched by the Houthis towards the region.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent, Reuters"
+     "ar": "ترامب يعين مايكل والتس سفير الولايات المتحدة لدى الأمم المتحدة متحدثاً باسم البيت الأبيض اعتباراً من مطلع يناير، ويقول إنه سيعلن عن بديله في الأمم المتحدة في الوقت المناسب.",
+     "src_ar": "رويترز، العربية عاجل",
+     "en": "Trump names Michael Waltz, US ambassador to the United Nations, as White House press secretary from the start of January, and says he will announce a replacement at the UN in due course.",
+     "src_en": "Reuters, Al Arabiya Urgent"
+    },
+    {
+     "ar": "إضراب عام في إيطاليا يشمل النقل والتعليم والصحة احتجاجاً على غلاء المعيشة.",
+     "src_ar": "الجزيرة",
+     "en": "A general strike in Italy covering transport, education and health protests the high cost of living.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -34,22 +40,10 @@
    },
    "items": [
     {
-     "ar": "واردات الصين من الذهب بلغت 209 مليارات دولار في أول 10 أشهر من 2026، ولولاها كان الفائض التجاري الصيني تجاوز تريليون دولار في سبتمبر بدلاً من أكتوبر.",
-     "src_ar": "العربية Business",
-     "en": "China's gold imports reached $209 billion in the first 10 months of 2026, and without them China's trade surplus would have passed $1 trillion in September rather than October.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "رويترز: شركة إن آر جي إنرجي تكشف عن اختراق بيانات طال عملاء لها.",
-     "src_ar": "رويترز",
-     "en": "Reuters: NRG Energy discloses a data breach affecting customers.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "رويترز: غوغل وموزيلا تتجهان للتخلي عن معيار تشفير واسع الاستخدام بعد تحذير من وكالة الأمن القومي الأمريكية.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Google and Mozilla move to ditch a widely used cryptographic standard after an NSA warning.",
-     "src_en": "Reuters"
+     "ar": "سي إن بي سي عربية: محضر استجواب مغلق لرئيس إنفيديا جنسن هوانغ يظهر أنه أجاب بعبارة \"لا أتذكر\" نحو 140 مرة و\"لا أعرف\" أكثر من 120 مرة.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "CNBC Arabia: the transcript of a closed-door questioning of Nvidia CEO Jensen Huang shows he answered \"I don't recall\" about 140 times and \"I don't know\" more than 120 times.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -60,9 +54,9 @@
    },
    "items": [
     {
-     "ar": "معتمد جمال مدرب الزمالك: الزمالك يضع عينه على النهائي في أي بطولة.",
+     "ar": "الزمالك يحقق سابقة تاريخية في مجموعات دوري أبطال أفريقيا بعد فوزه على مولودية الجزائر.",
      "src_ar": "يلا كورة",
-     "en": "Zamalek coach Moatamad Gamal: Zamalek has its eye on the final in any tournament.",
+     "en": "Zamalek set a historic first in the CAF Champions League group stage after beating Mouloudia Alger.",
      "src_en": "Yallakora"
     }
    ]
