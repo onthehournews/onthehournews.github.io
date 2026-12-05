@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T20:00",
+ "id": "2026-12-05T21:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "8:00 PM",
- "cairo": "6:00 PM",
+ "uae": "9:00 PM",
+ "cairo": "7:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,40 @@
    },
    "items": [
     {
-     "ar": "عراقجي: إيران مستعدة للعودة إلى الدبلوماسية مع الولايات المتحدة إذا وافقت واشنطن على إجراءات تطالب بها طهران، وقال إن المرشد الإيراني غير متاح لأسباب أمنية لكنه على اطلاع بمجريات الأمور في إيران.",
-     "src_ar": "رويترز، مركز الأخبار، الجزيرة",
-     "en": "Araghchi: Iran is ready to return to diplomacy with the United States if Washington agrees to measures Tehran is demanding. He said Iran's supreme leader is unavailable for security reasons but is kept informed of developments in Iran.",
-     "src_en": "Reuters, News Center, Al Jazeera"
+     "ar": "محافظ الإسكندرية أيمن عطية يقرر تعطيل الدراسة غداً الأحد لاستمرار عدم استقرار الطقس.",
+     "src_ar": "العربية مصر",
+     "en": "Alexandria governor Ayman Attia decides to suspend classes tomorrow, Sunday, because of continued unstable weather.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "غارات جوية تستهدف شركة النفط اليمنية في محطة الصباحة غرب صنعاء بعد إنذار التحالف بإخلاء الموقع، وسط أنباء عن انفجارات في غرب العاصمة اليمنية.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "Air strikes hit the Yemen Petroleum Company at the Sabaha station west of Sanaa after the coalition's warning to evacuate the site, amid reports of explosions in the west of the Yemeni capital.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
+     "ar": "إصابات بين قوات الأمن في بيروت بقنبلة صوتية أطلقها مناصرو حزب الله، أثناء محاولة فتح طريق بشارة الخوري.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
+     "en": "Security personnel are injured in Beirut by a stun grenade thrown by Hezbollah supporters, during an attempt to reopen Bechara el-Khoury road.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
     },
     {
-     "ar": "نعيم قاسم يصف المرحلة في لبنان بـ\"المعركة الوجودية\" ويتهم الحكومة بالخضوع للضغوط الأمريكية والإسرائيلية، ويعتبر إحالة ملف ضهر البيدر إلى المجلس العدلي استجابة لطلب أمريكي صريح، ويتعهد بمزيد من الاحتجاجات.",
-     "src_ar": "الجزيرة، رويترز",
-     "en": "Naim Qassem describes the current stage in Lebanon as an \"existential battle\" and accuses the government of yielding to US and Israeli pressure. He calls the referral of the Dahr el-Baidar file to the Judicial Council a response to an explicit US request, and vows more protests.",
-     "src_en": "Al Jazeera, Reuters"
+     "ar": "رئيس وزراء لبنان رداً على نعيم قاسم: قرار حظر أنشطة حزب الله وحصر السلاح قانوني ودستوري.",
+     "src_ar": "العربية عاجل",
+     "en": "Lebanon's prime minister, replying to Naim Qassem: the decision to ban Hezbollah's activities and restrict weapons to the state is legal and constitutional.",
+     "src_en": "Al Arabiya Urgent"
     },
     {
-     "ar": "وزير الدولة القطري لشؤون الطاقة سعد بن شريدة الكعبي في منتدى الدوحة: 2026 هو العام الأصعب في تاريخ قطاع الطاقة بالمنطقة.",
-     "src_ar": "الجزيرة",
-     "en": "Qatar's Minister of State for Energy Affairs Saad al-Kaabi at the Doha Forum: 2026 is the hardest year in the history of the region's energy sector.",
-     "src_en": "Al Jazeera"
+     "ar": "القوات المسلحة اليمنية: نفذنا 553 عملية استهداف دقيقة ضد ميليشيا الحوثي في الساعات الأخيرة، وتحييد 121 من قياداتها وعناصرها.",
+     "src_ar": "العربية عاجل",
+     "en": "Yemeni armed forces: we carried out 553 precise targeting operations against the Houthi militia in recent hours, neutralizing 121 of its leaders and members.",
+     "src_en": "Al Arabiya Urgent"
     },
     {
-     "ar": "30 شخصاً على الأقل قتلوا وأُحرقت عشرات المنازل في هجمات مسلحين على قرى بولاية بلاتو وسط نيجيريا، بحسب رابطة شبان.",
+     "ar": "12 قتيلاً على الأقل في هجمات روسية على أوكرانيا خلال الليل ويوم السبت، بحسب مسؤولين أوكرانيين.",
      "src_ar": "رويترز",
-     "en": "At least 30 people were killed and dozens of homes burned when gunmen attacked villages in Nigeria's central Plateau state, a youth group says.",
+     "en": "At least 12 people killed in Russian attacks on Ukraine overnight and on Saturday, Ukrainian officials say.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "إندبندنت تكشف عن 25 سفينة على الأقل عالقة في مضيق هرمز بعدما أجبر التصعيد العسكري والحصار البحري أطقمها على مغادرتها.",
+     "src_ar": "الجزيرة",
+     "en": "The Independent reveals at least 25 ships stranded in the Strait of Hormuz after military escalation and the naval blockade forced their crews to leave them.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -52,16 +58,16 @@
    },
    "items": [
     {
-     "ar": "البنك الدولي يستهدف حزمة تمويل بقيمة 100 مليار دولار لدعم 78 من أفقر دول العالم خلال الفترة من يوليو 2028 إلى يونيو 2031.",
-     "src_ar": "رويترز، سي إن بي سي عربية",
-     "en": "The World Bank targets a $100 billion financing package to support 78 of the world's poorest countries from July 2028 to June 2031.",
-     "src_en": "Reuters, CNBC Arabia"
+     "ar": "مصلحة الجمارك المصرية تمدد العمل بالاستثناء الممنوح لشحنات الترانزيت العابرة من وإلى مصر من شرط الحصول على الرقم التعريفي المسبق.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Egypt's Customs Authority extends the exemption granted to transit shipments to and from Egypt from the requirement to obtain the advance identification number.",
+     "src_en": "Al Sharq Bloomberg Egypt"
     },
     {
-     "ar": "بيتكوين تنخفض 13.8% إلى 41,399 دولاراً.",
-     "src_ar": "رويترز",
-     "en": "Bitcoin is down 13.8% at $41,399.",
-     "src_en": "Reuters"
+     "ar": "شركة ترمب الإعلامية تبيع جزءاً من بيتكوين وتسدد ديوناً بـ883.5 مليون دولار بعد ضغوط من الدائنين.",
+     "src_ar": "العربية Business",
+     "en": "Trump Media sells part of its bitcoin and repays $883.5 million in debt after pressure from creditors.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -72,22 +78,16 @@
    },
    "items": [
     {
-     "ar": "محمد الشناوي: لا توجد مباريات سهلة، وتعودنا على احترام الجميع.",
+     "ar": "طبيب الأهلي: طاهر محمد طاهر يعاني من إعياء وارتفاع في درجة الحرارة.",
      "src_ar": "في الجول",
-     "en": "Mohamed El Shenawy: there are no easy matches, and we are used to respecting everyone.",
+     "en": "Al Ahly doctor: Taher Mohamed Taher is suffering from exhaustion and a high temperature.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "مانشستر يونايتد يصل إلى ملعب أولد ترافورد استعداداً لمواجهة كوفنتري سيتي في الدوري الإنجليزي الممتاز، بعد تأجيل موعد انطلاق المباراة.",
-     "src_ar": "beIN سبورتس",
-     "en": "Manchester United arrive at Old Trafford for the Premier League match against Coventry City, after the kickoff time was postponed.",
-     "src_en": "beIN SPORTS"
-    },
-    {
-     "ar": "إسحاق حجار سائق ريد بُل يحجز أول مركز انطلاق في مسيرته بالفورمولا 1 بعد تصدره التجارب التأهيلية لجائزة أبوظبي الكبرى.",
-     "src_ar": "beIN سبورتس",
-     "en": "Red Bull's Isack Hadjar takes the first pole position of his Formula 1 career after topping qualifying for the Abu Dhabi Grand Prix.",
-     "src_en": "beIN SPORTS"
+     "ar": "انطلاق مباراة مانشستر يونايتد وكوفنتري سيتي، وكونيا يسجل هدفين في الدقيقتين 8 و10.",
+     "src_ar": "في الجول",
+     "en": "Manchester United vs Coventry City kicks off, and Cunha scores twice, in the 8th and 10th minutes.",
+     "src_en": "FilGoal"
     }
    ]
   }
