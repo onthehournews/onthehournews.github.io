@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T13:00",
+ "id": "2026-12-05T14:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "1:00 PM",
- "cairo": "11:00 AM",
+ "uae": "2:00 PM",
+ "cairo": "12:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,34 @@
    },
    "items": [
     {
-     "ar": "هيئة عمليات التجارة البحرية البريطانية: مقذوف لا تعرف طبيعته أصاب ناقلة على بعد 18 ميلاً بحرياً شرقي الفجيرة في الإمارات وأدى إلى حريق جرى إخماده، وجميع أفراد الطاقم بخير ولا تقارير عن آثار بيئية.",
-     "src_ar": "رويترز، العربية عاجل، سي إن بي سي عربية",
-     "en": "The UK Maritime Trade Operations authority: a projectile of unknown nature hit a tanker 18 nautical miles east of Fujairah in the UAE and started a fire that was later put out. All crew are safe and there are no reports of environmental impact.",
-     "src_en": "Reuters, Al Arabiya Urgent, CNBC Arabia"
+     "ar": "وزير الخارجية المصري بدر عبد العاطي يلتقي نظيره الإيراني عباس عراقجي على هامش منتدى الدوحة، لبحث تطورات الأوضاع الإقليمية والجهود الدبلوماسية الرامية إلى احتواء التوتر.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's foreign minister Badr Abdelatty meets his Iranian counterpart Abbas Araghchi on the sidelines of the Doha Forum to discuss regional developments and diplomatic efforts to contain tension.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "التحالف بقيادة السعودية: الرصيف البحري في ميناء فرسان تعرض لهجوم بصاروخ باليستي أطلقه الحوثيون، وأحدث أضراراً مادية محدودة دون إصابات، واعتداءات الميليشيا على المدنيين سيتم الرد عليها.",
-     "src_ar": "رويترز، سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "The Saudi-led coalition: the naval pier at Farasan port was hit by a ballistic missile launched by the Houthis, causing limited material damage and no injuries, and the militia's attacks on civilians will be answered.",
-     "src_en": "Reuters, Sky News Arabia Urgent, Al Arabiya Urgent"
+     "ar": "رئيس مجلس الوزراء وزير الخارجية القطري يؤكد في منتدى الدوحة استمرار الوساطة بين واشنطن وطهران رغم العراقيل، وغوتيريش يشيد بدور الدوحة الدبلوماسي في بناء الثقة ويحذر من توسع الصراع في المنطقة.",
+     "src_ar": "الجزيرة",
+     "en": "Qatar's prime minister and foreign minister affirms at the Doha Forum that mediation between Washington and Tehran continues despite obstacles, and Guterres praises Doha's diplomatic role in building trust and warns of the conflict expanding in the region.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزير الخارجية الأردني في منتدى الدوحة: يجب التوصل إلى حل للصراع بين الولايات المتحدة وإيران لأن عواقبه مدمرة، والثقة يمكن بناؤها عبر محادثات شفافة ومفتوحة مع إيران.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "Jordan's foreign minister at the Doha Forum: a solution must be found to the conflict between the United States and Iran because its consequences are devastating, and trust can be built through transparent, open talks with Iran.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent"
+     "ar": "وزير الطاقة القطري: تمديد حالة القوة القاهرة لشركة قطر للطاقة بشكل دوري وفقاً للوضع في مضيق هرمز، وتأجيل أعمال إنشاء حقل الشمال الغربي بسبب تعذر استيراد المعدات، مع خسائر بمليارات الدولارات جراء تعطل الملاحة.",
+     "src_ar": "الجزيرة، سي إن بي سي عربية، رويترز",
+     "en": "Qatar's energy minister: the force majeure for QatarEnergy will be extended periodically according to the situation in the Strait of Hormuz, and construction work on the North West field is delayed because equipment cannot be imported, with losses in the billions of dollars from disrupted navigation.",
+     "src_en": "Al Jazeera, CNBC Arabia, Reuters"
     },
     {
-     "ar": "مديرة جهاز الاستخبارات البريطاني إم آي 6: لسنا في مسار حتمي نحو الحرب، وبريطانيا لا ترغب في إلحاق هزيمة استراتيجية بروسيا، ونتابع مخاطر ناشئة عن الذكاء الاصطناعي قد تكون كارثية.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "The head of Britain's MI6: we are not on an inevitable path to war, Britain does not want to inflict a strategic defeat on Russia, and we are tracking emerging AI risks that could be catastrophic.",
-     "src_en": "Sky News Arabia Urgent"
+     "ar": "رئيسة جهاز الاستخبارات البريطاني إم آي 6: أنشطة إيران قد تؤدي إلى تجدد الحرب في المنطقة.",
+     "src_ar": "الجزيرة",
+     "en": "The head of Britain's MI6: Iran's activities could lead to a renewed war in the region.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "باكستان: مقتل 5 وإصابة 14 خلال عملية تحرير رهائن في منجم للذهب والنحاس في بلوشستان، ومقتل 3 من المسلحين.",
-     "src_ar": "الإمارات اليوم، العربية عاجل",
-     "en": "Pakistan: 5 killed and 14 injured during an operation to free hostages at a gold and copper mine in Balochistan, and 3 of the militants were killed.",
-     "src_en": "Emarat Al Youm, Al Arabiya Urgent"
-    },
-    {
-     "ar": "رويترز: حريق شاحنة يقتل 26 شخصاً في نفق سريع بمقاطعة فوجيان الصينية، وفق التلفزيون المركزي.",
-     "src_ar": "رويترز",
-     "en": "Reuters: a truck fire kills 26 people in a highway tunnel in China's Fujian province, according to state television CCTV.",
-     "src_en": "Reuters"
+     "ar": "وزير الخارجية التركي هاكان فيدان في منتدى الدوحة: دول المنطقة توصلت إلى قناعة بضرورة تحمل مسؤولية أمنها واستقرارها دون انتظار أطراف خارجية مهيمنة.",
+     "src_ar": "الجزيرة",
+     "en": "Turkey's foreign minister Hakan Fidan at the Doha Forum: the region's countries have reached a conviction that they must take responsibility for their security and stability without waiting for dominant external powers.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -58,16 +52,16 @@
    },
    "items": [
     {
-     "ar": "الشرق بلومبرغ مصر: بي إنفستمنتس المصرية تؤسس شركة قابضة للتعليم برأسمال 3 مليارات جنيه.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Asharq Bloomberg Egypt: Egypt's B Investments sets up an education holding company with capital of 3 billion pounds.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "الصين تكبح صعود اليوان بعد بلوغه أعلى مستوى في 4 سنوات: المركزي يرفع الاحتياطي الإلزامي للعملات الأجنبية من 4% إلى 6% لإبطاء ارتفاع العملة الذي يضغط على أرباح المصدرين.",
+     "src_ar": "العربية Business",
+     "en": "China curbs the yuan's rise after it hit a 4-year high: the central bank raises the foreign-currency reserve requirement from 4% to 6% to slow the currency's climb, which is squeezing exporters' profits.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "رويترز عن نيكاي: اليابان تدرس برنامج دعم للأسر بقيمة تصل إلى 18.8 مليار دولار سنوياً.",
-     "src_ar": "رويترز",
-     "en": "Reuters, citing Nikkei: Japan is considering a household support programme worth up to $18.8 billion a year.",
-     "src_en": "Reuters"
+     "ar": "سي إن بي سي عربية: \"صناعات قطر\" توقف صفقة الاستحواذ على \"فولاذ\" البحرينية.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "CNBC Arabia: Qatar Industries halts its acquisition deal for Bahrain's Foulad.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -78,16 +72,22 @@
    },
    "items": [
     {
-     "ar": "450 دقيقة وهدف وحيد في شباكه.. كيف فرض معتمد جمال تفوقه على الأندية الجزائرية؟",
-     "src_ar": "يلا كورة",
-     "en": "450 minutes and a single goal in his net: how Moatamad Gamal imposed his superiority over the Algerian clubs.",
-     "src_en": "Yallakora"
+     "ar": "تصويت المصريين في جوائز كاف 2026: حكيمي في صدارة اختيارات حسام حسن ومحمد صلاح والصحفي عمرو فهمي لأفضل لاعب في إفريقيا.",
+     "src_ar": "في الجول، يلا كورة",
+     "en": "The Egyptians' votes in the CAF 2026 awards: Hakimi tops the picks of Hossam Hassan, Mohamed Salah and journalist Amr Fahmy for Africa's best player.",
+     "src_en": "FilGoal, Yallakora"
     },
     {
-     "ar": "مباريات اليوم السبت: صدام تشيلسي وليفربول، وبرشلونة يستهدف تعزيز الصدارة أمام سيلتا فيجو.",
-     "src_ar": "يلا كورة",
-     "en": "Today's Saturday matches: Chelsea against Liverpool, and Barcelona aim to strengthen their lead against Celta Vigo.",
-     "src_en": "Yallakora"
+     "ar": "حصاد مصر في جوائز كاف 2026: الفراعنة في المركز الرابع، مع مفاجأتي حمزة عبد الكريم وتريزيجيه.",
+     "src_ar": "يلا كورة، في الجول",
+     "en": "Egypt's harvest at the CAF 2026 awards: the Pharaohs finish fourth, with surprises from Hamza Abdel Karim and Trezeguet.",
+     "src_en": "Yallakora, FilGoal"
+    },
+    {
+     "ar": "منتخب الإمارات يحصد ذهبية كأس رئيس الاتحاد الدولي للملاكمة.",
+     "src_ar": "الإمارات اليوم",
+     "en": "The UAE national team wins gold at the International Federation President's Cup in boxing.",
+     "src_en": "Emarat Al Youm"
     }
    ]
   }
