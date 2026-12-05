@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T12:00",
+ "id": "2026-12-05T13:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "12:00 PM",
- "cairo": "10:00 AM",
+ "uae": "1:00 PM",
+ "cairo": "11:00 AM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,40 @@
    },
    "items": [
     {
-     "ar": "مصر تعيد 11 بحاراً بعد غرق سفينة قبالة السواحل الكوبية.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt brings home 11 sailors after a ship sank off the coast of Cuba.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "هيئة عمليات التجارة البحرية البريطانية: مقذوف لا تعرف طبيعته أصاب ناقلة على بعد 18 ميلاً بحرياً شرقي الفجيرة في الإمارات وأدى إلى حريق جرى إخماده، وجميع أفراد الطاقم بخير ولا تقارير عن آثار بيئية.",
+     "src_ar": "رويترز، العربية عاجل، سي إن بي سي عربية",
+     "en": "The UK Maritime Trade Operations authority: a projectile of unknown nature hit a tanker 18 nautical miles east of Fujairah in the UAE and started a fire that was later put out. All crew are safe and there are no reports of environmental impact.",
+     "src_en": "Reuters, Al Arabiya Urgent, CNBC Arabia"
     },
     {
-     "ar": "وسائل إعلام رسمية إيرانية: البحرية التابعة للحرس الثوري تعلن الاستيلاء على سفينة أمريكية غير مأهولة خلال الليل في عملية استخباراتية وعسكرية.",
-     "src_ar": "رويترز، سكاي نيوز عربية-عاجل",
-     "en": "Iranian state media: the Revolutionary Guards navy says it seized an unmanned American vessel overnight in an intelligence and military operation.",
-     "src_en": "Reuters, Sky News Arabia Urgent"
+     "ar": "التحالف بقيادة السعودية: الرصيف البحري في ميناء فرسان تعرض لهجوم بصاروخ باليستي أطلقه الحوثيون، وأحدث أضراراً مادية محدودة دون إصابات، واعتداءات الميليشيا على المدنيين سيتم الرد عليها.",
+     "src_ar": "رويترز، سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "The Saudi-led coalition: the naval pier at Farasan port was hit by a ballistic missile launched by the Houthis, causing limited material damage and no injuries, and the militia's attacks on civilians will be answered.",
+     "src_en": "Reuters, Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "الجيش الإيراني يقول إن مقاتلة إف 16 أُسقطت بواسطة طائرة أمريكية أخرى، بعدما نقلت وكالة مهر أن دفاعاته الجوية أسقطتها.",
-     "src_ar": "سكاي نيوز عربية-عاجل، رويترز",
-     "en": "The Iranian army says the F-16 was shot down by another American aircraft, after the Mehr agency reported that its air defences brought it down.",
-     "src_en": "Sky News Arabia Urgent, Reuters"
-    },
-    {
-     "ar": "مسؤول باكستاني: نحو 24 شخصاً لا يزالون محتجزين في منجم ريكو ديك للذهب، ومقتل عنصر أمن و4 مدنيين، وتأمين أكثر من 950 شخصاً بينهم أجانب.",
-     "src_ar": "العربية عاجل",
-     "en": "A Pakistani official: about 24 people are still held at the Reko Diq gold mine, one security officer and four civilians have been killed, and more than 950 people, including foreigners, have been brought to safety.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "منتدى الدوحة: رئيس الوزراء وزير الخارجية القطري يؤكد أن أمن الدول مترابط ولا ينفصل عن أمن جيرانها، وأن الوساطة ركن ثابت في السياسة الخارجية القطرية.",
-     "src_ar": "الجزيرة",
-     "en": "Doha Forum: Qatar's prime minister and foreign minister says the security of states is interlinked and cannot be separated from that of their neighbours, and that mediation is a constant pillar of Qatari foreign policy.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "غوتيريش في منتدى الدوحة: القضية الفلسطينية قضية مركزية، ولا سلام في الشرق الأوسط دون دولة فلسطينية، ويؤكد أهمية تأمين حرية الملاحة في مضيق هرمز.",
+     "ar": "وزير الخارجية الأردني في منتدى الدوحة: يجب التوصل إلى حل للصراع بين الولايات المتحدة وإيران لأن عواقبه مدمرة، والثقة يمكن بناؤها عبر محادثات شفافة ومفتوحة مع إيران.",
      "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "Guterres at the Doha Forum: the Palestinian issue is central, there is no peace in the Middle East without a Palestinian state, and he stresses the importance of securing freedom of navigation in the Strait of Hormuz.",
+     "en": "Jordan's foreign minister at the Doha Forum: a solution must be found to the conflict between the United States and Iran because its consequences are devastating, and trust can be built through transparent, open talks with Iran.",
      "src_en": "Al Jazeera, Sky News Arabia Urgent"
     },
     {
-     "ar": "وزارة الدفاع الروسية: استهدفنا سفينة شحن في البحر الأسود كانت تنقل إمدادات عسكرية لأوكرانيا.",
+     "ar": "مديرة جهاز الاستخبارات البريطاني إم آي 6: لسنا في مسار حتمي نحو الحرب، وبريطانيا لا ترغب في إلحاق هزيمة استراتيجية بروسيا، ونتابع مخاطر ناشئة عن الذكاء الاصطناعي قد تكون كارثية.",
      "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "Russia's Defence Ministry: we struck a cargo ship in the Black Sea that was carrying military supplies to Ukraine.",
+     "en": "The head of Britain's MI6: we are not on an inevitable path to war, Britain does not want to inflict a strategic defeat on Russia, and we are tracking emerging AI risks that could be catastrophic.",
      "src_en": "Sky News Arabia Urgent"
+    },
+    {
+     "ar": "باكستان: مقتل 5 وإصابة 14 خلال عملية تحرير رهائن في منجم للذهب والنحاس في بلوشستان، ومقتل 3 من المسلحين.",
+     "src_ar": "الإمارات اليوم، العربية عاجل",
+     "en": "Pakistan: 5 killed and 14 injured during an operation to free hostages at a gold and copper mine in Balochistan, and 3 of the militants were killed.",
+     "src_en": "Emarat Al Youm, Al Arabiya Urgent"
+    },
+    {
+     "ar": "رويترز: حريق شاحنة يقتل 26 شخصاً في نفق سريع بمقاطعة فوجيان الصينية، وفق التلفزيون المركزي.",
+     "src_ar": "رويترز",
+     "en": "Reuters: a truck fire kills 26 people in a highway tunnel in China's Fujian province, according to state television CCTV.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -64,15 +58,15 @@
    },
    "items": [
     {
-     "ar": "رويترز: وثيقة تظهر أن أرامكو السعودية خفضت أسعار النفط الخام لعملائها الآسيويين في يناير مقارنة بديسمبر.",
-     "src_ar": "رويترز",
-     "en": "Reuters: a document shows Saudi Aramco cut crude oil prices for its Asian customers for January compared with December.",
-     "src_en": "Reuters"
+     "ar": "الشرق بلومبرغ مصر: بي إنفستمنتس المصرية تؤسس شركة قابضة للتعليم برأسمال 3 مليارات جنيه.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Asharq Bloomberg Egypt: Egypt's B Investments sets up an education holding company with capital of 3 billion pounds.",
+     "src_en": "Asharq Bloomberg Egypt"
     },
     {
-     "ar": "رويترز: تي إس إم سي تقول إنها لم تزد استثماراتها في مصنعها في أريزونا.",
+     "ar": "رويترز عن نيكاي: اليابان تدرس برنامج دعم للأسر بقيمة تصل إلى 18.8 مليار دولار سنوياً.",
      "src_ar": "رويترز",
-     "en": "Reuters: TSMC says it has not increased its investment in its Arizona factory.",
+     "en": "Reuters, citing Nikkei: Japan is considering a household support programme worth up to $18.8 billion a year.",
      "src_en": "Reuters"
     }
    ]
@@ -84,10 +78,16 @@
    },
    "items": [
     {
-     "ar": "سان أنطونيو سبيرز يتقدم إلى قبل نهائي كأس دوري كرة السلة الأمريكي للمحترفين بفوزه 129-122 على مضيفه دالاس مافريكس في دور الثمانية.",
-     "src_ar": "رويترز",
-     "en": "The San Antonio Spurs advance to the NBA Cup semi-finals with a 129-122 win at the Dallas Mavericks in the quarter-final.",
-     "src_en": "Reuters"
+     "ar": "450 دقيقة وهدف وحيد في شباكه.. كيف فرض معتمد جمال تفوقه على الأندية الجزائرية؟",
+     "src_ar": "يلا كورة",
+     "en": "450 minutes and a single goal in his net: how Moatamad Gamal imposed his superiority over the Algerian clubs.",
+     "src_en": "Yallakora"
+    },
+    {
+     "ar": "مباريات اليوم السبت: صدام تشيلسي وليفربول، وبرشلونة يستهدف تعزيز الصدارة أمام سيلتا فيجو.",
+     "src_ar": "يلا كورة",
+     "en": "Today's Saturday matches: Chelsea against Liverpool, and Barcelona aim to strengthen their lead against Celta Vigo.",
+     "src_en": "Yallakora"
     }
    ]
   }
