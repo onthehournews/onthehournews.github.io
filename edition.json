@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T11:00",
+ "id": "2026-12-05T12:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "11:00 AM",
- "cairo": "9:00 AM",
+ "uae": "12:00 PM",
+ "cairo": "10:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,52 @@
    },
    "items": [
     {
-     "ar": "وكالة مهر الإيرانية: الدفاعات الجوية الإيرانية أسقطت مقاتلة أمريكية من طراز إف 16 فوق مضيق هرمز. وكانت القيادة المركزية الأمريكية قد أعلنت إنقاذ الطيار وقالت إن أسباب الحادث قيد التحقيق.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "Iran's Mehr news agency: Iranian air defences shot down a US F-16 over the Strait of Hormuz. US Central Command had announced the pilot's rescue and said the cause of the incident is under investigation.",
-     "src_en": "Sky News Arabia Urgent"
+     "ar": "مصر تعيد 11 بحاراً بعد غرق سفينة قبالة السواحل الكوبية.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt brings home 11 sailors after a ship sank off the coast of Cuba.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "مصادر لبنانية للعربية: الوفد الإيراني الذي جاء من طهران لم يلتق رئيس مجلس النواب نبيه بري وغادر لبنان، وبري رفض أي نقاش حول مشاركته في تصعيد الوضع، ووصفت المصادر فشل المهمة بأنه زلزال سياسي لنفوذ إيران في لبنان.",
+     "ar": "وسائل إعلام رسمية إيرانية: البحرية التابعة للحرس الثوري تعلن الاستيلاء على سفينة أمريكية غير مأهولة خلال الليل في عملية استخباراتية وعسكرية.",
+     "src_ar": "رويترز، سكاي نيوز عربية-عاجل",
+     "en": "Iranian state media: the Revolutionary Guards navy says it seized an unmanned American vessel overnight in an intelligence and military operation.",
+     "src_en": "Reuters, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "الجيش الإيراني يقول إن مقاتلة إف 16 أُسقطت بواسطة طائرة أمريكية أخرى، بعدما نقلت وكالة مهر أن دفاعاته الجوية أسقطتها.",
+     "src_ar": "سكاي نيوز عربية-عاجل، رويترز",
+     "en": "The Iranian army says the F-16 was shot down by another American aircraft, after the Mehr agency reported that its air defences brought it down.",
+     "src_en": "Sky News Arabia Urgent, Reuters"
+    },
+    {
+     "ar": "مسؤول باكستاني: نحو 24 شخصاً لا يزالون محتجزين في منجم ريكو ديك للذهب، ومقتل عنصر أمن و4 مدنيين، وتأمين أكثر من 950 شخصاً بينهم أجانب.",
      "src_ar": "العربية عاجل",
-     "en": "Lebanese sources to Al Arabiya: the Iranian delegation that came from Tehran did not meet Speaker Nabih Berri and left Lebanon, Berri refused any discussion of joining an escalation, and the sources called the failed mission a political earthquake for Iran's influence in Lebanon.",
+     "en": "A Pakistani official: about 24 people are still held at the Reko Diq gold mine, one security officer and four civilians have been killed, and more than 950 people, including foreigners, have been brought to safety.",
      "src_en": "Al Arabiya Urgent"
     },
     {
-     "ar": "انطلاق أعمال النسخة الـ24 من منتدى الدوحة 2026 اليوم السبت على مدى يومين بمشاركة قادة دول وصناع سياسات وخبراء دوليين.",
+     "ar": "منتدى الدوحة: رئيس الوزراء وزير الخارجية القطري يؤكد أن أمن الدول مترابط ولا ينفصل عن أمن جيرانها، وأن الوساطة ركن ثابت في السياسة الخارجية القطرية.",
      "src_ar": "الجزيرة",
-     "en": "The 24th Doha Forum 2026 opens today, Saturday, over two days with the participation of heads of state, policymakers and international experts.",
+     "en": "Doha Forum: Qatar's prime minister and foreign minister says the security of states is interlinked and cannot be separated from that of their neighbours, and that mediation is a constant pillar of Qatari foreign policy.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "جبل جيس يسجل أدنى درجة حرارة في الإمارات عند 8.7 درجة مئوية مع أمطار ورياح قوية تجلب أجواء أبرد إلى دبي وأبوظبي وإمارات أخرى.",
-     "src_ar": "جلف نيوز",
-     "en": "Jebel Jais records the UAE's lowest temperature at 8.7°C as rain and strong winds bring cooler conditions to Dubai, Abu Dhabi and other emirates.",
-     "src_en": "Gulf News"
+     "ar": "غوتيريش في منتدى الدوحة: القضية الفلسطينية قضية مركزية، ولا سلام في الشرق الأوسط دون دولة فلسطينية، ويؤكد أهمية تأمين حرية الملاحة في مضيق هرمز.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+     "en": "Guterres at the Doha Forum: the Palestinian issue is central, there is no peace in the Middle East without a Palestinian state, and he stresses the importance of securing freedom of navigation in the Strait of Hormuz.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "سلطان عُمان يبعث رسالة خطية إلى الرئيس الإيراني تتصل بالعلاقات الثنائية بين البلدين.",
+     "src_ar": "مركز الأخبار",
+     "en": "The Sultan of Oman sends a written message to Iran's president on bilateral relations between the two countries.",
+     "src_en": "News Center"
+    },
+    {
+     "ar": "وزارة الدفاع الروسية: استهدفنا سفينة شحن في البحر الأسود كانت تنقل إمدادات عسكرية لأوكرانيا.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "Russia's Defence Ministry: we struck a cargo ship in the Black Sea that was carrying military supplies to Ukraine.",
+     "src_en": "Sky News Arabia Urgent"
     }
    ]
   },
@@ -46,16 +70,16 @@
    },
    "items": [
     {
-     "ar": "إنفيديا تعلن عن \"نقاط ضعف جوهرية\" في الرقابة الداخلية على التقارير المالية، مرتبطة بعلاقات غير مفصح عنها تخص رئيسها التنفيذي جنسن هوانغ ومسؤولاً سابقاً في قطاع المبيعات.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Nvidia discloses \"material weaknesses\" in its internal controls over financial reporting, linked to undisclosed relationships involving CEO Jensen Huang and a former sales executive.",
-     "src_en": "CNBC Arabia"
+     "ar": "رويترز: وثيقة تظهر أن أرامكو السعودية خفضت أسعار النفط الخام لعملائها الآسيويين في يناير مقارنة بديسمبر.",
+     "src_ar": "رويترز",
+     "en": "Reuters: a document shows Saudi Aramco cut crude oil prices for its Asian customers for January compared with December.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "اليابان والكويت تتفقان على تعزيز احتياطيات النفط.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Japan and Kuwait agree to strengthen oil reserves.",
-     "src_en": "CNBC Arabia"
+     "ar": "رويترز: تي إس إم سي تقول إنها لم تزد استثماراتها في مصنعها في أريزونا.",
+     "src_ar": "رويترز",
+     "en": "Reuters: TSMC says it has not increased its investment in its Arizona factory.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -66,10 +90,10 @@
    },
    "items": [
     {
-     "ar": "بشرط واحد.. تركي آل الشيخ يفتح الباب لعودة مفاوضات الاستحواذ على ديربي كاونتي.",
-     "src_ar": "يلا كورة",
-     "en": "On one condition, Turki Al-Sheikh opens the door to resuming talks on a takeover of Derby County.",
-     "src_en": "Yallakora"
+     "ar": "سان أنطونيو سبيرز يتقدم إلى قبل نهائي كأس دوري كرة السلة الأمريكي للمحترفين بفوزه 129-122 على مضيفه دالاس مافريكس في دور الثمانية.",
+     "src_ar": "رويترز",
+     "en": "The San Antonio Spurs advance to the NBA Cup semi-finals with a 129-122 win at the Dallas Mavericks in the quarter-final.",
+     "src_en": "Reuters"
     }
    ]
   }
