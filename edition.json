@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T16:00",
+ "id": "2026-12-05T17:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "4:00 PM",
- "cairo": "2:00 PM",
+ "uae": "5:00 PM",
+ "cairo": "3:00 PM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "وزير الخارجية المصري بدر عبد العاطي يلتقي رئيس مجلس الوزراء وزير خارجية قطر الشيخ محمد بن عبد الرحمن آل ثاني على هامش أعمال منتدى الدوحة.",
+     "ar": "وزير المالية المصري أحمد كجوك ونظيره الليبي راشد أبو غفة يتفقان على تعزيز التعاون المشترك في المجالات المالية والاستفادة من التجربة المصرية في تطوير إدارة المالية العامة.",
      "src_ar": "العربية مصر",
-     "en": "Egypt's foreign minister Badr Abdelatty meets Qatar's prime minister and foreign minister Sheikh Mohammed bin Abdulrahman Al Thani on the sidelines of the Doha Forum.",
+     "en": "Egypt's finance minister Ahmed Kouchouk and his Libyan counterpart Rashid Abu Ghafa agree to strengthen joint cooperation in financial fields and benefit from Egypt's experience in developing public finance management.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "حريق في مصنع بمنطقة مصفح في أبوظبي، والجهات المختصة تتعامل معه وتدعو الجمهور لمتابعة التحديثات الرسمية.",
-     "src_ar": "الإمارات اليوم، جلف نيوز",
-     "en": "A fire broke out at a factory in Abu Dhabi's Musaffah area, with the competent authorities responding and urging the public to follow official updates.",
-     "src_en": "Emarat Al Youm, Gulf News"
-    },
-    {
-     "ar": "مصادر من صنعاء: غارات جوية تستهدف العاصمة اليمنية ودوي 5 انفجارات عنيفة، وغارة تستهدف معسكر الحفا قرب جبل نقم.",
+     "ar": "التحالف بقيادة السعودية: إحباط محاولة اعتداء من ميليشيا الحوثي على محطة توليد الكهرباء بجزيرة فرسان، والأعمال الإرهابية لاستهداف المدنيين والأعيان المدنية لن تمر دون حساب.",
      "src_ar": "العربية عاجل، الجزيرة",
-     "en": "Sources in Sanaa: airstrikes target the Yemeni capital with 5 violent explosions heard, and a raid hits the al-Hafa camp near Jabal Naqm.",
+     "en": "The Saudi-led coalition: an attempt by the Houthi militia to attack the power generation station on Farasan Island was thwarted, and the terrorist acts targeting civilians and civilian objects will not go unanswered.",
      "src_en": "Al Arabiya Urgent, Al Jazeera"
     },
     {
-     "ar": "الاتحاد الأوروبي: الهجمات الروسية الممنهجة على المدنيين في أوكرانيا قد ترقى إلى جرائم حرب.",
-     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "The European Union: Russia's systematic attacks on civilians in Ukraine may amount to war crimes.",
-     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
+     "ar": "شرطة أبوظبي: السيطرة على الحريق الذي اندلع بمصنع في منطقة مصفح.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Abu Dhabi Police: the fire that broke out at a factory in the Musaffah area has been brought under control.",
+     "src_en": "Emarat Al Youm"
     },
     {
-     "ar": "الكرملين: عرض روسيا استقبال ممثلين أوروبيين في موسكو لا يزال قائماً، ويجب توضيح موقف الأوروبيين بشأن أوكرانيا قبل انضمامهم لأي مفاوضات.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "The Kremlin: Russia's offer to host European representatives in Moscow still stands, and the Europeans' position on Ukraine must be clarified before they join any negotiations.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
+     "ar": "وزير الخارجية الروسي سيرغي لافروف في منتدى الدوحة: عضوية الناتو ليست خياراً لأوكرانيا ولن تتقبلها موسكو أبداً، ويشيد بالوساطة القطرية في ملفات إقليمية ودولية.",
+     "src_ar": "الجزيرة",
+     "en": "Russia's foreign minister Sergei Lavrov at the Doha Forum: NATO membership is not an option for Ukraine and Moscow will never accept it, as he praises Qatari mediation in regional and international files.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "السلطات الروسية: الحريق الذي اندلع مؤخراً في مركز الأبحاث النووية في ساروف نجم عن انفجار منشأة للذخائر.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "The Russian authorities: the recent fire at the Sarov nuclear research centre was caused by a munitions facility explosion.",
+     "src_en": "Sky News Arabia Urgent"
     }
    ]
   },
@@ -52,22 +52,22 @@
    },
    "items": [
     {
-     "ar": "رويترز: تي إس إم سي تقول إنها لم ترفع استثماراتها في مصنعها بولاية أريزونا الأمريكية.",
-     "src_ar": "رويترز",
-     "en": "Reuters: TSMC says it has not increased its investment in its Arizona factory.",
-     "src_en": "Reuters"
+     "ar": "الإمارات: التجارة الخارجية غير النفطية تبلغ مستوى قياسياً عند 3.8 تريليونات درهم بفضل استراتيجية الانفتاح الاقتصادي.",
+     "src_ar": "جلف نيوز",
+     "en": "UAE: non-oil foreign trade reaches a record 3.8 trillion dirhams thanks to the economic openness strategy.",
+     "src_en": "Gulf News"
     },
     {
-     "ar": "سوق العملات المشفرة يشهد هبوطاً حاداً مع تراجع بيتكوين دون 50 ألف دولار لأول مرة منذ أغسطس 2024 إثر تحذير أمريكي من ثغرات التشفير.",
-     "src_ar": "الجزيرة",
-     "en": "The crypto market sees a sharp drop as bitcoin falls below $50,000 for the first time since August 2024 after a US warning about encryption vulnerabilities.",
-     "src_en": "Al Jazeera"
+     "ar": "احتياطي النقد الأجنبي في تونس ينخفض إلى ما يكفي لتغطية 86 يوماً من الواردات، وهو الأدنى منذ سنوات، وسط عجز تجاري غير مسبوق.",
+     "src_ar": "رويترز، سي إن بي سي عربية",
+     "en": "Tunisia's foreign currency reserves fall to cover 86 days of imports, the lowest in years, amid an unprecedented trade deficit.",
+     "src_en": "Reuters, CNBC Arabia"
     },
     {
-     "ar": "وزارة الصناعة المصرية تطلق مبادرة \"شمس الصناعة\" لتمويل محطات طاقة شمسية بإجمالي 1000 ميغاوات على أسطح 7 آلاف مصنع.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Egypt's industry ministry launches the \"Sun of Industry\" initiative to finance solar power stations totalling 1,000 megawatts on the rooftops of 7,000 factories.",
-     "src_en": "CNBC Arabia"
+     "ar": "محافظ جنوب سيناء للشرق بلومبرغ: معدلات الإشغال السياحي تراوحت بين 80 و85% في موسم الصيف ونتوقع ارتفاعها إلى 95% في الشتاء، بطاقة 40 ألف غرفة.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "South Sinai's governor tells Asharq Bloomberg: hotel occupancy rates ranged between 80 and 85% this summer season and are expected to rise to 95% in winter, with a capacity of 40,000 rooms.",
+     "src_en": "Asharq Bloomberg Egypt"
     }
    ]
   },
@@ -78,16 +78,16 @@
    },
    "items": [
     {
-     "ar": "مدرب سيلتك يحسم الجدل حول مصير المحترف المصري هيثم حسن مع الفريق.",
-     "src_ar": "يلا كورة",
-     "en": "Celtic's coach settles the debate over the future of Egyptian professional Haytham Hassan with the club.",
-     "src_en": "Yallakora"
+     "ar": "وكيل تريزيجيه: لم نتلقَّ أي اتصال من الأهلي بشأن عودته، واللاعب تحت أمر النادي حال الاتفاق مع الرياض السعودي.",
+     "src_ar": "العربية مصر",
+     "en": "Trezeguet's agent: we have received no contact from Al Ahly about his return, and the player is at the club's disposal if an agreement is reached with Saudi Arabia's Al Riyadh.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "بيراميدز يستعد لمواجهة حوريا كوناكري في دوري أبطال أفريقيا.. تفاصيل الاجتماع الفني والقميص الأساسي للمباراة.",
-     "src_ar": "يلا كورة",
-     "en": "Pyramids prepare to face Horoya AC in the CAF Champions League: details of the technical meeting and the match's primary kit.",
-     "src_en": "Yallakora"
+     "ar": "إبراهيم عادل يحصد جائزة لاعب الشهر في نورشيلاند الدنماركي عن شهر نوفمبر.",
+     "src_ar": "في الجول",
+     "en": "Ibrahim Adel wins Nordsjaelland's Player of the Month award for November.",
+     "src_en": "FilGoal"
     }
    ]
   }
