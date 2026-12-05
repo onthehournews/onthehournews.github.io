@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T23:00",
+ "id": "2026-12-06T00:00",
  "date": {
-  "ar": "السبت 5 ديسمبر 2026",
-  "en": "Saturday 5 December 2026"
+  "ar": "الأحد 6 ديسمبر 2026",
+  "en": "Sunday 6 December 2026"
  },
- "uae": "11:00 PM",
- "cairo": "9:00 PM",
+ "uae": "12:00 AM",
+ "cairo": "10:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,46 @@
    },
    "items": [
     {
-     "ar": "افتتاح مصنع جديد للإنتاج الحربي في مصر لتجميع محركات الديزل بقدرات تتجاوز 200 حصان، بهدف توطين الصناعة والتكنولوجيا محلياً.",
+     "ar": "وزير الخارجية بدر عبد العاطي في اجتماع بالدوحة: مصر تؤكد ضرورة احتواء التصعيد واستئناف المفاوضات بين واشنطن وطهران، ويجب وضع حد لتدفق الأسلحة للميليشيا في السودان.",
+     "src_ar": "العربية مصر، الجزيرة",
+     "en": "Foreign Minister Badr Abdelatty at a meeting in Doha: Egypt stresses the need to contain escalation and resume negotiations between Washington and Tehran, and says the flow of weapons to the militia in Sudan must stop.",
+     "src_en": "Al Arabiya Egypt, Al Jazeera"
+    },
+    {
+     "ar": "الأرصاد المصرية: تجدد السحب الممطرة وأمطار غزيرة ورعدية على الإسكندرية تمتد خفيفة إلى القاهرة.",
      "src_ar": "العربية مصر",
-     "en": "A new military production factory opens in Egypt to assemble diesel engines with power above 200 horsepower, to localize industry and technology.",
+     "en": "Egypt's weather authority: renewed rain clouds and heavy, thundery rain on Alexandria, extending lightly to Cairo.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "رئيس وزراء لبنان نواف سلام: المفرقعات المستخدمة في الاحتجاجات أعمال حربية، والاعتداءات على الجيش والقوى الأمنية ليست تظاهرات سلمية، وأكثر من 60 مصاباً في صفوف العسكريين منذ بدء التظاهرات.",
-     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Lebanon's prime minister Nawaf Salam: the firecrackers used in the protests are acts of war, the attacks on the army and security forces are not peaceful demonstrations, and more than 60 military personnel have been injured since the protests began.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "وزير الداخلية اللبناني، بحسب الوكالة الوطنية للإعلام: المتظاهرون استخدموا رمانات يدوية، والمدعي العام التمييزي سيباشر تحقيقاته. وقائد قوى الأمن الداخلي: إصابة 30 عنصراً في الاشتباكات.",
-     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "Lebanon's interior minister, per the state news agency: protesters used hand grenades, and the cassation public prosecutor will start investigations. The Internal Security Forces commander: 30 members were injured in the clashes.",
-     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
-    },
-    {
-     "ar": "وزير الدفاع الإسرائيلي: عمل الجيش الإسرائيلي في المنطقة الآمنة داخل سوريا منع وقوع هجوم خطير في بلدات الجولان.",
+     "ar": "القيادة المركزية الأمريكية تعلن إنقاذ طيار مقاتلة \"إف-16\" سقطت قرب مضيق هرمز، وترمب يؤكد أنه في حالة صحية ممتازة.",
      "src_ar": "الجزيرة",
-     "en": "Israel's defense minister: the Israeli army's operation in the safe zone inside Syria prevented a serious attack on Golan towns.",
+     "en": "US Central Command announces the rescue of the pilot of an F-16 fighter that went down near the Strait of Hormuz, and Trump says he is in excellent health.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "حماس تعلن استعدادها للتعاون مع قوات حفظ السلام الدولية.",
-     "src_ar": "مركز الأخبار",
-     "en": "Hamas announces its readiness to cooperate with international peacekeeping forces.",
-     "src_en": "News Center"
+     "ar": "بحرية الحرس الثوري الإيراني: انفجارات وحرائق في 5 ناقلات مخالفة أثناء عمليات نقل نفط شرق مضيق هرمز.",
+     "src_ar": "الجزيرة",
+     "en": "Iran's Revolutionary Guard navy: explosions and fires on 5 violating tankers during oil transfer operations east of the Strait of Hormuz.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزير الخارجية الفرنسي جان نويل بارو: فرنسا تعتزم خفض التأشيرات السياحية للروس إلى النصف بحلول 2027.",
+     "ar": "الرئيس الإيراني مسعود بزشكيان: لن ننحني أمام الضغوط الخارجية، حتى لو وصلنا إلى مرحلة الجوع.",
      "src_ar": "الجزيرة",
-     "en": "French foreign minister Jean-Noel Barrot: France intends to halve tourist visas for Russians by 2027.",
+     "en": "Iranian president Masoud Pezeshkian: we will not bow to external pressure, even if we reach the point of hunger.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الوكالة الدولية للطاقة الذرية: إتمام أعمال إصلاح حيوية على البنية التحتية للطاقة قرب محطة زابوريجيا النووية.",
+     "src_ar": "رويترز",
+     "en": "The International Atomic Energy Agency says vital repair work on energy infrastructure near the Zaporizhzhia nuclear plant has been completed.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "الجيش الأمريكي يعلن إعدام الضابط السابق نضال حسن رمياً بالرصاص.",
+     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
+     "en": "The US military announces the execution by firing squad of former officer Nidal Hasan.",
+     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent, Al Jazeera"
     }
    ]
   },
@@ -58,16 +64,10 @@
    },
    "items": [
     {
-     "ar": "الإدارة الوطنية الأمريكية لسلامة المرور على الطرق السريعة ترفض التماساً لسحب نحو 2.2 مليون سيارة تسلا.",
-     "src_ar": "رويترز",
-     "en": "The US National Highway Traffic Safety Administration rejects a petition to recall about 2.2 million Tesla vehicles.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "أوروبا تريد حماية سياراتها من الصين، لكن 70% من السيارات الكهربائية قد لا تستوفي شروط الدعم الجديدة.",
-     "src_ar": "العربية Business",
-     "en": "Europe wants to protect its cars from China, but 70% of electric cars may not meet the new subsidy conditions.",
-     "src_en": "Al Arabiya Business"
+     "ar": "أوبن إيه آي وأنثروبيك تسرّعان إجراءات حماية نماذج الذكاء الاصطناعي لمنع استخدامها في شن هجمات تستهدف أنظمة التشفير، وفق رويترز.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "OpenAI and Anthropic speed up safeguards for their AI models to prevent their use in attacks targeting encryption systems, according to Reuters.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -78,16 +78,16 @@
    },
    "items": [
     {
-     "ar": "مانشستر يونايتد يفوز على كوفنتري سيتي 3-1 في الدوري الإنجليزي الممتاز، في فوزه الثاني هذا الموسم بحسب في الجول.",
-     "src_ar": "في الجول، beIN سبورتس",
-     "en": "Manchester United beat Coventry City 3-1 in the Premier League, their second league win of the season according to FilGoal.",
-     "src_en": "FilGoal, beIN SPORTS"
+     "ar": "الأهلي يخوض مرانه الرئيسي استعداداً لمواجهة أسكو دي كارا في كأس الكونفدرالية.",
+     "src_ar": "في الجول",
+     "en": "Al Ahly hold their main training session ahead of the match against ASKO de Kara in the Confederation Cup.",
+     "src_en": "FilGoal"
     },
     {
-     "ar": "الرجاء المغربي يواصل انطلاقته المخيبة في دور مجموعات كأس الاتحاد الإفريقي بسقوطه 1-2 أمام بريميرو دي أغوستو.",
-     "src_ar": "beIN سبورتس",
-     "en": "Raja Casablanca continue their disappointing start in the CAF Confederation Cup group stage, losing 1-2 to Primeiro de Agosto.",
-     "src_en": "beIN SPORTS"
+     "ar": "أستون فيلا يحوّل تأخره 3-0 أمام كريستال بالاس إلى تعادل في الوقت بدل الضائع.",
+     "src_ar": "في الجول",
+     "en": "Aston Villa turn a 3-0 deficit against Crystal Palace into a draw in stoppage time.",
+     "src_en": "FilGoal"
     }
    ]
   }
