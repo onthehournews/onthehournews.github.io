@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T00:00",
+ "id": "2026-12-06T01:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "12:00 AM",
- "cairo": "10:00 PM",
+ "uae": "1:00 AM",
+ "cairo": "11:00 PM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,52 @@
    },
    "items": [
     {
-     "ar": "وزير الخارجية بدر عبد العاطي في اجتماع بالدوحة: مصر تؤكد ضرورة احتواء التصعيد واستئناف المفاوضات بين واشنطن وطهران، ويجب وضع حد لتدفق الأسلحة للميليشيا في السودان.",
-     "src_ar": "العربية مصر، الجزيرة",
-     "en": "Foreign Minister Badr Abdelatty at a meeting in Doha: Egypt stresses the need to contain escalation and resume negotiations between Washington and Tehran, and says the flow of weapons to the militia in Sudan must stop.",
-     "src_en": "Al Arabiya Egypt, Al Jazeera"
-    },
-    {
-     "ar": "الأرصاد المصرية: تجدد السحب الممطرة وأمطار غزيرة ورعدية على الإسكندرية تمتد خفيفة إلى القاهرة.",
+     "ar": "انهيار جزئي لعقار قديم في الورديان بالإسكندرية دون إصابات، وهو الثاني خلال 24 ساعة بالتزامن مع نوة قاسم.",
      "src_ar": "العربية مصر",
-     "en": "Egypt's weather authority: renewed rain clouds and heavy, thundery rain on Alexandria, extending lightly to Cairo.",
+     "en": "Partial collapse of an old building in Alexandria's Wardian district with no injuries, the second within 24 hours as the Qasim storm hits.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "القيادة المركزية الأمريكية تعلن إنقاذ طيار مقاتلة \"إف-16\" سقطت قرب مضيق هرمز، وترمب يؤكد أنه في حالة صحية ممتازة.",
+     "ar": "القيادة المركزية الأمريكية تعلن عبور المدمرة \"جون بول جونز\" مياه بحر العرب لدعم العمليات العسكرية الجارية في الشرق الأوسط.",
      "src_ar": "الجزيرة",
-     "en": "US Central Command announces the rescue of the pilot of an F-16 fighter that went down near the Strait of Hormuz, and Trump says he is in excellent health.",
+     "en": "US Central Command announces the destroyer USS John Paul Jones has crossed the Arabian Sea in support of ongoing military operations in the Middle East.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "بحرية الحرس الثوري الإيراني: انفجارات وحرائق في 5 ناقلات مخالفة أثناء عمليات نقل نفط شرق مضيق هرمز.",
+     "ar": "التحالف يعلن تدمير منصتي إطلاق صواريخ باليستية في صنعاء وذمار، قال إنهما استخدمتا في الاعتداء على جازان والرياض.",
+     "src_ar": "الجزيرة، العربية عاجل",
+     "en": "The coalition announces the destruction of two ballistic missile launch platforms in Sanaa and Dhamar, which it says were used in attacks on Jazan and Riyadh.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent"
+    },
+    {
+     "ar": "13 جامعة إماراتية ضمن تصنيف \"كيو إس ستارز\" العالمي.",
+     "src_ar": "الإمارات اليوم",
+     "en": "13 UAE universities make the global QS Stars rating.",
+     "src_en": "Emirates Al Youm"
+    },
+    {
+     "ar": "ألمانيا تتهم روسيا بتكثيف التخريب والتجسس في أوروبا لإضعاف الاتحاد الأوروبي والناتو، وتحذر من دلالات توغل صواريخ روسية في بولندا.",
      "src_ar": "الجزيرة",
-     "en": "Iran's Revolutionary Guard navy: explosions and fires on 5 violating tankers during oil transfer operations east of the Strait of Hormuz.",
+     "en": "Germany accuses Russia of stepping up sabotage and espionage in Europe to weaken the EU and NATO, and warns of the implications of Russian missiles entering Poland.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الرئيس الإيراني مسعود بزشكيان: لن ننحني أمام الضغوط الخارجية، حتى لو وصلنا إلى مرحلة الجوع.",
+     "ar": "ممثل مجلس السلام في غزة يحذّر من انهيار مسار اتفاق وقف إطلاق النار.",
      "src_ar": "الجزيرة",
-     "en": "Iranian president Masoud Pezeshkian: we will not bow to external pressure, even if we reach the point of hunger.",
+     "en": "The Board of Peace representative for Gaza warns that the ceasefire agreement track could collapse.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الوكالة الدولية للطاقة الذرية: إتمام أعمال إصلاح حيوية على البنية التحتية للطاقة قرب محطة زابوريجيا النووية.",
+     "ar": "رئيس الإعلام الأمني العراقي للعربية: بغداد باتت خالية من القوات العسكرية لأول مرة منذ 20 عاماً، ولا نية لخطوات عسكرية ضد إقليم كردستان.",
+     "src_ar": "العربية عاجل",
+     "en": "Iraq's security media chief tells Al Arabiya: Baghdad is free of military forces for the first time in 20 years, and there is no intention of military steps against the Kurdistan region.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "مستشفى في روما: والد إيلون ماسك في العناية المركزة بعد نوبة إقفارية عابرة يشتبه بها.",
      "src_ar": "رويترز",
-     "en": "The International Atomic Energy Agency says vital repair work on energy infrastructure near the Zaporizhzhia nuclear plant has been completed.",
+     "en": "A Rome hospital says Elon Musk's father is in intensive care after a suspected transient ischemic attack.",
      "src_en": "Reuters"
-    },
-    {
-     "ar": "الجيش الأمريكي يعلن إعدام الضابط السابق نضال حسن رمياً بالرصاص.",
-     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
-     "en": "The US military announces the execution by firing squad of former officer Nidal Hasan.",
-     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent, Al Jazeera"
     }
    ]
   },
@@ -64,10 +70,10 @@
    },
    "items": [
     {
-     "ar": "أوبن إيه آي وأنثروبيك تسرّعان إجراءات حماية نماذج الذكاء الاصطناعي لمنع استخدامها في شن هجمات تستهدف أنظمة التشفير، وفق رويترز.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "OpenAI and Anthropic speed up safeguards for their AI models to prevent their use in attacks targeting encryption systems, according to Reuters.",
-     "src_en": "CNBC Arabia"
+     "ar": "حصة العمال من الدخل الأمريكي تهبط إلى 49.6%، في سابقة تاريخية منذ 1929، فيما تستحوذ أرباح الشركات على حصة قياسية.",
+     "src_ar": "العربية Business",
+     "en": "Workers' share of US income falls to 49.6%, a first since 1929, as corporate profits take a record share.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -78,15 +84,9 @@
    },
    "items": [
     {
-     "ar": "الأهلي يخوض مرانه الرئيسي استعداداً لمواجهة أسكو دي كارا في كأس الكونفدرالية.",
+     "ar": "برشلونة يتقدم على سيلتا فيجو 1-0 بهدف جافي عند نهاية الشوط الأول.",
      "src_ar": "في الجول",
-     "en": "Al Ahly hold their main training session ahead of the match against ASKO de Kara in the Confederation Cup.",
-     "src_en": "FilGoal"
-    },
-    {
-     "ar": "أستون فيلا يحوّل تأخره 3-0 أمام كريستال بالاس إلى تعادل في الوقت بدل الضائع.",
-     "src_ar": "في الجول",
-     "en": "Aston Villa turn a 3-0 deficit against Crystal Palace into a draw in stoppage time.",
+     "en": "Barcelona lead Celta Vigo 1-0 at half-time through a goal from Gavi.",
      "src_en": "FilGoal"
     }
    ]
