@@ -1,11 +1,11 @@
 {
- "id": "2026-12-05T18:00",
+ "id": "2026-12-05T19:00",
  "date": {
   "ar": "السبت 5 ديسمبر 2026",
   "en": "Saturday 5 December 2026"
  },
- "uae": "6:00 PM",
- "cairo": "4:00 PM",
+ "uae": "7:00 PM",
+ "cairo": "5:00 PM",
  "sections": [
   {
    "title": {
@@ -14,45 +14,39 @@
    },
    "items": [
     {
-     "ar": "الأرصاد الجوية المصرية تحذر من أمطار شديدة على 3 محافظات لعدة أيام، وبرودة شديدة في القاهرة تصل الصغرى فيها إلى 9 درجات.",
+     "ar": "وزير الخارجية بدر عبد العاطي: لا يجب المساواة بين الجيش السوداني والميليشيا، كما استعرض رؤية مصر لتعزيز الاستقرار في القرن الإفريقي.",
      "src_ar": "العربية مصر",
-     "en": "Egypt's meteorological authority warns of heavy rain on 3 governorates for several days, and severe cold in Cairo with lows reaching 9 degrees.",
+     "en": "Foreign Minister Badr Abdelatty: the Sudanese army must not be equated with the militia. He also outlined Egypt's vision for stability in the Horn of Africa.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "وزير الخارجية الإيراني عباس عراقجي في منتدى الدوحة: نوع من الحوار قد بدأ بيننا وبين دول الخليج، والترتيبات الأمنية القائمة على الوجود الأمريكي في المنطقة فشلت، ولا حل عسكرياً ولا عبر العقوبات للأزمة.",
+     "ar": "عراقجي في منتدى الدوحة: تواصلنا مع واشنطن 3 مرات وانتهى كل مرة بحرب، والمشكلة الرئيسية غياب الثقة، ولا حل عسكرياً ولا عبر العقوبات. وقال إن عقيدة إيران النووية لم تتغير، وإن إيران تريد إنهاء الحرب في لبنان ضمن اتفاق مؤقت مع الولايات المتحدة.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+     "en": "Araghchi at the Doha Forum: we contacted Washington 3 times and each time it ended in war, the main problem is a lack of trust, and there is no military or sanctions solution. He said Iran's nuclear doctrine has not changed, and that Iran wants to end the war in Lebanon within an interim agreement with the United States.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "التحالف بقيادة السعودية يطلب من المدنيين إخلاء موقع شركة النفط اليمنية، محطة الصباحة المركزية في صنعاء، ضمن عملية الرد العسكري ضد الحوثيين.",
+     "src_ar": "العربية عاجل، الجزيرة، سكاي نيوز عربية-عاجل، رويترز",
+     "en": "The Saudi-led coalition asks civilians to evacuate the Yemen Petroleum Company site, the Sabaha central station in Sanaa, as part of its military response operation against the Houthis.",
+     "src_en": "Al Arabiya Urgent, Al Jazeera, Sky News Arabia Urgent, Reuters"
+    },
+    {
+     "ar": "الحوثيون يعلنون مهاجمة مواقع في جزيرة فرسان السعودية والمركز المالي في الرياض، ويهددون باستهداف مقر أرامكو في الرياض.",
+     "src_ar": "رويترز، الجزيرة، سكاي نيوز عربية-عاجل",
+     "en": "The Houthis say they attacked sites on Saudi Arabia's Farasan island and the financial center in Riyadh, and threaten to target Aramco's headquarters in Riyadh.",
+     "src_en": "Reuters, Al Jazeera, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "مناصرو حزب الله يغلقون طريق سليم سلام في بيروت بإشعال الإطارات والتجمهر.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+     "en": "Hezbollah supporters close Salim Salam road in Beirut by burning tires and gathering in the area.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "وزراء خارجية دول أوروبية يتفقون في باريس على تكثيف اعتراض وتفتيش سفن \"أسطول الظل الروسي\"، وسط تأكيد بريطاني بفرض عقوبات إضافية.",
      "src_ar": "الجزيرة",
-     "en": "Iran's foreign minister Abbas Araghchi at the Doha Forum: a kind of dialogue has begun between us and the Gulf states, the security arrangements based on the US presence in the region have failed, and there is no military or sanctions solution to the crisis.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الخارجية السعودية: الأمير فيصل بن فرحان بحث مع نظيره الإيراني عباس عراقجي في الدوحة الأوضاع في المنطقة وجهود تعزيز الأمن والاستقرار.",
-     "src_ar": "العربية عاجل",
-     "en": "Saudi Arabia's foreign ministry: Prince Faisal bin Farhan discussed with his Iranian counterpart Abbas Araghchi in Doha the situation in the region and efforts to strengthen security and stability.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "التحالف بقيادة السعودية يعلن بدء عملية رد عسكري حازم ضد ميليشيا الحوثي رداً على استهداف المدنيين والأعيان المدنية في المملكة.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "The Saudi-led coalition announces the start of a firm military response operation against the Houthi militia in response to the targeting of civilians and civilian objects in the kingdom.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "4 قتلى و12 مصاباً في أوكرانيا جراء هجمات روسية بالصواريخ الباليستية والمسيّرات استهدفت كييف ومقاطعات خاركيف وجيتومير وأوديسا، وموسكو تعلن شن ضربة واسعة.",
-     "src_ar": "الجزيرة",
-     "en": "4 killed and 12 injured in Ukraine in Russian ballistic missile and drone attacks targeting Kyiv and the Kharkiv, Zhytomyr and Odesa regions, as Moscow announces a wide strike.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الأمين العام لحزب الله نعيم قاسم يعلن انطلاق التحرك \"للدفاع عن الوجود\" ومواجهة ما وصفها بسلطة الوصاية بكل الوسائل السلمية، والجيش اللبناني يغلق كل الطرق المؤدية إلى القصر الجمهوري.",
-     "src_ar": "الجزيرة، العربية عاجل، رويترز",
-     "en": "Hezbollah's secretary-general Naim Qassem announces the launch of a movement \"to defend our existence\" and to confront what he called the guardianship authority by all peaceful means, as the Lebanese army closes all roads leading to the presidential palace.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Reuters"
-    },
-    {
-     "ar": "غوتيريش للجزيرة: إسرائيل تسعى لتهيئة الظروف لضم الضفة الغربية، وعلى المجتمع الدولي الضغط عليها لتنفيذ خطة غزة، ويمكن تسوية ملف تخصيب اليورانيوم.",
-     "src_ar": "الجزيرة",
-     "en": "Guterres tells Al Jazeera: Israel is seeking to create the conditions to annex the West Bank, the international community must pressure it to implement the Gaza plan, and the uranium enrichment file can be settled.",
+     "en": "European foreign ministers agree in Paris to step up interception and inspection of \"Russian shadow fleet\" ships, as Britain confirms additional sanctions.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -64,10 +58,16 @@
    },
    "items": [
     {
-     "ar": "البنزين الأمريكي يهبط 20%، لكن الديزل لا يزال أعلى 50% من مستويات ما قبل الحرب وقد يحمل صدمة تضخمية مؤجلة إلى أسعار الغذاء والسلع.",
-     "src_ar": "العربية Business",
-     "en": "US gasoline falls 20%, but diesel remains 50% above pre-war levels and could carry a delayed inflationary shock to food and goods prices.",
-     "src_en": "Al Arabiya Business"
+     "ar": "اقتصادية قناة السويس تتعاقد مع شركة \"آنتيبوليوشن إيجيبت\" اليونانية لإنشاء مصنع لإدارة مخلفات السفن على مساحة 40 ألف متر شرق بورسعيد.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "The Suez Canal Economic Zone contracts Greek company Antipollution Egypt to build a ship-waste management plant on 40,000 square meters in East Port Said.",
+     "src_en": "Al Sharq Bloomberg Egypt"
+    },
+    {
+     "ar": "ناسداك تبدأ تطبيق نظام التداول الجديد لمدة 23 ساعة يومياً بدلاً من 16 ساعة، على مدار 5 أيام أسبوعياً، اعتباراً من الأحد 6 ديسمبر.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Nasdaq begins its new 23-hour daily trading system instead of 16 hours, 5 days a week, starting Sunday 6 December.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -78,16 +78,16 @@
    },
    "items": [
     {
-     "ar": "مدرب بيراميدز رولاني موكوينا: نعاني من غياب 9 لاعبين دفعة واحدة بسبب الإصابات قبل مواجهة حوريا كوناكري في دوري أبطال أفريقيا.",
-     "src_ar": "في الجول، يلا كورة",
-     "en": "Pyramids coach Rulani Mokwena: we are suffering from the absence of 9 players at once due to injuries before facing Horoya AC in the CAF Champions League.",
-     "src_en": "FilGoal, Yallakora"
+     "ar": "سامي قمصان: نحترم جميع المنافسين لكننا في الأهلي نلعب على الفوز وأن نكون رقم 1، ونقدّر جماهير الأهلي التي استقبلت البعثة في مطار لومي.",
+     "src_ar": "في الجول",
+     "en": "Sami Qamsan: we respect all competitors but at Al Ahly we play to win and to be number 1, and we deeply appreciate the Al Ahly fans who welcomed the delegation at Lome airport.",
+     "src_en": "FilGoal"
     },
     {
-     "ar": "الزمالك يوجه رسالة إلى لاعبيه وجماهيره بعد موقعة مولودية الجزائر في دوري أبطال أفريقيا: نحن عائلة واحدة.",
-     "src_ar": "يلا كورة",
-     "en": "Zamalek send a message to their players and fans after the MC Alger clash in the CAF Champions League: we are one family.",
-     "src_en": "Yallakora"
+     "ar": "تأجيل مباراة مانشستر يونايتد وكوفنتري سيتي في الدوري الإنجليزي الممتاز بعد احتجاجات عطلت انطلاق الفريق من كارينغتون.",
+     "src_ar": "في الجول، beIN سبورتس، جلف نيوز",
+     "en": "Premier League postpones Manchester United's match against Coventry City after protests disrupted the team's departure from Carrington.",
+     "src_en": "FilGoal, beIN SPORTS, Gulf News"
     }
    ]
   }
