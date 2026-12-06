@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T05:00",
+ "id": "2026-12-06T06:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "5:00 AM",
- "cairo": "3:00 AM",
+ "uae": "6:00 AM",
+ "cairo": "4:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "رئاسة أركان قوات شرق ليبيا: مباحثات ليبية مصرية لتطوير كليات عسكرية وتبادل الخبرات.",
+     "ar": "بلومبرغ عن مدير وكالة المخابرات المركزية الأمريكية: لن يكون لدى إيران أي دخل من النفط بحلول نهاية هذا العام.",
      "src_ar": "الجزيرة",
-     "en": "Chief of staff of the eastern Libya forces: Libyan-Egyptian talks to develop military colleges and exchange expertise.",
+     "en": "Bloomberg, citing the director of the US Central Intelligence Agency: Iran will have no oil income by the end of this year.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "سي إن إن عن مسؤولي استخبارات أمريكيين: لم نرصد أي مؤشر على إطلاق إيران النار على المقاتلة \"إف-16\"، ورصدنا اتصالات بين مسؤولين عسكريين إيرانيين فوجئوا بسقوطها. وإن بي سي: التحقيق يدرس احتمال إصابتها بنيران صديقة.",
-     "src_ar": "العربية عاجل، الجزيرة",
-     "en": "CNN, citing US intelligence officials: no sign that Iran fired on the F-16, and intercepted Iranian communications show military officials were surprised by its downing. NBC: the investigation is weighing friendly fire.",
-     "src_en": "Al Arabiya Urgent, Al Jazeera"
-    },
-    {
-     "ar": "التحالف: الدفاع الجوي اعترض ودمر مسيّرة أطلقتها ميليشيا الحوثي باتجاه منطقة الرياض.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "The coalition: air defences intercepted and destroyed a drone launched by the Houthi militia toward the Riyadh area.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
-    },
-    {
-     "ar": "تجار: طول عطلة \"عيد الاتحاد\" ينعش المبيعات في أسواق الذهب.",
-     "src_ar": "الإمارات اليوم",
-     "en": "Traders: the long Eid Al Etihad holiday is boosting sales in gold markets.",
-     "src_en": "Emirates Al Youm"
-    },
-    {
-     "ar": "البرلمان التونسي يصدق على مشروع قانون المالية لعام 2027 بموافقة 83 نائباً ومعارضة 27.",
+     "ar": "عراقجي في منتدى الدوحة: نريد إنهاء الحرب بشكل دائم ولا نريد تكرارها.",
      "src_ar": "الجزيرة",
-     "en": "Tunisia's parliament approves the 2027 finance bill, with 83 votes in favour and 27 against.",
+     "en": "Araghchi at the Doha Forum: we want to end the war permanently and do not want it repeated.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "القوات الحكومية اليمنية: 8 غارات استهدفت أمس مواقع وتجمعات ومعدات وأسلحة للحوثيين في محافظة تعز.",
+     "src_ar": "الجزيرة",
+     "en": "Yemeni government forces: 8 strikes yesterday hit Houthi positions, gatherings, equipment and weapons in Taiz governorate.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "نيويورك تايمز عن مسؤول عسكري أمريكي: الصين استخدمت سلاحاً فضائياً لاعتراض صاروخ أطلق من الأرض، في خطوة هي الأولى من نوعها.",
+     "src_ar": "الجزيرة، العربية عاجل",
+     "en": "New York Times, citing a US military official: China used a space weapon to intercept a missile launched from Earth, a first of its kind.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent"
+    },
+    {
+     "ar": "الرئيس البرازيلي السابق بولسونارو يغادر المستشفى.",
+     "src_ar": "رويترز",
+     "en": "Brazil's former president Bolsonaro is released from hospital.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -52,9 +52,9 @@
    },
    "items": [
     {
-     "ar": "مهارات الذكاء الاصطناعي من أسرع المهارات طلباً في سوق العمل الأمريكي، ونسبة الوظائف المنشورة على \"إنديد\" التي تتضمن مصطلحات مرتبطة بها ترتفع إلى مستوى قياسي بلغ 7.8%.",
+     "ar": "مؤشرات على بدء تسلا اختبار خدمة الروبوتاكسي دون إشراف بشري على الطرق السريعة في أوستن، في خطوة جديدة على مسار المركبات ذاتية القيادة.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "AI skills are among the fastest-growing in demand in the US job market, with the share of Indeed job postings mentioning AI-related terms rising to a record 7.8%.",
+     "en": "Signs that Tesla has begun testing its robotaxi service without human supervision on highways in Austin, a new step for self-driving vehicles.",
      "src_en": "CNBC Arabia"
     }
    ]
@@ -66,10 +66,10 @@
    },
    "items": [
     {
-     "ar": "نادي باريس يفشل في تقليص الفارق مع باريس سان جيرمان متصدر الدوري الفرنسي بعد تعادله سلباً مع لومان.",
-     "src_ar": "رويترز",
-     "en": "Paris FC fail to cut the gap to Ligue 1 leaders Paris Saint-Germain after a goalless draw with Le Mans.",
-     "src_en": "Reuters"
+     "ar": "حسابات تأهل الزمالك في دوري أبطال أفريقيا: التفوق على يانج قد يكفيه.",
+     "src_ar": "يلا كورة",
+     "en": "Zamalek's qualification maths in the African Champions League: beating Young Africans may be enough.",
+     "src_en": "Yallakora"
     }
    ]
   }
