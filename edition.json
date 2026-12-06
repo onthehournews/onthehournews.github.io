@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T11:00",
+ "id": "2026-12-06T12:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "11:00 AM",
- "cairo": "9:00 AM",
+ "uae": "12:00 PM",
+ "cairo": "10:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,46 @@
    },
    "items": [
     {
-     "ar": "إسرائيل تعلن اعتقال 6 إسرائيليين بينهم جندي نفذوا مهاماً أمنية لصالح استخبارات إيران.",
-     "src_ar": "العربية عاجل",
-     "en": "Israel announces the arrest of 6 Israelis, including a soldier, who carried out security tasks for Iranian intelligence.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "الأرصاد المصرية تحذر من أسبوع قاسٍ مع أمطار رعدية وحبات برد، وأمطار غزيرة تضرب الإسكندرية ومطروح والبحيرة.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's meteorological authority warns of a harsh week with thunderstorms and hail, as heavy rain hits Alexandria, Matrouh and Beheira.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "وزير الدولة بوزارة الخارجية القطرية في منتدى الدوحة: العالم شهد خلال 2025 نحو 65 نزاعاً مسلحاً في 35 دولة، في أعلى حصيلة منذ 1946.",
+     "ar": "وزير الدولة بوزارة الخارجية القطرية: قطر أسهمت بالتنسيق مع الشركاء في التوصل إلى وقف إطلاق النار بين الولايات المتحدة وإيران رغم ما تعرضت له من اعتداءات.",
      "src_ar": "الجزيرة",
-     "en": "Qatar's minister of state for foreign affairs at the Doha Forum: the world saw about 65 armed conflicts in 35 countries in 2025, the highest toll since 1946.",
+     "en": "Qatar's minister of state for foreign affairs: Qatar worked with partners to reach the US-Iran ceasefire despite the attacks it suffered.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزير الدفاع الإسرائيلي: اغتيال صبيح يندرج ضمن سياستنا لتجريد حماس من سلاحها، والجيش يسيطر على نحو 70% من قطاع غزة كمنطقة أمنية.",
+     "ar": "الرئيس الألماني فرانك شتاينماير: متضامنون مع دول الخليج التي تعرضت للاعتداء من قبل إيران دون أن تكون طرفاً في الحرب.",
      "src_ar": "الجزيرة",
-     "en": "Israeli defense minister: the Sabih assassination is part of our policy to disarm Hamas, and the army controls about 70% of the Gaza Strip as a security zone.",
+     "en": "German president Frank-Walter Steinmeier: we stand in solidarity with the Gulf states that were attacked by Iran without being a party to the war.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الأمين العام لمجلس التعاون الخليجي: ضمان حرية الملاحة في المضائق المائية ضرورة لحماية الأمن والاستقرار الإقليمي والدولي.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "GCC secretary-general: guaranteeing freedom of navigation in waterways is a necessity to protect regional and international security and stability.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "الرئيس اللبناني: التعبير عن الرأي حق مشروع لكنه لا يمكن أن يكون على حساب أمن الوطن، داعياً جميع الأطراف إلى وقف أي أعمال قد تصعد التوتر.",
+     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "Lebanese president: freedom of expression is a legitimate right but cannot come at the expense of national security, calling on all parties to stop any acts that may escalate tension.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "مهلة تنقضي مساء اليوم أمام رئيس الأركان الإسرائيلي السابق جادي آيزينكوت لإعلان نجاحه في تشكيل حكومة جديدة أو طلب أسبوعين إضافيين.",
+     "src_ar": "رويترز",
+     "en": "A deadline expires this evening for former Israeli chief of staff Gadi Eisenkot to announce success in forming a new government or request two more weeks.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "أهالي الضحايا يقولون إن البحث عن طائرة الخطوط الماليزية المفقودة MH370 استؤنف.",
+     "src_ar": "رويترز",
+     "en": "The search for the missing Malaysia Airlines plane MH370 has resumed, families say.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -40,33 +64,9 @@
    },
    "items": [
     {
-     "ar": "الاقتصاد الأمريكي يفقد 6 آلاف وظيفة في نوفمبر مقابل توقعات بإضافة 86 ألف وظيفة.",
+     "ar": "1.9 تريليون دولار.. الصادرات الألمانية مرشحة لتسجيل مستوى قياسي في 2026.",
      "src_ar": "العربية Business",
-     "en": "The US economy loses 6,000 jobs in November, against expectations of adding 86,000.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "خطة مصرية لتأهيل شبكة الكهرباء الليبية بتكلفة تصل إلى مليار دولار.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "An Egyptian plan to rehabilitate Libya's electricity grid at a cost of up to one billion dollars.",
-     "src_en": "Asharq Bloomberg Egypt"
-    },
-    {
-     "ar": "اشتراكات الهاتف المتحرك في الإمارات تبلغ 24.3 مليون في 2026 بنمو سنوي 4.8%.",
-     "src_ar": "جلف نيوز",
-     "en": "UAE mobile subscriptions reach 24.3 million in 2026, with 4.8% annual growth.",
-     "src_en": "Gulf News"
-    },
-    {
-     "ar": "وكالة كيودو: بنك اليابان يعتزم رفع سعر الفائدة الأساسي إلى 1.5% في اجتماعه يومي 17 و18 ديسمبر.",
-     "src_ar": "رويترز",
-     "en": "Kyodo: the Bank of Japan intends to raise its key interest rate to 1.5% at its meeting on December 17 and 18.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "السعودية تخفض أسعار بيع النفط لآسيا للشهر الثالث على التوالي.",
-     "src_ar": "العربية Business",
-     "en": "Saudi Arabia cuts oil selling prices to Asia for the third month in a row.",
+     "en": "1.9 trillion dollars: German exports are on track for a record level in 2026.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -78,9 +78,9 @@
    },
    "items": [
     {
-     "ar": "بيراميدز يحل ضيفاً على حوريا كوناكري في السادسة مساء بتوقيت القاهرة بدوري أبطال أفريقيا، ساعياً لصدارة المجموعة والانتصار الـ19 توالياً.",
+     "ar": "حسام حسن ليلا كورة: لم أصوت في جوائز كاف، لكن أشرف حكيمي هو الأفضل.",
      "src_ar": "يلا كورة",
-     "en": "Pyramids visit Horoya Conakry at 6 PM Cairo time in the African Champions League, seeking the group lead and a 19th consecutive win.",
+     "en": "Hossam Hassan to Yallakora: I did not vote in the CAF awards, but Achraf Hakimi is the best.",
      "src_en": "Yallakora"
     }
    ]
