@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T07:00",
+ "id": "2026-12-06T08:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,52 @@
    },
    "items": [
     {
-     "ar": "مدير وكالة المخابرات المركزية الأمريكية: الرئيس ترمب لم يعد بحاجة إلى اتفاق مع إيران، وهناك جنرالات في الحرس الثوري يمكن التعامل معهم، والحرس هو من يتخذ القرارات.",
-     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "CIA director: President Trump no longer needs a deal with Iran, there are Revolutionary Guard generals the US can deal with, and the Guard is the one making decisions.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "مدير \"سي آي إيه\": الولايات المتحدة تعرف مواقع اليورانيوم المخصب داخل إيران، والحصار البحري الأمريكي سيستنفد ما تبقى من النفط الإيراني المتاح للتصدير بنهاية الشهر.",
-     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
-     "en": "CIA director: the United States knows where Iran's enriched uranium is, and the US naval blockade will use up Iran's remaining exportable oil by the end of the month.",
-     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent, Al Jazeera"
-    },
-    {
-     "ar": "مدير \"سي آي إيه\": النظام الإيراني أمامه فرصة للبقاء إذا تخلى عن برنامجه النووي، والتضخم في إيران سيصل إلى 100%.",
-     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "CIA director: the Iranian regime has a chance to survive if it gives up its nuclear programme, and inflation in Iran will reach 100%.",
-     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
-    },
-    {
-     "ar": "مصادر من صنعاء للعربية: سماع دوي انفجارات مع تحليق مكثف للمسيّرات.",
+     "ar": "وزير البحرية الأميركي بالوكالة: لو انتظر ترمب لامتلكت إيران عدداً هائلاً من المسيّرات والصواريخ، ولو تأخر بالحرب لأصبح تدمير دفاعات إيران واختراقها مستحيلاً.",
      "src_ar": "العربية عاجل",
-     "en": "Sources in Sanaa tell Al Arabiya: explosions heard along with heavy drone flights.",
+     "en": "Acting US Navy secretary: had Trump waited, Iran would have fielded a huge number of drones and missiles, and had he delayed the war, destroying and penetrating Iran's defenses would have become impossible.",
      "src_en": "Al Arabiya Urgent"
     },
     {
-     "ar": "إعلام أوكراني: صواريخ ومسيّرات استهدفت مصنعاً كيميائياً في مقاطعة تفير غربي روسيا.",
-     "src_ar": "العربية عاجل",
-     "en": "Ukrainian media: missiles and drones targeted a chemical plant in Russia's western Tver region.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "وزير الحرب الأمريكي بيت هيجسيث يحث الكونجرس على تلبية طلب ترمب بميزانية عسكرية قيمتها 1.5 تريليون دولار.",
-     "src_ar": "رويترز",
-     "en": "US war secretary Pete Hegseth urges Congress to meet President Trump's request for a $1.5 trillion military budget.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الرئيس السوري أحمد الشرع: دمشق متمسكة باتفاق 1974 وبالانسحاب الإسرائيلي، ودونه ليس هناك أي اتفاق.",
+     "ar": "قائد بحرية الحرس الثوري الإيراني لترمب: إذا كنت تعتقد أن مضيق هرمز مفتوح فتعال لترى بنفسك.",
      "src_ar": "الجزيرة",
-     "en": "Syrian president Ahmed al-Sharaa: Damascus holds to the 1974 agreement and to an Israeli withdrawal, and without it there is no deal.",
+     "en": "IRGC navy commander to Trump: if you think the Strait of Hormuz is open, come and see for yourself.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "التحالف: اعتراض وتدمير مسيّرة أطلقتها ميليشيا الحوثي باتجاه منطقة الرياض.",
+     "src_ar": "العربية عاجل",
+     "en": "Coalition: a drone launched by the Houthi militia toward the Riyadh area was intercepted and destroyed.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "مدير وكالة المخابرات المركزية الأمريكية: خسائر روسيا البشرية في الحرب تقترب من 1.5 مليون بين قتيل وجريح، وبوتين يتعامل معها باعتبارها ثمناً لا بد من دفعه.",
+     "src_ar": "الجزيرة",
+     "en": "CIA director: Russia's human losses in the war approach 1.5 million killed and wounded, and Putin treats them as a price that must be paid.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رئيس الاستخبارات الخارجية البريطانية: روسيا تخطط لحملة تضليل إعلامي في أوروبا العام المقبل.",
+     "src_ar": "العربية عاجل",
+     "en": "Britain's foreign intelligence chief: Russia is planning a disinformation campaign in Europe next year.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "الجيش السوداني: دمّرنا طائرة شحن في مطار نيالا بولاية جنوب دارفور.",
+     "src_ar": "الجزيرة",
+     "en": "Sudanese army: we destroyed a cargo plane at Nyala airport in South Darfur state.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزير القوات الجوية الأمريكية: أجرينا اختبارات على أسلحة فضائية.",
+     "src_ar": "الجزيرة",
+     "en": "US Air Force secretary: we have conducted tests on space weapons.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مدير المخابرات الأميركية: حذّرت قيادة كوبا من مواجهة مصير الرئيس الفنزويلي نيكولاس مادورو.",
+     "src_ar": "العربية عاجل",
+     "en": "CIA director: I warned Cuba's leadership against facing the fate of Venezuelan president Nicolás Maduro.",
+     "src_en": "Al Arabiya Urgent"
     }
    ]
   },
@@ -64,10 +70,10 @@
    },
    "items": [
     {
-     "ar": "العالم سيخلق 217 مليون وظيفة ويفقد 128 مليوناً بحلول 2032، والذكاء الاصطناعي يعيد كتابة قواعد التوظيف.",
-     "src_ar": "العربية Business",
-     "en": "The world will create 217 million jobs and lose 128 million by 2032, with AI rewriting the rules of hiring.",
-     "src_en": "Al Arabiya Business"
+     "ar": "فاينانشال تايمز: انخفاض سعر البيتكوين مرتبط بمخاوف من اختراق نظام أمانه.",
+     "src_ar": "العربية عاجل",
+     "en": "Financial Times: bitcoin's price drop is linked to fears of a breach of its security system.",
+     "src_en": "Al Arabiya Urgent"
     }
    ]
   },
@@ -78,9 +84,9 @@
    },
    "items": [
     {
-     "ar": "مصدر بالزمالك ليلا كورة: 250 دولاراً مكافأة خاصة لكل لاعب.",
+     "ar": "الأهلي يحل ضيفاً على أسكو دي كارا في السادسة مساء بتوقيت القاهرة ضمن الكونفدرالية الأفريقية، ساعياً لمواصلة الانتصارات.",
      "src_ar": "يلا كورة",
-     "en": "A Zamalek source tells Yallakora: a special bonus of 250 dollars for each player.",
+     "en": "Al Ahly visit ASKO de Kara at 6 PM Cairo time in the African Confederation Cup, seeking to continue their winning run.",
      "src_en": "Yallakora"
     }
    ]
