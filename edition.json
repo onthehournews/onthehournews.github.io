@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T06:00",
+ "id": "2026-12-06T07:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "6:00 AM",
- "cairo": "4:00 AM",
+ "uae": "7:00 AM",
+ "cairo": "5:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,46 @@
    },
    "items": [
     {
-     "ar": "بلومبرغ عن مدير وكالة المخابرات المركزية الأمريكية: لن يكون لدى إيران أي دخل من النفط بحلول نهاية هذا العام.",
-     "src_ar": "الجزيرة",
-     "en": "Bloomberg, citing the director of the US Central Intelligence Agency: Iran will have no oil income by the end of this year.",
-     "src_en": "Al Jazeera"
+     "ar": "مدير وكالة المخابرات المركزية الأمريكية: الرئيس ترمب لم يعد بحاجة إلى اتفاق مع إيران، وهناك جنرالات في الحرس الثوري يمكن التعامل معهم، والحرس هو من يتخذ القرارات.",
+     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "CIA director: President Trump no longer needs a deal with Iran, there are Revolutionary Guard generals the US can deal with, and the Guard is the one making decisions.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
     },
     {
-     "ar": "عراقجي في منتدى الدوحة: نريد إنهاء الحرب بشكل دائم ولا نريد تكرارها.",
-     "src_ar": "الجزيرة",
-     "en": "Araghchi at the Doha Forum: we want to end the war permanently and do not want it repeated.",
-     "src_en": "Al Jazeera"
+     "ar": "مدير \"سي آي إيه\": الولايات المتحدة تعرف مواقع اليورانيوم المخصب داخل إيران، والحصار البحري الأمريكي سيستنفد ما تبقى من النفط الإيراني المتاح للتصدير بنهاية الشهر.",
+     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
+     "en": "CIA director: the United States knows where Iran's enriched uranium is, and the US naval blockade will use up Iran's remaining exportable oil by the end of the month.",
+     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent, Al Jazeera"
     },
     {
-     "ar": "القوات الحكومية اليمنية: 8 غارات استهدفت أمس مواقع وتجمعات ومعدات وأسلحة للحوثيين في محافظة تعز.",
-     "src_ar": "الجزيرة",
-     "en": "Yemeni government forces: 8 strikes yesterday hit Houthi positions, gatherings, equipment and weapons in Taiz governorate.",
-     "src_en": "Al Jazeera"
+     "ar": "مدير \"سي آي إيه\": النظام الإيراني أمامه فرصة للبقاء إذا تخلى عن برنامجه النووي، والتضخم في إيران سيصل إلى 100%.",
+     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "CIA director: the Iranian regime has a chance to survive if it gives up its nuclear programme, and inflation in Iran will reach 100%.",
+     "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
     },
     {
-     "ar": "نيويورك تايمز عن مسؤول عسكري أمريكي: الصين استخدمت سلاحاً فضائياً لاعتراض صاروخ أطلق من الأرض، في خطوة هي الأولى من نوعها.",
-     "src_ar": "الجزيرة، العربية عاجل",
-     "en": "New York Times, citing a US military official: China used a space weapon to intercept a missile launched from Earth, a first of its kind.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent"
+     "ar": "مصادر من صنعاء للعربية: سماع دوي انفجارات مع تحليق مكثف للمسيّرات.",
+     "src_ar": "العربية عاجل",
+     "en": "Sources in Sanaa tell Al Arabiya: explosions heard along with heavy drone flights.",
+     "src_en": "Al Arabiya Urgent"
     },
     {
-     "ar": "الرئيس البرازيلي السابق بولسونارو يغادر المستشفى.",
+     "ar": "إعلام أوكراني: صواريخ ومسيّرات استهدفت مصنعاً كيميائياً في مقاطعة تفير غربي روسيا.",
+     "src_ar": "العربية عاجل",
+     "en": "Ukrainian media: missiles and drones targeted a chemical plant in Russia's western Tver region.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "وزير الحرب الأمريكي بيت هيجسيث يحث الكونجرس على تلبية طلب ترمب بميزانية عسكرية قيمتها 1.5 تريليون دولار.",
      "src_ar": "رويترز",
-     "en": "Brazil's former president Bolsonaro is released from hospital.",
+     "en": "US war secretary Pete Hegseth urges Congress to meet President Trump's request for a $1.5 trillion military budget.",
      "src_en": "Reuters"
+    },
+    {
+     "ar": "الرئيس السوري أحمد الشرع: دمشق متمسكة باتفاق 1974 وبالانسحاب الإسرائيلي، ودونه ليس هناك أي اتفاق.",
+     "src_ar": "الجزيرة",
+     "en": "Syrian president Ahmed al-Sharaa: Damascus holds to the 1974 agreement and to an Israeli withdrawal, and without it there is no deal.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -52,10 +64,10 @@
    },
    "items": [
     {
-     "ar": "مؤشرات على بدء تسلا اختبار خدمة الروبوتاكسي دون إشراف بشري على الطرق السريعة في أوستن، في خطوة جديدة على مسار المركبات ذاتية القيادة.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Signs that Tesla has begun testing its robotaxi service without human supervision on highways in Austin, a new step for self-driving vehicles.",
-     "src_en": "CNBC Arabia"
+     "ar": "العالم سيخلق 217 مليون وظيفة ويفقد 128 مليوناً بحلول 2032، والذكاء الاصطناعي يعيد كتابة قواعد التوظيف.",
+     "src_ar": "العربية Business",
+     "en": "The world will create 217 million jobs and lose 128 million by 2032, with AI rewriting the rules of hiring.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -66,9 +78,9 @@
    },
    "items": [
     {
-     "ar": "حسابات تأهل الزمالك في دوري أبطال أفريقيا: التفوق على يانج قد يكفيه.",
+     "ar": "مصدر بالزمالك ليلا كورة: 250 دولاراً مكافأة خاصة لكل لاعب.",
      "src_ar": "يلا كورة",
-     "en": "Zamalek's qualification maths in the African Champions League: beating Young Africans may be enough.",
+     "en": "A Zamalek source tells Yallakora: a special bonus of 250 dollars for each player.",
      "src_en": "Yallakora"
     }
    ]
