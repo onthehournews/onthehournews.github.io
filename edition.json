@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T12:00",
+ "id": "2026-12-06T13:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "12:00 PM",
- "cairo": "10:00 AM",
+ "uae": "1:00 PM",
+ "cairo": "11:00 AM",
  "sections": [
   {
    "title": {
@@ -14,46 +14,40 @@
    },
    "items": [
     {
-     "ar": "الأرصاد المصرية تحذر من أسبوع قاسٍ مع أمطار رعدية وحبات برد، وأمطار غزيرة تضرب الإسكندرية ومطروح والبحيرة.",
+     "ar": "الرئيس السيسي يطلب تقريراً طبياً عن حالة الفنان محمد منير، ويوجه وزير الصحة بتوفير أقصى رعاية طبية له.",
      "src_ar": "العربية مصر",
-     "en": "Egypt's meteorological authority warns of a harsh week with thunderstorms and hail, as heavy rain hits Alexandria, Matrouh and Beheira.",
+     "en": "President Sisi requests a medical report on the condition of singer Mohamed Mounir, and directs the health minister to provide him with the utmost medical care.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "وزير الدولة بوزارة الخارجية القطرية: قطر أسهمت بالتنسيق مع الشركاء في التوصل إلى وقف إطلاق النار بين الولايات المتحدة وإيران رغم ما تعرضت له من اعتداءات.",
+     "ar": "نائب وزير الخارجية الإيراني في منتدى الدوحة: أجهزة استخبارات أمريكية تدخلت سعياً لتغيير النظام في إيران، وقدمنا مقترحات للتسوية ولم نتلق إجابة من واشنطن.",
      "src_ar": "الجزيرة",
-     "en": "Qatar's minister of state for foreign affairs: Qatar worked with partners to reach the US-Iran ceasefire despite the attacks it suffered.",
+     "en": "Iran's deputy foreign minister at the Doha Forum: US intelligence agencies intervened seeking regime change in Iran, and we offered settlement proposals but received no answer from Washington.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الرئيس الألماني فرانك شتاينماير: متضامنون مع دول الخليج التي تعرضت للاعتداء من قبل إيران دون أن تكون طرفاً في الحرب.",
+     "ar": "مستشارة وزير الخارجية السعودي منال رضوان: لولا الدعم الإيراني لما استطاع الحوثيون تهديد السعودية وخطوط الملاحة الدولية، والأمن في منطقة الخليج كل لا يتجزأ.",
      "src_ar": "الجزيرة",
-     "en": "German president Frank-Walter Steinmeier: we stand in solidarity with the Gulf states that were attacked by Iran without being a party to the war.",
+     "en": "Saudi foreign minister's adviser Manal Radwan: without Iranian support the Houthis could not have threatened Saudi Arabia and international shipping lanes, and Gulf security is indivisible.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الأمين العام لمجلس التعاون الخليجي: ضمان حرية الملاحة في المضائق المائية ضرورة لحماية الأمن والاستقرار الإقليمي والدولي.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "GCC secretary-general: guaranteeing freedom of navigation in waterways is a necessity to protect regional and international security and stability.",
-     "src_en": "CNBC Arabia"
+     "ar": "ارتفاع قتلى الغارة الإسرائيلية التي استهدفت القيادي في حماس نافذ صبيح وسط مدينة غزة إلى 6 بينهم طفل، والجيش ينشر صوراً قال إنها توثق العملية.",
+     "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة",
+     "en": "The toll of the Israeli strike targeting Hamas figure Nafed Sabih in central Gaza City rises to 6 including a child, and the army publishes photos it says document the operation.",
+     "src_en": "Sky News Arabia Urgent, Al Jazeera"
     },
     {
-     "ar": "الرئيس اللبناني: التعبير عن الرأي حق مشروع لكنه لا يمكن أن يكون على حساب أمن الوطن، داعياً جميع الأطراف إلى وقف أي أعمال قد تصعد التوتر.",
-     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Lebanese president: freedom of expression is a legitimate right but cannot come at the expense of national security, calling on all parties to stop any acts that may escalate tension.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
+     "ar": "المدير التنفيذي لبرنامج الأغذية العالمي للجزيرة: لا نعمل في اليمن حالياً خشية تعرض طواقمنا للخطر.",
+     "src_ar": "الجزيرة",
+     "en": "The World Food Programme's executive director tells Al Jazeera: we are not working in Yemen at present for fear for our crews' safety.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "مهلة تنقضي مساء اليوم أمام رئيس الأركان الإسرائيلي السابق جادي آيزينكوت لإعلان نجاحه في تشكيل حكومة جديدة أو طلب أسبوعين إضافيين.",
-     "src_ar": "رويترز",
-     "en": "A deadline expires this evening for former Israeli chief of staff Gadi Eisenkot to announce success in forming a new government or request two more weeks.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "أهالي الضحايا يقولون إن البحث عن طائرة الخطوط الماليزية المفقودة MH370 استؤنف.",
-     "src_ar": "رويترز",
-     "en": "The search for the missing Malaysia Airlines plane MH370 has resumed, families say.",
-     "src_en": "Reuters"
+     "ar": "وزير الخارجية التركي: الحديث عن إنشاء حلف دفاعي ليس موجهاً ضد أي دولة.",
+     "src_ar": "الجزيرة",
+     "en": "Turkish foreign minister: talk of establishing a defense alliance is not directed against any country.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -64,9 +58,21 @@
    },
    "items": [
     {
-     "ar": "1.9 تريليون دولار.. الصادرات الألمانية مرشحة لتسجيل مستوى قياسي في 2026.",
+     "ar": "تحالف دولي بقيادة جهاز قطر للاستثمار يستكمل الاستحواذ على شركة \"إيه إي إس\" الأمريكية للطاقة.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "An international consortium led by the Qatar Investment Authority completes the acquisition of US energy company AES.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "مجموعة ماكواري تتوقع فائضاً في المعروض النفطي بنحو 3 ملايين برميل يومياً خلال 2027.",
      "src_ar": "العربية Business",
-     "en": "1.9 trillion dollars: German exports are on track for a record level in 2026.",
+     "en": "Macquarie Group expects an oil supply surplus of about 3 million barrels per day in 2027.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "الولايات المتحدة ترفض التماساً يطالب بسحب 2.2 مليون سيارة تسلا.",
+     "src_ar": "العربية Business",
+     "en": "The United States rejects a petition seeking the recall of 2.2 million Tesla cars.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -78,9 +84,9 @@
    },
    "items": [
     {
-     "ar": "حسام حسن ليلا كورة: لم أصوت في جوائز كاف، لكن أشرف حكيمي هو الأفضل.",
+     "ar": "تشكيل الأهلي المتوقع أمام أسكو كارا في الكونفدرالية: تغيير وحيد وبنشرقي يقود الهجوم.",
      "src_ar": "يلا كورة",
-     "en": "Hossam Hassan to Yallakora: I did not vote in the CAF awards, but Achraf Hakimi is the best.",
+     "en": "Al Ahly's expected lineup against ASKO Kara in the Confederation Cup: one change, and Bencharki leads the attack.",
      "src_en": "Yallakora"
     }
    ]
