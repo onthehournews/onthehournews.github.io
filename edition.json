@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T01:00",
+ "id": "2026-12-07T02:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "1:00 AM",
- "cairo": "11:00 PM",
+ "uae": "2:00 AM",
+ "cairo": "12:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,34 @@
    },
    "items": [
     {
-     "ar": "القيادة المركزية الأمريكية: قائد طائرة إف-16 قفز بالمظلة الجمعة بعد استهداف خاطئ من طائرة أمريكية أخرى، والحادث وقع عقب تهديدات بمسيّرة وصواريخ أطلقها الحرس الثوري الإيراني قرب مضيق هرمز، وحالة الطيار جيدة والتحقيق مستمر.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
-     "en": "US Central Command says an F-16 pilot ejected on Friday after a mistaken targeting by another US aircraft, in an incident that followed drone and missile threats launched by Iran's Revolutionary Guards near the Strait of Hormuz; the pilot is in good condition and the investigation continues.",
-     "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera"
+     "ar": "القيادة المركزية الأمريكية: مقاتلة إف-16 سقطت قرب مضيق هرمز بنيران صديقة بعدما استهدفتها طائرة أمريكية أخرى عن طريق الخطأ، وتعلن تعطيل سفينة حاولت كسر الحصار عن إيران.",
+     "src_ar": "الجزيرة، رويترز، سي إن بي سي عربية",
+     "en": "US Central Command says an F-16 fighter went down near the Strait of Hormuz from friendly fire after another American aircraft mistakenly targeted it, and announces it disabled a vessel that tried to break the blockade on Iran.",
+     "src_en": "Al Jazeera, Reuters, CNBC Arabia"
     },
     {
-     "ar": "آيزنكوت يبلغ الرئيس الإسرائيلي هرتسوغ بنجاحه في تشكيل الحكومة، ورئيس القائمة الموحدة منصور عباس يتوقع التصويت عليها في الكنيست الأربعاء، وليبرمان يرحب بالإعلان ويأمل انضمام يهدوت هتوراة غدا.",
-     "src_ar": "الجزيرة، العربية عاجل، الإمارات اليوم",
-     "en": "Eisenkot informs Israeli President Herzog he has succeeded in forming the government; United Arab List head Mansour Abbas expects a Knesset vote on Wednesday, and Liberman welcomes the announcement, hoping United Torah Judaism joins tomorrow.",
-     "src_en": "Al Jazeera, Al Arabiya Breaking, Emarat Al Youm"
+     "ar": "التحالف: محطة توليد الكهرباء في جزيرة فرسان بالسعودية تتعرض لاعتداء من الميليشيا الحوثية دون وقوع إصابات، والجهات المختصة باشرت موقع الاعتداء.",
+     "src_ar": "العربية عاجل، الجزيرة، سكاي نيوز عربية-عاجل، الإمارات اليوم",
+     "en": "The Coalition says the power station on Saudi Arabia's Farasan island was attacked by the Houthi militia with no injuries, and the authorities have begun work at the site.",
+     "src_en": "Al Arabiya Breaking, Al Jazeera, Sky News Arabia Breaking, Emarat Al Youm"
     },
     {
-     "ar": "أنصار حزب الله يغلقون طريق المطار ويقطعون أوتستراد المدينة الرياضية في بيروت رفضا لإحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
-     "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة",
-     "en": "Hezbollah supporters close the airport road and cut the Sports City highway in Beirut in protest at referring the Dahr al-Bidar explosives file to the Judicial Council.",
-     "src_en": "Sky News Arabia Breaking, Al Jazeera"
+     "ar": "بن غفير: لا شرعية ولا تفويض لدى آيزنكوت لتشكيل حكومة تضم مؤيدي الإرهاب ولن نسمح بذلك، فيما يقول رئيس القائمة المشتركة يوسف جبارين إن إعلان آيزنكوت خطوة نحو إسقاط حكومة نتنياهو وإن قرار التصويت سيُتخذ بعد متابعة تفاصيل الحكومة.",
+     "src_ar": "الجزيرة",
+     "en": "Ben-Gvir says Eisenkot has no legitimacy or mandate to form a government that includes supporters of terrorism and that he will not allow it, while Joint List head Yousef Jabareen says Eisenkot's announcement is a step toward toppling Netanyahu's government and a voting decision will follow once the details are clear.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "رويترز: الجيش الإسرائيلي يقتل قائد الجناح المسلح لحماس في غارة بغزة.",
-     "src_ar": "رويترز",
-     "en": "Israeli military kills the chief of Hamas' armed wing in a Gaza strike.",
-     "src_en": "Reuters"
+     "ar": "مواجهات بين محتجين من أنصار حزب الله وقوى الأمن اللبنانية عند الجسر الرابط بين الضاحية الجنوبية لبيروت ومنطقة الحازمية.",
+     "src_ar": "الجزيرة",
+     "en": "Clashes between Hezbollah-supporting protesters and Lebanese security forces at the bridge linking Beirut's southern suburbs and the Hazmieh area.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "القوات الحكومية اليمنية تكثف عملياتها النارية وغاراتها ضد مواقع الحوثيين في تعز، ومصادر يمنية تتحدث عن ضربات على مواقع حوثية في البيضاء.",
-     "src_ar": "الجزيرة، العربية عاجل",
-     "en": "Yemeni government forces intensify fire and air raids on Houthi positions in Taiz, while Yemeni sources report strikes on Houthi sites in al-Bayda.",
-     "src_en": "Al Jazeera, Al Arabiya Breaking"
+     "ar": "ضربات على تجمعات ومخازن أسلحة حوثية في مديرية مدغل ومعسكر ماس شمال مأرب، بحسب مراسل العربية.",
+     "src_ar": "العربية عاجل",
+     "en": "Strikes hit Houthi gatherings and weapons depots in the Madghal district and Mas camp north of Marib, according to Al Arabiya's correspondent.",
+     "src_en": "Al Arabiya Breaking"
     }
    ]
   },
@@ -52,10 +52,16 @@
    },
    "items": [
     {
-     "ar": "ارتفع الدين الخارجي لمصر المقوم بالجنيه إلى ما يعادل 1.44 مليار دولار بنهاية مارس الماضي مقابل 105 ملايين دولار بنهاية مارس 2023.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's external debt denominated in pounds rose to the equivalent of $1.44 billion at the end of last March, from $105 million at the end of March 2023.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "ضربة رأس لفان تعطل 17% من قدرة قطر على التصدير وتفقدها نحو 20 مليار دولار من الإيرادات السنوية، وقطر تسرّع استثماراتها الخارجية لتقليل اعتمادها على مضيق هرمز.",
+     "src_ar": "العربية Business",
+     "en": "The Ras Laffan strike knocks out 17% of Qatar's export capacity and costs it about $20 billion in annual revenue, as Qatar speeds up its overseas investments to reduce its reliance on the Strait of Hormuz.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "وول ستريت تدخل منافسة مباشرة مع البورصات الآسيوية على أموال المستثمرين عبر التداول 23 ساعة يوميا، والآسيويون يمتلكون أسهما أمريكية تتجاوز 4.5 تريليون دولار.",
+     "src_ar": "العربية Business",
+     "en": "Wall Street enters direct competition with Asian exchanges for investor money by trading 23 hours a day, while Asian investors hold more than $4.5 trillion in US stocks.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -66,10 +72,16 @@
    },
    "items": [
     {
-     "ar": "دي زيربي: أريد أن أعتذر لأنني احتفلت أمام دكة بدلاء أرسنال.",
-     "src_ar": "في الجول",
-     "en": "De Zerbi: I want to apologize for celebrating in front of Arsenal's bench.",
-     "src_en": "FilGoal"
+     "ar": "الزمالك وبيراميدز في الصدارة بعد ختام الجولة الثانية من دور المجموعات في دوري أبطال أفريقيا.",
+     "src_ar": "يلا كورة",
+     "en": "Zamalek and Pyramids lead their groups after the second round of the CAF Champions League group stage.",
+     "src_en": "Yallakora"
+    },
+    {
+     "ar": "نيس بمشاركة عبد المنعم يخسر ديربي مارسيليا بهدف قاتل في اللحظات الأخيرة.",
+     "src_ar": "يلا كورة",
+     "en": "Nice, with Abdelmonem playing, lose the derby at Marseille to a last-minute goal.",
+     "src_en": "Yallakora"
     }
    ]
   }
