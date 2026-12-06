@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T20:00",
+ "id": "2026-12-06T21:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "8:00 PM",
- "cairo": "6:00 PM",
+ "uae": "9:00 PM",
+ "cairo": "7:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "التحالف: تعرض أحد الأبراج المكتبية في مدينة الرياض لاعتداء بمقذوف ولا إصابات بحسب التقديرات الأولية، وقالت رويترز إن المقذوف استهدف برج الفيصلية.",
-     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل، رويترز",
-     "en": "The coalition says an office tower in Riyadh was hit by a projectile with no casualties according to initial estimates, and Reuters reported the projectile targeted Al Faisaliah Tower.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent, Reuters"
+     "ar": "جماعة الحوثي تعلن مسؤوليتها عن استهداف برج الفيصلية في الرياض بمسيّرة، والدفاع المدني السعودي يفيد بأضرار مادية محدودة دون إصابات.",
+     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "The Houthi group claims responsibility for targeting Al Faisaliah Tower in Riyadh with a drone, and Saudi civil defense reports limited material damage with no casualties.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
     },
     {
-     "ar": "استئناف الرحلات الجوية بين حلب والقاهرة مع عودة حركة الطيران بين مصر وسوريا.",
-     "src_ar": "العربية مصر، العربية Business",
-     "en": "Flights between Aleppo and Cairo resume as air traffic between Egypt and Syria returns.",
-     "src_en": "Al Arabiya Egypt, Al Arabiya Business"
-    },
-    {
-     "ar": "زيلينسكي يدعو الولايات المتحدة إلى تغيير تكتيكاتها في جهود إنهاء الحرب في أوكرانيا، ويقول إن الهجمات الروسية على البنية التحتية المدنية تتطلب عقوبات أشد وزيادة إمدادات الدفاع الجوي.",
-     "src_ar": "رويترز",
-     "en": "Zelensky urges the United States to change its tactics in efforts to end the war in Ukraine, saying Russian attacks on civilian infrastructure require tougher sanctions and more air defense supplies.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "مدير المخابرات المركزية الأمريكية يحذر القيادة الكوبية من مواجهة مصير مادورو، في ظل تصاعد تهديدات ترمب بالسيطرة على الجزيرة.",
+     "ar": "بحرية الحرس الثوري الإيراني: تعرض 6 ناقلات نفط لانفجارات خلال عمليات نقل نفط شرقي مضيق هرمز خلال الـ24 ساعة الماضية.",
      "src_ar": "الجزيرة",
-     "en": "The CIA director warns Cuba's leadership of facing Maduro's fate, amid escalating Trump threats to take control of the island.",
+     "en": "Iran's Revolutionary Guards navy says 6 oil tankers were hit by explosions during oil transport operations east of the Strait of Hormuz in the past 24 hours.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزير الخارجية التركي: المحادثات بين واشنطن وطهران تبدو متعثرة حالياً ونعمل مع باكستان وقطر لتجاوز العقبات، وأخطر ما يواجهنا احتمال استئناف الحرب واتساعها لتشمل دول الخليج.",
+     "src_ar": "الجزيرة",
+     "en": "Turkey's foreign minister says talks between Washington and Tehran appear stalled and he is working with Pakistan and Qatar to overcome obstacles, warning the gravest danger is a resumption of the war spreading to Gulf states.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مصادر للعربية: إبلاغ حزب الله أن طريق المطار خط أحمر وستبقى مفتوحة ولو بالقوة، ورئيس الحكومة اللبنانية يعلن إصابة 86 عنصراً من الجيش ونحو 30 من قوى الأمن الداخلي خلال أيام الاحتجاجات.",
+     "src_ar": "العربية عاجل، الجزيرة",
+     "en": "Sources tell Al Arabiya that Hezbollah has been informed the airport road is a red line and will stay open even by force, while Lebanon's prime minister says 86 army personnel and about 30 internal security members were injured during the days of protests.",
+     "src_en": "Al Arabiya Urgent, Al Jazeera"
     }
    ]
   },
@@ -46,22 +46,22 @@
    },
    "items": [
     {
-     "ar": "وكالة فيتش ترفع النظرة المستقبلية لسلطنة عمان من مستقرة إلى إيجابية.",
-     "src_ar": "العربية Business",
-     "en": "Fitch raises Oman's outlook from stable to positive.",
-     "src_en": "Al Arabiya Business"
+     "ar": "ترمب: الولايات المتحدة لا تواجه تضخماً بل تشهد انكماشاً، وسوق الإسكان ميت بسبب الاحتياطي الفدرالي الذي عليه التحرك بسرعة.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Trump says the United States faces no inflation but rather deflation, and that the housing market is dead because of the Federal Reserve, which must act quickly.",
+     "src_en": "CNBC Arabia"
     },
     {
-     "ar": "كبرى شركات صناعة السيارات الألمانية تتكبد خسائر تشغيلية مجمعة بلغت مليارين ونصف المليار يورو في الربع الثالث من العام الجاري.",
-     "src_ar": "الجزيرة",
-     "en": "Major German carmakers post combined operating losses of two and a half billion euros in the third quarter of this year.",
-     "src_en": "Al Jazeera"
+     "ar": "بنك ستاندرد تشارترد يعلق مؤقتاً خدماته المصرفية عبر الإنترنت والهاتف المحمول في عدد من الأسواق كإجراء احترازي أثناء إضافة تدابير أمنية جديدة.",
+     "src_ar": "رويترز",
+     "en": "Standard Chartered temporarily suspends online and mobile banking services in several markets as a precaution while adding new security measures.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "حادث سيبراني يعطل أنظمة تشغيل محطات الحاويات التابعة لشركة ترانسنيت بورت تيرمنالز في جنوب إفريقيا.",
-     "src_ar": "العربية Business",
-     "en": "A cyber incident disrupts operating systems at Transnet Port Terminals container terminals in South Africa.",
-     "src_en": "Al Arabiya Business"
+     "ar": "صندوق النقد الدولي يتوصل إلى اتفاق بشأن المراجعتين الثانية والثالثة لبرنامج قروض لأوكرانيا بقيمة 8.1 مليار دولار لأربع سنوات.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "The IMF reaches an agreement on the second and third reviews of an 8.1 billion dollar four-year loan program for Ukraine.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -72,15 +72,15 @@
    },
    "items": [
     {
-     "ar": "محمد صلاح أساسياً في تشكيل طرابزون سبور في مواجهة تشوروم بالدوري التركي.",
+     "ar": "منتخب مصر لكرة السلة 3×3 يحصد الميدالية الفضية في بطولة إفريقيا بعد خسارته المباراة النهائية أمام مدغشقر 21-15.",
      "src_ar": "في الجول",
-     "en": "Mohamed Salah starts in Trabzonspor's lineup against Corum in the Turkish league.",
+     "en": "Egypt's 3x3 basketball team takes the silver medal at the African championship after losing the final to Madagascar 21-15.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "كيليان مبابي يجلس على مقاعد بدلاء ريال مدريد أمام أتلتيك بلباو بسبب انزعاجات عضلية في الساق اليسرى.",
+     "ar": "محمد صلاح يسجل هدفاً رائعاً لطرابزون سبور في مرمى تشوروم بعد مراوغة وتسديدة على يمين الحارس في الدوري التركي.",
      "src_ar": "في الجول",
-     "en": "Kylian Mbappe sits on Real Madrid's bench against Athletic Bilbao due to muscle discomfort in his left leg.",
+     "en": "Mohamed Salah scores a superb goal for Trabzonspor against Corum, dribbling past a defender and finishing to the goalkeeper's right in the Turkish league.",
      "src_en": "FilGoal"
     }
    ]
