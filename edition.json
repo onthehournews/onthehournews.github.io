@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T18:00",
+ "id": "2026-12-06T19:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "6:00 PM",
- "cairo": "4:00 PM",
+ "uae": "7:00 PM",
+ "cairo": "5:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "حماس تنعى القائد العام لكتائب القسام نافذ صبيح وعدداً من القادة اغتيلوا معه في شقة بمدينة غزة، وتؤكد أن الاغتيال لن ينجح في كسر إرادة الشعب الفلسطيني.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "Hamas mourns the general commander of the Qassam Brigades, Nafez Sabih, and several commanders assassinated with him in an apartment in Gaza City, and says the assassination will not succeed in breaking the will of the Palestinian people.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent"
+     "ar": "الحكومة المصرية تزيح الستار عن أول غابة شجرية على الطريق الدائري بالجيزة بعد تحويل 12 ألف متر من مقلب نفايات إلى مسطحات خضراء.",
+     "src_ar": "العربية مصر",
+     "en": "The Egyptian government unveils the first tree forest on the Ring Road in Giza after converting 12,000 square meters of a waste dump into green space.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "رئيس وزراء قطر: شراكتنا الأمنية مع واشنطن مصدر استقرار للمنطقة وليست لشن هجمات على الجيران، ولا مبرر لمهاجمة دولة ذات سيادة لم تشكل تهديداً لأي دولة.",
-     "src_ar": "الجزيرة، العربية عاجل",
-     "en": "Qatar's prime minister says Doha's security partnership with Washington is a source of stability for the region, not for launching attacks on neighbors, and there is no justification for attacking a sovereign state that posed no threat to any country.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent"
-    },
-    {
-     "ar": "هيلاري كلينتون في منتدى الدوحة: القدرات العسكرية الأمريكية في المنطقة تعرضت لأضرار كبيرة، وإدارة ترمب لم توضح للرأي العام حقيقة الخسائر.",
+     "ar": "رئيس وزراء قطر: نحاول إعادة الاتفاق بين إيران والولايات المتحدة، وهناك أشخاص في إيران منخرطون بشكل نشط ويريدون الوصول إلى حل، والهجمات على السفن أصبحت جزءاً من الواقع الجديد.",
      "src_ar": "الجزيرة",
-     "en": "Hillary Clinton tells the Doha Forum that US military capabilities in the region suffered significant damage, and the Trump administration has not explained the true scale of the losses to the public.",
+     "en": "Qatar's prime minister says Doha is trying to restore the agreement between Iran and the United States, that there are people in Iran actively engaged and wanting to reach a solution, and that attacks on ships have become part of the new reality.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "زعيم الديمقراطيين في مجلس الشيوخ الأمريكي تشاك شومر يقول في مقابلة مع نيويورك تايمز إنه لن يسعى لإعادة انتخابه في 2028.",
+     "ar": "المتحدث الجديد باسم البيت الأبيض: مواجهة برنامج إيران النووي من أبرز إنجازات ترمب.",
+     "src_ar": "العربية عاجل",
+     "en": "The new White House spokesperson says confronting Iran's nuclear program is among Trump's most prominent achievements.",
+     "src_en": "Al Arabiya Urgent"
+    },
+    {
+     "ar": "البابا ليو يندد بأحدث الهجمات على مدنيين في أوكرانيا ويجدد دعوته لإنهاء الحرب مع روسيا، داعياً في الوقت نفسه إلى استجابة إنسانية عاجلة للسيول التي ضربت قطاع غزة.",
      "src_ar": "رويترز",
-     "en": "US Senate Democratic leader Chuck Schumer tells the New York Times he will not seek re-election in 2028.",
+     "en": "Pope Leo denounces the latest attacks on civilians in Ukraine and renews his call to end the war with Russia, while urging an urgent humanitarian response to the floods that hit the Gaza Strip.",
      "src_en": "Reuters"
     },
     {
-     "ar": "لجنة طوارئ الشتاء في غزة تعلن رسمياً أن مخيمات النازحين أصبحت مناطق منكوبة، وتطالب بفتح المعابر وإدخال كميات كافية من الوقود والآليات الهندسية إلى القطاع.",
+     "ar": "رئيس وزراء قطر: نزع سلاح حماس جزء من الخطة ودورها المستقبلي سياسياً يقرره الفلسطينيون، وهناك التزامات إسرائيلية لم تنفذ والعديد من الانتهاكات لاتفاق غزة.",
      "src_ar": "الجزيرة",
-     "en": "Gaza's winter emergency committee officially declares displacement camps disaster zones, calling for crossings to open and sufficient fuel and engineering machinery to be allowed into the Strip.",
+     "en": "Qatar's prime minister says disarming Hamas is part of the plan and its future political role is for the Palestinians to decide, adding that there are unfulfilled Israeli commitments and many violations of the Gaza agreement.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "رئيس وزراء السودان يعفي وزراء الزراعة والصناعة والتعليم العالي من مناصبهم.",
-     "src_ar": "العربية عاجل",
-     "en": "Sudan's prime minister relieves the ministers of agriculture, industry and higher education of their posts.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "وزير الداخلية العراقي يدعو إلى عقد مؤتمر أمني ثلاثي مع إيران وتركيا في بغداد لبحث إحكام السيطرة على الحدود والمنافذ.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "Iraq's interior minister calls for a trilateral security conference with Iran and Turkey in Baghdad to discuss tightening control over borders and crossings.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
     }
    ]
   },
@@ -58,22 +58,16 @@
    },
    "items": [
     {
-     "ar": "بتكوين يقفز بأكثر من 10% بعد تقلبات حادة في تداولات الأحد.",
-     "src_ar": "الإمارات اليوم",
-     "en": "Bitcoin jumps more than 10% after sharp swings in Sunday trading.",
-     "src_en": "Emirates Today"
+     "ar": "الادعاء العام الأمريكي يعلن أنه يحقق مع إنفيديا بشأن الشركات التي تتعامل معها.",
+     "src_ar": "العربية عاجل",
+     "en": "The US Justice Department announces it is investigating Nvidia over the companies it deals with.",
+     "src_en": "Al Arabiya Urgent"
     },
     {
-     "ar": "زيادة جديدة في سعر الذهب في مصر مع استمرار الفجوة السعرية.",
-     "src_ar": "العربية مصر، العربية Business",
-     "en": "A new increase in gold prices in Egypt as the price gap persists.",
-     "src_en": "Al Arabiya Egypt, Al Arabiya Business"
-    },
-    {
-     "ar": "بيانات البنك المركزي التونسي تظهر تراجع احتياطي النقد الأجنبي ليغطي واردات البلاد 86 يوماً فقط، مع انخفاض صافي الأصول من العملات الأجنبية بنحو 7%.",
-     "src_ar": "الجزيرة",
-     "en": "Tunisian central bank data shows foreign exchange reserves falling to cover only 86 days of imports, with net foreign currency assets down about 7%.",
-     "src_en": "Al Jazeera"
+     "ar": "المؤسسة الإسلامية لتنمية القطاع الخاص تصدر صكوكاً بقيمة 500 مليون دولار.",
+     "src_ar": "العربية Business",
+     "en": "The Islamic Corporation for the Development of the Private Sector issues sukuk worth 500 million dollars.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -84,10 +78,16 @@
    },
    "items": [
     {
-     "ar": "منتخب مصر لكرة السلة يتأهل إلى نهائي بطولة إفريقيا 3×3 بفوزه على تونس 21-18، وينتظر الفائز من مباراة مدغشقر وكينيا في النهائي.",
-     "src_ar": "في الجول",
-     "en": "Egypt's basketball team reaches the Africa 3x3 championship final after beating Tunisia 21-18, and awaits the winner of Madagascar versus Kenya in the final.",
-     "src_en": "FilGoal"
+     "ar": "الهولندي ماكس فيرستابن يفوز بسباق جائزة أبوظبي الكبرى للفورمولا 1 للمرة السادسة في مسيرته، بعد تجاوزه أوسكار بياستري في اللفة الأخيرة من السباق الختامي لموسم 2026.",
+     "src_ar": "beIN سبورتس، سكاي نيوز عربية-عاجل، جلف نيوز",
+     "en": "Max Verstappen wins the Abu Dhabi Formula 1 Grand Prix for the sixth time in his career, passing Oscar Piastri on the final lap of the 2026 season's closing race.",
+     "src_en": "beIN Sports, Sky News Arabia Urgent, Gulf News"
+    },
+    {
+     "ar": "تشكيل الأهلي الرسمي أمام أسكو دي كارا في الكونفدرالية الأفريقية: تغيير وحيد وبنشرقي يقود الهجوم.",
+     "src_ar": "في الجول، يلا كورة",
+     "en": "Al Ahly's official lineup against ASKO Kara in the African Confederation Cup: a single change with Bencharki leading the attack.",
+     "src_en": "FilGoal, Yallakora"
     }
    ]
   }
