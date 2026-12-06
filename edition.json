@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T14:00",
+ "id": "2026-12-06T15:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "2:00 PM",
- "cairo": "12:00 PM",
+ "uae": "3:00 PM",
+ "cairo": "1:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "مدير وكالة المخابرات المركزية الأمريكية يرجح أن يكون الحرس الثوري الإيراني هو صاحب السلطة الفعلية في إيران، مما يثير تساؤلات حول سلطة خامنئي.",
-     "src_ar": "جلف نيوز",
-     "en": "The CIA director suggests Iran's Revolutionary Guards may hold real power, raising questions about Khamenei's authority.",
-     "src_en": "Gulf News"
+     "ar": "الجيش الإيراني: حريق في ناقلة نفط بعد اصطدامها بلغم بحري شرقي مضيق هرمز، ويتهم السفينة بدخول منطقة محظورة رغم التحذيرات.",
+     "src_ar": "رويترز، العربية Business",
+     "en": "Iran's army says an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz, accusing the ship of entering a prohibited area despite warnings.",
+     "src_en": "Reuters, Al Arabiya Business"
     },
     {
-     "ar": "وزير الخارجية التركي هاكان فيدان في منتدى الدوحة: ملتزمون بمساعدة السعودية في التصدي لهجمات الحوثيين من اليمن، ونساعدها ضمن تحالف مكة الدفاعي ومنظومات الدفاع الجوي.",
+     "ar": "الخارجية القطرية: رئيس الوزراء وزير الخارجية شارك في اجتماع ضم إيران والسعودية ومصر وتركيا وباكستان على هامش منتدى الدوحة بحث خفض التصعيد وتعزيز الأمن في المنطقة.",
      "src_ar": "الجزيرة",
-     "en": "Turkish Foreign Minister Hakan Fidan at the Doha Forum: we are committed to helping Saudi Arabia confront Houthi attacks from Yemen, and we assist it within the Mecca defense alliance and air defense systems.",
+     "en": "Qatar's foreign ministry: the prime minister and foreign minister joined a meeting with Iran, Saudi Arabia, Egypt, Turkey and Pakistan on the Doha Forum sidelines that discussed de-escalation and regional security.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "خالد بن محمد بن زايد يشهد الإعلان عن تمديد اتفاقية استضافة سباق جائزة أبوظبي الكبرى للفورمولا 1 حتى عام 2040.",
-     "src_ar": "وام، جلف نيوز",
-     "en": "Khaled bin Mohamed bin Zayed witnesses the announcement of the extension of the Abu Dhabi Formula 1 Grand Prix hosting agreement until 2040.",
-     "src_en": "WAM, Gulf News"
+     "ar": "مصادر يمنية: ضربات على مواقع حوثية بمديرية بني الحارث في صنعاء، ووسائل إعلام الجماعة تتحدث عن 3 غارات على قرية الحرة.",
+     "src_ar": "العربية عاجل، الجزيرة",
+     "en": "Yemeni sources: strikes hit Houthi sites in the Bani Al-Harith district of Sanaa, with the group's media reporting 3 raids on the village of Al-Hurra.",
+     "src_en": "Al Arabiya Urgent, Al Jazeera"
     },
     {
-     "ar": "المكتب الإعلامي الحكومي بغزة: الاحتلال ارتكب 6,600 خرق لاتفاق وقف إطلاق النار خلال 422 يوماً خلفت 1,746 شهيداً، ونطالب الوسطاء بإلزامه بتنفيذ الاتفاق.",
+     "ar": "رئيس البرلمان الإيراني قاليباف يؤكد في اتصال مع نظيره اللبناني نبيه بري دعم إيران القرارات المشتركة لحزب الله وحركة أمل.",
+     "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة",
+     "en": "Iranian parliament speaker Qalibaf affirms in a call with his Lebanese counterpart Nabih Berri Iran's support for the joint decisions of Hezbollah and the Amal movement.",
+     "src_en": "Sky News Arabia Urgent, Al Jazeera"
+    },
+    {
+     "ar": "مستشفى الجليلة للأطفال يواصل تصدره قائمة أفضل المستشفيات التخصصية للأطفال في الشرق الأوسط للعام الثاني على التوالي وفق تصنيف \"نيوزويك\"، بالتزامن مع مرور عشر سنوات على تأسيسه.",
+     "src_ar": "وام",
+     "en": "Al Jalila Children's Hospital remains the top specialized children's hospital in the Middle East for the second consecutive year in Newsweek's ranking, ten years after its founding.",
+     "src_en": "WAM"
+    },
+    {
+     "ar": "تقرير أممي: 15.7% من سكان المنطقة العربية عانوا من الجوع في 2025، وهو ما يقارب ضعف المعدل العالمي البالغ 7.8%.",
      "src_ar": "الجزيرة",
-     "en": "Gaza's Government Media Office: the occupation has committed 6,600 ceasefire violations over 422 days, leaving 1,746 dead, and we call on mediators to compel it to implement the agreement.",
+     "en": "A UN report finds 15.7% of the Arab region's population suffered from hunger in 2025, nearly double the global rate of 7.8%.",
      "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "وزير الخارجية النرويجي للجزيرة: نطالب إسرائيل بفتح الحدود لإدخال المساعدات الإنسانية إلى قطاع غزة، وعجز المجتمع الدولي تجاه ما يحدث في القطاع أمر مخز.",
-     "src_ar": "الجزيرة",
-     "en": "Norway's foreign minister tells Al Jazeera: we demand Israel open the borders to allow humanitarian aid into the Gaza Strip, and the international community's failure over what is happening there is shameful.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الرئيس ترامب يختار مايكل والتز لمنصب السكرتير الصحفي للبيت الأبيض.",
-     "src_ar": "رويترز",
-     "en": "President Trump picks Michael Waltz as the new White House press secretary.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -58,22 +58,22 @@
    },
    "items": [
     {
-     "ar": "مصر تضخ 4 مليارات جنيه في خط كهرباء هوائي جديد بجهد 500 كيلوفولت وطول 70 كيلومتراً لتغذية رأس الحكمة.",
+     "ar": "مصر تطرح 1153 قطعة أرض صناعية بمساحة 5 ملايين متر مربع في 23 محافظة، بنظامي الإيجار المنتهي بالتملك وحق الانتفاع.",
      "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Egypt pumps 4 billion pounds into a new 500-kilovolt, 70-kilometre overhead power line to supply Ras El Hekma.",
+     "en": "Egypt offers 1,153 industrial land plots covering 5 million square metres in 23 governorates, under rent-to-own and usufruct schemes.",
      "src_en": "Asharq Bloomberg Egypt"
     },
     {
-     "ar": "صدور اللائحة التنفيذية للمنافسات والمشتريات الحكومية في السعودية لتنظيم آليات التعاقد والشراء وتسريع دورة الصرف.",
-     "src_ar": "العربية Business",
-     "en": "Saudi Arabia issues the executive regulations for government competitions and procurement to regulate contracting and purchasing mechanisms and speed up the disbursement cycle.",
-     "src_en": "Al Arabiya Business"
+     "ar": "رئيس البنك الدولي يحذر من استمرار تصاعد المخاطر على إمدادات الطاقة، مؤكداً أن أمن الطاقة جزء من الأمن القومي العالمي.",
+     "src_ar": "الجزيرة",
+     "en": "The World Bank president warns of continued escalation of risks to energy supplies, stressing that energy security is part of global national security.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "شركات البتروكيماويات الخليجية تنتج 156 مليون طن سنوياً وتستحوذ على 16% من الإنتاج العالمي.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Gulf petrochemical companies produce 156 million tons annually, accounting for 16% of global output.",
-     "src_en": "CNBC Arabia"
+     "ar": "زخم جديد للشراكات السعودية الفرنسية في الذكاء الاصطناعي، وأرامكو تستعرض حلولها الرقمية في قمة الذكاء الاصطناعي بباريس.",
+     "src_ar": "العربية Business",
+     "en": "New momentum for Saudi-French artificial intelligence partnerships, with Aramco showcasing its digital solutions at the AI summit in Paris.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -84,9 +84,9 @@
    },
    "items": [
     {
-     "ar": "أبرز مباريات اليوم: بيراميدز والأهلي في إفريقيا، وتوتنام يواجه أرسنال.",
+     "ar": "منتخب مصر للرجال يتأهل لنصف نهائي بطولة إفريقيا لكرة السلة 3×3 بالفوز على زامبيا 22-17 ويضرب موعداً مع تونس، بينما ودع منتخب السيدات البطولة بالخسارة من مالي.",
      "src_ar": "في الجول",
-     "en": "Today's top matches: Pyramids and Al Ahly in Africa, and Tottenham face Arsenal.",
+     "en": "Egypt's men's team reaches the Africa 3x3 basketball championship semifinal by beating Zambia 22-17 and sets up a meeting with Tunisia, while the women's team exits after losing to Mali.",
      "src_en": "FilGoal"
     }
    ]
