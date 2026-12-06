@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T21:00",
+ "id": "2026-12-06T22:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "9:00 PM",
- "cairo": "7:00 PM",
+ "uae": "10:00 PM",
+ "cairo": "8:00 PM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,34 @@
    },
    "items": [
     {
-     "ar": "جماعة الحوثي تعلن مسؤوليتها عن استهداف برج الفيصلية في الرياض بمسيّرة، والدفاع المدني السعودي يفيد بأضرار مادية محدودة دون إصابات.",
-     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "The Houthi group claims responsibility for targeting Al Faisaliah Tower in Riyadh with a drone, and Saudi civil defense reports limited material damage with no casualties.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
+     "ar": "شركة مصر للطيران تطلق أول رحلة مباشرة بين القاهرة ومدينة حلب السورية وعلى متنها 98 راكباً، بعد يومين على استئناف الرحلات الجوية المباشرة بين البلدين إثر انقطاع نحو 15 عاماً.",
+     "src_ar": "رويترز، العربية مصر",
+     "en": "EgyptAir launches its first direct flight between Cairo and the Syrian city of Aleppo with 98 passengers on board, two days after direct flights between the two countries resumed following a hiatus of nearly 15 years.",
+     "src_en": "Reuters, Al Arabiya Egypt"
     },
     {
-     "ar": "بحرية الحرس الثوري الإيراني: تعرض 6 ناقلات نفط لانفجارات خلال عمليات نقل نفط شرقي مضيق هرمز خلال الـ24 ساعة الماضية.",
+     "ar": "بحرية الحرس الثوري الإيراني تعلن السيطرة على مسيّرة أمريكية عبر «إجراء هجومي في مجال الحرب الإلكترونية» دون تدميرها.",
      "src_ar": "الجزيرة",
-     "en": "Iran's Revolutionary Guards navy says 6 oil tankers were hit by explosions during oil transport operations east of the Strait of Hormuz in the past 24 hours.",
+     "en": "Iran's Revolutionary Guards navy says it took control of a US drone through \"offensive action in electronic warfare\" without destroying it.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزير الخارجية التركي: المحادثات بين واشنطن وطهران تبدو متعثرة حالياً ونعمل مع باكستان وقطر لتجاوز العقبات، وأخطر ما يواجهنا احتمال استئناف الحرب واتساعها لتشمل دول الخليج.",
+     "ar": "التحالف: الدفاع الجوي يعترض ويدمّر 6 مسيّرات أطلقتها جماعة الحوثي باتجاه منطقة الرياض والمنطقة الجنوبية.",
      "src_ar": "الجزيرة",
-     "en": "Turkey's foreign minister says talks between Washington and Tehran appear stalled and he is working with Pakistan and Qatar to overcome obstacles, warning the gravest danger is a resumption of the war spreading to Gulf states.",
+     "en": "The Coalition says air defenses intercepted and destroyed six drones launched by the Houthi group toward Riyadh and the southern region.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مصادر للعربية: إبلاغ حزب الله أن طريق المطار خط أحمر وستبقى مفتوحة ولو بالقوة، ورئيس الحكومة اللبنانية يعلن إصابة 86 عنصراً من الجيش ونحو 30 من قوى الأمن الداخلي خلال أيام الاحتجاجات.",
-     "src_ar": "العربية عاجل، الجزيرة",
-     "en": "Sources tell Al Arabiya that Hezbollah has been informed the airport road is a red line and will stay open even by force, while Lebanon's prime minister says 86 army personnel and about 30 internal security members were injured during the days of protests.",
-     "src_en": "Al Arabiya Urgent, Al Jazeera"
+     "ar": "الأمين العام لمجلس التعاون الخليجي: الاعتداء الحوثي على أبراج مكتبية بالرياض «سلوك إرهابي» يستوجب مساءلة دولية.",
+     "src_ar": "الجزيرة",
+     "en": "The GCC secretary-general says the Houthi attack on office towers in Riyadh is \"terrorist behavior\" that requires international accountability.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "آيزنكوت يعقد اجتماعاً طارئاً لحزبه قبل انتهاء مهلة تشكيل الحكومة الإسرائيلية وسط تعثر المفاوضات مع الحريديم وتهديد الليكود بإسقاطها.",
+     "src_ar": "الجزيرة",
+     "en": "Eisenkot holds an emergency meeting of his party ahead of the deadline to form Israel's government, amid faltering negotiations with the Haredim and Likud threats to bring it down.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -46,22 +52,16 @@
    },
    "items": [
     {
-     "ar": "ترمب: الولايات المتحدة لا تواجه تضخماً بل تشهد انكماشاً، وسوق الإسكان ميت بسبب الاحتياطي الفدرالي الذي عليه التحرك بسرعة.",
+     "ar": "الحكومة المصرية تدرس صفقة استحواذ محتملة بين موبكو وأبوقير للأسمدة لتكوين كيان تتجاوز أصوله 100 مليار جنيه، ويرجّح تحليل أن تستحوذ موبكو على أبوقير لتفوقها في الأصول والقيمة السوقية.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Trump says the United States faces no inflation but rather deflation, and that the housing market is dead because of the Federal Reserve, which must act quickly.",
+     "en": "Egypt's government is studying a potential acquisition deal between MOPCO and Abu Qir Fertilizers to create an entity with assets exceeding EGP 100 billion, with an analysis favoring MOPCO taking over Abu Qir given its edge in assets and market value.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "بنك ستاندرد تشارترد يعلق مؤقتاً خدماته المصرفية عبر الإنترنت والهاتف المحمول في عدد من الأسواق كإجراء احترازي أثناء إضافة تدابير أمنية جديدة.",
+     "ar": "المواجهات بين السعودية والحوثيين تضغط على أغلب أسواق الأسهم الخليجية.",
      "src_ar": "رويترز",
-     "en": "Standard Chartered temporarily suspends online and mobile banking services in several markets as a precaution while adding new security measures.",
+     "en": "Saudi-Houthi hostilities weigh on most Gulf stock markets.",
      "src_en": "Reuters"
-    },
-    {
-     "ar": "صندوق النقد الدولي يتوصل إلى اتفاق بشأن المراجعتين الثانية والثالثة لبرنامج قروض لأوكرانيا بقيمة 8.1 مليار دولار لأربع سنوات.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "The IMF reaches an agreement on the second and third reviews of an 8.1 billion dollar four-year loan program for Ukraine.",
-     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -72,15 +72,21 @@
    },
    "items": [
     {
-     "ar": "منتخب مصر لكرة السلة 3×3 يحصد الميدالية الفضية في بطولة إفريقيا بعد خسارته المباراة النهائية أمام مدغشقر 21-15.",
+     "ar": "بيراميدز يتقدم على هورويا الغيني بثلاثية نظيفة في مشواره الأفريقي، من بينها هدفان ليوسف أوباما ومصطفى فتحي.",
      "src_ar": "في الجول",
-     "en": "Egypt's 3x3 basketball team takes the silver medal at the African championship after losing the final to Madagascar 21-15.",
+     "en": "Pyramids FC lead Guinea's Horoya 3-0 in their African campaign, with goals from Youssef Obama and Mostafa Fathi among the three.",
      "src_en": "FilGoal"
     },
     {
-     "ar": "محمد صلاح يسجل هدفاً رائعاً لطرابزون سبور في مرمى تشوروم بعد مراوغة وتسديدة على يمين الحارس في الدوري التركي.",
+     "ar": "الأهلي يهز شباك أسكو دي كارا التوغولي بهدف متأخر لياسر إبراهيم برأسية من عرضية بنشرقي في الدقائق الأخيرة.",
      "src_ar": "في الجول",
-     "en": "Mohamed Salah scores a superb goal for Trabzonspor against Corum, dribbling past a defender and finishing to the goalkeeper's right in the Turkish league.",
+     "en": "Al Ahly break the deadlock against Togo's ASKO de Kara with a late Yasser Ibrahim header from a Bencharki cross in the closing minutes.",
+     "src_en": "FilGoal"
+    },
+    {
+     "ar": "توتنام يتقدم على أرسنال بهدف محمد قدوس في الشوط الأول من ديربي شمال لندن بالدوري الإنجليزي الممتاز.",
+     "src_ar": "في الجول",
+     "en": "Tottenham take the lead against Arsenal through a Mohammed Kudus goal in the first half of the north London derby in the Premier League.",
      "src_en": "FilGoal"
     }
    ]
