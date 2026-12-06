@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T19:00",
+ "id": "2026-12-06T20:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "7:00 PM",
- "cairo": "5:00 PM",
+ "uae": "8:00 PM",
+ "cairo": "6:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,28 @@
    },
    "items": [
     {
-     "ar": "الحكومة المصرية تزيح الستار عن أول غابة شجرية على الطريق الدائري بالجيزة بعد تحويل 12 ألف متر من مقلب نفايات إلى مسطحات خضراء.",
-     "src_ar": "العربية مصر",
-     "en": "The Egyptian government unveils the first tree forest on the Ring Road in Giza after converting 12,000 square meters of a waste dump into green space.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "التحالف: تعرض أحد الأبراج المكتبية في مدينة الرياض لاعتداء بمقذوف ولا إصابات بحسب التقديرات الأولية، وقالت رويترز إن المقذوف استهدف برج الفيصلية.",
+     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل، رويترز",
+     "en": "The coalition says an office tower in Riyadh was hit by a projectile with no casualties according to initial estimates, and Reuters reported the projectile targeted Al Faisaliah Tower.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent, Reuters"
     },
     {
-     "ar": "رئيس وزراء قطر: نحاول إعادة الاتفاق بين إيران والولايات المتحدة، وهناك أشخاص في إيران منخرطون بشكل نشط ويريدون الوصول إلى حل، والهجمات على السفن أصبحت جزءاً من الواقع الجديد.",
-     "src_ar": "الجزيرة",
-     "en": "Qatar's prime minister says Doha is trying to restore the agreement between Iran and the United States, that there are people in Iran actively engaged and wanting to reach a solution, and that attacks on ships have become part of the new reality.",
-     "src_en": "Al Jazeera"
+     "ar": "استئناف الرحلات الجوية بين حلب والقاهرة مع عودة حركة الطيران بين مصر وسوريا.",
+     "src_ar": "العربية مصر، العربية Business",
+     "en": "Flights between Aleppo and Cairo resume as air traffic between Egypt and Syria returns.",
+     "src_en": "Al Arabiya Egypt, Al Arabiya Business"
     },
     {
-     "ar": "المتحدث الجديد باسم البيت الأبيض: مواجهة برنامج إيران النووي من أبرز إنجازات ترمب.",
-     "src_ar": "العربية عاجل",
-     "en": "The new White House spokesperson says confronting Iran's nuclear program is among Trump's most prominent achievements.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "البابا ليو يندد بأحدث الهجمات على مدنيين في أوكرانيا ويجدد دعوته لإنهاء الحرب مع روسيا، داعياً في الوقت نفسه إلى استجابة إنسانية عاجلة للسيول التي ضربت قطاع غزة.",
+     "ar": "زيلينسكي يدعو الولايات المتحدة إلى تغيير تكتيكاتها في جهود إنهاء الحرب في أوكرانيا، ويقول إن الهجمات الروسية على البنية التحتية المدنية تتطلب عقوبات أشد وزيادة إمدادات الدفاع الجوي.",
      "src_ar": "رويترز",
-     "en": "Pope Leo denounces the latest attacks on civilians in Ukraine and renews his call to end the war with Russia, while urging an urgent humanitarian response to the floods that hit the Gaza Strip.",
+     "en": "Zelensky urges the United States to change its tactics in efforts to end the war in Ukraine, saying Russian attacks on civilian infrastructure require tougher sanctions and more air defense supplies.",
      "src_en": "Reuters"
     },
     {
-     "ar": "رئيس وزراء قطر: نزع سلاح حماس جزء من الخطة ودورها المستقبلي سياسياً يقرره الفلسطينيون، وهناك التزامات إسرائيلية لم تنفذ والعديد من الانتهاكات لاتفاق غزة.",
+     "ar": "مدير المخابرات المركزية الأمريكية يحذر القيادة الكوبية من مواجهة مصير مادورو، في ظل تصاعد تهديدات ترمب بالسيطرة على الجزيرة.",
      "src_ar": "الجزيرة",
-     "en": "Qatar's prime minister says disarming Hamas is part of the plan and its future political role is for the Palestinians to decide, adding that there are unfulfilled Israeli commitments and many violations of the Gaza agreement.",
+     "en": "The CIA director warns Cuba's leadership of facing Maduro's fate, amid escalating Trump threats to take control of the island.",
      "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "وزير الداخلية العراقي يدعو إلى عقد مؤتمر أمني ثلاثي مع إيران وتركيا في بغداد لبحث إحكام السيطرة على الحدود والمنافذ.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Iraq's interior minister calls for a trilateral security conference with Iran and Turkey in Baghdad to discuss tightening control over borders and crossings.",
-     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
     }
    ]
   },
@@ -58,15 +46,21 @@
    },
    "items": [
     {
-     "ar": "الادعاء العام الأمريكي يعلن أنه يحقق مع إنفيديا بشأن الشركات التي تتعامل معها.",
-     "src_ar": "العربية عاجل",
-     "en": "The US Justice Department announces it is investigating Nvidia over the companies it deals with.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "وكالة فيتش ترفع النظرة المستقبلية لسلطنة عمان من مستقرة إلى إيجابية.",
+     "src_ar": "العربية Business",
+     "en": "Fitch raises Oman's outlook from stable to positive.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "المؤسسة الإسلامية لتنمية القطاع الخاص تصدر صكوكاً بقيمة 500 مليون دولار.",
+     "ar": "كبرى شركات صناعة السيارات الألمانية تتكبد خسائر تشغيلية مجمعة بلغت مليارين ونصف المليار يورو في الربع الثالث من العام الجاري.",
+     "src_ar": "الجزيرة",
+     "en": "Major German carmakers post combined operating losses of two and a half billion euros in the third quarter of this year.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "حادث سيبراني يعطل أنظمة تشغيل محطات الحاويات التابعة لشركة ترانسنيت بورت تيرمنالز في جنوب إفريقيا.",
      "src_ar": "العربية Business",
-     "en": "The Islamic Corporation for the Development of the Private Sector issues sukuk worth 500 million dollars.",
+     "en": "A cyber incident disrupts operating systems at Transnet Port Terminals container terminals in South Africa.",
      "src_en": "Al Arabiya Business"
     }
    ]
@@ -78,16 +72,16 @@
    },
    "items": [
     {
-     "ar": "الهولندي ماكس فيرستابن يفوز بسباق جائزة أبوظبي الكبرى للفورمولا 1 للمرة السادسة في مسيرته، بعد تجاوزه أوسكار بياستري في اللفة الأخيرة من السباق الختامي لموسم 2026.",
-     "src_ar": "beIN سبورتس، سكاي نيوز عربية-عاجل، جلف نيوز",
-     "en": "Max Verstappen wins the Abu Dhabi Formula 1 Grand Prix for the sixth time in his career, passing Oscar Piastri on the final lap of the 2026 season's closing race.",
-     "src_en": "beIN Sports, Sky News Arabia Urgent, Gulf News"
+     "ar": "محمد صلاح أساسياً في تشكيل طرابزون سبور في مواجهة تشوروم بالدوري التركي.",
+     "src_ar": "في الجول",
+     "en": "Mohamed Salah starts in Trabzonspor's lineup against Corum in the Turkish league.",
+     "src_en": "FilGoal"
     },
     {
-     "ar": "تشكيل الأهلي الرسمي أمام أسكو دي كارا في الكونفدرالية الأفريقية: تغيير وحيد وبنشرقي يقود الهجوم.",
-     "src_ar": "في الجول، يلا كورة",
-     "en": "Al Ahly's official lineup against ASKO Kara in the African Confederation Cup: a single change with Bencharki leading the attack.",
-     "src_en": "FilGoal, Yallakora"
+     "ar": "كيليان مبابي يجلس على مقاعد بدلاء ريال مدريد أمام أتلتيك بلباو بسبب انزعاجات عضلية في الساق اليسرى.",
+     "src_ar": "في الجول",
+     "en": "Kylian Mbappe sits on Real Madrid's bench against Athletic Bilbao due to muscle discomfort in his left leg.",
+     "src_en": "FilGoal"
     }
    ]
   }
