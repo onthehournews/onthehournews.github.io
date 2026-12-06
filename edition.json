@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T00:00",
+ "id": "2026-12-07T01:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "12:00 AM",
- "cairo": "10:00 PM",
+ "uae": "1:00 AM",
+ "cairo": "11:00 PM",
  "sections": [
   {
    "title": {
@@ -14,15 +14,47 @@
    },
    "items": [
     {
-     "ar": "غادي آيزنكوت يعلن نجاحه في تشكيل حكومة طوارئ إسرائيلية تستند إلى أحزاب «التغيير والإصلاح» ويقول إن يده ممدودة للكتل الراغبة في الانضمام بما فيها الليكود، فيما أفادت يديعوت أحرونوت بأن الحكومة الجديدة ستؤدي اليمين الدستورية الأربعاء المقبل، ونتنياهو يتهمه بـ«بيع الأوهام».",
-     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Gadi Eisenkot announces he has succeeded in forming an Israeli emergency government based on the \"change and reform\" parties, saying his hand is extended to parliamentary blocs willing to join including Likud, while Yedioth Ahronoth reports the new government will be sworn in next Wednesday, and Netanyahu accuses him of \"selling illusions\".",
-     "src_en": "Al Jazeera, Al Arabiya Breaking, Sky News Arabia Breaking"
+     "ar": "القيادة المركزية الأمريكية: قائد طائرة إف-16 قفز بالمظلة الجمعة بعد استهداف خاطئ من طائرة أمريكية أخرى، والحادث وقع عقب تهديدات بمسيّرة وصواريخ أطلقها الحرس الثوري الإيراني قرب مضيق هرمز، وحالة الطيار جيدة والتحقيق مستمر.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
+     "en": "US Central Command says an F-16 pilot ejected on Friday after a mistaken targeting by another US aircraft, in an incident that followed drone and missile threats launched by Iran's Revolutionary Guards near the Strait of Hormuz; the pilot is in good condition and the investigation continues.",
+     "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera"
     },
     {
-     "ar": "مصرع فتاة تبلغ 17 عاما وإصابة سيدة إثر انهيار عقار بمنطقة اللبان في الإسكندرية.",
+     "ar": "آيزنكوت يبلغ الرئيس الإسرائيلي هرتسوغ بنجاحه في تشكيل الحكومة، ورئيس القائمة الموحدة منصور عباس يتوقع التصويت عليها في الكنيست الأربعاء، وليبرمان يرحب بالإعلان ويأمل انضمام يهدوت هتوراة غدا.",
+     "src_ar": "الجزيرة، العربية عاجل، الإمارات اليوم",
+     "en": "Eisenkot informs Israeli President Herzog he has succeeded in forming the government; United Arab List head Mansour Abbas expects a Knesset vote on Wednesday, and Liberman welcomes the announcement, hoping United Torah Judaism joins tomorrow.",
+     "src_en": "Al Jazeera, Al Arabiya Breaking, Emarat Al Youm"
+    },
+    {
+     "ar": "أنصار حزب الله يغلقون طريق المطار ويقطعون أوتستراد المدينة الرياضية في بيروت رفضا لإحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
+     "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة",
+     "en": "Hezbollah supporters close the airport road and cut the Sports City highway in Beirut in protest at referring the Dahr al-Bidar explosives file to the Judicial Council.",
+     "src_en": "Sky News Arabia Breaking, Al Jazeera"
+    },
+    {
+     "ar": "رويترز: الجيش الإسرائيلي يقتل قائد الجناح المسلح لحماس في غارة بغزة.",
+     "src_ar": "رويترز",
+     "en": "Israeli military kills the chief of Hamas' armed wing in a Gaza strike.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "القوات الحكومية اليمنية تكثف عملياتها النارية وغاراتها ضد مواقع الحوثيين في تعز، ومصادر يمنية تتحدث عن ضربات على مواقع حوثية في البيضاء.",
+     "src_ar": "الجزيرة، العربية عاجل",
+     "en": "Yemeni government forces intensify fire and air raids on Houthi positions in Taiz, while Yemeni sources report strikes on Houthi sites in al-Bayda.",
+     "src_en": "Al Jazeera, Al Arabiya Breaking"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "items": [
+    {
+     "ar": "ارتفع الدين الخارجي لمصر المقوم بالجنيه إلى ما يعادل 1.44 مليار دولار بنهاية مارس الماضي مقابل 105 ملايين دولار بنهاية مارس 2023.",
      "src_ar": "العربية مصر",
-     "en": "A 17-year-old girl was killed and a woman injured when a building collapsed in the Laban district of Alexandria.",
+     "en": "Egypt's external debt denominated in pounds rose to the equivalent of $1.44 billion at the end of last March, from $105 million at the end of March 2023.",
      "src_en": "Al Arabiya Egypt"
     }
    ]
@@ -34,15 +66,9 @@
    },
    "items": [
     {
-     "ar": "بيراميدز يواصل العلامة الكاملة تحت قيادة موكوينا: 19 فوزا في 19 مباراة بجميع المسابقات.",
+     "ar": "دي زيربي: أريد أن أعتذر لأنني احتفلت أمام دكة بدلاء أرسنال.",
      "src_ar": "في الجول",
-     "en": "Pyramids keep their perfect record under Mokwena: 19 wins in 19 matches across all competitions.",
-     "src_en": "FilGoal"
-    },
-    {
-     "ar": "الزمالك يطالب بالسعة الجماهيرية الكاملة لمباراته أمام يانج أفريكانز.",
-     "src_ar": "في الجول",
-     "en": "Zamalek demand full crowd capacity for their match against Young Africans.",
+     "en": "De Zerbi: I want to apologize for celebrating in front of Arsenal's bench.",
      "src_en": "FilGoal"
     }
    ]
