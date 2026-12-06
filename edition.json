@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T09:00",
+ "id": "2026-12-06T10:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "9:00 AM",
- "cairo": "7:00 AM",
+ "uae": "10:00 AM",
+ "cairo": "8:00 AM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,22 @@
    },
    "items": [
     {
-     "ar": "وزير الحرب الأمريكي بيت هيغسيث: إيران هي من بدأت الحرب قبل 48 عاماً، والرئيس ترمب تحرك بشجاعة.",
+     "ar": "بيان مشترك لنتانياهو وكاتس: اغتلنا نافذ صبيح قائد الجناح العسكري لحركة حماس في قطاع غزة.",
+     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "Joint statement by Netanyahu and Katz: we assassinated Nafed Sabih, commander of Hamas's military wing in the Gaza Strip.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "حاكم زابوروجيا: مقتل 5 وإصابة آخرين في هجمات روسية على المقاطعة خلال 24 ساعة.",
      "src_ar": "الجزيرة",
-     "en": "US war secretary Pete Hegseth: Iran is the one that started the war 48 years ago, and President Trump acted courageously.",
+     "en": "Zaporizhzhia governor: 5 killed and others injured in Russian attacks on the region over 24 hours.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مدير المخابرات المركزية الأميركية لرويترز: من غير المرجح أن يفكر بوتين في حل دبلوماسي لحرب أوكرانيا حتى الربيع المقبل على الأقل.",
-     "src_ar": "رويترز",
-     "en": "CIA director tells Reuters: Putin is unlikely to consider a diplomatic solution to the Ukraine war until at least next spring.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الدفاع الروسية: تدمير مركز تحكم بالمسيّرات تابع للعدو كان مموهاً وسط الثلوج في سومي بمسيّرة انتحارية.",
+     "ar": "الجيش الهايتي يستعيد السيطرة على السجن الوطني في العاصمة بورت أو برنس بعد أكثر من عامين في قبضة العصابات المسلحة.",
      "src_ar": "الجزيرة",
-     "en": "Russian defense ministry: an enemy drone control center camouflaged in the snow in Sumy was destroyed using a suicide drone.",
+     "en": "Haiti's army retakes control of the national prison in the capital Port-au-Prince after more than two years in the grip of armed gangs.",
      "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الجيش الإسرائيلي والشاباك يعلنان استهداف عنصر بارز في حماس بغزة، ومصدر في مستشفى الشفاء: 3 شهداء في قصف استهدف شقة سكنية بمدينة غزة.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "The Israeli army and Shin Bet announce targeting a senior Hamas figure in Gaza, and a Shifa hospital source says 3 were killed in a strike on a residential apartment in Gaza City.",
-     "src_en": "Al Jazeera, Sky News Arabia Urgent"
-    },
-    {
-     "ar": "مياه الأمطار تغرق 12 مخيماً في غزة، واتحاد البلديات يحذر من كارثة إنسانية.",
-     "src_ar": "الجزيرة",
-     "en": "Rainwater floods 12 camps in Gaza, and the municipalities union warns of a humanitarian catastrophe.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "أميرال أميركي لرويترز: اختبار الصين \"الوقح\" لسلاح يكشف الستار عن حرب الفضاء.",
-     "src_ar": "رويترز",
-     "en": "A US admiral tells Reuters: China's \"brazen\" weapon test lifts the veil on space warfare.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -58,22 +40,28 @@
    },
    "items": [
     {
-     "ar": "الذراع العقارية لمجموعة \"الحقيل\" السعودية تستهدف ضخ 27.9 مليون دولار في مصر خلال عامين.",
+     "ar": "بـ8 مليارات دولار.. مصر تعتزم تنفيذ مشروعات رياح جديدة بقدرة 9.9 غيغاواط.",
      "src_ar": "العربية Business",
-     "en": "The real estate arm of Saudi Arabia's Al Hokair Group targets pumping 27.9 million dollars into Egypt over two years.",
+     "en": "Worth 8 billion dollars: Egypt plans to carry out new wind power projects with a capacity of 9.9 gigawatts.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "\"إيديتا للصناعات الغذائية\" تستحوذ على حصة \"ديسلوج غروب\" البالغة 20.35% في شركتها بالمغرب، لترتفع حصتها إلى 99.02%.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Edita Food Industries acquires Dislog Group's 20.35% stake in its Morocco company, raising its holding to 99.02%.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "شركات ألمانية ويابانية تتسابق لبناء مصانع داخل مجمع \"العربي\" الصناعي بمصر.",
+     "src_ar": "العربية Business",
+     "en": "German and Japanese companies race to build factories inside Egypt's Elaraby industrial complex.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "بدء الاكتتاب في إصدار ديسمبر لمنتج \"صح\" في السعودية بعائد 5.7%.",
+     "ar": "الأصول المدارة لدى مؤسسات السوق السعودية تقفز 15.5% بنهاية الربع الثالث.",
      "src_ar": "العربية Business",
-     "en": "Subscription opens for the December issuance of the \"Sah\" product in Saudi Arabia with a 5.7% return.",
+     "en": "Assets managed by Saudi market institutions jump 15.5% by the end of the third quarter.",
      "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "مجلس إدارة نور للاستثمار المالي الكويتية يجتمع الأربعاء لبحث طلب ترخيص بنك إسلامي في أوزبكستان.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "The board of Kuwait's Noor Financial Investment meets Wednesday to discuss a licence request for an Islamic bank in Uzbekistan.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -84,9 +72,9 @@
    },
    "items": [
     {
-     "ar": "الزمالك يعلن عبر يلا كورة صرف جزء من مستحقات لاعبي الطائرة، وموقف رواتب نجوم الكرة.",
+     "ar": "حسابات تأهل الزمالك في دوري أبطال أفريقيا: التفوق على يانج قد يكفيه.",
      "src_ar": "يلا كورة",
-     "en": "Zamalek announces via Yallakora the payment of part of the volleyball players' dues, and the status of the football stars' salaries.",
+     "en": "Zamalek's African Champions League qualification scenarios: beating Young may be enough.",
      "src_en": "Yallakora"
     }
    ]
