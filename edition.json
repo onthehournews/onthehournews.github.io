@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T17:00",
+ "id": "2026-12-06T18:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "5:00 PM",
- "cairo": "3:00 PM",
+ "uae": "6:00 PM",
+ "cairo": "4:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "الرئيس السيسي يستقبل رئيس مجموعة دانغوتي النيجيرية أليكو دانغوتي، ويؤكد استعداد مصر لتيسير كافة خطوات توسع استثمارات المجموعة في البلاد.",
-     "src_ar": "العربية مصر، الشرق بلومبرغ مصر، العربية Business",
-     "en": "President Sisi receives Nigerian Dangote Group chairman Aliko Dangote, and affirms Egypt's readiness to facilitate all steps for the group's investment expansion in the country.",
-     "src_en": "Al Arabiya Egypt, Asharq Bloomberg Egypt, Al Arabiya Business"
+     "ar": "حماس تنعى القائد العام لكتائب القسام نافذ صبيح وعدداً من القادة اغتيلوا معه في شقة بمدينة غزة، وتؤكد أن الاغتيال لن ينجح في كسر إرادة الشعب الفلسطيني.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+     "en": "Hamas mourns the general commander of the Qassam Brigades, Nafez Sabih, and several commanders assassinated with him in an apartment in Gaza City, and says the assassination will not succeed in breaking the will of the Palestinian people.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent"
     },
     {
-     "ar": "هيئة بحرية بريطانية: إصابة ناقلة بمقذوف مجهول أثناء رسوها على بعد 13 ميلاً بحرياً شرق خورفكان في الإمارات، وطاقمها بأمان ولا تقارير عن أثر بيئي.",
-     "src_ar": "العربية عاجل، الجزيرة، رويترز، العربية Business",
-     "en": "A British maritime authority reports a tanker hit by an unknown projectile while anchored 13 nautical miles east of Khor Fakkan in the UAE, with its crew safe and no environmental impact reported.",
-     "src_en": "Al Arabiya Urgent, Al Jazeera, Reuters, Al Arabiya Business"
+     "ar": "رئيس وزراء قطر: شراكتنا الأمنية مع واشنطن مصدر استقرار للمنطقة وليست لشن هجمات على الجيران، ولا مبرر لمهاجمة دولة ذات سيادة لم تشكل تهديداً لأي دولة.",
+     "src_ar": "الجزيرة، العربية عاجل",
+     "en": "Qatar's prime minister says Doha's security partnership with Washington is a source of stability for the region, not for launching attacks on neighbors, and there is no justification for attacking a sovereign state that posed no threat to any country.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent"
     },
     {
-     "ar": "مدير وكالة الاستخبارات المركزية الأمريكية: هناك جنرالات في الحرس الثوري الإيراني يمكن التعامل معهم، والنظام الإيراني يمكنه البقاء إذا كان مستعداً للتخلي عن برنامجه النووي.",
+     "ar": "هيلاري كلينتون في منتدى الدوحة: القدرات العسكرية الأمريكية في المنطقة تعرضت لأضرار كبيرة، وإدارة ترمب لم توضح للرأي العام حقيقة الخسائر.",
      "src_ar": "الجزيرة",
-     "en": "The CIA director says there are generals in Iran's Revolutionary Guards who can be dealt with, and that the Iranian regime can survive if it is ready to abandon its nuclear program.",
+     "en": "Hillary Clinton tells the Doha Forum that US military capabilities in the region suffered significant damage, and the Trump administration has not explained the true scale of the losses to the public.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الشرطة الإسرائيلية تعلن اعتقال 6 أشخاص بينهم جندي للاشتباه بتواصلهم مع الاستخبارات الإيرانية وتنفيذ مهام لصالحها مقابل أموال.",
-     "src_ar": "الجزيرة",
-     "en": "Israeli police announce the arrest of 6 people including a soldier suspected of contact with Iranian intelligence and carrying out tasks for it in exchange for money.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "فرنسا وإستونيا ولاتفيا وليتوانيا تدعو روسيا إلى الموافقة على وقف إطلاق نار فوري وغير مشروط لبدء محادثات سلام بشأن أوكرانيا.",
+     "ar": "زعيم الديمقراطيين في مجلس الشيوخ الأمريكي تشاك شومر يقول في مقابلة مع نيويورك تايمز إنه لن يسعى لإعادة انتخابه في 2028.",
      "src_ar": "رويترز",
-     "en": "France, Estonia, Latvia and Lithuania call on Russia to agree to an immediate and unconditional ceasefire to start peace talks on Ukraine.",
+     "en": "US Senate Democratic leader Chuck Schumer tells the New York Times he will not seek re-election in 2028.",
      "src_en": "Reuters"
     },
     {
-     "ar": "ارتفاع قتلى الهجمات المتزامنة التي شنها مسلحون في شمال وسط نيجيريا إلى 80 شخصاً على الأقل.",
-     "src_ar": "سكاي نيوز عربية-عاجل، رويترز",
-     "en": "The toll of simultaneous attacks by gunmen in north-central Nigeria rises to at least 80 people.",
-     "src_en": "Sky News Arabia Urgent, Reuters"
+     "ar": "لجنة طوارئ الشتاء في غزة تعلن رسمياً أن مخيمات النازحين أصبحت مناطق منكوبة، وتطالب بفتح المعابر وإدخال كميات كافية من الوقود والآليات الهندسية إلى القطاع.",
+     "src_ar": "الجزيرة",
+     "en": "Gaza's winter emergency committee officially declares displacement camps disaster zones, calling for crossings to open and sufficient fuel and engineering machinery to be allowed into the Strip.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "رئيس وزراء السودان يعفي وزراء الزراعة والصناعة والتعليم العالي من مناصبهم.",
+     "src_ar": "العربية عاجل",
+     "en": "Sudan's prime minister relieves the ministers of agriculture, industry and higher education of their posts.",
+     "src_en": "Al Arabiya Urgent"
     }
    ]
   },
@@ -58,22 +58,22 @@
    },
    "items": [
     {
-     "ar": "الرئيس السيسي يستعرض التصور النهائي للبرنامج الوطني للتحول الاقتصادي (2027-2030)، ويوجه بتجهيز مؤتمر بجامعة القاهرة في 12 ديسمبر للإعلان عنه.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "President Sisi reviews the final version of the National Economic Transformation Program (2027-2030), and directs preparation of a conference at Cairo University on December 12 to announce it.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "بتكوين يقفز بأكثر من 10% بعد تقلبات حادة في تداولات الأحد.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Bitcoin jumps more than 10% after sharp swings in Sunday trading.",
+     "src_en": "Emirates Today"
     },
     {
-     "ar": "سوق أبوظبي للأوراق المالية تستعد للتداول على مدار الساعة في 2027.",
-     "src_ar": "العربية Business",
-     "en": "The Abu Dhabi Securities Exchange prepares for around-the-clock trading in 2027.",
-     "src_en": "Al Arabiya Business"
+     "ar": "زيادة جديدة في سعر الذهب في مصر مع استمرار الفجوة السعرية.",
+     "src_ar": "العربية مصر، العربية Business",
+     "en": "A new increase in gold prices in Egypt as the price gap persists.",
+     "src_en": "Al Arabiya Egypt, Al Arabiya Business"
     },
     {
-     "ar": "سامسونغ تقترب من صفقة بقيمة 15 مليار دولار للاستحواذ على شركة أنظمة تبريد أمريكية.",
-     "src_ar": "العربية Business",
-     "en": "Samsung nears a 15 billion dollar deal to acquire a US cooling systems company.",
-     "src_en": "Al Arabiya Business"
+     "ar": "بيانات البنك المركزي التونسي تظهر تراجع احتياطي النقد الأجنبي ليغطي واردات البلاد 86 يوماً فقط، مع انخفاض صافي الأصول من العملات الأجنبية بنحو 7%.",
+     "src_ar": "الجزيرة",
+     "en": "Tunisian central bank data shows foreign exchange reserves falling to cover only 86 days of imports, with net foreign currency assets down about 7%.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -84,9 +84,9 @@
    },
    "items": [
     {
-     "ar": "نور الشربيني تكتب التاريخ وتتوج ببطولة هونج كونج المفتوحة للإسكواش للمرة الثانية على التوالي، محققة اللقب الـ49 في مسيرتها بعد فوزها على هانيا الحمامي 3-2 في النهائي إثر تحويل تأخرها بشوطين.",
+     "ar": "منتخب مصر لكرة السلة يتأهل إلى نهائي بطولة إفريقيا 3×3 بفوزه على تونس 21-18، وينتظر الفائز من مباراة مدغشقر وكينيا في النهائي.",
      "src_ar": "في الجول",
-     "en": "Nour El Sherbini makes history, winning the Hong Kong Open squash title for the second consecutive year, the 49th title of her career, after beating Hania El Hammamy 3-2 in the final having trailed by two games.",
+     "en": "Egypt's basketball team reaches the Africa 3x3 championship final after beating Tunisia 21-18, and awaits the winner of Madagascar versus Kenya in the final.",
      "src_en": "FilGoal"
     }
    ]
