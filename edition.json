@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T08:00",
+ "id": "2026-12-06T09:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "8:00 AM",
- "cairo": "6:00 AM",
+ "uae": "9:00 AM",
+ "cairo": "7:00 AM",
  "sections": [
   {
    "title": {
@@ -14,52 +14,40 @@
    },
    "items": [
     {
-     "ar": "وزير البحرية الأميركي بالوكالة: لو انتظر ترمب لامتلكت إيران عدداً هائلاً من المسيّرات والصواريخ، ولو تأخر بالحرب لأصبح تدمير دفاعات إيران واختراقها مستحيلاً.",
-     "src_ar": "العربية عاجل",
-     "en": "Acting US Navy secretary: had Trump waited, Iran would have fielded a huge number of drones and missiles, and had he delayed the war, destroying and penetrating Iran's defenses would have become impossible.",
-     "src_en": "Al Arabiya Urgent"
-    },
-    {
-     "ar": "قائد بحرية الحرس الثوري الإيراني لترمب: إذا كنت تعتقد أن مضيق هرمز مفتوح فتعال لترى بنفسك.",
+     "ar": "وزير الحرب الأمريكي بيت هيغسيث: إيران هي من بدأت الحرب قبل 48 عاماً، والرئيس ترمب تحرك بشجاعة.",
      "src_ar": "الجزيرة",
-     "en": "IRGC navy commander to Trump: if you think the Strait of Hormuz is open, come and see for yourself.",
+     "en": "US war secretary Pete Hegseth: Iran is the one that started the war 48 years ago, and President Trump acted courageously.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "التحالف: اعتراض وتدمير مسيّرة أطلقتها ميليشيا الحوثي باتجاه منطقة الرياض.",
-     "src_ar": "العربية عاجل",
-     "en": "Coalition: a drone launched by the Houthi militia toward the Riyadh area was intercepted and destroyed.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "مدير المخابرات المركزية الأميركية لرويترز: من غير المرجح أن يفكر بوتين في حل دبلوماسي لحرب أوكرانيا حتى الربيع المقبل على الأقل.",
+     "src_ar": "رويترز",
+     "en": "CIA director tells Reuters: Putin is unlikely to consider a diplomatic solution to the Ukraine war until at least next spring.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "مدير وكالة المخابرات المركزية الأمريكية: خسائر روسيا البشرية في الحرب تقترب من 1.5 مليون بين قتيل وجريح، وبوتين يتعامل معها باعتبارها ثمناً لا بد من دفعه.",
+     "ar": "الدفاع الروسية: تدمير مركز تحكم بالمسيّرات تابع للعدو كان مموهاً وسط الثلوج في سومي بمسيّرة انتحارية.",
      "src_ar": "الجزيرة",
-     "en": "CIA director: Russia's human losses in the war approach 1.5 million killed and wounded, and Putin treats them as a price that must be paid.",
+     "en": "Russian defense ministry: an enemy drone control center camouflaged in the snow in Sumy was destroyed using a suicide drone.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "رئيس الاستخبارات الخارجية البريطانية: روسيا تخطط لحملة تضليل إعلامي في أوروبا العام المقبل.",
-     "src_ar": "العربية عاجل",
-     "en": "Britain's foreign intelligence chief: Russia is planning a disinformation campaign in Europe next year.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "الجيش الإسرائيلي والشاباك يعلنان استهداف عنصر بارز في حماس بغزة، ومصدر في مستشفى الشفاء: 3 شهداء في قصف استهدف شقة سكنية بمدينة غزة.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+     "en": "The Israeli army and Shin Bet announce targeting a senior Hamas figure in Gaza, and a Shifa hospital source says 3 were killed in a strike on a residential apartment in Gaza City.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent"
     },
     {
-     "ar": "الجيش السوداني: دمّرنا طائرة شحن في مطار نيالا بولاية جنوب دارفور.",
+     "ar": "مياه الأمطار تغرق 12 مخيماً في غزة، واتحاد البلديات يحذر من كارثة إنسانية.",
      "src_ar": "الجزيرة",
-     "en": "Sudanese army: we destroyed a cargo plane at Nyala airport in South Darfur state.",
+     "en": "Rainwater floods 12 camps in Gaza, and the municipalities union warns of a humanitarian catastrophe.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزير القوات الجوية الأمريكية: أجرينا اختبارات على أسلحة فضائية.",
-     "src_ar": "الجزيرة",
-     "en": "US Air Force secretary: we have conducted tests on space weapons.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "مدير المخابرات الأميركية: حذّرت قيادة كوبا من مواجهة مصير الرئيس الفنزويلي نيكولاس مادورو.",
-     "src_ar": "العربية عاجل",
-     "en": "CIA director: I warned Cuba's leadership against facing the fate of Venezuelan president Nicolás Maduro.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "أميرال أميركي لرويترز: اختبار الصين \"الوقح\" لسلاح يكشف الستار عن حرب الفضاء.",
+     "src_ar": "رويترز",
+     "en": "A US admiral tells Reuters: China's \"brazen\" weapon test lifts the veil on space warfare.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -70,10 +58,22 @@
    },
    "items": [
     {
-     "ar": "فاينانشال تايمز: انخفاض سعر البيتكوين مرتبط بمخاوف من اختراق نظام أمانه.",
-     "src_ar": "العربية عاجل",
-     "en": "Financial Times: bitcoin's price drop is linked to fears of a breach of its security system.",
-     "src_en": "Al Arabiya Urgent"
+     "ar": "الذراع العقارية لمجموعة \"الحقيل\" السعودية تستهدف ضخ 27.9 مليون دولار في مصر خلال عامين.",
+     "src_ar": "العربية Business",
+     "en": "The real estate arm of Saudi Arabia's Al Hokair Group targets pumping 27.9 million dollars into Egypt over two years.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "\"إيديتا للصناعات الغذائية\" تستحوذ على حصة \"ديسلوج غروب\" البالغة 20.35% في شركتها بالمغرب، لترتفع حصتها إلى 99.02%.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Edita Food Industries acquires Dislog Group's 20.35% stake in its Morocco company, raising its holding to 99.02%.",
+     "src_en": "Asharq Bloomberg Egypt"
+    },
+    {
+     "ar": "بدء الاكتتاب في إصدار ديسمبر لمنتج \"صح\" في السعودية بعائد 5.7%.",
+     "src_ar": "العربية Business",
+     "en": "Subscription opens for the December issuance of the \"Sah\" product in Saudi Arabia with a 5.7% return.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -84,9 +84,9 @@
    },
    "items": [
     {
-     "ar": "الأهلي يحل ضيفاً على أسكو دي كارا في السادسة مساء بتوقيت القاهرة ضمن الكونفدرالية الأفريقية، ساعياً لمواصلة الانتصارات.",
+     "ar": "الزمالك يعلن عبر يلا كورة صرف جزء من مستحقات لاعبي الطائرة، وموقف رواتب نجوم الكرة.",
      "src_ar": "يلا كورة",
-     "en": "Al Ahly visit ASKO de Kara at 6 PM Cairo time in the African Confederation Cup, seeking to continue their winning run.",
+     "en": "Zamalek announces via Yallakora the payment of part of the volleyball players' dues, and the status of the football stars' salaries.",
      "src_en": "Yallakora"
     }
    ]
