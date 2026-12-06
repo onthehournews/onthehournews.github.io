@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T03:00",
+ "id": "2026-12-07T04:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "3:00 AM",
- "cairo": "1:00 AM",
+ "uae": "4:00 AM",
+ "cairo": "2:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,28 @@
    },
    "items": [
     {
-     "ar": "الجيش اللبناني يرفع السواتر والحواجز من طريق مطار بيروت الدولي، بحسب مراسل العربية.",
-     "src_ar": "العربية عاجل",
-     "en": "The Lebanese army is removing barriers and roadblocks from the road to Beirut international airport, according to Al Arabiya's correspondent.",
-     "src_en": "Al Arabiya Breaking"
-    },
-    {
-     "ar": "الحوثيون: 128 غارة جوية منذ بدء التصعيد على 7 محافظات يمنية، بالتزامن مع استهداف أحياء في صنعاء وأبراج الاتصالات في مديرية نهم.",
+     "ar": "كتائب القسام تنعى قائد هيئة أركانها نافذ صبيح الذي اغتالته إسرائيل في غارة استهدفت شقة سكنية بحي الدرج في مدينة غزة.",
      "src_ar": "الجزيرة",
-     "en": "The Houthis say there have been 128 air strikes on 7 Yemeni governorates since the escalation began, including strikes on neighborhoods in Sanaa and telecom towers in the Nihm district.",
+     "en": "The Qassam Brigades mourn their chief of staff Nafez Sabih, whom Israel assassinated in a strike on a residential apartment in the Daraj neighborhood of Gaza City.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "غارة إسرائيلية على منزل في حي الشيخ رضوان بمدينة غزة تقتل فلسطينيين اثنين، ومصادر فلسطينية تقول إنها استهدفت قائد كتيبة في الجناح العسكري لحماس.",
-     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-     "en": "An Israeli strike on a house in the Sheikh Radwan neighborhood of Gaza City kills two Palestinians, and Palestinian sources say it targeted a battalion commander in Hamas's military wing.",
-     "src_en": "Al Jazeera, Sky News Arabia Breaking"
+     "ar": "الدفاع المدني في غزة ينتشل شهيدا وأشلاء شهيدة من غارة حي الشيخ رضوان، وهيئة البث الإسرائيلية تقول إن الضربة استهدفت نائب قائد كتيبة جباليا التابعة لحماس.",
+     "src_ar": "الجزيرة",
+     "en": "Gaza civil defense recovers one dead and the remains of another from the Sheikh Radwan strike, and Israel's public broadcaster says the strike targeted the deputy commander of Hamas's Jabalia battalion.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "الخوف من امتداد الحرب الروسية يدفع البولنديين لإعادة التفكير في قراراتهم المالية والعقارية، ويتحول الاستعداد للطوارئ إلى نمط حياة يومي.",
-     "src_ar": "العربية Business",
-     "en": "Fear of the Russian war spreading is pushing Poles to rethink their financial and property decisions, as emergency preparedness becomes an everyday way of life.",
-     "src_en": "Al Arabiya Business"
+     "ar": "مسؤول في وزارة الدفاع الأمريكية: البنتاجون لن يستخدم بعد الآن مصطلح «نيران صديقة»، واصفا المصطلح بأنه غير دقيق.",
+     "src_ar": "رويترز",
+     "en": "A US Defense Department official says the Pentagon will no longer use the term 'friendly fire', calling it inaccurate.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "محتجون يطلقون ألعابا نارية باتجاه أفراد من الجيش اللبناني على طريق المطار في بيروت خلال مظاهرات لأنصار حزب الله احتجاجا على إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
+     "src_ar": "الجزيرة",
+     "en": "Protesters fire fireworks at Lebanese army personnel on the airport road in Beirut during Hezbollah supporters' demonstrations against referring the Dahr al-Bidar explosives file to the Judicial Council.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -46,10 +46,16 @@
    },
    "items": [
     {
-     "ar": "صادرات مصر الزراعية تبلغ 9.5 مليون طن خلال عام واحد وتصل إلى 160 دولة، وتحتل المركز الأول عالميا في الموالح والفراولة المجمدة.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt's agricultural exports reach 9.5 million tons in one year and 160 countries, ranking first in the world in citrus and frozen strawberries.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "«المركزي» الإماراتي يلزم البنوك بتحمل فروق العملات وإعادة أموال المتعاملين تلقائيا عند تأخر التحويلات.",
+     "src_ar": "الإمارات اليوم",
+     "en": "The UAE Central Bank requires banks to bear currency differences and automatically return customers' funds when transfers are delayed.",
+     "src_en": "Emarat Al Youm"
+    },
+    {
+     "ar": "وكالة الأمن القومي الأمريكية تدرس تقييد أبحاث التشفير بالذكاء الاصطناعي، فيما يكشف بحث أن الذكاء الاصطناعي يرسم مسارات نظرية لكسر أنظمة التشفير المتقدمة.",
+     "src_ar": "الشرق بلومبرغ مصر، العربية Business",
+     "en": "The US National Security Agency is considering restricting AI cryptography research, as research shows AI sketching theoretical paths to break advanced encryption systems.",
+     "src_en": "Asharq Bloomberg Egypt, Al Arabiya Business"
     }
    ]
   },
@@ -60,16 +66,16 @@
    },
    "items": [
     {
-     "ar": "أشرف داري لاعب الأهلي: نثق في المدرب سامي قمصان، يعطينا التعليمات وننفذها في الملعب ونلعب بشكل جيد.",
-     "src_ar": "في الجول",
-     "en": "Al Ahly's Ashraf Dari: we trust coach Sami Qamsan, he gives us the instructions and we carry them out on the pitch and play well.",
-     "src_en": "FilGoal"
+     "ar": "مدرب حراس مرمى الأهلي: محظوظ بتدريب الشناوي وشوبير، واللاعبون على قلب رجل واحد.",
+     "src_ar": "يلا كورة",
+     "en": "Al Ahly goalkeeping coach: I am lucky to train Shenawy and Shobeir, and the players are united as one.",
+     "src_en": "Yallakora"
     },
     {
-     "ar": "ريال بيتيس يفوز على أتلتيكو مدريد 6-5 في مباراة ماراثونية بالدوري الإسباني، وأتلتيكو يخسر فرصة اللحاق بريال مدريد في المركز الثاني.",
-     "src_ar": "في الجول، beIN سبورتس، الإمارات اليوم",
-     "en": "Real Betis beat Atletico Madrid 6-5 in a marathon La Liga match, and Atletico miss the chance to catch Real Madrid in second place.",
-     "src_en": "FilGoal, beIN Sports, Emarat Al Youm"
+     "ar": "كاديلاك تنهي موسمها الأول في الفورمولا 1 دون نقاط ومستقبل الفريق في دائرة الاهتمام.",
+     "src_ar": "رويترز",
+     "en": "Cadillac end their first Formula 1 season without points, with the team's future in focus.",
+     "src_en": "Reuters"
     }
    ]
   }
