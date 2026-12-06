@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T13:00",
+ "id": "2026-12-06T14:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "1:00 PM",
- "cairo": "11:00 AM",
+ "uae": "2:00 PM",
+ "cairo": "12:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "الرئيس السيسي يطلب تقريراً طبياً عن حالة الفنان محمد منير، ويوجه وزير الصحة بتوفير أقصى رعاية طبية له.",
-     "src_ar": "العربية مصر",
-     "en": "President Sisi requests a medical report on the condition of singer Mohamed Mounir, and directs the health minister to provide him with the utmost medical care.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "مدير وكالة المخابرات المركزية الأمريكية يرجح أن يكون الحرس الثوري الإيراني هو صاحب السلطة الفعلية في إيران، مما يثير تساؤلات حول سلطة خامنئي.",
+     "src_ar": "جلف نيوز",
+     "en": "The CIA director suggests Iran's Revolutionary Guards may hold real power, raising questions about Khamenei's authority.",
+     "src_en": "Gulf News"
     },
     {
-     "ar": "نائب وزير الخارجية الإيراني في منتدى الدوحة: أجهزة استخبارات أمريكية تدخلت سعياً لتغيير النظام في إيران، وقدمنا مقترحات للتسوية ولم نتلق إجابة من واشنطن.",
+     "ar": "وزير الخارجية التركي هاكان فيدان في منتدى الدوحة: ملتزمون بمساعدة السعودية في التصدي لهجمات الحوثيين من اليمن، ونساعدها ضمن تحالف مكة الدفاعي ومنظومات الدفاع الجوي.",
      "src_ar": "الجزيرة",
-     "en": "Iran's deputy foreign minister at the Doha Forum: US intelligence agencies intervened seeking regime change in Iran, and we offered settlement proposals but received no answer from Washington.",
+     "en": "Turkish Foreign Minister Hakan Fidan at the Doha Forum: we are committed to helping Saudi Arabia confront Houthi attacks from Yemen, and we assist it within the Mecca defense alliance and air defense systems.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مستشارة وزير الخارجية السعودي منال رضوان: لولا الدعم الإيراني لما استطاع الحوثيون تهديد السعودية وخطوط الملاحة الدولية، والأمن في منطقة الخليج كل لا يتجزأ.",
+     "ar": "خالد بن محمد بن زايد يشهد الإعلان عن تمديد اتفاقية استضافة سباق جائزة أبوظبي الكبرى للفورمولا 1 حتى عام 2040.",
+     "src_ar": "وام، جلف نيوز",
+     "en": "Khaled bin Mohamed bin Zayed witnesses the announcement of the extension of the Abu Dhabi Formula 1 Grand Prix hosting agreement until 2040.",
+     "src_en": "WAM, Gulf News"
+    },
+    {
+     "ar": "المكتب الإعلامي الحكومي بغزة: الاحتلال ارتكب 6,600 خرق لاتفاق وقف إطلاق النار خلال 422 يوماً خلفت 1,746 شهيداً، ونطالب الوسطاء بإلزامه بتنفيذ الاتفاق.",
      "src_ar": "الجزيرة",
-     "en": "Saudi foreign minister's adviser Manal Radwan: without Iranian support the Houthis could not have threatened Saudi Arabia and international shipping lanes, and Gulf security is indivisible.",
+     "en": "Gaza's Government Media Office: the occupation has committed 6,600 ceasefire violations over 422 days, leaving 1,746 dead, and we call on mediators to compel it to implement the agreement.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "ارتفاع قتلى الغارة الإسرائيلية التي استهدفت القيادي في حماس نافذ صبيح وسط مدينة غزة إلى 6 بينهم طفل، والجيش ينشر صوراً قال إنها توثق العملية.",
-     "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة",
-     "en": "The toll of the Israeli strike targeting Hamas figure Nafed Sabih in central Gaza City rises to 6 including a child, and the army publishes photos it says document the operation.",
-     "src_en": "Sky News Arabia Urgent, Al Jazeera"
-    },
-    {
-     "ar": "المدير التنفيذي لبرنامج الأغذية العالمي للجزيرة: لا نعمل في اليمن حالياً خشية تعرض طواقمنا للخطر.",
+     "ar": "وزير الخارجية النرويجي للجزيرة: نطالب إسرائيل بفتح الحدود لإدخال المساعدات الإنسانية إلى قطاع غزة، وعجز المجتمع الدولي تجاه ما يحدث في القطاع أمر مخز.",
      "src_ar": "الجزيرة",
-     "en": "The World Food Programme's executive director tells Al Jazeera: we are not working in Yemen at present for fear for our crews' safety.",
+     "en": "Norway's foreign minister tells Al Jazeera: we demand Israel open the borders to allow humanitarian aid into the Gaza Strip, and the international community's failure over what is happening there is shameful.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "وزير الخارجية التركي: الحديث عن إنشاء حلف دفاعي ليس موجهاً ضد أي دولة.",
-     "src_ar": "الجزيرة",
-     "en": "Turkish foreign minister: talk of establishing a defense alliance is not directed against any country.",
-     "src_en": "Al Jazeera"
+     "ar": "الرئيس ترامب يختار مايكل والتز لمنصب السكرتير الصحفي للبيت الأبيض.",
+     "src_ar": "رويترز",
+     "en": "President Trump picks Michael Waltz as the new White House press secretary.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -58,22 +58,22 @@
    },
    "items": [
     {
-     "ar": "تحالف دولي بقيادة جهاز قطر للاستثمار يستكمل الاستحواذ على شركة \"إيه إي إس\" الأمريكية للطاقة.",
+     "ar": "مصر تضخ 4 مليارات جنيه في خط كهرباء هوائي جديد بجهد 500 كيلوفولت وطول 70 كيلومتراً لتغذية رأس الحكمة.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Egypt pumps 4 billion pounds into a new 500-kilovolt, 70-kilometre overhead power line to supply Ras El Hekma.",
+     "src_en": "Asharq Bloomberg Egypt"
+    },
+    {
+     "ar": "صدور اللائحة التنفيذية للمنافسات والمشتريات الحكومية في السعودية لتنظيم آليات التعاقد والشراء وتسريع دورة الصرف.",
+     "src_ar": "العربية Business",
+     "en": "Saudi Arabia issues the executive regulations for government competitions and procurement to regulate contracting and purchasing mechanisms and speed up the disbursement cycle.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "شركات البتروكيماويات الخليجية تنتج 156 مليون طن سنوياً وتستحوذ على 16% من الإنتاج العالمي.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "An international consortium led by the Qatar Investment Authority completes the acquisition of US energy company AES.",
+     "en": "Gulf petrochemical companies produce 156 million tons annually, accounting for 16% of global output.",
      "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "مجموعة ماكواري تتوقع فائضاً في المعروض النفطي بنحو 3 ملايين برميل يومياً خلال 2027.",
-     "src_ar": "العربية Business",
-     "en": "Macquarie Group expects an oil supply surplus of about 3 million barrels per day in 2027.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "الولايات المتحدة ترفض التماساً يطالب بسحب 2.2 مليون سيارة تسلا.",
-     "src_ar": "العربية Business",
-     "en": "The United States rejects a petition seeking the recall of 2.2 million Tesla cars.",
-     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -84,10 +84,10 @@
    },
    "items": [
     {
-     "ar": "تشكيل الأهلي المتوقع أمام أسكو كارا في الكونفدرالية: تغيير وحيد وبنشرقي يقود الهجوم.",
-     "src_ar": "يلا كورة",
-     "en": "Al Ahly's expected lineup against ASKO Kara in the Confederation Cup: one change, and Bencharki leads the attack.",
-     "src_en": "Yallakora"
+     "ar": "أبرز مباريات اليوم: بيراميدز والأهلي في إفريقيا، وتوتنام يواجه أرسنال.",
+     "src_ar": "في الجول",
+     "en": "Today's top matches: Pyramids and Al Ahly in Africa, and Tottenham face Arsenal.",
+     "src_en": "FilGoal"
     }
    ]
   }
