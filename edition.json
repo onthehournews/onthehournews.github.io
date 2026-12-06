@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T04:00",
+ "id": "2026-12-06T05:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "4:00 AM",
- "cairo": "2:00 AM",
+ "uae": "5:00 AM",
+ "cairo": "3:00 AM",
  "sections": [
   {
    "title": {
@@ -14,21 +14,33 @@
    },
    "items": [
     {
-     "ar": "الجزائر وواشنطن تبحثان تعزيز التعاون الأمني ومكافحة الإرهاب.",
+     "ar": "رئاسة أركان قوات شرق ليبيا: مباحثات ليبية مصرية لتطوير كليات عسكرية وتبادل الخبرات.",
      "src_ar": "الجزيرة",
-     "en": "Algeria and Washington discuss strengthening security cooperation and counter-terrorism.",
+     "en": "Chief of staff of the eastern Libya forces: Libyan-Egyptian talks to develop military colleges and exchange expertise.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الرئيس السنغالي يخصص طائرة عسكرية لإجلاء مهاجرين عالقين في موريتانيا والمغرب في أوضاع حرجة.",
-     "src_ar": "الجزيرة",
-     "en": "Senegal's president assigns a military plane to evacuate migrants stranded in Mauritania and Morocco in critical conditions.",
-     "src_en": "Al Jazeera"
+     "ar": "سي إن إن عن مسؤولي استخبارات أمريكيين: لم نرصد أي مؤشر على إطلاق إيران النار على المقاتلة \"إف-16\"، ورصدنا اتصالات بين مسؤولين عسكريين إيرانيين فوجئوا بسقوطها. وإن بي سي: التحقيق يدرس احتمال إصابتها بنيران صديقة.",
+     "src_ar": "العربية عاجل، الجزيرة",
+     "en": "CNN, citing US intelligence officials: no sign that Iran fired on the F-16, and intercepted Iranian communications show military officials were surprised by its downing. NBC: the investigation is weighing friendly fire.",
+     "src_en": "Al Arabiya Urgent, Al Jazeera"
     },
     {
-     "ar": "رئيس الوزراء العراقي علي الزيدي يزور ناحية العوجة ويعلن بدء عودة 500 عائلة نازحة إلى ديارها بعد نحو 12 عاماً.",
+     "ar": "التحالف: الدفاع الجوي اعترض ودمر مسيّرة أطلقتها ميليشيا الحوثي باتجاه منطقة الرياض.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "The coalition: air defences intercepted and destroyed a drone launched by the Houthi militia toward the Riyadh area.",
+     "src_en": "Al Jazeera, Sky News Arabia Urgent, Al Arabiya Urgent"
+    },
+    {
+     "ar": "تجار: طول عطلة \"عيد الاتحاد\" ينعش المبيعات في أسواق الذهب.",
+     "src_ar": "الإمارات اليوم",
+     "en": "Traders: the long Eid Al Etihad holiday is boosting sales in gold markets.",
+     "src_en": "Emirates Al Youm"
+    },
+    {
+     "ar": "البرلمان التونسي يصدق على مشروع قانون المالية لعام 2027 بموافقة 83 نائباً ومعارضة 27.",
      "src_ar": "الجزيرة",
-     "en": "Iraqi prime minister Ali al-Zaidi visits the Awja sub-district and announces the return of 500 displaced families to their homes after about 12 years.",
+     "en": "Tunisia's parliament approves the 2027 finance bill, with 83 votes in favour and 27 against.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -40,15 +52,9 @@
    },
    "items": [
     {
-     "ar": "أمريكا تستعد للتصويت على حظر السيارات الصينية، وحتى تصنيعها داخل الولايات المتحدة قد يصبح ممنوعاً.",
-     "src_ar": "العربية Business",
-     "en": "The US prepares to vote on a ban on Chinese cars, and even making them inside the United States could become prohibited.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "هوامش الربحية في القطاعات المرتبطة بالتكنولوجيا الأمريكية تسجل مستوى قياسياً بلغ 23.5% خلال آخر 12 شهراً.",
+     "ar": "مهارات الذكاء الاصطناعي من أسرع المهارات طلباً في سوق العمل الأمريكي، ونسبة الوظائف المنشورة على \"إنديد\" التي تتضمن مصطلحات مرتبطة بها ترتفع إلى مستوى قياسي بلغ 7.8%.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Profit margins in US tech-related sectors hit a record 23.5% over the last 12 months.",
+     "en": "AI skills are among the fastest-growing in demand in the US job market, with the share of Indeed job postings mentioning AI-related terms rising to a record 7.8%.",
      "src_en": "CNBC Arabia"
     }
    ]
@@ -60,15 +66,9 @@
    },
    "items": [
     {
-     "ar": "حسام البدري لـ\"في الجول\" بعد بكائه عقب الفوز على الجيش الملكي في الكونفدرالية: أشكر الجماهير على تشجيعهم لي بعد المباراة بالغناء باسمي، وهو ما أثّر فيّ بشكل كبير.",
-     "src_ar": "في الجول",
-     "en": "Hossam El Badry to FilGoal after tearing up following the win over Royal Army in the Confederation Cup: I thank the fans for cheering me after the match by singing my name, which moved me greatly.",
-     "src_en": "FilGoal"
-    },
-    {
-     "ar": "برشلونة يحقق فوزه الثامن تواليا في كل المسابقات ويتغلب 4-1 على سيلتا فيجو في الدوري الإسباني، بهدفين لجافي وجوردون وثنائية لرافينيا.",
+     "ar": "نادي باريس يفشل في تقليص الفارق مع باريس سان جيرمان متصدر الدوري الفرنسي بعد تعادله سلباً مع لومان.",
      "src_ar": "رويترز",
-     "en": "Barcelona win their eighth straight game in all competitions, beating Celta Vigo 4-1 in La Liga with two goals from Gavi and Gordon between them and a brace from Raphinha.",
+     "en": "Paris FC fail to cut the gap to Ligue 1 leaders Paris Saint-Germain after a goalless draw with Le Mans.",
      "src_en": "Reuters"
     }
    ]
