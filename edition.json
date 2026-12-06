@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T10:00",
+ "id": "2026-12-06T11:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "10:00 AM",
- "cairo": "8:00 AM",
+ "uae": "11:00 AM",
+ "cairo": "9:00 AM",
  "sections": [
   {
    "title": {
@@ -14,21 +14,21 @@
    },
    "items": [
     {
-     "ar": "بيان مشترك لنتانياهو وكاتس: اغتلنا نافذ صبيح قائد الجناح العسكري لحركة حماس في قطاع غزة.",
-     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Joint statement by Netanyahu and Katz: we assassinated Nafed Sabih, commander of Hamas's military wing in the Gaza Strip.",
-     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
+     "ar": "إسرائيل تعلن اعتقال 6 إسرائيليين بينهم جندي نفذوا مهاماً أمنية لصالح استخبارات إيران.",
+     "src_ar": "العربية عاجل",
+     "en": "Israel announces the arrest of 6 Israelis, including a soldier, who carried out security tasks for Iranian intelligence.",
+     "src_en": "Al Arabiya Urgent"
     },
     {
-     "ar": "حاكم زابوروجيا: مقتل 5 وإصابة آخرين في هجمات روسية على المقاطعة خلال 24 ساعة.",
+     "ar": "وزير الدولة بوزارة الخارجية القطرية في منتدى الدوحة: العالم شهد خلال 2025 نحو 65 نزاعاً مسلحاً في 35 دولة، في أعلى حصيلة منذ 1946.",
      "src_ar": "الجزيرة",
-     "en": "Zaporizhzhia governor: 5 killed and others injured in Russian attacks on the region over 24 hours.",
+     "en": "Qatar's minister of state for foreign affairs at the Doha Forum: the world saw about 65 armed conflicts in 35 countries in 2025, the highest toll since 1946.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الجيش الهايتي يستعيد السيطرة على السجن الوطني في العاصمة بورت أو برنس بعد أكثر من عامين في قبضة العصابات المسلحة.",
+     "ar": "وزير الدفاع الإسرائيلي: اغتيال صبيح يندرج ضمن سياستنا لتجريد حماس من سلاحها، والجيش يسيطر على نحو 70% من قطاع غزة كمنطقة أمنية.",
      "src_ar": "الجزيرة",
-     "en": "Haiti's army retakes control of the national prison in the capital Port-au-Prince after more than two years in the grip of armed gangs.",
+     "en": "Israeli defense minister: the Sabih assassination is part of our policy to disarm Hamas, and the army controls about 70% of the Gaza Strip as a security zone.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -40,28 +40,34 @@
    },
    "items": [
     {
-     "ar": "بـ8 مليارات دولار.. مصر تعتزم تنفيذ مشروعات رياح جديدة بقدرة 9.9 غيغاواط.",
+     "ar": "الاقتصاد الأمريكي يفقد 6 آلاف وظيفة في نوفمبر مقابل توقعات بإضافة 86 ألف وظيفة.",
      "src_ar": "العربية Business",
-     "en": "Worth 8 billion dollars: Egypt plans to carry out new wind power projects with a capacity of 9.9 gigawatts.",
+     "en": "The US economy loses 6,000 jobs in November, against expectations of adding 86,000.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "شركات ألمانية ويابانية تتسابق لبناء مصانع داخل مجمع \"العربي\" الصناعي بمصر.",
-     "src_ar": "العربية Business",
-     "en": "German and Japanese companies race to build factories inside Egypt's Elaraby industrial complex.",
-     "src_en": "Al Arabiya Business"
+     "ar": "خطة مصرية لتأهيل شبكة الكهرباء الليبية بتكلفة تصل إلى مليار دولار.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "An Egyptian plan to rehabilitate Libya's electricity grid at a cost of up to one billion dollars.",
+     "src_en": "Asharq Bloomberg Egypt"
     },
     {
-     "ar": "الأصول المدارة لدى مؤسسات السوق السعودية تقفز 15.5% بنهاية الربع الثالث.",
-     "src_ar": "العربية Business",
-     "en": "Assets managed by Saudi market institutions jump 15.5% by the end of the third quarter.",
-     "src_en": "Al Arabiya Business"
+     "ar": "اشتراكات الهاتف المتحرك في الإمارات تبلغ 24.3 مليون في 2026 بنمو سنوي 4.8%.",
+     "src_ar": "جلف نيوز",
+     "en": "UAE mobile subscriptions reach 24.3 million in 2026, with 4.8% annual growth.",
+     "src_en": "Gulf News"
     },
     {
-     "ar": "مجلس إدارة نور للاستثمار المالي الكويتية يجتمع الأربعاء لبحث طلب ترخيص بنك إسلامي في أوزبكستان.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "The board of Kuwait's Noor Financial Investment meets Wednesday to discuss a licence request for an Islamic bank in Uzbekistan.",
-     "src_en": "CNBC Arabia"
+     "ar": "وكالة كيودو: بنك اليابان يعتزم رفع سعر الفائدة الأساسي إلى 1.5% في اجتماعه يومي 17 و18 ديسمبر.",
+     "src_ar": "رويترز",
+     "en": "Kyodo: the Bank of Japan intends to raise its key interest rate to 1.5% at its meeting on December 17 and 18.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "السعودية تخفض أسعار بيع النفط لآسيا للشهر الثالث على التوالي.",
+     "src_ar": "العربية Business",
+     "en": "Saudi Arabia cuts oil selling prices to Asia for the third month in a row.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -72,9 +78,9 @@
    },
    "items": [
     {
-     "ar": "حسابات تأهل الزمالك في دوري أبطال أفريقيا: التفوق على يانج قد يكفيه.",
+     "ar": "بيراميدز يحل ضيفاً على حوريا كوناكري في السادسة مساء بتوقيت القاهرة بدوري أبطال أفريقيا، ساعياً لصدارة المجموعة والانتصار الـ19 توالياً.",
      "src_ar": "يلا كورة",
-     "en": "Zamalek's African Champions League qualification scenarios: beating Young may be enough.",
+     "en": "Pyramids visit Horoya Conakry at 6 PM Cairo time in the African Champions League, seeking the group lead and a 19th consecutive win.",
      "src_en": "Yallakora"
     }
    ]
