@@ -1,11 +1,11 @@
 {
- "id": "2026-12-06T15:00",
+ "id": "2026-12-06T16:00",
  "date": {
   "ar": "الأحد 6 ديسمبر 2026",
   "en": "Sunday 6 December 2026"
  },
- "uae": "3:00 PM",
- "cairo": "1:00 PM",
+ "uae": "4:00 PM",
+ "cairo": "2:00 PM",
  "sections": [
   {
    "title": {
@@ -14,40 +14,40 @@
    },
    "items": [
     {
-     "ar": "الجيش الإيراني: حريق في ناقلة نفط بعد اصطدامها بلغم بحري شرقي مضيق هرمز، ويتهم السفينة بدخول منطقة محظورة رغم التحذيرات.",
-     "src_ar": "رويترز، العربية Business",
-     "en": "Iran's army says an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz, accusing the ship of entering a prohibited area despite warnings.",
-     "src_en": "Reuters, Al Arabiya Business"
+     "ar": "التحالف: اعتراض وتدمير طائرتين مسيرتين أطلقتهما المليشيا الحوثية باتجاه المنطقة الجنوبية.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
+     "en": "The Coalition intercepts and destroys two drones launched by the Houthi militia toward the Southern Region.",
+     "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Al Jazeera"
     },
     {
-     "ar": "الخارجية القطرية: رئيس الوزراء وزير الخارجية شارك في اجتماع ضم إيران والسعودية ومصر وتركيا وباكستان على هامش منتدى الدوحة بحث خفض التصعيد وتعزيز الأمن في المنطقة.",
-     "src_ar": "الجزيرة",
-     "en": "Qatar's foreign ministry: the prime minister and foreign minister joined a meeting with Iran, Saudi Arabia, Egypt, Turkey and Pakistan on the Doha Forum sidelines that discussed de-escalation and regional security.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "مصادر يمنية: ضربات على مواقع حوثية بمديرية بني الحارث في صنعاء، ووسائل إعلام الجماعة تتحدث عن 3 غارات على قرية الحرة.",
-     "src_ar": "العربية عاجل، الجزيرة",
-     "en": "Yemeni sources: strikes hit Houthi sites in the Bani Al-Harith district of Sanaa, with the group's media reporting 3 raids on the village of Al-Hurra.",
-     "src_en": "Al Arabiya Urgent, Al Jazeera"
-    },
-    {
-     "ar": "رئيس البرلمان الإيراني قاليباف يؤكد في اتصال مع نظيره اللبناني نبيه بري دعم إيران القرارات المشتركة لحزب الله وحركة أمل.",
-     "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة",
-     "en": "Iranian parliament speaker Qalibaf affirms in a call with his Lebanese counterpart Nabih Berri Iran's support for the joint decisions of Hezbollah and the Amal movement.",
-     "src_en": "Sky News Arabia Urgent, Al Jazeera"
-    },
-    {
-     "ar": "مستشفى الجليلة للأطفال يواصل تصدره قائمة أفضل المستشفيات التخصصية للأطفال في الشرق الأوسط للعام الثاني على التوالي وفق تصنيف \"نيوزويك\"، بالتزامن مع مرور عشر سنوات على تأسيسه.",
+     "ar": "عبدالله بن زايد يترأس في أبوظبي اجتماع الطاولة المستديرة مع دول الشمال والبلطيق الثماني، لبحث تطوير الشراكات الاقتصادية والتكنولوجية ومستجدات المنطقة ومخرجات المحادثات الثلاثية بشأن أوكرانيا.",
      "src_ar": "وام",
-     "en": "Al Jalila Children's Hospital remains the top specialized children's hospital in the Middle East for the second consecutive year in Newsweek's ranking, ten years after its founding.",
+     "en": "Abdullah bin Zayed chairs a roundtable in Abu Dhabi with the eight Nordic-Baltic countries to discuss developing economic and technological partnerships, regional developments, and the outcomes of the trilateral talks on Ukraine.",
      "src_en": "WAM"
     },
     {
-     "ar": "تقرير أممي: 15.7% من سكان المنطقة العربية عانوا من الجوع في 2025، وهو ما يقارب ضعف المعدل العالمي البالغ 7.8%.",
+     "ar": "مدير وكالة الاستخبارات المركزية الأمريكية جون راتكليف يكشف أرقاماً وصفها بالصادمة حول الخسائر الروسية في أوكرانيا.",
      "src_ar": "الجزيرة",
-     "en": "A UN report finds 15.7% of the Arab region's population suffered from hunger in 2025, nearly double the global rate of 7.8%.",
+     "en": "CIA director John Ratcliffe reveals figures he described as shocking about Russian losses in Ukraine.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزير الداخلية اللبناني يحظر بيع المفرقعات النارية على كل الأراضي اللبنانية نظراً للظروف الاستثنائية الراهنة.",
+     "src_ar": "الجزيرة، العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "Lebanon's interior minister bans the sale of fireworks across all Lebanese territory due to the current exceptional circumstances.",
+     "src_en": "Al Jazeera, Al Arabiya Urgent, Sky News Arabia Urgent"
+    },
+    {
+     "ar": "وزيرا الطاقة في سوريا وتركيا: محافظة حلب ستتلقى ما يصل إلى 500 ميغاواط من الكهرباء من الشبكة التركية.",
+     "src_ar": "رويترز، العربية Business",
+     "en": "The Syrian and Turkish energy ministers say Aleppo province will receive up to 500 megawatts of electricity from the Turkish grid.",
+     "src_en": "Reuters, Al Arabiya Business"
+    },
+    {
+     "ar": "وسائل إعلام لبنانية: محتجون يقطعون طريقاً في البقاع الشمالي بالإطارات المشتعلة.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "Lebanese media: protesters block a road in the northern Bekaa with burning tires.",
+     "src_en": "Sky News Arabia Urgent"
     }
    ]
   },
@@ -58,22 +58,22 @@
    },
    "items": [
     {
-     "ar": "مصر تطرح 1153 قطعة أرض صناعية بمساحة 5 ملايين متر مربع في 23 محافظة، بنظامي الإيجار المنتهي بالتملك وحق الانتفاع.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Egypt offers 1,153 industrial land plots covering 5 million square metres in 23 governorates, under rent-to-own and usufruct schemes.",
-     "src_en": "Asharq Bloomberg Egypt"
-    },
-    {
-     "ar": "رئيس البنك الدولي يحذر من استمرار تصاعد المخاطر على إمدادات الطاقة، مؤكداً أن أمن الطاقة جزء من الأمن القومي العالمي.",
-     "src_ar": "الجزيرة",
-     "en": "The World Bank president warns of continued escalation of risks to energy supplies, stressing that energy security is part of global national security.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "زخم جديد للشراكات السعودية الفرنسية في الذكاء الاصطناعي، وأرامكو تستعرض حلولها الرقمية في قمة الذكاء الاصطناعي بباريس.",
+     "ar": "السعودية تبدأ تحقيق مكافحة إغراق ضد واردات الدجاج المجمد من 4 دول.",
      "src_ar": "العربية Business",
-     "en": "New momentum for Saudi-French artificial intelligence partnerships, with Aramco showcasing its digital solutions at the AI summit in Paris.",
+     "en": "Saudi Arabia opens an anti-dumping investigation into frozen chicken imports from 4 countries.",
      "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "كبرى بنوك وول ستريت تتوقع تعافي سوق سندات الخزانة الأمريكية خلال 2027.",
+     "src_ar": "العربية Business",
+     "en": "Major Wall Street banks expect the US Treasury bond market to recover in 2027.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "مدققو حسابات شركة \"سبايس جيت\" الهندية يبدون شكوكاً كبيرة حول قدرة شركة الطيران على الاستمرار.",
+     "src_ar": "رويترز",
+     "en": "Auditors of India's SpiceJet flag significant doubt over the airline's ability to survive.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -84,9 +84,9 @@
    },
    "items": [
     {
-     "ar": "منتخب مصر للرجال يتأهل لنصف نهائي بطولة إفريقيا لكرة السلة 3×3 بالفوز على زامبيا 22-17 ويضرب موعداً مع تونس، بينما ودع منتخب السيدات البطولة بالخسارة من مالي.",
+     "ar": "منتخب مصر للسيدات يقلص تأخره بفارق 7 أهداف أمام غينيا إلى هدف واحد في الشوط الثاني لكنه يخسر، ويحتاج للفوز على الجزائر للحفاظ على حظوظ التأهل في كأس العالم.",
      "src_ar": "في الجول",
-     "en": "Egypt's men's team reaches the Africa 3x3 basketball championship semifinal by beating Zambia 22-17 and sets up a meeting with Tunisia, while the women's team exits after losing to Mali.",
+     "en": "Egypt's women's national team narrows a 7-goal deficit against Guinea to one goal in the second half but loses, and needs to beat Algeria to keep its World Cup qualification hopes alive.",
      "src_en": "FilGoal"
     }
    ]
