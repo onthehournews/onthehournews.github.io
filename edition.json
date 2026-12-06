@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T02:00",
+ "id": "2026-12-07T03:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "2:00 AM",
- "cairo": "12:00 AM",
+ "uae": "3:00 AM",
+ "cairo": "1:00 AM",
  "sections": [
   {
    "title": {
@@ -14,34 +14,28 @@
    },
    "items": [
     {
-     "ar": "القيادة المركزية الأمريكية: مقاتلة إف-16 سقطت قرب مضيق هرمز بنيران صديقة بعدما استهدفتها طائرة أمريكية أخرى عن طريق الخطأ، وتعلن تعطيل سفينة حاولت كسر الحصار عن إيران.",
-     "src_ar": "الجزيرة، رويترز، سي إن بي سي عربية",
-     "en": "US Central Command says an F-16 fighter went down near the Strait of Hormuz from friendly fire after another American aircraft mistakenly targeted it, and announces it disabled a vessel that tried to break the blockade on Iran.",
-     "src_en": "Al Jazeera, Reuters, CNBC Arabia"
-    },
-    {
-     "ar": "التحالف: محطة توليد الكهرباء في جزيرة فرسان بالسعودية تتعرض لاعتداء من الميليشيا الحوثية دون وقوع إصابات، والجهات المختصة باشرت موقع الاعتداء.",
-     "src_ar": "العربية عاجل، الجزيرة، سكاي نيوز عربية-عاجل، الإمارات اليوم",
-     "en": "The Coalition says the power station on Saudi Arabia's Farasan island was attacked by the Houthi militia with no injuries, and the authorities have begun work at the site.",
-     "src_en": "Al Arabiya Breaking, Al Jazeera, Sky News Arabia Breaking, Emarat Al Youm"
-    },
-    {
-     "ar": "بن غفير: لا شرعية ولا تفويض لدى آيزنكوت لتشكيل حكومة تضم مؤيدي الإرهاب ولن نسمح بذلك، فيما يقول رئيس القائمة المشتركة يوسف جبارين إن إعلان آيزنكوت خطوة نحو إسقاط حكومة نتنياهو وإن قرار التصويت سيُتخذ بعد متابعة تفاصيل الحكومة.",
-     "src_ar": "الجزيرة",
-     "en": "Ben-Gvir says Eisenkot has no legitimacy or mandate to form a government that includes supporters of terrorism and that he will not allow it, while Joint List head Yousef Jabareen says Eisenkot's announcement is a step toward toppling Netanyahu's government and a voting decision will follow once the details are clear.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "مواجهات بين محتجين من أنصار حزب الله وقوى الأمن اللبنانية عند الجسر الرابط بين الضاحية الجنوبية لبيروت ومنطقة الحازمية.",
-     "src_ar": "الجزيرة",
-     "en": "Clashes between Hezbollah-supporting protesters and Lebanese security forces at the bridge linking Beirut's southern suburbs and the Hazmieh area.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "ضربات على تجمعات ومخازن أسلحة حوثية في مديرية مدغل ومعسكر ماس شمال مأرب، بحسب مراسل العربية.",
+     "ar": "الجيش اللبناني يرفع السواتر والحواجز من طريق مطار بيروت الدولي، بحسب مراسل العربية.",
      "src_ar": "العربية عاجل",
-     "en": "Strikes hit Houthi gatherings and weapons depots in the Madghal district and Mas camp north of Marib, according to Al Arabiya's correspondent.",
+     "en": "The Lebanese army is removing barriers and roadblocks from the road to Beirut international airport, according to Al Arabiya's correspondent.",
      "src_en": "Al Arabiya Breaking"
+    },
+    {
+     "ar": "الحوثيون: 128 غارة جوية منذ بدء التصعيد على 7 محافظات يمنية، بالتزامن مع استهداف أحياء في صنعاء وأبراج الاتصالات في مديرية نهم.",
+     "src_ar": "الجزيرة",
+     "en": "The Houthis say there have been 128 air strikes on 7 Yemeni governorates since the escalation began, including strikes on neighborhoods in Sanaa and telecom towers in the Nihm district.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "غارة إسرائيلية على منزل في حي الشيخ رضوان بمدينة غزة تقتل فلسطينيين اثنين، ومصادر فلسطينية تقول إنها استهدفت قائد كتيبة في الجناح العسكري لحماس.",
+     "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+     "en": "An Israeli strike on a house in the Sheikh Radwan neighborhood of Gaza City kills two Palestinians, and Palestinian sources say it targeted a battalion commander in Hamas's military wing.",
+     "src_en": "Al Jazeera, Sky News Arabia Breaking"
+    },
+    {
+     "ar": "الخوف من امتداد الحرب الروسية يدفع البولنديين لإعادة التفكير في قراراتهم المالية والعقارية، ويتحول الاستعداد للطوارئ إلى نمط حياة يومي.",
+     "src_ar": "العربية Business",
+     "en": "Fear of the Russian war spreading is pushing Poles to rethink their financial and property decisions, as emergency preparedness becomes an everyday way of life.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -52,16 +46,10 @@
    },
    "items": [
     {
-     "ar": "ضربة رأس لفان تعطل 17% من قدرة قطر على التصدير وتفقدها نحو 20 مليار دولار من الإيرادات السنوية، وقطر تسرّع استثماراتها الخارجية لتقليل اعتمادها على مضيق هرمز.",
-     "src_ar": "العربية Business",
-     "en": "The Ras Laffan strike knocks out 17% of Qatar's export capacity and costs it about $20 billion in annual revenue, as Qatar speeds up its overseas investments to reduce its reliance on the Strait of Hormuz.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "وول ستريت تدخل منافسة مباشرة مع البورصات الآسيوية على أموال المستثمرين عبر التداول 23 ساعة يوميا، والآسيويون يمتلكون أسهما أمريكية تتجاوز 4.5 تريليون دولار.",
-     "src_ar": "العربية Business",
-     "en": "Wall Street enters direct competition with Asian exchanges for investor money by trading 23 hours a day, while Asian investors hold more than $4.5 trillion in US stocks.",
-     "src_en": "Al Arabiya Business"
+     "ar": "صادرات مصر الزراعية تبلغ 9.5 مليون طن خلال عام واحد وتصل إلى 160 دولة، وتحتل المركز الأول عالميا في الموالح والفراولة المجمدة.",
+     "src_ar": "العربية مصر",
+     "en": "Egypt's agricultural exports reach 9.5 million tons in one year and 160 countries, ranking first in the world in citrus and frozen strawberries.",
+     "src_en": "Al Arabiya Egypt"
     }
    ]
   },
@@ -72,16 +60,16 @@
    },
    "items": [
     {
-     "ar": "الزمالك وبيراميدز في الصدارة بعد ختام الجولة الثانية من دور المجموعات في دوري أبطال أفريقيا.",
-     "src_ar": "يلا كورة",
-     "en": "Zamalek and Pyramids lead their groups after the second round of the CAF Champions League group stage.",
-     "src_en": "Yallakora"
+     "ar": "أشرف داري لاعب الأهلي: نثق في المدرب سامي قمصان، يعطينا التعليمات وننفذها في الملعب ونلعب بشكل جيد.",
+     "src_ar": "في الجول",
+     "en": "Al Ahly's Ashraf Dari: we trust coach Sami Qamsan, he gives us the instructions and we carry them out on the pitch and play well.",
+     "src_en": "FilGoal"
     },
     {
-     "ar": "نيس بمشاركة عبد المنعم يخسر ديربي مارسيليا بهدف قاتل في اللحظات الأخيرة.",
-     "src_ar": "يلا كورة",
-     "en": "Nice, with Abdelmonem playing, lose the derby at Marseille to a last-minute goal.",
-     "src_en": "Yallakora"
+     "ar": "ريال بيتيس يفوز على أتلتيكو مدريد 6-5 في مباراة ماراثونية بالدوري الإسباني، وأتلتيكو يخسر فرصة اللحاق بريال مدريد في المركز الثاني.",
+     "src_ar": "في الجول، beIN سبورتس، الإمارات اليوم",
+     "en": "Real Betis beat Atletico Madrid 6-5 in a marathon La Liga match, and Atletico miss the chance to catch Real Madrid in second place.",
+     "src_en": "FilGoal, beIN Sports, Emarat Al Youm"
     }
    ]
   }
