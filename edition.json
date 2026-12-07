@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-07T11:00",
+  "id": "2026-12-07T12:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الحرس الثوري الإيراني يعلن السيطرة على مسيرتين أمريكيتين وإنزالهما سالمتين عبر الحرب الإلكترونية، واصطدام 3 ناقلات نفط بألغام بحرية خلال 24 ساعة.",
+          "ar": "الأرصاد الجوية المصرية تتوقع أمطاراً متفاوتة الشدة تصل إلى الغزارة والرعدية وتمتد إلى القاهرة اليوم.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's meteorological authority forecasts rain of varying intensity, heavy and thundery at times, extending to Cairo today.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "سمو السيد ذي يزن والرئيس البيلاروسي يبحثان تعزيز التعاون الاقتصادي وتسريع وتيرة تنفيذ المشروعات المشتركة.",
+          "src_ar": "مركز الأخبار",
+          "en": "Sayyid Theyazin and the Belarusian president discuss strengthening economic cooperation and accelerating joint projects.",
+          "src_en": "Oman News Center"
+        },
+        {
+          "ar": "محتجون من أنصار حزب الله يقطعون بالإطارات المشتعلة طريقين في منطقة البقاع شرقي لبنان.",
           "src_ar": "الجزيرة",
-          "en": "Iran's Revolutionary Guards say they took control of two US drones and brought them down intact through electronic warfare, while three oil tankers struck naval mines within 24 hours.",
+          "en": "Protesters from Hezbollah supporters block two roads in the Bekaa region of eastern Lebanon with burning tires.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "المكتب الحكومي بغزة: 1746 شهيدا جراء 6600 خرق ارتكبها الاحتلال منذ بدء سريان اتفاق وقف إطلاق النار وحتى أمس.",
-          "src_ar": "الجزيرة",
-          "en": "Gaza's government office says 1,746 people have been killed in 6,600 Israeli violations since the ceasefire took effect.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قائد عسكري أوكراني: كييف خفضت خسائرها البشرية بمقدار الربع مع صد الهجوم الروسي.",
-          "src_ar": "رويترز",
-          "en": "Ukraine has cut its troop losses by a quarter while holding back Russia's offensive, a Ukrainian commander says.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "مقتل 40 شخصا على الأقل في اشتباكات بمدينة بيدوة جنوب الصومال أمس.",
-          "src_ar": "رويترز",
-          "en": "At least 40 people were killed in clashes in the city of Baidoa in southern Somalia yesterday.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -42,22 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الإمارات: نمو القطاع الخاص غير النفطي يسجل أعلى مستوى في 32 شهراً خلال نوفمبر.",
-          "src_ar": "العربية Business",
-          "en": "UAE non-oil private sector growth hits a 32-month high in November.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أسبوع أبوظبي المالي 2026 ينطلق بمشاركة قادة مؤسسات مالية تدير أصولاً تتجاوز 71 تريليون دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Abu Dhabi Financial Week 2026 kicks off with leaders of financial institutions managing over $71 trillion in assets.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "شركة رتاج القطرية تسعى لإقامة فندق في القاهرة التاريخية باستثمارات 6 مليارات جنيه.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Qatar's Retaj seeks to build a EGP 6 billion hotel in historic Cairo.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "الإمارات العالمية للألمنيوم تستعيد كامل إنتاج مصهر الطويلة.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "Emirates Global Aluminium restores full production at its Al Taweelah smelter.",
+          "src_en": "Asharq Bloomberg"
         }
       ]
     },
@@ -66,9 +48,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الزمالك يطلب السعة الجماهيرية الكاملة لمباراته أمام يانج أفريكانز.",
+          "ar": "الزمالك وبيراميدز في الصدارة.. ترتيب مجموعات دوري أبطال أفريقيا بعد ختام الجولة الثانية.",
           "src_ar": "يلا كورة",
-          "en": "Zamalek request full crowd capacity for their match against Young Africans.",
+          "en": "Zamalek and Pyramids lead the way: CAF Champions League group standings after the second round.",
           "src_en": "Yallakora"
         }
       ]
