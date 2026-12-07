@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-08T00:00",
+  "id": "2026-12-08T01:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر تحذر من أن أي تصعيد عسكري أو اعتداء على سيادة السودان ووحدة أراضيه ستكون له تداعيات خطيرة تتجاوز السودان ودول الجوار، مؤكدة أن الحفاظ على مؤسسات الدولة السودانية وعلى رأسها القوات المسلحة يمثل خطاً أحمر.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt warns that any military escalation or attack on Sudan's sovereignty and territorial unity will have serious repercussions beyond Sudan and its neighbors, stressing that preserving Sudanese state institutions, led by the armed forces, is a red line.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "هيئة عمليات التجارة البحرية البريطانية: مقذوف مجهول أصاب ناقلة غاز طبيعي مسال واشتعلت فيها النيران أثناء خروجها من مضيق هرمز على بعد نحو تسعة أميال بحرية شمال شرقي خصب في سلطنة عمان، وطاقمها بخير.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، سي إن بي سي عربية، رويترز",
+          "en": "The UK Maritime Trade Operations authority says an unknown projectile hit a liquefied natural gas tanker and set it ablaze as it exited the Strait of Hormuz, about nine nautical miles northeast of Khasab in Oman, with its crew safe.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, CNBC Arabia, Reuters"
         },
         {
-          "ar": "الرئيس الإيراني مسعود بزشكيان: لن ننحني أمام الغطرسة.. وأنتظر الشهادة في كل لحظة.",
-          "src_ar": "الجزيرة",
-          "en": "Iranian President Masoud Pezeshkian says: we will not bow to arrogance, and I await martyrdom at every moment.",
-          "src_en": "Al Jazeera"
+          "ar": "التحالف يعلن تدمير صاروخ باليستي أطلقته الميليشيا الحوثية باتجاه منطقة الرياض، والدفاع المدني السعودي يصدر تنبيهاً بخطر محتمل في المنطقة قبل أن يفيد بزواله.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+          "en": "The Coalition announces the destruction of a ballistic missile launched by the Houthi militia toward the Riyadh region, while Saudi Civil Defense issues an alert over a potential danger in the area before reporting it has passed.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
         },
         {
-          "ar": "اليونان والبحرين تعلنان تشكيل \"مجموعة أصدقاء\" تضم أكثر من 20 دولة عضواً في الأمم المتحدة لتعزيز حرية الملاحة بعد الاضطرابات من البحر الأحمر إلى مضيق هرمز.",
-          "src_ar": "رويترز، سي إن بي سي عربية",
-          "en": "Greece and Bahrain announce a UN \"group of friends\" of more than 20 member states to strengthen freedom of navigation after disruptions from the Red Sea to the Strait of Hormuz.",
-          "src_en": "Reuters, CNBC Arabia"
+          "ar": "منصور بن زايد يستقبل ولي عهد الكويت الذي يزور الدولة ترأساً لوفد بلاده المشارك في أعمال مؤتمر الأمم المتحدة للمياه 2026.",
+          "src_ar": "وام",
+          "en": "Mansour bin Zayed receives the Crown Prince of Kuwait, who is visiting the country leading his country's delegation participating in the UN Water Conference 2026.",
+          "src_en": "WAM"
         },
         {
-          "ar": "مندوب سوريا لدى الأمم المتحدة: لا نعترف بديون سوريا لإيران.",
-          "src_ar": "العربية عاجل، العربية Business",
-          "en": "Syria's envoy to the United Nations says Damascus does not recognize Syria's debts to Iran.",
-          "src_en": "Al Arabiya Breaking, Al Arabiya Business"
+          "ar": "رئيس الدولة والشيوخ وضيوف الإمارات يشهدون مسيرة الاتحاد بمناسبة عيد الاتحاد الـ55.",
+          "src_ar": "وام",
+          "en": "The UAE President, the Rulers and guests of the UAE attend the Union March on the occasion of the 55th Eid Al Etihad.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "الخارجية الأميركية: حزب الله هو العقبة أمام السلام والأمن، ولا يهتم سوى بنشر الأكاذيب والدمار وتنفيذ أجندة إيران.",
+          "src_ar": "العربية عاجل",
+          "en": "The US State Department says Hezbollah is the obstacle to peace and security and cares only about spreading lies and destruction and implementing Iran's agenda.",
+          "src_en": "Al Arabiya Breaking"
         }
       ]
     },
@@ -42,28 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "غولدمان ساكس: السعودية ضمن الدول المؤثرة في مستقبل الذكاء الاصطناعي.",
+          "ar": "فانس: الإدارة الأميركية أبلغت الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ بأنه ليس خاضعاً للتحقيق.",
+          "src_ar": "رويترز، سي إن بي سي عربية",
+          "en": "Vance says the US administration has informed Nvidia CEO Jensen Huang that he is not under investigation.",
+          "src_en": "Reuters, CNBC Arabia"
+        },
+        {
+          "ar": "تحالف تقوده إنفيديا ومايكروسوفت لتوحيد وكلاء الذكاء الاصطناعي.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Goldman Sachs says Saudi Arabia is among the countries influencing the future of artificial intelligence.",
+          "en": "An alliance led by Nvidia and Microsoft to unify artificial intelligence agents.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "\"نستله\" تجري تحقيقاً حول مؤشرات تشير إلى وقوع حادث أمني سيبراني، وتؤكد عدم رصد أي تأثير على عملياتها حتى الآن.",
+          "ar": "أسعار الذهب في مصر تتراجع خلال تعاملات اليوم، وغرام الذهب عيار 21 ينخفض إلى 5910 جنيهات.",
+          "src_ar": "العربية مصر",
+          "en": "Gold prices in Egypt fall during today's trading, with the 21-karat gram dropping to 5,910 pounds.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "لجنة الشؤون الاقتصادية والنقدية في البرلمان الأوروبي تؤيد تعيين الإسباني بابلو هيرنانديز دي كوس رئيساً جديداً للبنك المركزي الأوروبي بـ41 صوتاً في تصويت سري.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Nestle says it is investigating indications of a cybersecurity incident, confirming no impact on its operations has been detected so far.",
+          "en": "The European Parliament's economic and monetary affairs committee endorses the appointment of Spain's Pablo Hernandez de Cos as the new head of the European Central Bank with 41 votes in a secret ballot.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "الكويتي: الإمارات تقدم نموذجاً في توظيف الذكاء الاصطناعي ضمن أطر متكاملة للحوكمة والأمن والخصوصية وحماية البيانات.",
-          "src_ar": "وام",
-          "en": "Al Kuwaiti says the UAE presents a model in employing artificial intelligence within integrated frameworks of governance, security, privacy and data protection.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "دواء السمنة الجديد من \"إيلي ليلي\" يتفوق على دوائها الحالي الأكثر مبيعاً في تجربة مقارنة مباشرة.",
-          "src_ar": "رويترز",
-          "en": "Eli Lilly's next-generation obesity drug tops its current best seller in a head-to-head trial.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عجز بـ1.2 مليار جنيه يهز الزمالك.. والمندوه: العجز النقدي الفعلي 672 مليوناً.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A 1.2 billion pound deficit shakes Zamalek, while El Mandouh says the actual cash deficit is 672 million.",
-          "src_en": "Emarat Al Youm"
-        },
-        {
-          "ar": "إبراهيم المصري مستمر في قيادة يد الأهلي حتى عام 2030.",
-          "src_ar": "في الجول",
-          "en": "Ibrahim El Masry continues as Al Ahly handball coach until 2030.",
-          "src_en": "FilGoal"
+          "ar": "بمشاركة رامي ربيعة.. العين يخسر من الهلال بهدف دون رد سجله أولي واتكينز في الدقيقة 88 ضمن دوري أبطال آسيا للنخبة.",
+          "src_ar": "في الجول، beIN سبورتس",
+          "en": "With Rami Rabia featuring, Al Ain lose 1-0 to Al Hilal through an 88th-minute Ollie Watkins goal in the AFC Champions League Elite.",
+          "src_en": "FilGoal, beIN Sports"
         }
       ]
     }
