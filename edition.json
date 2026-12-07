@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-08T01:00",
+  "id": "2026-12-08T02:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "هيئة عمليات التجارة البحرية البريطانية: مقذوف مجهول أصاب ناقلة غاز طبيعي مسال واشتعلت فيها النيران أثناء خروجها من مضيق هرمز على بعد نحو تسعة أميال بحرية شمال شرقي خصب في سلطنة عمان، وطاقمها بخير.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، سي إن بي سي عربية، رويترز",
-          "en": "The UK Maritime Trade Operations authority says an unknown projectile hit a liquefied natural gas tanker and set it ablaze as it exited the Strait of Hormuz, about nine nautical miles northeast of Khasab in Oman, with its crew safe.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, CNBC Arabia, Reuters"
-        },
-        {
-          "ar": "التحالف يعلن تدمير صاروخ باليستي أطلقته الميليشيا الحوثية باتجاه منطقة الرياض، والدفاع المدني السعودي يصدر تنبيهاً بخطر محتمل في المنطقة قبل أن يفيد بزواله.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-          "en": "The Coalition announces the destruction of a ballistic missile launched by the Houthi militia toward the Riyadh region, while Saudi Civil Defense issues an alert over a potential danger in the area before reporting it has passed.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
-        },
-        {
-          "ar": "منصور بن زايد يستقبل ولي عهد الكويت الذي يزور الدولة ترأساً لوفد بلاده المشارك في أعمال مؤتمر الأمم المتحدة للمياه 2026.",
-          "src_ar": "وام",
-          "en": "Mansour bin Zayed receives the Crown Prince of Kuwait, who is visiting the country leading his country's delegation participating in the UN Water Conference 2026.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "رئيس الدولة والشيوخ وضيوف الإمارات يشهدون مسيرة الاتحاد بمناسبة عيد الاتحاد الـ55.",
-          "src_ar": "وام",
-          "en": "The UAE President, the Rulers and guests of the UAE attend the Union March on the occasion of the 55th Eid Al Etihad.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "الخارجية الأميركية: حزب الله هو العقبة أمام السلام والأمن، ولا يهتم سوى بنشر الأكاذيب والدمار وتنفيذ أجندة إيران.",
+          "ar": "وزير الخزانة الأميركي: لأول مرة منذ 47 عاماً ستفقد إيران كامل عائداتها النفطية بنهاية ديسمبر.",
           "src_ar": "العربية عاجل",
-          "en": "The US State Department says Hezbollah is the obstacle to peace and security and cares only about spreading lies and destruction and implementing Iran's agenda.",
+          "en": "The US Treasury Secretary says that for the first time in 47 years Iran will lose all its oil revenues by the end of December.",
+          "src_en": "Al Arabiya Breaking"
+        },
+        {
+          "ar": "زيلينسكي يدعو الولايات المتحدة إلى تغيير موقفها تجاه بوتين، ويقول إن الوقت حان لتكون واشنطن حاسمة في دعمها لأوكرانيا.",
+          "src_ar": "رويترز",
+          "en": "Zelenskiy calls on the United States to change its attitude toward Putin, saying the time has come for Washington to be decisive in its support for Ukraine.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "واشنطن ستوقف جميع أشكال دعمها لأوكرانيا، بما في ذلك تبادل المعلومات الاستخباراتية، إذا لم يتم التوصل إلى اتفاق لتفادي الإغلاق الحكومي، بحسب مسؤول في البنتاغون لصحيفة وول ستريت جورنال.",
+          "src_ar": "الجزيرة",
+          "en": "Washington will halt all forms of support to Ukraine, including intelligence sharing, if no deal is reached to avert a government shutdown, according to a Pentagon official cited by the Wall Street Journal.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تسريبات تكشف نية آيزنكوت إقالة رئيسي الموساد والشاباك حال توليه رئاسة الحكومة الإسرائيلية، وسط اتهامات لهما بالولاء لنتنياهو.",
+          "src_ar": "الجزيرة",
+          "en": "Leaks reveal Eisenkot's intention to dismiss the heads of the Mossad and Shin Bet if he takes over the Israeli premiership, amid accusations of their loyalty to Netanyahu.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مصادر من صنعاء: دوي انفجارات عنيفة في المدينة.",
+          "src_ar": "العربية عاجل",
+          "en": "Sources in Sanaa report the sound of violent explosions in the city.",
           "src_en": "Al Arabiya Breaking"
         }
       ]
@@ -48,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "فانس: الإدارة الأميركية أبلغت الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ بأنه ليس خاضعاً للتحقيق.",
-          "src_ar": "رويترز، سي إن بي سي عربية",
-          "en": "Vance says the US administration has informed Nvidia CEO Jensen Huang that he is not under investigation.",
-          "src_en": "Reuters, CNBC Arabia"
+          "ar": "تراجع جماعي لمؤشرات وول ستريت في ختام تعاملات الاثنين وسط موجة بيع لأسهم إنفيديا وتسلا، إذ انخفض ناسداك 1.49% وستاندرد آند بورز 500 بنسبة 1.02% وداو جونز 0.67%.",
+          "src_ar": "سي إن بي سي عربية، العربية Business",
+          "en": "Wall Street indexes fall collectively at Monday's close amid a selloff in Nvidia and Tesla shares, with Nasdaq down 1.49%, the S&P 500 down 1.02% and Dow Jones down 0.67%.",
+          "src_en": "CNBC Arabia, Al Arabiya Business"
         },
         {
-          "ar": "تحالف تقوده إنفيديا ومايكروسوفت لتوحيد وكلاء الذكاء الاصطناعي.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "An alliance led by Nvidia and Microsoft to unify artificial intelligence agents.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تصفية مراكز مالية بأكثر من ملياري دولار خلال ساعة واحدة في سوق العملات المشفرة رغم ارتداد بتكوين عقب تطمينات بشأن مخاطر التشفير.",
+          "src_ar": "العربية Business",
+          "en": "More than $2 billion in positions liquidated within one hour in the cryptocurrency market despite bitcoin's rebound following reassurances over crypto risks.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أسعار الذهب في مصر تتراجع خلال تعاملات اليوم، وغرام الذهب عيار 21 ينخفض إلى 5910 جنيهات.",
-          "src_ar": "العربية مصر",
-          "en": "Gold prices in Egypt fall during today's trading, with the 21-karat gram dropping to 5,910 pounds.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "لجنة الشؤون الاقتصادية والنقدية في البرلمان الأوروبي تؤيد تعيين الإسباني بابلو هيرنانديز دي كوس رئيساً جديداً للبنك المركزي الأوروبي بـ41 صوتاً في تصويت سري.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The European Parliament's economic and monetary affairs committee endorses the appointment of Spain's Pablo Hernandez de Cos as the new head of the European Central Bank with 41 votes in a secret ballot.",
-          "src_en": "CNBC Arabia"
+          "ar": "وزير الاقتصاد الإيطالي يشبّه الإصدارات الضخمة للسندات من قبل شركات التكنولوجيا الكبرى بموجات الأزمات السابقة.",
+          "src_ar": "رويترز",
+          "en": "Italy's economy minister compares the massive bond issuances by Big Tech companies to the waves of previous crises.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بمشاركة رامي ربيعة.. العين يخسر من الهلال بهدف دون رد سجله أولي واتكينز في الدقيقة 88 ضمن دوري أبطال آسيا للنخبة.",
-          "src_ar": "في الجول، beIN سبورتس",
-          "en": "With Rami Rabia featuring, Al Ain lose 1-0 to Al Hilal through an 88th-minute Ollie Watkins goal in the AFC Champions League Elite.",
-          "src_en": "FilGoal, beIN Sports"
+          "ar": "مصدر من لجنة الحكام: الأقرب إقامة مباراة بيراميدز والزمالك بطاقم تحكيم مصري.",
+          "src_ar": "في الجول",
+          "en": "A refereeing committee source says the Pyramids-Zamalek match will most likely be officiated by an Egyptian refereeing crew.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "شاب من أسيوط يقفز في بالوعة بعمق 7 أمتار لإنقاذ طفلة سقطت فيها، ويقول بعد تكريمه: المفروض نتحرك ونساعد بدل الوقوف والتصوير.",
+          "src_ar": "العربية مصر",
+          "en": "A young man from Asyut jumps into a seven-metre-deep pit to rescue a girl who fell into it, saying after being honored: we should step in and help instead of standing by and filming.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
