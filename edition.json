@@ -1,33 +1,39 @@
 {
-  "id": "2026-12-07T22:00",
+  "id": "2026-12-07T23:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الخارجية الإيرانية: الوقف الفوري للحرب وإنهاء الحصار شرطان مسبقان لأي مفاوضات.",
+          "ar": "ترمب: إذا تسبب الديمقراطيون في إغلاق حكومي فسنضطر إلى سحب قواتنا من آسيا وأوروبا وأفريقيا، ولن نستطيع تقديم أي مساعدات خارجية إضافية بما في ذلك لأوكرانيا.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة، سي إن بي سي عربية",
+          "en": "Trump says that if Democrats cause a government shutdown, the US will be forced to pull its troops from Asia, Europe and Africa and will be unable to provide any additional foreign aid, including to Ukraine.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera, CNBC Arabia"
+        },
+        {
+          "ar": "فانس: طيار مقاتلة إف-16 التي سقطت قرب مضيق هرمز إصابته طفيفة للغاية، والخطر على قواتنا حالياً لا يبرر عمليات قتالية واسعة النطاق، وبإمكان الرئيس ترمب اللجوء إلى خيارات عسكرية وسنعلن إن قرر ذلك.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
+          "en": "Vance says the pilot of the F-16 that crashed near the Strait of Hormuz suffered only very minor injuries, that the current risk to US forces does not justify wide-ranging combat operations, and that President Trump could resort to military options and will announce it if he decides.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera"
+        },
+        {
+          "ar": "هيئة البث الإسرائيلية: مفاوضات عسكرية إسرائيلية لبنانية تُعقد الخميس المقبل افتراضياً برعاية أميركا.",
           "src_ar": "العربية عاجل",
-          "en": "Iran's Foreign Ministry says an immediate halt to the war and an end to the blockade are preconditions for any negotiations.",
+          "en": "The Israeli Broadcasting Authority says Israeli-Lebanese military negotiations will be held virtually next Thursday under US auspices.",
           "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "الأمين العام للناتو مارك روته: وضع الحلف ليس مطروحاً للنقاش خلال محادثات السلام المرتبطة بحرب أوكرانيا، والمطالب الروسية بانسحاب قوات الناتو من الدول الأعضاء في شرق الحلف لن تتحقق.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "NATO Secretary-General Mark Rutte says the alliance's status is not up for discussion in Ukraine peace talks, and Russian demands for a NATO pullback from eastern members will not be met.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "شبه جزيرة القرم الخاضعة للسيطرة الروسية تبلغ سكانها بأن انقطاعات الكهرباء المنتظمة ستستمر طوال فصل الشتاء.",
-          "src_ar": "رويترز",
-          "en": "Russian-controlled Crimea tells residents that regular power outages will last throughout the winter.",
-          "src_en": "Reuters"
+          "ar": "الإطار التنسيقي في العراق يؤكد دعمه لقرارات الحكومة في فرض سيطرتها وبسط السيادة على كامل الأراضي والموارد العراقية.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
+          "en": "Iraq's Coordination Framework affirms its support for the government's decisions to impose its control and extend sovereignty over all Iraqi lands and resources.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera"
         }
       ]
     },
@@ -36,28 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "احتياطي النفط الاستراتيجي الأمريكي يتراجع إلى أدنى مستوى منذ عام 1982 مسجلاً 267.1 مليون برميل بعد سحب نحو 3.4 ملايين برميل خلال أسبوع.",
-          "src_ar": "الجزيرة",
-          "en": "The US strategic petroleum reserve falls to its lowest level since 1982 at 267.1 million barrels after a drawdown of about 3.4 million barrels in a week.",
-          "src_en": "Al Jazeera"
+          "ar": "الرئيس السيسي يصدر قراراً بتحويل 15% من صافي فائض العمليات الجارية السنوي لمناطق التنمية المستدامة التابعة لجهاز \"مستقبل مصر\" إلى الخزانة العامة للدولة، وفقاً للجريدة الرسمية.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "President Sisi issues a decree transferring 15% of the net annual surplus of current operations of the \"Mostaqbal Misr\" sustainable development areas to the state treasury, according to the Official Gazette.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "كبير الاقتصاديين في موديز أناليتيكس: الصراع الأمريكي الإسرائيلي مع إيران رفع تكاليف المعيشة على الأسر الأمريكية العادية إلى نحو 2340 دولارا في المتوسط.",
+          "ar": "توقيع اتفاقية لتوريد خام الفوسفات اللازم لمشروع إنشاء مصنع لإنتاج الأسمدة الفوسفاتية بالمنطقة الاقتصادية لقناة السويس، بشراكة هيئة الثروة المعدنية والصناعات التعدينية وشركة \"واديكو\" ومجموعة السويدي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "An agreement is signed to supply the phosphate ore needed for a phosphate fertilizer plant project in the Suez Canal Economic Zone, in partnership between the Mineral Resources and Mining Industries Authority, Wadico, and the Elsewedy group.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "\"ستاندرد تشارترد\" يعلق خدمات مصرفية عبر الإنترنت بعد محاولات اختراق.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Standard Chartered suspends online banking services after hacking attempts.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "الصين في طريقها لتصبح ثالث أكبر دولة حائزة للاحتياطيات الرسمية من الذهب في العالم.",
           "src_ar": "رويترز",
-          "en": "Moody's Analytics chief economist says the US-Israeli conflict with Iran has raised living costs for ordinary American households to about $2,340 on average.",
+          "en": "China is set to become the third-largest country holder of official gold reserves.",
           "src_en": "Reuters"
-        },
-        {
-          "ar": "إيرادات قياسية لكبرى شركات السلاح عالمياً بلغت 766 مليار دولار خلال 2025 بزيادة 7.7% عن العام السابق مدفوعة بتصاعد النزاعات.",
-          "src_ar": "الجزيرة",
-          "en": "Record revenues for the world's biggest arms companies reached $766 billion in 2025, up 7.7% on the previous year, driven by escalating conflicts.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "خالد بن محمد بن زايد يطّلع على المخطط الرئيسي لمشروع \"المركز - أبوظبي العالمي\" لتعزيز منظومة المال والأعمال في الإمارة.",
-          "src_ar": "وام",
-          "en": "Khaled bin Mohamed bin Zayed reviews the master plan of the \"Al Markaz - Abu Dhabi Global\" project to strengthen the emirate's finance and business ecosystem.",
-          "src_en": "WAM"
         }
       ]
     },
@@ -66,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "معسكران للزمالك قبل مباراتي المصري وسموحة في الدوري.",
-          "src_ar": "في الجول",
-          "en": "Two training camps for Zamalek before the El Masry and Smouha league matches.",
-          "src_en": "FilGoal"
+          "ar": "الوصل يفوز على الاتحاد بأربعة أهداف مقابل هدفين ويعزز حظوظه في دوري أبطال آسيا للنخبة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Al Wasl beat Al Ittihad 4-2 to strengthen their hopes in the AFC Champions League Elite.",
+          "src_en": "Emarat Al Youm"
         },
         {
-          "ar": "أسرة الفنان محمد منير تعلن تحسن حالته الصحية بعد وعكة شديدة استدعت نقله إلى المستشفى، مؤكدة أن وضعه لم يستقر بشكل كامل بعد.",
-          "src_ar": "العربية مصر",
-          "en": "Mohamed Mounir's family announces an improvement in the singer's health after a severe health scare that required hospitalisation, while noting his condition is not yet fully stable.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "السنغال تتأهل إلى نصف نهائي كأس العالم للناشئين تحت 17 عاماً بعد الفوز على مالي بركلات الترجيح.",
+          "src_ar": "في الجول",
+          "en": "Senegal reach the U-17 World Cup semi-finals after beating Mali on penalties.",
+          "src_en": "FilGoal"
         }
       ]
     }
