@@ -1,44 +1,20 @@
 {
-  "id": "2026-12-07T18:00",
+  "id": "2026-12-07T19:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رئيس منظمة الطاقة الذرية الإيرانية: مجتبى خامنئي لا يسمح بإجراء مفاوضات نووية.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Head of Iran's Atomic Energy Organization says Mojtaba Khamenei will not allow nuclear negotiations.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "إعلام إسرائيلي: حزب الليكود يدعو أعضاء الكنيست المترددين إلى التصويت ضد حكومة آيزنكوت، وخلافات داخل حزب يشار بقيادته على خلفية تشكيل حكومة أقلية.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Israeli media say the Likud party is urging wavering MKs to vote against the Eisenkot government, amid rifts inside his Yeshar party over forming a minority government.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "زيلينسكي خلال زيارته إلى بريطانيا: بوتين يكره بريطانيا ومصمم على تدمير مركزها المالي في لندن.",
-          "src_ar": "رويترز",
-          "en": "Zelenskiy, visiting Britain, says Putin hates the UK and is determined to destroy its financial centre in London.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "الرئاسة اللبنانية: اجتماع بين عون ووزير الدفاع وقائد الجيش أكد على منع التعرض للقوى العسكرية والأملاك العامة.",
+          "ar": "سلسلة غارات جوية تستهدف مناطق متفرقة في العاصمة اليمنية صنعاء ومحافظتي صعدة وتعز.",
           "src_ar": "الجزيرة",
-          "en": "The Lebanese presidency says a meeting between Aoun, the defense minister and the army chief stressed preventing any attacks on military forces and public property.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وزارة الدفاع الصومالية تعلن مقتل أكثر من 100 عنصر من حركة الشباب خلال اشتباكات في مدينة بيدوا ومحيطها جنوب غربي البلاد.",
-          "src_ar": "الجزيرة",
-          "en": "Somalia's Defense Ministry announces more than 100 al-Shabaab members killed in clashes in the city of Baidoa and its surroundings in the southwest of the country.",
+          "en": "A series of airstrikes targets scattered areas of the Yemeni capital Sanaa and the provinces of Saada and Taiz.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,16 +24,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "هجمات إلكترونية تعطل أعمالا حول العالم وتجبر شركة كورية جنوبية لتصنيع البطاريات على وقف الإنتاج وشركة برمجيات يابانية على إلغاء خطط الإدراج في البورصة.",
+          "ar": "شركة \"كوماك\" الصينية لصناعة الطائرات تبرم صفقات محلية لـ210 طائرات من طراز C919 خلال معرض للطيران.",
           "src_ar": "رويترز",
-          "en": "Cyberattacks disrupt businesses worldwide, forcing a South Korean battery maker to halt production and a Japanese software firm to cancel stock listing plans.",
+          "en": "Chinese planemaker COMAC strikes domestic deals for 210 C919 jets at an air show.",
           "src_en": "Reuters"
-        },
-        {
-          "ar": "\"أنثروبيك\" تشترط مشاركة الصين لتعليق تطوير الذكاء الاصطناعي.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Anthropic makes China's participation a condition for pausing AI development.",
-          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -66,15 +36,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فعاليات أسبوع سباق جائزة أبوظبي الكبرى للفورمولا 1 تستقطب أكثر من 343 ألف شخص، وحلبة مرسى ياس تسجل حضوراً قياسياً بلغ 205 آلاف مشجع على مدار أيام الحدث الأربعة.",
-          "src_ar": "وام",
-          "en": "Abu Dhabi Grand Prix Formula 1 week draws more than 343,000 people, with Yas Marina Circuit recording a record attendance of 205,000 fans over the four days.",
-          "src_en": "WAM"
+          "ar": "المريخ السوداني لـ يلا كورة: قدمنا عرضا لضم حسام حسن وننتظر رده.",
+          "src_ar": "يلا كورة",
+          "en": "Sudanese club Al-Merreikh tells Yallakora it has made an offer for Hossam Hassan and is awaiting his response.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "يلا كورة يكشف حقيقة حجب التصويت عن حسام حسن في جوائز كاف.",
+          "ar": "مصدر لـ يلا كورة: الأهلي لم يفكر في معاقبة أقطاي عبد الله بعد واقعة رمي القميص.",
           "src_ar": "يلا كورة",
-          "en": "Yallakora reveals the truth about Hossam Hassan being denied a vote in the CAF awards.",
+          "en": "A source tells Yallakora that Al Ahly has not considered punishing Aqtay Abdallah after the shirt-throwing incident.",
           "src_en": "Yallakora"
         }
       ]
