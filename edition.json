@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-08T02:00",
+  "id": "2026-12-08T03:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخزانة الأميركي: لأول مرة منذ 47 عاماً ستفقد إيران كامل عائداتها النفطية بنهاية ديسمبر.",
-          "src_ar": "العربية عاجل",
-          "en": "The US Treasury Secretary says that for the first time in 47 years Iran will lose all its oil revenues by the end of December.",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "المرور المصرية تكثف تواجدها الميداني على الطرق السريعة والمحاور الرئيسية لمواجهة تداعيات التقلبات الجوية وسقوط الأمطار.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's traffic authority steps up its field presence on highways and main axes to deal with the effects of unstable weather and rainfall.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "زيلينسكي يدعو الولايات المتحدة إلى تغيير موقفها تجاه بوتين، ويقول إن الوقت حان لتكون واشنطن حاسمة في دعمها لأوكرانيا.",
+          "ar": "انقسام داخل مجلس الأمن بين واشنطن والأوروبيين من جهة وموسكو وبكين من جهة أخرى بشأن شرعية لجنة العقوبات وفريق الخبراء المعني بإيران.",
+          "src_ar": "الجزيرة",
+          "en": "The UN Security Council is split between Washington and the Europeans on one side and Moscow and Beijing on the other over the legitimacy of the sanctions committee and the panel of experts on Iran.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "القوات الحكومية اليمنية تعلن إسقاط مسيّرة تابعة للحوثيين في تعز وتنفيذ غارتين على موقع لهم غرب المدينة، بينما تتحدث وسائل إعلام حوثية عن غارة استهدفت مبنى شركة الغاز.",
+          "src_ar": "الجزيرة",
+          "en": "Yemeni government forces say they downed a Houthi drone in Taiz and carried out two airstrikes on a Houthi site west of the city, while Houthi media report a strike targeting the gas company building.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "وزارة الخارجية الأميركية توقف أداة الدفع الخاصة بها إثر تعرضها للاختراق قبل أسبوعين، وفق ما نقلته إن بي سي نيوز عن مصادر.",
+          "src_ar": "سي إن بي سي عربية، الجزيرة عاجل",
+          "en": "The US State Department suspends its payment tool after it was hacked two weeks ago, according to sources cited by NBC News.",
+          "src_en": "CNBC Arabia, Al Jazeera Breaking"
+        },
+        {
+          "ar": "تنقضي منتصف ليل الجمعة المقبل مهلة أمام الكونجرس الأميركي لإقرار تشريع يمدد التمويل الحكومي ويتجنب إغلاقاً جزئياً للحكومة.",
           "src_ar": "رويترز",
-          "en": "Zelenskiy calls on the United States to change its attitude toward Putin, saying the time has come for Washington to be decisive in its support for Ukraine.",
+          "en": "A deadline expires at midnight next Friday for the US Congress to pass legislation extending government funding and avoiding a partial government shutdown.",
           "src_en": "Reuters"
-        },
-        {
-          "ar": "واشنطن ستوقف جميع أشكال دعمها لأوكرانيا، بما في ذلك تبادل المعلومات الاستخباراتية، إذا لم يتم التوصل إلى اتفاق لتفادي الإغلاق الحكومي، بحسب مسؤول في البنتاغون لصحيفة وول ستريت جورنال.",
-          "src_ar": "الجزيرة",
-          "en": "Washington will halt all forms of support to Ukraine, including intelligence sharing, if no deal is reached to avert a government shutdown, according to a Pentagon official cited by the Wall Street Journal.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تسريبات تكشف نية آيزنكوت إقالة رئيسي الموساد والشاباك حال توليه رئاسة الحكومة الإسرائيلية، وسط اتهامات لهما بالولاء لنتنياهو.",
-          "src_ar": "الجزيرة",
-          "en": "Leaks reveal Eisenkot's intention to dismiss the heads of the Mossad and Shin Bet if he takes over the Israeli premiership, amid accusations of their loyalty to Netanyahu.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مصادر من صنعاء: دوي انفجارات عنيفة في المدينة.",
-          "src_ar": "العربية عاجل",
-          "en": "Sources in Sanaa report the sound of violent explosions in the city.",
-          "src_en": "Al Arabiya Breaking"
         }
       ]
     },
@@ -48,21 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجع جماعي لمؤشرات وول ستريت في ختام تعاملات الاثنين وسط موجة بيع لأسهم إنفيديا وتسلا، إذ انخفض ناسداك 1.49% وستاندرد آند بورز 500 بنسبة 1.02% وداو جونز 0.67%.",
-          "src_ar": "سي إن بي سي عربية، العربية Business",
-          "en": "Wall Street indexes fall collectively at Monday's close amid a selloff in Nvidia and Tesla shares, with Nasdaq down 1.49%, the S&P 500 down 1.02% and Dow Jones down 0.67%.",
-          "src_en": "CNBC Arabia, Al Arabiya Business"
+          "ar": "القطاع الخاص الإماراتي يسجل في نوفمبر أقوى أداء له منذ مارس 2024.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE private sector records in November its strongest performance since March 2024.",
+          "src_en": "Emarat Al Youm"
         },
         {
-          "ar": "تصفية مراكز مالية بأكثر من ملياري دولار خلال ساعة واحدة في سوق العملات المشفرة رغم ارتداد بتكوين عقب تطمينات بشأن مخاطر التشفير.",
-          "src_ar": "العربية Business",
-          "en": "More than $2 billion in positions liquidated within one hour in the cryptocurrency market despite bitcoin's rebound following reassurances over crypto risks.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "وزير الاقتصاد الإيطالي يشبّه الإصدارات الضخمة للسندات من قبل شركات التكنولوجيا الكبرى بموجات الأزمات السابقة.",
+          "ar": "الصين في طريقها لتصبح ثالث أكبر دولة حائزة لاحتياطيات الذهب الرسمية في العالم.",
           "src_ar": "رويترز",
-          "en": "Italy's economy minister compares the massive bond issuances by Big Tech companies to the waves of previous crises.",
+          "en": "China is set to become the third-largest country holder of official gold reserves.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "فيرايزون تستحوذ على مشغل النطاق العريض للألياف الضوئية فيديوم في صفقة بقيمة 6.5 مليار دولار.",
+          "src_ar": "رويترز",
+          "en": "Verizon is to acquire fiber-optic broadband operator Fidium in a $6.5 billion deal.",
           "src_en": "Reuters"
         }
       ]
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر من لجنة الحكام: الأقرب إقامة مباراة بيراميدز والزمالك بطاقم تحكيم مصري.",
+          "ar": "أليو ديانج يغيب عن فالنسيا حتى شهر يناير بسبب الإصابة.",
           "src_ar": "في الجول",
-          "en": "A refereeing committee source says the Pyramids-Zamalek match will most likely be officiated by an Egyptian refereeing crew.",
+          "en": "Aliou Dieng will be out at Valencia until January because of injury.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "شاب من أسيوط يقفز في بالوعة بعمق 7 أمتار لإنقاذ طفلة سقطت فيها، ويقول بعد تكريمه: المفروض نتحرك ونساعد بدل الوقوف والتصوير.",
-          "src_ar": "العربية مصر",
-          "en": "A young man from Asyut jumps into a seven-metre-deep pit to rescue a girl who fell into it, saying after being honored: we should step in and help instead of standing by and filming.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "توم كروز يعتزم حضور حفل توزيع جوائز جولدن جلوب في يناير بعد ترشيح مفاجئ لجائزة أفضل ممثل.",
+          "src_ar": "رويترز",
+          "en": "Tom Cruise plans to attend January's Golden Globe Awards after a surprise best actor nomination.",
+          "src_en": "Reuters"
         }
       ]
     }
