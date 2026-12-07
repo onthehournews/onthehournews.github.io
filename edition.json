@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-07T12:00",
+  "id": "2026-12-07T13:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الأرصاد الجوية المصرية تتوقع أمطاراً متفاوتة الشدة تصل إلى الغزارة والرعدية وتمتد إلى القاهرة اليوم.",
+          "ar": "غزة تغرق في البرد: 4 وفيات، واللجنة المصرية تواصل جهود الإغاثة.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's meteorological authority forecasts rain of varying intensity, heavy and thundery at times, extending to Cairo today.",
+          "en": "Gaza sinks in the cold: 4 deaths, as the Egyptian committee continues relief efforts.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "سمو السيد ذي يزن والرئيس البيلاروسي يبحثان تعزيز التعاون الاقتصادي وتسريع وتيرة تنفيذ المشروعات المشتركة.",
-          "src_ar": "مركز الأخبار",
-          "en": "Sayyid Theyazin and the Belarusian president discuss strengthening economic cooperation and accelerating joint projects.",
-          "src_en": "Oman News Center"
+          "ar": "الخارجية الإيرانية: لا يحق لأي شخصية التشكيك في حق إيران الرسمي بتخصيب اليورانيوم.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's Foreign Ministry says no one has the right to question Iran's official right to enrich uranium.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "محتجون من أنصار حزب الله يقطعون بالإطارات المشتعلة طريقين في منطقة البقاع شرقي لبنان.",
+          "ar": "كاتس: آيزنكوت سارع إلى إعلان نجاحه في تشكيل الحكومة لمنع هجوم أميركي إسرائيلي على إيران.",
+          "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
+          "en": "Katz says Eisenkot rushed to announce he had formed a government in order to prevent a US-Israeli attack on Iran.",
+          "src_en": "Al Jazeera, Sky News Arabia, Al Arabiya"
+        },
+        {
+          "ar": "التحالف يعلن اعتراض وتدمير مسيرة أطلقها الحوثيون باتجاه منطقة الرياض.",
           "src_ar": "الجزيرة",
-          "en": "Protesters from Hezbollah supporters block two roads in the Bekaa region of eastern Lebanon with burning tires.",
+          "en": "The coalition announces the interception and destruction of a drone launched by the Houthis toward the Riyadh area.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "إعلام أوكراني: سماع دوي انفجارات قوية في العاصمة كييف.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Ukrainian media report loud explosions heard in the capital, Kyiv.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -36,10 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الإمارات العالمية للألمنيوم تستعيد كامل إنتاج مصهر الطويلة.",
-          "src_ar": "الشرق بلومبرغ",
-          "en": "Emirates Global Aluminium restores full production at its Al Taweelah smelter.",
-          "src_en": "Asharq Bloomberg"
+          "ar": "النفط يرتفع أكثر من دولار للبرميل مع مخاوف الإمدادات وهجمات الناقلات.",
+          "src_ar": "رويترز",
+          "en": "Oil rises more than $1 a barrel on supply concerns and tanker attacks.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الاحتياطيات الأجنبية لدى البنك المركزي الأردني ترتفع إلى 26.3 مليار دولار بنهاية نوفمبر.",
+          "src_ar": "العربية Business",
+          "en": "The Central Bank of Jordan's foreign reserves rise to $26.3 billion at the end of November.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -48,9 +66,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الزمالك وبيراميدز في الصدارة.. ترتيب مجموعات دوري أبطال أفريقيا بعد ختام الجولة الثانية.",
+          "ar": "ترتيب الدوري المصري قبل انطلاق الجولة العاشرة.. بيراميدز يتمسك بالصدارة.",
           "src_ar": "يلا كورة",
-          "en": "Zamalek and Pyramids lead the way: CAF Champions League group standings after the second round.",
+          "en": "Egyptian league standings ahead of round 10: Pyramids hold on to top spot.",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "شهدت 11 هدفاً.. مباراة أتلتيكو مدريد وريال بيتيس تدخل تاريخ الدوري الإسباني.",
+          "src_ar": "يلا كورة",
+          "en": "An 11-goal game: Atletico Madrid vs Real Betis enters La Liga history.",
           "src_en": "Yallakora"
         }
       ]
