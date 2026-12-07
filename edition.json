@@ -1,45 +1,33 @@
 {
-  "id": "2026-12-07T13:00",
+  "id": "2026-12-07T14:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "غزة تغرق في البرد: 4 وفيات، واللجنة المصرية تواصل جهود الإغاثة.",
-          "src_ar": "العربية مصر",
-          "en": "Gaza sinks in the cold: 4 deaths, as the Egyptian committee continues relief efforts.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "متحف جوجنهايم أبوظبي يفتح أبوابه هذا الأسبوع ويضم أعمالاً فنية لأكثر من 500 فنان عالمي من 80 دولة.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "The Guggenheim Abu Dhabi opens its doors this week, housing artworks by more than 500 global artists from 80 countries.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "الخارجية الإيرانية: لا يحق لأي شخصية التشكيك في حق إيران الرسمي بتخصيب اليورانيوم.",
+          "ar": "لجنة طوارئ الشتاء بغزة: المنخفض الجوي الثاني يضاعف الكارثة الإنسانية، و1569 موقعاً ومركزاً يؤوي نازحين تضررت بسببه.",
           "src_ar": "الجزيرة",
-          "en": "Iran's Foreign Ministry says no one has the right to question Iran's official right to enrich uranium.",
+          "en": "Gaza's winter emergency committee says the second weather depression doubles the humanitarian catastrophe, with 1,569 sites sheltering displaced people damaged.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "كاتس: آيزنكوت سارع إلى إعلان نجاحه في تشكيل الحكومة لمنع هجوم أميركي إسرائيلي على إيران.",
-          "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل، العربية عاجل",
-          "en": "Katz says Eisenkot rushed to announce he had formed a government in order to prevent a US-Israeli attack on Iran.",
-          "src_en": "Al Jazeera, Sky News Arabia, Al Arabiya"
-        },
-        {
-          "ar": "التحالف يعلن اعتراض وتدمير مسيرة أطلقها الحوثيون باتجاه منطقة الرياض.",
+          "ar": "مؤتمر صون الإنسانية في الحرب يعتبر غزة اختباراً حقيقياً، وسط مطالبات من العاهل الأردني وغوتيريش باحترام القانون الدولي ووقف الخروقات وإدخال المساعدات.",
           "src_ar": "الجزيرة",
-          "en": "The coalition announces the interception and destruction of a drone launched by the Houthis toward the Riyadh area.",
+          "en": "The Protecting Humanity in War conference calls Gaza the real test, as Jordan's king and Guterres demand respect for international law, an end to violations and the entry of aid.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "إعلام أوكراني: سماع دوي انفجارات قوية في العاصمة كييف.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Ukrainian media report loud explosions heard in the capital, Kyiv.",
-          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -48,16 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "النفط يرتفع أكثر من دولار للبرميل مع مخاوف الإمدادات وهجمات الناقلات.",
-          "src_ar": "رويترز",
-          "en": "Oil rises more than $1 a barrel on supply concerns and tanker attacks.",
-          "src_en": "Reuters"
+          "ar": "قطاع الإنشاءات في السعودية يسجل نمواً قوياً خلال نوفمبر وفق مؤشر الراجحي المالية.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Arabia's construction sector records strong growth in November, according to Al Rajhi Capital's index.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الاحتياطيات الأجنبية لدى البنك المركزي الأردني ترتفع إلى 26.3 مليار دولار بنهاية نوفمبر.",
+          "ar": "السفير الكندي: مصر تسعى لمضاعفة الرحلات المباشرة إلى كندا والطلب قيد الدراسة.",
           "src_ar": "العربية Business",
-          "en": "The Central Bank of Jordan's foreign reserves rise to $26.3 billion at the end of November.",
+          "en": "Egypt seeks to double direct flights to Canada and the request is under study, the Canadian ambassador says.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "معرض جيتكس جلوبال ينطلق في دبي هذا الأسبوع بمشاركة 120 دولة و200 ألف متخصص في التكنولوجيا والذكاء الاصطناعي.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "GITEX Global launches in Dubai this week with 120 countries and 200,000 technology and AI specialists taking part.",
+          "src_en": "Dubai Media Office"
         }
       ]
     },
@@ -66,15 +60,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ترتيب الدوري المصري قبل انطلاق الجولة العاشرة.. بيراميدز يتمسك بالصدارة.",
+          "ar": "ترتيب هدافي الدوري المصري قبل الجولة العاشرة.. لاعب مودرن سبورت يتصدر.",
           "src_ar": "يلا كورة",
-          "en": "Egyptian league standings ahead of round 10: Pyramids hold on to top spot.",
+          "en": "Egyptian league scoring chart before round 10: a Modern Sport player leads.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "شهدت 11 هدفاً.. مباراة أتلتيكو مدريد وريال بيتيس تدخل تاريخ الدوري الإسباني.",
+          "ar": "تشكيل الجولة المثالية بدوري أبطال أفريقيا.. غياب لاعبي الزمالك وتواجد ثلاثي بيراميدز.",
           "src_ar": "يلا كورة",
-          "en": "An 11-goal game: Atletico Madrid vs Real Betis enters La Liga history.",
+          "en": "CAF Champions League round's best XI: no Zamalek players, three from Pyramids.",
           "src_en": "Yallakora"
         }
       ]
