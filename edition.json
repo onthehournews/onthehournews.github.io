@@ -1,32 +1,38 @@
 {
-  "id": "2026-12-07T16:00",
+  "id": "2026-12-07T17:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير المالية الإسرائيلي سموتريتش: إذا تحولت إيران قريباً إلى تهديد وجودي لإسرائيل فإن المسؤولية ستقع على عاتق آيزنكوت.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Israeli Finance Minister Smotrich says that if Iran soon becomes an existential threat to Israel, responsibility will fall on Eisenkot.",
-          "src_en": "Sky News Arabia"
+          "ar": "السيسي خلال افتتاح تطوير ميناء السخنة: الاستثمارات التي استهدفت تحويل مصر إلى مركز إقليمي للتجارة واللوجستيات تجاوزت تريليوني جنيه (37 مليار دولار)، والشركات المصرية نفذت أكثر من 95% من المشروعات.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Sisi at the inauguration of the Sokhna port development: investments aimed at turning Egypt into a regional trade and logistics hub have exceeded EGP 2 trillion ($37 billion), with Egyptian companies executing over 95% of the projects.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "سلطات غزة: الأمطار الغزيرة والرياح القوية تسببت في سيول وأضرار لأكثر من 100 ألف خيمة تؤوي نازحين خلال الأسبوع الماضي.",
+          "ar": "آيزنكوت يتبنى نبرة أكثر اعتدالا ويشكك في وجود حاجة ملحة لعمل عسكري أميركي إسرائيلي مشترك ضد إيران.",
           "src_ar": "رويترز",
-          "en": "Gaza authorities say heavy rain and strong winds caused flooding and damage to more than 100,000 tents sheltering displaced people over the past week.",
+          "en": "Eisenkot strikes a more moderate tone, questioning whether there is an imminent need for joint US-Israeli military action against Iran.",
           "src_en": "Reuters"
         },
         {
-          "ar": "بيت لحم تستقبل أعياد الميلاد وسط أزمة سياحية وكساد اقتصادي.",
+          "ar": "رئيس وزراء بريطانيا: سنزود أوكرانيا بمجموعة جديدة من صواريخ ستورم شادو.",
+          "src_ar": "العربية عاجل",
+          "en": "The British prime minister says the UK will supply Ukraine with a new batch of Storm Shadow missiles.",
+          "src_en": "Al Arabiya Breaking"
+        },
+        {
+          "ar": "القوات الحكومية اليمنية تعلن تنفيذ سلسلة غارات جوية وقصف مدفعي استهدف مواقع وآليات وتحصينات للحوثيين في تعز ومأرب والجوف ولحج والضالع.",
           "src_ar": "الجزيرة",
-          "en": "Bethlehem welcomes the Christmas season amid a tourism crisis and economic stagnation.",
+          "en": "Yemeni government forces announce a series of airstrikes and artillery shelling targeting Houthi positions, vehicles and fortifications in Taiz, Marib, Al-Jawf, Lahij and Al-Dhalea.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,15 +42,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أركان بالم للتطوير العقاري تعتزم مخاطبة هيئة الرقابة المالية لإصدار صندوق عقاري بقيمة 20 مليار جنيه.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Arkan Palm Development plans to approach the Financial Regulatory Authority to launch a EGP 20 billion real estate fund.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "مؤشرات البورصة المصرية تغلق على مكاسب جماعية مع نهاية تعاملات الاثنين والمؤشر الثلاثيني يرتفع بنحو 1.01%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Egyptian stock exchange indices close with broad gains at the end of Monday's session, with the EGX30 rising about 1.01%.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "السعودية تصدر اللائحة التنفيذية لنظام المنافسات والمشتريات الحكومية الجديد.",
+          "ar": "\"إكس آر جي\" التابعة لأدنوك و\"ميدأوشن\" تدرسان تقديم عرض مشترك للاستحواذ على شركة \"سانتوس\" الأسترالية.",
+          "src_ar": "رويترز",
+          "en": "ADNOC's XRG and MidOcean are exploring a joint bid for Australia's Santos, Bloomberg News reports.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "سهم \"تسلا\" يهبط بنحو 7% بعد فشل محاولات الاندماج مع \"سبيس إكس\".",
           "src_ar": "العربية Business",
-          "en": "Saudi Arabia issues the executive regulations of its new government tenders and procurement law.",
+          "en": "Tesla shares fall about 7% after merger attempts with SpaceX fail.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -54,16 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يلا كورة يكشف موقف الزمالك من تجديد عقود 9 لاعبين.",
-          "src_ar": "يلا كورة",
-          "en": "Yallakora reveals Zamalek's stance on renewing the contracts of nine players.",
-          "src_en": "Yallakora"
+          "ar": "محمد صلاح يحقق أمنية طفلة من ذوي الهمم عقب فوز طرابزون سبور.",
+          "src_ar": "العربية مصر",
+          "en": "Mohamed Salah fulfils the wish of a girl with special needs after Trabzonspor's win.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "بتواجد الأهلي.. القائمة النهائية لجوائز جلوب سوكر 2026.",
-          "src_ar": "يلا كورة",
-          "en": "With Al Ahly present: the final shortlist for the 2026 Globe Soccer Awards.",
-          "src_en": "Yallakora"
+          "ar": "راشفورد يعود إلى تدريبات مانشستر يونايتد للمرة الأولى منذ نحو شهر ويخوض أول مران له تحت قيادة بوتشيتينو.",
+          "src_ar": "في الجول",
+          "en": "Rashford returns to Manchester United training for the first time in about a month, taking part in his first session under Pochettino.",
+          "src_en": "FilGoal"
         }
       ]
     }
