@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T07:00",
+ "id": "2026-12-07T08:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "title": {
@@ -14,33 +14,27 @@
    },
    "items": [
     {
-     "ar": "الخارجية الإيرانية تنتقد تصريحات الرئيس الأذربيجاني إلهام علييف بشأن امتلاك إيران سلاحا نوويا، والتي أدلى بها خلال زيارته للولايات المتحدة.",
+     "ar": "زيلينسكي لصحيفة التلغراف: روسيا تعد لهجمات هجينة على بريطانيا.",
      "src_ar": "الجزيرة",
-     "en": "Iran's Foreign Ministry criticizes Azerbaijani President Ilham Aliyev's remarks about Iran possessing a nuclear weapon, made during his visit to the United States.",
+     "en": "Zelensky tells the Telegraph that Russia is preparing hybrid attacks on Britain.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الإمارات تستعد لأمطار وانخفاض في درجات الحرارة وأجواء مغبرة ورياح قوية تصل سرعتها إلى 60 كم/س هذا الأسبوع.",
-     "src_ar": "جلف نيوز",
-     "en": "The UAE is set for rain, falling temperatures, dusty conditions and strong winds reaching 60 km/h this week.",
-     "src_en": "Gulf News"
-    },
-    {
-     "ar": "آيزنكوت يعلن نجاحه في تشكيل الحكومة الإسرائيلية الجديدة، فيما ترى الجزيرة أن الإعلان لا ينهي الأزمة السياسية مع استمرار المفاوضات مع الأحزاب الحريدية وحسابات الأصوات في الكنيست.",
-     "src_ar": "الجزيرة، جلف نيوز",
-     "en": "Eisenkot announces he has succeeded in forming Israel's new government, while Al Jazeera reports the announcement does not end the political crisis amid ongoing negotiations with Haredi parties and vote arithmetic in the Knesset.",
-     "src_en": "Al Jazeera, Gulf News"
-    },
-    {
-     "ar": "نقص السولار يوقف إنتاج الأكسجين وتعبئة أسطواناته في محطة الإسعاف المركزية بغزة.",
+     "ar": "رئيس الوزراء اللبناني: لا تساهل مع العنف، واستخدام المولوتوف وقذائف آر بي جي في المظاهرات ليس سلميا.",
      "src_ar": "الجزيرة",
-     "en": "A diesel shortage halts oxygen production and cylinder filling at Gaza's central ambulance station.",
+     "en": "Lebanon's prime minister says there will be no leniency with violence, and that using Molotov cocktails and RPG rounds in protests is not peaceful.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "تقرير أممي: امرأة واحدة من كل ثلاث نساء حول العالم تتعرض للعنف، ونحو 840 مليون امرأة تعرضن له خلال حياتهن.",
+     "ar": "وكالة الأنباء اليمنية: قتيل و25 مصابا في استهداف الحوثيين بمسيرة حيين سكنيين في تعز.",
      "src_ar": "الجزيرة",
-     "en": "A UN report finds one in three women worldwide is subjected to violence, with about 840 million women having experienced it in their lifetimes.",
+     "en": "One person is killed and 25 injured in a Houthi drone strike on two residential neighborhoods in Taiz, the Yemeni news agency reports.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "المجلس النرويجي للاجئين: إسرائيل تمنع منظمات الإغاثة من العمل في غزة وعنف المستوطنين يتصاعد في الضفة الغربية.",
+     "src_ar": "الجزيرة",
+     "en": "The Norwegian Refugee Council says Israel is barring aid organizations from working in Gaza while settler violence escalates in the West Bank.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -52,16 +46,16 @@
    },
    "items": [
     {
-     "ar": "أسعار النفط تتراجع للجلسة الثالثة على التوالي وسط مخاوف من وفرة المعروض العالمي، وخام برنت يهبط إلى 91.60 دولار للبرميل.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Oil prices fall for a third straight session amid global supply-glut fears, with Brent crude dropping to $91.60 a barrel.",
-     "src_en": "CNBC Arabia"
+     "ar": "أكتوبر يسجل ارتفاعا بنسبة 32.3% في عدد زوار دبي الدوليين إلى 1.15 مليون زائر، في أعلى عدد خلال شهر واحد منذ فبراير 2026.",
+     "src_ar": "الإمارات اليوم",
+     "en": "October records a 32.3% rise in Dubai's international visitors to 1.15 million, the highest single-month count since February 2026.",
+     "src_en": "Emarat Al Youm"
     },
     {
-     "ar": "إيرادات أكبر شركات الدفاع الصينية تتعافى من حملات تطهير مرتبطة بالفساد أبطأت مشتريات الأسلحة، في إشارة إلى استمرار تحديث الجيش الصيني.",
-     "src_ar": "رويترز",
-     "en": "Revenues of China's largest defense firms are recovering from corruption purges that slowed arms procurement, a sign China's military modernization is continuing.",
-     "src_en": "Reuters"
+     "ar": "الذهب يتراجع بعد بلوغه أعلى مستوياته منذ أكثر من أسبوعين مع ترقب الأسواق لاجتماع الاحتياطي الفدرالي هذا الأسبوع، ويهبط 0.8% إلى 3759.57 دولار للأونصة.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Gold retreats from its highest level in more than two weeks as markets await this week's Federal Reserve meeting, falling 0.8% to $3,759.57 an ounce.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -72,9 +66,9 @@
    },
    "items": [
     {
-     "ar": "الأندية المصرية تحقق 3 انتصارات بشباك نظيفة في ظهور مميز خارج الأرض في البطولات الأفريقية.",
+     "ar": "جابرييل يعادل إنجاز كوسيلني ويصبح من هدافي المدافعين في تاريخ أرسنال.",
      "src_ar": "يلا كورة",
-     "en": "Egyptian clubs record three clean-sheet wins in an impressive away showing in African competitions.",
+     "en": "Gabriel equals Koscielny's feat to stand among the highest-scoring defenders in Arsenal's history.",
      "src_en": "Yallakora"
     }
    ]
