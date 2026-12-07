@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T04:00",
+ "id": "2026-12-07T05:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "4:00 AM",
- "cairo": "2:00 AM",
+ "uae": "5:00 AM",
+ "cairo": "3:00 AM",
  "sections": [
   {
    "title": {
@@ -14,27 +14,15 @@
    },
    "items": [
     {
-     "ar": "كتائب القسام تنعى قائد هيئة أركانها نافذ صبيح الذي اغتالته إسرائيل في غارة استهدفت شقة سكنية بحي الدرج في مدينة غزة.",
+     "ar": "الصين تختبر اعتراض الصواريخ من الفضاء الخارجي في تطور عسكري لافت يتجاوز فيه سباق التسلح حدود الأرض.",
      "src_ar": "الجزيرة",
-     "en": "The Qassam Brigades mourn their chief of staff Nafez Sabih, whom Israel assassinated in a strike on a residential apartment in the Daraj neighborhood of Gaza City.",
+     "en": "China tests exo-atmospheric missile interception in a notable military development as the arms race moves beyond Earth.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "الدفاع المدني في غزة ينتشل شهيدا وأشلاء شهيدة من غارة حي الشيخ رضوان، وهيئة البث الإسرائيلية تقول إن الضربة استهدفت نائب قائد كتيبة جباليا التابعة لحماس.",
+     "ar": "مستوطنون يقتحمون موقع تل ماعين بمسافر يطا جنوب الخليل، ومنصات محلية تفيد بأنهم أدوا طقوسا تلمودية بعد نصب الشمعدان.",
      "src_ar": "الجزيرة",
-     "en": "Gaza civil defense recovers one dead and the remains of another from the Sheikh Radwan strike, and Israel's public broadcaster says the strike targeted the deputy commander of Hamas's Jabalia battalion.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "مسؤول في وزارة الدفاع الأمريكية: البنتاجون لن يستخدم بعد الآن مصطلح «نيران صديقة»، واصفا المصطلح بأنه غير دقيق.",
-     "src_ar": "رويترز",
-     "en": "A US Defense Department official says the Pentagon will no longer use the term 'friendly fire', calling it inaccurate.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "محتجون يطلقون ألعابا نارية باتجاه أفراد من الجيش اللبناني على طريق المطار في بيروت خلال مظاهرات لأنصار حزب الله احتجاجا على إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
-     "src_ar": "الجزيرة",
-     "en": "Protesters fire fireworks at Lebanese army personnel on the airport road in Beirut during Hezbollah supporters' demonstrations against referring the Dahr al-Bidar explosives file to the Judicial Council.",
+     "en": "Settlers storm the Tel Ma'in site in Masafer Yatta south of Hebron, and local platforms report they performed Talmudic rituals after erecting a menorah.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -46,16 +34,10 @@
    },
    "items": [
     {
-     "ar": "«المركزي» الإماراتي يلزم البنوك بتحمل فروق العملات وإعادة أموال المتعاملين تلقائيا عند تأخر التحويلات.",
-     "src_ar": "الإمارات اليوم",
-     "en": "The UAE Central Bank requires banks to bear currency differences and automatically return customers' funds when transfers are delayed.",
-     "src_en": "Emarat Al Youm"
-    },
-    {
-     "ar": "وكالة الأمن القومي الأمريكية تدرس تقييد أبحاث التشفير بالذكاء الاصطناعي، فيما يكشف بحث أن الذكاء الاصطناعي يرسم مسارات نظرية لكسر أنظمة التشفير المتقدمة.",
-     "src_ar": "الشرق بلومبرغ مصر، العربية Business",
-     "en": "The US National Security Agency is considering restricting AI cryptography research, as research shows AI sketching theoretical paths to break advanced encryption systems.",
-     "src_en": "Asharq Bloomberg Egypt, Al Arabiya Business"
+     "ar": "وفد من صندوق النقد الدولي يبحث في الجزائر مشاريع الطاقة وممر الهيدروجين نحو 4 دول أوروبية.",
+     "src_ar": "الجزيرة",
+     "en": "An IMF delegation in Algeria discusses energy projects and a hydrogen corridor toward four European countries.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -66,16 +48,16 @@
    },
    "items": [
     {
-     "ar": "مدرب حراس مرمى الأهلي: محظوظ بتدريب الشناوي وشوبير، واللاعبون على قلب رجل واحد.",
-     "src_ar": "يلا كورة",
-     "en": "Al Ahly goalkeeping coach: I am lucky to train Shenawy and Shobeir, and the players are united as one.",
-     "src_en": "Yallakora"
+     "ar": "ديالو يتعهد باستعادة الثقة والشفافية في ملف ترشحه لرئاسة الاتحاد الدولي لكرة القدم (فيفا).",
+     "src_ar": "رويترز",
+     "en": "Diallo vows to restore trust and transparency in his FIFA presidential bid.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "كاديلاك تنهي موسمها الأول في الفورمولا 1 دون نقاط ومستقبل الفريق في دائرة الاهتمام.",
-     "src_ar": "رويترز",
-     "en": "Cadillac end their first Formula 1 season without points, with the team's future in focus.",
-     "src_en": "Reuters"
+     "ar": "ملف يلا كورة يرصد انتصارات الأهلي وبيراميدز وتحركات الزمالك وتألق محمد صلاح.",
+     "src_ar": "يلا كورة",
+     "en": "Yallakora's roundup tracks Al Ahly and Pyramids wins, Zamalek's moves and Mohamed Salah's brilliance.",
+     "src_en": "Yallakora"
     }
    ]
   }
