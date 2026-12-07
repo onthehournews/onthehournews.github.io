@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T09:00",
+ "id": "2026-12-07T10:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "9:00 AM",
- "cairo": "7:00 AM",
+ "uae": "10:00 AM",
+ "cairo": "8:00 AM",
  "sections": [
   {
    "title": {
@@ -14,28 +14,46 @@
    },
    "items": [
     {
-     "ar": "سفينة عملاقة هندية بين سفن تعرضت لهجوم قبالة سواحل الإمارات خلال عطلة نهاية الأسبوع.",
-     "src_ar": "رويترز",
-     "en": "An Indian supertanker is among vessels attacked off the UAE over the weekend.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "زعيم الديمقراطيين في مجلس الشيوخ الأمريكي تشاك شومر يعلن أنه لن يسعى لإعادة انتخابه في 2028، منهيا مسيرة امتدت نحو خمسة عقود في الكونجرس.",
-     "src_ar": "رويترز",
-     "en": "US Senator Chuck Schumer, the New York Democrat, announces he will not seek reelection in 2028, ending a nearly five-decade career in Congress.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "أكبر معرض جوي في الصين يفتح أبوابه عارضا أحدث التطورات العسكرية والتكنولوجية، بمشاركة مسؤولين من سلاح الجو الأمريكي.",
-     "src_ar": "رويترز",
-     "en": "China's biggest air show opens, showcasing the country's latest military and technological advances to visitors including US Air Force officials.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الفيضانات تغرق منطقة في مدينة سان فيسنتي بمقاطعة مانابي على ساحل الإكوادور، وحاكم المقاطعة يعلن مقتل 3 أشخاص.",
+     "ar": "تحركات ديمقراطية متسارعة في واشنطن لتقييد صلاحيات ترمب عبر الكونجرس واستخدام الميزانية وقانون سلطات الحرب لإنهاء التوتر العسكري مع إيران.",
      "src_ar": "الجزيرة",
-     "en": "Floods inundate an area of San Vicente in Manabi province on Ecuador's Pacific coast, and the provincial governor says three people have died.",
+     "en": "Accelerating Democratic moves in Washington aim to curb Trump's powers through Congress, the budget and the War Powers Act to end the military tension with Iran.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزير الخارجية الإيراني يزور العراق غدا.",
+     "src_ar": "العربية عاجل",
+     "en": "Iran's foreign minister visits Iraq tomorrow.",
+     "src_en": "Al Arabiya Breaking"
+    },
+    {
+     "ar": "قرقاش: الإمارات تتمسك بالحوار وترفض لغة التهديد والوعيد، وتتطلع إلى تجاوز المنطقة أزمتها عبر مسار سياسي يصون أمنها ويعزز استقرارها.",
+     "src_ar": "سكاي نيوز عربية-عاجل، الإمارات اليوم",
+     "en": "Gargash says the UAE is committed to dialogue and rejects the language of threats, looking to a political path that preserves the region's security and stability.",
+     "src_en": "Sky News Arabia Breaking, Emarat Al Youm"
+    },
+    {
+     "ar": "هيومن رايتس ووتش تقول إنها وجدت أدلة على تدريب السلطات الإماراتية مرتزقة كولومبيين ومقاتلين من قوات الدعم السريع والبقاء على تواصل معهم.",
+     "src_ar": "رويترز",
+     "en": "Human Rights Watch says it has found evidence that UAE authorities trained Colombian mercenaries and Rapid Support Forces fighters and remained in communication with them.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "روسيا تستهدف سفينة شحن في ميناء تشورنومورسك بأوديسا ومنشأة لإصلاح القوارب العسكرية في كريفي ريه بأوكرانيا.",
+     "src_ar": "العربية عاجل",
+     "en": "Russia targets a cargo ship in the port of Chornomorsk in Odesa and a military boat repair facility in Kryvyi Rih, Ukraine.",
+     "src_en": "Al Arabiya Breaking"
+    },
+    {
+     "ar": "فور إعلان آيزنكوت تشكيل الحكومة الجديدة.. نتنياهو يشن هجوما لاذعا ويتوعد بإفشالها، والأنظار تتجه إلى جلسة منح الثقة بالكنيست الأربعاء المقبل.",
+     "src_ar": "الجزيرة",
+     "en": "Right after Eisenkot announced the new government, Netanyahu launches a scathing attack and vows to foil it, with eyes on the Knesset confidence session next Wednesday.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الأمم المتحدة تطلق نداء بقيمة 37 مليار دولار لتمويل مساعدات إنسانية لـ148 مليون شخص خلال 2027، وتحذر من تفاقم الاحتياجات بفعل الصراعات في غزة والسودان وأوكرانيا.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "The United Nations launches a $37 billion appeal to fund humanitarian aid for 148 million people in 2027, warning needs are worsening from conflicts in Gaza, Sudan and Ukraine.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -46,22 +64,16 @@
    },
    "items": [
     {
-     "ar": "4 عوامل تدفع البنك المركزي المصري لخفض توقعاته للتضخم إلى 13%.",
-     "src_ar": "العربية مصر",
-     "en": "Four factors are pushing Egypt's central bank to cut its inflation forecast to 13%.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "بتكوين تحوم قرب أدنى مستوياتها في نحو 3 سنوات متأثرة بتهديد الذكاء الاصطناعي للتشفير.",
+     "src_ar": "رويترز",
+     "en": "Bitcoin hovers near its lowest in almost three years, hurt by the AI threat to encryption.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "سوق النحاس تدخل 2027 وسط انقسام حاد بين المؤسسات الدولية والبنوك الاستثمارية حول اتجاه الأسعار، بعد أن أنهى المعدن نوفمبر على أسوأ أداء شهري منذ 2011.",
+     "ar": "شركة ميدجاز تعلن رفع الطاقة الاستيعابية لخط أنابيب نقل الغاز الجزائري إلى إسبانيا إلى الحد الأقصى البالغ 10.9 مليار متر مكعب سنويا.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "The copper market enters 2027 amid a sharp divide between international institutions and investment banks over price direction, after the metal ended November with its worst monthly performance since 2011.",
+     "en": "Medgaz announces raising the capacity of the pipeline carrying Algerian gas to Spain to its maximum of 10.9 billion cubic meters a year.",
      "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "عودة الدولار القوي.. الذكاء الاصطناعي وأسعار الفائدة يقلبان توقعات الأسواق.",
-     "src_ar": "العربية Business",
-     "en": "The strong dollar returns as AI and interest rates upend market forecasts.",
-     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -72,9 +84,9 @@
    },
    "items": [
     {
-     "ar": "بعد أقل مشاركة له مع مرسيليا.. كيف يعود عمر مرموش إلى حسابات دي زيربي؟",
+     "ar": "ترتيب هدافي الدوري الإنجليزي بعد الجولة 14.. كالفيرت لوين يطارد هالاند.",
      "src_ar": "يلا كورة",
-     "en": "After his lowest playing time with Marseille, how can Omar Marmoush return to De Zerbi's plans?",
+     "en": "Premier League scoring chart after round 14: Calvert-Lewin chases Haaland.",
      "src_en": "Yallakora"
     }
    ]
