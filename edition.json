@@ -1,44 +1,38 @@
 {
-  "id": "2026-12-08T03:00",
+  "id": "2026-12-08T04:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "المرور المصرية تكثف تواجدها الميداني على الطرق السريعة والمحاور الرئيسية لمواجهة تداعيات التقلبات الجوية وسقوط الأمطار.",
+          "ar": "الأرصاد الجوية المصرية تحذر من تكوّن شبورة مائية خلال الساعات الأولى من صباح الثلاثاء على عدد من الطرق الزراعية والسريعة.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's traffic authority steps up its field presence on highways and main axes to deal with the effects of unstable weather and rainfall.",
+          "en": "Egypt's meteorological authority warns of water fog forming in the early hours of Tuesday morning on a number of agricultural and highway roads.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "انقسام داخل مجلس الأمن بين واشنطن والأوروبيين من جهة وموسكو وبكين من جهة أخرى بشأن شرعية لجنة العقوبات وفريق الخبراء المعني بإيران.",
-          "src_ar": "الجزيرة",
-          "en": "The UN Security Council is split between Washington and the Europeans on one side and Moscow and Beijing on the other over the legitimacy of the sanctions committee and the panel of experts on Iran.",
-          "src_en": "Al Jazeera"
+          "ar": "سي إن إن عن مسؤولين أميركيين: القوات الأميركية تلقت أوامر بإلغاء عمليات ضد إيران قبل أيام من تنفيذها، بعد أن استعدت لشن عمليات قتالية واسعة.",
+          "src_ar": "الجزيرة عاجل، سكاي نيوز عربية-عاجل",
+          "en": "CNN, citing US officials: US forces received orders to cancel operations against Iran days before carrying them out, after preparing to launch wide-ranging combat operations.",
+          "src_en": "Al Jazeera Breaking, Sky News Arabia Breaking"
         },
         {
-          "ar": "القوات الحكومية اليمنية تعلن إسقاط مسيّرة تابعة للحوثيين في تعز وتنفيذ غارتين على موقع لهم غرب المدينة، بينما تتحدث وسائل إعلام حوثية عن غارة استهدفت مبنى شركة الغاز.",
-          "src_ar": "الجزيرة",
-          "en": "Yemeni government forces say they downed a Houthi drone in Taiz and carried out two airstrikes on a Houthi site west of the city, while Houthi media report a strike targeting the gas company building.",
-          "src_en": "Al Jazeera"
+          "ar": "سي إن إن عن مسؤولين أميركيين: إيران لا تقترب من الاستسلام والقوات الأميركية تعاني من الاستنزاف، وقائد القيادة المركزية كلف فريقه بإعداد تصورات لما قد يشكل نصراً في الحرب مع إيران.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "CNN, citing US officials: Iran is nowhere near surrender and US forces are suffering attrition, and the Central Command chief has tasked his team with drawing up scenarios for what victory in the war with Iran would look like.",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "وزارة الخارجية الأميركية توقف أداة الدفع الخاصة بها إثر تعرضها للاختراق قبل أسبوعين، وفق ما نقلته إن بي سي نيوز عن مصادر.",
-          "src_ar": "سي إن بي سي عربية، الجزيرة عاجل",
-          "en": "The US State Department suspends its payment tool after it was hacked two weeks ago, according to sources cited by NBC News.",
-          "src_en": "CNBC Arabia, Al Jazeera Breaking"
-        },
-        {
-          "ar": "تنقضي منتصف ليل الجمعة المقبل مهلة أمام الكونجرس الأميركي لإقرار تشريع يمدد التمويل الحكومي ويتجنب إغلاقاً جزئياً للحكومة.",
+          "ar": "الدول الأعضاء في المحكمة الجنائية الدولية تعتمد قراراً لمحاولة تخفيف العقوبات الأميركية المفروضة عليها أو تأجيلها.",
           "src_ar": "رويترز",
-          "en": "A deadline expires at midnight next Friday for the US Congress to pass legislation extending government funding and avoiding a partial government shutdown.",
+          "en": "ICC member states adopt a resolution to try to mitigate or delay the US sanctions imposed on the court.",
           "src_en": "Reuters"
         }
       ]
@@ -48,21 +42,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "القطاع الخاص الإماراتي يسجل في نوفمبر أقوى أداء له منذ مارس 2024.",
+          "ar": "الإمارات للألمنيوم تستعيد كامل الطاقة الإنتاجية لمصفاة الطويلة.",
           "src_ar": "الإمارات اليوم",
-          "en": "The UAE private sector records in November its strongest performance since March 2024.",
+          "en": "Emirates Global Aluminium restores the full production capacity of the Al Taweelah refinery.",
           "src_en": "Emarat Al Youm"
         },
         {
-          "ar": "الصين في طريقها لتصبح ثالث أكبر دولة حائزة لاحتياطيات الذهب الرسمية في العالم.",
+          "ar": "استطلاع لرويترز/إبسوس يظهر تحسناً طفيفاً في ثقة الأميركيين بإدارة الرئيس ترامب للشؤون الاقتصادية.",
           "src_ar": "رويترز",
-          "en": "China is set to become the third-largest country holder of official gold reserves.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "فيرايزون تستحوذ على مشغل النطاق العريض للألياف الضوئية فيديوم في صفقة بقيمة 6.5 مليار دولار.",
-          "src_ar": "رويترز",
-          "en": "Verizon is to acquire fiber-optic broadband operator Fidium in a $6.5 billion deal.",
+          "en": "A Reuters/Ipsos poll shows a slight improvement in Americans' confidence in President Trump's handling of economic matters.",
           "src_en": "Reuters"
         }
       ]
@@ -72,16 +60,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أليو ديانج يغيب عن فالنسيا حتى شهر يناير بسبب الإصابة.",
-          "src_ar": "في الجول",
-          "en": "Aliou Dieng will be out at Valencia until January because of injury.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "توم كروز يعتزم حضور حفل توزيع جوائز جولدن جلوب في يناير بعد ترشيح مفاجئ لجائزة أفضل ممثل.",
-          "src_ar": "رويترز",
-          "en": "Tom Cruise plans to attend January's Golden Globe Awards after a surprise best actor nomination.",
-          "src_en": "Reuters"
+          "ar": "مصدر داخل نادي الزمالك ينفي ما تردد عن عدم حصول لاعبي الفريق على بدل السفر خلال الرحلات الخارجية في البطولات الأفريقية.",
+          "src_ar": "يلا كورة",
+          "en": "A source inside Zamalek denies reports that the team's players did not receive travel allowances during away trips in African competitions.",
+          "src_en": "Yallakora"
         }
       ]
     }
