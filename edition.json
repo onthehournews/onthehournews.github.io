@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T08:00",
+ "id": "2026-12-07T09:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "8:00 AM",
- "cairo": "6:00 AM",
+ "uae": "9:00 AM",
+ "cairo": "7:00 AM",
  "sections": [
   {
    "title": {
@@ -14,27 +14,27 @@
    },
    "items": [
     {
-     "ar": "زيلينسكي لصحيفة التلغراف: روسيا تعد لهجمات هجينة على بريطانيا.",
-     "src_ar": "الجزيرة",
-     "en": "Zelensky tells the Telegraph that Russia is preparing hybrid attacks on Britain.",
-     "src_en": "Al Jazeera"
+     "ar": "سفينة عملاقة هندية بين سفن تعرضت لهجوم قبالة سواحل الإمارات خلال عطلة نهاية الأسبوع.",
+     "src_ar": "رويترز",
+     "en": "An Indian supertanker is among vessels attacked off the UAE over the weekend.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "رئيس الوزراء اللبناني: لا تساهل مع العنف، واستخدام المولوتوف وقذائف آر بي جي في المظاهرات ليس سلميا.",
-     "src_ar": "الجزيرة",
-     "en": "Lebanon's prime minister says there will be no leniency with violence, and that using Molotov cocktails and RPG rounds in protests is not peaceful.",
-     "src_en": "Al Jazeera"
+     "ar": "زعيم الديمقراطيين في مجلس الشيوخ الأمريكي تشاك شومر يعلن أنه لن يسعى لإعادة انتخابه في 2028، منهيا مسيرة امتدت نحو خمسة عقود في الكونجرس.",
+     "src_ar": "رويترز",
+     "en": "US Senator Chuck Schumer, the New York Democrat, announces he will not seek reelection in 2028, ending a nearly five-decade career in Congress.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "وكالة الأنباء اليمنية: قتيل و25 مصابا في استهداف الحوثيين بمسيرة حيين سكنيين في تعز.",
-     "src_ar": "الجزيرة",
-     "en": "One person is killed and 25 injured in a Houthi drone strike on two residential neighborhoods in Taiz, the Yemeni news agency reports.",
-     "src_en": "Al Jazeera"
+     "ar": "أكبر معرض جوي في الصين يفتح أبوابه عارضا أحدث التطورات العسكرية والتكنولوجية، بمشاركة مسؤولين من سلاح الجو الأمريكي.",
+     "src_ar": "رويترز",
+     "en": "China's biggest air show opens, showcasing the country's latest military and technological advances to visitors including US Air Force officials.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "المجلس النرويجي للاجئين: إسرائيل تمنع منظمات الإغاثة من العمل في غزة وعنف المستوطنين يتصاعد في الضفة الغربية.",
+     "ar": "الفيضانات تغرق منطقة في مدينة سان فيسنتي بمقاطعة مانابي على ساحل الإكوادور، وحاكم المقاطعة يعلن مقتل 3 أشخاص.",
      "src_ar": "الجزيرة",
-     "en": "The Norwegian Refugee Council says Israel is barring aid organizations from working in Gaza while settler violence escalates in the West Bank.",
+     "en": "Floods inundate an area of San Vicente in Manabi province on Ecuador's Pacific coast, and the provincial governor says three people have died.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -46,16 +46,22 @@
    },
    "items": [
     {
-     "ar": "أكتوبر يسجل ارتفاعا بنسبة 32.3% في عدد زوار دبي الدوليين إلى 1.15 مليون زائر، في أعلى عدد خلال شهر واحد منذ فبراير 2026.",
-     "src_ar": "الإمارات اليوم",
-     "en": "October records a 32.3% rise in Dubai's international visitors to 1.15 million, the highest single-month count since February 2026.",
-     "src_en": "Emarat Al Youm"
+     "ar": "4 عوامل تدفع البنك المركزي المصري لخفض توقعاته للتضخم إلى 13%.",
+     "src_ar": "العربية مصر",
+     "en": "Four factors are pushing Egypt's central bank to cut its inflation forecast to 13%.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "الذهب يتراجع بعد بلوغه أعلى مستوياته منذ أكثر من أسبوعين مع ترقب الأسواق لاجتماع الاحتياطي الفدرالي هذا الأسبوع، ويهبط 0.8% إلى 3759.57 دولار للأونصة.",
+     "ar": "سوق النحاس تدخل 2027 وسط انقسام حاد بين المؤسسات الدولية والبنوك الاستثمارية حول اتجاه الأسعار، بعد أن أنهى المعدن نوفمبر على أسوأ أداء شهري منذ 2011.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Gold retreats from its highest level in more than two weeks as markets await this week's Federal Reserve meeting, falling 0.8% to $3,759.57 an ounce.",
+     "en": "The copper market enters 2027 amid a sharp divide between international institutions and investment banks over price direction, after the metal ended November with its worst monthly performance since 2011.",
      "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "عودة الدولار القوي.. الذكاء الاصطناعي وأسعار الفائدة يقلبان توقعات الأسواق.",
+     "src_ar": "العربية Business",
+     "en": "The strong dollar returns as AI and interest rates upend market forecasts.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -66,9 +72,9 @@
    },
    "items": [
     {
-     "ar": "جابرييل يعادل إنجاز كوسيلني ويصبح من هدافي المدافعين في تاريخ أرسنال.",
+     "ar": "بعد أقل مشاركة له مع مرسيليا.. كيف يعود عمر مرموش إلى حسابات دي زيربي؟",
      "src_ar": "يلا كورة",
-     "en": "Gabriel equals Koscielny's feat to stand among the highest-scoring defenders in Arsenal's history.",
+     "en": "After his lowest playing time with Marseille, how can Omar Marmoush return to De Zerbi's plans?",
      "src_en": "Yallakora"
     }
    ]
