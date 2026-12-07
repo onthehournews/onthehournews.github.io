@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-07T21:00",
+  "id": "2026-12-07T22:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الجيش اللبناني ينتشر وسط بيروت بعد إغلاق أنصار حزب الله طريق ساحة الشهداء وسط استمرار التحركات الاحتجاجية.",
+          "ar": "الخارجية الإيرانية: الوقف الفوري للحرب وإنهاء الحصار شرطان مسبقان لأي مفاوضات.",
           "src_ar": "العربية عاجل",
-          "en": "The Lebanese army deploys in central Beirut after Hezbollah supporters close the Martyrs' Square road amid continuing protests.",
+          "en": "Iran's Foreign Ministry says an immediate halt to the war and an end to the blockade are preconditions for any negotiations.",
           "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "إذاعة الجيش الإسرائيلي: النيابة العسكرية تقرر تقديم لائحة اتهام ضد جندي اقتحم قرية جنوبي جبل الخليل وأطلق النار على فلسطينيين.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli army radio says the military prosecution has decided to indict a soldier who stormed a village south of Mount Hebron and opened fire on Palestinians.",
-          "src_en": "Al Jazeera"
+          "ar": "الأمين العام للناتو مارك روته: وضع الحلف ليس مطروحاً للنقاش خلال محادثات السلام المرتبطة بحرب أوكرانيا، والمطالب الروسية بانسحاب قوات الناتو من الدول الأعضاء في شرق الحلف لن تتحقق.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "NATO Secretary-General Mark Rutte says the alliance's status is not up for discussion in Ukraine peace talks, and Russian demands for a NATO pullback from eastern members will not be met.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "مصادر يمنية: الطيران الحربي يستهدف مواقع للحوثيين بمديريات ناطع ونعمان والزاهر في محافظة البيضاء.",
-          "src_ar": "العربية عاجل",
-          "en": "Yemeni sources say warplanes target Houthi sites in the Nateh, Numan and Al-Zaher districts of Al-Bayda province.",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "شبه جزيرة القرم الخاضعة للسيطرة الروسية تبلغ سكانها بأن انقطاعات الكهرباء المنتظمة ستستمر طوال فصل الشتاء.",
+          "src_ar": "رويترز",
+          "en": "Russian-controlled Crimea tells residents that regular power outages will last throughout the winter.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,22 +36,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بنك التسويات الدولية يصف موجة التراجع الحادة في أسواق الذكاء الاصطناعي التي محت تريليونات الدولارات من القيمة السوقية بأنها \"تطور صحي\".",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Bank for International Settlements calls the sharp AI-market selloff that wiped trillions in market value a \"healthy development\".",
-          "src_en": "CNBC Arabia"
+          "ar": "احتياطي النفط الاستراتيجي الأمريكي يتراجع إلى أدنى مستوى منذ عام 1982 مسجلاً 267.1 مليون برميل بعد سحب نحو 3.4 ملايين برميل خلال أسبوع.",
+          "src_ar": "الجزيرة",
+          "en": "The US strategic petroleum reserve falls to its lowest level since 1982 at 267.1 million barrels after a drawdown of about 3.4 million barrels in a week.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مخاطر ائتمان \"سوفت بنك\" ترتفع لأعلى مستوى منذ 2009.",
-          "src_ar": "العربية Business",
-          "en": "SoftBank's credit risk rises to its highest level since 2009.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "الملياردير الفرنسي بولوريه يمثل أمام محكمة باريس مع بدء محاكمته بتهم فساد مرتبطة بعقود موانئ في توغو.",
+          "ar": "كبير الاقتصاديين في موديز أناليتيكس: الصراع الأمريكي الإسرائيلي مع إيران رفع تكاليف المعيشة على الأسر الأمريكية العادية إلى نحو 2340 دولارا في المتوسط.",
           "src_ar": "رويترز",
-          "en": "French billionaire Bollore appears before a Paris court as his corruption trial over port contracts in Togo begins.",
+          "en": "Moody's Analytics chief economist says the US-Israeli conflict with Iran has raised living costs for ordinary American households to about $2,340 on average.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "إيرادات قياسية لكبرى شركات السلاح عالمياً بلغت 766 مليار دولار خلال 2025 بزيادة 7.7% عن العام السابق مدفوعة بتصاعد النزاعات.",
+          "src_ar": "الجزيرة",
+          "en": "Record revenues for the world's biggest arms companies reached $766 billion in 2025, up 7.7% on the previous year, driven by escalating conflicts.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "خالد بن محمد بن زايد يطّلع على المخطط الرئيسي لمشروع \"المركز - أبوظبي العالمي\" لتعزيز منظومة المال والأعمال في الإمارة.",
+          "src_ar": "وام",
+          "en": "Khaled bin Mohamed bin Zayed reviews the master plan of the \"Al Markaz - Abu Dhabi Global\" project to strengthen the emirate's finance and business ecosystem.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -60,22 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "اليويفا: إنجلترا تستضيف نهائيات دوري الأمم الأوروبية في يونيو 2027 إذا تأهل فريق المدرب توخيل إلى المربع الذهبي.",
-          "src_ar": "رويترز",
-          "en": "UEFA says England will host the Nations League finals in June 2027 if Tuchel's team reaches the last four.",
-          "src_en": "Reuters"
+          "ar": "معسكران للزمالك قبل مباراتي المصري وسموحة في الدوري.",
+          "src_ar": "في الجول",
+          "en": "Two training camps for Zamalek before the El Masry and Smouha league matches.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "بعد تألقه مع منتخب الناشئين.. أحمد صفوت يشارك في تدريبات الزمالك.",
-          "src_ar": "يلا كورة",
-          "en": "After shining with the youth national team, Ahmed Safwat takes part in Zamalek's training.",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "إسدال الستار على أول نسخة من سباق الرجل الحديدي في سلطنة عمان بمشاركة أكثر من 1000 متسابق وتتويج الفرنسي ألكسندر كاي باللقب.",
-          "src_ar": "beIN سبورتس",
-          "en": "The first Ironman race in Oman concludes with more than 1,000 competitors and Frenchman Alexandre Kaye taking the title.",
-          "src_en": "beIN Sports"
+          "ar": "أسرة الفنان محمد منير تعلن تحسن حالته الصحية بعد وعكة شديدة استدعت نقله إلى المستشفى، مؤكدة أن وضعه لم يستقر بشكل كامل بعد.",
+          "src_ar": "العربية مصر",
+          "en": "Mohamed Mounir's family announces an improvement in the singer's health after a severe health scare that required hospitalisation, while noting his condition is not yet fully stable.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
