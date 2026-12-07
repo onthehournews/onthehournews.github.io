@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T05:00",
+ "id": "2026-12-07T06:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "5:00 AM",
- "cairo": "3:00 AM",
+ "uae": "6:00 AM",
+ "cairo": "4:00 AM",
  "sections": [
   {
    "title": {
@@ -14,29 +14,21 @@
    },
    "items": [
     {
-     "ar": "الصين تختبر اعتراض الصواريخ من الفضاء الخارجي في تطور عسكري لافت يتجاوز فيه سباق التسلح حدود الأرض.",
+     "ar": "حاكم خاركيف: سبعة أشخاص بينهم طفلان أصيبوا جراء هجمات روسية على المدينة.",
+     "src_ar": "رويترز",
+     "en": "Kharkiv's governor says seven people, including two children, were injured in Russian attacks on the city.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "السنغال تنقذ 310 مهاجرين قبالة سواحلها، ومسيرة في دكار تطالب بتأشيرات «عادلة» لمنع الغرق.",
      "src_ar": "الجزيرة",
-     "en": "China tests exo-atmospheric missile interception in a notable military development as the arms race moves beyond Earth.",
+     "en": "Senegal rescues 310 migrants off its coast, as a march in Dakar demands 'fair' visas to prevent drownings.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مستوطنون يقتحمون موقع تل ماعين بمسافر يطا جنوب الخليل، ومنصات محلية تفيد بأنهم أدوا طقوسا تلمودية بعد نصب الشمعدان.",
+     "ar": "منظمة الصحة العالمية تحذر من خروج تفشي إيبولا عن السيطرة في الكونغو الديمقراطية بسبب العنف.",
      "src_ar": "الجزيرة",
-     "en": "Settlers storm the Tel Ma'in site in Masafer Yatta south of Hebron, and local platforms report they performed Talmudic rituals after erecting a menorah.",
-     "src_en": "Al Jazeera"
-    }
-   ]
-  },
-  {
-   "title": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "items": [
-    {
-     "ar": "وفد من صندوق النقد الدولي يبحث في الجزائر مشاريع الطاقة وممر الهيدروجين نحو 4 دول أوروبية.",
-     "src_ar": "الجزيرة",
-     "en": "An IMF delegation in Algeria discusses energy projects and a hydrogen corridor toward four European countries.",
+     "en": "The World Health Organization warns the Ebola outbreak in the Democratic Republic of Congo could spin out of control because of violence.",
      "src_en": "Al Jazeera"
     }
    ]
@@ -48,16 +40,16 @@
    },
    "items": [
     {
-     "ar": "ديالو يتعهد باستعادة الثقة والشفافية في ملف ترشحه لرئاسة الاتحاد الدولي لكرة القدم (فيفا).",
-     "src_ar": "رويترز",
-     "en": "Diallo vows to restore trust and transparency in his FIFA presidential bid.",
-     "src_en": "Reuters"
+     "ar": "تقييم لاعبي الأهلي أمام أسكو كارا: إمام عاشور وزيزو بين الرباعي الأقل تقييما.",
+     "src_ar": "يلا كورة",
+     "en": "Al Ahly player ratings against ASKO Kara: Imam Ashour and Zizo among the four lowest-rated.",
+     "src_en": "Yallakora"
     },
     {
-     "ar": "ملف يلا كورة يرصد انتصارات الأهلي وبيراميدز وتحركات الزمالك وتألق محمد صلاح.",
-     "src_ar": "يلا كورة",
-     "en": "Yallakora's roundup tracks Al Ahly and Pyramids wins, Zamalek's moves and Mohamed Salah's brilliance.",
-     "src_en": "Yallakora"
+     "ar": "على خطى مايستريلي.. جاتوزو يمنح لاتسيو سببا للحلم من جديد.",
+     "src_ar": "رويترز",
+     "en": "Echoes of Maestrelli as Gattuso gives Lazio reason to dream again.",
+     "src_en": "Reuters"
     }
    ]
   }
