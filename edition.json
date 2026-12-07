@@ -1,21 +1,45 @@
 {
-  "id": "2026-12-07T19:00",
+  "id": "2026-12-07T20:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "سلسلة غارات جوية تستهدف مناطق متفرقة في العاصمة اليمنية صنعاء ومحافظتي صعدة وتعز.",
-          "src_ar": "الجزيرة",
-          "en": "A series of airstrikes targets scattered areas of the Yemeni capital Sanaa and the provinces of Saada and Taiz.",
-          "src_en": "Al Jazeera"
+          "ar": "إنقاذ 15 بحاراً بينهم 10 مصريين بعد جنوح سفينة الشحن \"أومايا\" قبالة إسطنبول.",
+          "src_ar": "العربية مصر",
+          "en": "Fifteen sailors, including 10 Egyptians, rescued after the cargo ship Omaia ran aground off Istanbul.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "نوة قاسم تضرب بورسعيد: الشواطئ خالية والصيادون يوقفون رحلات الصيد ويستخدمون أكياس الرمل لمواجهة الأمواج.",
+          "src_ar": "العربية مصر",
+          "en": "The Qasem storm hits Port Said: beaches empty as fishermen suspend trips and use sandbags against the waves.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "سفير أميركا لدى إسرائيل: ستتم دعوة آيزنكوت إلى البيت الأبيض بعد أداء حكومته اليمين الدستورية.",
+          "src_ar": "العربية عاجل",
+          "en": "The US ambassador to Israel says Eisenkot will be invited to the White House after his government is sworn in.",
+          "src_en": "Al Arabiya Breaking"
+        },
+        {
+          "ar": "هيئة عمليات التجارة البحرية البريطانية: مقذوف مجهول أصاب ناقلة في مضيق هرمز ولا بلاغ عن ضرر بالسفينة وطاقمها بسلامة.",
+          "src_ar": "رويترز",
+          "en": "The UK's maritime trade operations agency says an unknown projectile hit a tanker in the Strait of Hormuz, with no damage reported and the crew safe.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "القوات المسلحة اليمنية تعلن تحييد 92 من قيادات وعناصر ميليشيا الحوثي وتنفيذ 507 عمليات استهداف لمواقعهم بإسناد من طيران التحالف.",
+          "src_ar": "العربية عاجل",
+          "en": "Yemen's armed forces announce the neutralization of 92 Houthi militia leaders and members and 507 targeting operations against their positions with coalition air support.",
+          "src_en": "Al Arabiya Breaking"
         }
       ]
     },
@@ -24,10 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شركة \"كوماك\" الصينية لصناعة الطائرات تبرم صفقات محلية لـ210 طائرات من طراز C919 خلال معرض للطيران.",
+          "ar": "محافظ بنك فرنسا يرجح أن يضطر البنك المركزي الأوروبي لرفع أسعار الفائدة مجددا مع استمرار التضخم عند أكثر من 3%.",
+          "src_ar": "الجزيرة",
+          "en": "France's central bank governor expects the ECB to be forced to raise interest rates again as inflation stays above 3%.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "صندوق استثماري مرتبط بمبادلة كابيتال الإماراتية يرفع سعر عرضه الطوعي الجزئي لشراء أسهم في \"كيبلر فيبر\" البرازيلية لصناعة صوامع الحبوب.",
           "src_ar": "رويترز",
-          "en": "Chinese planemaker COMAC strikes domestic deals for 210 C919 jets at an air show.",
+          "en": "An investment fund linked to the UAE's Mubadala Capital raises its partial voluntary offer for shares in Brazilian grain-silo maker Kepler Weber.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "العراق يتوقع انتعاشاً اقتصادياً قوياً في 2027 بعد خسائر بنحو 38 مليار دولار خلال 2026 بسبب حرب إيران.",
+          "src_ar": "العربية Business",
+          "en": "Iraq expects a strong economic recovery in 2027 after losses of about $38 billion in 2026 due to the Iran war.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -36,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "المريخ السوداني لـ يلا كورة: قدمنا عرضا لضم حسام حسن وننتظر رده.",
-          "src_ar": "يلا كورة",
-          "en": "Sudanese club Al-Merreikh tells Yallakora it has made an offer for Hossam Hassan and is awaiting his response.",
-          "src_en": "Yallakora"
+          "ar": "حسام عبد المجيد يقود تشكيل لودوجوريتس أمام تشيرنو موري في الدوري البلغاري.",
+          "src_ar": "في الجول",
+          "en": "Hossam Abdelmaguid leads Ludogorets' lineup against Cherno More in the Bulgarian league.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "مصدر لـ يلا كورة: الأهلي لم يفكر في معاقبة أقطاي عبد الله بعد واقعة رمي القميص.",
+          "ar": "يلا كورة يكشف تحركات الأهلي في ملف الانتقالات الشتوية وتقرير مرتقب خلال 10 أيام.",
           "src_ar": "يلا كورة",
-          "en": "A source tells Yallakora that Al Ahly has not considered punishing Aqtay Abdallah after the shirt-throwing incident.",
+          "en": "Yallakora reveals Al Ahly's moves in the winter transfer file, with a report expected within 10 days.",
           "src_en": "Yallakora"
         }
       ]
