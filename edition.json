@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-07T15:00",
+  "id": "2026-12-07T16:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وفاة الموسيقار المصري هاني مهنا عن عمر ناهز 79 عاماً.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian musician Hani Muhanna dies at the age of 79.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزير المالية الإسرائيلي سموتريتش: إذا تحولت إيران قريباً إلى تهديد وجودي لإسرائيل فإن المسؤولية ستقع على عاتق آيزنكوت.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Israeli Finance Minister Smotrich says that if Iran soon becomes an existential threat to Israel, responsibility will fall on Eisenkot.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "الكرملين: لا خطط لعقد جولة جديدة من المفاوضات الثلاثية بشأن التسوية في أوكرانيا قبل نهاية 2026.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-          "en": "The Kremlin says there are no plans for a new round of trilateral talks on the Ukraine settlement before the end of 2026.",
-          "src_en": "Al Arabiya, Sky News Arabia"
+          "ar": "سلطات غزة: الأمطار الغزيرة والرياح القوية تسببت في سيول وأضرار لأكثر من 100 ألف خيمة تؤوي نازحين خلال الأسبوع الماضي.",
+          "src_ar": "رويترز",
+          "en": "Gaza authorities say heavy rain and strong winds caused flooding and damage to more than 100,000 tents sheltering displaced people over the past week.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "زيلينسكي: روسيا في أضعف أوضاعها منذ سنوات، ويدعو إلى عدم الاعتراف القانوني أو السياسي باحتلال القرم وتطبيق العقوبات دون تعليق.",
-          "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-          "en": "Zelensky says Russia is at its weakest in years, and calls for no legal or political recognition of the occupation of Crimea and for sanctions to be enforced without suspension.",
-          "src_en": "Al Jazeera, Sky News Arabia"
+          "ar": "بيت لحم تستقبل أعياد الميلاد وسط أزمة سياحية وكساد اقتصادي.",
+          "src_ar": "الجزيرة",
+          "en": "Bethlehem welcomes the Christmas season amid a tourism crisis and economic stagnation.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,22 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الذهب يتراجع من أعلى مستوياته في أكثر من أسبوعين والأنظار على قرار الفائدة الأميركية.",
+          "ar": "أركان بالم للتطوير العقاري تعتزم مخاطبة هيئة الرقابة المالية لإصدار صندوق عقاري بقيمة 20 مليار جنيه.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Arkan Palm Development plans to approach the Financial Regulatory Authority to launch a EGP 20 billion real estate fund.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "السعودية تصدر اللائحة التنفيذية لنظام المنافسات والمشتريات الحكومية الجديد.",
           "src_ar": "العربية Business",
-          "en": "Gold retreats from its highest in more than two weeks as eyes turn to the US rate decision.",
+          "en": "Saudi Arabia issues the executive regulations of its new government tenders and procurement law.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "صندوق الاستثمارات العامة السعودي يطلق الشركة العالمية للموانئ والخدمات اللوجستية لتطوير القطاع اللوجستي في المملكة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi Arabia's Public Investment Fund launches the Global Ports and Logistics Company to develop the Kingdom's logistics sector.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "بلو أوريجين التابعة لجيف بيزوس تغلق جولة تمويل تجاوزت 10 مليارات دولار، الأولى من مستثمرين خارجيين.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Jeff Bezos's Blue Origin closes a funding round exceeding $10 billion, its first from outside investors.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -60,15 +54,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يلا كورة يكشف تطورات ملفي المدير الفني والمدير الرياضي في الأهلي.",
+          "ar": "يلا كورة يكشف موقف الزمالك من تجديد عقود 9 لاعبين.",
           "src_ar": "يلا كورة",
-          "en": "Yallakora reveals developments in Al Ahly's technical director and sporting director files.",
+          "en": "Yallakora reveals Zamalek's stance on renewing the contracts of nine players.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "رغم التمديد.. برونو فيرنانديز ليس بعيداً عن مغادرة مانشستر يونايتد.",
+          "ar": "بتواجد الأهلي.. القائمة النهائية لجوائز جلوب سوكر 2026.",
           "src_ar": "يلا كورة",
-          "en": "Despite renewing, Bruno Fernandes is not far from leaving Manchester United.",
+          "en": "With Al Ahly present: the final shortlist for the 2026 Globe Soccer Awards.",
           "src_en": "Yallakora"
         }
       ]
