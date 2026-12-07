@@ -1,38 +1,44 @@
 {
-  "id": "2026-12-07T17:00",
+  "id": "2026-12-07T18:00",
   "date": {
     "ar": "الاثنين 7 ديسمبر 2026",
     "en": "Monday 7 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "السيسي خلال افتتاح تطوير ميناء السخنة: الاستثمارات التي استهدفت تحويل مصر إلى مركز إقليمي للتجارة واللوجستيات تجاوزت تريليوني جنيه (37 مليار دولار)، والشركات المصرية نفذت أكثر من 95% من المشروعات.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Sisi at the inauguration of the Sokhna port development: investments aimed at turning Egypt into a regional trade and logistics hub have exceeded EGP 2 trillion ($37 billion), with Egyptian companies executing over 95% of the projects.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "رئيس منظمة الطاقة الذرية الإيرانية: مجتبى خامنئي لا يسمح بإجراء مفاوضات نووية.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Head of Iran's Atomic Energy Organization says Mojtaba Khamenei will not allow nuclear negotiations.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "آيزنكوت يتبنى نبرة أكثر اعتدالا ويشكك في وجود حاجة ملحة لعمل عسكري أميركي إسرائيلي مشترك ضد إيران.",
+          "ar": "إعلام إسرائيلي: حزب الليكود يدعو أعضاء الكنيست المترددين إلى التصويت ضد حكومة آيزنكوت، وخلافات داخل حزب يشار بقيادته على خلفية تشكيل حكومة أقلية.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Israeli media say the Likud party is urging wavering MKs to vote against the Eisenkot government, amid rifts inside his Yeshar party over forming a minority government.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "زيلينسكي خلال زيارته إلى بريطانيا: بوتين يكره بريطانيا ومصمم على تدمير مركزها المالي في لندن.",
           "src_ar": "رويترز",
-          "en": "Eisenkot strikes a more moderate tone, questioning whether there is an imminent need for joint US-Israeli military action against Iran.",
+          "en": "Zelenskiy, visiting Britain, says Putin hates the UK and is determined to destroy its financial centre in London.",
           "src_en": "Reuters"
         },
         {
-          "ar": "رئيس وزراء بريطانيا: سنزود أوكرانيا بمجموعة جديدة من صواريخ ستورم شادو.",
-          "src_ar": "العربية عاجل",
-          "en": "The British prime minister says the UK will supply Ukraine with a new batch of Storm Shadow missiles.",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "الرئاسة اللبنانية: اجتماع بين عون ووزير الدفاع وقائد الجيش أكد على منع التعرض للقوى العسكرية والأملاك العامة.",
+          "src_ar": "الجزيرة",
+          "en": "The Lebanese presidency says a meeting between Aoun, the defense minister and the army chief stressed preventing any attacks on military forces and public property.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "القوات الحكومية اليمنية تعلن تنفيذ سلسلة غارات جوية وقصف مدفعي استهدف مواقع وآليات وتحصينات للحوثيين في تعز ومأرب والجوف ولحج والضالع.",
+          "ar": "وزارة الدفاع الصومالية تعلن مقتل أكثر من 100 عنصر من حركة الشباب خلال اشتباكات في مدينة بيدوا ومحيطها جنوب غربي البلاد.",
           "src_ar": "الجزيرة",
-          "en": "Yemeni government forces announce a series of airstrikes and artillery shelling targeting Houthi positions, vehicles and fortifications in Taiz, Marib, Al-Jawf, Lahij and Al-Dhalea.",
+          "en": "Somalia's Defense Ministry announces more than 100 al-Shabaab members killed in clashes in the city of Baidoa and its surroundings in the southwest of the country.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -42,22 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مؤشرات البورصة المصرية تغلق على مكاسب جماعية مع نهاية تعاملات الاثنين والمؤشر الثلاثيني يرتفع بنحو 1.01%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Egyptian stock exchange indices close with broad gains at the end of Monday's session, with the EGX30 rising about 1.01%.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "\"إكس آر جي\" التابعة لأدنوك و\"ميدأوشن\" تدرسان تقديم عرض مشترك للاستحواذ على شركة \"سانتوس\" الأسترالية.",
+          "ar": "هجمات إلكترونية تعطل أعمالا حول العالم وتجبر شركة كورية جنوبية لتصنيع البطاريات على وقف الإنتاج وشركة برمجيات يابانية على إلغاء خطط الإدراج في البورصة.",
           "src_ar": "رويترز",
-          "en": "ADNOC's XRG and MidOcean are exploring a joint bid for Australia's Santos, Bloomberg News reports.",
+          "en": "Cyberattacks disrupt businesses worldwide, forcing a South Korean battery maker to halt production and a Japanese software firm to cancel stock listing plans.",
           "src_en": "Reuters"
         },
         {
-          "ar": "سهم \"تسلا\" يهبط بنحو 7% بعد فشل محاولات الاندماج مع \"سبيس إكس\".",
-          "src_ar": "العربية Business",
-          "en": "Tesla shares fall about 7% after merger attempts with SpaceX fail.",
-          "src_en": "Al Arabiya Business"
+          "ar": "\"أنثروبيك\" تشترط مشاركة الصين لتعليق تطوير الذكاء الاصطناعي.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Anthropic makes China's participation a condition for pausing AI development.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -66,16 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "محمد صلاح يحقق أمنية طفلة من ذوي الهمم عقب فوز طرابزون سبور.",
-          "src_ar": "العربية مصر",
-          "en": "Mohamed Salah fulfils the wish of a girl with special needs after Trabzonspor's win.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "فعاليات أسبوع سباق جائزة أبوظبي الكبرى للفورمولا 1 تستقطب أكثر من 343 ألف شخص، وحلبة مرسى ياس تسجل حضوراً قياسياً بلغ 205 آلاف مشجع على مدار أيام الحدث الأربعة.",
+          "src_ar": "وام",
+          "en": "Abu Dhabi Grand Prix Formula 1 week draws more than 343,000 people, with Yas Marina Circuit recording a record attendance of 205,000 fans over the four days.",
+          "src_en": "WAM"
         },
         {
-          "ar": "راشفورد يعود إلى تدريبات مانشستر يونايتد للمرة الأولى منذ نحو شهر ويخوض أول مران له تحت قيادة بوتشيتينو.",
-          "src_ar": "في الجول",
-          "en": "Rashford returns to Manchester United training for the first time in about a month, taking part in his first session under Pochettino.",
-          "src_en": "FilGoal"
+          "ar": "يلا كورة يكشف حقيقة حجب التصويت عن حسام حسن في جوائز كاف.",
+          "src_ar": "يلا كورة",
+          "en": "Yallakora reveals the truth about Hossam Hassan being denied a vote in the CAF awards.",
+          "src_en": "Yallakora"
         }
       ]
     }
