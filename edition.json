@@ -1,11 +1,11 @@
 {
- "id": "2026-12-07T06:00",
+ "id": "2026-12-07T07:00",
  "date": {
   "ar": "الاثنين 7 ديسمبر 2026",
   "en": "Monday 7 December 2026"
  },
- "uae": "6:00 AM",
- "cairo": "4:00 AM",
+ "uae": "7:00 AM",
+ "cairo": "5:00 AM",
  "sections": [
   {
    "title": {
@@ -14,22 +14,54 @@
    },
    "items": [
     {
-     "ar": "حاكم خاركيف: سبعة أشخاص بينهم طفلان أصيبوا جراء هجمات روسية على المدينة.",
+     "ar": "الخارجية الإيرانية تنتقد تصريحات الرئيس الأذربيجاني إلهام علييف بشأن امتلاك إيران سلاحا نوويا، والتي أدلى بها خلال زيارته للولايات المتحدة.",
+     "src_ar": "الجزيرة",
+     "en": "Iran's Foreign Ministry criticizes Azerbaijani President Ilham Aliyev's remarks about Iran possessing a nuclear weapon, made during his visit to the United States.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "الإمارات تستعد لأمطار وانخفاض في درجات الحرارة وأجواء مغبرة ورياح قوية تصل سرعتها إلى 60 كم/س هذا الأسبوع.",
+     "src_ar": "جلف نيوز",
+     "en": "The UAE is set for rain, falling temperatures, dusty conditions and strong winds reaching 60 km/h this week.",
+     "src_en": "Gulf News"
+    },
+    {
+     "ar": "آيزنكوت يعلن نجاحه في تشكيل الحكومة الإسرائيلية الجديدة، فيما ترى الجزيرة أن الإعلان لا ينهي الأزمة السياسية مع استمرار المفاوضات مع الأحزاب الحريدية وحسابات الأصوات في الكنيست.",
+     "src_ar": "الجزيرة، جلف نيوز",
+     "en": "Eisenkot announces he has succeeded in forming Israel's new government, while Al Jazeera reports the announcement does not end the political crisis amid ongoing negotiations with Haredi parties and vote arithmetic in the Knesset.",
+     "src_en": "Al Jazeera, Gulf News"
+    },
+    {
+     "ar": "نقص السولار يوقف إنتاج الأكسجين وتعبئة أسطواناته في محطة الإسعاف المركزية بغزة.",
+     "src_ar": "الجزيرة",
+     "en": "A diesel shortage halts oxygen production and cylinder filling at Gaza's central ambulance station.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "تقرير أممي: امرأة واحدة من كل ثلاث نساء حول العالم تتعرض للعنف، ونحو 840 مليون امرأة تعرضن له خلال حياتهن.",
+     "src_ar": "الجزيرة",
+     "en": "A UN report finds one in three women worldwide is subjected to violence, with about 840 million women having experienced it in their lifetimes.",
+     "src_en": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "items": [
+    {
+     "ar": "أسعار النفط تتراجع للجلسة الثالثة على التوالي وسط مخاوف من وفرة المعروض العالمي، وخام برنت يهبط إلى 91.60 دولار للبرميل.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Oil prices fall for a third straight session amid global supply-glut fears, with Brent crude dropping to $91.60 a barrel.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "إيرادات أكبر شركات الدفاع الصينية تتعافى من حملات تطهير مرتبطة بالفساد أبطأت مشتريات الأسلحة، في إشارة إلى استمرار تحديث الجيش الصيني.",
      "src_ar": "رويترز",
-     "en": "Kharkiv's governor says seven people, including two children, were injured in Russian attacks on the city.",
+     "en": "Revenues of China's largest defense firms are recovering from corruption purges that slowed arms procurement, a sign China's military modernization is continuing.",
      "src_en": "Reuters"
-    },
-    {
-     "ar": "السنغال تنقذ 310 مهاجرين قبالة سواحلها، ومسيرة في دكار تطالب بتأشيرات «عادلة» لمنع الغرق.",
-     "src_ar": "الجزيرة",
-     "en": "Senegal rescues 310 migrants off its coast, as a march in Dakar demands 'fair' visas to prevent drownings.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "منظمة الصحة العالمية تحذر من خروج تفشي إيبولا عن السيطرة في الكونغو الديمقراطية بسبب العنف.",
-     "src_ar": "الجزيرة",
-     "en": "The World Health Organization warns the Ebola outbreak in the Democratic Republic of Congo could spin out of control because of violence.",
-     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -40,16 +72,10 @@
    },
    "items": [
     {
-     "ar": "تقييم لاعبي الأهلي أمام أسكو كارا: إمام عاشور وزيزو بين الرباعي الأقل تقييما.",
+     "ar": "الأندية المصرية تحقق 3 انتصارات بشباك نظيفة في ظهور مميز خارج الأرض في البطولات الأفريقية.",
      "src_ar": "يلا كورة",
-     "en": "Al Ahly player ratings against ASKO Kara: Imam Ashour and Zizo among the four lowest-rated.",
+     "en": "Egyptian clubs record three clean-sheet wins in an impressive away showing in African competitions.",
      "src_en": "Yallakora"
-    },
-    {
-     "ar": "على خطى مايستريلي.. جاتوزو يمنح لاتسيو سببا للحلم من جديد.",
-     "src_ar": "رويترز",
-     "en": "Echoes of Maestrelli as Gattuso gives Lazio reason to dream again.",
-     "src_en": "Reuters"
     }
    ]
   }
