@@ -1,89 +1,83 @@
 {
- "id": "2026-12-07T10:00",
- "date": {
-  "ar": "الاثنين 7 ديسمبر 2026",
-  "en": "Monday 7 December 2026"
- },
- "uae": "10:00 AM",
- "cairo": "8:00 AM",
- "sections": [
-  {
-   "title": {
-    "ar": "",
-    "en": ""
-   },
-   "items": [
-    {
-     "ar": "تحركات ديمقراطية متسارعة في واشنطن لتقييد صلاحيات ترمب عبر الكونجرس واستخدام الميزانية وقانون سلطات الحرب لإنهاء التوتر العسكري مع إيران.",
-     "src_ar": "الجزيرة",
-     "en": "Accelerating Democratic moves in Washington aim to curb Trump's powers through Congress, the budget and the War Powers Act to end the military tension with Iran.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "وزير الخارجية الإيراني يزور العراق غدا.",
-     "src_ar": "العربية عاجل",
-     "en": "Iran's foreign minister visits Iraq tomorrow.",
-     "src_en": "Al Arabiya Breaking"
-    },
-    {
-     "ar": "قرقاش: الإمارات تتمسك بالحوار وترفض لغة التهديد والوعيد، وتتطلع إلى تجاوز المنطقة أزمتها عبر مسار سياسي يصون أمنها ويعزز استقرارها.",
-     "src_ar": "سكاي نيوز عربية-عاجل، الإمارات اليوم",
-     "en": "Gargash says the UAE is committed to dialogue and rejects the language of threats, looking to a political path that preserves the region's security and stability.",
-     "src_en": "Sky News Arabia Breaking, Emarat Al Youm"
-    },
-    {
-     "ar": "روسيا تستهدف سفينة شحن في ميناء تشورنومورسك بأوديسا ومنشأة لإصلاح القوارب العسكرية في كريفي ريه بأوكرانيا.",
-     "src_ar": "العربية عاجل",
-     "en": "Russia targets a cargo ship in the port of Chornomorsk in Odesa and a military boat repair facility in Kryvyi Rih, Ukraine.",
-     "src_en": "Al Arabiya Breaking"
-    },
-    {
-     "ar": "فور إعلان آيزنكوت تشكيل الحكومة الجديدة.. نتنياهو يشن هجوما لاذعا ويتوعد بإفشالها، والأنظار تتجه إلى جلسة منح الثقة بالكنيست الأربعاء المقبل.",
-     "src_ar": "الجزيرة",
-     "en": "Right after Eisenkot announced the new government, Netanyahu launches a scathing attack and vows to foil it, with eyes on the Knesset confidence session next Wednesday.",
-     "src_en": "Al Jazeera"
-    },
-    {
-     "ar": "الأمم المتحدة تطلق نداء بقيمة 37 مليار دولار لتمويل مساعدات إنسانية لـ148 مليون شخص خلال 2027، وتحذر من تفاقم الاحتياجات بفعل الصراعات في غزة والسودان وأوكرانيا.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "The United Nations launches a $37 billion appeal to fund humanitarian aid for 148 million people in 2027, warning needs are worsening from conflicts in Gaza, Sudan and Ukraine.",
-     "src_en": "CNBC Arabia"
-    }
-   ]
+  "id": "2026-12-07T11:00",
+  "date": {
+    "ar": "الاثنين 7 ديسمبر 2026",
+    "en": "Monday 7 December 2026"
   },
-  {
-   "title": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "items": [
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
+  "sections": [
     {
-     "ar": "بتكوين تحوم قرب أدنى مستوياتها في نحو 3 سنوات متأثرة بتهديد الذكاء الاصطناعي للتشفير.",
-     "src_ar": "رويترز",
-     "en": "Bitcoin hovers near its lowest in almost three years, hurt by the AI threat to encryption.",
-     "src_en": "Reuters"
+      "ar": "",
+      "en": "",
+      "items": [
+        {
+          "ar": "الحرس الثوري الإيراني يعلن السيطرة على مسيرتين أمريكيتين وإنزالهما سالمتين عبر الحرب الإلكترونية، واصطدام 3 ناقلات نفط بألغام بحرية خلال 24 ساعة.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's Revolutionary Guards say they took control of two US drones and brought them down intact through electronic warfare, while three oil tankers struck naval mines within 24 hours.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "المكتب الحكومي بغزة: 1746 شهيدا جراء 6600 خرق ارتكبها الاحتلال منذ بدء سريان اتفاق وقف إطلاق النار وحتى أمس.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza's government office says 1,746 people have been killed in 6,600 Israeli violations since the ceasefire took effect.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قائد عسكري أوكراني: كييف خفضت خسائرها البشرية بمقدار الربع مع صد الهجوم الروسي.",
+          "src_ar": "رويترز",
+          "en": "Ukraine has cut its troop losses by a quarter while holding back Russia's offensive, a Ukrainian commander says.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "مقتل 40 شخصا على الأقل في اشتباكات بمدينة بيدوة جنوب الصومال أمس.",
+          "src_ar": "رويترز",
+          "en": "At least 40 people were killed in clashes in the city of Baidoa in southern Somalia yesterday.",
+          "src_en": "Reuters"
+        }
+      ]
     },
     {
-     "ar": "شركة ميدجاز تعلن رفع الطاقة الاستيعابية لخط أنابيب نقل الغاز الجزائري إلى إسبانيا إلى الحد الأقصى البالغ 10.9 مليار متر مكعب سنويا.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Medgaz announces raising the capacity of the pipeline carrying Algerian gas to Spain to its maximum of 10.9 billion cubic meters a year.",
-     "src_en": "CNBC Arabia"
-    }
-   ]
-  },
-  {
-   "title": {
-    "ar": "رياضة",
-    "en": "Sport"
-   },
-   "items": [
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "الإمارات: نمو القطاع الخاص غير النفطي يسجل أعلى مستوى في 32 شهراً خلال نوفمبر.",
+          "src_ar": "العربية Business",
+          "en": "UAE non-oil private sector growth hits a 32-month high in November.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أسبوع أبوظبي المالي 2026 ينطلق بمشاركة قادة مؤسسات مالية تدير أصولاً تتجاوز 71 تريليون دولار.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Abu Dhabi Financial Week 2026 kicks off with leaders of financial institutions managing over $71 trillion in assets.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "شركة رتاج القطرية تسعى لإقامة فندق في القاهرة التاريخية باستثمارات 6 مليارات جنيه.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Qatar's Retaj seeks to build a EGP 6 billion hotel in historic Cairo.",
+          "src_en": "Asharq Bloomberg Egypt"
+        }
+      ]
+    },
     {
-     "ar": "ترتيب هدافي الدوري الإنجليزي بعد الجولة 14.. كالفيرت لوين يطارد هالاند.",
-     "src_ar": "يلا كورة",
-     "en": "Premier League scoring chart after round 14: Calvert-Lewin chases Haaland.",
-     "src_en": "Yallakora"
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "بمشاركة محمد عبد المنعم.. نيس يخسر ديربي مارسيليا بهدف قاتل في اللحظات الأخيرة.",
+          "src_ar": "يلا كورة",
+          "en": "Nice lose the Marseille derby to a last-gasp goal, with Mohamed Abdelmonem featuring.",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "مصدر ليلا كورة: الزمالك يطلب السعة الجماهيرية الكاملة لمباراته أمام يانج أفريكانز.",
+          "src_ar": "يلا كورة",
+          "en": "Zamalek request full crowd capacity for their match against Young Africans, a source tells Yallakora.",
+          "src_en": "Yallakora"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
