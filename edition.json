@@ -1,45 +1,39 @@
 {
-  "id": "2026-12-08T19:00",
+  "id": "2026-12-08T20:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخزانة الأميركي سكوت بيسنت: النظام الإيراني على وشك الانهيار والعزل الاقتصادي ضد إيران سيزداد قوة، ووزارة الخزانة تفرض عقوبات على شبكة جهات مسهّلة لعمليات شحن النفط الإيراني.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة، العربية Business",
-          "en": "US Treasury Secretary Scott Bessent: the Iranian regime is on the verge of collapse and the economic isolation of Iran will grow stronger, as the Treasury imposes sanctions on a network of entities facilitating Iranian oil shipments.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera, Al Arabiya Business"
-        },
-        {
-          "ar": "وزير الري المصري هاني سويلم: سيطرة إثيوبيا المنفردة على نهر النيل أوهام لا يمكن قبولها، والإجراءات الأحادية تهدد الاستقرار وتقوض الثقة بين الدول المتشاطئة.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Irrigation Minister Hani Sewilam: Ethiopia's unilateral control of the Nile is an illusion that cannot be accepted, and unilateral measures threaten stability and undermine trust between riparian states.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "أحمد بن محمد يفتتح الدورة السادسة والأربعين من معرض جيتكس جلوبال 2026، أكبر حدث عالمي في التكنولوجيا والذكاء الاصطناعي، والمقام للمرة الأولى في مركز دبي للمعارض بمدينة إكسبو دبي حتى 11 ديسمبر.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "Ahmed bin Mohammed opens the 46th edition of GITEX Global 2026, the world's largest technology and AI event, held for the first time at the Dubai Exhibition Centre in Expo City Dubai and running until 11 December.",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "حمدان بن محمد يلتقي رئيس مجلس الوزراء وزير الخارجية القطري وممثل ملك البحرين للأعمال الإنسانية وشؤون الشباب.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "Hamdan bin Mohammed meets Qatar's prime minister and foreign minister and the King of Bahrain's representative for humanitarian work and youth affairs.",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "وزارة الدفاع الروسية: قصف منشأة تعدين في مدينة كريفي ريه الأوكرانية.",
+          "ar": "وزير الخارجية اليوناني: أثينا ستبدأ محادثات فنية مع مصر خلال الأشهر المقبلة لتوسيع حدود المنطقة الاقتصادية الخالصة بين البلدين في البحر المتوسط.",
           "src_ar": "رويترز",
-          "en": "Russia's Defence Ministry: a mining facility in the Ukrainian city of Kryvyi Rih was struck.",
+          "en": "Greece's foreign minister: Athens will begin technical talks with Egypt in the coming months to expand the exclusive economic zone boundary between the two countries in the Mediterranean.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "السلطات الأوكرانية: الهجمات الروسية اليوم أسفرت عن مقتل ما لا يقل عن 4 أشخاص في أنحاء أوكرانيا، وانقطاع الكهرباء عن مدينة دنيبرو وأجزاء من المناطق المحيطة بها وعن مدينة تشرنيهيف.",
+          "src_ar": "سكاي نيوز عربية-عاجل، مركز الأخبار",
+          "en": "Ukrainian authorities: today's Russian attacks killed at least 4 people across Ukraine and cut power to the city of Dnipro and surrounding areas, and to the city of Chernihiv.",
+          "src_en": "Sky News Arabia Breaking, News Center"
+        },
+        {
+          "ar": "القوات المسلحة اليمنية: تنفيذ 1124 عملية استهداف ضد ميليشيا الحوثي خلال الساعات الماضية، بينها 34 غارة جوية و40 ضربة بالطيران المسيّر، وتحييد 249 من قيادات وعناصر الميليشيا.",
+          "src_ar": "الجزيرة عاجل، العربية عاجل",
+          "en": "Yemen's armed forces: 1,124 targeting operations against the Houthi militia carried out in the past hours, including 34 airstrikes and 40 drone strikes, with 249 militia leaders and members neutralized.",
+          "src_en": "Al Jazeera Breaking, Al Arabiya Breaking"
+        },
+        {
+          "ar": "وزير الخارجية الإيراني عباس عراقجي يصل إلى العاصمة العراقية بغداد.",
+          "src_ar": "العربية عاجل، الجزيرة",
+          "en": "Iranian Foreign Minister Abbas Araghchi arrives in the Iraqi capital Baghdad.",
+          "src_en": "Al Arabiya Breaking, Al Jazeera"
         }
       ]
     },
@@ -48,15 +42,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مؤشرات الأسهم الأميركية تفتح على ارتفاع مدعومة بأسهم التكنولوجيا بعد موجة انخفاض: ناسداك يصعد 0.8% وستاندرد آند بورز 500 بنسبة 0.42% وداو جونز 0.31%.",
+          "ar": "الاحتياطي الأجنبي لمصر يسجل مستوى قياسياً جديداً في نوفمبر عند 57.57 مليار دولار، بينما انخفض صافي الأصول الأجنبية 11 مليار دولار إلى أدنى مستوى في 14 شهراً.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's foreign reserves hit a new record of $57.57 billion in November, while net foreign assets fell by $11 billion to a 14-month low.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "معهد التمويل الدولي: الدين العالمي ارتفع بأكثر من 6 تريليونات دولار في الربع الثالث إلى مستوى قياسي بلغ 372 تريليون دولار، مع تنافس الحكومات والشركات المرتبطة بالذكاء الاصطناعي على جذب رؤوس الأموال.",
           "src_ar": "العربية Business",
-          "en": "US stock indices open higher, lifted by technology shares after a wave of declines: Nasdaq up 0.8%, S&P 500 up 0.42% and Dow Jones up 0.31%.",
+          "en": "The Institute of International Finance: global debt rose by more than $6 trillion in the third quarter to a record $372 trillion, as governments and AI-linked companies compete for capital.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "كوريا الجنوبية: الولايات المتحدة طلبت دفعة ثانية بقيمة 7.6 مليار دولار لمحطة كهرباء لمشروع ذكاء اصطناعي في تكساس.",
+          "ar": "رويترز عن مصادر: الصين توافق على أول شحنة غاليوم للولايات المتحدة منذ 2023.",
           "src_ar": "رويترز",
-          "en": "South Korea says the United States has asked for a second payment of $7.6 billion for a power plant for an AI project in Texas.",
+          "en": "Reuters, citing sources: China approves its first gallium shipment to the United States since 2023.",
           "src_en": "Reuters"
         }
       ]
@@ -66,15 +66,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الدوري المصري يعود الليلة بثلاث مباريات: طلائع الجيش أمام وادي دجلة، والبنك الأهلي أمام الجونة، والاتحاد السكندري أمام الشرقية إنبي.",
-          "src_ar": "يلا كورة",
-          "en": "The Egyptian league returns tonight with three matches: Talaea El Gaish vs Wadi Degla, Bank Ahly vs El Gouna, and Ittihad of Alexandria vs Eastern Company ENPPI.",
-          "src_en": "Yallakora"
+          "ar": "الاتحاد السعودي لكرة القدم يمدد عقد مدرب المنتخب الأول يوريوس دونيس حتى عام 2030.",
+          "src_ar": "في الجول، beIN سبورتس",
+          "en": "The Saudi Arabian Football Federation extends first-team coach Yurius Donis's contract until 2030.",
+          "src_en": "FilGoal, beIN Sports"
         },
         {
-          "ar": "عودة كوناتي وتواجد مبابي في قائمة ريال مدريد لمواجهة أرسنال في دوري أبطال أوروبا الليلة.",
+          "ar": "ريال مدريد يسعى الليلة لكسر عقدة أرسنال بعد 4 مباريات متتالية بلا فوز بينهما في دوري أبطال أوروبا.",
           "src_ar": "يلا كورة",
-          "en": "Konaté returns and Mbappé is included in Real Madrid's squad to face Arsenal in the Champions League tonight.",
+          "en": "Real Madrid looks tonight to end its Arsenal hoodoo after four straight winless meetings in the Champions League.",
           "src_en": "Yallakora"
         }
       ]
