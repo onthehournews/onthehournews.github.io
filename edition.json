@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-08T18:00",
+  "id": "2026-12-08T19:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس اللبناني جوزيف عون: وقعت إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي تأكيداً على هيبة الدولة ولا تراجع عنها، ومشكلتنا مع سلاح حزب الله لا معه كحزب سياسي، وقرار السلم والحرب يجب أن يكون بيد الدولة وحدها.",
-          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
-          "en": "Lebanese President Joseph Aoun: I signed the referral of the Dahr al-Baidar explosives case to the Judicial Council to affirm the state's prestige and there is no going back; our problem is with Hezbollah's weapons, not with it as a political party, and the decision of war and peace must be in the state's hands alone.",
-          "src_en": "Sky News Arabia Breaking, Al Arabiya Breaking, Al Jazeera"
+          "ar": "وزير الخزانة الأميركي سكوت بيسنت: النظام الإيراني على وشك الانهيار والعزل الاقتصادي ضد إيران سيزداد قوة، ووزارة الخزانة تفرض عقوبات على شبكة جهات مسهّلة لعمليات شحن النفط الإيراني.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة، العربية Business",
+          "en": "US Treasury Secretary Scott Bessent: the Iranian regime is on the verge of collapse and the economic isolation of Iran will grow stronger, as the Treasury imposes sanctions on a network of entities facilitating Iranian oil shipments.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera, Al Arabiya Business"
         },
         {
-          "ar": "رئيس هيئة قناة السويس أسامة ربيع: القناة جاهزة لعودة الملاحة بكامل طاقتها، مع توقعات بعودة كاملة للعديد من الخطوط الملاحية الكبرى خلال 2027 وعودة معدلات العبور قريباً من مستويات ما قبل أزمة البحر الأحمر العام المقبل.",
-          "src_ar": "العربية مصر، الشرق بلومبرغ مصر",
-          "en": "Suez Canal Authority chief Osama Rabie: the canal is ready for the return of navigation at full capacity, with expectations that many major shipping lines will fully return during 2027 and transit rates will approach pre-Red Sea crisis levels next year.",
-          "src_en": "Al Arabiya Egypt, Asharq Bloomberg Egypt"
+          "ar": "وزير الري المصري هاني سويلم: سيطرة إثيوبيا المنفردة على نهر النيل أوهام لا يمكن قبولها، والإجراءات الأحادية تهدد الاستقرار وتقوض الثقة بين الدول المتشاطئة.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian Irrigation Minister Hani Sewilam: Ethiopia's unilateral control of the Nile is an illusion that cannot be accepted, and unilateral measures threaten stability and undermine trust between riparian states.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "كاميرا الجزيرة ترصد توقف سفن في مضيق هرمز وسط تأكيدات إيرانية باستمرار إغلاقه وتحذيرات من مخاطر الألغام البحرية.",
-          "src_ar": "الجزيرة",
-          "en": "Al Jazeera's camera shows ships stopped in the Strait of Hormuz amid Iranian confirmation that its closure continues and warnings of naval mine risks.",
-          "src_en": "Al Jazeera"
+          "ar": "أحمد بن محمد يفتتح الدورة السادسة والأربعين من معرض جيتكس جلوبال 2026، أكبر حدث عالمي في التكنولوجيا والذكاء الاصطناعي، والمقام للمرة الأولى في مركز دبي للمعارض بمدينة إكسبو دبي حتى 11 ديسمبر.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "Ahmed bin Mohammed opens the 46th edition of GITEX Global 2026, the world's largest technology and AI event, held for the first time at the Dubai Exhibition Centre in Expo City Dubai and running until 11 December.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "مايك بومبيو خلال مؤتمر في أبوظبي: إيران لم تتخل عن طموحاتها بامتلاك السلاح النووي، ويجب إعطاء فرصة للشعب الإيراني للإطاحة بالنظام من الداخل.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Mike Pompeo at a conference in Abu Dhabi: Iran has not abandoned its ambitions to acquire a nuclear weapon, and the Iranian people should be given a chance to topple the regime from within.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "حمدان بن محمد يلتقي رئيس مجلس الوزراء وزير الخارجية القطري وممثل ملك البحرين للأعمال الإنسانية وشؤون الشباب.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "Hamdan bin Mohammed meets Qatar's prime minister and foreign minister and the King of Bahrain's representative for humanitarian work and youth affairs.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "الكرملين: تصريحات الأمين العام لحلف شمال الأطلسي مارك روته من شأنها أن تعرقل بشكل كبير آفاق التوصل إلى تسوية سلمية لإنهاء الحرب في أوكرانيا.",
+          "ar": "وزارة الدفاع الروسية: قصف منشأة تعدين في مدينة كريفي ريه الأوكرانية.",
           "src_ar": "رويترز",
-          "en": "The Kremlin: remarks by NATO Secretary General Mark Rutte could significantly hinder the prospects of reaching a peaceful settlement to end the war in Ukraine.",
+          "en": "Russia's Defence Ministry: a mining facility in the Ukrainian city of Kryvyi Rih was struck.",
           "src_en": "Reuters"
-        },
-        {
-          "ar": "الخارجية الفرنسية للعربية: نعمل على مشروع قرار دولي يضمن خروجاً منظماً لليونيفيل من لبنان، ونبحث مع إيطاليا إنشاء قوة دولية لدعم نشر الجيش اللبناني في الجنوب.",
-          "src_ar": "العربية عاجل",
-          "en": "The French Foreign Ministry to Al Arabiya: we are working on an international draft resolution ensuring an organized UNIFIL exit from Lebanon, and discussing with Italy the creation of an international force to support the Lebanese army's deployment in the south.",
-          "src_en": "Al Arabiya Breaking"
         }
       ]
     },
@@ -54,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار النفط تتحول إلى الارتفاع مع طغيان المخاوف بشأن اضطراب حركة الشحن في مضيق هرمز، وخام برنت يصعد 0.92% إلى 90.72 دولار للبرميل.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices turn higher as concerns over disrupted shipping in the Strait of Hormuz dominate, with Brent crude rising 0.92% to $90.72 a barrel.",
-          "src_en": "CNBC Arabia"
+          "ar": "مؤشرات الأسهم الأميركية تفتح على ارتفاع مدعومة بأسهم التكنولوجيا بعد موجة انخفاض: ناسداك يصعد 0.8% وستاندرد آند بورز 500 بنسبة 0.42% وداو جونز 0.31%.",
+          "src_ar": "العربية Business",
+          "en": "US stock indices open higher, lifted by technology shares after a wave of declines: Nasdaq up 0.8%, S&P 500 up 0.42% and Dow Jones up 0.31%.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "مصر تعلن نتائج أول طرح لمزايدة البحث عن الذهب والمعادن بنظام المناطق المفتوحة: إسناد 27 قطاعاً إلى 11 شركة محلية وعالمية، بينها أنغلو غولد أشانتي.",
-          "src_ar": "سي إن بي سي عربية، الشرق بلومبرغ مصر",
-          "en": "Egypt announces the results of its first open-areas bid for gold and minerals exploration: 27 sectors awarded to 11 local and international companies, including AngloGold Ashanti.",
-          "src_en": "CNBC Arabia, Asharq Bloomberg Egypt"
+          "ar": "كوريا الجنوبية: الولايات المتحدة طلبت دفعة ثانية بقيمة 7.6 مليار دولار لمحطة كهرباء لمشروع ذكاء اصطناعي في تكساس.",
+          "src_ar": "رويترز",
+          "en": "South Korea says the United States has asked for a second payment of $7.6 billion for a power plant for an AI project in Texas.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "جيف بيزوس يدخل عالم كرة القدم من بوابة ليفربول بصفقة قيمتها مليارا جنيه إسترليني.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Jeff Bezos enters the world of football through Liverpool with a deal worth two billion pounds sterling.",
-          "src_en": "UAE Today"
+          "ar": "الدوري المصري يعود الليلة بثلاث مباريات: طلائع الجيش أمام وادي دجلة، والبنك الأهلي أمام الجونة، والاتحاد السكندري أمام الشرقية إنبي.",
+          "src_ar": "يلا كورة",
+          "en": "The Egyptian league returns tonight with three matches: Talaea El Gaish vs Wadi Degla, Bank Ahly vs El Gouna, and Ittihad of Alexandria vs Eastern Company ENPPI.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "تقدم في مفاوضات استحواذ تركي آل الشيخ على نادي ديربي كاونتي الإنجليزي.",
-          "src_ar": "في الجول",
-          "en": "Progress in negotiations over Turki Al-Sheikh's takeover of English club Derby County.",
-          "src_en": "FilGoal"
+          "ar": "عودة كوناتي وتواجد مبابي في قائمة ريال مدريد لمواجهة أرسنال في دوري أبطال أوروبا الليلة.",
+          "src_ar": "يلا كورة",
+          "en": "Konaté returns and Mbappé is included in Real Madrid's squad to face Arsenal in the Champions League tonight.",
+          "src_en": "Yallakora"
         }
       ]
     }
