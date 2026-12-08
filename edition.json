@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-09T00:00",
+  "id": "2026-12-09T01:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يتوجه بأصدق التمنيات بالشفاء العاجل للرئيس الفلسطيني محمود عباس.",
-          "src_ar": "الرئاسة المصرية",
-          "en": "President Abdel Fattah El-Sisi extends his sincere wishes for a speedy recovery to Palestinian President Mahmoud Abbas.",
-          "src_en": "Egyptian Presidency"
-        },
-        {
-          "ar": "رئيس الدولة يستقبل الأمين العام للأمم المتحدة ويستعرضان أجندة مؤتمر الأمم المتحدة للمياه 2026 في أبوظبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE President receives the UN Secretary-General and they review the agenda of the UN Water Conference 2026 in Abu Dhabi.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "وزير العدل اللبناني: المجلس العدلي سيعين قاضياً مستقلاً للنظر في قضية ضهر البيدر، والمؤسسات ستقوم بواجبها لحماية المواطنين وبناء الدولة.",
+          "ar": "الخارجية المصرية: التطورات الميدانية في النيل الأزرق بالسودان مصدر قلق لمصر، واتهامات إثيوبيا لمصر بالتدخل في شؤونها لا صحة لها.",
           "src_ar": "العربية عاجل",
-          "en": "Lebanon's Justice Minister: The Judicial Council will appoint an independent judge to look into the Dahr al-Baidar case, and institutions will do their duty to protect citizens and build the state.",
+          "en": "Egyptian Foreign Ministry: Field developments in Blue Nile state in Sudan are a source of concern for Egypt, and Ethiopia's accusations of Egyptian interference in its affairs are unfounded.",
           "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "روسيا تقول إنها قدمت احتجاجاً إلى اليابان بشأن خطط نشر أنظمة صاروخية جديدة في جزيرة هوكايدو شمال البلاد، محذرة من أنها ستضطر إلى اتخاذ إجراءات مضادة لضمان أمنها القومي.",
-          "src_ar": "رويترز",
-          "en": "Russia says it has lodged a protest with Japan over plans to deploy new missile systems on the northern island of Hokkaido, warning it will be forced to take countermeasures to ensure its national security.",
-          "src_en": "Reuters"
+          "ar": "الخارجية القطرية: قطر تطالب إيران بالوقف الفوري للأعمال العدائية التي تستهدف دول الجوار، وتؤكد أن الاعتداء على الناقلة القطرية تصعيد خطير يتنافى مع حسن الجوار.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Qatari Foreign Ministry: Qatar demands that Iran immediately stop hostile acts targeting neighboring countries, and affirms that the attack on the Qatari tanker is a dangerous escalation contrary to good neighborliness.",
+          "src_en": "Al Jazeera Breaking"
+        },
+        {
+          "ar": "رئيس الدولة ورئيس كازاخستان يشهدان مراسم تبادل اتفاقية التجارة في الاستثمار والخدمات وعدداً من الاتفاقيات ومذكرات التفاهم.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE President and the President of Kazakhstan witness the exchange of a trade-in-investment and services agreement and a number of agreements and memoranda of understanding.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "التحالف ووزارة الدفاع السعودية: اعتراض وتدمير طائرتين مسيرتين أطلقتهما ميليشيا الحوثي باتجاه جنوب المملكة.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة عاجل",
+          "en": "The Coalition and the Saudi Defense Ministry: Two drones launched by the Houthi militia toward the south of the Kingdom were intercepted and destroyed.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia, Al Jazeera Breaking"
+        },
+        {
+          "ar": "وزارة الدفاع الأفغانية: نفذنا غارات في إقليم بلوشستان الباكستاني رداً على غارات باكستانية على ولاية نيمروز.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Afghan Defense Ministry: We carried out raids in Pakistan's Balochistan province in response to Pakistani raids on Nimroz province.",
+          "src_en": "Al Jazeera Breaking"
         }
       ]
     },
@@ -42,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "نقيب الأطباء أسامة عبد الحي يعلن زيادة معاشات أعضاء اتحاد المهن الطبية بمقدار 3 آلاف جنيه شهرياً اعتباراً من يناير المقبل.",
+          "ar": "الرئيس السيسي: هناك جهود لإيقاف نمو الديون في مصر، وهو تحدٍ كبير لا يمكن أن يواجهه أحد بمفرده.",
           "src_ar": "العربية مصر",
-          "en": "Doctors' syndicate head Osama Abdel Hay announces a 3,000-pound monthly increase in Medical Professions Union members' pensions starting next January.",
+          "en": "President El-Sisi: There are efforts to stop the growth of debt in Egypt, a major challenge that no one can face alone.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تقارير صحفية: كونسورتيوم سعودي يدرس الاستحواذ على نادي مانشستر يونايتد الإنكليزي بعد محادثات تمهيدية مع مشترين محتملين.",
-          "src_ar": "رويترز، سي إن بي سي عربية",
-          "en": "Press reports: A Saudi consortium is considering a takeover of Manchester United after preliminary talks with potential buyers.",
-          "src_en": "Reuters, CNBC Arabia"
+          "ar": "وثيقة: وزارة التجارة الأميركية تصدر قاعدة نهائية لتخفيف قيود التصدير المفروضة على سوريا.",
+          "src_ar": "رويترز، العربية Business",
+          "en": "Document: The US Commerce Department issues a final rule easing export restrictions imposed on Syria.",
+          "src_en": "Reuters, Al Arabiya Business"
         }
       ]
     },
@@ -60,22 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "دوجان: محمد صلاح رفض عرضاً بأربعة أضعاف راتبه في طرابزون سبور.",
+          "ar": "دوري أبطال أوروبا: برشلونة يتقدم على مانشستر سيتي بهدف فيرمين لوبيز، وأستون فيلا يتقدم على باريس سان جيرمان بهدف ليون جوريتسكا، ومانشستر يونايتد يتقدم على لايبزيغ بهدف ماسون ماونت.",
+          "src_ar": "في الجول",
+          "en": "Champions League: Barcelona lead Manchester City through Fermin Lopez, Aston Villa lead Paris Saint-Germain through Leon Goretzka, and Manchester United lead Leipzig through Mason Mount.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "قبل موقعة الدوري: قائمة طويلة من الغيابات تضرب صفوف المصري استعداداً لمواجهة الزمالك.",
           "src_ar": "يلا كورة",
-          "en": "Dogan: Mohamed Salah rejected an offer worth four times his salary at Trabzonspor.",
+          "en": "Ahead of the league clash: A long list of absences hits Al Masry's ranks before facing Zamalek.",
           "src_en": "Yallakora"
-        },
-        {
-          "ar": "الدوري المصري: الاتحاد السكندري يتعادل مع الشرقية إنبي 2-2 بعد هدف التعادل لأنس وائل في الدقيقة 87.",
-          "src_ar": "في الجول",
-          "en": "Egyptian League: Al Ittihad draw 2-2 with El Sharkia ENPPI after Anas Wael's 87th-minute equalizer.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "السوبر المصري لكرة السلة بين الأهلي والزمالك يقام يوم الإثنين 14 ديسمبر على صالة حسن مصطفى.",
-          "src_ar": "في الجول",
-          "en": "The Egyptian Basketball Super Cup between Al Ahly and Zamalek will be held on Monday, December 14 at Hassan Mostafa Hall.",
-          "src_en": "FilGoal"
         }
       ]
     }
