@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-08T08:00",
+  "id": "2026-12-08T09:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مسؤول حكومي أفغاني للجزيرة: مقتل 3 جنود أفغان وإصابة 4 آخرين في الغارة الباكستانية على ولاية نيمروز غربي أفغانستان.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "An Afghan government official tells Al Jazeera: three Afghan soldiers were killed and four others wounded in the Pakistani strike on Nimroz province, western Afghanistan.",
-          "src_en": "Al Jazeera Breaking"
-        },
-        {
-          "ar": "واشنطن تعزو سقوط مقاتلتها إف-16 قرب مضيق هرمز إلى استهداف خاطئ، مستخدمة مصطلحاً استُحدث بديلاً عن النيران الصديقة.",
-          "src_ar": "الجزيرة",
-          "en": "Washington attributes the downing of its F-16 fighter jet near the Strait of Hormuz to mistaken targeting, using a newly coined term replacing friendly fire.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مذكرة لوزارة العدل الأميركية تبرر استخدام أموال تسوية تيك توك لتمويل بناء قوس النصر.",
+          "ar": "دبلوماسيون: مجلس الأمن الدولي يجري هذا الأسبوع الاستطلاع غير الرسمي الحادي عشر لاختيار الأمين العام المقبل للأمم المتحدة، بعد تقدم المرشحة الإماراتية لانا نسيبة على مرشحة كوستاريكا ريبيكا جرينسبان في التصويت الأخير.",
           "src_ar": "رويترز",
-          "en": "A US Justice Department memo justifies using TikTok settlement funds to pay for the triumphal arch.",
+          "en": "Diplomats: the UN Security Council will hold its 11th informal poll this week to choose the next secretary-general, after Emirati candidate Lana Nusseibeh gained on Costa Rica's Rebeca Grynspan in the latest vote.",
           "src_en": "Reuters"
         },
         {
-          "ar": "70 ألف مشارك في كرنفال الدار بمناسبة عيد الاتحاد في الإمارات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "70,000 participants take part in the Al Dar Carnival on the occasion of Union Day in the UAE.",
-          "src_en": "Emarat Al Youm"
+          "ar": "روسيا تقول إن تحركات بولندا قرب كالينينغراد تهدف إلى تبرير زيادة الإنفاق العسكري.",
+          "src_ar": "العربية عاجل",
+          "en": "Russia says Poland's moves near Kaliningrad aim to justify higher military spending.",
+          "src_en": "Al Arabiya Breaking"
+        },
+        {
+          "ar": "إجلاء أكثر من 3600 شخص من مدينة في إقليم بابوا الإندونيسي المضطرب بعد أعمال شغب خلفت أكثر من 60 قتيلاً.",
+          "src_ar": "رويترز",
+          "en": "More than 3,600 people were evacuated from a city in Indonesia's restive Papua region after riots that left more than 60 people dead.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -42,10 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بتكوين تقلص خسائرها بعد أن هبطت دون 41 ألف دولار خلال التعاملات.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Bitcoin trims its losses after falling below $41,000 during trading.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "وزير التموين للعربية: مصر تستهدف زيادة توريدات القمح المحلي 17% الموسم المقبل.",
+          "src_ar": "العربية Business",
+          "en": "Egypt's supply minister tells Al Arabiya: Egypt targets a 17% increase in local wheat procurement next season.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أسعار النفط تتراجع للجلسة الرابعة على التوالي وسط مؤشرات على تحسن الإمدادات هدأت المخاوف بشأن حركة الشحن عبر مضيق هرمز، وخام برنت يهبط 0.3% إلى 89.62 دولار للبرميل.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oil prices fall for a fourth straight session as signs of improving supplies ease concerns over shipping through the Strait of Hormuz, with Brent crude down 0.3% at $89.62 a barrel.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "فوربس: ثروات المليارديرات العرب ترتفع بنحو 7% إلى 137.3 مليار دولار في 2026.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Forbes: the wealth of Arab billionaires rose about 7% to $137.3 billion in 2026.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -54,10 +60,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مشجعون صغار لطرابزون سبور يحيطون بمحمد صلاح في لفتة ودية.",
-          "src_ar": "يلا كورة",
-          "en": "Young Trabzonspor fans surround Mohamed Salah in a friendly gesture.",
-          "src_en": "Yallakora"
+          "ar": "تقارير: الهلال السعودي يعد عرضاً بقيمة مليار دولار لضم فينيسيوس جونيور من ريال مدريد.",
+          "src_ar": "جلف نيوز",
+          "en": "Reports: Saudi Arabia's Al Hilal is preparing a $1 billion offer to sign Vinicius Junior from Real Madrid.",
+          "src_en": "Gulf News"
         }
       ]
     }
