@@ -143,9 +143,9 @@ const UI = {
     tagline: "أهم الأخبار في نشرة واحدة قصيرة كل ساعة، والمصدر تحت كل خبر.",
     uae: "الإمارات", cairo: "القاهرة",
     count: n => n + " أخبار في النشرة دي",
-    notifyAsk: "سيب الصفحة مفتوحة وهيجيلك إشعار على الجهاز مع كل نشرة جديدة.",
+    notifyAsk: "فعّل الإشعارات وهيوصلك إشعار على جهازك مع كل نشرة جديدة، حتى لو التطبيق مقفول.",
     notifyBtn: "فعّل الإشعارات",
-    notifyOn: "الإشعارات شغالة. سيب الصفحة مفتوحة وهيجيلك إشعار مع كل نشرة جديدة.",
+    notifyOn: "الإشعارات شغالة. هيوصلك إشعار مع كل نشرة جديدة حتى لو التطبيق مقفول.",
     notifyBlocked: "الإشعارات مقفولة من إعدادات المتصفح للموقع ده. افتحها من علامة القفل جنب عنوان الموقع.",
     fresh: "نشرة جديدة نزلت دلوقتي",
     notifTitle: "أخبار كل ساعة",
@@ -161,9 +161,9 @@ const UI = {
     tagline: "The top stories in one short digest every hour, with the source under each item.",
     uae: "UAE", cairo: "Cairo",
     count: n => n + " stories in this edition",
-    notifyAsk: "Keep this page open and get a desktop notification with every new edition.",
+    notifyAsk: "Get a notification on this device with every new edition, even when the app is closed.",
     notifyBtn: "Turn on notifications",
-    notifyOn: "Notifications are on. Keep this page open to get one with every new edition.",
+    notifyOn: "Notifications are on. You'll get one with every new edition, even when the app is closed.",
     notifyBlocked: "Notifications are blocked for this site in your browser. Allow them from the lock icon next to the address.",
     fresh: "A new edition just landed",
     notifTitle: "On The Hour News",
@@ -197,6 +197,14 @@ function renderNotify() {
   $("notify-text").textContent = p === "granted" ? t.notifyOn : p === "denied" ? t.notifyBlocked : t.notifyAsk;
   $("notify-btn").textContent = t.notifyBtn;
   $("notify-btn").hidden = p !== "default";
+  if (p === "granted" && window.othPushIsSubscribed) {
+    window.othPushIsSubscribed().then((sub) => {
+      if (sub) return;
+      box.classList.remove("on");
+      $("notify-text").textContent = t.notifyAsk;
+      $("notify-btn").hidden = false;
+    });
+  }
 }
 
 function render() {
@@ -293,7 +301,12 @@ async function load(first) {
 }
 
 $("notify-btn").addEventListener("click", async () => {
-  try { await Notification.requestPermission(); } catch (e) {}
+  try {
+    if (window.othPushSubscribe) await window.othPushSubscribe();
+    else await Notification.requestPermission();
+  } catch (e) {
+    try { await Notification.requestPermission(); } catch (e2) {}
+  }
   renderNotify();
 });
 document.addEventListener("visibilitychange", () => {

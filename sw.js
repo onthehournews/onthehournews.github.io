@@ -1,7 +1,7 @@
-/* On The Hour News service worker (v1).
-   Network-first for pages and edition.json so hourly editions always win;
-   cache fallback when offline. Cache-first for same-origin static assets. */
-const CACHE = 'oth-pwa-v1';
+/* On The Hour News service worker (v2).
+   v1: network-first for pages/edition.json, cache-first for static assets.
+   v2: web-push handlers (push + notificationclick). */
+const CACHE = 'oth-pwa-v2';
 const PRECACHE = [
   '/manifest.json',
   '/pwa-register.js',
@@ -51,5 +51,36 @@ self.addEventListener('fetch', (event) => {
       caches.open(CACHE).then((c) => c.put(req, copy));
       return res;
     }))
+  );
+});
+
+/* Push: payload JSON {title, body, url, tag, lang}. Lang 'ar' (default) or 'en'. */
+self.addEventListener('push', (event) => {
+  let data = {};
+  try { data = event.data ? event.data.json() : {}; } catch (e) {}
+  const lang = data.lang === 'en' ? 'en' : 'ar';
+  const title = data.title || (lang === 'en' ? 'On The Hour News' : 'عالساعة نيوز');
+  event.waitUntil(self.registration.showNotification(title, {
+    body: data.body || '',
+    icon: '/icons/icon-192.png',
+    badge: '/icons/icon-192.png',
+    tag: data.tag || 'oth-edition',
+    renotify: true,
+    lang: lang,
+    dir: lang === 'ar' ? 'rtl' : 'ltr',
+    data: { url: data.url || '/' }
+  }));
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const url = (event.notification.data && event.notification.data.url) || '/';
+  event.waitUntil(
+    clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
+      for (const c of list) {
+        if ('focus' in c) { c.navigate(url); return c.focus(); }
+      }
+      return clients.openWindow(url);
+    })
   );
 });
