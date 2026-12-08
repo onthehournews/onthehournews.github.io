@@ -146,6 +146,7 @@ const UI = {
     notifyAsk: "فعّل الإشعارات وهيوصلك إشعار على جهازك مع كل نشرة جديدة، حتى لو التطبيق مقفول.",
     notifyBtn: "فعّل الإشعارات",
     notifyOn: "الإشعارات شغالة. هيوصلك إشعار مع كل نشرة جديدة حتى لو التطبيق مقفول.",
+    notifyIos: "عشان توصلك الإشعارات على آيفون: من زر المشاركة في سفاري اختار «Add to Home Screen»، وبعدين افتح التطبيق من الأيقونة وفعّل الإشعارات من جواه.",
     notifyBlocked: "الإشعارات مقفولة من إعدادات المتصفح للموقع ده. افتحها من علامة القفل جنب عنوان الموقع.",
     fresh: "نشرة جديدة نزلت دلوقتي",
     notifTitle: "أخبار كل ساعة",
@@ -164,6 +165,7 @@ const UI = {
     notifyAsk: "Get a notification on this device with every new edition, even when the app is closed.",
     notifyBtn: "Turn on notifications",
     notifyOn: "Notifications are on. You'll get one with every new edition, even when the app is closed.",
+    notifyIos: "To get notifications on iPhone: in Safari's Share menu tap \"Add to Home Screen\", then open the app from its icon and turn on notifications inside it.",
     notifyBlocked: "Notifications are blocked for this site in your browser. Allow them from the lock icon next to the address.",
     fresh: "A new edition just landed",
     notifTitle: "On The Hour News",
@@ -190,6 +192,13 @@ const store = {
 function renderNotify() {
   const t = UI[lang()];
   const box = $("notify");
+  if (window.othIosNeedsInstall && window.othIosNeedsInstall()) {
+    box.hidden = false;
+    box.classList.remove("on");
+    $("notify-text").textContent = t.notifyIos || t.notifyAsk;
+    $("notify-btn").hidden = true;
+    return;
+  }
   if (!("Notification" in window)) { box.hidden = true; return; }
   box.hidden = false;
   const p = Notification.permission;

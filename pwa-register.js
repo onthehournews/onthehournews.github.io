@@ -1,8 +1,10 @@
 /* Registers the On The Hour News service worker and exposes push helpers.
    window.othPushSubscribe(): subscribe this device to hourly push notifications.
    Throws Error with .reason 'unsupported' when push is unavailable (e.g. iOS Safari
-   not running as an installed Home-Screen app); callers should fall back to plain
-   Notification permission. Loaded with defer; no inline JS needed. */
+   not running as an installed Home-Screen app) or 'denied' when permission was not
+   granted. iOS note: permission is requested FIRST, inside the tap's user
+   activation, before any async work (WebKit drops activation across awaits).
+   Loaded with defer; no inline JS needed. */
 const OTH_PUSH = 'https://oth-push.engpeterwaguih.workers.dev';
 
 if ('serviceWorker' in navigator) {
@@ -31,6 +33,10 @@ async function othReg() {
 
 window.othPushSubscribe = async function () {
   if (!('PushManager' in window) || !('Notification' in window)) throw othUnsupported();
+  // iOS: the permission prompt must fire inside the tap's user activation, so
+  // request it before any await on the service worker or the network.
+  const perm = Notification.permission === 'granted' ? 'granted' : await Notification.requestPermission();
+  if (perm !== 'granted') throw Object.assign(new Error('permission denied'), { reason: 'denied' });
   const reg = await othReg();
   const res = await fetch(OTH_PUSH + '/vapid.json');
   if (!res.ok) throw new Error('vapid fetch failed');
@@ -56,6 +62,18 @@ window.othPushIsSubscribed = async function () {
   } catch (e) {
     return false;
   }
+};
+
+/* True on an iPhone/iPad viewing the site in Safari rather than the installed
+   Home-Screen app, where push cannot work. The page can use this to show install
+   guidance instead of the subscribe button. */
+window.othIosNeedsInstall = function () {
+  const ios = /iP(hone|ad|od)/.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (!ios) return false;
+  const standalone = (navigator.standalone === true) ||
+    (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+  return !standalone;
 };
 
 window.othPushUnsubscribe = async function () {
