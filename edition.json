@@ -1,33 +1,27 @@
 {
-  "id": "2026-12-08T09:00",
+  "id": "2026-12-08T10:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "دبلوماسيون: مجلس الأمن الدولي يجري هذا الأسبوع الاستطلاع غير الرسمي الحادي عشر لاختيار الأمين العام المقبل للأمم المتحدة، بعد تقدم المرشحة الإماراتية لانا نسيبة على مرشحة كوستاريكا ريبيكا جرينسبان في التصويت الأخير.",
-          "src_ar": "رويترز",
-          "en": "Diplomats: the UN Security Council will hold its 11th informal poll this week to choose the next secretary-general, after Emirati candidate Lana Nusseibeh gained on Costa Rica's Rebeca Grynspan in the latest vote.",
-          "src_en": "Reuters"
+          "ar": "مصر تستعد لكسوف كلي نادر للشمس في 2027، يوفر أكثر من 6 دقائق من الظلام التام في الأقصر.",
+          "src_ar": "جلف نيوز",
+          "en": "Egypt gears up for a rare total solar eclipse in 2027, offering over six minutes of total darkness in Luxor.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "روسيا تقول إن تحركات بولندا قرب كالينينغراد تهدف إلى تبرير زيادة الإنفاق العسكري.",
-          "src_ar": "العربية عاجل",
-          "en": "Russia says Poland's moves near Kaliningrad aim to justify higher military spending.",
-          "src_en": "Al Arabiya Breaking"
-        },
-        {
-          "ar": "إجلاء أكثر من 3600 شخص من مدينة في إقليم بابوا الإندونيسي المضطرب بعد أعمال شغب خلفت أكثر من 60 قتيلاً.",
-          "src_ar": "رويترز",
-          "en": "More than 3,600 people were evacuated from a city in Indonesia's restive Papua region after riots that left more than 60 people dead.",
-          "src_en": "Reuters"
+          "ar": "وزارة الدفاع الروسية: استهدفنا سفينة شحن بميناء بيفديني ومنشآت تابعة لمجمع التعدين في مقاطعة دنيبروبيتروفسك بأوكرانيا.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+          "en": "Russia's Defence Ministry: we targeted a cargo ship at the port of Pivdennyi and facilities of the mining complex in Ukraine's Dnipropetrovsk region.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
         }
       ]
     },
@@ -36,22 +30,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير التموين للعربية: مصر تستهدف زيادة توريدات القمح المحلي 17% الموسم المقبل.",
+          "ar": "انخفاض الناتج المحلي الإجمالي الحقيقي للسعودية 3.2% على أساس سنوي في الربع الثالث، بينما تنمو الأنشطة غير النفطية 2.8%.",
+          "src_ar": "سي إن بي سي عربية، العربية Business",
+          "en": "Saudi Arabia's real GDP falls 3.2% year on year in the third quarter, while non-oil activities grow 2.8%.",
+          "src_en": "CNBC Arabia, Al Arabiya Business"
+        },
+        {
+          "ar": "الفائض التجاري الصيني يلامس مستواه القياسي مع قفزة الصادرات 30% في نوفمبر، والواردات تسجل أسرع وتيرة نمو منذ أكثر من 5 سنوات.",
+          "src_ar": "سي إن بي سي عربية، العربية Business",
+          "en": "China's trade surplus nears its record level as exports jump 30% in November, while imports grow at their fastest pace in more than five years.",
+          "src_en": "CNBC Arabia, Al Arabiya Business"
+        },
+        {
+          "ar": "14.6 مليار درهم استثمارات «دييز» في مشاريع مناطقها الاقتصادية المستقبلية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "AED 14.6 billion in DIZ investments in its future economic zone projects.",
+          "src_en": "Emarat Al Youm"
+        },
+        {
+          "ar": "الصين تقترب من انتزاع صدارة ألمانيا في صناعة الآلات لأول مرة.",
           "src_ar": "العربية Business",
-          "en": "Egypt's supply minister tells Al Arabiya: Egypt targets a 17% increase in local wheat procurement next season.",
+          "en": "China is close to overtaking Germany in the machinery industry for the first time.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أسعار النفط تتراجع للجلسة الرابعة على التوالي وسط مؤشرات على تحسن الإمدادات هدأت المخاوف بشأن حركة الشحن عبر مضيق هرمز، وخام برنت يهبط 0.3% إلى 89.62 دولار للبرميل.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices fall for a fourth straight session as signs of improving supplies ease concerns over shipping through the Strait of Hormuz, with Brent crude down 0.3% at $89.62 a barrel.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "فوربس: ثروات المليارديرات العرب ترتفع بنحو 7% إلى 137.3 مليار دولار في 2026.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Forbes: the wealth of Arab billionaires rose about 7% to $137.3 billion in 2026.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -60,10 +60,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تقارير: الهلال السعودي يعد عرضاً بقيمة مليار دولار لضم فينيسيوس جونيور من ريال مدريد.",
-          "src_ar": "جلف نيوز",
-          "en": "Reports: Saudi Arabia's Al Hilal is preparing a $1 billion offer to sign Vinicius Junior from Real Madrid.",
-          "src_en": "Gulf News"
+          "ar": "قناة الأهلي تهاجم مهاجم الفريق الشاب أقطاي عبد الله بسبب احتفاله بخلع قميصه عقب تسجيله هدف الأحمر الثاني في أسكو دي كارا.",
+          "src_ar": "يلا كورة",
+          "en": "Al Ahly's channel criticises the club's young striker Aqtay Abdallah for taking off his shirt while celebrating his goal, the Red side's second against ASKO de Kara.",
+          "src_en": "Yallakora"
         }
       ]
     }
