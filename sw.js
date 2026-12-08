@@ -59,7 +59,7 @@ self.addEventListener('push', (event) => {
   let data = {};
   try { data = event.data ? event.data.json() : {}; } catch (e) {}
   const lang = data.lang === 'en' ? 'en' : 'ar';
-  const title = data.title || (lang === 'en' ? 'On The Hour News' : 'عالساعة نيوز');
+  const title = data.title || (lang === 'en' ? 'On The Hour News' : 'أخبار كل ساعة');
   event.waitUntil(self.registration.showNotification(title, {
     body: data.body || '',
     icon: '/icons/icon-192.png',
