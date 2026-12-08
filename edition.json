@@ -1,39 +1,51 @@
 {
-  "id": "2026-12-08T06:00",
+  "id": "2026-12-08T07:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ترامب: دمرنا البحرية والجيش والمؤسسة العسكرية الإيرانية ومعدل التضخم في إيران بلغ 301%، ولم نعد بحاجة إلى التعامل معها.",
+          "ar": "مصدر أمني حكومي أفغاني للجزيرة: جرحى في غارة نفذتها مقاتلات باكستانية استهدفت مبنى تابعاً للمخابرات في ولاية نيمروز غربي أفغانستان.",
           "src_ar": "الجزيرة عاجل",
-          "en": "Trump: We have destroyed Iran's navy, army and military establishment and inflation in Iran has reached 301%, and we no longer need to deal with it.",
+          "en": "An Afghan government security source tells Al Jazeera: people were wounded in a strike by Pakistani fighter jets that targeted an intelligence building in Nimroz province, western Afghanistan.",
           "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "الحكومة البريطانية تعلن أن قرار حظر استخدام منصات التواصل الاجتماعي لمن تقل أعمارهم عن 16 عاماً سيصبح سارياً اعتباراً من 26 ديسمبر.",
-          "src_ar": "الجزيرة",
-          "en": "The British government announces that its ban on social media use for under-16s will take effect on December 26.",
-          "src_en": "Al Jazeera"
+          "ar": "أبوظبي تستهدف أن تصبح حكومتها رائدة في الذكاء الاصطناعي بحلول 2027، مع 100 حالة استخدام فعلية و1200 خدمة حكومية مدعومة بالذكاء الاصطناعي.",
+          "src_ar": "جلف نيوز",
+          "en": "Abu Dhabi targets becoming AI-native in government by 2027, with 100 live use cases and 1,200 AI-powered government services.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "مشرعون أميركيون يتفقون على إلزام الطائرات بتقنية منع التصادم بعد حادث تحطم واشنطن.",
+          "ar": "مراهقون في نيويورك يواجهون اتهامات بالقتل بعد الاعتداء على رجل صيني في مترو الأنفاق توفي لاحقاً متأثراً بإصابته.",
           "src_ar": "رويترز",
-          "en": "US lawmakers agree to require anti-collision technology on planes after the Washington crash.",
+          "en": "New York City teenagers face murder charges after assaulting a Chinese man on the subway who later died of his injuries.",
           "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "أسعار الذهب تستقر عند 3780.29 دولار للأونصة في التعاملات الآسيوية بعد أن لامست أعلى مستوياتها في أكثر من شهر.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Gold prices steady at $3,780.29 an ounce in Asian trading after touching their highest levels in more than a month.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "المغرب يعلن تجاوز نسبة ملء السدود 65% بمخزون مائي يبلغ نحو 11 مليار متر مكعب بعد سنوات من الجفاف.",
-          "src_ar": "الجزيرة",
-          "en": "Morocco announces that dam fill levels have exceeded 65%, with water reserves of about 11 billion cubic metres, after years of drought.",
-          "src_en": "Al Jazeera"
+          "ar": "رئيس قسم البطاريات في تسلا يغادر شركة السيارات الكهربائية، وفق بلومبرغ.",
+          "src_ar": "رويترز",
+          "en": "Tesla's battery chief leaves the electric carmaker, according to Bloomberg.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -42,16 +54,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مدرب حراس سابق لبرشلونة يحذر عبر يلا كورة من خطورة تكرار تغيير الأجهزة الفنية في الكرة المصرية، بعد أن طالت الظاهرة القطبين الأهلي والزمالك.",
+          "ar": "أمين صندوق الزمالك حسام المندوه يكشف عن خطة لدخول مساهمين في شركة كرة القدم بالنادي تُعرض على الجمعية العمومية الثلاثاء، ويصف القرار بالتاريخي والمصيري.",
           "src_ar": "يلا كورة",
-          "en": "A former Barcelona goalkeeping coach warns via Yallakora of the danger of repeated changes of coaching staff in Egyptian football, after the phenomenon reached the two giants Al Ahly and Zamalek.",
+          "en": "Zamalek treasurer Hossam El-Mandouh reveals a plan for investors to enter the club's football company, to be presented to the general assembly on Tuesday, describing the decision as historic and fateful.",
           "src_en": "Yallakora"
-        },
-        {
-          "ar": "متسابقان يتوقفان لمساعدة زميلهما بعد انهياره قرب خط النهاية في ماراثون بولاية كاليفورنيا الأميركية.",
-          "src_ar": "الجزيرة",
-          "en": "Two runners stop to help a fellow competitor after he collapsed near the finish line of a marathon in the US state of California.",
-          "src_en": "Al Jazeera"
         }
       ]
     }
