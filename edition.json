@@ -1,39 +1,39 @@
 {
-  "id": "2026-12-08T14:00",
+  "id": "2026-12-08T15:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "برنامج الجينوم الإماراتي يطلق التقارير الجينومية الشخصية لـ900 ألف مشارك، ضمن أكبر مبادرة من نوعها عالمياً.",
-          "src_ar": "وام",
-          "en": "The Emirati Genome Program launches personal genomic reports for 900,000 participants, in the largest initiative of its kind worldwide.",
-          "src_en": "WAM"
+          "ar": "فلاي دبي توقع اتفاقية تأكيد مع إيرباص لطلبيتها السابقة لشراء 150 طائرة من طراز A321neo بقيمة 24 مليار دولار.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "flydubai signs a confirmation agreement with Airbus for its previous order of 150 A321neo aircraft valued at $24 billion.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "هجمات روسية ليلية تستهدف البنية التحتية للطاقة في مقاطعات أوكرانية، وتتسبب بانقطاع الكهرباء عن أكثر من 250 تجمعاً سكانياً.",
+          "ar": "حكومة الإمارات تصدر مرسوماً بقانون اتحادي في شأن تنظيم استخدام أنظمة الذكاء الاصطناعي في الجهات الاتحادية.",
+          "src_ar": "وام، الإمارات اليوم، جلف نيوز",
+          "en": "The UAE government issues a federal decree-law regulating the use of artificial intelligence systems in federal entities.",
+          "src_en": "WAM, Emirates Today, Gulf News"
+        },
+        {
+          "ar": "الكرملين: اعتزام ألمانيا تزويد أوكرانيا بمعلومات استخباراتية لشن ضربات على الأراضي الروسية خطوة عدائية، وستأخذها موسكو في الحسبان.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+          "en": "The Kremlin: Germany's intention to supply Ukraine with intelligence to strike Russian territory is a hostile step that Moscow will take into account.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
+        },
+        {
+          "ar": "الرئيس اللبناني جوزيف عون يوقع مرسوم إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي.",
           "src_ar": "الجزيرة",
-          "en": "Overnight Russian attacks target energy infrastructure in Ukrainian regions, cutting power to more than 250 populated areas.",
+          "en": "Lebanese President Joseph Aoun signs a decree referring the Dahr al-Baidar explosives case to the Judicial Council.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رئيس الحكومة اللبنانية نواف سلام يصف احتجاجات مناصري حزب الله بأعمال شغب، مع تسجيل 115 جريحاً من الجيش والقوى الأمنية.",
-          "src_ar": "الجزيرة",
-          "en": "Lebanese Prime Minister Nawaf Salam describes protests by Hezbollah supporters as rioting, with 115 injured among the army and security forces.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "باكستان تعلن مقتل أكثر من 36 شخصاً وصفتهم بـ«الإرهابيين» في غارات جوية على أفغانستان.",
-          "src_ar": "سكاي نيوز عربية-عاجل، رويترز",
-          "en": "Pakistan announces it killed more than 36 people it described as \"terrorists\" in airstrikes on Afghanistan.",
-          "src_en": "Sky News Arabia Breaking, Reuters"
         }
       ]
     },
@@ -42,21 +42,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تعتزم طرح ما يصل إلى 10 شركات حكومية في البورصة خلال العام المقبل، بحسب وزير الاستثمار والتجارة الخارجية.",
-          "src_ar": "الشرق بلومبرغ مصر، العربية Business، العربية مصر",
-          "en": "Egypt plans to list up to 10 state-owned companies on the stock exchange next year, according to the investment and foreign trade minister.",
-          "src_en": "Asharq Bloomberg Egypt, Al Arabiya Business, Al Arabiya Egypt"
+          "ar": "البنك المركزي المصري: صافي الاحتياطيات الأجنبية يرتفع إلى 57.57 مليار دولار في نوفمبر، من 57.5 مليار دولار في أكتوبر.",
+          "src_ar": "الشرق بلومبرغ مصر، سي إن بي سي عربية، رويترز، العربية مصر",
+          "en": "Egypt's central bank: net foreign reserves rise to $57.57 billion in November, from $57.5 billion in October.",
+          "src_en": "Asharq Bloomberg Egypt, CNBC Arabia, Reuters, Al Arabiya Egypt"
         },
         {
-          "ar": "الجنيه المصري يواصل التراجع إلى مستوى قياسي، والدولار يتجاوز 54 جنيهاً في تعاملات جميع البنوك.",
-          "src_ar": "الشرق بلومبرغ مصر، العربية مصر",
-          "en": "The Egyptian pound keeps falling to a record low, with the dollar trading above 54 pounds across all banks.",
-          "src_en": "Asharq Bloomberg Egypt, Al Arabiya Egypt"
+          "ar": "إياتا: توقعات بتراجع صافي الأرباح المجمعة لقطاع الطيران العالمي خلال العامين الحالي والمقبل.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "IATA: global airline industry combined net profits are expected to fall this year and next.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "إنتاج أوبك يتراجع بواقع 610 آلاف برميل يومياً خلال نوفمبر.",
+          "ar": "وزارة الصناعة المصرية تطلق مبادرة لتمويل إنشاء طاقة شمسية على أسطح المصانع.",
           "src_ar": "العربية Business",
-          "en": "OPEC output falls by 610,000 barrels per day in November.",
+          "en": "Egypt's industry ministry launches an initiative to finance solar power installations on factory rooftops.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -66,15 +66,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الجمعية العمومية العادية لنادي الزمالك تجتمع لمناقشة ميزانية النادي.",
+          "ar": "الجنوب إفريقي بيرسي تاو، لاعب الأهلي السابق، يعود إلى صفوف صنداونز.",
           "src_ar": "في الجول",
-          "en": "Zamalek's ordinary general assembly convenes to discuss the club's budget.",
+          "en": "South Africa's Percy Tau, the former Al Ahly player, returns to Sundowns.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "الصومالي عمر أرتان يصبح أول حكم إفريقي يدير مباراة في مرحلة الدوري بإحدى المسابقات الأوروبية.",
+          "ar": "ديكلان رايس يوقع عقداً طويل الأمد مع آرسنال.",
           "src_ar": "في الجول",
-          "en": "Somalia's Omar Artan becomes the first African referee to take charge of a match in the league stage of a European competition.",
+          "en": "Declan Rice signs a new long-term contract with Arsenal.",
           "src_en": "FilGoal"
         }
       ]
