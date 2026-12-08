@@ -1,27 +1,39 @@
 {
-  "id": "2026-12-08T10:00",
+  "id": "2026-12-08T11:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر تستعد لكسوف كلي نادر للشمس في 2027، يوفر أكثر من 6 دقائق من الظلام التام في الأقصر.",
-          "src_ar": "جلف نيوز",
-          "en": "Egypt gears up for a rare total solar eclipse in 2027, offering over six minutes of total darkness in Luxor.",
-          "src_en": "Gulf News"
+          "ar": "ناقلة غاز قطرية تشتعل في مضيق هرمز بعد تعرضها لهجوم.",
+          "src_ar": "العربية Business",
+          "en": "A Qatari gas tanker catches fire in the Strait of Hormuz after coming under attack.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "وزارة الدفاع الروسية: استهدفنا سفينة شحن بميناء بيفديني ومنشآت تابعة لمجمع التعدين في مقاطعة دنيبروبيتروفسك بأوكرانيا.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-          "en": "Russia's Defence Ministry: we targeted a cargo ship at the port of Pivdennyi and facilities of the mining complex in Ukraine's Dnipropetrovsk region.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
+          "ar": "ترمب يشترط حصول أميركا على الأموال لمواصلة تمويل أوكرانيا، ويعلن أن إيران وصلت إلى «نهاية الطريق».",
+          "src_ar": "العربية Business",
+          "en": "Trump conditions continued funding for Ukraine on America getting the money, and declares that Iran has reached the end of the road.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "انطلاق أعمال مؤتمر الأمم المتحدة للمياه في أبوظبي باستضافة مشتركة بين الإمارات والسنغال، وخالد بن محمد بن زايد يؤكد مواصلة الاستثمار في تكنولوجيا الذكاء الاصطناعي لتعزيز الاستدامة المائية.",
+          "src_ar": "سكاي نيوز عربية-عاجل، رويترز، وام",
+          "en": "The UN Water Conference opens in Abu Dhabi, co-hosted by the UAE and Senegal, with Khaled bin Mohamed bin Zayed affirming continued investment in AI technology to strengthen water sustainability.",
+          "src_en": "Sky News Arabia Breaking, Reuters, WAM"
+        },
+        {
+          "ar": "سترة مايكل جاكسون الشهيرة في «ثريلر» تُباع بـ13 مليون دولار في مزاد بأبوظبي، محققة رقماً قياسياً جديداً.",
+          "src_ar": "جلف نيوز",
+          "en": "Michael Jackson's iconic Thriller jacket fetches $13 million at an Abu Dhabi auction, setting a new record.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -30,27 +42,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "انخفاض الناتج المحلي الإجمالي الحقيقي للسعودية 3.2% على أساس سنوي في الربع الثالث، بينما تنمو الأنشطة غير النفطية 2.8%.",
-          "src_ar": "سي إن بي سي عربية، العربية Business",
-          "en": "Saudi Arabia's real GDP falls 3.2% year on year in the third quarter, while non-oil activities grow 2.8%.",
-          "src_en": "CNBC Arabia, Al Arabiya Business"
+          "ar": "مسؤول لـ«الشرق بلومبرغ»: مصر جمعت أكثر من 3 مليارات جنيه (56 مليون دولار) من بيع وحدات في برجين.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "An official tells Asharq Bloomberg: Egypt collected more than 3 billion pounds ($56 million) from selling units in two towers.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "الفائض التجاري الصيني يلامس مستواه القياسي مع قفزة الصادرات 30% في نوفمبر، والواردات تسجل أسرع وتيرة نمو منذ أكثر من 5 سنوات.",
-          "src_ar": "سي إن بي سي عربية، العربية Business",
-          "en": "China's trade surplus nears its record level as exports jump 30% in November, while imports grow at their fastest pace in more than five years.",
-          "src_en": "CNBC Arabia, Al Arabiya Business"
-        },
-        {
-          "ar": "14.6 مليار درهم استثمارات «دييز» في مشاريع مناطقها الاقتصادية المستقبلية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "AED 14.6 billion in DIZ investments in its future economic zone projects.",
-          "src_en": "Emarat Al Youm"
-        },
-        {
-          "ar": "الصين تقترب من انتزاع صدارة ألمانيا في صناعة الآلات لأول مرة.",
+          "ar": "انكماش الاقتصاد الياباني 0.2% خلال الربع الثالث على أساس فصلي.",
           "src_ar": "العربية Business",
-          "en": "China is close to overtaking Germany in the machinery industry for the first time.",
+          "en": "Japan's economy shrinks 0.2% in the third quarter on a quarterly basis.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "«بينانس» تنقل بيتكوين بقيمة 15 مليار دولار وسط تهديدات الحوسبة الكمية.",
+          "src_ar": "العربية Business",
+          "en": "Binance moves $15 billion worth of bitcoin amid quantum computing threats.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -60,9 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قناة الأهلي تهاجم مهاجم الفريق الشاب أقطاي عبد الله بسبب احتفاله بخلع قميصه عقب تسجيله هدف الأحمر الثاني في أسكو دي كارا.",
+          "ar": "إشبيلية يكتسح مالاجا بسداسية في الدوري الإسباني.",
           "src_ar": "يلا كورة",
-          "en": "Al Ahly's channel criticises the club's young striker Aqtay Abdallah for taking off his shirt while celebrating his goal, the Red side's second against ASKO de Kara.",
+          "en": "Sevilla thrash Malaga 6-0 in the Spanish league.",
           "src_en": "Yallakora"
         }
       ]
