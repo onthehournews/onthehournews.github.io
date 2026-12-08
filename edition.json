@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-08T04:00",
+  "id": "2026-12-08T05:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الأرصاد الجوية المصرية تحذر من تكوّن شبورة مائية خلال الساعات الأولى من صباح الثلاثاء على عدد من الطرق الزراعية والسريعة.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's meteorological authority warns of water fog forming in the early hours of Tuesday morning on a number of agricultural and highway roads.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزارة الخزانة الأميركية ترفع العقوبات عن 8 ناقلات مرتبطة بإيران وجماعات موالية لها، في خطوة تمهد محتملة لإعادة تدويرها.",
+          "src_ar": "سي إن بي سي عربية، رويترز",
+          "en": "The US Treasury lifts sanctions on eight tankers linked to Iran and groups loyal to it, in a potential prelude to recycling them.",
+          "src_en": "CNBC Arabia, Reuters"
         },
         {
-          "ar": "سي إن إن عن مسؤولين أميركيين: القوات الأميركية تلقت أوامر بإلغاء عمليات ضد إيران قبل أيام من تنفيذها، بعد أن استعدت لشن عمليات قتالية واسعة.",
-          "src_ar": "الجزيرة عاجل، سكاي نيوز عربية-عاجل",
-          "en": "CNN, citing US officials: US forces received orders to cancel operations against Iran days before carrying them out, after preparing to launch wide-ranging combat operations.",
-          "src_en": "Al Jazeera Breaking, Sky News Arabia Breaking"
+          "ar": "حكومات تجتمع في أبوظبي هذا الأسبوع لوضع خطة لاستجابة عالمية مستدامة لأزمة انعدام الأمن المائي، في ثالث مؤتمر من نوعه.",
+          "src_ar": "رويترز",
+          "en": "Governments meet in Abu Dhabi this week to draw up a plan for a sustainable global response to the water security crisis, in the third conference of its kind.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "سي إن إن عن مسؤولين أميركيين: إيران لا تقترب من الاستسلام والقوات الأميركية تعاني من الاستنزاف، وقائد القيادة المركزية كلف فريقه بإعداد تصورات لما قد يشكل نصراً في الحرب مع إيران.",
+          "ar": "القوات الحكومية اليمنية تعلن استهداف مواقع للحوثيين في جنوب وغرب محافظة مأرب بالمدفعية والمسيّرات.",
           "src_ar": "الجزيرة عاجل",
-          "en": "CNN, citing US officials: Iran is nowhere near surrender and US forces are suffering attrition, and the Central Command chief has tasked his team with drawing up scenarios for what victory in the war with Iran would look like.",
+          "en": "Yemeni government forces announce targeting Houthi sites in southern and western Marib province with artillery and drones.",
           "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "الدول الأعضاء في المحكمة الجنائية الدولية تعتمد قراراً لمحاولة تخفيف العقوبات الأميركية المفروضة عليها أو تأجيلها.",
-          "src_ar": "رويترز",
-          "en": "ICC member states adopt a resolution to try to mitigate or delay the US sanctions imposed on the court.",
-          "src_en": "Reuters"
+          "ar": "مسؤولان عسكريان أميركيان يشاركان في أكبر معرض جوي في الصين بمدينة تشوهاي، والجيش الأميركي يقول إن المشاركة تهدف لدعم الاستقرار الاستراتيجي مع بكين.",
+          "src_ar": "العربية عاجل",
+          "en": "Two US military officials take part in China's biggest airshow in the city of Zhuhai, and the US Army says the participation aims to support strategic stability with Beijing.",
+          "src_en": "Al Arabiya Breaking"
+        },
+        {
+          "ar": "الرئيس الأميركي يخطط لاستخدام جزء من تسوية مالية مع تيك توك بقيمة 400 مليون دولار لتمويل بناء قوس نصر.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The US president plans to use part of a $400 million financial settlement with TikTok to fund the building of a triumphal arch.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -42,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الإمارات للألمنيوم تستعيد كامل الطاقة الإنتاجية لمصفاة الطويلة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Emirates Global Aluminium restores the full production capacity of the Al Taweelah refinery.",
-          "src_en": "Emarat Al Youm"
+          "ar": "ترامب: سأكون مستاءً إذا رفع الاحتياطي الفيدرالي الأميركي أسعار الفائدة.",
+          "src_ar": "العربية عاجل",
+          "en": "Trump: I will be displeased if the US Federal Reserve raises interest rates.",
+          "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "استطلاع لرويترز/إبسوس يظهر تحسناً طفيفاً في ثقة الأميركيين بإدارة الرئيس ترامب للشؤون الاقتصادية.",
-          "src_ar": "رويترز",
-          "en": "A Reuters/Ipsos poll shows a slight improvement in Americans' confidence in President Trump's handling of economic matters.",
-          "src_en": "Reuters"
+          "ar": "مؤشر نيكاي الياباني يفتتح تعاملات الثلاثاء على تراجع بنحو 0.95% وسط استمرار الضغوط على أسهم التكنولوجيا.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Japan's Nikkei index opens Tuesday's trading down about 0.95% amid continued pressure on technology stocks.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -60,9 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر داخل نادي الزمالك ينفي ما تردد عن عدم حصول لاعبي الفريق على بدل السفر خلال الرحلات الخارجية في البطولات الأفريقية.",
+          "ar": "قناة الأهلي تهاجم مهاجم الفريق الشاب أقطاي عبد الله بسبب احتفاله بخلع قميصه عقب تسجيله هدف الأحمر الثاني في مرمى أسكو دي كارا.",
           "src_ar": "يلا كورة",
-          "en": "A source inside Zamalek denies reports that the team's players did not receive travel allowances during away trips in African competitions.",
+          "en": "Al Ahly's channel criticises the team's young striker Aqtay Abdallah for taking off his shirt while celebrating after scoring the Red side's second goal against ASKO de Kara.",
           "src_en": "Yallakora"
         }
       ]
