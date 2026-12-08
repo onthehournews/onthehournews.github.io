@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-08T20:00",
+  "id": "2026-12-08T21:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية اليوناني: أثينا ستبدأ محادثات فنية مع مصر خلال الأشهر المقبلة لتوسيع حدود المنطقة الاقتصادية الخالصة بين البلدين في البحر المتوسط.",
-          "src_ar": "رويترز",
-          "en": "Greece's foreign minister: Athens will begin technical talks with Egypt in the coming months to expand the exclusive economic zone boundary between the two countries in the Mediterranean.",
-          "src_en": "Reuters"
+          "ar": "مصر تدين بأشد العبارات استهداف ناقلة الغاز الطبيعي المسال «أم صلال» التابعة لشركة قطر لنقل الغاز، وتؤكد أن الاعتداء يمثل انتهاكاً صارخاً لقواعد القانون الدولي وميثاق الأمم المتحدة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt condemns in the strongest terms the targeting of the LNG carrier Umm Salal, owned by Qatar's gas transport company, affirming that the attack is a flagrant violation of international law and the UN Charter.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "السلطات الأوكرانية: الهجمات الروسية اليوم أسفرت عن مقتل ما لا يقل عن 4 أشخاص في أنحاء أوكرانيا، وانقطاع الكهرباء عن مدينة دنيبرو وأجزاء من المناطق المحيطة بها وعن مدينة تشرنيهيف.",
-          "src_ar": "سكاي نيوز عربية-عاجل، مركز الأخبار",
-          "en": "Ukrainian authorities: today's Russian attacks killed at least 4 people across Ukraine and cut power to the city of Dnipro and surrounding areas, and to the city of Chernihiv.",
-          "src_en": "Sky News Arabia Breaking, News Center"
+          "ar": "رئيس الوزراء الفرنسي سيباستيان ليكورنو يستخدم صلاحية دستورية خاصة لتمرير مشروع قانون الضمان الاجتماعي لعام 2027 عبر الجمعية الوطنية دون تصويت، والحزب الاشتراكي يعلن عزمه تقديم مذكرة لحجب الثقة عن الحكومة.",
+          "src_ar": "سي إن بي سي عربية، الجزيرة",
+          "en": "French Prime Minister Sébastien Lecornu uses a special constitutional power to pass the 2027 social security bill through the National Assembly without a vote, and the Socialist Party says it will file a no-confidence motion against the government.",
+          "src_en": "CNBC Arabia, Al Jazeera"
         },
         {
-          "ar": "القوات المسلحة اليمنية: تنفيذ 1124 عملية استهداف ضد ميليشيا الحوثي خلال الساعات الماضية، بينها 34 غارة جوية و40 ضربة بالطيران المسيّر، وتحييد 249 من قيادات وعناصر الميليشيا.",
-          "src_ar": "الجزيرة عاجل، العربية عاجل",
-          "en": "Yemen's armed forces: 1,124 targeting operations against the Houthi militia carried out in the past hours, including 34 airstrikes and 40 drone strikes, with 249 militia leaders and members neutralized.",
-          "src_en": "Al Jazeera Breaking, Al Arabiya Breaking"
-        },
-        {
-          "ar": "وزير الخارجية الإيراني عباس عراقجي يصل إلى العاصمة العراقية بغداد.",
-          "src_ar": "العربية عاجل، الجزيرة",
-          "en": "Iranian Foreign Minister Abbas Araghchi arrives in the Iraqi capital Baghdad.",
-          "src_en": "Al Arabiya Breaking, Al Jazeera"
+          "ar": "الجيش السوداني يعلن إرسال تعزيزات عسكرية إلى قيادة الفرقة الرابعة مشاة بالدمازين في إقليم النيل الأزرق.",
+          "src_ar": "الجزيرة",
+          "en": "Sudan's army announces sending military reinforcements to the 4th Infantry Division command in Damazin, Blue Nile state.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,22 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الاحتياطي الأجنبي لمصر يسجل مستوى قياسياً جديداً في نوفمبر عند 57.57 مليار دولار، بينما انخفض صافي الأصول الأجنبية 11 مليار دولار إلى أدنى مستوى في 14 شهراً.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's foreign reserves hit a new record of $57.57 billion in November, while net foreign assets fell by $11 billion to a 14-month low.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أسعار البطاطس في مصر تقفز 125% في أسبوع إلى أكثر من 45 جنيهاً للكيلوغرام مع تراجع المعروض وزيادة تكاليف النقل، ونقيب الفلاحين يتوقع تراجعها إلى 15 جنيهاً بنهاية ديسمبر.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Potato prices in Egypt jump 125% in a week to more than 45 pounds per kilogram as supply falls and transport costs rise, and the farmers' union head expects them to fall back to 15 pounds by the end of December.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "معهد التمويل الدولي: الدين العالمي ارتفع بأكثر من 6 تريليونات دولار في الربع الثالث إلى مستوى قياسي بلغ 372 تريليون دولار، مع تنافس الحكومات والشركات المرتبطة بالذكاء الاصطناعي على جذب رؤوس الأموال.",
+          "ar": "مصر تسند 27 منطقة للتنقيب عن الذهب والفوسفات إلى 11 شركة.",
           "src_ar": "العربية Business",
-          "en": "The Institute of International Finance: global debt rose by more than $6 trillion in the third quarter to a record $372 trillion, as governments and AI-linked companies compete for capital.",
+          "en": "Egypt awards 27 gold and phosphate exploration areas to 11 companies.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "رويترز عن مصادر: الصين توافق على أول شحنة غاليوم للولايات المتحدة منذ 2023.",
-          "src_ar": "رويترز",
-          "en": "Reuters, citing sources: China approves its first gallium shipment to the United States since 2023.",
-          "src_en": "Reuters"
+          "ar": "وزارة العدل الأميركية توجه اتهامات لشركة «ميغاسبيد» وثلاثة أشخاص بتسهيل تحويل تكنولوجيا ذكاء اصطناعي من إنفيديا إلى الصين في انتهاك لقوانين التصدير الأميركية.",
+          "src_ar": "رويترز، العربية Business",
+          "en": "The US Justice Department charges Megaspeed and three people with facilitating the diversion of Nvidia AI technology to China in violation of US export control laws.",
+          "src_en": "Reuters, Al Arabiya Business"
         }
       ]
     },
@@ -66,16 +60,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الاتحاد السعودي لكرة القدم يمدد عقد مدرب المنتخب الأول يوريوس دونيس حتى عام 2030.",
-          "src_ar": "في الجول، beIN سبورتس",
-          "en": "The Saudi Arabian Football Federation extends first-team coach Yurius Donis's contract until 2030.",
-          "src_en": "FilGoal, beIN Sports"
+          "ar": "أحمد ياسر ريان يسجل ثنائية في مرمى الجونة ضمن منافسات الدوري المصري.",
+          "src_ar": "في الجول",
+          "en": "Ahmed Yasser Rayan scores a brace against El Gouna in the Egyptian league.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "ريال مدريد يسعى الليلة لكسر عقدة أرسنال بعد 4 مباريات متتالية بلا فوز بينهما في دوري أبطال أوروبا.",
-          "src_ar": "يلا كورة",
-          "en": "Real Madrid looks tonight to end its Arsenal hoodoo after four straight winless meetings in the Champions League.",
-          "src_en": "Yallakora"
+          "ar": "محمد حمدي خارج حسابات الزمالك أمام المصري في الدوري المصري.",
+          "src_ar": "في الجول",
+          "en": "Mohamed Hamdy is out of Zamalek's plans for the Egyptian league match against Al Masry.",
+          "src_en": "FilGoal"
         }
       ]
     }
