@@ -1,32 +1,44 @@
 {
-  "id": "2026-12-08T16:00",
+  "id": "2026-12-08T17:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "التحالف: تعرض محطة الغاز الأهلية في خميس مشيط لاستهداف بمسيّرة أطلقتها الميليشيا الحوثية، و4 إصابات بتقديرات أولية.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، جلف نيوز",
-          "en": "The Coalition: the civilian gas station in Khamis Mushait was targeted by a drone launched by the Houthi militia, with 4 injuries in initial estimates.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Gulf News"
+          "ar": "مصادر من صنعاء: سماع دوي انفجارات في العاصمة اليمنية.",
+          "src_ar": "العربية عاجل",
+          "en": "Sources from Sanaa: explosions heard in the Yemeni capital.",
+          "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "مسؤول في البحرية الأمريكية يفيد بتسجيل 14 حالة انتحار و124 محاولة انتحار بين أفراد القوات الأمريكية على متن السفن المشاركة في الحرب على إيران.",
+          "ar": "التحالف: الدفاع الجوي يعترض ويدمر طائرة مسيّرة أطلقتها الميليشيا الحوثية باتجاه المنطقة الغربية.",
           "src_ar": "الجزيرة",
-          "en": "A US Navy official reports 14 suicides and 124 suicide attempts among American personnel aboard ships taking part in the war on Iran.",
+          "en": "The Coalition: air defenses intercept and destroy a drone launched by the Houthi militia toward the western region.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حاكم منطقة فينيتسا الأوكرانية: مقتل 3 أشخاص في هجوم روسي على المنطقة.",
+          "ar": "أحمد بن محمد يطلق حملة \"فيلمك من دبي\" وبرنامج حوافز دبي للإنتاج تحت مظلة مجلس دبي للإعلام.",
+          "src_ar": "مكتب دبي الإعلامي، الإمارات اليوم",
+          "en": "Ahmed bin Mohammed launches the \"Film in Dubai\" campaign and Dubai's production rebate programme under the Dubai Media Council.",
+          "src_en": "Dubai Media Office, UAE Today"
+        },
+        {
+          "ar": "مرشح حزب البديل من أجل ألمانيا أولريش زيغموند يفوز برئاسة حكومة ساكسونيا-أنهالت في تصويت برلماني، ليتمكن الحزب من تشكيل أول حكومة ولاية يمينية متطرفة في ألمانيا منذ الحرب العالمية الثانية.",
+          "src_ar": "رويترز",
+          "en": "AfD candidate Ulrich Siegmund wins the premiership of Saxony-Anhalt in a parliamentary vote, allowing the party to form Germany's first far-right state government since World War Two.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الوزير اللبناني فادي مكي: نتفهم هواجز حزب الله، وملف متفجرات ضهر البيدر يجب أن يعالج ضمن القانون وعلى طاولة الحوار.",
           "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "The governor of Ukraine's Vinnytsia region: three people killed in a Russian attack on the region.",
+          "en": "Lebanese minister Fadi Makki: we understand Hezbollah's concerns, and the Dahr al-Baidar explosives file must be handled within the law and at the dialogue table.",
           "src_en": "Sky News Arabia Breaking"
         }
       ]
@@ -36,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "صافي الأصول الأجنبية لبنوك مصر يفقد 7.2 مليار دولار في أكتوبر مع خروج جزئي للأجانب.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian banks' net foreign assets lose $7.2 billion in October amid a partial exit by foreigners.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "الاتحاد الأوروبي يعتزم الكشف عن خطط لتقليص اعتماده على الإمدادات الحيوية من الصين.",
-          "src_ar": "رويترز",
-          "en": "The European Union plans to unveil plans to curb its reliance on critical supplies from China.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "استطلاع الفيدرالي في نيويورك: توقعات التضخم الأمريكي تتراجع.",
+          "ar": "الرئيس التنفيذي لشفرون: تزايد الهجمات في مضيق هرمز خلال الفترة الأخيرة.",
           "src_ar": "العربية Business",
-          "en": "New York Fed survey: US inflation expectations decline.",
+          "en": "Chevron's CEO: attacks in the Strait of Hormuz have increased recently.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "مساهمو بنك أبوظبي الأول يوافقون على إصدار حقوق أولوية بقيمة 15 مليار درهم لتسريع النمو.",
+          "src_ar": "العربية Business",
+          "en": "First Abu Dhabi Bank shareholders approve a 15 billion dirham rights issue to accelerate growth.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "الولايات المتحدة تهدد بفرض رسوم جمركية تصل إلى 35% على فيتنام.",
+          "src_ar": "الجزيرة",
+          "en": "The United States threatens to impose tariffs of up to 35% on Vietnam.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر من بيراميدز: لم نطلب حكاماً أجانب لمواجهات القطبين منذ عامين.",
+          "ar": "برشلونة يستضيف مانشستر سيتي الليلة في دوري أبطال أوروبا بسجل قوي أمام الأندية الإنجليزية على أرضه: هزيمة واحدة في 27 مباراة.",
           "src_ar": "في الجول",
-          "en": "A Pyramids source: we have not asked for foreign referees for the Cairo giants' matches in two years.",
+          "en": "Barcelona host Manchester City tonight in the Champions League with a strong home record against English clubs: one defeat in 27 matches.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "ريال مدريد يعلن خضوع رئيسه فلورنتينو بيريز لعملية جراحية، وسيغيب عن المكاتب لفترة تتراوح بين أسبوعين وثلاثة للتعافي.",
-          "src_ar": "في الجول",
-          "en": "Real Madrid announce president Florentino Perez has undergone surgery and will be away from the offices for two to three weeks to recover.",
-          "src_en": "FilGoal"
+          "ar": "فيفا يعلن إيقاف قيد جديداً ضد الزمالك بسبب مستحقات قدرها 25 ألف فرنك سويسري مرتبطة بقضية مدربه السابق كريستيان جروس، لتصل القضايا إلى 5.",
+          "src_ar": "يلا كورة",
+          "en": "FIFA announces a new registration ban against Zamalek over dues of 25,000 Swiss francs linked to the case of former coach Christian Gross, bringing the total cases to 5.",
+          "src_en": "Yallakora"
         }
       ]
     }
