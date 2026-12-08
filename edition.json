@@ -1,45 +1,33 @@
 {
-  "id": "2026-12-08T12:00",
+  "id": "2026-12-08T13:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الصحة: التأمين الصحي الشامل في مصر يستهدف تغطية 27.7 مليون مواطن بحلول 2030.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's health minister: the comprehensive health insurance system targets covering 27.7 million citizens by 2030.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الحكومة الإيرانية تعلن يوم الأربعاء عطلة رسمية بسبب نقص إمدادات الوقود وتفشي الإنفلونزا.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+          "en": "The Iranian government declares Wednesday an official holiday due to fuel supply shortages and the spread of influenza.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
         },
         {
-          "ar": "قطر تدين بأشد العبارات استهداف إيران لناقلة الغاز القطرية «أم صلال»، وتصفه بالتصعيد الخطير الذي يقوض جهود خفض التصعيد، وتحتفظ بحقها في اتخاذ كل التدابير اللازمة لحماية أمنها ومصالحها.",
-          "src_ar": "العربية عاجل، الجزيرة، سكاي نيوز عربية-عاجل",
-          "en": "Qatar condemns in the strongest terms Iran's targeting of the Qatari gas tanker Umm Salal, calling it a dangerous escalation that undermines de-escalation efforts, and reserves its right to take all necessary measures to protect its security and interests.",
-          "src_en": "Al Arabiya Breaking, Al Jazeera, Sky News Arabia Breaking"
+          "ar": "المتحدث باسم الحرس الثوري الإيراني حسين محبي: القوات الإيرانية تمكنت من فرض سيطرتها على مضيق هرمز.",
+          "src_ar": "الجزيرة",
+          "en": "Iranian Revolutionary Guards spokesman Hossein Mohebi: Iranian forces have managed to impose their control over the Strait of Hormuz.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "بحرية الجيش الإيراني: حريق في ناقلة نفط «مخالفة» بعد اصطدامها بلغم بحري شرقي مضيق هرمز فجر اليوم.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "The Iranian army's navy: a fire broke out in a violating oil tanker after it hit a naval mine east of the Strait of Hormuz at dawn today.",
-          "src_en": "Al Jazeera Breaking"
-        },
-        {
-          "ar": "رويترز عن مصادر: خبراء صينيون ركبوا معدات متطورة في مصنع إيراني تديره شركة طيران وفضاء خاضعة لعقوبات أميركية ومرتبطة بالقوات المسلحة، لتعويض قدرات تصنيع تضررت في حرب 2025.",
-          "src_ar": "رويترز",
-          "en": "Reuters, citing sources: Chinese engineers installed sophisticated machinery at an Iranian factory run by a US-sanctioned aerospace company linked to the armed forces, replacing manufacturing capabilities damaged in the 2025 war.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "مقتل 10 أشخاص وإصابة 45 في انقلاب حافلة ركاب جنوبي المغرب.",
-          "src_ar": "جلف نيوز",
-          "en": "Ten people were killed and 45 injured when a passenger bus overturned in southern Morocco.",
-          "src_en": "Gulf News"
+          "ar": "«جي 42» تستكمل مرحلة إنشائية رئيسية في مجمّع الذكاء الاصطناعي الإماراتي - الأمريكي.",
+          "src_ar": "وام",
+          "en": "G42 completes a major construction phase in the UAE-US artificial intelligence complex.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -48,15 +36,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تستهدف رفع تجارتها مع أفريقيا بنسبة 212.5% إلى 30 مليار دولار.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt targets raising its trade with Africa by 212.5% to $30 billion.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "الإنتاج الصناعي في ألمانيا يسجل أكبر تراجع له منذ عامين ونصف، منخفضاً 2.8% خلال أكتوبر.",
+          "src_ar": "العربية Business، سي إن بي سي عربية",
+          "en": "Germany's industrial output records its biggest drop in two and a half years, falling 2.8% in October.",
+          "src_en": "Al Arabiya Business, CNBC Arabia"
         },
         {
-          "ar": "واردات الصين من النفط الخام في نوفمبر تعود إلى مستويات ما قبل الحرب.",
+          "ar": "رويترز: روسيا أعدت تعديلاً قانونياً يسمح لإلفيرا نابيولينا بالبقاء على رأس البنك المركزي.",
+          "src_ar": "رويترز",
+          "en": "Reuters: Russia has prepared a legal change that would allow Elvira Nabiullina to stay on as central bank chief.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الأصول الاحتياطية للبنك المركزي السعودي ترتفع خلال نوفمبر إلى نحو 1.721 تريليون ريال.",
           "src_ar": "العربية Business",
-          "en": "China's crude oil imports in November return to pre-war levels.",
+          "en": "The Saudi central bank's reserve assets rise in November to about 1.721 trillion riyals.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -66,10 +60,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ريال مدريد وحيداً في قائمة المتأهلين إلى الأدوار الإقصائية لدوري أبطال أوروبا قبل انطلاق الجولة السادسة.",
-          "src_ar": "يلا كورة",
-          "en": "Real Madrid stand alone in the list of teams qualified for the Champions League knockout stage ahead of matchday six.",
-          "src_en": "Yallakora"
+          "ar": "فيفا يعلن إيقاف قيد جديد ضد الزمالك مع وصول القضايا المرفوعة ضد النادي إلى 5 قضايا.",
+          "src_ar": "في الجول، يلا كورة",
+          "en": "FIFA announces a new registration ban against Zamalek, with the cases filed against the club reaching five.",
+          "src_en": "FilGoal, Yallakora"
+        },
+        {
+          "ar": "فريق بالميراس البرازيلي يصل إلى الدوحة للمشاركة في كأس القارات للأندية فيفا قطر 2026.",
+          "src_ar": "beIN سبورتس",
+          "en": "Brazil's Palmeiras arrive in Doha to take part in the FIFA Intercontinental Cup Qatar 2026.",
+          "src_en": "beIN Sports"
         }
       ]
     }
