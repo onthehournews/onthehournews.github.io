@@ -1,21 +1,39 @@
 {
-  "id": "2026-12-08T23:00",
+  "id": "2026-12-09T00:00",
   "date": {
-    "ar": "الثلاثاء 8 ديسمبر 2026",
-    "en": "Tuesday 8 December 2026"
+    "ar": "الأربعاء 9 ديسمبر 2026",
+    "en": "Wednesday 9 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رئيس الدولة يستقبل ولي عهد الكويت الذي يرأس وفد بلاده المشارك في مؤتمر الأمم المتحدة للمياه 2026، ويبحثان العلاقات الأخوية وتطوير التعاون التنموي والاقتصادي وأهمية المؤتمر في حشد الجهود الدولية.",
-          "src_ar": "وام",
-          "en": "The UAE President receives the Crown Prince of Kuwait, who heads his country's delegation to the UN Water Conference 2026, and they discuss fraternal relations, developing developmental and economic cooperation, and the conference's importance in mobilizing international efforts.",
-          "src_en": "WAM"
+          "ar": "الرئيس عبد الفتاح السيسي يتوجه بأصدق التمنيات بالشفاء العاجل للرئيس الفلسطيني محمود عباس.",
+          "src_ar": "الرئاسة المصرية",
+          "en": "President Abdel Fattah El-Sisi extends his sincere wishes for a speedy recovery to Palestinian President Mahmoud Abbas.",
+          "src_en": "Egyptian Presidency"
+        },
+        {
+          "ar": "رئيس الدولة يستقبل الأمين العام للأمم المتحدة ويستعرضان أجندة مؤتمر الأمم المتحدة للمياه 2026 في أبوظبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE President receives the UN Secretary-General and they review the agenda of the UN Water Conference 2026 in Abu Dhabi.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "وزير العدل اللبناني: المجلس العدلي سيعين قاضياً مستقلاً للنظر في قضية ضهر البيدر، والمؤسسات ستقوم بواجبها لحماية المواطنين وبناء الدولة.",
+          "src_ar": "العربية عاجل",
+          "en": "Lebanon's Justice Minister: The Judicial Council will appoint an independent judge to look into the Dahr al-Baidar case, and institutions will do their duty to protect citizens and build the state.",
+          "src_en": "Al Arabiya Breaking"
+        },
+        {
+          "ar": "روسيا تقول إنها قدمت احتجاجاً إلى اليابان بشأن خطط نشر أنظمة صاروخية جديدة في جزيرة هوكايدو شمال البلاد، محذرة من أنها ستضطر إلى اتخاذ إجراءات مضادة لضمان أمنها القومي.",
+          "src_ar": "رويترز",
+          "en": "Russia says it has lodged a protest with Japan over plans to deploy new missile systems on the northern island of Hokkaido, warning it will be forced to take countermeasures to ensure its national security.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -24,16 +42,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "عمدة مدينة نيويورك زهران ممداني يسعى إلى فرض ضرائب جديدة تتجاوز 8 مليارات دولار سنوياً على أصحاب الدخول الأعلى والشركات الأكثر ربحية في المدينة.",
-          "src_ar": "العربية Business",
-          "en": "New York City mayor Zohran Mamdani seeks to impose new taxes exceeding $8 billion a year on the city's highest earners and most profitable companies.",
-          "src_en": "Al Arabiya Business"
+          "ar": "نقيب الأطباء أسامة عبد الحي يعلن زيادة معاشات أعضاء اتحاد المهن الطبية بمقدار 3 آلاف جنيه شهرياً اعتباراً من يناير المقبل.",
+          "src_ar": "العربية مصر",
+          "en": "Doctors' syndicate head Osama Abdel Hay announces a 3,000-pound monthly increase in Medical Professions Union members' pensions starting next January.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قطاع الطيران يواجه سباقاً لإعادة بناء مخزونات وقود الطائرات وإعادة النظر في سياسات التحوط.",
-          "src_ar": "رويترز",
-          "en": "The aviation sector faces a race to rebuild jet fuel stocks and rethink hedging policies.",
-          "src_en": "Reuters"
+          "ar": "تقارير صحفية: كونسورتيوم سعودي يدرس الاستحواذ على نادي مانشستر يونايتد الإنكليزي بعد محادثات تمهيدية مع مشترين محتملين.",
+          "src_ar": "رويترز، سي إن بي سي عربية",
+          "en": "Press reports: A Saudi consortium is considering a takeover of Manchester United after preliminary talks with potential buyers.",
+          "src_en": "Reuters, CNBC Arabia"
         }
       ]
     },
@@ -42,16 +60,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الدوري المصري: الاتحاد السكندري يتقدم على الشرقية إنبي بهدف عكسي، وسيراميكا كليوباترا يتعادل سلباً مع المقاولون العرب.",
-          "src_ar": "يلا كورة، في الجول",
-          "en": "Egyptian league: Ittihad of Alexandria lead Eastern Company ENPPI through an own goal, and Ceramica Cleopatra draw 0-0 with Al Mokawloon.",
-          "src_en": "Yallakora, FilGoal"
+          "ar": "دوجان: محمد صلاح رفض عرضاً بأربعة أضعاف راتبه في طرابزون سبور.",
+          "src_ar": "يلا كورة",
+          "en": "Dogan: Mohamed Salah rejected an offer worth four times his salary at Trabzonspor.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "تقارير: غضب في الرجاء المغربي منافس الأهلي في الكونفدرالية الأفريقية بشأن الصفقات الشتوية.",
-          "src_ar": "يلا كورة",
-          "en": "Reports: anger at Morocco's Raja, Al Ahly's Confederation Cup rival, over the winter signings.",
-          "src_en": "Yallakora"
+          "ar": "الدوري المصري: الاتحاد السكندري يتعادل مع الشرقية إنبي 2-2 بعد هدف التعادل لأنس وائل في الدقيقة 87.",
+          "src_ar": "في الجول",
+          "en": "Egyptian League: Al Ittihad draw 2-2 with El Sharkia ENPPI after Anas Wael's 87th-minute equalizer.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "السوبر المصري لكرة السلة بين الأهلي والزمالك يقام يوم الإثنين 14 ديسمبر على صالة حسن مصطفى.",
+          "src_ar": "في الجول",
+          "en": "The Egyptian Basketball Super Cup between Al Ahly and Zamalek will be held on Monday, December 14 at Hassan Mostafa Hall.",
+          "src_en": "FilGoal"
         }
       ]
     }
