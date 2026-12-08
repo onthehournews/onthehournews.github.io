@@ -1,38 +1,44 @@
 {
-  "id": "2026-12-08T11:00",
+  "id": "2026-12-08T12:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ناقلة غاز قطرية تشتعل في مضيق هرمز بعد تعرضها لهجوم.",
-          "src_ar": "العربية Business",
-          "en": "A Qatari gas tanker catches fire in the Strait of Hormuz after coming under attack.",
-          "src_en": "Al Arabiya Business"
+          "ar": "وزير الصحة: التأمين الصحي الشامل في مصر يستهدف تغطية 27.7 مليون مواطن بحلول 2030.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's health minister: the comprehensive health insurance system targets covering 27.7 million citizens by 2030.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ترمب يشترط حصول أميركا على الأموال لمواصلة تمويل أوكرانيا، ويعلن أن إيران وصلت إلى «نهاية الطريق».",
-          "src_ar": "العربية Business",
-          "en": "Trump conditions continued funding for Ukraine on America getting the money, and declares that Iran has reached the end of the road.",
-          "src_en": "Al Arabiya Business"
+          "ar": "قطر تدين بأشد العبارات استهداف إيران لناقلة الغاز القطرية «أم صلال»، وتصفه بالتصعيد الخطير الذي يقوض جهود خفض التصعيد، وتحتفظ بحقها في اتخاذ كل التدابير اللازمة لحماية أمنها ومصالحها.",
+          "src_ar": "العربية عاجل، الجزيرة، سكاي نيوز عربية-عاجل",
+          "en": "Qatar condemns in the strongest terms Iran's targeting of the Qatari gas tanker Umm Salal, calling it a dangerous escalation that undermines de-escalation efforts, and reserves its right to take all necessary measures to protect its security and interests.",
+          "src_en": "Al Arabiya Breaking, Al Jazeera, Sky News Arabia Breaking"
         },
         {
-          "ar": "انطلاق أعمال مؤتمر الأمم المتحدة للمياه في أبوظبي باستضافة مشتركة بين الإمارات والسنغال، وخالد بن محمد بن زايد يؤكد مواصلة الاستثمار في تكنولوجيا الذكاء الاصطناعي لتعزيز الاستدامة المائية.",
-          "src_ar": "سكاي نيوز عربية-عاجل، رويترز، وام",
-          "en": "The UN Water Conference opens in Abu Dhabi, co-hosted by the UAE and Senegal, with Khaled bin Mohamed bin Zayed affirming continued investment in AI technology to strengthen water sustainability.",
-          "src_en": "Sky News Arabia Breaking, Reuters, WAM"
+          "ar": "بحرية الجيش الإيراني: حريق في ناقلة نفط «مخالفة» بعد اصطدامها بلغم بحري شرقي مضيق هرمز فجر اليوم.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "The Iranian army's navy: a fire broke out in a violating oil tanker after it hit a naval mine east of the Strait of Hormuz at dawn today.",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "سترة مايكل جاكسون الشهيرة في «ثريلر» تُباع بـ13 مليون دولار في مزاد بأبوظبي، محققة رقماً قياسياً جديداً.",
+          "ar": "رويترز عن مصادر: خبراء صينيون ركبوا معدات متطورة في مصنع إيراني تديره شركة طيران وفضاء خاضعة لعقوبات أميركية ومرتبطة بالقوات المسلحة، لتعويض قدرات تصنيع تضررت في حرب 2025.",
+          "src_ar": "رويترز",
+          "en": "Reuters, citing sources: Chinese engineers installed sophisticated machinery at an Iranian factory run by a US-sanctioned aerospace company linked to the armed forces, replacing manufacturing capabilities damaged in the 2025 war.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "مقتل 10 أشخاص وإصابة 45 في انقلاب حافلة ركاب جنوبي المغرب.",
           "src_ar": "جلف نيوز",
-          "en": "Michael Jackson's iconic Thriller jacket fetches $13 million at an Abu Dhabi auction, setting a new record.",
+          "en": "Ten people were killed and 45 injured when a passenger bus overturned in southern Morocco.",
           "src_en": "Gulf News"
         }
       ]
@@ -42,21 +48,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مسؤول لـ«الشرق بلومبرغ»: مصر جمعت أكثر من 3 مليارات جنيه (56 مليون دولار) من بيع وحدات في برجين.",
+          "ar": "مصر تستهدف رفع تجارتها مع أفريقيا بنسبة 212.5% إلى 30 مليار دولار.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "An official tells Asharq Bloomberg: Egypt collected more than 3 billion pounds ($56 million) from selling units in two towers.",
+          "en": "Egypt targets raising its trade with Africa by 212.5% to $30 billion.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "انكماش الاقتصاد الياباني 0.2% خلال الربع الثالث على أساس فصلي.",
+          "ar": "واردات الصين من النفط الخام في نوفمبر تعود إلى مستويات ما قبل الحرب.",
           "src_ar": "العربية Business",
-          "en": "Japan's economy shrinks 0.2% in the third quarter on a quarterly basis.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "«بينانس» تنقل بيتكوين بقيمة 15 مليار دولار وسط تهديدات الحوسبة الكمية.",
-          "src_ar": "العربية Business",
-          "en": "Binance moves $15 billion worth of bitcoin amid quantum computing threats.",
+          "en": "China's crude oil imports in November return to pre-war levels.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -66,9 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إشبيلية يكتسح مالاجا بسداسية في الدوري الإسباني.",
+          "ar": "ريال مدريد وحيداً في قائمة المتأهلين إلى الأدوار الإقصائية لدوري أبطال أوروبا قبل انطلاق الجولة السادسة.",
           "src_ar": "يلا كورة",
-          "en": "Sevilla thrash Malaga 6-0 in the Spanish league.",
+          "en": "Real Madrid stand alone in the list of teams qualified for the Champions League knockout stage ahead of matchday six.",
           "src_en": "Yallakora"
         }
       ]
