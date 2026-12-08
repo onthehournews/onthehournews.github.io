@@ -1,51 +1,21 @@
 {
-  "id": "2026-12-08T22:00",
+  "id": "2026-12-08T23:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حزب الله يدعو إلى الإقفال العام وقطع الطرق في جميع المناطق اللبنانية غداً عند التاسعة صباحاً احتجاجاً على قرارات الحكومة، ورئيس البرلمان نبيه بري يحذر الرئيس عون من تداعيات يصعب احتواؤها ويطالبه بالمبادرة إلى تصويب الأمور.",
-          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
-          "en": "Hezbollah calls for a general shutdown and road closures across all Lebanese regions tomorrow at 9 am in protest at the government's decisions, and parliament speaker Nabih Berri warns President Aoun of repercussions that will be hard to contain, urging him to take the initiative and set things right.",
-          "src_en": "Sky News Arabia Breaking, Al Arabiya Breaking, Al Jazeera"
-        },
-        {
-          "ar": "الرئيس المصري عبد الفتاح السيسي: تراكمات الدين امتدت لعقود طويلة، ومواجهة تحدياته مسؤولية جماعية تتطلب الوعي والإدراك الكامل بأبعادها.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian President Abdel Fattah El-Sisi: debt accumulations have spanned long decades, and confronting its challenges is a collective responsibility that requires full awareness of its dimensions.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "مصر تدين بأشد العبارات استهداف محطة الغاز الأهلية في خميس مشيط بالسعودية، وتؤكد أن الاعتداء يمثل انتهاكاً صارخاً لسيادة المملكة.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt condemns in the strongest terms the targeting of the domestic gas station in Khamis Mushait in Saudi Arabia, affirming that the attack is a flagrant violation of the Kingdom's sovereignty.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "بحرية الحرس الثوري الإيراني: انفجارات وحرائق بناقلتي نفط مخالفتين إثر اصطدامهما بألغام شرقي مضيق هرمز.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "The IRGC navy: explosions and fires on two violating oil tankers after they struck mines east of the Strait of Hormuz.",
-          "src_en": "Al Jazeera Breaking"
-        },
-        {
-          "ar": "التحالف: منطقة جازان تعرضت لهجوم صاروخي واعتداء من قبل الميليشيا الحوثية، ولا إصابات جراء الاعتداء.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-          "en": "The coalition: the Jazan region was subjected to a missile attack and assault by the Houthi militia, with no casualties reported.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
-        },
-        {
-          "ar": "نتنياهو يؤكد أنه باق ولن يذهب إلى البيت ويقود معارضة حيوية، ويدعو إلى مظاهرة غداً قبالة الكنيست ضد الحكومة التي يسعى آيزنكوت لتشكيلها، بينما يقول آيزنكوت إنه سيشكل حكومة لجميع مواطني إسرائيل ويحتاج إلى 4 أشهر لصياغة قانون التجنيد.",
-          "src_ar": "الجزيرة عاجل، سكاي نيوز عربية-عاجل",
-          "en": "Netanyahu insists he is staying, will not go home and will lead a vigorous opposition, calling for a protest outside the Knesset tomorrow against the government Eisenkot seeks to form, while Eisenkot says he will form a government for all of Israel's citizens and needs four months to draft the conscription law.",
-          "src_en": "Al Jazeera Breaking, Sky News Arabia Breaking"
+          "ar": "رئيس الدولة يستقبل ولي عهد الكويت الذي يرأس وفد بلاده المشارك في مؤتمر الأمم المتحدة للمياه 2026، ويبحثان العلاقات الأخوية وتطوير التعاون التنموي والاقتصادي وأهمية المؤتمر في حشد الجهود الدولية.",
+          "src_ar": "وام",
+          "en": "The UAE President receives the Crown Prince of Kuwait, who heads his country's delegation to the UN Water Conference 2026, and they discuss fraternal relations, developing developmental and economic cooperation, and the conference's importance in mobilizing international efforts.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -54,16 +24,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تدفقات جديدة للأموال الساخنة في مصر والدولار يتراجع.",
-          "src_ar": "العربية مصر",
-          "en": "New hot-money inflows into Egypt as the dollar declines.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "عمدة مدينة نيويورك زهران ممداني يسعى إلى فرض ضرائب جديدة تتجاوز 8 مليارات دولار سنوياً على أصحاب الدخول الأعلى والشركات الأكثر ربحية في المدينة.",
+          "src_ar": "العربية Business",
+          "en": "New York City mayor Zohran Mamdani seeks to impose new taxes exceeding $8 billion a year on the city's highest earners and most profitable companies.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الاتحاد الدولي للنقل الجوي «آياتا» يتوقع تراجع أرباح شركات الطيران إلى 13.9 مليار دولار في 2027.",
-          "src_ar": "العربية Business",
-          "en": "The International Air Transport Association (IATA) expects airline profits to fall to $13.9 billion in 2027.",
-          "src_en": "Al Arabiya Business"
+          "ar": "قطاع الطيران يواجه سباقاً لإعادة بناء مخزونات وقود الطائرات وإعادة النظر في سياسات التحوط.",
+          "src_ar": "رويترز",
+          "en": "The aviation sector faces a race to rebuild jet fuel stocks and rethink hedging policies.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +42,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "نتائج مباريات الليلة في الدوري المصري: البنك الأهلي يفوز بثلاثية على الجونة بتألق أحمد ياسر ريان بهدفين وصناعة هدف، وتعادل طلائع الجيش ووادي دجلة بهدف لكل منهما.",
-          "src_ar": "في الجول",
-          "en": "Tonight's Egyptian league results: Bank Ahly beat El Gouna 3-0 as Ahmed Yasser Rayan shines with two goals and an assist, and Talaea El Gaish draw 1-1 with Wadi Degla.",
-          "src_en": "FilGoal"
+          "ar": "الدوري المصري: الاتحاد السكندري يتقدم على الشرقية إنبي بهدف عكسي، وسيراميكا كليوباترا يتعادل سلباً مع المقاولون العرب.",
+          "src_ar": "يلا كورة، في الجول",
+          "en": "Egyptian league: Ittihad of Alexandria lead Eastern Company ENPPI through an own goal, and Ceramica Cleopatra draw 0-0 with Al Mokawloon.",
+          "src_en": "Yallakora, FilGoal"
         },
         {
-          "ar": "الزمالك يتقدم بخطاب رسمي إلى اتحاد الكرة للاعتراض على موعد مباراة الفريق أمام الشرقية إنبي.",
-          "src_ar": "في الجول",
-          "en": "Zamalek submits an official letter to the Egyptian Football Association objecting to the scheduling of the team's match against Eastern Company ENPPI.",
-          "src_en": "FilGoal"
+          "ar": "تقارير: غضب في الرجاء المغربي منافس الأهلي في الكونفدرالية الأفريقية بشأن الصفقات الشتوية.",
+          "src_ar": "يلا كورة",
+          "en": "Reports: anger at Morocco's Raja, Al Ahly's Confederation Cup rival, over the winter signings.",
+          "src_en": "Yallakora"
         }
       ]
     }
