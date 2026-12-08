@@ -1,33 +1,51 @@
 {
-  "id": "2026-12-08T21:00",
+  "id": "2026-12-08T22:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر تدين بأشد العبارات استهداف ناقلة الغاز الطبيعي المسال «أم صلال» التابعة لشركة قطر لنقل الغاز، وتؤكد أن الاعتداء يمثل انتهاكاً صارخاً لقواعد القانون الدولي وميثاق الأمم المتحدة.",
+          "ar": "حزب الله يدعو إلى الإقفال العام وقطع الطرق في جميع المناطق اللبنانية غداً عند التاسعة صباحاً احتجاجاً على قرارات الحكومة، ورئيس البرلمان نبيه بري يحذر الرئيس عون من تداعيات يصعب احتواؤها ويطالبه بالمبادرة إلى تصويب الأمور.",
+          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
+          "en": "Hezbollah calls for a general shutdown and road closures across all Lebanese regions tomorrow at 9 am in protest at the government's decisions, and parliament speaker Nabih Berri warns President Aoun of repercussions that will be hard to contain, urging him to take the initiative and set things right.",
+          "src_en": "Sky News Arabia Breaking, Al Arabiya Breaking, Al Jazeera"
+        },
+        {
+          "ar": "الرئيس المصري عبد الفتاح السيسي: تراكمات الدين امتدت لعقود طويلة، ومواجهة تحدياته مسؤولية جماعية تتطلب الوعي والإدراك الكامل بأبعادها.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian President Abdel Fattah El-Sisi: debt accumulations have spanned long decades, and confronting its challenges is a collective responsibility that requires full awareness of its dimensions.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "مصر تدين بأشد العبارات استهداف محطة الغاز الأهلية في خميس مشيط بالسعودية، وتؤكد أن الاعتداء يمثل انتهاكاً صارخاً لسيادة المملكة.",
           "src_ar": "العربية مصر",
-          "en": "Egypt condemns in the strongest terms the targeting of the LNG carrier Umm Salal, owned by Qatar's gas transport company, affirming that the attack is a flagrant violation of international law and the UN Charter.",
+          "en": "Egypt condemns in the strongest terms the targeting of the domestic gas station in Khamis Mushait in Saudi Arabia, affirming that the attack is a flagrant violation of the Kingdom's sovereignty.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "رئيس الوزراء الفرنسي سيباستيان ليكورنو يستخدم صلاحية دستورية خاصة لتمرير مشروع قانون الضمان الاجتماعي لعام 2027 عبر الجمعية الوطنية دون تصويت، والحزب الاشتراكي يعلن عزمه تقديم مذكرة لحجب الثقة عن الحكومة.",
-          "src_ar": "سي إن بي سي عربية، الجزيرة",
-          "en": "French Prime Minister Sébastien Lecornu uses a special constitutional power to pass the 2027 social security bill through the National Assembly without a vote, and the Socialist Party says it will file a no-confidence motion against the government.",
-          "src_en": "CNBC Arabia, Al Jazeera"
+          "ar": "بحرية الحرس الثوري الإيراني: انفجارات وحرائق بناقلتي نفط مخالفتين إثر اصطدامهما بألغام شرقي مضيق هرمز.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "The IRGC navy: explosions and fires on two violating oil tankers after they struck mines east of the Strait of Hormuz.",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "الجيش السوداني يعلن إرسال تعزيزات عسكرية إلى قيادة الفرقة الرابعة مشاة بالدمازين في إقليم النيل الأزرق.",
-          "src_ar": "الجزيرة",
-          "en": "Sudan's army announces sending military reinforcements to the 4th Infantry Division command in Damazin, Blue Nile state.",
-          "src_en": "Al Jazeera"
+          "ar": "التحالف: منطقة جازان تعرضت لهجوم صاروخي واعتداء من قبل الميليشيا الحوثية، ولا إصابات جراء الاعتداء.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+          "en": "The coalition: the Jazan region was subjected to a missile attack and assault by the Houthi militia, with no casualties reported.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
+        },
+        {
+          "ar": "نتنياهو يؤكد أنه باق ولن يذهب إلى البيت ويقود معارضة حيوية، ويدعو إلى مظاهرة غداً قبالة الكنيست ضد الحكومة التي يسعى آيزنكوت لتشكيلها، بينما يقول آيزنكوت إنه سيشكل حكومة لجميع مواطني إسرائيل ويحتاج إلى 4 أشهر لصياغة قانون التجنيد.",
+          "src_ar": "الجزيرة عاجل، سكاي نيوز عربية-عاجل",
+          "en": "Netanyahu insists he is staying, will not go home and will lead a vigorous opposition, calling for a protest outside the Knesset tomorrow against the government Eisenkot seeks to form, while Eisenkot says he will form a government for all of Israel's citizens and needs four months to draft the conscription law.",
+          "src_en": "Al Jazeera Breaking, Sky News Arabia Breaking"
         }
       ]
     },
@@ -36,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار البطاطس في مصر تقفز 125% في أسبوع إلى أكثر من 45 جنيهاً للكيلوغرام مع تراجع المعروض وزيادة تكاليف النقل، ونقيب الفلاحين يتوقع تراجعها إلى 15 جنيهاً بنهاية ديسمبر.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Potato prices in Egypt jump 125% in a week to more than 45 pounds per kilogram as supply falls and transport costs rise, and the farmers' union head expects them to fall back to 15 pounds by the end of December.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تدفقات جديدة للأموال الساخنة في مصر والدولار يتراجع.",
+          "src_ar": "العربية مصر",
+          "en": "New hot-money inflows into Egypt as the dollar declines.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مصر تسند 27 منطقة للتنقيب عن الذهب والفوسفات إلى 11 شركة.",
+          "ar": "الاتحاد الدولي للنقل الجوي «آياتا» يتوقع تراجع أرباح شركات الطيران إلى 13.9 مليار دولار في 2027.",
           "src_ar": "العربية Business",
-          "en": "Egypt awards 27 gold and phosphate exploration areas to 11 companies.",
+          "en": "The International Air Transport Association (IATA) expects airline profits to fall to $13.9 billion in 2027.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "وزارة العدل الأميركية توجه اتهامات لشركة «ميغاسبيد» وثلاثة أشخاص بتسهيل تحويل تكنولوجيا ذكاء اصطناعي من إنفيديا إلى الصين في انتهاك لقوانين التصدير الأميركية.",
-          "src_ar": "رويترز، العربية Business",
-          "en": "The US Justice Department charges Megaspeed and three people with facilitating the diversion of Nvidia AI technology to China in violation of US export control laws.",
-          "src_en": "Reuters, Al Arabiya Business"
         }
       ]
     },
@@ -60,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أحمد ياسر ريان يسجل ثنائية في مرمى الجونة ضمن منافسات الدوري المصري.",
+          "ar": "نتائج مباريات الليلة في الدوري المصري: البنك الأهلي يفوز بثلاثية على الجونة بتألق أحمد ياسر ريان بهدفين وصناعة هدف، وتعادل طلائع الجيش ووادي دجلة بهدف لكل منهما.",
           "src_ar": "في الجول",
-          "en": "Ahmed Yasser Rayan scores a brace against El Gouna in the Egyptian league.",
+          "en": "Tonight's Egyptian league results: Bank Ahly beat El Gouna 3-0 as Ahmed Yasser Rayan shines with two goals and an assist, and Talaea El Gaish draw 1-1 with Wadi Degla.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "محمد حمدي خارج حسابات الزمالك أمام المصري في الدوري المصري.",
+          "ar": "الزمالك يتقدم بخطاب رسمي إلى اتحاد الكرة للاعتراض على موعد مباراة الفريق أمام الشرقية إنبي.",
           "src_ar": "في الجول",
-          "en": "Mohamed Hamdy is out of Zamalek's plans for the Egyptian league match against Al Masry.",
+          "en": "Zamalek submits an official letter to the Egyptian Football Association objecting to the scheduling of the team's match against Eastern Company ENPPI.",
           "src_en": "FilGoal"
         }
       ]
