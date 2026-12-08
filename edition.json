@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-09T03:00",
+  "id": "2026-12-09T04:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس السيسي للطالبات المتقدمات للالتحاق بالأكاديمية العسكرية: لا تهملن في الجانب الرياضي، وكنت في أي وقت فراغ ألعب رياضة عندما كنت طالباً.",
+          "ar": "التحالف: اعتراض وتدمير صاروخين باليستيين أطلقتهما الميليشيا الحوثية باتجاه الرياض، وتعرض أحد الأبراج في الرياض لأضرار مادية فجر اليوم جارٍ حصرها من قبل جهات الاختصاص.",
+          "src_ar": "العربية عاجل، الجزيرة عاجل",
+          "en": "The Coalition: Two ballistic missiles launched by the Houthi militia toward Riyadh were intercepted and destroyed, and a tower in Riyadh sustained material damage at dawn today that is being assessed by the competent authorities.",
+          "src_en": "Al Arabiya Breaking, Al Jazeera Breaking"
+        },
+        {
+          "ar": "الانتهاء من تطوير إضاءة جبل القرنة بالبر الغربي في الأقصر لإبراز تكويناته الصخرية الفريدة والمناطق الأثرية المحيطة ليلاً، بالتزامن مع الموسم السياحي الشتوي.",
           "src_ar": "العربية مصر",
-          "en": "President El-Sisi to female applicants to the Military Academy: Do not neglect the sports side; whenever I had free time as a student I would play sports.",
+          "en": "The lighting development of Qurna Mountain on Luxor's West Bank is completed to highlight its unique rock formations and surrounding archaeological areas at night, coinciding with the winter tourism season.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الحوثيون: رصد 133 غارة جوية استهدفت صنعاء وثماني محافظات خلال 24 ساعة وأسفرت عن تضرر منشآت وإصابة العشرات، ووسائل إعلام تابعة لهم تتحدث عن هجوم على العاصمة وانفجارات تهزها.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "The Houthis: 133 airstrikes targeted Sanaa and eight provinces within 24 hours, damaging facilities and injuring dozens, and their affiliated media report an attack on the capital and explosions rocking it.",
-          "src_en": "Al Jazeera Breaking"
-        },
-        {
-          "ar": "الدفاع المدني السعودي يعلن زوال الخطر في الرياض والمنطقة الشرقية بعد إنذار من تهديد جوي.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Saudi Civil Defense announces the danger has passed in Riyadh and the Eastern Province after an air-threat warning.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "زيلينسكي يقول إن القوات الأميركية في أوروبا ضرورية لردع روسيا، وذلك بعد تهديد ترمب بسحبها.",
-          "src_ar": "رويترز",
-          "en": "Zelenskiy says US troops in Europe are vital to deter Russia, after Trump threatened to withdraw them.",
-          "src_en": "Reuters"
+          "ar": "الخارجية الفرنسية تعلن إعادة فتح قنصليتها العامة في بنغازي وتقديم القنصل العام الجديد، لتعميق العلاقات الثنائية ودعم استقرار ليبيا.",
+          "src_ar": "الجزيرة",
+          "en": "The French Foreign Ministry announces the reopening of its consulate general in Benghazi and the presentation of the new consul general, to deepen bilateral relations and support Libya's stability.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,21 +36,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استطلاع لرويترز: توقعات بارتفاع التضخم السنوي لأسعار المستهلكين في المدن المصرية إلى 13.1% في نوفمبر مقابل 12.7% في أكتوبر.",
-          "src_ar": "العربية مصر",
-          "en": "Reuters poll: Annual urban consumer inflation in Egypt is expected to rise to 13.1% in November from 12.7% in October.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "بعد إنجازها 18 إصلاحاً تشريعياً ومالياً.. الجزائر تُحذف من القائمة الأوروبية للدول الثالثة عالية المخاطر في مكافحة غسل الأموال.",
+          "src_ar": "الجزيرة",
+          "en": "After completing 18 legislative and financial reforms, Algeria is removed from the European list of high-risk third countries in anti-money laundering.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "عدد الليالي المحجوزة في بيوت العطلات لرأس السنة في دبي يرتفع 47%.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Booked nights in Dubai holiday homes for New Year's Eve rise 47%.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "الدولار يستقر قرب أعلى مستوياته في 21 شهراً وسط ترقب قرار الفدرالي، والأسواق تسعّر احتمالاً شبه مؤكد لرفع الفائدة 25 نقطة أساس.",
+          "ar": "أسهم مايكروسوفت تكسب 135 مليار دولار في يوم واحد، ومؤشر داو جونز ينهي سلسلة خسائر استمرت 3 جلسات.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The dollar holds near a 21-month high ahead of the Fed's decision, with markets pricing a near-certain 25-basis-point rate hike.",
+          "en": "Microsoft shares gain $135 billion in one day, and the Dow Jones ends a three-session losing streak.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -66,16 +54,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "هاني أبو ريدة رداً على شائعات عن دور لمحمد صلاح في رحيل حسام حسن: عندما أتابع هذه الشائعات عبر وسائل التواصل الاجتماعي أضحك.",
-          "src_ar": "في الجول",
-          "en": "Hani Abou Rida on rumors of a Mohamed Salah role in Hossam Hassan's departure: When I follow these rumors on social media, I laugh.",
-          "src_en": "FilGoal"
+          "ar": "أبو ريدة: السوبر المصري يقام أواخر يناير، وطلبت من قطر استضافته.",
+          "src_ar": "يلا كورة",
+          "en": "Abou Rida: The Egyptian Super Cup will be held in late January, and I asked Qatar to host it.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "عصام عبد الفتاح: طاقم تحكيم مباراة الزمالك وبيراميدز سيكون مصرياً.",
-          "src_ar": "في الجول",
-          "en": "Essam Abdel Fattah: The refereeing crew for the Zamalek-Pyramids match will be Egyptian.",
-          "src_en": "FilGoal"
+          "ar": "ميسي يتحدث عن مستقبله الكروي وإمكانية استمراره في الملاعب: مررت بستة أشهر صعبة جداً داخل الملعب وخارجه.",
+          "src_ar": "الجزيرة",
+          "en": "Messi speaks about his football future and the possibility of continuing on the pitch: I went through six very difficult months on and off the field.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
