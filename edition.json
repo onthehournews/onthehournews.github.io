@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-08T17:00",
+  "id": "2026-12-08T18:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصادر من صنعاء: سماع دوي انفجارات في العاصمة اليمنية.",
-          "src_ar": "العربية عاجل",
-          "en": "Sources from Sanaa: explosions heard in the Yemeni capital.",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "الرئيس اللبناني جوزيف عون: وقعت إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي تأكيداً على هيبة الدولة ولا تراجع عنها، ومشكلتنا مع سلاح حزب الله لا معه كحزب سياسي، وقرار السلم والحرب يجب أن يكون بيد الدولة وحدها.",
+          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
+          "en": "Lebanese President Joseph Aoun: I signed the referral of the Dahr al-Baidar explosives case to the Judicial Council to affirm the state's prestige and there is no going back; our problem is with Hezbollah's weapons, not with it as a political party, and the decision of war and peace must be in the state's hands alone.",
+          "src_en": "Sky News Arabia Breaking, Al Arabiya Breaking, Al Jazeera"
         },
         {
-          "ar": "التحالف: الدفاع الجوي يعترض ويدمر طائرة مسيّرة أطلقتها الميليشيا الحوثية باتجاه المنطقة الغربية.",
+          "ar": "رئيس هيئة قناة السويس أسامة ربيع: القناة جاهزة لعودة الملاحة بكامل طاقتها، مع توقعات بعودة كاملة للعديد من الخطوط الملاحية الكبرى خلال 2027 وعودة معدلات العبور قريباً من مستويات ما قبل أزمة البحر الأحمر العام المقبل.",
+          "src_ar": "العربية مصر، الشرق بلومبرغ مصر",
+          "en": "Suez Canal Authority chief Osama Rabie: the canal is ready for the return of navigation at full capacity, with expectations that many major shipping lines will fully return during 2027 and transit rates will approach pre-Red Sea crisis levels next year.",
+          "src_en": "Al Arabiya Egypt, Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "كاميرا الجزيرة ترصد توقف سفن في مضيق هرمز وسط تأكيدات إيرانية باستمرار إغلاقه وتحذيرات من مخاطر الألغام البحرية.",
           "src_ar": "الجزيرة",
-          "en": "The Coalition: air defenses intercept and destroy a drone launched by the Houthi militia toward the western region.",
+          "en": "Al Jazeera's camera shows ships stopped in the Strait of Hormuz amid Iranian confirmation that its closure continues and warnings of naval mine risks.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أحمد بن محمد يطلق حملة \"فيلمك من دبي\" وبرنامج حوافز دبي للإنتاج تحت مظلة مجلس دبي للإعلام.",
-          "src_ar": "مكتب دبي الإعلامي، الإمارات اليوم",
-          "en": "Ahmed bin Mohammed launches the \"Film in Dubai\" campaign and Dubai's production rebate programme under the Dubai Media Council.",
-          "src_en": "Dubai Media Office, UAE Today"
+          "ar": "مايك بومبيو خلال مؤتمر في أبوظبي: إيران لم تتخل عن طموحاتها بامتلاك السلاح النووي، ويجب إعطاء فرصة للشعب الإيراني للإطاحة بالنظام من الداخل.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Mike Pompeo at a conference in Abu Dhabi: Iran has not abandoned its ambitions to acquire a nuclear weapon, and the Iranian people should be given a chance to topple the regime from within.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "مرشح حزب البديل من أجل ألمانيا أولريش زيغموند يفوز برئاسة حكومة ساكسونيا-أنهالت في تصويت برلماني، ليتمكن الحزب من تشكيل أول حكومة ولاية يمينية متطرفة في ألمانيا منذ الحرب العالمية الثانية.",
+          "ar": "الكرملين: تصريحات الأمين العام لحلف شمال الأطلسي مارك روته من شأنها أن تعرقل بشكل كبير آفاق التوصل إلى تسوية سلمية لإنهاء الحرب في أوكرانيا.",
           "src_ar": "رويترز",
-          "en": "AfD candidate Ulrich Siegmund wins the premiership of Saxony-Anhalt in a parliamentary vote, allowing the party to form Germany's first far-right state government since World War Two.",
+          "en": "The Kremlin: remarks by NATO Secretary General Mark Rutte could significantly hinder the prospects of reaching a peaceful settlement to end the war in Ukraine.",
           "src_en": "Reuters"
         },
         {
-          "ar": "الوزير اللبناني فادي مكي: نتفهم هواجس حزب الله، وملف متفجرات ضهر البيدر يجب أن يعالج ضمن القانون وعلى طاولة الحوار.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Lebanese minister Fadi Makki: we understand Hezbollah's concerns, and the Dahr al-Baidar explosives file must be handled within the law and at the dialogue table.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "الخارجية الفرنسية للعربية: نعمل على مشروع قرار دولي يضمن خروجاً منظماً لليونيفيل من لبنان، ونبحث مع إيطاليا إنشاء قوة دولية لدعم نشر الجيش اللبناني في الجنوب.",
+          "src_ar": "العربية عاجل",
+          "en": "The French Foreign Ministry to Al Arabiya: we are working on an international draft resolution ensuring an organized UNIFIL exit from Lebanon, and discussing with Italy the creation of an international force to support the Lebanese army's deployment in the south.",
+          "src_en": "Al Arabiya Breaking"
         }
       ]
     },
@@ -48,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الرئيس التنفيذي لشفرون: تزايد الهجمات في مضيق هرمز خلال الفترة الأخيرة.",
-          "src_ar": "العربية Business",
-          "en": "Chevron's CEO: attacks in the Strait of Hormuz have increased recently.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أسعار النفط تتحول إلى الارتفاع مع طغيان المخاوف بشأن اضطراب حركة الشحن في مضيق هرمز، وخام برنت يصعد 0.92% إلى 90.72 دولار للبرميل.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oil prices turn higher as concerns over disrupted shipping in the Strait of Hormuz dominate, with Brent crude rising 0.92% to $90.72 a barrel.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "مساهمو بنك أبوظبي الأول يوافقون على إصدار حقوق أولوية بقيمة 15 مليار درهم لتسريع النمو.",
-          "src_ar": "العربية Business",
-          "en": "First Abu Dhabi Bank shareholders approve a 15 billion dirham rights issue to accelerate growth.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "الولايات المتحدة تهدد بفرض رسوم جمركية تصل إلى 35% على فيتنام.",
-          "src_ar": "الجزيرة",
-          "en": "The United States threatens to impose tariffs of up to 35% on Vietnam.",
-          "src_en": "Al Jazeera"
+          "ar": "مصر تعلن نتائج أول طرح لمزايدة البحث عن الذهب والمعادن بنظام المناطق المفتوحة: إسناد 27 قطاعاً إلى 11 شركة محلية وعالمية، بينها أنغلو غولد أشانتي.",
+          "src_ar": "سي إن بي سي عربية، الشرق بلومبرغ مصر",
+          "en": "Egypt announces the results of its first open-areas bid for gold and minerals exploration: 27 sectors awarded to 11 local and international companies, including AngloGold Ashanti.",
+          "src_en": "CNBC Arabia, Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "برشلونة يستضيف مانشستر سيتي الليلة في دوري أبطال أوروبا بسجل قوي أمام الأندية الإنجليزية على أرضه: هزيمة واحدة في 27 مباراة.",
-          "src_ar": "في الجول",
-          "en": "Barcelona host Manchester City tonight in the Champions League with a strong home record against English clubs: one defeat in 27 matches.",
-          "src_en": "FilGoal"
+          "ar": "جيف بيزوس يدخل عالم كرة القدم من بوابة ليفربول بصفقة قيمتها مليارا جنيه إسترليني.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Jeff Bezos enters the world of football through Liverpool with a deal worth two billion pounds sterling.",
+          "src_en": "UAE Today"
         },
         {
-          "ar": "فيفا يعلن إيقاف قيد جديداً ضد الزمالك بسبب مستحقات قدرها 25 ألف فرنك سويسري مرتبطة بقضية مدربه السابق كريستيان جروس، لتصل القضايا إلى 5.",
-          "src_ar": "يلا كورة",
-          "en": "FIFA announces a new registration ban against Zamalek over dues of 25,000 Swiss francs linked to the case of former coach Christian Gross, bringing the total cases to 5.",
-          "src_en": "Yallakora"
+          "ar": "تقدم في مفاوضات استحواذ تركي آل الشيخ على نادي ديربي كاونتي الإنجليزي.",
+          "src_ar": "في الجول",
+          "en": "Progress in negotiations over Turki Al-Sheikh's takeover of English club Derby County.",
+          "src_en": "FilGoal"
         }
       ]
     }
