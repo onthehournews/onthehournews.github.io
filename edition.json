@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-08T15:00",
+  "id": "2026-12-08T16:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "فلاي دبي توقع اتفاقية تأكيد مع إيرباص لطلبيتها السابقة لشراء 150 طائرة من طراز A321neo بقيمة 24 مليار دولار.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "flydubai signs a confirmation agreement with Airbus for its previous order of 150 A321neo aircraft valued at $24 billion.",
-          "src_en": "Dubai Media Office"
+          "ar": "التحالف: تعرض محطة الغاز الأهلية في خميس مشيط لاستهداف بمسيّرة أطلقتها الميليشيا الحوثية، و4 إصابات بتقديرات أولية.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، جلف نيوز",
+          "en": "The Coalition: the civilian gas station in Khamis Mushait was targeted by a drone launched by the Houthi militia, with 4 injuries in initial estimates.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Gulf News"
         },
         {
-          "ar": "حكومة الإمارات تصدر مرسوماً بقانون اتحادي في شأن تنظيم استخدام أنظمة الذكاء الاصطناعي في الجهات الاتحادية.",
-          "src_ar": "وام، الإمارات اليوم، جلف نيوز",
-          "en": "The UAE government issues a federal decree-law regulating the use of artificial intelligence systems in federal entities.",
-          "src_en": "WAM, Emirates Today, Gulf News"
-        },
-        {
-          "ar": "الكرملين: اعتزام ألمانيا تزويد أوكرانيا بمعلومات استخباراتية لشن ضربات على الأراضي الروسية خطوة عدائية، وستأخذها موسكو في الحسبان.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-          "en": "The Kremlin: Germany's intention to supply Ukraine with intelligence to strike Russian territory is a hostile step that Moscow will take into account.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
-        },
-        {
-          "ar": "الرئيس اللبناني جوزيف عون يوقع مرسوم إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي.",
+          "ar": "مسؤول في البحرية الأمريكية يفيد بتسجيل 14 حالة انتحار و124 محاولة انتحار بين أفراد القوات الأمريكية على متن السفن المشاركة في الحرب على إيران.",
           "src_ar": "الجزيرة",
-          "en": "Lebanese President Joseph Aoun signs a decree referring the Dahr al-Baidar explosives case to the Judicial Council.",
+          "en": "A US Navy official reports 14 suicides and 124 suicide attempts among American personnel aboard ships taking part in the war on Iran.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حاكم منطقة فينيتسا الأوكرانية: مقتل 3 أشخاص في هجوم روسي على المنطقة.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "The governor of Ukraine's Vinnytsia region: three people killed in a Russian attack on the region.",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -42,21 +36,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البنك المركزي المصري: صافي الاحتياطيات الأجنبية يرتفع إلى 57.57 مليار دولار في نوفمبر، من 57.5 مليار دولار في أكتوبر.",
-          "src_ar": "الشرق بلومبرغ مصر، سي إن بي سي عربية، رويترز، العربية مصر",
-          "en": "Egypt's central bank: net foreign reserves rise to $57.57 billion in November, from $57.5 billion in October.",
-          "src_en": "Asharq Bloomberg Egypt, CNBC Arabia, Reuters, Al Arabiya Egypt"
+          "ar": "صافي الأصول الأجنبية لبنوك مصر يفقد 7.2 مليار دولار في أكتوبر مع خروج جزئي للأجانب.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian banks' net foreign assets lose $7.2 billion in October amid a partial exit by foreigners.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "إياتا: توقعات بتراجع صافي الأرباح المجمعة لقطاع الطيران العالمي خلال العامين الحالي والمقبل.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "IATA: global airline industry combined net profits are expected to fall this year and next.",
-          "src_en": "CNBC Arabia"
+          "ar": "الاتحاد الأوروبي يعتزم الكشف عن خطط لتقليص اعتماده على الإمدادات الحيوية من الصين.",
+          "src_ar": "رويترز",
+          "en": "The European Union plans to unveil plans to curb its reliance on critical supplies from China.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "وزارة الصناعة المصرية تطلق مبادرة لتمويل إنشاء طاقة شمسية على أسطح المصانع.",
+          "ar": "استطلاع الفيدرالي في نيويورك: توقعات التضخم الأمريكي تتراجع.",
           "src_ar": "العربية Business",
-          "en": "Egypt's industry ministry launches an initiative to finance solar power installations on factory rooftops.",
+          "en": "New York Fed survey: US inflation expectations decline.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -66,15 +60,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الجنوب إفريقي بيرسي تاو، لاعب الأهلي السابق، يعود إلى صفوف صنداونز.",
+          "ar": "مصدر من بيراميدز: لم نطلب حكاماً أجانب لمواجهات القطبين منذ عامين.",
           "src_ar": "في الجول",
-          "en": "South Africa's Percy Tau, the former Al Ahly player, returns to Sundowns.",
+          "en": "A Pyramids source: we have not asked for foreign referees for the Cairo giants' matches in two years.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "ديكلان رايس يوقع عقداً طويل الأمد مع آرسنال.",
+          "ar": "ريال مدريد يعلن خضوع رئيسه فلورنتينو بيريز لعملية جراحية، وسيغيب عن المكاتب لفترة تتراوح بين أسبوعين وثلاثة للتعافي.",
           "src_ar": "في الجول",
-          "en": "Declan Rice signs a new long-term contract with Arsenal.",
+          "en": "Real Madrid announce president Florentino Perez has undergone surgery and will be away from the offices for two to three weeks to recover.",
           "src_en": "FilGoal"
         }
       ]
