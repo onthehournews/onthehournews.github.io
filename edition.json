@@ -1,63 +1,39 @@
 {
-  "id": "2026-12-08T05:00",
+  "id": "2026-12-08T06:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزارة الخزانة الأميركية ترفع العقوبات عن 8 ناقلات مرتبطة بإيران وجماعات موالية لها، في خطوة تمهد محتملة لإعادة تدويرها.",
-          "src_ar": "سي إن بي سي عربية، رويترز",
-          "en": "The US Treasury lifts sanctions on eight tankers linked to Iran and groups loyal to it, in a potential prelude to recycling them.",
-          "src_en": "CNBC Arabia, Reuters"
-        },
-        {
-          "ar": "حكومات تجتمع في أبوظبي هذا الأسبوع لوضع خطة لاستجابة عالمية مستدامة لأزمة انعدام الأمن المائي، في ثالث مؤتمر من نوعه.",
-          "src_ar": "رويترز",
-          "en": "Governments meet in Abu Dhabi this week to draw up a plan for a sustainable global response to the water security crisis, in the third conference of its kind.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "القوات الحكومية اليمنية تعلن استهداف مواقع للحوثيين في جنوب وغرب محافظة مأرب بالمدفعية والمسيّرات.",
+          "ar": "ترامب: دمرنا البحرية والجيش والمؤسسة العسكرية الإيرانية ومعدل التضخم في إيران بلغ 301%، ولم نعد بحاجة إلى التعامل معها.",
           "src_ar": "الجزيرة عاجل",
-          "en": "Yemeni government forces announce targeting Houthi sites in southern and western Marib province with artillery and drones.",
+          "en": "Trump: We have destroyed Iran's navy, army and military establishment and inflation in Iran has reached 301%, and we no longer need to deal with it.",
           "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "مسؤولان عسكريان أميركيان يشاركان في أكبر معرض جوي في الصين بمدينة تشوهاي، والجيش الأميركي يقول إن المشاركة تهدف لدعم الاستقرار الاستراتيجي مع بكين.",
-          "src_ar": "العربية عاجل",
-          "en": "Two US military officials take part in China's biggest airshow in the city of Zhuhai, and the US Army says the participation aims to support strategic stability with Beijing.",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "الحكومة البريطانية تعلن أن قرار حظر استخدام منصات التواصل الاجتماعي لمن تقل أعمارهم عن 16 عاماً سيصبح سارياً اعتباراً من 26 ديسمبر.",
+          "src_ar": "الجزيرة",
+          "en": "The British government announces that its ban on social media use for under-16s will take effect on December 26.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأميركي يخطط لاستخدام جزء من تسوية مالية مع تيك توك بقيمة 400 مليون دولار لتمويل بناء قوس نصر.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The US president plans to use part of a $400 million financial settlement with TikTok to fund the building of a triumphal arch.",
-          "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "ترامب: سأكون مستاءً إذا رفع الاحتياطي الفيدرالي الأميركي أسعار الفائدة.",
-          "src_ar": "العربية عاجل",
-          "en": "Trump: I will be displeased if the US Federal Reserve raises interest rates.",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "مشرعون أميركيون يتفقون على إلزام الطائرات بتقنية منع التصادم بعد حادث تحطم واشنطن.",
+          "src_ar": "رويترز",
+          "en": "US lawmakers agree to require anti-collision technology on planes after the Washington crash.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "مؤشر نيكاي الياباني يفتتح تعاملات الثلاثاء على تراجع بنحو 0.95% وسط استمرار الضغوط على أسهم التكنولوجيا.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's Nikkei index opens Tuesday's trading down about 0.95% amid continued pressure on technology stocks.",
-          "src_en": "CNBC Arabia"
+          "ar": "المغرب يعلن تجاوز نسبة ملء السدود 65% بمخزون مائي يبلغ نحو 11 مليار متر مكعب بعد سنوات من الجفاف.",
+          "src_ar": "الجزيرة",
+          "en": "Morocco announces that dam fill levels have exceeded 65%, with water reserves of about 11 billion cubic metres, after years of drought.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -66,10 +42,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قناة الأهلي تهاجم مهاجم الفريق الشاب أقطاي عبد الله بسبب احتفاله بخلع قميصه عقب تسجيله هدف الأحمر الثاني في مرمى أسكو دي كارا.",
+          "ar": "مدرب حراس سابق لبرشلونة يحذر عبر يلا كورة من خطورة تكرار تغيير الأجهزة الفنية في الكرة المصرية، بعد أن طالت الظاهرة القطبين الأهلي والزمالك.",
           "src_ar": "يلا كورة",
-          "en": "Al Ahly's channel criticises the team's young striker Aqtay Abdallah for taking off his shirt while celebrating after scoring the Red side's second goal against ASKO de Kara.",
+          "en": "A former Barcelona goalkeeping coach warns via Yallakora of the danger of repeated changes of coaching staff in Egyptian football, after the phenomenon reached the two giants Al Ahly and Zamalek.",
           "src_en": "Yallakora"
+        },
+        {
+          "ar": "متسابقان يتوقفان لمساعدة زميلهما بعد انهياره قرب خط النهاية في ماراثون بولاية كاليفورنيا الأميركية.",
+          "src_ar": "الجزيرة",
+          "en": "Two runners stop to help a fellow competitor after he collapsed near the finish line of a marathon in the US state of California.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
