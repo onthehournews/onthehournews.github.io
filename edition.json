@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-09T01:00",
+  "id": "2026-12-09T02:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الخارجية المصرية: التطورات الميدانية في النيل الأزرق بالسودان مصدر قلق لمصر، واتهامات إثيوبيا لمصر بالتدخل في شؤونها لا صحة لها.",
-          "src_ar": "العربية عاجل",
-          "en": "Egyptian Foreign Ministry: Field developments in Blue Nile state in Sudan are a source of concern for Egypt, and Ethiopia's accusations of Egyptian interference in its affairs are unfounded.",
-          "src_en": "Al Arabiya Breaking"
-        },
-        {
-          "ar": "الخارجية القطرية: قطر تطالب إيران بالوقف الفوري للأعمال العدائية التي تستهدف دول الجوار، وتؤكد أن الاعتداء على الناقلة القطرية تصعيد خطير يتنافى مع حسن الجوار.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "Qatari Foreign Ministry: Qatar demands that Iran immediately stop hostile acts targeting neighboring countries, and affirms that the attack on the Qatari tanker is a dangerous escalation contrary to good neighborliness.",
-          "src_en": "Al Jazeera Breaking"
-        },
-        {
-          "ar": "رئيس الدولة ورئيس كازاخستان يشهدان مراسم تبادل اتفاقية التجارة في الاستثمار والخدمات وعدداً من الاتفاقيات ومذكرات التفاهم.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE President and the President of Kazakhstan witness the exchange of a trade-in-investment and services agreement and a number of agreements and memoranda of understanding.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "التحالف ووزارة الدفاع السعودية: اعتراض وتدمير طائرتين مسيرتين أطلقتهما ميليشيا الحوثي باتجاه جنوب المملكة.",
+          "ar": "مواجهات بين الأمن اللبناني ومناصري حزب الله في زقاق البلاط ببيروت، وإصابة 3 عسكريين وعناصر أمنية ومواطن باصطدام سيارة مدنية بآليات عسكرية خلال احتجاجات على طريق المطار.",
           "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة عاجل",
-          "en": "The Coalition and the Saudi Defense Ministry: Two drones launched by the Houthi militia toward the south of the Kingdom were intercepted and destroyed.",
+          "en": "Clashes between Lebanese security and Hezbollah supporters in Zoqaq al-Blat in Beirut, and 3 soldiers, security personnel and a citizen injured after a civilian car rammed military vehicles during protests on the airport road.",
           "src_en": "Al Arabiya Breaking, Sky News Arabia, Al Jazeera Breaking"
         },
         {
-          "ar": "وزارة الدفاع الأفغانية: نفذنا غارات في إقليم بلوشستان الباكستاني رداً على غارات باكستانية على ولاية نيمروز.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "Afghan Defense Ministry: We carried out raids in Pakistan's Balochistan province in response to Pakistani raids on Nimroz province.",
-          "src_en": "Al Jazeera Breaking"
+          "ar": "التحالف: اعتراض وتدمير صاروخي كروز أطلقتهما الميليشيا الحوثية باتجاه منطقة الرياض، ومسيّرة أخرى أطلقتها باتجاه جنوب المملكة.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة عاجل",
+          "en": "The Coalition: Two cruise missiles launched by the Houthi militia toward the Riyadh region were intercepted and destroyed, along with another drone launched toward the south of the Kingdom.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia, Al Jazeera Breaking"
+        },
+        {
+          "ar": "البيت الأبيض: إيران فقدت السيطرة على خزينتها، والأيام المئة المقبلة ستكون أيام حساب للنظام الإيراني.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The White House: Iran has lost control of its treasury, and the next hundred days will be days of reckoning for the Iranian regime.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "منتدى «أفكار أبوظبي» يشهد الإعلان عن أول شهادة حلال عالمياً للحوم المستزرعة.",
+          "src_ar": "وام",
+          "en": "The Abu Dhabi Ideas Forum witnesses the announcement of the world's first halal certification for cultivated meat.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "رويترز عن جاريد كوشنر: تحدث هو وستيف ويتكوف إلى مستشار الكرملين يوري أوشاكوف لمناقشة الجهود الرامية إلى إنهاء الحرب في أوكرانيا.",
+          "src_ar": "رويترز",
+          "en": "Reuters citing Jared Kushner: He and Steve Witkoff spoke with Kremlin adviser Yuri Ushakov to discuss efforts aimed at ending the war in Ukraine.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الرئيس السيسي: هناك جهود لإيقاف نمو الديون في مصر، وهو تحدٍ كبير لا يمكن أن يواجهه أحد بمفرده.",
+          "ar": "تعاملات العرب والأجانب في السوق الثانوية للدين الحكومي المصري تسجل صافي شراء بقيمة 204 ملايين دولار خلال تعاملات الثلاثاء.",
           "src_ar": "العربية مصر",
-          "en": "President El-Sisi: There are efforts to stop the growth of debt in Egypt, a major challenge that no one can face alone.",
+          "en": "Arab and foreign trading in the Egyptian government debt secondary market records net purchases worth $204 million during Tuesday's session.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وثيقة: وزارة التجارة الأميركية تصدر قاعدة نهائية لتخفيف قيود التصدير المفروضة على سوريا.",
-          "src_ar": "رويترز، العربية Business",
-          "en": "Document: The US Commerce Department issues a final rule easing export restrictions imposed on Syria.",
-          "src_en": "Reuters, Al Arabiya Business"
+          "ar": "مؤشرات الأسهم الأميركية تغلق على ارتفاعات جماعية في ختام جلسة الثلاثاء في وول ستريت مع انتعاش أسهم شركات التكنولوجيا.",
+          "src_ar": "سي إن بي سي عربية، العربية Business",
+          "en": "US stock indices close collectively higher at the end of Tuesday's session on Wall Street as American technology stocks rebounded.",
+          "src_en": "CNBC Arabia, Al Arabiya Business"
         }
       ]
     },
@@ -66,15 +66,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "دوري أبطال أوروبا: برشلونة يتقدم على مانشستر سيتي بهدف فيرمين لوبيز، وأستون فيلا يتقدم على باريس سان جيرمان بهدف ليون جوريتسكا، ومانشستر يونايتد يتقدم على لايبزيغ بهدف ماسون ماونت.",
-          "src_ar": "في الجول",
-          "en": "Champions League: Barcelona lead Manchester City through Fermin Lopez, Aston Villa lead Paris Saint-Germain through Leon Goretzka, and Manchester United lead Leipzig through Mason Mount.",
-          "src_en": "FilGoal"
+          "ar": "دوري أبطال أوروبا: برشلونة يحسم القمة أمام مانشستر سيتي 2-1 ويرتقي مؤقتاً إلى صدارة مرحلة الدوري، وسلافيا براغ يفجر مفاجأة مدوية بإسقاط بايرن ميونيخ في معقله 5-3.",
+          "src_ar": "beIN سبورتس",
+          "en": "Champions League: Barcelona win the summit against Manchester City 2-1 to rise temporarily to the top of the league phase, and Slavia Prague pull off a stunning upset, beating Bayern Munich 5-3 at their home ground.",
+          "src_en": "beIN SPORTS"
         },
         {
-          "ar": "قبل موقعة الدوري: قائمة طويلة من الغيابات تضرب صفوف المصري استعداداً لمواجهة الزمالك.",
+          "ar": "مصدر ليلا كورة: استبعاد ثنائي الزمالك من مواجهة المصري في الدوري لعدم اكتمال الجاهزية.",
           "src_ar": "يلا كورة",
-          "en": "Ahead of the league clash: A long list of absences hits Al Masry's ranks before facing Zamalek.",
+          "en": "A source to Yallakora: Zamalek's duo excluded from the Al Masry league clash due to incomplete fitness.",
           "src_en": "Yallakora"
         }
       ]
