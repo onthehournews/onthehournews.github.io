@@ -1,33 +1,39 @@
 {
-  "id": "2026-12-08T07:00",
+  "id": "2026-12-08T08:00",
   "date": {
     "ar": "الثلاثاء 8 ديسمبر 2026",
     "en": "Tuesday 8 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصدر أمني حكومي أفغاني للجزيرة: جرحى في غارة نفذتها مقاتلات باكستانية استهدفت مبنى تابعاً للمخابرات في ولاية نيمروز غربي أفغانستان.",
+          "ar": "مسؤول حكومي أفغاني للجزيرة: مقتل 3 جنود أفغان وإصابة 4 آخرين في الغارة الباكستانية على ولاية نيمروز غربي أفغانستان.",
           "src_ar": "الجزيرة عاجل",
-          "en": "An Afghan government security source tells Al Jazeera: people were wounded in a strike by Pakistani fighter jets that targeted an intelligence building in Nimroz province, western Afghanistan.",
+          "en": "An Afghan government official tells Al Jazeera: three Afghan soldiers were killed and four others wounded in the Pakistani strike on Nimroz province, western Afghanistan.",
           "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "أبوظبي تستهدف أن تصبح حكومتها رائدة في الذكاء الاصطناعي بحلول 2027، مع 100 حالة استخدام فعلية و1200 خدمة حكومية مدعومة بالذكاء الاصطناعي.",
-          "src_ar": "جلف نيوز",
-          "en": "Abu Dhabi targets becoming AI-native in government by 2027, with 100 live use cases and 1,200 AI-powered government services.",
-          "src_en": "Gulf News"
+          "ar": "واشنطن تعزو سقوط مقاتلتها إف-16 قرب مضيق هرمز إلى استهداف خاطئ، مستخدمة مصطلحاً استُحدث بديلاً عن النيران الصديقة.",
+          "src_ar": "الجزيرة",
+          "en": "Washington attributes the downing of its F-16 fighter jet near the Strait of Hormuz to mistaken targeting, using a newly coined term replacing friendly fire.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مراهقون في نيويورك يواجهون اتهامات بالقتل بعد الاعتداء على رجل صيني في مترو الأنفاق توفي لاحقاً متأثراً بإصابته.",
+          "ar": "مذكرة لوزارة العدل الأميركية تبرر استخدام أموال تسوية تيك توك لتمويل بناء قوس النصر.",
           "src_ar": "رويترز",
-          "en": "New York City teenagers face murder charges after assaulting a Chinese man on the subway who later died of his injuries.",
+          "en": "A US Justice Department memo justifies using TikTok settlement funds to pay for the triumphal arch.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "70 ألف مشارك في كرنفال الدار بمناسبة عيد الاتحاد في الإمارات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "70,000 participants take part in the Al Dar Carnival on the occasion of Union Day in the UAE.",
+          "src_en": "Emarat Al Youm"
         }
       ]
     },
@@ -36,16 +42,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار الذهب تستقر عند 3780.29 دولار للأونصة في التعاملات الآسيوية بعد أن لامست أعلى مستوياتها في أكثر من شهر.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Gold prices steady at $3,780.29 an ounce in Asian trading after touching their highest levels in more than a month.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "رئيس قسم البطاريات في تسلا يغادر شركة السيارات الكهربائية، وفق بلومبرغ.",
-          "src_ar": "رويترز",
-          "en": "Tesla's battery chief leaves the electric carmaker, according to Bloomberg.",
-          "src_en": "Reuters"
+          "ar": "بتكوين تقلص خسائرها بعد أن هبطت دون 41 ألف دولار خلال التعاملات.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Bitcoin trims its losses after falling below $41,000 during trading.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -54,9 +54,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أمين صندوق الزمالك حسام المندوه يكشف عن خطة لدخول مساهمين في شركة كرة القدم بالنادي تُعرض على الجمعية العمومية الثلاثاء، ويصف القرار بالتاريخي والمصيري.",
+          "ar": "مشجعون صغار لطرابزون سبور يحيطون بمحمد صلاح في لفتة ودية.",
           "src_ar": "يلا كورة",
-          "en": "Zamalek treasurer Hossam El-Mandouh reveals a plan for investors to enter the club's football company, to be presented to the general assembly on Tuesday, describing the decision as historic and fateful.",
+          "en": "Young Trabzonspor fans surround Mohamed Salah in a friendly gesture.",
           "src_en": "Yallakora"
         }
       ]
