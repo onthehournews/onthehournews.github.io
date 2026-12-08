@@ -1,44 +1,38 @@
 {
-  "id": "2026-12-09T02:00",
+  "id": "2026-12-09T03:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مواجهات بين الأمن اللبناني ومناصري حزب الله في زقاق البلاط ببيروت، وإصابة 3 عسكريين وعناصر أمنية ومواطن باصطدام سيارة مدنية بآليات عسكرية خلال احتجاجات على طريق المطار.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة عاجل",
-          "en": "Clashes between Lebanese security and Hezbollah supporters in Zoqaq al-Blat in Beirut, and 3 soldiers, security personnel and a citizen injured after a civilian car rammed military vehicles during protests on the airport road.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia, Al Jazeera Breaking"
+          "ar": "الرئيس السيسي للطالبات المتقدمات للالتحاق بالأكاديمية العسكرية: لا تهملن في الجانب الرياضي، وكنت في أي وقت فراغ ألعب رياضة عندما كنت طالباً.",
+          "src_ar": "العربية مصر",
+          "en": "President El-Sisi to female applicants to the Military Academy: Do not neglect the sports side; whenever I had free time as a student I would play sports.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "التحالف: اعتراض وتدمير صاروخي كروز أطلقتهما الميليشيا الحوثية باتجاه منطقة الرياض، ومسيّرة أخرى أطلقتها باتجاه جنوب المملكة.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية، الجزيرة عاجل",
-          "en": "The Coalition: Two cruise missiles launched by the Houthi militia toward the Riyadh region were intercepted and destroyed, along with another drone launched toward the south of the Kingdom.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia, Al Jazeera Breaking"
+          "ar": "الحوثيون: رصد 133 غارة جوية استهدفت صنعاء وثماني محافظات خلال 24 ساعة وأسفرت عن تضرر منشآت وإصابة العشرات، ووسائل إعلام تابعة لهم تتحدث عن هجوم على العاصمة وانفجارات تهزها.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "The Houthis: 133 airstrikes targeted Sanaa and eight provinces within 24 hours, damaging facilities and injuring dozens, and their affiliated media report an attack on the capital and explosions rocking it.",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "البيت الأبيض: إيران فقدت السيطرة على خزينتها، والأيام المئة المقبلة ستكون أيام حساب للنظام الإيراني.",
+          "ar": "الدفاع المدني السعودي يعلن زوال الخطر في الرياض والمنطقة الشرقية بعد إنذار من تهديد جوي.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The White House: Iran has lost control of its treasury, and the next hundred days will be days of reckoning for the Iranian regime.",
+          "en": "Saudi Civil Defense announces the danger has passed in Riyadh and the Eastern Province after an air-threat warning.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "منتدى «أفكار أبوظبي» يشهد الإعلان عن أول شهادة حلال عالمياً للحوم المستزرعة.",
-          "src_ar": "وام",
-          "en": "The Abu Dhabi Ideas Forum witnesses the announcement of the world's first halal certification for cultivated meat.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "رويترز عن جاريد كوشنر: تحدث هو وستيف ويتكوف إلى مستشار الكرملين يوري أوشاكوف لمناقشة الجهود الرامية إلى إنهاء الحرب في أوكرانيا.",
+          "ar": "زيلينسكي يقول إن القوات الأميركية في أوروبا ضرورية لردع روسيا، وذلك بعد تهديد ترمب بسحبها.",
           "src_ar": "رويترز",
-          "en": "Reuters citing Jared Kushner: He and Steve Witkoff spoke with Kremlin adviser Yuri Ushakov to discuss efforts aimed at ending the war in Ukraine.",
+          "en": "Zelenskiy says US troops in Europe are vital to deter Russia, after Trump threatened to withdraw them.",
           "src_en": "Reuters"
         }
       ]
@@ -48,16 +42,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تعاملات العرب والأجانب في السوق الثانوية للدين الحكومي المصري تسجل صافي شراء بقيمة 204 ملايين دولار خلال تعاملات الثلاثاء.",
+          "ar": "استطلاع لرويترز: توقعات بارتفاع التضخم السنوي لأسعار المستهلكين في المدن المصرية إلى 13.1% في نوفمبر مقابل 12.7% في أكتوبر.",
           "src_ar": "العربية مصر",
-          "en": "Arab and foreign trading in the Egyptian government debt secondary market records net purchases worth $204 million during Tuesday's session.",
+          "en": "Reuters poll: Annual urban consumer inflation in Egypt is expected to rise to 13.1% in November from 12.7% in October.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مؤشرات الأسهم الأميركية تغلق على ارتفاعات جماعية في ختام جلسة الثلاثاء في وول ستريت مع انتعاش أسهم شركات التكنولوجيا.",
-          "src_ar": "سي إن بي سي عربية، العربية Business",
-          "en": "US stock indices close collectively higher at the end of Tuesday's session on Wall Street as American technology stocks rebounded.",
-          "src_en": "CNBC Arabia, Al Arabiya Business"
+          "ar": "عدد الليالي المحجوزة في بيوت العطلات لرأس السنة في دبي يرتفع 47%.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Booked nights in Dubai holiday homes for New Year's Eve rise 47%.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "الدولار يستقر قرب أعلى مستوياته في 21 شهراً وسط ترقب قرار الفدرالي، والأسواق تسعّر احتمالاً شبه مؤكد لرفع الفائدة 25 نقطة أساس.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The dollar holds near a 21-month high ahead of the Fed's decision, with markets pricing a near-certain 25-basis-point rate hike.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -66,16 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "دوري أبطال أوروبا: برشلونة يحسم القمة أمام مانشستر سيتي 2-1 ويرتقي مؤقتاً إلى صدارة مرحلة الدوري، وسلافيا براغ يفجر مفاجأة مدوية بإسقاط بايرن ميونيخ في معقله 5-3.",
-          "src_ar": "beIN سبورتس",
-          "en": "Champions League: Barcelona win the summit against Manchester City 2-1 to rise temporarily to the top of the league phase, and Slavia Prague pull off a stunning upset, beating Bayern Munich 5-3 at their home ground.",
-          "src_en": "beIN SPORTS"
+          "ar": "هاني أبو ريدة رداً على شائعات عن دور لمحمد صلاح في رحيل حسام حسن: عندما أتابع هذه الشائعات عبر وسائل التواصل الاجتماعي أضحك.",
+          "src_ar": "في الجول",
+          "en": "Hani Abou Rida on rumors of a Mohamed Salah role in Hossam Hassan's departure: When I follow these rumors on social media, I laugh.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "مصدر ليلا كورة: استبعاد ثنائي الزمالك من مواجهة المصري في الدوري لعدم اكتمال الجاهزية.",
-          "src_ar": "يلا كورة",
-          "en": "A source to Yallakora: Zamalek's duo excluded from the Al Masry league clash due to incomplete fitness.",
-          "src_en": "Yallakora"
+          "ar": "عصام عبد الفتاح: طاقم تحكيم مباراة الزمالك وبيراميدز سيكون مصرياً.",
+          "src_ar": "في الجول",
+          "en": "Essam Abdel Fattah: The refereeing crew for the Zamalek-Pyramids match will be Egyptian.",
+          "src_en": "FilGoal"
         }
       ]
     }
