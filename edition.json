@@ -1,45 +1,39 @@
 {
-  "id": "2026-12-09T17:00",
+  "id": "2026-12-09T18:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حزب يشار الإسرائيلي بزعامة جادي آيزنكوت يوقع اتفاقاً ائتلافياً مع حزب يهدوت هتوراه، ما يمهد الطريق لحكومة جديدة قبل تصويت الثقة المقرر غداً الخميس.",
-          "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة، العربية عاجل",
-          "en": "Israel's Yashar party led by Gadi Eisenkot signs a coalition agreement with United Torah Judaism, paving the way for a new government ahead of the confidence vote scheduled for tomorrow, Thursday.",
-          "src_en": "Sky News Arabia Breaking, Al Jazeera, Al Arabiya Breaking"
-        },
-        {
-          "ar": "حظر عمل المصريات بالخارج يثير انتقادات، ونائب برلماني يتحرك بشأنه.",
-          "src_ar": "العربية مصر",
-          "en": "A ban on Egyptian women working abroad draws criticism, and a member of parliament takes action on it.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "وزير الخارجية الإيراني عباس عراقجي يدعو إلى حل سياسي وإنهاء حالة لا حرب ولا سلم، ونظيره العراقي يعلن استعداد بغداد لاستضافة اجتماع يضم دول الخليج وإيران والعراق.",
+          "ar": "المتحدث باسم الحرس الثوري الإيراني يؤكد أن مضيق هرمز سيبقى تحت سيطرة بلاده للأبد.",
           "src_ar": "الجزيرة",
-          "en": "Iranian Foreign Minister Abbas Araghchi calls for a political solution and an end to the state of no war and no peace, and his Iraqi counterpart announces Baghdad's readiness to host a meeting bringing together the Gulf states, Iran and Iraq.",
+          "en": "The spokesman for Iran's Revolutionary Guards affirms that the Strait of Hormuz will remain under his country's control forever.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "القيادة المركزية الأمريكية: نحو 4500 سفينة تجارية عبرت مضيق هرمز تحت حمايتنا خلال الأشهر الأخيرة، بينها ناقلات تحمل أكثر من ملياري برميل من النفط.",
-          "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-          "en": "US Central Command: about 4,500 commercial ships have transited the Strait of Hormuz under our protection in recent months, including tankers carrying more than two billion barrels of oil.",
-          "src_en": "Al Jazeera, Sky News Arabia Breaking"
+          "ar": "انقطاعات محتملة للغاز في إيران ومخاوف من توقف الورش والمصانع، مع عجز يبلغ 430 مليون متر مكعب يومياً في ذروة الشتاء.",
+          "src_ar": "الجزيرة",
+          "en": "Potential gas outages in Iran and fears of workshops and factories shutting down, with a deficit of 430 million cubic meters per day at the peak of winter.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "حرائق في مستودع للنفط في كراسنودار جراء هجوم أوكراني بمسيّرات، وحرائق في 6 مواقع بمدينة تشيرنيفتسي غربي أوكرانيا جراء هجوم روسي.",
-          "src_ar": "العربية عاجل، الجزيرة",
-          "en": "Fires at an oil depot in Krasnodar after a Ukrainian drone attack, and fires at six sites in the city of Chernivtsi in western Ukraine after a Russian attack.",
-          "src_en": "Al Arabiya Breaking, Al Jazeera"
+          "ar": "أبوظبي الرابعة عالمياً والأولى بالمنطقة في مؤشر نسبة المياه غير المدرة للإيرادات لعام 2026، بعد خفض فاقد المياه بنحو 60% خلال 10 سنوات إلى 10.2%.",
+          "src_ar": "وام",
+          "en": "Abu Dhabi ranks fourth globally and first in the region in the 2026 non-revenue water index, after cutting water losses by about 60% over 10 years to 10.2%.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "القناة 12 الإسرائيلية: الاتفاق الائتلافي لحكومة آيزنكوت يشمل تشكيل لجنة تحقيق رسمية في أحداث 7 أكتوبر.",
+          "src_ar": "الجزيرة",
+          "en": "Israel's Channel 12: the coalition agreement for the Eisenkot government includes forming an official commission of inquiry into the events of October 7.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +42,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مجلس الوزراء المصري يمنح \"الديار القطرية\" الرخصة الذهبية لمشروع \"علم الروم\" باستثمارات 29.7 مليار دولار على مساحة 20.6 مليون متر مربع في الساحل الشمالي، مع استهداف توفير 120 ألف فرصة عمل.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's cabinet grants Qatar's Diar the golden license for the Alam El Roum project with investments of $29.7 billion over 20.6 million square meters in the North Coast, targeting 120,000 jobs.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "سوق أبوظبي للأوراق المالية وغرايسكيل يطلقان أول صندوقين للاستثمار المتداول في البيتكوين والإيثريوم بأبوظبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Abu Dhabi Securities Exchange and Grayscale launch the first two exchange-traded funds for bitcoin and ethereum in Abu Dhabi.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "مجلس الوزراء المصري يعلن توقيع عقود لثلاثة مشروعات باستثمارات إجمالية نحو 1.4 مليار دولار في المنطقة الاقتصادية لقناة السويس.",
+          "ar": "أمير قطر يصدر قانوناً باعتماد الموازنة العامة للدولة للسنة المالية 2027.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Egypt's cabinet announces the signing of contracts for three projects with total investments of about $1.4 billion in the Suez Canal Economic Zone.",
+          "en": "The Emir of Qatar issues a law approving the state's general budget for fiscal year 2027.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "ارتفاع سعر الذهب في مصر، والفجوة السعرية تتراجع إلى 189 جنيهاً.",
+          "src_ar": "العربية Business، العربية مصر",
+          "en": "Gold prices rise in Egypt, and the price gap narrows to 189 pounds.",
+          "src_en": "Al Arabiya Business, Al Arabiya Egypt"
         }
       ]
     },
@@ -72,16 +60,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "8 غيابات تضرب الزمالك أمام المصري البورسعيدي في الدوري المصري، من بينها حسام أشرف.",
-          "src_ar": "يلا كورة، في الجول",
-          "en": "Eight absences hit Zamalek ahead of their Egyptian league match against Al Masry of Port Said, including Hossam Ashraf.",
-          "src_en": "Yallakora, FilGoal"
+          "ar": "5 غيابات عن الأهلي أمام غزل المحلة بسبب الإصابة، واستبعاد أفشة وبن جديدة ومحمد عبد الله لأسباب فنية، وجاهزية مصطفى شوبير.",
+          "src_ar": "في الجول",
+          "en": "Five absences for Al Ahly against Ghazl El Mahalla due to injury, with Afsha, Ben Jdida and Mohamed Abdallah excluded for technical reasons, and Mostafa Shobeir fit.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "كريستيان إريكسن يعلن اعتزاله كرة القدم بعد تجربته الأخيرة مع فولفسبورغ.",
-          "src_ar": "يلا كورة، في الجول",
-          "en": "Christian Eriksen announces his retirement from football after his last spell with Wolfsburg.",
-          "src_en": "Yallakora, FilGoal"
+          "ar": "مانشستر سيتي يطعن في الاتهامات المالية الـ115 الموجهة إليه من الدوري الإنجليزي الممتاز، متحدثاً عن أخطاء في الأدلة.",
+          "src_ar": "جلف نيوز",
+          "en": "Manchester City challenges the 115 financial charges brought against it by the Premier League, arguing errors in the evidence.",
+          "src_en": "Gulf News"
         }
       ]
     }
