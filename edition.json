@@ -1,45 +1,45 @@
 {
- "id": "2026-12-09T11:00",
+ "id": "2026-12-09T12:00",
  "date": {
   "ar": "الأربعاء 9 ديسمبر 2026",
   "en": "Wednesday 9 December 2026"
  },
- "uae": "11:00 AM",
- "cairo": "9:00 AM",
+ "uae": "12:00 PM",
+ "cairo": "10:00 AM",
  "sections": [
   {
    "ar": "",
    "en": "",
    "items": [
     {
-     "ar": "مصدر أمني لبناني: الجيش يواكب التطورات وسيعمل على فتح الطرقات تدريجياً، فيما يواصل مناصرو حزب الله التجمهر وقطع الطرق في بيروت وعدة مناطق بينها طريق الروشة المؤدي إلى وسط العاصمة ومطار رفيق الحريري الدولي، ورئيس التيار الوطني الحر جبران باسيل يصف فرض الإقفال على الناس بالقوة وقطع طرقاتهم بأنه قمع وانقلاب.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
-     "en": "A Lebanese security source says the army is monitoring developments and will work to reopen the roads gradually, as Hezbollah supporters continue gathering and cutting roads in Beirut and several areas including the Rawda road leading to downtown and Rafic Hariri International Airport, and Free Patriotic Movement leader Gebran Bassil describes imposing closure on people by force and cutting their roads as oppression and a coup.",
-     "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera"
+     "ar": "مصر للطيران تعلن تأثر مواعيد الإقلاع والهبوط في بعض رحلاتها جراء عطل فني عالمي في نظام أماديوس، أحد الأنظمة المسؤولة عن إدارة ومتابعة حركة الرحلات الجوية.",
+     "src_ar": "سكاي نيوز عربية-عاجل، العربية مصر",
+     "en": "EgyptAir announces that departure and landing times of some of its flights are affected by a global technical outage in Amadeus, one of the systems responsible for managing and tracking air traffic.",
+     "src_en": "Sky News Arabia Breaking, Al Arabiya Egypt"
     },
     {
-     "ar": "وزير الخارجية الإيراني عباس عراقجي يؤكد خلال زيارة لبغداد أن طهران على يقين من أن العراق لن يسمح للولايات المتحدة بالضغط عليه لفرض عقوبات أشد وحصار على إيران، ويعلن استعداد بلاده لدعم الوحدة بين بغداد وإقليم كردستان إذا طُلب منها ذلك.",
-     "src_ar": "رويترز، الجزيرة",
-     "en": "Iranian Foreign Minister Abbas Araghchi says during a visit to Baghdad that Tehran is certain Iraq will not allow the United States to pressure it into imposing harsher sanctions and a siege on Iran, and announces his country's readiness to support unity between Baghdad and the Kurdistan Region if asked.",
-     "src_en": "Reuters, Al Jazeera"
+     "ar": "وزير الخارجية العراقي يعلن مبادرة لاجتماع دول الخليج الست بالإضافة إلى العراق وإيران لبحث الأمن الإقليمي، وترتيب زيارة لوزراء خارجية المنطقة إلى طهران ثم واشنطن، محذراً من أن خيار الحرب خطير على جميع الدول.",
+     "src_ar": "العربية عاجل، الجزيرة",
+     "en": "Iraq's foreign minister announces an initiative for a meeting of the six Gulf states plus Iraq and Iran to discuss regional security, and to arrange a visit by the region's foreign ministers to Tehran and then Washington, warning that the option of war is dangerous for all countries.",
+     "src_en": "Al Arabiya Breaking, Al Jazeera"
     },
     {
-     "ar": "القناة 12 الإسرائيلية: حكومة آيزنكوت تؤدي اليمين الدستورية غداً.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "Israel's Channel 12: the Eisenkot government will be sworn in tomorrow.",
-     "src_en": "Sky News Arabia Breaking"
+     "ar": "الدفاع الروسية تعلن شن ضربة واسعة خلال الليل استهدفت أكبر منشأة لصناعة المعادن ومنشآت للصناعة الدفاعية وبنى تحتية للنقل في زابوريجيا ومنطقة كييف، والكرملين يأمل استئناف المفاوضات الثلاثية بشأن أوكرانيا مطلع العام المقبل.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، رويترز",
+     "en": "Russia's Defence Ministry announces a wide overnight strike targeting Ukraine's largest metals plant, defense industry facilities and transport infrastructure in Zaporizhzhia and the Kyiv region, and the Kremlin hopes trilateral negotiations on Ukraine will resume early next year.",
+     "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Reuters"
     },
     {
-     "ar": "السلطات الهندية تخضع أكثر من 300 شخص للحجر الصحي في جنوب البلاد لاحتواء تفشي فيروس نيباه، بعد وفاة شخصين على الأقل في أحد الأقضية.",
-     "src_ar": "رويترز",
-     "en": "Indian authorities quarantine more than 300 people in the south of the country to contain a Nipah virus outbreak, after at least two deaths in one district.",
-     "src_en": "Reuters"
+     "ar": "بريطانيا توجه اتهامات لرجل بموجب قانون الأمن القومي بعد الاشتباه في قيامه بأعمال مراقبة لصالح إيران استهدفت موظفين في وزارة الخارجية البريطانية.",
+     "src_ar": "العربية عاجل، رويترز",
+     "en": "Britain charges a man under the National Security Act on suspicion of carrying out surveillance for Iran that targeted Foreign Office staff.",
+     "src_en": "Al Arabiya Breaking, Reuters"
     },
     {
-     "ar": "رويترز: رئيس الوزراء العراقي علي الزيدي يقبل بأن ميليشيا قوية موالية لإيران لن تغادر فوراً معقلاً رئيسياً كما كان قد طالب، في انتكاسة جديدة لمساعيه لفرض سيطرة الدولة.",
-     "src_ar": "رويترز",
-     "en": "Reuters: Iraqi Prime Minister Ali al-Zaidi accepts that a powerful pro-Iranian militia will not immediately leave a key stronghold as he had demanded, another setback to his drive to assert state control.",
-     "src_en": "Reuters"
+     "ar": "صربيا تتهم 7 أشخاص بتهريب متفجرات ومسيرات قتالية من روسيا إلى الاتحاد الأوروبي.",
+     "src_ar": "الجزيرة",
+     "en": "Serbia charges seven people with smuggling explosives and combat drones from Russia into the European Union.",
+     "src_en": "Al Jazeera"
     }
    ]
   },
@@ -48,28 +48,28 @@
    "en": "Economy",
    "items": [
     {
-     "ar": "بلومبرغ: السعودية تستعد لاستئناف تحميل النفط من ميناء سيدي كرير المصري خلال يومين أو ثلاثة.",
-     "src_ar": "الشرق بلومبرغ مصر، العربية Business",
-     "en": "Bloomberg: Saudi Arabia prepares to resume oil loading from Egypt's Sidi Kerir port within two to three days.",
-     "src_en": "Asharq Bloomberg Egypt, Al Arabiya Business"
+     "ar": "سامسونغ تستحوذ على شركة مودكسوس مقابل 14.5 مليار دولار، في أكبر رهان لها حتى الآن على تبريد مراكز البيانات.",
+     "src_ar": "رويترز",
+     "en": "Samsung is buying Modexus for $14.5 billion, its biggest bet yet on data centre cooling.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "شركة موديز العالمية تشتري حصة أقلية في وكالة سمة للتصنيف الائتماني السعودية (تصنيف).",
+     "ar": "الدين العالمي يقفز إلى 372 تريليون دولار، مع توقعات بأن يشكل عام 2027 اختباراً صعباً للاقتصاد.",
      "src_ar": "العربية Business",
-     "en": "Moody's buys a minority stake in the Saudi credit rating agency Simah (Tassnief).",
+     "en": "Global debt jumps to $372 trillion, with expectations that 2027 will be a difficult test for the economy.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "إياتا: شركات الطيران قطعت 73.3 مليون كيلومتر إضافية بسبب حرب إيران.",
-     "src_ar": "العربية Business",
-     "en": "IATA: airlines flew 73.3 million additional kilometres because of the Iran war.",
-     "src_en": "Al Arabiya Business"
+     "ar": "الدولار يستقر قرب أعلى مستوى في 21 شهراً وسط ترقب الأسواق لقرار الاحتياطي الفيدرالي بشأن سعر الفائدة في وقت لاحق اليوم.",
+     "src_ar": "رويترز",
+     "en": "The dollar holds near a 21-month high as markets await the Federal Reserve's interest rate decision later today.",
+     "src_en": "Reuters"
     },
     {
-     "ar": "شركة أركيوس إكس آر جي للطاقة تعتزم حفر أول بئر في منطقة شمال أتول بالبحر المتوسط في مصر خلال النصف الأول من 2027 بتكلفة استثمارية نحو 80 مليون دولار.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Arcius XRG Energy plans to drill its first well in the North Atoll area in the Mediterranean off Egypt in the first half of 2027, at an investment cost of about $80 million.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "محمد بن راشد يعلن دعم وتمويل مشاريع ومبادرات لمواجهة تحديات المياه في 14 دولة حول العالم بقيمة 250 مليون درهم، يستفيد منها 8.5 ملايين إنسان، تزامناً مع انطلاق مؤتمر الأمم المتحدة للمياه 2026.",
+     "src_ar": "وام",
+     "en": "Mohammed bin Rashid announces support and funding worth Dh250 million for water projects and initiatives in 14 countries benefiting 8.5 million people, coinciding with the launch of the UN Water Conference 2026.",
+     "src_en": "WAM"
     }
    ]
   },
@@ -78,10 +78,10 @@
    "en": "Sport",
    "items": [
     {
-     "ar": "رافائيل نادال يتوقع ألا يصل نوفاك جوكوفيتش إلى 25 لقباً في بطولات الغراند سلام رغم مسيرته الرائعة ولياقته البدنية.",
-     "src_ar": "جلف نيوز",
-     "en": "Rafael Nadal predicts Novak Djokovic will not reach 25 Grand Slam titles despite his remarkable career and physical longevity.",
-     "src_en": "Gulf News"
+     "ar": "قبل قمة الليلة بين الزمالك والمصري في الجولة العاشرة من الدوري المصري، المصري يعلن قائمته للمباراة بتواجد 22 لاعباً.",
+     "src_ar": "يلا كورة",
+     "en": "Ahead of tonight's clash between Zamalek and Al Masry in matchday 10 of the Egyptian League, Al Masry announce a 22-man squad for the match.",
+     "src_en": "Yallakora"
     }
    ]
   }
