@@ -1,50 +1,44 @@
 {
- "id": "2026-12-09T10:00",
+ "id": "2026-12-09T11:00",
  "date": {
   "ar": "الأربعاء 9 ديسمبر 2026",
   "en": "Wednesday 9 December 2026"
  },
- "uae": "10:00 AM",
- "cairo": "8:00 AM",
+ "uae": "11:00 AM",
+ "cairo": "9:00 AM",
  "sections": [
   {
    "ar": "",
    "en": "",
    "items": [
     {
-     "ar": "مناصرو حزب الله يقطعون مداخل بيروت وطرقاً في المتن والبقاع بالإطارات المشتعلة ويشعلون النيران ويلقون قنابل مضيئة على قوات الأمن خارج مناطق سيطرتهم مع دخول الاحتجاجات ضد الحكومة أسبوعها، والجيش اللبناني يبدأ تعزيز انتشاره في مناطق عدة من بيروت.",
-     "src_ar": "رويترز، الجزيرة عاجل، العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Hezbollah supporters cut off entrances to Beirut and roads in Metn and the Bekaa with burning tyres, light fires and throw flares at security forces outside their areas of control as protests against the government enter their second week, and the Lebanese army begins reinforcing its deployment in several areas of Beirut.",
-     "src_en": "Reuters, Al Jazeera Breaking, Al Arabiya Breaking, Sky News Arabia Breaking"
+     "ar": "مصدر أمني لبناني: الجيش يواكب التطورات وسيعمل على فتح الطرقات تدريجياً، فيما يواصل مناصرو حزب الله التجمهر وقطع الطرق في بيروت وعدة مناطق بينها طريق الروشة المؤدي إلى وسط العاصمة ومطار رفيق الحريري الدولي، ورئيس التيار الوطني الحر جبران باسيل يصف فرض الإقفال على الناس بالقوة وقطع طرقاتهم بأنه قمع وانقلاب.",
+     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
+     "en": "A Lebanese security source says the army is monitoring developments and will work to reopen the roads gradually, as Hezbollah supporters continue gathering and cutting roads in Beirut and several areas including the Rawda road leading to downtown and Rafic Hariri International Airport, and Free Patriotic Movement leader Gebran Bassil describes imposing closure on people by force and cutting their roads as oppression and a coup.",
+     "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Al Jazeera"
     },
     {
-     "ar": "دولة قطر تحتج أممياً على استهداف إيران ناقلة الغاز القطرية.",
-     "src_ar": "الجزيرة",
-     "en": "Qatar lodges a protest at the United Nations over Iran's targeting of the Qatari gas carrier.",
-     "src_en": "Al Jazeera"
+     "ar": "وزير الخارجية الإيراني عباس عراقجي يؤكد خلال زيارة لبغداد أن طهران على يقين من أن العراق لن يسمح للولايات المتحدة بالضغط عليه لفرض عقوبات أشد وحصار على إيران، ويعلن استعداد بلاده لدعم الوحدة بين بغداد وإقليم كردستان إذا طُلب منها ذلك.",
+     "src_ar": "رويترز، الجزيرة",
+     "en": "Iranian Foreign Minister Abbas Araghchi says during a visit to Baghdad that Tehran is certain Iraq will not allow the United States to pressure it into imposing harsher sanctions and a siege on Iran, and announces his country's readiness to support unity between Baghdad and the Kurdistan Region if asked.",
+     "src_en": "Reuters, Al Jazeera"
     },
     {
-     "ar": "قرقاش يدعو إلى إعادة بناء الثقة وتعزيز العمل الخليجي المشترك بعد استهداف ناقلة الغاز القطرية وبرج المملكة في الرياض.",
+     "ar": "القناة 12 الإسرائيلية: حكومة آيزنكوت تؤدي اليمين الدستورية غداً.",
      "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "Gargash calls for rebuilding trust and strengthening joint Gulf action after the targeting of the Qatari gas carrier and the Kingdom Tower in Riyadh.",
+     "en": "Israel's Channel 12: the Eisenkot government will be sworn in tomorrow.",
      "src_en": "Sky News Arabia Breaking"
     },
     {
-     "ar": "الملياردير الوليد بن طلال يعلن بدء أعمال إصلاح الأضرار التي لحقت ببرج المملكة في الرياض جراء الهجوم الحوثي اعتباراً من الغد.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Billionaire Alwaleed bin Talal announces that repair works on the damage sustained by the Kingdom Tower in Riyadh in the Houthi attack will begin tomorrow.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "مقتل شخص وإصابة 11 آخرين جراء هجمات روسية على مدينة زابوريجيا ومحيطها، وروسيا تعلن استهداف منشآت دفاعية وبنى تحتية للنقل في أوكرانيا.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "One person killed and 11 others injured in Russian attacks on the city of Zaporizhzhia and its surroundings, and Russia announces it targeted defense facilities and transport infrastructure in Ukraine.",
-     "src_en": "Sky News Arabia Breaking"
-    },
-    {
-     "ar": "عضو جمهوري بارز في مجلس النواب الأميركي يطرح نص مشروع قانون الدفاع السنوي في أكثر من 4 آلاف صفحة، يشدد وصول الصين إلى رقائق الذكاء الاصطناعي.",
+     "ar": "السلطات الهندية تخضع أكثر من 300 شخص للحجر الصحي في جنوب البلاد لاحتواء تفشي فيروس نيباه، بعد وفاة شخصين على الأقل في أحد الأقضية.",
      "src_ar": "رويترز",
-     "en": "A senior House Republican releases the text of a more than 4,000-page annual defense bill that would tighten China's access to AI chips.",
+     "en": "Indian authorities quarantine more than 300 people in the south of the country to contain a Nipah virus outbreak, after at least two deaths in one district.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "رويترز: رئيس الوزراء العراقي علي الزيدي يقبل بأن ميليشيا قوية موالية لإيران لن تغادر فوراً معقلاً رئيسياً كما كان قد طالب، في انتكاسة جديدة لمساعيه لفرض سيطرة الدولة.",
+     "src_ar": "رويترز",
+     "en": "Reuters: Iraqi Prime Minister Ali al-Zaidi accepts that a powerful pro-Iranian militia will not immediately leave a key stronghold as he had demanded, another setback to his drive to assert state control.",
      "src_en": "Reuters"
     }
    ]
@@ -54,22 +48,28 @@
    "en": "Economy",
    "items": [
     {
-     "ar": "شركة مصفاة الذهب السعودية تفوز بأول رخصة لها لاستكشاف الذهب والمعادن المصاحبة له في مصر بمساحة إجمالية 177 كيلومتراً مربعاً في الصحراء الشرقية.",
-     "src_ar": "الشرق بلومبرغ مصر",
-     "en": "Saudi Gold Refinery wins its first license to explore for gold and associated minerals in Egypt, covering a total area of 177 square kilometres in the Eastern Desert.",
-     "src_en": "Asharq Bloomberg Egypt"
+     "ar": "بلومبرغ: السعودية تستعد لاستئناف تحميل النفط من ميناء سيدي كرير المصري خلال يومين أو ثلاثة.",
+     "src_ar": "الشرق بلومبرغ مصر، العربية Business",
+     "en": "Bloomberg: Saudi Arabia prepares to resume oil loading from Egypt's Sidi Kerir port within two to three days.",
+     "src_en": "Asharq Bloomberg Egypt, Al Arabiya Business"
     },
     {
-     "ar": "التضخم في الصين يتباطأ خلال نوفمبر، في إشارة إلى احتمال بدء انحسار موجة التضخم المدفوعة بارتفاع أسعار الطاقة.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Inflation in China slows in November, a sign that the energy-price-driven inflation wave may be starting to recede.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "المملكة القابضة تبيع حصة 4.275% في شركة فور سيزونز مقابل 469.6 مليون دولار.",
+     "ar": "شركة موديز العالمية تشتري حصة أقلية في وكالة سمة للتصنيف الائتماني السعودية (تصنيف).",
      "src_ar": "العربية Business",
-     "en": "Kingdom Holding sells a 4.275% stake in Four Seasons for $469.6 million.",
+     "en": "Moody's buys a minority stake in the Saudi credit rating agency Simah (Tassnief).",
      "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "إياتا: شركات الطيران قطعت 73.3 مليون كيلومتر إضافية بسبب حرب إيران.",
+     "src_ar": "العربية Business",
+     "en": "IATA: airlines flew 73.3 million additional kilometres because of the Iran war.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "شركة أركيوس إكس آر جي للطاقة تعتزم حفر أول بئر في منطقة شمال أتول بالبحر المتوسط في مصر خلال النصف الأول من 2027 بتكلفة استثمارية نحو 80 مليون دولار.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Arcius XRG Energy plans to drill its first well in the North Atoll area in the Mediterranean off Egypt in the first half of 2027, at an investment cost of about $80 million.",
+     "src_en": "Asharq Bloomberg Egypt"
     }
    ]
   },
@@ -78,10 +78,10 @@
    "en": "Sport",
    "items": [
     {
-     "ar": "بمشاركة بيزيرا.. أهلي جدة يقسو على شباب الأهلي دبي برباعية نظيفة في دوري أبطال آسيا للنخبة.",
-     "src_ar": "يلا كورة",
-     "en": "With Bezerra featuring, Al Ahli Jeddah thrash Shabab Al Ahli Dubai 4-0 in the AFC Champions League Elite.",
-     "src_en": "Yallakora"
+     "ar": "رافائيل نادال يتوقع ألا يصل نوفاك جوكوفيتش إلى 25 لقباً في بطولات الغراند سلام رغم مسيرته الرائعة ولياقته البدنية.",
+     "src_ar": "جلف نيوز",
+     "en": "Rafael Nadal predicts Novak Djokovic will not reach 25 Grand Slam titles despite his remarkable career and physical longevity.",
+     "src_en": "Gulf News"
     }
    ]
   }
