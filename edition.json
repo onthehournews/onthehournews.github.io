@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-09T19:00",
+  "id": "2026-12-09T20:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "إخلاء منزلين مجاورين لعقار الإسكندرية المنهار بعد تضررهما، والأهالي يخرجون أغراضهم.",
-          "src_ar": "العربية مصر",
-          "en": "Two houses adjacent to the collapsed Alexandria building are evacuated after sustaining damage, as residents remove their belongings.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الرئيس عبد الفتاح السيسي يقوم بزيارة إلى الأكاديمية العسكرية المصرية.",
+          "src_ar": "الرئاسة المصرية",
+          "en": "President Abdel Fattah El-Sisi visits the Egyptian Military Academy.",
+          "src_en": "Egyptian Presidency"
         },
         {
-          "ar": "بريطانيا تتهم إيران بالوقوف وراء هجمات سيبرانية وتجسس، وتكشف عن درع سيبرانية تعمل بالذكاء الاصطناعي بقيمة 78 مليون دولار.",
-          "src_ar": "رويترز، جلف نيوز، العربية Business",
-          "en": "Britain accuses Iran of being behind cyberattacks and espionage, and unveils a $78 million AI-powered cyber shield.",
-          "src_en": "Reuters, Gulf News, Al Arabiya Business"
-        },
-        {
-          "ar": "مركز محمد بن راشد للفضاء وكليات التقنية العليا يطوران «غيث سات»، أول قمر اصطناعي في المنطقة مخصص لرصد البيئة الساحلية والبحرية.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "The Mohammed Bin Rashid Space Centre and the Higher Colleges of Technology are developing Ghaith-SAT, the region's first satellite dedicated to coastal and marine environmental monitoring.",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "دوي انفجارات في العاصمة الأوكرانية كييف على الهواء خلال مداخلة مراسل الجزيرة، الذي يرجح أنها ناجمة عن هجوم روسي جديد.",
+          "ar": "الخارجية الإيرانية: عراقجي يصل إلى أربيل لإجراء مباحثات مع مسؤولي إقليم كردستان العراق.",
           "src_ar": "الجزيرة",
-          "en": "Explosions are heard in the Ukrainian capital Kyiv live on air during an Al Jazeera correspondent's report, which he believes are the result of a new Russian attack.",
+          "en": "Iranian Foreign Ministry: Araghchi arrives in Erbil for talks with officials of Iraq's Kurdistan region.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أنصار حزب الله يوسعون إغلاق الطرق في أنحاء بيروت احتجاجاً على إحالة 13 شخصاً إلى محكمة عليا بتهمة تهريب متفجرات، والرئيس اللبناني يحمّل الداعين للاحتجاجات مسؤولية تهديد السلم الأهلي.",
-          "src_ar": "رويترز، الجزيرة",
-          "en": "Hezbollah supporters widen road closures across Beirut in protest at the referral of 13 people to a high court on explosives-smuggling charges, and the Lebanese president holds the protest organizers responsible for threatening civil peace.",
-          "src_en": "Reuters, Al Jazeera"
+          "ar": "منصور بن محمد يطلق منصة «سَدّ» للبنية التحتية للمعلومات الحيوية، الأولى من نوعها على مستوى المنطقة، لحماية الخدمات الحيوية في دبي وتعزيز جاهزية الجهات الحكومية لمواجهة المخاطر السيبرانية.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "Mansoor bin Mohammed launches SADD, the region's first critical information infrastructure platform, to protect Dubai's critical services and strengthen government readiness against cyber risks.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "قيادة الجيش اللبناني تعلن توقيف 77 شخصاً من مرتكبي أعمال الشغب منذ بدء الاحتجاجات، وتحذر من الاستمرار في قطع الطرق.",
+          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
+          "en": "The Lebanese army command announces the arrest of 77 people for rioting since the protests began, and warns against continued road closures.",
+          "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent, Al Jazeera"
+        },
+        {
+          "ar": "الكونغرس الأمريكي يحذف من قانون الدفاع بنوداً لدمج الجيشين الأمريكي والإسرائيلي، ويخصص 750 مليون دولار للبرامج العسكرية المشتركة.",
+          "src_ar": "الجزيرة",
+          "en": "The US Congress removes clauses from the defense bill that would have merged the American and Israeli militaries, and allocates $750 million for joint military programs.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفاع أسعار الذهب في المعاملات الفورية بنحو 1% إلى 3793 دولاراً للأونصة.",
+          "ar": "ارتفاع الفضة في المعاملات الفورية بنحو 3% إلى 46.51 دولار للأونصة.",
           "src_ar": "العربية Business",
-          "en": "Gold prices rise in spot trading by about 1% to $3,793 per ounce.",
+          "en": "Silver rises in spot trading by about 3% to $46.51 per ounce.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "مركز دبي المالي العالمي يستقطب أكثر من 200 شركة صينية، تتنوع بين شركات متعددة الجنسيات ومؤسسات مصرفية وشركات متخصصة في أسواق رأس المال والتأمين وإدارة الثروات.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "The Dubai International Financial Centre attracts more than 200 Chinese companies, ranging from multinationals and banking institutions to capital markets, insurance and wealth management firms.",
-          "src_en": "Dubai Media Office"
+          "ar": "مبيعات المنازل القائمة في الولايات المتحدة تنخفض 6.2% في نوفمبر مقارنة بأكتوبر، وسط ارتفاع أسعار الفائدة على الرهن العقاري وتراجع ثقة المستهلكين.",
+          "src_ar": "العربية Business، سي إن بي سي عربية",
+          "en": "Existing home sales in the United States fall 6.2% in November from October, amid higher mortgage rates and weaker consumer confidence.",
+          "src_en": "Al Arabiya Business, CNBC Arabia"
         }
       ]
     },
@@ -66,22 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يتلقى الهزيمة الثانية خلال 15 ساعة في كأس العالم للكرة الطائرة للسيدات.",
+          "ar": "الأهلي يتقدم بشكوى إلى المجلس الأعلى لتنظيم الإعلام ضد الإعلامي كريم حسن شحاتة، بسبب تصريحات أدلى بها بشأن مباراة الأهلي وزد في الدوري.",
+          "src_ar": "في الجول، العربية مصر",
+          "en": "Al Ahly files a complaint with the Supreme Council for Media Regulation against broadcaster Karim Hassan Shehata over comments he made about the Al Ahly vs ZED league match.",
+          "src_en": "FilGoal, Al Arabiya Egypt"
+        },
+        {
+          "ar": "نجم طرابزون سبور: وصول صلاح ساهم في تطوير مستوى اللاعبين.",
           "src_ar": "يلا كورة",
-          "en": "Al Ahly suffer their second defeat within 15 hours at the Women's Volleyball Club World Cup.",
+          "en": "A Trabzonspor star: Salah's arrival helped raise the players' level.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "أحمد رمضان يدخل اهتمامات بيراميدز لضمه في يناير.",
-          "src_ar": "في الجول",
-          "en": "Ahmed Ramadan enters Pyramids' sights for a January signing.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "كريم حسن شحاتة يعتذر لأسرة التحكيم بعد شكوى اتحاد الكرة.",
-          "src_ar": "يلا كورة",
-          "en": "Karim Hassan Shehata apologizes to the refereeing community after a complaint by the Football Association.",
-          "src_en": "Yallakora"
+          "ar": "الجزيرة، المتأهل سلفاً، يحسم صدارة المجموعة الثانية في دوري أبطال آسيا 2 بفوزه 2-1 على مستضيفه أركاداغ في الجولة الأخيرة.",
+          "src_ar": "beIN سبورتس",
+          "en": "Al Jazeera, already qualified, clinch top spot in Group 2 of the AFC Champions League Two with a 2-1 win away at Arkadag in the final round.",
+          "src_en": "beIN SPORTS"
         }
       ]
     }
