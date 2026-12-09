@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-09T15:00",
+  "id": "2026-12-09T16:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الموارد المائية والري هاني سويلم: إثيوبيا أصرت على بناء السد وتشغيله بشكل أحادي، ومصر قادرة على اتخاذ التدابير اللازمة لحماية المصالح الوجودية لشعبها.",
+          "ar": "مصر تدين استمرار الاعتداءات التي تستهدف أراضي السعودية، وآخرها استهداف أحد الأبراج السكنية بالعاصمة الرياض، وتعتبرها انتهاكاً صارخاً لقواعد القانون الدولي.",
           "src_ar": "العربية مصر",
-          "en": "Water Resources and Irrigation Minister Hani Sewilam: Ethiopia insisted on building and operating the dam unilaterally, and Egypt is able to take the necessary measures to protect its people's existential interests.",
+          "en": "Egypt condemns the continued attacks targeting Saudi territory, the latest of which hit a residential tower in the capital Riyadh, and considers them a flagrant violation of the rules of international law.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "واشنطن ترفع العقوبات عن 8 ناقلات مرتبطة بإيران.",
-          "src_ar": "الجزيرة",
-          "en": "Washington lifts sanctions on eight tankers linked to Iran.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الشرطة البريطانية تتهم مواطناً من أصل إيراني بالتجسس لصالح طهران، والخارجية البريطانية تستدعي السفير الإيراني.",
+          "ar": "أمين مجلس الأمن القومي الإيراني: السعي لنزع سلاح حزب الله في لبنان \"محكوم بالفشل\".",
           "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "British police charge a citizen of Iranian origin with spying for Tehran, and the British Foreign Office summons the Iranian ambassador.",
+          "en": "Iran's Supreme National Security Council secretary: the attempt to disarm Hezbollah in Lebanon is \"doomed to fail\".",
           "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "حمدان بن محمد يطلق \"المؤشر العالمي للمدن الرياضية\" كأول معيار سنوي موحد من نوعه ضمن مبادرات \"القمة العالمية للرياضة\" لتصنيف 50 مدينة رائدة حول العالم.",
+          "ar": "وزير الطاقة والبنية التحتية الإماراتي: الإمارات تعتزم إضافة أكثر من 600 مليون جالون يومياً إلى قدرات تحلية المياه خلال السنوات الخمس المقبلة.",
           "src_ar": "وام",
-          "en": "Hamdan bin Mohammed launches the Global Sports Cities Index, the first unified annual standard of its kind under the World Sports Summit initiatives, to rank 50 leading cities around the world.",
+          "en": "The UAE Minister of Energy and Infrastructure: the UAE plans to add more than 600 million gallons per day to its water desalination capacity over the next five years.",
           "src_en": "WAM"
         },
         {
-          "ar": "بوتين يقول إن روسيا ستسيطر على بقية منطقة زابوريجيا مع مرور الوقت، ورئيس هيئة الأركان الروسية: الجيش يقترب من مشارف مدينة زابوريجيا وقد أعد الخطط لاقتحامها.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Putin says Russia will take control of the rest of the Zaporizhzhia region over time, and the Russian chief of the general staff says the army is approaching the outskirts of the city of Zaporizhzhia and has prepared plans to storm it.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "الكرملين: ويتكوف وكوشنر بحثا مع مساعد بوتين إمكانية مشاركة الأوروبيين في مفاوضات أوكرانيا.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+          "en": "The Kremlin: Witkoff and Kushner discussed with Putin's aide the possibility of European participation in the Ukraine negotiations.",
+          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
+        },
+        {
+          "ar": "رئيس الكنيست الإسرائيلي: رئيس الأركان السابق جادي آيزينكوت سيطرح حكومته الجديدة أمام البرلمان لنيل الثقة غداً الخميس، في تصويت يتعين عليه الفوز به لإزاحة بنيامين نتنياهو من رئاسة الحكومة.",
+          "src_ar": "مركز الأخبار، رويترز",
+          "en": "The Israeli Knesset speaker: former chief of staff Gadi Eisenkot will present his new government to parliament for a confidence vote tomorrow, Thursday, a vote he must win to remove Benjamin Netanyahu from the premiership.",
+          "src_en": "News Center, Reuters"
         }
       ]
     },
@@ -48,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "KKR وبلاكستون تتصدران السباق للفوز بأصول شركة تيبكو اليابانية للطاقة، في صفقة قد تكون تاريخية بدعم أجنبي في قطاع الكهرباء.",
+          "ar": "بنك الإمارات دبي الوطني يعلن خططاً لحشد 30 مليار درهم للتمويل الأزرق بحلول 2035، لدعم حلول تعزيز الأمن المائي والبنية التحتية المستدامة للمياه.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "Emirates NBD announces plans to mobilise AED 30 billion in blue finance by 2035, to support solutions that strengthen water security and sustainable water infrastructure.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "الحكومة المصرية تؤجل المؤتمر الاقتصادي المخصص لعرض \"البرنامج الوطني للتحول الاقتصادي\" إلى 24 ديسمبر الجاري، لإتاحة وقت إضافي لدراسة المقترحات والملاحظات الواردة على البرنامج.",
+          "src_ar": "سي إن بي سي عربية، الشرق بلومبرغ مصر",
+          "en": "The Egyptian government postpones the economic conference dedicated to presenting the National Economic Transformation Program to 24 December, to allow additional time to study the proposals and remarks submitted on the program.",
+          "src_en": "CNBC Arabia, Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "فيتنام تعلن اكتمال المحادثات الخاصة باتفاق تجاري مع الولايات المتحدة.",
           "src_ar": "رويترز",
-          "en": "KKR and Blackstone lead the race for assets of Japanese power company Tepco in what could be a landmark foreign-backed deal in the power sector.",
+          "en": "Vietnam says talks on a trade deal with the United States are completed.",
           "src_en": "Reuters"
-        },
-        {
-          "ar": "الرئيس الإقليمي لشركة أنجلو جولد أشانتي: تقدمنا بعروض للتنقيب عن الذهب في 19 منطقة بالصحراء الشرقية في مصر وفزنا بـ7 منها، وسنبدأ العمل في المناطق الجديدة مباشرة.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "AngloGold Ashanti's regional president: we bid for gold exploration in 19 areas in Egypt's Eastern Desert and won seven of them, and we will start work in the new areas immediately.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "بوينغ تعتزم توزيع إخطارات بتسريح موظفين اليوم الأربعاء وسط مشاكل تتعلق بإنتاج طائرات 737.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Boeing plans to distribute employee layoff notices on Wednesday amid problems related to 737 aircraft production.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حسام الزناتي: الزمالك لا يملك فرصة لرفع إيقاف القيد في يناير.",
-          "src_ar": "في الجول",
-          "en": "Hossam El Zanati: Zamalek have no chance of lifting the registration ban in January.",
-          "src_en": "FilGoal"
+          "ar": "برشلونة يحسم قمة الجولة السادسة من دوري أبطال أوروبا بفوز مثير على ضيفه مانشستر سيتي 2-1 وينتزع الصدارة مؤقتاً بفارق الأهداف أمام ريال مدريد، وفليك: حالفنا الحظ قليلاً لكننا نستحق الفوز.",
+          "src_ar": "beIN سبورتس، في الجول",
+          "en": "Barcelona settle the sixth-round Champions League summit with a thrilling 2-1 win over hosts Manchester City to take the lead provisionally on goal difference ahead of Real Madrid, and Flick: we were a little lucky but we deserved the win.",
+          "src_en": "beIN Sports, FilGoal"
         },
         {
-          "ar": "سان أنطونيو سبيرز وبوسطن سلتيكس إلى نهائي كأس الدوري الأمريكي لكرة السلة: سبيرز فاز على ممفيس غريزليس 109-91 بقيادة فيكتور ويمبانياما الذي سجل 35 نقطة، وسلتيكس تغلب على أتلانتا هوكس 111-97.",
-          "src_ar": "beIN سبورتس، رويترز",
-          "en": "San Antonio Spurs and Boston Celtics reach the NBA Cup final: the Spurs beat the Memphis Grizzlies 109-91 led by Victor Wembanyama's 35 points, and the Celtics defeated the Atlanta Hawks 111-97.",
-          "src_en": "beIN Sports, Reuters"
+          "ar": "باريس سان جيرمان يتعادل مع مستضيفه أستون فيلا 1-1 ويمدد سلسلته القياسية للأندية الفرنسية إلى 16 مباراة دون هزيمة في دوري الأبطال.",
+          "src_ar": "beIN سبورتس",
+          "en": "Paris Saint-Germain draw 1-1 with hosts Aston Villa, extending their record run for French clubs to 16 Champions League matches unbeaten.",
+          "src_en": "beIN Sports"
         }
       ]
     }
