@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-09T20:00",
+  "id": "2026-12-09T21:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يقوم بزيارة إلى الأكاديمية العسكرية المصرية.",
-          "src_ar": "الرئاسة المصرية",
-          "en": "President Abdel Fattah El-Sisi visits the Egyptian Military Academy.",
-          "src_en": "Egyptian Presidency"
+          "ar": "الرئيس السيسي: نحتاج إلى رفع جودة التعليم ليناسب سوق العمل، وإذا اهتممنا بالرقمنة والحسابات فهناك فرص كبيرة في هذا المجال مستقبلاً.",
+          "src_ar": "العربية مصر",
+          "en": "President El-Sisi: We need to raise the quality of education to fit the job market, and if we focus on digitization and accounting there are big opportunities in this field in the future.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الخارجية الإيرانية: عراقجي يصل إلى أربيل لإجراء مباحثات مع مسؤولي إقليم كردستان العراق.",
-          "src_ar": "الجزيرة",
-          "en": "Iranian Foreign Ministry: Araghchi arrives in Erbil for talks with officials of Iraq's Kurdistan region.",
-          "src_en": "Al Jazeera"
+          "ar": "دار الإفتاء المصرية تعلن الخميس أول أيام شهر رجب 1448 هجرية، بعد ثبوت رؤية الهلال.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Dar al-Ifta announces Thursday as the first day of the month of Rajab 1448 AH, after the crescent was sighted.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "منصور بن محمد يطلق منصة «سَدّ» للبنية التحتية للمعلومات الحيوية، الأولى من نوعها على مستوى المنطقة، لحماية الخدمات الحيوية في دبي وتعزيز جاهزية الجهات الحكومية لمواجهة المخاطر السيبرانية.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "Mansoor bin Mohammed launches SADD, the region's first critical information infrastructure platform, to protect Dubai's critical services and strengthen government readiness against cyber risks.",
-          "src_en": "Dubai Media Office"
+          "ar": "منصور بن محمد ولطيفة بنت محمد تزوران معرض «جيتكس جلوبال 2026» وتطلعان على أحدث الحلول والتقنيات الرقمية.",
+          "src_ar": "مكتب دبي الإعلامي، وام",
+          "en": "Mansoor bin Mohammed and Latifa bint Mohammed visit GITEX GLOBAL 2026 and view the latest digital solutions and technologies.",
+          "src_en": "Dubai Media Office, WAM"
         },
         {
-          "ar": "قيادة الجيش اللبناني تعلن توقيف 77 شخصاً من مرتكبي أعمال الشغب منذ بدء الاحتجاجات، وتحذر من الاستمرار في قطع الطرق.",
-          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، الجزيرة",
-          "en": "The Lebanese army command announces the arrest of 77 people for rioting since the protests began, and warns against continued road closures.",
-          "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent, Al Jazeera"
+          "ar": "المستشار الألماني ميرتس: الاتحاد الأوروبي سيوقف واردات النفط والغاز من روسيا اعتباراً من نهاية 2027، وتنفيذ الحظر سيخضع لرقابة دقيقة من الدول الأعضاء.",
+          "src_ar": "العربية Business",
+          "en": "German Chancellor Merz: The EU will stop oil and gas imports from Russia from the end of 2027, and enforcement of the ban will be closely monitored by member states.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الكونغرس الأمريكي يحذف من قانون الدفاع بنوداً لدمج الجيشين الأمريكي والإسرائيلي، ويخصص 750 مليون دولار للبرامج العسكرية المشتركة.",
-          "src_ar": "الجزيرة",
-          "en": "The US Congress removes clauses from the defense bill that would have merged the American and Israeli militaries, and allocates $750 million for joint military programs.",
-          "src_en": "Al Jazeera"
+          "ar": "مناصرو حزب الله يغلقون الطريق الرئيسي لمطار بيروت مجدداً.",
+          "src_ar": "الجزيرة، العربية عاجل",
+          "en": "Hezbollah supporters again block the main road to Beirut airport.",
+          "src_en": "Al Jazeera, Al Arabiya Urgent"
+        },
+        {
+          "ar": "الجيش الإسرائيلي يعلن مقتل قياديين في حركة حماس بغارتين على غزة، بينهما محمد طبيل من استخبارات الحركة.",
+          "src_ar": "العربية عاجل",
+          "en": "The Israeli army announces it killed two Hamas commanders in two strikes on Gaza, including Mohammed Tabil of the group's intelligence.",
+          "src_en": "Al Arabiya Urgent"
         }
       ]
     },
@@ -48,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفاع الفضة في المعاملات الفورية بنحو 3% إلى 46.51 دولار للأونصة.",
+          "ar": "احتمالات رفع الفائدة الأميركية 25 نقطة أساس تصل إلى 95% قبيل اجتماع الفدرالي اليوم، والأسواق تراهن على 3 زيادات بين ديسمبر ومارس.",
           "src_ar": "العربية Business",
-          "en": "Silver rises in spot trading by about 3% to $46.51 per ounce.",
+          "en": "The odds of a 25 basis point US rate hike reach 95% ahead of today's Fed meeting, with markets betting on three hikes between December and March.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "مبيعات المنازل القائمة في الولايات المتحدة تنخفض 6.2% في نوفمبر مقارنة بأكتوبر، وسط ارتفاع أسعار الفائدة على الرهن العقاري وتراجع ثقة المستهلكين.",
-          "src_ar": "العربية Business، سي إن بي سي عربية",
-          "en": "Existing home sales in the United States fall 6.2% in November from October, amid higher mortgage rates and weaker consumer confidence.",
-          "src_en": "Al Arabiya Business, CNBC Arabia"
+          "ar": "العقود الآجلة لخام برنت تتراجع 0.40% إلى 90.39 دولار للبرميل، بعد بيانات إدارة معلومات الطاقة الأميركية التي أظهرت ارتفاع مخزونات النفط الخام.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Brent crude futures fall 0.40% to $90.39 a barrel, after US Energy Information Administration data showed a rise in crude inventories.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -66,22 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يتقدم بشكوى إلى المجلس الأعلى لتنظيم الإعلام ضد الإعلامي كريم حسن شحاتة، بسبب تصريحات أدلى بها بشأن مباراة الأهلي وزد في الدوري.",
-          "src_ar": "في الجول، العربية مصر",
-          "en": "Al Ahly files a complaint with the Supreme Council for Media Regulation against broadcaster Karim Hassan Shehata over comments he made about the Al Ahly vs ZED league match.",
-          "src_en": "FilGoal, Al Arabiya Egypt"
-        },
-        {
-          "ar": "نجم طرابزون سبور: وصول صلاح ساهم في تطوير مستوى اللاعبين.",
-          "src_ar": "يلا كورة",
-          "en": "A Trabzonspor star: Salah's arrival helped raise the players' level.",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "الجزيرة، المتأهل سلفاً، يحسم صدارة المجموعة الثانية في دوري أبطال آسيا 2 بفوزه 2-1 على مستضيفه أركاداغ في الجولة الأخيرة.",
-          "src_ar": "beIN سبورتس",
-          "en": "Al Jazeera, already qualified, clinch top spot in Group 2 of the AFC Champions League Two with a 2-1 win away at Arkadag in the final round.",
-          "src_en": "beIN SPORTS"
+          "ar": "أحمد حسام في تشكيل الزمالك لمواجهة المصري في الدوري.",
+          "src_ar": "في الجول",
+          "en": "Ahmed Hossam is in Zamalek's lineup for the league match against Al Masry.",
+          "src_en": "FilGoal"
         }
       ]
     }
