@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-09T18:00",
+  "id": "2026-12-09T19:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "المتحدث باسم الحرس الثوري الإيراني يؤكد أن مضيق هرمز سيبقى تحت سيطرة بلاده للأبد.",
+          "ar": "إخلاء منزلين مجاورين لعقار الإسكندرية المنهار بعد تضررهما، والأهالي يخرجون أغراضهم.",
+          "src_ar": "العربية مصر",
+          "en": "Two houses adjacent to the collapsed Alexandria building are evacuated after sustaining damage, as residents remove their belongings.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "بريطانيا تتهم إيران بالوقوف وراء هجمات سيبرانية وتجسس، وتكشف عن درع سيبرانية تعمل بالذكاء الاصطناعي بقيمة 78 مليون دولار.",
+          "src_ar": "رويترز، جلف نيوز، العربية Business",
+          "en": "Britain accuses Iran of being behind cyberattacks and espionage, and unveils a $78 million AI-powered cyber shield.",
+          "src_en": "Reuters, Gulf News, Al Arabiya Business"
+        },
+        {
+          "ar": "مركز محمد بن راشد للفضاء وكليات التقنية العليا يطوران «غيث سات»، أول قمر اصطناعي في المنطقة مخصص لرصد البيئة الساحلية والبحرية.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "The Mohammed Bin Rashid Space Centre and the Higher Colleges of Technology are developing Ghaith-SAT, the region's first satellite dedicated to coastal and marine environmental monitoring.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "دوي انفجارات في العاصمة الأوكرانية كييف على الهواء خلال مداخلة مراسل الجزيرة، الذي يرجح أنها ناجمة عن هجوم روسي جديد.",
           "src_ar": "الجزيرة",
-          "en": "The spokesman for Iran's Revolutionary Guards affirms that the Strait of Hormuz will remain under his country's control forever.",
+          "en": "Explosions are heard in the Ukrainian capital Kyiv live on air during an Al Jazeera correspondent's report, which he believes are the result of a new Russian attack.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "انقطاعات محتملة للغاز في إيران ومخاوف من توقف الورش والمصانع، مع عجز يبلغ 430 مليون متر مكعب يومياً في ذروة الشتاء.",
-          "src_ar": "الجزيرة",
-          "en": "Potential gas outages in Iran and fears of workshops and factories shutting down, with a deficit of 430 million cubic meters per day at the peak of winter.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أبوظبي الرابعة عالمياً والأولى بالمنطقة في مؤشر نسبة المياه غير المدرة للإيرادات لعام 2026، بعد خفض فاقد المياه بنحو 60% خلال 10 سنوات إلى 10.2%.",
-          "src_ar": "وام",
-          "en": "Abu Dhabi ranks fourth globally and first in the region in the 2026 non-revenue water index, after cutting water losses by about 60% over 10 years to 10.2%.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "القناة 12 الإسرائيلية: الاتفاق الائتلافي لحكومة آيزنكوت يشمل تشكيل لجنة تحقيق رسمية في أحداث 7 أكتوبر.",
-          "src_ar": "الجزيرة",
-          "en": "Israel's Channel 12: the coalition agreement for the Eisenkot government includes forming an official commission of inquiry into the events of October 7.",
-          "src_en": "Al Jazeera"
+          "ar": "أنصار حزب الله يوسعون إغلاق الطرق في أنحاء بيروت احتجاجاً على إحالة 13 شخصاً إلى محكمة عليا بتهمة تهريب متفجرات، والرئيس اللبناني يحمّل الداعين للاحتجاجات مسؤولية تهديد السلم الأهلي.",
+          "src_ar": "رويترز، الجزيرة",
+          "en": "Hezbollah supporters widen road closures across Beirut in protest at the referral of 13 people to a high court on explosives-smuggling charges, and the Lebanese president holds the protest organizers responsible for threatening civil peace.",
+          "src_en": "Reuters, Al Jazeera"
         }
       ]
     },
@@ -42,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أمير قطر يصدر قانوناً باعتماد الموازنة العامة للدولة للسنة المالية 2027.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Emir of Qatar issues a law approving the state's general budget for fiscal year 2027.",
-          "src_en": "CNBC Arabia"
+          "ar": "ارتفاع أسعار الذهب في المعاملات الفورية بنحو 1% إلى 3793 دولاراً للأونصة.",
+          "src_ar": "العربية Business",
+          "en": "Gold prices rise in spot trading by about 1% to $3,793 per ounce.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ارتفاع سعر الذهب في مصر، والفجوة السعرية تتراجع إلى 189 جنيهاً.",
-          "src_ar": "العربية Business، العربية مصر",
-          "en": "Gold prices rise in Egypt, and the price gap narrows to 189 pounds.",
-          "src_en": "Al Arabiya Business, Al Arabiya Egypt"
+          "ar": "مركز دبي المالي العالمي يستقطب أكثر من 200 شركة صينية، تتنوع بين شركات متعددة الجنسيات ومؤسسات مصرفية وشركات متخصصة في أسواق رأس المال والتأمين وإدارة الثروات.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "The Dubai International Financial Centre attracts more than 200 Chinese companies, ranging from multinationals and banking institutions to capital markets, insurance and wealth management firms.",
+          "src_en": "Dubai Media Office"
         }
       ]
     },
@@ -60,16 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "5 غيابات عن الأهلي أمام غزل المحلة بسبب الإصابة، واستبعاد أفشة وبن جديدة ومحمد عبد الله لأسباب فنية، وجاهزية مصطفى شوبير.",
+          "ar": "الأهلي يتلقى الهزيمة الثانية خلال 15 ساعة في كأس العالم للكرة الطائرة للسيدات.",
+          "src_ar": "يلا كورة",
+          "en": "Al Ahly suffer their second defeat within 15 hours at the Women's Volleyball Club World Cup.",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "أحمد رمضان يدخل اهتمامات بيراميدز لضمه في يناير.",
           "src_ar": "في الجول",
-          "en": "Five absences for Al Ahly against Ghazl El Mahalla due to injury, with Afsha, Ben Jdida and Mohamed Abdallah excluded for technical reasons, and Mostafa Shobeir fit.",
+          "en": "Ahmed Ramadan enters Pyramids' sights for a January signing.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "مانشستر سيتي يطعن في الاتهامات المالية الـ115 الموجهة إليه من الدوري الإنجليزي الممتاز، متحدثاً عن أخطاء في الأدلة.",
-          "src_ar": "جلف نيوز",
-          "en": "Manchester City challenges the 115 financial charges brought against it by the Premier League, arguing errors in the evidence.",
-          "src_en": "Gulf News"
+          "ar": "كريم حسن شحاتة يعتذر لأسرة التحكيم بعد شكوى اتحاد الكرة.",
+          "src_ar": "يلا كورة",
+          "en": "Karim Hassan Shehata apologizes to the refereeing community after a complaint by the Football Association.",
+          "src_en": "Yallakora"
         }
       ]
     }
