@@ -1,45 +1,33 @@
 {
-  "id": "2026-12-10T01:00",
+  "id": "2026-12-10T02:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس السيسي: التلفزيون والمسلسلات المصرية لا تساهم في البناء، فنحن نريد أن نجلس ونتسلى ونضيع الوقت بدل أن نعمّر.",
+          "ar": "وزير الخارجية بدر عبد العاطي يؤكد الرفض الكامل لأي إجراءات أحادية من جانب إثيوبيا في منطقة الحوض الشرقي.",
           "src_ar": "العربية مصر",
-          "en": "President El-Sisi: Egyptian television and series do not contribute to building, because we want to sit, be entertained and waste time instead of building.",
+          "en": "Foreign Minister Badr Abdelatty affirms Egypt's full rejection of any unilateral measures by Ethiopia in the Eastern Basin area.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "روبيو يدعو دول مجموعة العشرين إلى الانضمام لحماية الملاحة العالمية وفرض عقوبات على إيران والضغط عليها لوقف هجماتها.",
+          "ar": "ترمب: ربما نحتاج إلى عملية عسكرية أخرى في جبل الفأس بإيران.",
           "src_ar": "العربية عاجل",
-          "en": "Rubio calls on the G20 countries to join in protecting global navigation, impose sanctions on Iran and press it to stop its attacks.",
+          "en": "Trump: we may need another military operation at Jabal al-Fas in Iran.",
           "src_en": "Al Arabiya Urgent"
         },
         {
-          "ar": "روبيو: إيران اقترحت ممرين ملاحيين في مضيق هرمز، تسيطر على أحدهما بالكامل وعلى 90% من الآخر.",
-          "src_ar": "العربية عاجل",
-          "en": "Rubio: Iran proposed two shipping lanes in the Strait of Hormuz, controlling one fully and 90% of the other.",
-          "src_en": "Al Arabiya Urgent"
-        },
-        {
-          "ar": "الإمارات تدين بشدة استهداف جماعة الحوثي مدينة الرياض السعودية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE strongly condemns the Houthi group's targeting of the Saudi city of Riyadh.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "الرئيس اللبناني جوزيف عون يرفض التراجع عن مرسوم الإحالة، ويؤكد أن الخلاف مع السلاح لا مع الطائفة.",
-          "src_ar": "الجزيرة",
-          "en": "Lebanese President Joseph Aoun refuses to back down on the referral decree, stressing that the dispute is with weapons, not with a sect.",
-          "src_en": "Al Jazeera"
+          "ar": "الجيش الإسرائيلي يعلن تعزيز قواته على الحدود مع سوريا ورفع مستوى التأهب.",
+          "src_ar": "الجزيرة، العربية عاجل",
+          "en": "The Israeli army announces reinforcing its forces on the border with Syria and raising its alert level.",
+          "src_en": "Al Jazeera, Al Arabiya Urgent"
         }
       ]
     },
@@ -48,22 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصادر لـ«سي إن بي سي عربية»: قرار جديد بشأن أسعار البنزين في مصر خلال ساعات، ولجنة التسعير التلقائي للمواد البترولية تجتمع حالياً لبحث زيادة أسعار الوقود.",
+          "ar": "ترامب يتهم الاحتياطي الفدرالي بمحاولة «قتل» الاقتصاد الأميركي برفع أسعار الفائدة.",
+          "src_ar": "سكاي نيوز عربية-عاجل، العربية Business",
+          "en": "Trump accuses the Federal Reserve of trying to \"kill\" the US economy by raising interest rates.",
+          "src_en": "Sky News Arabia Urgent, Al Arabiya Business"
+        },
+        {
+          "ar": "الذهب في المعاملات الفورية يرتفع نحو 2% ويتجاوز 3800 دولار للأونصة بعد تراجعه عقب قرار الفدرالي رفع الفائدة 25 نقطة أساس.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Sources tell CNBC Arabia: a new decision on gasoline prices in Egypt within hours, and the automatic fuel pricing committee is meeting now to discuss raising fuel prices.",
+          "en": "Spot gold rises about 2% and passes $3,800 an ounce after falling following the Fed's 25 basis point rate hike.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "رئيس الفدرالي كيفن وارش: قطاع الإسكان يسير «في الاتجاه الخاطئ» منذ فترة طويلة.",
+          "ar": "إنفيديا تقدم تقريرها الفصلي المتأخر 10-Q إلى هيئة الأوراق المالية والبورصات الأميركية.",
           "src_ar": "العربية Business",
-          "en": "Fed Chair Kevin Warsh: the housing sector has been heading \"in the wrong direction\" for a long time.",
+          "en": "Nvidia files its delayed quarterly 10-Q report with the US Securities and Exchange Commission.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "وارش: استقلالية الفدرالي لا تعني عزل الرئيس ترامب.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Warsh: the Fed's independence does not mean isolating President Trump.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +60,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الزمالك يتعادل مع المصري 1-1 في الجولة العاشرة بالدوري المصري الممتاز على استاد برج العرب.",
-          "src_ar": "في الجول، العربية مصر",
-          "en": "Zamalek draw 1-1 with Al Masry in round 10 of the Egyptian Premier League at Borg El Arab Stadium.",
-          "src_en": "FilGoal, Al Arabiya Egypt"
+          "ar": "بيان الزمالك: الحكم لم يكن منصفا في قراراته وتغاضى عن احتساب حالتي طرد مستحقتين ضد المصري.",
+          "src_ar": "في الجول",
+          "en": "Zamalek statement: the referee was not fair in his decisions and overlooked two deserved red cards against Al Masry.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "ريال مدريد يتقدم على أرسنال 4-2 في الشوط الأول بدوري أبطال أوروبا.",
-          "src_ar": "في الجول",
-          "en": "Real Madrid lead Arsenal 4-2 at half-time in the Champions League.",
-          "src_en": "FilGoal"
+          "ar": "ريال مدريد أول المتأهلين إلى ثمن نهائي دوري أبطال أوروبا بفوزه على أرسنال 4-2.",
+          "src_ar": "beIN سبورتس",
+          "en": "Real Madrid become the first team into the Champions League round of 16 after beating Arsenal 4-2.",
+          "src_en": "beIN SPORTS"
+        },
+        {
+          "ar": "بورتو يفاجئ مستضيفه ليفربول ويفوز عليه 2-1 في دوري أبطال أوروبا.",
+          "src_ar": "beIN سبورتس",
+          "en": "Porto surprise hosts Liverpool and beat them 2-1 in the Champions League.",
+          "src_en": "beIN SPORTS"
         }
       ]
     }
