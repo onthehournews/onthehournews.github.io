@@ -1,33 +1,51 @@
 {
- "id": "2026-12-09T09:00",
+ "id": "2026-12-09T10:00",
  "date": {
   "ar": "الأربعاء 9 ديسمبر 2026",
   "en": "Wednesday 9 December 2026"
  },
- "uae": "9:00 AM",
- "cairo": "7:00 AM",
+ "uae": "10:00 AM",
+ "cairo": "8:00 AM",
  "sections": [
   {
    "ar": "",
    "en": "",
    "items": [
     {
-     "ar": "مصر في قلب الموجة الباردة، والأمطار تمتد إلى القاهرة والصعيد.",
-     "src_ar": "العربية مصر",
-     "en": "Egypt is at the heart of the cold wave, with rains extending to Cairo and Upper Egypt.",
-     "src_en": "Al Arabiya Egypt"
+     "ar": "مناصرو حزب الله يقطعون مداخل بيروت وطرقاً في المتن والبقاع بالإطارات المشتعلة ويشعلون النيران ويلقون قنابل مضيئة على قوات الأمن خارج مناطق سيطرتهم مع دخول الاحتجاجات ضد الحكومة أسبوعها، والجيش اللبناني يبدأ تعزيز انتشاره في مناطق عدة من بيروت.",
+     "src_ar": "رويترز، الجزيرة عاجل، العربية عاجل، سكاي نيوز عربية-عاجل",
+     "en": "Hezbollah supporters cut off entrances to Beirut and roads in Metn and the Bekaa with burning tyres, light fires and throw flares at security forces outside their areas of control as protests against the government enter their second week, and the Lebanese army begins reinforcing its deployment in several areas of Beirut.",
+     "src_en": "Reuters, Al Jazeera Breaking, Al Arabiya Breaking, Sky News Arabia Breaking"
     },
     {
-     "ar": "مناصرو حزب الله يغلقون عدداً من الطرقات في العاصمة بيروت والضاحية الجنوبية وفي محيط بيروت ومنطقة البقاع شرقي لبنان صباح الأربعاء.",
-     "src_ar": "الجزيرة عاجل، العربية عاجل",
-     "en": "Hezbollah supporters close a number of roads in the capital Beirut and its southern suburbs, around Beirut and in the Bekaa region of eastern Lebanon on Wednesday morning.",
-     "src_en": "Al Jazeera Breaking, Al Arabiya Breaking"
+     "ar": "دولة قطر تحتج أممياً على استهداف إيران ناقلة الغاز القطرية.",
+     "src_ar": "الجزيرة",
+     "en": "Qatar lodges a protest at the United Nations over Iran's targeting of the Qatari gas carrier.",
+     "src_en": "Al Jazeera"
     },
     {
-     "ar": "رئيس بلدية نيويورك مامداني يكشف عن خطة ضرائب بقيمة 8 مليارات دولار تستهدف أصحاب الملايين والشركات لتمويل رعاية الأطفال والإسكان والخدمات العامة.",
-     "src_ar": "جلف نيوز",
-     "en": "New York City Mayor Mamdani unveils an $8 billion tax plan targeting millionaires and corporations to fund childcare, housing and public services.",
-     "src_en": "Gulf News"
+     "ar": "قرقاش يدعو إلى إعادة بناء الثقة وتعزيز العمل الخليجي المشترك بعد استهداف ناقلة الغاز القطرية وبرج المملكة في الرياض.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "Gargash calls for rebuilding trust and strengthening joint Gulf action after the targeting of the Qatari gas carrier and the Kingdom Tower in Riyadh.",
+     "src_en": "Sky News Arabia Breaking"
+    },
+    {
+     "ar": "الملياردير الوليد بن طلال يعلن بدء أعمال إصلاح الأضرار التي لحقت ببرج المملكة في الرياض جراء الهجوم الحوثي اعتباراً من الغد.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Billionaire Alwaleed bin Talal announces that repair works on the damage sustained by the Kingdom Tower in Riyadh in the Houthi attack will begin tomorrow.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "مقتل شخص وإصابة 11 آخرين جراء هجمات روسية على مدينة زابوريجيا ومحيطها، وروسيا تعلن استهداف منشآت دفاعية وبنى تحتية للنقل في أوكرانيا.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "One person killed and 11 others injured in Russian attacks on the city of Zaporizhzhia and its surroundings, and Russia announces it targeted defense facilities and transport infrastructure in Ukraine.",
+     "src_en": "Sky News Arabia Breaking"
+    },
+    {
+     "ar": "عضو جمهوري بارز في مجلس النواب الأميركي يطرح نص مشروع قانون الدفاع السنوي في أكثر من 4 آلاف صفحة، يشدد وصول الصين إلى رقائق الذكاء الاصطناعي.",
+     "src_ar": "رويترز",
+     "en": "A senior House Republican releases the text of a more than 4,000-page annual defense bill that would tighten China's access to AI chips.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -36,28 +54,22 @@
    "en": "Economy",
    "items": [
     {
-     "ar": "واردات مصر من الخردة المعدنية تتجاوز مليار دولار في 8 أشهر بزيادة 40%.",
-     "src_ar": "العربية Business",
-     "en": "Egypt's metal scrap imports exceed $1 billion in 8 months, up 40%.",
-     "src_en": "Al Arabiya Business"
+     "ar": "شركة مصفاة الذهب السعودية تفوز بأول رخصة لها لاستكشاف الذهب والمعادن المصاحبة له في مصر بمساحة إجمالية 177 كيلومتراً مربعاً في الصحراء الشرقية.",
+     "src_ar": "الشرق بلومبرغ مصر",
+     "en": "Saudi Gold Refinery wins its first license to explore for gold and associated minerals in Egypt, covering a total area of 177 square kilometres in the Eastern Desert.",
+     "src_en": "Asharq Bloomberg Egypt"
     },
     {
-     "ar": "إنفاق المستهلكين الأسبوعي في السعودية عبر نقاط البيع يرتفع إلى 4.25 مليار دولار.",
-     "src_ar": "العربية Business",
-     "en": "Weekly consumer spending in Saudi Arabia via point-of-sale rises to $4.25 billion.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "أسعار الذهب ترتفع خلال تعاملات الأربعاء وسط ترقب المستثمرين قرار الاحتياطي الفدرالي بشأن السياسة النقدية في آخر اجتماعاته هذا العام.",
+     "ar": "التضخم في الصين يتباطأ خلال نوفمبر، في إشارة إلى احتمال بدء انحسار موجة التضخم المدفوعة بارتفاع أسعار الطاقة.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Gold prices rise in Wednesday trading as investors await the Federal Reserve's monetary policy decision at its last meeting of the year.",
+     "en": "Inflation in China slows in November, a sign that the energy-price-driven inflation wave may be starting to recede.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "أسعار النفط ترتفع قليلاً وسط مخاطر الشحن، رغم ارتفاع مخزونات الخام الأميركية.",
-     "src_ar": "رويترز",
-     "en": "Oil prices inch up amid shipping risks, even as US crude stocks rise.",
-     "src_en": "Reuters"
+     "ar": "المملكة القابضة تبيع حصة 4.275% في شركة فور سيزونز مقابل 469.6 مليون دولار.",
+     "src_ar": "العربية Business",
+     "en": "Kingdom Holding sells a 4.275% stake in Four Seasons for $469.6 million.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -66,9 +78,9 @@
    "en": "Sport",
    "items": [
     {
-     "ar": "النصر السعودي يتجاوز الغرافة القطري 3-1 في دوري أبطال آسيا للنخبة ويرفع رصيده إلى 12 نقطة في المركز الرابع، ورونالدو يغضب من زميله الغامدي لتسجيله الهدف الثالث قبل أن يعتذر له ويطمئنه برسالة: كل شيء تمام يا بطل.",
+     "ar": "بمشاركة بيزيرا.. أهلي جدة يقسو على شباب الأهلي دبي برباعية نظيفة في دوري أبطال آسيا للنخبة.",
      "src_ar": "يلا كورة",
-     "en": "Saudi Arabia's Al Nassr beat Qatar's Al Gharafa 3-1 in the AFC Champions League Elite to reach 12 points in fourth place; Ronaldo was angered by his teammate Al Ghamdi scoring the third goal before the latter apologised and Ronaldo reassured him with a message: all good, champ.",
+     "en": "With Bezerra featuring, Al Ahli Jeddah thrash Shabab Al Ahli Dubai 4-0 in the AFC Champions League Elite.",
      "src_en": "Yallakora"
     }
    ]
