@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-10T00:00",
+  "id": "2026-12-10T01:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس السيسي: من يتحدث عن طرح لازم يقول لي «منين وبكام؟» لأننا لا نبيع الوهم للناس.",
+          "ar": "الرئيس السيسي: التلفزيون والمسلسلات المصرية لا تساهم في البناء، فنحن نريد أن نجلس ونتسلى ونضيع الوقت بدل أن نعمّر.",
           "src_ar": "العربية مصر",
-          "en": "President El-Sisi: Whoever speaks of an offer must tell me \"from where and for how much?\", because we do not sell illusions to people.",
+          "en": "President El-Sisi: Egyptian television and series do not contribute to building, because we want to sit, be entertained and waste time instead of building.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "روبيو: إيران تعمل على زعزعة استقرار الدول المجاورة لها، وحزب الله صنيعة النظام الإيراني، ولبنان ليس ملكاً لحزب الله ونلتزم بقيام دولة لبنانية قوية أمنها بيدها وليس بيد جماعة أخرى.",
-          "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة",
-          "en": "Rubio: Iran is working to destabilize its neighboring countries, Hezbollah is a creation of the Iranian regime, and Lebanon does not belong to Hezbollah. We are committed to a strong Lebanese state whose security is in its own hands, not another group's.",
-          "src_en": "Sky News Arabia Urgent, Al Jazeera"
+          "ar": "روبيو يدعو دول مجموعة العشرين إلى الانضمام لحماية الملاحة العالمية وفرض عقوبات على إيران والضغط عليها لوقف هجماتها.",
+          "src_ar": "العربية عاجل",
+          "en": "Rubio calls on the G20 countries to join in protecting global navigation, impose sanctions on Iran and press it to stop its attacks.",
+          "src_en": "Al Arabiya Urgent"
         },
         {
-          "ar": "نتنياهو يجدد الدعوة إلى إسقاط النظام الإيراني عشية التصويت على الحكومة الإسرائيلية الجديدة.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Netanyahu renews his call to topple the Iranian regime on the eve of the vote on the new Israeli government.",
-          "src_en": "Sky News Arabia Urgent"
+          "ar": "روبيو: إيران اقترحت ممرين ملاحيين في مضيق هرمز، تسيطر على أحدهما بالكامل وعلى 90% من الآخر.",
+          "src_ar": "العربية عاجل",
+          "en": "Rubio: Iran proposed two shipping lanes in the Strait of Hormuz, controlling one fully and 90% of the other.",
+          "src_en": "Al Arabiya Urgent"
         },
         {
-          "ar": "«أكسيوس»: واشنطن طلبت من أوكرانيا عدم شن ضربات على موسكو خلال زيارة مدير «إف بي آي».",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Axios: Washington asked Ukraine not to strike Moscow during the FBI director's visit.",
-          "src_en": "Sky News Arabia Urgent"
+          "ar": "الإمارات تدين بشدة استهداف جماعة الحوثي مدينة الرياض السعودية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE strongly condemns the Houthi group's targeting of the Saudi city of Riyadh.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "الرئيس اللبناني جوزيف عون يرفض التراجع عن مرسوم الإحالة، ويؤكد أن الخلاف مع السلاح لا مع الطائفة.",
+          "src_ar": "الجزيرة",
+          "en": "Lebanese President Joseph Aoun refuses to back down on the referral decree, stressing that the dispute is with weapons, not with a sect.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,34 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رجح تقرير حديث أن تشهد أسعار الوقود في مصر زيادة جديدة خلال ديسمبر الجاري، بعدما أبقت الحكومة الأسعار دون تغيير منذ مارس الماضي.",
-          "src_ar": "العربية مصر",
-          "en": "A recent report suggests fuel prices in Egypt will see a new increase this December, after the government kept prices unchanged since last March.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مصادر لـ«سي إن بي سي عربية»: قرار جديد بشأن أسعار البنزين في مصر خلال ساعات، ولجنة التسعير التلقائي للمواد البترولية تجتمع حالياً لبحث زيادة أسعار الوقود.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Sources tell CNBC Arabia: a new decision on gasoline prices in Egypt within hours, and the automatic fuel pricing committee is meeting now to discuss raising fuel prices.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الفدرالي الأميركي يرفع الفائدة 25 نقطة أساس بالإجماع إلى نطاق 4% و4.25%، ويتوقع رفعين إضافيين في 2027.",
-          "src_ar": "العربية Business، سي إن بي سي عربية، سكاي نيوز عربية-عاجل",
-          "en": "The US Federal Reserve raises interest rates by 25 basis points unanimously to a range of 4% to 4.25%, and projects two more hikes in 2027.",
-          "src_en": "Al Arabiya Business, CNBC Arabia, Sky News Arabia Urgent"
-        },
-        {
-          "ar": "مصرف الإمارات المركزي يرفع سعر الأساس على تسهيلات الإيداع لليلة واحدة 25 نقطة أساس من 3.9% إلى 4.15% اعتباراً من الخميس 10 ديسمبر.",
-          "src_ar": "وام، الإمارات اليوم، سي إن بي سي عربية",
-          "en": "The Central Bank of the UAE raises the base rate on overnight deposit facilities by 25 basis points from 3.9% to 4.15%, effective Thursday 10 December.",
-          "src_en": "WAM, Emirates Today, CNBC Arabia"
-        },
-        {
-          "ar": "بنوك مركزية خليجية ترفع الفائدة بعد قرار الفدرالي: السعودية 4.75% (الريبو)، وقطر 4.35% (الإيداع)، والبحرين 4.75% (الليلة الواحدة)، والكويت 4% (الخصم)، وعُمان 4.75% (إعادة الشراء).",
-          "src_ar": "العربية Business، سي إن بي سي عربية",
-          "en": "Gulf central banks raise rates after the Fed decision: Saudi Arabia 4.75% (repo), Qatar 4.35% (deposit), Bahrain 4.75% (overnight), Kuwait 4% (discount) and Oman 4.75% (repo).",
-          "src_en": "Al Arabiya Business, CNBC Arabia"
-        },
-        {
-          "ar": "رئيس الفدرالي كيفن وارش: لم أستلم أي رسالة إلكترونية من البيت الأبيض قبل اجتماع اليوم.",
+          "ar": "رئيس الفدرالي كيفن وارش: قطاع الإسكان يسير «في الاتجاه الخاطئ» منذ فترة طويلة.",
           "src_ar": "العربية Business",
-          "en": "Fed Chair Kevin Warsh: I did not receive any email from the White House before today's meeting.",
+          "en": "Fed Chair Kevin Warsh: the housing sector has been heading \"in the wrong direction\" for a long time.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "وارش: استقلالية الفدرالي لا تعني عزل الرئيس ترامب.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Warsh: the Fed's independence does not mean isolating President Trump.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بالميراس يعبر تولوكا المكسيكي ويضرب موعداً مع صنداونز في كأس إنتركونتيننتال.",
-          "src_ar": "يلا كورة",
-          "en": "Palmeiras get past Mexico's Toluca and set up a meeting with Sundowns in the Intercontinental Cup.",
-          "src_en": "Yallakora"
+          "ar": "الزمالك يتعادل مع المصري 1-1 في الجولة العاشرة بالدوري المصري الممتاز على استاد برج العرب.",
+          "src_ar": "في الجول، العربية مصر",
+          "en": "Zamalek draw 1-1 with Al Masry in round 10 of the Egyptian Premier League at Borg El Arab Stadium.",
+          "src_en": "FilGoal, Al Arabiya Egypt"
+        },
+        {
+          "ar": "ريال مدريد يتقدم على أرسنال 4-2 في الشوط الأول بدوري أبطال أوروبا.",
+          "src_ar": "في الجول",
+          "en": "Real Madrid lead Arsenal 4-2 at half-time in the Champions League.",
+          "src_en": "FilGoal"
         }
       ]
     }
