@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-09T04:00",
+  "id": "2026-12-09T05:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "التحالف: اعتراض وتدمير صاروخين باليستيين أطلقتهما الميليشيا الحوثية باتجاه الرياض، وتعرض أحد الأبراج في الرياض لأضرار مادية فجر اليوم جارٍ حصرها من قبل جهات الاختصاص.",
-          "src_ar": "العربية عاجل، الجزيرة عاجل",
-          "en": "The Coalition: Two ballistic missiles launched by the Houthi militia toward Riyadh were intercepted and destroyed, and a tower in Riyadh sustained material damage at dawn today that is being assessed by the competent authorities.",
-          "src_en": "Al Arabiya Breaking, Al Jazeera Breaking"
+          "ar": "وزير الخزانة الأميركي لفوكس نيوز: اليوم هو المئة من عملية المنبوذ الاقتصادي ضد إيران، وسنواصل تشديد الخناق عليها وفرض ضغوط غير مسبوقة، ولا حاجة لقصف مصانعها فقد توقفت عن العمل بسبب نقص التمويل، ولم يعد لديها أي نفط في البحر لأول مرة منذ 1912.",
+          "src_ar": "الجزيرة عاجل، العربية عاجل",
+          "en": "The US Treasury Secretary to Fox News: Today is day one hundred of the economic pariah operation against Iran; we will keep tightening the noose with unprecedented pressure, there is no need to bomb its factories as they have stopped working due to lack of funding, and it no longer has any oil at sea for the first time since 1912.",
+          "src_en": "Al Jazeera Breaking, Al Arabiya Breaking"
         },
         {
-          "ar": "الانتهاء من تطوير إضاءة جبل القرنة بالبر الغربي في الأقصر لإبراز تكويناته الصخرية الفريدة والمناطق الأثرية المحيطة ليلاً، بالتزامن مع الموسم السياحي الشتوي.",
-          "src_ar": "العربية مصر",
-          "en": "The lighting development of Qurna Mountain on Luxor's West Bank is completed to highlight its unique rock formations and surrounding archaeological areas at night, coinciding with the winter tourism season.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "حكومة ولاية النيل الأزرق بالسودان: الجيش تصدى لمسيرات هاجمت مواقع استراتيجية في الدمازين.",
+          "src_ar": "العربية عاجل",
+          "en": "Blue Nile state government in Sudan: The army repelled drones that attacked strategic sites in Damazin.",
+          "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "الخارجية الفرنسية تعلن إعادة فتح قنصليتها العامة في بنغازي وتقديم القنصل العام الجديد، لتعميق العلاقات الثنائية ودعم استقرار ليبيا.",
-          "src_ar": "الجزيرة",
-          "en": "The French Foreign Ministry announces the reopening of its consulate general in Benghazi and the presentation of the new consul general, to deepen bilateral relations and support Libya's stability.",
-          "src_en": "Al Jazeera"
+          "ar": "مجلس الشيوخ الأميركي يرفض قراراً كان من شأنه عرقلة اتفاق للتعاون في المجال النووي المدني مع السعودية.",
+          "src_ar": "رويترز",
+          "en": "The US Senate rejects a resolution that would have blocked an agreement for civil nuclear cooperation with Saudi Arabia.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الخارجية الروسية: هناك «حزب حرب» في أوروبا يسعى لإفشال التسوية مع أوكرانيا، ونحن ملتزمون بالمسار التفاوضي.",
+          "src_ar": "العربية عاجل",
+          "en": "The Russian Foreign Ministry: There is a 'war party' in Europe seeking to derail the settlement with Ukraine, and we are committed to the negotiation track.",
+          "src_en": "Al Arabiya Breaking"
+        },
+        {
+          "ar": "وفاة الكاتب الأميركي فرانك ميلر، مؤلف سلسلة القصص المصورة باتمان، في أحد مستشفيات نيويورك عقب إصابته بمرض في الأوعية الدموية.",
+          "src_ar": "رويترز",
+          "en": "American writer Frank Miller, author of the Batman comic series, dies in a New York hospital after a vascular illness.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,15 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بعد إنجازها 18 إصلاحاً تشريعياً ومالياً.. الجزائر تُحذف من القائمة الأوروبية للدول الثالثة عالية المخاطر في مكافحة غسل الأموال.",
-          "src_ar": "الجزيرة",
-          "en": "After completing 18 legislative and financial reforms, Algeria is removed from the European list of high-risk third countries in anti-money laundering.",
-          "src_en": "Al Jazeera"
+          "ar": "ترمب: خفض أسعار الفائدة وحده سيتيح لنا تحقيق فائض كبير نستخدمه لتقليص ديوننا البالغة 40 تريليون دولار بسرعة.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Trump: Cutting interest rates alone will allow us to achieve a large surplus that we will use to quickly reduce our $40 trillion debt.",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "أسهم مايكروسوفت تكسب 135 مليار دولار في يوم واحد، ومؤشر داو جونز ينهي سلسلة خسائر استمرت 3 جلسات.",
+          "ar": "إدارة معلومات الطاقة الأميركية: إنتاج الولايات المتحدة من النفط الخام سيصل إلى مستوى قياسي للسنة الرابعة على التوالي في 2026.",
+          "src_ar": "رويترز",
+          "en": "The US Energy Information Administration says US crude oil production will reach a record level for the fourth consecutive year in 2026.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "مؤشر نيكاي الياباني يفتتح تعاملات الأربعاء على تراجع بنحو 0.76% وسط حذر في الأسواق العالمية قبيل قرار الاحتياطي الفدرالي بشأن الفائدة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Microsoft shares gain $135 billion in one day, and the Dow Jones ends a three-session losing streak.",
+          "en": "Japan's Nikkei index opens Wednesday down about 0.76% amid caution in global markets ahead of the Federal Reserve's interest rate decision.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -54,16 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أبو ريدة: السوبر المصري يقام أواخر يناير، وطلبت من قطر استضافته.",
+          "ar": "هزيمة وإصابة في أولى مباريات الأهلي بكأس العالم للكرة الطائرة للسيدات.",
           "src_ar": "يلا كورة",
-          "en": "Abou Rida: The Egyptian Super Cup will be held in late January, and I asked Qatar to host it.",
+          "en": "A defeat and an injury in Al Ahly's first match at the Women's Volleyball Club World Cup.",
           "src_en": "Yallakora"
-        },
-        {
-          "ar": "ميسي يتحدث عن مستقبله الكروي وإمكانية استمراره في الملاعب: مررت بستة أشهر صعبة جداً داخل الملعب وخارجه.",
-          "src_ar": "الجزيرة",
-          "en": "Messi speaks about his football future and the possibility of continuing on the pitch: I went through six very difficult months on and off the field.",
-          "src_en": "Al Jazeera"
         }
       ]
     }
