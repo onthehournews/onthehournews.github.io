@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-09T22:00",
+  "id": "2026-12-09T23:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "محافظ الإسكندرية يعلن تعطيل الدراسة غداً الخميس في جميع المدارس بسبب سوء الأحوال الجوية.",
+          "ar": "الرئيس السيسي: «هقول كلام صعب»، لدينا 100 مدرسة تمريض في مصر ومستوى التعليم فيها غير مرضٍ، ومسار الإصلاح والتغيير شديد الصعوبة.",
           "src_ar": "العربية مصر",
-          "en": "The Alexandria governor announces classes are suspended tomorrow, Thursday, in all schools because of bad weather.",
+          "en": "President El-Sisi: \"I will say something hard\": Egypt has 100 nursing schools and the level of education in them is unsatisfactory, and the path of reform and change is extremely difficult.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الرئيس السيسي يدعو المصريين إلى الاهتمام بصحتهم، ويقول إن الواقع الحالي يحتاج جهداً ووعياً، وإنه قبل ممارسة الرياضة لا بد من معرفة ماذا نأكل وبأي كمية.",
-          "src_ar": "العربية مصر",
-          "en": "President El-Sisi urges Egyptians to look after their health, saying the current situation needs effort and awareness, and that before exercising we must know what we eat and how much.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "روبيو: واشنطن تعارض امتلاك إيران قدرة على تخصيب اليورانيوم بسبب سجلها في دعم الإرهاب، ويمكنها الحصول على طاقة نووية مدنية من دون التخصيب، ويقول إن إيران رفضت التعهد بعدم حيازة سلاح نووي.",
+          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
+          "en": "Rubio: Washington opposes Iran having uranium enrichment capability because of its record of supporting terrorism, and Iran can have civilian nuclear energy without enrichment. He says Iran refused to pledge not to acquire a nuclear weapon.",
+          "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
         },
         {
-          "ar": "المتحدث باسم الحرس الثوري الإيراني: الحصار الجوي والبري أُفشلا بالفعل، وسنُفشل الحصار البحري.",
+          "ar": "روبيو: النفط الإيراني هو الوحيد الذي لا يعبر مضيق هرمز حالياً، وطهران اضطرت إلى إغلاق البلاد خلال الـ24 ساعة الماضية بسبب نقص الوقود، ولا توجد عمليات قتالية كبرى ضد إيران حالياً.",
           "src_ar": "الجزيرة",
-          "en": "Iranian Revolutionary Guards spokesman: the air and land blockades have already failed, and we will defeat the naval blockade.",
+          "en": "Rubio: Iranian oil is the only oil not crossing the Strait of Hormuz at the moment, Tehran was forced to shut down the country in the past 24 hours because of fuel shortages, and there are no major combat operations against Iran currently.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "براند دبي، بتوجيهات ورعاية أحمد بن محمد، يكشف تفاصيل النسخة الرابعة من «شتا حتّا» ضمن حملة وجهات دبي.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "Brand Dubai, under the directives and patronage of Ahmed bin Mohammed, unveils the fourth edition of Hatta Winter as part of the Dubai Destinations campaign.",
-          "src_en": "Dubai Media Office"
+          "ar": "روبيو للعربية: أميركا ستفي بجميع التزاماتها تجاه السعودية، ونتواصل مع نظرائنا السعوديين بشأن أمن المنطقة بشكل شبه يومي، وإيران تدعم جماعات تهاجم السعودية والبحرين.",
+          "src_ar": "العربية عاجل",
+          "en": "Rubio to Al Arabiya: America will meet all its commitments to Saudi Arabia, we are in near-daily contact with our Saudi counterparts on regional security, and Iran supports groups that attack Saudi Arabia and Bahrain.",
+          "src_en": "Al Arabiya Urgent"
         },
         {
-          "ar": "روبيو يصف زيلينسكي بأنه «غير ممتن» بسبب تشكيكه في موقف الولايات المتحدة من أوكرانيا، ويقول إن واشنطن تواصل تقديم مساعدات بالغة الأهمية لكييف ولن تفصح عنها علناً.",
-          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
-          "en": "Rubio calls Zelensky \"ungrateful\" for questioning the US position on Ukraine, and says Washington continues to provide critically important aid to Kyiv that it will not disclose publicly.",
-          "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
+          "ar": "التحالف ينشر صوراً لتدمير منصة صواريخ في صعدة استخدمت في اعتداءات على منطقة جازان.",
+          "src_ar": "العربية عاجل",
+          "en": "The coalition releases images of the destruction of a missile launch platform in Saada that was used in attacks on the Jazan region.",
+          "src_en": "Al Arabiya Urgent"
         },
         {
-          "ar": "مقتل 8 أشخاص وإصابة 77 في هجوم أوكراني بطائرات مسيّرة على مدينة تاغانروغ الروسية، بحسب «إنترفاكس» وإعلام روسي.",
-          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
-          "en": "Eight people are killed and 77 wounded in a Ukrainian drone attack on the Russian city of Taganrog, according to Interfax and Russian media.",
-          "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
+          "ar": "نتنياهو يعلن عزمه خوض «معركة» ضد حكومة آيزنكوت ويقول إنها ستكون خاضعة بالكامل للأحزاب العربية، فيما يصوت الكنيست غداً الخميس الساعة الثانية على الحكومة الجديدة.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، مركز الأخبار",
+          "en": "Netanyahu says he intends to fight a \"battle\" against the Eisenkot government and that it would be fully subordinate to the Arab parties, as the Knesset votes tomorrow, Thursday, at 2 pm on the new government.",
+          "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Oman News Center"
         }
       ]
     },
@@ -54,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أرامكو السعودية تعلن اكتمال أعمال إنشاء «ملعب أرامكو» وتسليم المنشأة إلى شركة ملعب أرامكو لإدارتها وتطويرها وتشغيلها وصيانتها.",
+          "ar": "الإمارات تصدر مرسوماً بقانون اتحادياً يتيح، وفق آلية محددة وموافقات مسبقة، تطبيق التشريعات المعتمدة في إحدى المناطق الحرة المالية على منطقة حرة غير مالية بالكامل في الدولة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi Aramco announces completion of construction of Aramco Stadium and hands the facility to Aramco Stadium Company to manage, develop, operate and maintain.",
+          "en": "The UAE issues a federal decree-law allowing, under a set mechanism and prior approvals, the legislation of one of the financial free zones to be applied to a fully non-financial free zone in the country.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "غولدمان ساكس: رد فعل سوق الأسهم على اجتماع الفدرالي الأميركي سيعتمد بشكل أساسي على «مخطط النقاط».",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Goldman Sachs: the stock market's reaction to the US Federal Reserve meeting will depend mainly on the \"dot plot\".",
-          "src_en": "CNBC Arabia"
+          "ar": "لاغارد: حسابات اليورو الرقمي ستكون محددة بسقف 3000 يورو.",
+          "src_ar": "رويترز",
+          "en": "Lagarde: digital euro accounts will be capped at 3,000 euros.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,9 +72,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الشامي ودغموم في مقدمة هجوم المصري أمام الزمالك في الدوري.",
+          "ar": "الزمالك والمصري يتعادلان 1-1 في الشوط الأول بالدوري المصري، بعد هدف مبكر لشيكو بانزا في الدقيقة الأولى وتعادل أحمد القرموطي للمصري في الدقيقة السادسة.",
           "src_ar": "في الجول",
-          "en": "Al Shami and Daghmoum lead Al Masry's attack against Zamalek in the league.",
+          "en": "Zamalek and Al Masry are level 1-1 at half-time in the Egyptian league, after an early goal by Chico Banza in the first minute and an equaliser by Ahmed Al Qarmouti for Al Masry in the sixth minute.",
           "src_en": "FilGoal"
         }
       ]
