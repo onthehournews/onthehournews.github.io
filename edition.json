@@ -1,39 +1,45 @@
 {
- "id": "2026-12-09T06:00",
+ "id": "2026-12-09T07:00",
  "date": {
   "ar": "الأربعاء 9 ديسمبر 2026",
   "en": "Wednesday 9 December 2026"
  },
- "uae": "6:00 AM",
- "cairo": "4:00 AM",
+ "uae": "7:00 AM",
+ "cairo": "5:00 AM",
  "sections": [
   {
    "ar": "",
    "en": "",
    "items": [
     {
-     "ar": "الدفاع المدني السعودي: 13 مصاباً، بينهم 7 مواطنين و6 مقيمين، جراء اعتداء بمقذوف أطلقته ميليشيا الحوثي على أحد أبراج الرياض.",
-     "src_ar": "الجزيرة عاجل، العربية عاجل، سكاي نيوز عربية-عاجل",
-     "en": "Saudi Civil Defense: 13 injured, including 7 citizens and 6 residents, after a projectile fired by the Houthi militia hit a tower in Riyadh.",
-     "src_en": "Al Jazeera Breaking, Al Arabiya Breaking, Sky News Arabia Breaking"
+     "ar": "المفتش العام للبنتاغون: تكلفة العمليات العسكرية الأميركية ضد إيران بلغت نحو 46.6 مليار دولار حتى نهاية سبتمبر، وطلب ميزانية 2027 لم يتضمن تمويلاً لعملية «الغضب الملحمي»، وستستمر العمليات من الميزانية الأساسية في غياب تمويل مخصص.",
+     "src_ar": "الجزيرة عاجل، سكاي نيوز عربية-عاجل",
+     "en": "The Pentagon Inspector General: the cost of US military operations against Iran reached about $46.6 billion through the end of September, the 2027 budget request included no funding for Operation Epic Fury, and operations will continue from the base budget in the absence of dedicated funding.",
+     "src_en": "Al Jazeera Breaking, Sky News Arabia Breaking"
     },
     {
-     "ar": "أفغانستان: ضربات انتقامية استهدفت موقعاً للاستخبارات الباكستانية أسفرت عن 24 بين قتيل وجريح.",
-     "src_ar": "رويترز",
-     "en": "Afghanistan says retaliatory strikes on a Pakistani intelligence site killed or wounded 24.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "محكمة أميركية تقضي بأن إدارة ترمب أنهت بشكل غير قانوني الحماية من الترحيل الممنوحة للفنزويليين.",
-     "src_ar": "رويترز",
-     "en": "A US court rules the Trump administration unlawfully ended deportation protections for Venezuelans.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "مقتل فتاتين بعد إقدام امرأة على إطلاق النار خلال شجار بالقرب من مدرسة ابتدائية في منطقة كولومبوس بولاية أوهايو الأميركية.",
+     "ar": "هيئة التجارة البحرية البريطانية: إصابة ناقلة غاز بمقذوف شمال شرقي ميناء خصب العماني، والحرس الثوري الإيراني يؤكد اصطدامها بلغم بحري.",
      "src_ar": "الجزيرة",
-     "en": "Two girls killed after a woman opened fire during a fight near an elementary school in the Columbus area of the US state of Ohio.",
+     "en": "The UK Maritime Trade Operations agency reports a gas carrier was hit by a projectile northeast of Oman's Khasab port, and Iran's Revolutionary Guards confirm it struck a naval mine.",
      "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "مسؤولون أميركيون وزوجته: الصين تحاكم عالماً أميركياً في الزلازل سراً قبل لقاء ترمب وشي.",
+     "src_ar": "رويترز",
+     "en": "China is secretly trying a US seismologist ahead of the Trump-Xi meeting, US officials and his wife say.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "رئيس مجلس النواب الأميركي مايك جونسون: المشرعون سيصوتون على مشروع قانون لتمديد تمويل الحكومة بعد مهلة منتصف ليل الجمعة.",
+     "src_ar": "رويترز",
+     "en": "US House Speaker Mike Johnson says lawmakers will vote on a bill to extend government funding beyond the midnight Friday deadline.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "وزيرة أسترالية: العقوبات الأشد أجبرت شركات التواصل الاجتماعي على حظر مزيد من المراهقين من حساباتها بموجب الحظر الرائد.",
+     "src_ar": "رويترز",
+     "en": "Tougher penalties have forced social media firms to lock more Australian teenagers out of their accounts under the landmark ban, the minister overseeing the effort says.",
+     "src_en": "Reuters"
     }
    ]
   },
@@ -42,27 +48,21 @@
    "en": "Economy",
    "items": [
     {
-     "ar": "فاينانشال تايمز: السعودية تقترب من التوصل إلى اتفاق لدمج شركة إلكترونيك آرتس الناشرة لألعاب الفيديو في مجموعة سافي للألعاب الإلكترونية.",
-     "src_ar": "رويترز",
-     "en": "Saudi Arabia is close to reaching a deal to merge video game publisher Electronic Arts into the Savvy gaming group, the Financial Times reports.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الولايات المتحدة تسمح بإدراج الأصول الخاصة في خطط التقاعد 401(k).",
-     "src_ar": "رويترز",
-     "en": "The US allows private assets to be included in 401(k) retirement plans.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "أسهم سامسونغ تنخفض بعد صفقة استحواذ بقيمة 14.5 مليار دولار على شركة موديكسوس لتوسيع أعمال التبريد المدعومة بالذكاء الاصطناعي.",
+     "ar": "أسعار النفط تتراجع الأربعاء مع ارتفاع المخزونات الأميركية بأكثر من المتوقع، رغم استمرار مخاطر اضطراب الإمدادات في الشرق الأوسط.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Samsung shares fall after a $14.5 billion acquisition of Modexus to expand its AI-powered cooling business.",
+     "en": "Oil prices fell on Wednesday as US inventories rose more than expected, despite continued supply-disruption risks in the Middle East.",
      "src_en": "CNBC Arabia"
     },
     {
-     "ar": "فاينانشال تايمز: الجهات التنظيمية الأميركية تُبقي سيتي غروب خاضعاً لأوامر امتثال.",
+     "ar": "إصدارات سندات الشركات العالمية ذات التصنيف الاستثماري والمقومة بالدولار تسجل مستوى قياسياً عند 2.23 تريليون دولار في 2026.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Global investment-grade dollar-denominated corporate bond issuance hits a record $2.23 trillion in 2026.",
+     "src_en": "CNBC Arabia"
+    },
+    {
+     "ar": "الهند تطلب من كندا التزاماً استثمارياً طويل الأمد قد يتجاوز 100 مليار دولار مقابل وصول أوسع إلى سوقها الزراعية.",
      "src_ar": "رويترز",
-     "en": "US regulators keep Citigroup under consent orders, the Financial Times reports.",
+     "en": "India wants Canada to make a long-term investment commitment potentially worth more than $100 billion in return for greater access to its agricultural market.",
      "src_en": "Reuters"
     }
    ]
@@ -72,10 +72,10 @@
    "en": "Sport",
    "items": [
     {
-     "ar": "أبو ريدة: علي ماهر أحد أفراد الجيل الأول الذي أشرفت عليه وكنا سعداء بما يقدمه، وعقده مع منتخب مصر يتضمن بنداً بضرورة بلوغ نصف نهائي كأس أمم أفريقيا كما كان في عقد حسام حسن.",
-     "src_ar": "يلا كورة",
-     "en": "Abou Rida: Ali Maher is one of the first generation I supervised and we were happy with what he delivers, and his contract with the Egypt national team includes a clause requiring him to reach the Africa Cup of Nations semi-final, as was the case in Hossam Hassan's contract.",
-     "src_en": "Yallakora"
+     "ar": "تقارير صحفية: كونسورتيوم سعودي يدرس تقديم عرض للاستحواذ على مانشستر يونايتد بتقييم يتراوح بين 8 و10 مليارات دولار.",
+     "src_ar": "رويترز",
+     "en": "A Saudi Arabian consortium is exploring a takeover bid for Manchester United at a valuation of $8 billion to $10 billion, according to media reports.",
+     "src_en": "Reuters"
     }
    ]
   }
