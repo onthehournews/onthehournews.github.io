@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-09T16:00",
+  "id": "2026-12-09T17:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر تدين استمرار الاعتداءات التي تستهدف أراضي السعودية، وآخرها استهداف أحد الأبراج السكنية بالعاصمة الرياض، وتعتبرها انتهاكاً صارخاً لقواعد القانون الدولي.",
+          "ar": "حزب يشار الإسرائيلي بزعامة جادي آيزنكوت يوقع اتفاقاً ائتلافياً مع حزب يهدوت هتوراه، ما يمهد الطريق لحكومة جديدة قبل تصويت الثقة المقرر غداً الخميس.",
+          "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة، العربية عاجل",
+          "en": "Israel's Yashar party led by Gadi Eisenkot signs a coalition agreement with United Torah Judaism, paving the way for a new government ahead of the confidence vote scheduled for tomorrow, Thursday.",
+          "src_en": "Sky News Arabia Breaking, Al Jazeera, Al Arabiya Breaking"
+        },
+        {
+          "ar": "حظر عمل المصريات بالخارج يثير انتقادات، ونائب برلماني يتحرك بشأنه.",
           "src_ar": "العربية مصر",
-          "en": "Egypt condemns the continued attacks targeting Saudi territory, the latest of which hit a residential tower in the capital Riyadh, and considers them a flagrant violation of the rules of international law.",
+          "en": "A ban on Egyptian women working abroad draws criticism, and a member of parliament takes action on it.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أمين مجلس الأمن القومي الإيراني: السعي لنزع سلاح حزب الله في لبنان \"محكوم بالفشل\".",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Iran's Supreme National Security Council secretary: the attempt to disarm Hezbollah in Lebanon is \"doomed to fail\".",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "وزير الخارجية الإيراني عباس عراقجي يدعو إلى حل سياسي وإنهاء حالة لا حرب ولا سلم، ونظيره العراقي يعلن استعداد بغداد لاستضافة اجتماع يضم دول الخليج وإيران والعراق.",
+          "src_ar": "الجزيرة",
+          "en": "Iranian Foreign Minister Abbas Araghchi calls for a political solution and an end to the state of no war and no peace, and his Iraqi counterpart announces Baghdad's readiness to host a meeting bringing together the Gulf states, Iran and Iraq.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزير الطاقة والبنية التحتية الإماراتي: الإمارات تعتزم إضافة أكثر من 600 مليون جالون يومياً إلى قدرات تحلية المياه خلال السنوات الخمس المقبلة.",
-          "src_ar": "وام",
-          "en": "The UAE Minister of Energy and Infrastructure: the UAE plans to add more than 600 million gallons per day to its water desalination capacity over the next five years.",
-          "src_en": "WAM"
+          "ar": "القيادة المركزية الأمريكية: نحو 4500 سفينة تجارية عبرت مضيق هرمز تحت حمايتنا خلال الأشهر الأخيرة، بينها ناقلات تحمل أكثر من ملياري برميل من النفط.",
+          "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+          "en": "US Central Command: about 4,500 commercial ships have transited the Strait of Hormuz under our protection in recent months, including tankers carrying more than two billion barrels of oil.",
+          "src_en": "Al Jazeera, Sky News Arabia Breaking"
         },
         {
-          "ar": "الكرملين: ويتكوف وكوشنر بحثا مع مساعد بوتين إمكانية مشاركة الأوروبيين في مفاوضات أوكرانيا.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-          "en": "The Kremlin: Witkoff and Kushner discussed with Putin's aide the possibility of European participation in the Ukraine negotiations.",
-          "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking"
-        },
-        {
-          "ar": "رئيس الكنيست الإسرائيلي: رئيس الأركان السابق جادي آيزينكوت سيطرح حكومته الجديدة أمام البرلمان لنيل الثقة غداً الخميس، في تصويت يتعين عليه الفوز به لإزاحة بنيامين نتنياهو من رئاسة الحكومة.",
-          "src_ar": "مركز الأخبار، رويترز",
-          "en": "The Israeli Knesset speaker: former chief of staff Gadi Eisenkot will present his new government to parliament for a confidence vote tomorrow, Thursday, a vote he must win to remove Benjamin Netanyahu from the premiership.",
-          "src_en": "News Center, Reuters"
+          "ar": "حرائق في مستودع للنفط في كراسنودار جراء هجوم أوكراني بمسيّرات، وحرائق في 6 مواقع بمدينة تشيرنيفتسي غربي أوكرانيا جراء هجوم روسي.",
+          "src_ar": "العربية عاجل، الجزيرة",
+          "en": "Fires at an oil depot in Krasnodar after a Ukrainian drone attack, and fires at six sites in the city of Chernivtsi in western Ukraine after a Russian attack.",
+          "src_en": "Al Arabiya Breaking, Al Jazeera"
         }
       ]
     },
@@ -48,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بنك الإمارات دبي الوطني يعلن خططاً لحشد 30 مليار درهم للتمويل الأزرق بحلول 2035، لدعم حلول تعزيز الأمن المائي والبنية التحتية المستدامة للمياه.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "Emirates NBD announces plans to mobilise AED 30 billion in blue finance by 2035, to support solutions that strengthen water security and sustainable water infrastructure.",
-          "src_en": "Dubai Media Office"
+          "ar": "مجلس الوزراء المصري يمنح \"الديار القطرية\" الرخصة الذهبية لمشروع \"علم الروم\" باستثمارات 29.7 مليار دولار على مساحة 20.6 مليون متر مربع في الساحل الشمالي، مع استهداف توفير 120 ألف فرصة عمل.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt's cabinet grants Qatar's Diar the golden license for the Alam El Roum project with investments of $29.7 billion over 20.6 million square meters in the North Coast, targeting 120,000 jobs.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "الحكومة المصرية تؤجل المؤتمر الاقتصادي المخصص لعرض \"البرنامج الوطني للتحول الاقتصادي\" إلى 24 ديسمبر الجاري، لإتاحة وقت إضافي لدراسة المقترحات والملاحظات الواردة على البرنامج.",
-          "src_ar": "سي إن بي سي عربية، الشرق بلومبرغ مصر",
-          "en": "The Egyptian government postpones the economic conference dedicated to presenting the National Economic Transformation Program to 24 December, to allow additional time to study the proposals and remarks submitted on the program.",
-          "src_en": "CNBC Arabia, Asharq Bloomberg Egypt"
+          "ar": "سوق أبوظبي للأوراق المالية وغرايسكيل يطلقان أول صندوقين للاستثمار المتداول في البيتكوين والإيثريوم بأبوظبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Abu Dhabi Securities Exchange and Grayscale launch the first two exchange-traded funds for bitcoin and ethereum in Abu Dhabi.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "فيتنام تعلن اكتمال المحادثات الخاصة باتفاق تجاري مع الولايات المتحدة.",
-          "src_ar": "رويترز",
-          "en": "Vietnam says talks on a trade deal with the United States are completed.",
-          "src_en": "Reuters"
+          "ar": "مجلس الوزراء المصري يعلن توقيع عقود لثلاثة مشروعات باستثمارات إجمالية نحو 1.4 مليار دولار في المنطقة الاقتصادية لقناة السويس.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Egypt's cabinet announces the signing of contracts for three projects with total investments of about $1.4 billion in the Suez Canal Economic Zone.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "برشلونة يحسم قمة الجولة السادسة من دوري أبطال أوروبا بفوز مثير على ضيفه مانشستر سيتي 2-1 وينتزع الصدارة مؤقتاً بفارق الأهداف أمام ريال مدريد، وفليك: حالفنا الحظ قليلاً لكننا نستحق الفوز.",
-          "src_ar": "beIN سبورتس، في الجول",
-          "en": "Barcelona settle the sixth-round Champions League summit with a thrilling 2-1 win over hosts Manchester City to take the lead provisionally on goal difference ahead of Real Madrid, and Flick: we were a little lucky but we deserved the win.",
-          "src_en": "beIN Sports, FilGoal"
+          "ar": "8 غيابات تضرب الزمالك أمام المصري البورسعيدي في الدوري المصري، من بينها حسام أشرف.",
+          "src_ar": "يلا كورة، في الجول",
+          "en": "Eight absences hit Zamalek ahead of their Egyptian league match against Al Masry of Port Said, including Hossam Ashraf.",
+          "src_en": "Yallakora, FilGoal"
         },
         {
-          "ar": "باريس سان جيرمان يتعادل مع مستضيفه أستون فيلا 1-1 ويمدد سلسلته القياسية للأندية الفرنسية إلى 16 مباراة دون هزيمة في دوري الأبطال.",
-          "src_ar": "beIN سبورتس",
-          "en": "Paris Saint-Germain draw 1-1 with hosts Aston Villa, extending their record run for French clubs to 16 Champions League matches unbeaten.",
-          "src_en": "beIN Sports"
+          "ar": "كريستيان إريكسن يعلن اعتزاله كرة القدم بعد تجربته الأخيرة مع فولفسبورغ.",
+          "src_ar": "يلا كورة، في الجول",
+          "en": "Christian Eriksen announces his retirement from football after his last spell with Wolfsburg.",
+          "src_en": "Yallakora, FilGoal"
         }
       ]
     }
