@@ -1,89 +1,89 @@
 {
- "id": "2026-12-09T14:00",
- "date": {
-  "ar": "الأربعاء 9 ديسمبر 2026",
-  "en": "Wednesday 9 December 2026"
- },
- "uae": "2:00 PM",
- "cairo": "12:00 PM",
- "sections": [
-  {
-   "ar": "",
-   "en": "",
-   "items": [
-    {
-     "ar": "وزير الموارد المائية والري هاني سويلم: مصر تواجه تحديات مائية كبيرة في ظل اعتمادها على موارد مائية قادمة من خارج حدودها بنسبة تزيد على 98%.",
-     "src_ar": "العربية مصر",
-     "en": "Water Resources and Irrigation Minister Hani Sewilam: Egypt faces major water challenges as it relies on water resources coming from outside its borders for more than 98% of its needs.",
-     "src_en": "Al Arabiya Egypt"
-    },
-    {
-     "ar": "إيران تغلق المؤسسات الحكومية والشركات لتوفير الوقود.",
-     "src_ar": "العربية Business",
-     "en": "Iran closes government institutions and companies to save fuel.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "بريطانيا: جهات تابعة لإيران نفذت على الأرجح هجوماً إلكترونياً في يوليو استهدف معدات صناعية حول العالم وأثر على شركة بريطانية.",
-     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، رويترز",
-     "en": "Britain: Iran-linked actors highly likely carried out a July cyberattack that targeted industrial equipment around the world and affected a British company.",
-     "src_en": "Sky News Arabia Breaking, Al Arabiya Breaking, Reuters"
-    },
-    {
-     "ar": "وزارة الدفاع الروسية: الدفاعات الجوية أسقطت خلال آخر 24 ساعة 322 طائرة مسيرة أوكرانية فوق عدة مناطق روسية.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "Russia's Defence Ministry: air defences shot down 322 Ukrainian drones over several Russian regions in the past 24 hours.",
-     "src_en": "Sky News Arabia Breaking"
-    },
-    {
-     "ar": "الكنيست يلغي نهائياً عدة قوانين بارزة في خطة حكومة نتنياهو لإصلاح القضاء.",
-     "src_ar": "سكاي نيوز عربية-عاجل",
-     "en": "The Knesset finally repeals several prominent laws in the Netanyahu government's judicial overhaul plan.",
-     "src_en": "Sky News Arabia Breaking"
-    }
-   ]
+  "id": "2026-12-09T15:00",
+  "date": {
+    "ar": "الأربعاء 9 ديسمبر 2026",
+    "en": "Wednesday 9 December 2026"
   },
-  {
-   "ar": "اقتصاد",
-   "en": "Economy",
-   "items": [
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
+  "sections": [
     {
-     "ar": "جولدمان ساكس: صادرات النفط الخليجية بلغت الشهر الماضي 88% من المتوسط اليومي لعام 2025، في مؤشر على تكيف شركات الشحن مع هجمات مضيق هرمز.",
-     "src_ar": "رويترز",
-     "en": "Goldman Sachs: Gulf oil exports reached 88% of the 2025 daily average last month, a sign that shipping companies are adapting to the attacks in the Strait of Hormuz.",
-     "src_en": "Reuters"
+      "ar": "",
+      "en": "",
+      "items": [
+        {
+          "ar": "وزير الموارد المائية والري هاني سويلم: إثيوبيا أصرت على بناء السد وتشغيله بشكل أحادي، ومصر قادرة على اتخاذ التدابير اللازمة لحماية المصالح الوجودية لشعبها.",
+          "src_ar": "العربية مصر",
+          "en": "Water Resources and Irrigation Minister Hani Sewilam: Ethiopia insisted on building and operating the dam unilaterally, and Egypt is able to take the necessary measures to protect its people's existential interests.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "واشنطن ترفع العقوبات عن 8 ناقلات مرتبطة بإيران.",
+          "src_ar": "الجزيرة",
+          "en": "Washington lifts sanctions on eight tankers linked to Iran.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الشرطة البريطانية تتهم مواطناً من أصل إيراني بالتجسس لصالح طهران، والخارجية البريطانية تستدعي السفير الإيراني.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "British police charge a citizen of Iranian origin with spying for Tehran, and the British Foreign Office summons the Iranian ambassador.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "حمدان بن محمد يطلق \"المؤشر العالمي للمدن الرياضية\" كأول معيار سنوي موحد من نوعه ضمن مبادرات \"القمة العالمية للرياضة\" لتصنيف 50 مدينة رائدة حول العالم.",
+          "src_ar": "وام",
+          "en": "Hamdan bin Mohammed launches the Global Sports Cities Index, the first unified annual standard of its kind under the World Sports Summit initiatives, to rank 50 leading cities around the world.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "بوتين يقول إن روسيا ستسيطر على بقية منطقة زابوريجيا مع مرور الوقت، ورئيس هيئة الأركان الروسية: الجيش يقترب من مشارف مدينة زابوريجيا وقد أعد الخطط لاقتحامها.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Putin says Russia will take control of the rest of the Zaporizhzhia region over time, and the Russian chief of the general staff says the army is approaching the outskirts of the city of Zaporizhzhia and has prepared plans to storm it.",
+          "src_en": "Sky News Arabia Breaking"
+        }
+      ]
     },
     {
-     "ar": "مجموعة دانغوتي تعتزم استثمار 68 مليار دولار لتوسيع أعمالها في أفريقيا.",
-     "src_ar": "العربية Business",
-     "en": "Dangote Group plans to invest $68 billion to expand its business in Africa.",
-     "src_en": "Al Arabiya Business"
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "KKR وبلاكستون تتصدران السباق للفوز بأصول شركة تيبكو اليابانية للطاقة، في صفقة قد تكون تاريخية بدعم أجنبي في قطاع الكهرباء.",
+          "src_ar": "رويترز",
+          "en": "KKR and Blackstone lead the race for assets of Japanese power company Tepco in what could be a landmark foreign-backed deal in the power sector.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الرئيس الإقليمي لشركة أنجلو جولد أشانتي: تقدمنا بعروض للتنقيب عن الذهب في 19 منطقة بالصحراء الشرقية في مصر وفزنا بـ7 منها، وسنبدأ العمل في المناطق الجديدة مباشرة.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "AngloGold Ashanti's regional president: we bid for gold exploration in 19 areas in Egypt's Eastern Desert and won seven of them, and we will start work in the new areas immediately.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "بوينغ تعتزم توزيع إخطارات بتسريح موظفين اليوم الأربعاء وسط مشاكل تتعلق بإنتاج طائرات 737.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Boeing plans to distribute employee layoff notices on Wednesday amid problems related to 737 aircraft production.",
+          "src_en": "CNBC Arabia"
+        }
+      ]
     },
     {
-     "ar": "الاتحاد الأوروبي يستعد لـحرب تجارية مع الصين بآلية طوارئ جديدة.",
-     "src_ar": "العربية Business",
-     "en": "The European Union prepares for a trade war with China through a new emergency mechanism.",
-     "src_en": "Al Arabiya Business"
-    },
-    {
-     "ar": "سهم ستيلانتس يهبط إلى أدنى مستوياته منذ تأسيس المجموعة في 2021، بعدما فقد نحو 70% من قيمته منذ بداية العام.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Stellantis shares fall to their lowest since the group was founded in 2021, having lost about 70% of their value since the start of the year.",
-     "src_en": "CNBC Arabia"
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "حسام الزناتي: الزمالك لا يملك فرصة لرفع إيقاف القيد في يناير.",
+          "src_ar": "في الجول",
+          "en": "Hossam El Zanati: Zamalek have no chance of lifting the registration ban in January.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "سان أنطونيو سبيرز وبوسطن سلتيكس إلى نهائي كأس الدوري الأمريكي لكرة السلة: سبيرز فاز على ممفيس غريزليس 109-91 بقيادة فيكتور ويمبانياما الذي سجل 35 نقطة، وسلتيكس تغلب على أتلانتا هوكس 111-97.",
+          "src_ar": "beIN سبورتس، رويترز",
+          "en": "San Antonio Spurs and Boston Celtics reach the NBA Cup final: the Spurs beat the Memphis Grizzlies 109-91 led by Victor Wembanyama's 35 points, and the Celtics defeated the Atlanta Hawks 111-97.",
+          "src_en": "beIN Sports, Reuters"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ar": "رياضة",
-   "en": "Sport",
-   "items": [
-    {
-     "ar": "آدم كايد يغيب عن الزمالك أمام المصري الليلة بسبب شعوره بآلام في عضلة السمانة.",
-     "src_ar": "في الجول",
-     "en": "Adam Kayed is out of Zamalek's match against Al Masry tonight after feeling pain in his calf muscle.",
-     "src_en": "FilGoal"
-    }
-   ]
-  }
- ]
+  ]
 }
