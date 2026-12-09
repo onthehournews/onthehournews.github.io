@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-09T21:00",
+  "id": "2026-12-09T22:00",
   "date": {
     "ar": "الأربعاء 9 ديسمبر 2026",
     "en": "Wednesday 9 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس السيسي: نحتاج إلى رفع جودة التعليم ليناسب سوق العمل، وإذا اهتممنا بالرقمنة والحسابات فهناك فرص كبيرة في هذا المجال مستقبلاً.",
+          "ar": "محافظ الإسكندرية يعلن تعطيل الدراسة غداً الخميس في جميع المدارس بسبب سوء الأحوال الجوية.",
           "src_ar": "العربية مصر",
-          "en": "President El-Sisi: We need to raise the quality of education to fit the job market, and if we focus on digitization and accounting there are big opportunities in this field in the future.",
+          "en": "The Alexandria governor announces classes are suspended tomorrow, Thursday, in all schools because of bad weather.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "دار الإفتاء المصرية تعلن الخميس أول أيام شهر رجب 1448 هجرية، بعد ثبوت رؤية الهلال.",
+          "ar": "الرئيس السيسي يدعو المصريين إلى الاهتمام بصحتهم، ويقول إن الواقع الحالي يحتاج جهداً ووعياً، وإنه قبل ممارسة الرياضة لا بد من معرفة ماذا نأكل وبأي كمية.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Dar al-Ifta announces Thursday as the first day of the month of Rajab 1448 AH, after the crescent was sighted.",
+          "en": "President El-Sisi urges Egyptians to look after their health, saying the current situation needs effort and awareness, and that before exercising we must know what we eat and how much.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "منصور بن محمد ولطيفة بنت محمد تزوران معرض «جيتكس جلوبال 2026» وتطلعان على أحدث الحلول والتقنيات الرقمية.",
-          "src_ar": "مكتب دبي الإعلامي، وام",
-          "en": "Mansoor bin Mohammed and Latifa bint Mohammed visit GITEX GLOBAL 2026 and view the latest digital solutions and technologies.",
-          "src_en": "Dubai Media Office, WAM"
+          "ar": "المتحدث باسم الحرس الثوري الإيراني: الحصار الجوي والبري أُفشلا بالفعل، وسنُفشل الحصار البحري.",
+          "src_ar": "الجزيرة",
+          "en": "Iranian Revolutionary Guards spokesman: the air and land blockades have already failed, and we will defeat the naval blockade.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "المستشار الألماني ميرتس: الاتحاد الأوروبي سيوقف واردات النفط والغاز من روسيا اعتباراً من نهاية 2027، وتنفيذ الحظر سيخضع لرقابة دقيقة من الدول الأعضاء.",
-          "src_ar": "العربية Business",
-          "en": "German Chancellor Merz: The EU will stop oil and gas imports from Russia from the end of 2027, and enforcement of the ban will be closely monitored by member states.",
-          "src_en": "Al Arabiya Business"
+          "ar": "براند دبي، بتوجيهات ورعاية أحمد بن محمد، يكشف تفاصيل النسخة الرابعة من «شتا حتّا» ضمن حملة وجهات دبي.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "Brand Dubai, under the directives and patronage of Ahmed bin Mohammed, unveils the fourth edition of Hatta Winter as part of the Dubai Destinations campaign.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "مناصرو حزب الله يغلقون الطريق الرئيسي لمطار بيروت مجدداً.",
-          "src_ar": "الجزيرة، العربية عاجل",
-          "en": "Hezbollah supporters again block the main road to Beirut airport.",
-          "src_en": "Al Jazeera, Al Arabiya Urgent"
+          "ar": "روبيو يصف زيلينسكي بأنه «غير ممتن» بسبب تشكيكه في موقف الولايات المتحدة من أوكرانيا، ويقول إن واشنطن تواصل تقديم مساعدات بالغة الأهمية لكييف ولن تفصح عنها علناً.",
+          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
+          "en": "Rubio calls Zelensky \"ungrateful\" for questioning the US position on Ukraine, and says Washington continues to provide critically important aid to Kyiv that it will not disclose publicly.",
+          "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
         },
         {
-          "ar": "الجيش الإسرائيلي يعلن مقتل قياديين في حركة حماس بغارتين على غزة، بينهما محمد طبيل من استخبارات الحركة.",
-          "src_ar": "العربية عاجل",
-          "en": "The Israeli army announces it killed two Hamas commanders in two strikes on Gaza, including Mohammed Tabil of the group's intelligence.",
-          "src_en": "Al Arabiya Urgent"
+          "ar": "مقتل 8 أشخاص وإصابة 77 في هجوم أوكراني بطائرات مسيّرة على مدينة تاغانروغ الروسية، بحسب «إنترفاكس» وإعلام روسي.",
+          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
+          "en": "Eight people are killed and 77 wounded in a Ukrainian drone attack on the Russian city of Taganrog, according to Interfax and Russian media.",
+          "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
         }
       ]
     },
@@ -54,15 +54,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "احتمالات رفع الفائدة الأميركية 25 نقطة أساس تصل إلى 95% قبيل اجتماع الفدرالي اليوم، والأسواق تراهن على 3 زيادات بين ديسمبر ومارس.",
-          "src_ar": "العربية Business",
-          "en": "The odds of a 25 basis point US rate hike reach 95% ahead of today's Fed meeting, with markets betting on three hikes between December and March.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أرامكو السعودية تعلن اكتمال أعمال إنشاء «ملعب أرامكو» وتسليم المنشأة إلى شركة ملعب أرامكو لإدارتها وتطويرها وتشغيلها وصيانتها.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Saudi Aramco announces completion of construction of Aramco Stadium and hands the facility to Aramco Stadium Company to manage, develop, operate and maintain.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "العقود الآجلة لخام برنت تتراجع 0.40% إلى 90.39 دولار للبرميل، بعد بيانات إدارة معلومات الطاقة الأميركية التي أظهرت ارتفاع مخزونات النفط الخام.",
+          "ar": "غولدمان ساكس: رد فعل سوق الأسهم على اجتماع الفدرالي الأميركي سيعتمد بشكل أساسي على «مخطط النقاط».",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Brent crude futures fall 0.40% to $90.39 a barrel, after US Energy Information Administration data showed a rise in crude inventories.",
+          "en": "Goldman Sachs: the stock market's reaction to the US Federal Reserve meeting will depend mainly on the \"dot plot\".",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,9 +72,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أحمد حسام في تشكيل الزمالك لمواجهة المصري في الدوري.",
+          "ar": "الشامي ودغموم في مقدمة هجوم المصري أمام الزمالك في الدوري.",
           "src_ar": "في الجول",
-          "en": "Ahmed Hossam is in Zamalek's lineup for the league match against Al Masry.",
+          "en": "Al Shami and Daghmoum lead Al Masry's attack against Zamalek in the league.",
           "src_en": "FilGoal"
         }
       ]
