@@ -1,45 +1,45 @@
 {
- "id": "2026-12-09T12:00",
+ "id": "2026-12-09T13:00",
  "date": {
   "ar": "الأربعاء 9 ديسمبر 2026",
   "en": "Wednesday 9 December 2026"
  },
- "uae": "12:00 PM",
- "cairo": "10:00 AM",
+ "uae": "1:00 PM",
+ "cairo": "11:00 AM",
  "sections": [
   {
    "ar": "",
    "en": "",
    "items": [
     {
-     "ar": "مصر للطيران تعلن تأثر مواعيد الإقلاع والهبوط في بعض رحلاتها جراء عطل فني عالمي في نظام أماديوس، أحد الأنظمة المسؤولة عن إدارة ومتابعة حركة الرحلات الجوية.",
-     "src_ar": "سكاي نيوز عربية-عاجل، العربية مصر",
-     "en": "EgyptAir announces that departure and landing times of some of its flights are affected by a global technical outage in Amadeus, one of the systems responsible for managing and tracking air traffic.",
-     "src_en": "Sky News Arabia Breaking, Al Arabiya Egypt"
+     "ar": "حزب الله يعلن انتهاء احتجاجات صباح اليوم ومناصروه يبدأون الانسحاب من طرقات العاصمة بيروت بالتوازي مع إعادة فتحها، والهيئة المنظمة للاحتجاجات تشير إلى إجراءات أخرى ستعلن تباعاً، والرئيس اللبناني يبحث التطورات مع رؤساء الحكومات السابقين الذين يؤيدون إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي.",
+     "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة، العربية عاجل",
+     "en": "Hezbollah announces the end of this morning's protests and its supporters begin withdrawing from the roads of the capital Beirut as they are reopened, the protests' organising body signals further measures to be announced, and the Lebanese president discusses developments with former prime ministers who back referring the Dhahr al-Baidar explosives case to the Judicial Council.",
+     "src_en": "Sky News Arabia Breaking, Al Jazeera, Al Arabiya Breaking"
     },
     {
-     "ar": "وزير الخارجية العراقي يعلن مبادرة لاجتماع دول الخليج الست بالإضافة إلى العراق وإيران لبحث الأمن الإقليمي، وترتيب زيارة لوزراء خارجية المنطقة إلى طهران ثم واشنطن، محذراً من أن خيار الحرب خطير على جميع الدول.",
-     "src_ar": "العربية عاجل، الجزيرة",
-     "en": "Iraq's foreign minister announces an initiative for a meeting of the six Gulf states plus Iraq and Iran to discuss regional security, and to arrange a visit by the region's foreign ministers to Tehran and then Washington, warning that the option of war is dangerous for all countries.",
-     "src_en": "Al Arabiya Breaking, Al Jazeera"
+     "ar": "انهيار منزل في منطقة غرب الإسكندرية والبحث جارٍ عن ضحايا محتملين تحت الأنقاض، مع تعرض منزلين مجاورين للتصدع.",
+     "src_ar": "العربية مصر",
+     "en": "A house collapses in the western Alexandria area, with a search under way for possible victims under the rubble and two neighbouring houses cracked.",
+     "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "الدفاع الروسية تعلن شن ضربة واسعة خلال الليل استهدفت أكبر منشأة لصناعة المعادن ومنشآت للصناعة الدفاعية وبنى تحتية للنقل في زابوريجيا ومنطقة كييف، والكرملين يأمل استئناف المفاوضات الثلاثية بشأن أوكرانيا مطلع العام المقبل.",
-     "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، رويترز",
-     "en": "Russia's Defence Ministry announces a wide overnight strike targeting Ukraine's largest metals plant, defense industry facilities and transport infrastructure in Zaporizhzhia and the Kyiv region, and the Kremlin hopes trilateral negotiations on Ukraine will resume early next year.",
-     "src_en": "Al Arabiya Breaking, Sky News Arabia Breaking, Reuters"
+     "ar": "واشنطن تدعو شركات النفط والشحن إلى اجتماع بشأن إمدادات الطاقة.",
+     "src_ar": "العربية عاجل",
+     "en": "Washington calls oil and shipping companies to a meeting on energy supplies.",
+     "src_en": "Al Arabiya Breaking"
     },
     {
-     "ar": "بريطانيا توجه اتهامات لرجل بموجب قانون الأمن القومي بعد الاشتباه في قيامه بأعمال مراقبة لصالح إيران استهدفت موظفين في وزارة الخارجية البريطانية.",
-     "src_ar": "العربية عاجل، رويترز",
-     "en": "Britain charges a man under the National Security Act on suspicion of carrying out surveillance for Iran that targeted Foreign Office staff.",
-     "src_en": "Al Arabiya Breaking, Reuters"
+     "ar": "بريطانيا تستدعي السفير الإيراني في لندن بعد توجيه تهمة التجسس لصالح طهران إلى بريطاني إيراني راقب موظفين في وزارة الخارجية.",
+     "src_ar": "العربية عاجل، رويترز، سكاي نيوز عربية-عاجل",
+     "en": "Britain summons the Iranian ambassador in London after a British-Iranian dual national was charged with spying for Tehran through surveillance of Foreign Office staff.",
+     "src_en": "Al Arabiya Breaking, Reuters, Sky News Arabia Breaking"
     },
     {
-     "ar": "صربيا تتهم 7 أشخاص بتهريب متفجرات ومسيرات قتالية من روسيا إلى الاتحاد الأوروبي.",
-     "src_ar": "الجزيرة",
-     "en": "Serbia charges seven people with smuggling explosives and combat drones from Russia into the European Union.",
-     "src_en": "Al Jazeera"
+     "ar": "كوريا الشمالية تطلق عدة صواريخ باليستية من محيط العاصمة، وإعلام ياباني يفيد بسقوط أحدها خارج المنطقة الاقتصادية الخالصة لليابان.",
+     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
+     "en": "North Korea fires several ballistic missiles from around the capital, and Japanese media report one of them fell outside Japan's exclusive economic zone.",
+     "src_en": "Sky News Arabia Breaking, Al Arabiya Breaking"
     }
    ]
   },
@@ -48,28 +48,28 @@
    "en": "Economy",
    "items": [
     {
-     "ar": "سامسونغ تستحوذ على شركة مودكسوس مقابل 14.5 مليار دولار، في أكبر رهان لها حتى الآن على تبريد مراكز البيانات.",
-     "src_ar": "رويترز",
-     "en": "Samsung is buying Modexus for $14.5 billion, its biggest bet yet on data centre cooling.",
-     "src_en": "Reuters"
-    },
-    {
-     "ar": "الدين العالمي يقفز إلى 372 تريليون دولار، مع توقعات بأن يشكل عام 2027 اختباراً صعباً للاقتصاد.",
+     "ar": "بوينغ تسلم أقل عدد شهري من الطائرات على مدى عام.",
      "src_ar": "العربية Business",
-     "en": "Global debt jumps to $372 trillion, with expectations that 2027 will be a difficult test for the economy.",
+     "en": "Boeing delivers its lowest monthly number of aircraft in a year.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "الدولار يستقر قرب أعلى مستوى في 21 شهراً وسط ترقب الأسواق لقرار الاحتياطي الفيدرالي بشأن سعر الفائدة في وقت لاحق اليوم.",
-     "src_ar": "رويترز",
-     "en": "The dollar holds near a 21-month high as markets await the Federal Reserve's interest rate decision later today.",
-     "src_en": "Reuters"
+     "ar": "التوقيع على اتفاقية لإنشاء وتشغيل منشأة لإنتاج الحديد الأخضر في الدقم باستثمارات تتجاوز 577 مليون ريال عماني.",
+     "src_ar": "مركز الأخبار",
+     "en": "An agreement is signed to build and operate a green iron production facility in Duqm with investments exceeding 577 million Omani riyals.",
+     "src_en": "News Center"
     },
     {
-     "ar": "محمد بن راشد يعلن دعم وتمويل مشاريع ومبادرات لمواجهة تحديات المياه في 14 دولة حول العالم بقيمة 250 مليون درهم، يستفيد منها 8.5 ملايين إنسان، تزامناً مع انطلاق مؤتمر الأمم المتحدة للمياه 2026.",
-     "src_ar": "وام",
-     "en": "Mohammed bin Rashid announces support and funding worth Dh250 million for water projects and initiatives in 14 countries benefiting 8.5 million people, coinciding with the launch of the UN Water Conference 2026.",
-     "src_en": "WAM"
+     "ar": "مؤشر بورصة قطر يرتفع فوق مستوى 10500 نقطة للمرة الأولى منذ 22 يونيو الماضي.",
+     "src_ar": "العربية Business",
+     "en": "The Qatar Stock Exchange index rises above the 10,500-point level for the first time since June 22.",
+     "src_en": "Al Arabiya Business"
+    },
+    {
+     "ar": "فولكس فاغن تعدل توقعاتها لعام 2026 بسبب تكاليف إعادة الهيكلة.",
+     "src_ar": "العربية Business",
+     "en": "Volkswagen adjusts its 2026 outlook because of restructuring costs.",
+     "src_en": "Al Arabiya Business"
     }
    ]
   },
@@ -78,10 +78,10 @@
    "en": "Sport",
    "items": [
     {
-     "ar": "قبل قمة الليلة بين الزمالك والمصري في الجولة العاشرة من الدوري المصري، المصري يعلن قائمته للمباراة بتواجد 22 لاعباً.",
-     "src_ar": "يلا كورة",
-     "en": "Ahead of tonight's clash between Zamalek and Al Masry in matchday 10 of the Egyptian League, Al Masry announce a 22-man squad for the match.",
-     "src_en": "Yallakora"
+     "ar": "علي أحمد قائد سلة الاتحاد: لم أتعمد إصابة إيهاب أمين، ورد فعله كان مبالغاً فيه بعض الشيء.",
+     "src_ar": "في الجول",
+     "en": "Al Ittihad basketball captain Ali Ahmed: I did not mean to injure Ihab Amin, and his reaction was somewhat exaggerated.",
+     "src_en": "FilGoal"
     }
    ]
   }
