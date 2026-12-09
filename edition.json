@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-10T02:00",
+  "id": "2026-12-10T03:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية بدر عبد العاطي يؤكد الرفض الكامل لأي إجراءات أحادية من جانب إثيوبيا في منطقة الحوض الشرقي.",
+          "ar": "مصر ترفع أسعار الوقود بنحو 10%، وهي الزيادة الثانية في 2026، بحسب وزارة البترول.",
+          "src_ar": "العربية عاجل، رويترز",
+          "en": "Egypt raises fuel prices by about 10%, the second increase in 2026, according to the Petroleum Ministry.",
+          "src_en": "Al Arabiya Urgent, Reuters"
+        },
+        {
+          "ar": "الأسعار الجديدة في مصر: بنزين 95 بـ26.50 جنيه للتر، و92 بـ24.50، و80 بـ22.75، والسولار 22.50 جنيه للتر.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "New prices in Egypt: 95-octane petrol at 26.50 pounds per litre, 92 at 24.50, 80 at 22.75, and diesel at 22.50 pounds per litre.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "وزير التموين شريف فاروق: لا مساس بسعر رغيف الخبز البلدي المدعم رغم زيادة الوقود، ويستمر بـ20 قرشا.",
+          "src_ar": "الشرق بلومبرغ مصر، سي إن بي سي عربية",
+          "en": "Supply Minister Sherif Farouk: no change to the price of subsidised baladi bread despite the fuel increase, it stays at 20 piasters.",
+          "src_en": "Asharq Bloomberg Egypt, CNBC Arabia"
+        },
+        {
+          "ar": "ترمب: دمرنا أسلحة إيران واستهدفنا مواقع لم يكن أحد يعتقد أن بإمكاننا الوصول إليها.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Trump: we destroyed Iran's weapons and targeted sites that no one thought we could reach.",
+          "src_en": "Al Jazeera Urgent"
+        },
+        {
+          "ar": "الرئيس السيسي: لا أخشى سوى الله، ولا أحد يستطيع فعل أي شيء إلا بأمره.",
           "src_ar": "العربية مصر",
-          "en": "Foreign Minister Badr Abdelatty affirms Egypt's full rejection of any unilateral measures by Ethiopia in the Eastern Basin area.",
+          "en": "President El-Sisi: I fear no one but God, and no one can do anything except by His will.",
           "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "ترمب: ربما نحتاج إلى عملية عسكرية أخرى في جبل الفأس بإيران.",
-          "src_ar": "العربية عاجل",
-          "en": "Trump: we may need another military operation at Jabal al-Fas in Iran.",
-          "src_en": "Al Arabiya Urgent"
-        },
-        {
-          "ar": "الجيش الإسرائيلي يعلن تعزيز قواته على الحدود مع سوريا ورفع مستوى التأهب.",
-          "src_ar": "الجزيرة، العربية عاجل",
-          "en": "The Israeli army announces reinforcing its forces on the border with Syria and raising its alert level.",
-          "src_en": "Al Jazeera, Al Arabiya Urgent"
         }
       ]
     },
@@ -36,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ترامب يتهم الاحتياطي الفدرالي بمحاولة «قتل» الاقتصاد الأميركي برفع أسعار الفائدة.",
-          "src_ar": "سكاي نيوز عربية-عاجل، العربية Business",
-          "en": "Trump accuses the Federal Reserve of trying to \"kill\" the US economy by raising interest rates.",
-          "src_en": "Sky News Arabia Urgent, Al Arabiya Business"
+          "ar": "رئيس إنفيديا جنسن هوانغ يوافق على راتب قدره دولار واحد سنويا ويتنازل عن 189 مليون دولار من أسهمه في الشركة.",
+          "src_ar": "الجزيرة",
+          "en": "Nvidia CEO Jensen Huang agrees to a salary of $1 a year and gives up $189 million of his shares in the company.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الذهب في المعاملات الفورية يرتفع نحو 2% ويتجاوز 3800 دولار للأونصة بعد تراجعه عقب قرار الفدرالي رفع الفائدة 25 نقطة أساس.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Spot gold rises about 2% and passes $3,800 an ounce after falling following the Fed's 25 basis point rate hike.",
-          "src_en": "CNBC Arabia"
+          "ar": "مجلس النواب الأميركي يقر بالإجماع تشريعا يحظر السيارات الصينية في الولايات المتحدة حتى عام 2042 على الأقل.",
+          "src_ar": "الجزيرة",
+          "en": "The US House of Representatives unanimously passes legislation banning Chinese cars in the United States until at least 2042.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "إنفيديا تقدم تقريرها الفصلي المتأخر 10-Q إلى هيئة الأوراق المالية والبورصات الأميركية.",
-          "src_ar": "العربية Business",
-          "en": "Nvidia files its delayed quarterly 10-Q report with the US Securities and Exchange Commission.",
-          "src_en": "Al Arabiya Business"
+          "ar": "مؤشر «ثقة المستهلك» في دبي يرتفع إلى 132 نقطة في الربع الثالث.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai's consumer confidence index rises to 132 points in the third quarter.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -60,22 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بيان الزمالك: الحكم لم يكن منصفا في قراراته وتغاضى عن احتساب حالتي طرد مستحقتين ضد المصري.",
-          "src_ar": "في الجول",
-          "en": "Zamalek statement: the referee was not fair in his decisions and overlooked two deserved red cards against Al Masry.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "ريال مدريد أول المتأهلين إلى ثمن نهائي دوري أبطال أوروبا بفوزه على أرسنال 4-2.",
-          "src_ar": "beIN سبورتس",
-          "en": "Real Madrid become the first team into the Champions League round of 16 after beating Arsenal 4-2.",
-          "src_en": "beIN SPORTS"
-        },
-        {
-          "ar": "بورتو يفاجئ مستضيفه ليفربول ويفوز عليه 2-1 في دوري أبطال أوروبا.",
-          "src_ar": "beIN سبورتس",
-          "en": "Porto surprise hosts Liverpool and beat them 2-1 in the Champions League.",
-          "src_en": "beIN SPORTS"
+          "ar": "الزمالك يتقدم بشكوى إلى اتحاد الكرة ضد الحكمين أمين عمر وأحمد الغندور بعد مباراة المصري، بحسب بيان النادي.",
+          "src_ar": "العربية مصر",
+          "en": "Zamalek file a complaint with the Egyptian FA against referees Amin Omar and Ahmed El-Ghandour after the Al Masry match, according to a club statement.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
