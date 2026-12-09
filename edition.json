@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-09T23:00",
+  "id": "2026-12-10T00:00",
   "date": {
-    "ar": "الأربعاء 9 ديسمبر 2026",
-    "en": "Wednesday 9 December 2026"
+    "ar": "الخميس 10 ديسمبر 2026",
+    "en": "Thursday 10 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس السيسي: «هقول كلام صعب»، لدينا 100 مدرسة تمريض في مصر ومستوى التعليم فيها غير مرضٍ، ومسار الإصلاح والتغيير شديد الصعوبة.",
+          "ar": "الرئيس السيسي: من يتحدث عن طرح لازم يقول لي «منين وبكام؟» لأننا لا نبيع الوهم للناس.",
           "src_ar": "العربية مصر",
-          "en": "President El-Sisi: \"I will say something hard\": Egypt has 100 nursing schools and the level of education in them is unsatisfactory, and the path of reform and change is extremely difficult.",
+          "en": "President El-Sisi: Whoever speaks of an offer must tell me \"from where and for how much?\", because we do not sell illusions to people.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "روبيو: واشنطن تعارض امتلاك إيران قدرة على تخصيب اليورانيوم بسبب سجلها في دعم الإرهاب، ويمكنها الحصول على طاقة نووية مدنية من دون التخصيب، ويقول إن إيران رفضت التعهد بعدم حيازة سلاح نووي.",
-          "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
-          "en": "Rubio: Washington opposes Iran having uranium enrichment capability because of its record of supporting terrorism, and Iran can have civilian nuclear energy without enrichment. He says Iran refused to pledge not to acquire a nuclear weapon.",
-          "src_en": "Sky News Arabia Urgent, Al Arabiya Urgent"
+          "ar": "روبيو: إيران تعمل على زعزعة استقرار الدول المجاورة لها، وحزب الله صنيعة النظام الإيراني، ولبنان ليس ملكاً لحزب الله ونلتزم بقيام دولة لبنانية قوية أمنها بيدها وليس بيد جماعة أخرى.",
+          "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة",
+          "en": "Rubio: Iran is working to destabilize its neighboring countries, Hezbollah is a creation of the Iranian regime, and Lebanon does not belong to Hezbollah. We are committed to a strong Lebanese state whose security is in its own hands, not another group's.",
+          "src_en": "Sky News Arabia Urgent, Al Jazeera"
         },
         {
-          "ar": "روبيو: النفط الإيراني هو الوحيد الذي لا يعبر مضيق هرمز حالياً، وطهران اضطرت إلى إغلاق البلاد خلال الـ24 ساعة الماضية بسبب نقص الوقود، ولا توجد عمليات قتالية كبرى ضد إيران حالياً.",
-          "src_ar": "الجزيرة",
-          "en": "Rubio: Iranian oil is the only oil not crossing the Strait of Hormuz at the moment, Tehran was forced to shut down the country in the past 24 hours because of fuel shortages, and there are no major combat operations against Iran currently.",
-          "src_en": "Al Jazeera"
+          "ar": "نتنياهو يجدد الدعوة إلى إسقاط النظام الإيراني عشية التصويت على الحكومة الإسرائيلية الجديدة.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Netanyahu renews his call to topple the Iranian regime on the eve of the vote on the new Israeli government.",
+          "src_en": "Sky News Arabia Urgent"
         },
         {
-          "ar": "روبيو للعربية: أميركا ستفي بجميع التزاماتها تجاه السعودية، ونتواصل مع نظرائنا السعوديين بشأن أمن المنطقة بشكل شبه يومي، وإيران تدعم جماعات تهاجم السعودية والبحرين.",
-          "src_ar": "العربية عاجل",
-          "en": "Rubio to Al Arabiya: America will meet all its commitments to Saudi Arabia, we are in near-daily contact with our Saudi counterparts on regional security, and Iran supports groups that attack Saudi Arabia and Bahrain.",
-          "src_en": "Al Arabiya Urgent"
-        },
-        {
-          "ar": "التحالف ينشر صوراً لتدمير منصة صواريخ في صعدة استخدمت في اعتداءات على منطقة جازان.",
-          "src_ar": "العربية عاجل",
-          "en": "The coalition releases images of the destruction of a missile launch platform in Saada that was used in attacks on the Jazan region.",
-          "src_en": "Al Arabiya Urgent"
-        },
-        {
-          "ar": "نتنياهو يعلن عزمه خوض «معركة» ضد حكومة آيزنكوت ويقول إنها ستكون خاضعة بالكامل للأحزاب العربية، فيما يصوت الكنيست غداً الخميس الساعة الثانية على الحكومة الجديدة.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، مركز الأخبار",
-          "en": "Netanyahu says he intends to fight a \"battle\" against the Eisenkot government and that it would be fully subordinate to the Arab parties, as the Knesset votes tomorrow, Thursday, at 2 pm on the new government.",
-          "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent, Oman News Center"
+          "ar": "«أكسيوس»: واشنطن طلبت من أوكرانيا عدم شن ضربات على موسكو خلال زيارة مدير «إف بي آي».",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Axios: Washington asked Ukraine not to strike Moscow during the FBI director's visit.",
+          "src_en": "Sky News Arabia Urgent"
         }
       ]
     },
@@ -54,16 +42,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الإمارات تصدر مرسوماً بقانون اتحادياً يتيح، وفق آلية محددة وموافقات مسبقة، تطبيق التشريعات المعتمدة في إحدى المناطق الحرة المالية على منطقة حرة غير مالية بالكامل في الدولة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The UAE issues a federal decree-law allowing, under a set mechanism and prior approvals, the legislation of one of the financial free zones to be applied to a fully non-financial free zone in the country.",
-          "src_en": "CNBC Arabia"
+          "ar": "رجح تقرير حديث أن تشهد أسعار الوقود في مصر زيادة جديدة خلال ديسمبر الجاري، بعدما أبقت الحكومة الأسعار دون تغيير منذ مارس الماضي.",
+          "src_ar": "العربية مصر",
+          "en": "A recent report suggests fuel prices in Egypt will see a new increase this December, after the government kept prices unchanged since last March.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "لاغارد: حسابات اليورو الرقمي ستكون محددة بسقف 3000 يورو.",
-          "src_ar": "رويترز",
-          "en": "Lagarde: digital euro accounts will be capped at 3,000 euros.",
-          "src_en": "Reuters"
+          "ar": "الفدرالي الأميركي يرفع الفائدة 25 نقطة أساس بالإجماع إلى نطاق 4% و4.25%، ويتوقع رفعين إضافيين في 2027.",
+          "src_ar": "العربية Business، سي إن بي سي عربية، سكاي نيوز عربية-عاجل",
+          "en": "The US Federal Reserve raises interest rates by 25 basis points unanimously to a range of 4% to 4.25%, and projects two more hikes in 2027.",
+          "src_en": "Al Arabiya Business, CNBC Arabia, Sky News Arabia Urgent"
+        },
+        {
+          "ar": "مصرف الإمارات المركزي يرفع سعر الأساس على تسهيلات الإيداع لليلة واحدة 25 نقطة أساس من 3.9% إلى 4.15% اعتباراً من الخميس 10 ديسمبر.",
+          "src_ar": "وام، الإمارات اليوم، سي إن بي سي عربية",
+          "en": "The Central Bank of the UAE raises the base rate on overnight deposit facilities by 25 basis points from 3.9% to 4.15%, effective Thursday 10 December.",
+          "src_en": "WAM, Emirates Today, CNBC Arabia"
+        },
+        {
+          "ar": "بنوك مركزية خليجية ترفع الفائدة بعد قرار الفدرالي: السعودية 4.75% (الريبو)، وقطر 4.35% (الإيداع)، والبحرين 4.75% (الليلة الواحدة)، والكويت 4% (الخصم)، وعُمان 4.75% (إعادة الشراء).",
+          "src_ar": "العربية Business، سي إن بي سي عربية",
+          "en": "Gulf central banks raise rates after the Fed decision: Saudi Arabia 4.75% (repo), Qatar 4.35% (deposit), Bahrain 4.75% (overnight), Kuwait 4% (discount) and Oman 4.75% (repo).",
+          "src_en": "Al Arabiya Business, CNBC Arabia"
+        },
+        {
+          "ar": "رئيس الفدرالي كيفن وارش: لم أستلم أي رسالة إلكترونية من البيت الأبيض قبل اجتماع اليوم.",
+          "src_ar": "العربية Business",
+          "en": "Fed Chair Kevin Warsh: I did not receive any email from the White House before today's meeting.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الزمالك والمصري يتعادلان 1-1 في الشوط الأول بالدوري المصري، بعد هدف مبكر لشيكو بانزا في الدقيقة الأولى وتعادل أحمد القرموطي للمصري في الدقيقة السادسة.",
-          "src_ar": "في الجول",
-          "en": "Zamalek and Al Masry are level 1-1 at half-time in the Egyptian league, after an early goal by Chico Banza in the first minute and an equaliser by Ahmed Al Qarmouti for Al Masry in the sixth minute.",
-          "src_en": "FilGoal"
+          "ar": "بالميراس يعبر تولوكا المكسيكي ويضرب موعداً مع صنداونز في كأس إنتركونتيننتال.",
+          "src_ar": "يلا كورة",
+          "en": "Palmeiras get past Mexico's Toluca and set up a meeting with Sundowns in the Intercontinental Cup.",
+          "src_en": "Yallakora"
         }
       ]
     }
