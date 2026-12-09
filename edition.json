@@ -1,45 +1,45 @@
 {
- "id": "2026-12-09T13:00",
+ "id": "2026-12-09T14:00",
  "date": {
   "ar": "الأربعاء 9 ديسمبر 2026",
   "en": "Wednesday 9 December 2026"
  },
- "uae": "1:00 PM",
- "cairo": "11:00 AM",
+ "uae": "2:00 PM",
+ "cairo": "12:00 PM",
  "sections": [
   {
    "ar": "",
    "en": "",
    "items": [
     {
-     "ar": "حزب الله يعلن انتهاء احتجاجات صباح اليوم ومناصروه يبدأون الانسحاب من طرقات العاصمة بيروت بالتوازي مع إعادة فتحها، والهيئة المنظمة للاحتجاجات تشير إلى إجراءات أخرى ستعلن تباعاً، والرئيس اللبناني يبحث التطورات مع رؤساء الحكومات السابقين الذين يؤيدون إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي.",
-     "src_ar": "سكاي نيوز عربية-عاجل، الجزيرة، العربية عاجل",
-     "en": "Hezbollah announces the end of this morning's protests and its supporters begin withdrawing from the roads of the capital Beirut as they are reopened, the protests' organising body signals further measures to be announced, and the Lebanese president discusses developments with former prime ministers who back referring the Dhahr al-Baidar explosives case to the Judicial Council.",
-     "src_en": "Sky News Arabia Breaking, Al Jazeera, Al Arabiya Breaking"
-    },
-    {
-     "ar": "انهيار منزل في منطقة غرب الإسكندرية والبحث جارٍ عن ضحايا محتملين تحت الأنقاض، مع تعرض منزلين مجاورين للتصدع.",
+     "ar": "وزير الموارد المائية والري هاني سويلم: مصر تواجه تحديات مائية كبيرة في ظل اعتمادها على موارد مائية قادمة من خارج حدودها بنسبة تزيد على 98%.",
      "src_ar": "العربية مصر",
-     "en": "A house collapses in the western Alexandria area, with a search under way for possible victims under the rubble and two neighbouring houses cracked.",
+     "en": "Water Resources and Irrigation Minister Hani Sewilam: Egypt faces major water challenges as it relies on water resources coming from outside its borders for more than 98% of its needs.",
      "src_en": "Al Arabiya Egypt"
     },
     {
-     "ar": "واشنطن تدعو شركات النفط والشحن إلى اجتماع بشأن إمدادات الطاقة.",
-     "src_ar": "العربية عاجل",
-     "en": "Washington calls oil and shipping companies to a meeting on energy supplies.",
-     "src_en": "Al Arabiya Breaking"
+     "ar": "إيران تغلق المؤسسات الحكومية والشركات لتوفير الوقود.",
+     "src_ar": "العربية Business",
+     "en": "Iran closes government institutions and companies to save fuel.",
+     "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "بريطانيا تستدعي السفير الإيراني في لندن بعد توجيه تهمة التجسس لصالح طهران إلى بريطاني إيراني راقب موظفين في وزارة الخارجية.",
-     "src_ar": "العربية عاجل، رويترز، سكاي نيوز عربية-عاجل",
-     "en": "Britain summons the Iranian ambassador in London after a British-Iranian dual national was charged with spying for Tehran through surveillance of Foreign Office staff.",
-     "src_en": "Al Arabiya Breaking, Reuters, Sky News Arabia Breaking"
+     "ar": "بريطانيا: جهات تابعة لإيران نفذت على الأرجح هجوماً إلكترونياً في يوليو استهدف معدات صناعية حول العالم وأثر على شركة بريطانية.",
+     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل، رويترز",
+     "en": "Britain: Iran-linked actors highly likely carried out a July cyberattack that targeted industrial equipment around the world and affected a British company.",
+     "src_en": "Sky News Arabia Breaking, Al Arabiya Breaking, Reuters"
     },
     {
-     "ar": "كوريا الشمالية تطلق عدة صواريخ باليستية من محيط العاصمة، وإعلام ياباني يفيد بسقوط أحدها خارج المنطقة الاقتصادية الخالصة لليابان.",
-     "src_ar": "سكاي نيوز عربية-عاجل، العربية عاجل",
-     "en": "North Korea fires several ballistic missiles from around the capital, and Japanese media report one of them fell outside Japan's exclusive economic zone.",
-     "src_en": "Sky News Arabia Breaking, Al Arabiya Breaking"
+     "ar": "وزارة الدفاع الروسية: الدفاعات الجوية أسقطت خلال آخر 24 ساعة 322 طائرة مسيرة أوكرانية فوق عدة مناطق روسية.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "Russia's Defence Ministry: air defences shot down 322 Ukrainian drones over several Russian regions in the past 24 hours.",
+     "src_en": "Sky News Arabia Breaking"
+    },
+    {
+     "ar": "الكنيست يلغي نهائياً عدة قوانين بارزة في خطة حكومة نتنياهو لإصلاح القضاء.",
+     "src_ar": "سكاي نيوز عربية-عاجل",
+     "en": "The Knesset finally repeals several prominent laws in the Netanyahu government's judicial overhaul plan.",
+     "src_en": "Sky News Arabia Breaking"
     }
    ]
   },
@@ -48,28 +48,28 @@
    "en": "Economy",
    "items": [
     {
-     "ar": "بوينغ تسلم أقل عدد شهري من الطائرات على مدى عام.",
+     "ar": "جولدمان ساكس: صادرات النفط الخليجية بلغت الشهر الماضي 88% من المتوسط اليومي لعام 2025، في مؤشر على تكيف شركات الشحن مع هجمات مضيق هرمز.",
+     "src_ar": "رويترز",
+     "en": "Goldman Sachs: Gulf oil exports reached 88% of the 2025 daily average last month, a sign that shipping companies are adapting to the attacks in the Strait of Hormuz.",
+     "src_en": "Reuters"
+    },
+    {
+     "ar": "مجموعة دانغوتي تعتزم استثمار 68 مليار دولار لتوسيع أعمالها في أفريقيا.",
      "src_ar": "العربية Business",
-     "en": "Boeing delivers its lowest monthly number of aircraft in a year.",
+     "en": "Dangote Group plans to invest $68 billion to expand its business in Africa.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "التوقيع على اتفاقية لإنشاء وتشغيل منشأة لإنتاج الحديد الأخضر في الدقم باستثمارات تتجاوز 577 مليون ريال عماني.",
-     "src_ar": "مركز الأخبار",
-     "en": "An agreement is signed to build and operate a green iron production facility in Duqm with investments exceeding 577 million Omani riyals.",
-     "src_en": "News Center"
-    },
-    {
-     "ar": "مؤشر بورصة قطر يرتفع فوق مستوى 10500 نقطة للمرة الأولى منذ 22 يونيو الماضي.",
+     "ar": "الاتحاد الأوروبي يستعد لـحرب تجارية مع الصين بآلية طوارئ جديدة.",
      "src_ar": "العربية Business",
-     "en": "The Qatar Stock Exchange index rises above the 10,500-point level for the first time since June 22.",
+     "en": "The European Union prepares for a trade war with China through a new emergency mechanism.",
      "src_en": "Al Arabiya Business"
     },
     {
-     "ar": "فولكس فاغن تعدل توقعاتها لعام 2026 بسبب تكاليف إعادة الهيكلة.",
-     "src_ar": "العربية Business",
-     "en": "Volkswagen adjusts its 2026 outlook because of restructuring costs.",
-     "src_en": "Al Arabiya Business"
+     "ar": "سهم ستيلانتس يهبط إلى أدنى مستوياته منذ تأسيس المجموعة في 2021، بعدما فقد نحو 70% من قيمته منذ بداية العام.",
+     "src_ar": "سي إن بي سي عربية",
+     "en": "Stellantis shares fall to their lowest since the group was founded in 2021, having lost about 70% of their value since the start of the year.",
+     "src_en": "CNBC Arabia"
     }
    ]
   },
@@ -78,9 +78,9 @@
    "en": "Sport",
    "items": [
     {
-     "ar": "علي أحمد قائد سلة الاتحاد: لم أتعمد إصابة إيهاب أمين، ورد فعله كان مبالغاً فيه بعض الشيء.",
+     "ar": "آدم كايد يغيب عن الزمالك أمام المصري الليلة بسبب شعوره بآلام في عضلة السمانة.",
      "src_ar": "في الجول",
-     "en": "Al Ittihad basketball captain Ali Ahmed: I did not mean to injure Ihab Amin, and his reaction was somewhat exaggerated.",
+     "en": "Adam Kayed is out of Zamalek's match against Al Masry tonight after feeling pain in his calf muscle.",
      "src_en": "FilGoal"
     }
    ]
