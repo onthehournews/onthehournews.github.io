@@ -1,45 +1,51 @@
 {
- "id": "2026-12-09T07:00",
+ "id": "2026-12-09T08:00",
  "date": {
   "ar": "الأربعاء 9 ديسمبر 2026",
   "en": "Wednesday 9 December 2026"
  },
- "uae": "7:00 AM",
- "cairo": "5:00 AM",
+ "uae": "8:00 AM",
+ "cairo": "6:00 AM",
  "sections": [
   {
    "ar": "",
    "en": "",
    "items": [
     {
-     "ar": "المفتش العام للبنتاغون: تكلفة العمليات العسكرية الأميركية ضد إيران بلغت نحو 46.6 مليار دولار حتى نهاية سبتمبر، وطلب ميزانية 2027 لم يتضمن تمويلاً لعملية «الغضب الملحمي»، وستستمر العمليات من الميزانية الأساسية في غياب تمويل مخصص.",
-     "src_ar": "الجزيرة عاجل، سكاي نيوز عربية-عاجل",
-     "en": "The Pentagon Inspector General: the cost of US military operations against Iran reached about $46.6 billion through the end of September, the 2027 budget request included no funding for Operation Epic Fury, and operations will continue from the base budget in the absence of dedicated funding.",
-     "src_en": "Al Jazeera Breaking, Sky News Arabia Breaking"
-    },
-    {
-     "ar": "هيئة التجارة البحرية البريطانية: إصابة ناقلة غاز بمقذوف شمال شرقي ميناء خصب العماني، والحرس الثوري الإيراني يؤكد اصطدامها بلغم بحري.",
+     "ar": "تقرير لمفتش البنتاغون: القوات الأميركية في المنطقة انتقلت إلى الوضع الدفاعي مع إيران، وعبور السفن بمضيق هرمز تراجع إلى 13 سفينة يومياً بعد أن كان 138 سفينة.",
      "src_ar": "الجزيرة",
-     "en": "The UK Maritime Trade Operations agency reports a gas carrier was hit by a projectile northeast of Oman's Khasab port, and Iran's Revolutionary Guards confirm it struck a naval mine.",
+     "en": "A Pentagon inspector general report reveals US forces in the region have moved to a defensive posture with Iran, and ship transits through the Strait of Hormuz have fallen to 13 ships a day from 138.",
      "src_en": "Al Jazeera"
     },
     {
-     "ar": "مسؤولون أميركيون وزوجته: الصين تحاكم عالماً أميركياً في الزلازل سراً قبل لقاء ترمب وشي.",
+     "ar": "التحالف: اعتراض 4 صواريخ باليستية وكروز أطلقها الحوثيون نحو الرياض وتضرر برج، وإصابة 4 أشخاص بهجوم مسيّرة في خميس مشيط، وتدمير مسيّرتين أُطلقتا باتجاه الرياض وصاروخ باتجاه غرب المملكة.",
+     "src_ar": "الجزيرة، العربية عاجل",
+     "en": "The coalition intercepts 4 ballistic and cruise missiles fired by the Houthis toward Riyadh with a tower damaged, 4 people injured in a drone attack in Khamis Mushait, and destroys two drones launched toward Riyadh and a missile toward the west of the Kingdom.",
+     "src_en": "Al Jazeera, Al Arabiya Breaking"
+    },
+    {
+     "ar": "زيلينسكي في مقابلة: أشعر بقلق من صمود الروح المعنوية للأوكرانيين خلال شتاء صعب متوقع من الضربات الروسية.",
      "src_ar": "رويترز",
-     "en": "China is secretly trying a US seismologist ahead of the Trump-Xi meeting, US officials and his wife say.",
+     "en": "Ukrainian President Volodymyr Zelenskiy says in an interview he is worried about public morale holding up through an expected difficult winter of Russian strikes.",
      "src_en": "Reuters"
     },
     {
-     "ar": "رئيس مجلس النواب الأميركي مايك جونسون: المشرعون سيصوتون على مشروع قانون لتمديد تمويل الحكومة بعد مهلة منتصف ليل الجمعة.",
-     "src_ar": "رويترز",
-     "en": "US House Speaker Mike Johnson says lawmakers will vote on a bill to extend government funding beyond the midnight Friday deadline.",
-     "src_en": "Reuters"
+     "ar": "صحيفة وول ستريت جورنال عن مسؤول إسرائيلي: سنبقى في جنوب لبنان حتى يزول التهديد، ويمكن نقل مهام اليونيفيل لكيانات أخرى لكننا نريد تواصلاً أكبر بين إسرائيل ولبنان.",
+     "src_ar": "العربية عاجل",
+     "en": "The Wall Street Journal cites an Israeli official: we will stay in south Lebanon until the threat is removed; UNIFIL's tasks can be transferred to other entities, but we want greater engagement between Israel and Lebanon.",
+     "src_en": "Al Arabiya Breaking"
     },
     {
-     "ar": "وزيرة أسترالية: العقوبات الأشد أجبرت شركات التواصل الاجتماعي على حظر مزيد من المراهقين من حساباتها بموجب الحظر الرائد.",
-     "src_ar": "رويترز",
-     "en": "Tougher penalties have forced social media firms to lock more Australian teenagers out of their accounts under the landmark ban, the minister overseeing the effort says.",
-     "src_en": "Reuters"
+     "ar": "وزارة الصحة في غزة: وفاة 13 شخصاً جراء المنخفض الجوي، وتضرر وغرق أكثر من 130 ألف خيمة و1600 مركز إيواء.",
+     "src_ar": "الجزيرة",
+     "en": "Gaza's Health Ministry announces 13 deaths from the weather depression, with more than 130,000 tents and 1,600 shelters damaged or flooded.",
+     "src_en": "Al Jazeera"
+    },
+    {
+     "ar": "وزارة الحرب الأميركية: مشروع الميزانية الذي اقترحه الرئيس ترمب يمثل زيادة بنسبة 42% عن مستويات التمويل الحالية.",
+     "src_ar": "الجزيرة عاجل",
+     "en": "The US War Department: the budget proposed by President Trump represents a 42% increase over current funding levels.",
+     "src_en": "Al Jazeera Breaking"
     }
    ]
   },
@@ -48,22 +54,10 @@
    "en": "Economy",
    "items": [
     {
-     "ar": "أسعار النفط تتراجع الأربعاء مع ارتفاع المخزونات الأميركية بأكثر من المتوقع، رغم استمرار مخاطر اضطراب الإمدادات في الشرق الأوسط.",
+     "ar": "ناتالي هارب، مساعدة الرئيس ترمب، ترسل بريداً إلكترونياً إلى أعضاء مجلس محافظي الاحتياطي الفدرالي تنقل رسالة من الرئيس تحث المجلس على خفض معدلات الفائدة.",
      "src_ar": "سي إن بي سي عربية",
-     "en": "Oil prices fell on Wednesday as US inventories rose more than expected, despite continued supply-disruption risks in the Middle East.",
+     "en": "Natalie Harp, an aide to President Trump, emailed Federal Reserve board members relaying a message from the president urging the board to cut interest rates.",
      "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "إصدارات سندات الشركات العالمية ذات التصنيف الاستثماري والمقومة بالدولار تسجل مستوى قياسياً عند 2.23 تريليون دولار في 2026.",
-     "src_ar": "سي إن بي سي عربية",
-     "en": "Global investment-grade dollar-denominated corporate bond issuance hits a record $2.23 trillion in 2026.",
-     "src_en": "CNBC Arabia"
-    },
-    {
-     "ar": "الهند تطلب من كندا التزاماً استثمارياً طويل الأمد قد يتجاوز 100 مليار دولار مقابل وصول أوسع إلى سوقها الزراعية.",
-     "src_ar": "رويترز",
-     "en": "India wants Canada to make a long-term investment commitment potentially worth more than $100 billion in return for greater access to its agricultural market.",
-     "src_en": "Reuters"
     }
    ]
   },
@@ -72,10 +66,10 @@
    "en": "Sport",
    "items": [
     {
-     "ar": "تقارير صحفية: كونسورتيوم سعودي يدرس تقديم عرض للاستحواذ على مانشستر يونايتد بتقييم يتراوح بين 8 و10 مليارات دولار.",
-     "src_ar": "رويترز",
-     "en": "A Saudi Arabian consortium is exploring a takeover bid for Manchester United at a valuation of $8 billion to $10 billion, according to media reports.",
-     "src_en": "Reuters"
+     "ar": "أبو ريدة: نعمل بمساعدة فيفا على تطوير تقنية الفيديو في البطولات المحلية، وندرس مشروعاً مع الاتحاد الدولي لتطبيق النسخة الجديدة من التقنية.",
+     "src_ar": "يلا كورة",
+     "en": "Abou Rida: we are working with FIFA's help to develop video assistant referee technology in local competitions, and we are studying a project with the world body to apply the new version of the technology.",
+     "src_en": "Yallakora"
     }
    ]
   }
