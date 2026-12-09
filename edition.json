@@ -1,45 +1,27 @@
 {
-  "id": "2026-12-10T03:00",
+  "id": "2026-12-10T04:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر ترفع أسعار الوقود بنحو 10%، وهي الزيادة الثانية في 2026، بحسب وزارة البترول.",
-          "src_ar": "العربية عاجل، رويترز",
-          "en": "Egypt raises fuel prices by about 10%, the second increase in 2026, according to the Petroleum Ministry.",
-          "src_en": "Al Arabiya Urgent, Reuters"
-        },
-        {
-          "ar": "الأسعار الجديدة في مصر: بنزين 95 بـ26.50 جنيه للتر، و92 بـ24.50، و80 بـ22.75، والسولار 22.50 جنيه للتر.",
+          "ar": "وزارة البترول المصرية تبرر زيادة أسعار الوقود بارتفاع أسعار النفط عالميا، إذ بلغ متوسط خام برنت نحو 110 دولارات للبرميل في أكتوبر ونوفمبر مقابل 97 دولارا في الربع الأول من العام المالي، وبارتفاع سعر صرف الدولار.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "New prices in Egypt: 95-octane petrol at 26.50 pounds per litre, 92 at 24.50, 80 at 22.75, and diesel at 22.50 pounds per litre.",
+          "en": "Egypt's Petroleum Ministry justifies the fuel increase by higher global oil prices, with Brent averaging about $110 a barrel in October and November against $97 in the first quarter of the fiscal year, and by a higher dollar exchange rate.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وزير التموين شريف فاروق: لا مساس بسعر رغيف الخبز البلدي المدعم رغم زيادة الوقود، ويستمر بـ20 قرشا.",
-          "src_ar": "الشرق بلومبرغ مصر، سي إن بي سي عربية",
-          "en": "Supply Minister Sherif Farouk: no change to the price of subsidised baladi bread despite the fuel increase, it stays at 20 piasters.",
-          "src_en": "Asharq Bloomberg Egypt, CNBC Arabia"
-        },
-        {
-          "ar": "ترمب: دمرنا أسلحة إيران واستهدفنا مواقع لم يكن أحد يعتقد أن بإمكاننا الوصول إليها.",
+          "ar": "مجلس النواب الأميركي يحبط مجددا مشروع قرار للديمقراطيين يسعى لتوجيه اتهامات للرئيس ترمب بهدف عزله.",
           "src_ar": "الجزيرة عاجل",
-          "en": "Trump: we destroyed Iran's weapons and targeted sites that no one thought we could reach.",
+          "en": "The US House again blocks a Democratic resolution seeking to bring charges against President Trump with the aim of impeaching him.",
           "src_en": "Al Jazeera Urgent"
-        },
-        {
-          "ar": "الرئيس السيسي: لا أخشى سوى الله، ولا أحد يستطيع فعل أي شيء إلا بأمره.",
-          "src_ar": "العربية مصر",
-          "en": "President El-Sisi: I fear no one but God, and no one can do anything except by His will.",
-          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -48,22 +30,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رئيس إنفيديا جنسن هوانغ يوافق على راتب قدره دولار واحد سنويا ويتنازل عن 189 مليون دولار من أسهمه في الشركة.",
-          "src_ar": "الجزيرة",
-          "en": "Nvidia CEO Jensen Huang agrees to a salary of $1 a year and gives up $189 million of his shares in the company.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مجلس النواب الأميركي يقر بالإجماع تشريعا يحظر السيارات الصينية في الولايات المتحدة حتى عام 2042 على الأقل.",
-          "src_ar": "الجزيرة",
-          "en": "The US House of Representatives unanimously passes legislation banning Chinese cars in the United States until at least 2042.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مؤشر «ثقة المستهلك» في دبي يرتفع إلى 132 نقطة في الربع الثالث.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai's consumer confidence index rises to 132 points in the third quarter.",
-          "src_en": "Emirates Today"
+          "ar": "أغنى رجل في إفريقيا يختار مصر لإنشاء مصفاة نفط جديدة بطاقة إنتاجية 700 ألف برميل يوميا.",
+          "src_ar": "العربية مصر",
+          "en": "Africa's richest man picks Egypt to build a new oil refinery with a capacity of 700,000 barrels a day.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -72,10 +42,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الزمالك يتقدم بشكوى إلى اتحاد الكرة ضد الحكمين أمين عمر وأحمد الغندور بعد مباراة المصري، بحسب بيان النادي.",
-          "src_ar": "العربية مصر",
-          "en": "Zamalek file a complaint with the Egyptian FA against referees Amin Omar and Ahmed El-Ghandour after the Al Masry match, according to a club statement.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مورينيو بعد الفوز على أرسنال: لن أنسى مباراتي رقم 200.",
+          "src_ar": "في الجول",
+          "en": "Mourinho after the win over Arsenal: I will not forget my 200th match.",
+          "src_en": "FilGoal"
         }
       ]
     }
