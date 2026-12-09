@@ -277,10 +277,11 @@ function render() {
   });
 }
 
-function announce(ed) {
+async function announce(ed) {
   freshShown = true;
   if (document.hidden) document.title = "● " + document.title.replace(/^● /, "");
   if (!("Notification" in window) || Notification.permission !== "granted") return;
+  if (window.othPushIsSubscribed && await window.othPushIsSubscribed()) return;
   const l = lang();
   const heads = [];
   ed.sections.forEach(s => s.items.forEach(it => heads.push(l === "en" ? it.en : it.ar)));
