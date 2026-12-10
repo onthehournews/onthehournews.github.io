@@ -1,33 +1,39 @@
 {
-  "id": "2026-12-10T12:00",
+  "id": "2026-12-10T13:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الجيش الإيراني يقول إن الحرب على بلاده محتملة وإنه مستعد لها، متهما \"العدو\" بمحاولة إثارة احتجاجات اقتصادية قبيل ذكرى أحداث يناير.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's army says war on the country is probable and that it is ready, accusing \"the enemy\" of trying to stir economic protests ahead of the anniversary of the January events.",
-          "src_en": "Al Jazeera"
+          "ar": "وزير الخارجية المصري بدر عبد العاطي يقول إن بلاده تقف قلبا وقالبا مع السعودية والخليج، وترفض جر المنطقة إلى حروب جديدة.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Foreign Minister Badr Abdelatty says his country stands wholeheartedly with Saudi Arabia and the Gulf, and rejects dragging the region into new wars.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مجلس السلام في غزة يطالب حركة حماس بتفكيك بنيتها التحتية العسكرية بشكل نهائي ونزع سلاحها.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Gaza's Peace Council demands Hamas permanently dismantle its military infrastructure and disarm.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "اليابان تقول إن كوريا الشمالية أطلقت مقذوفا قد يكون صاروخا باليستيا.",
+          "ar": "روسيا تقول إن حلف شمال الأطلسي يتدرب على إمكانية استخدام الأسلحة النووية في القطب الشمالي.",
           "src_ar": "العربية",
-          "en": "Japan says North Korea fired a projectile that may be a ballistic missile.",
+          "en": "Russia says NATO is training for the possible use of nuclear weapons in the Arctic.",
           "src_en": "Al Arabiya"
+        },
+        {
+          "ar": "رئيسة وزراء إيطاليا جورجيا ميلوني تقول إن بلادها مستعدة لدعم الجيش اللبناني بعد انتهاء مهمة قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل).",
+          "src_ar": "العربية, سكاي نيوز عربية",
+          "en": "Italian Prime Minister Giorgia Meloni says her country is ready to support the Lebanese army after the end of the UNIFIL mission.",
+          "src_en": "Al Arabiya, Sky News Arabia"
+        },
+        {
+          "ar": "مجلس النواب الأمريكي يقر حظرا على شراء المسؤولين الحكوميين للأسهم.",
+          "src_ar": "رويترز",
+          "en": "The US House of Representatives passes a ban on government officials buying stocks.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,33 +42,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الحكومة القطرية تتوقع عجزا في موازنة 2027 بقيمة 19.7 مليار ريال.",
+          "ar": "صادرات الذهب المصرية تتراجع بقيمة 2.7 مليار دولار، بينما تقفز الواردات 14 مرة.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian gold exports fall by $2.7 billion while imports jump 14-fold.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "السعودية ترسي 158 مشروعا للمقاولات بقيمة 46 مليار دولار منذ بداية 2026.",
           "src_ar": "العربية Business",
-          "en": "Qatar's government expects a deficit of 19.7 billion riyals in the 2027 budget.",
+          "en": "Saudi Arabia awards 158 contracting projects worth $46 billion since the start of 2026.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "\"أكوا\" تحقق الإغلاق المالي لمحطة الزور الشمالية في الكويت بقيمة 3.66 مليار دولار.",
-          "src_ar": "العربية Business",
-          "en": "ACWA achieves financial close for Kuwait's Zour North plant at a value of $3.66 billion.",
-          "src_en": "Al Arabiya Business"
+          "ar": "المركزي الإماراتي: المعروض النقدي يرتفع 9.70% على أساس سنوي في أكتوبر، وإقراض البنوك يزيد 16.33%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The UAE Central Bank says money supply rose 9.70% year on year in October, with bank lending up 16.33%.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "صادرات السيارات الصينية تتجاوز 10 ملايين سيارة لأول مرة في 2026.",
-          "src_ar": "العربية Business",
-          "en": "Chinese car exports exceed 10 million vehicles for the first time in 2026.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "\"مصدر\" توقع اتفاقية لتطوير محطة للطاقة الشمسية العائمة في ماليزيا بقدرة 400 ميغاواط، تعد أكبر محطة من نوعها تطورها الشركة.",
+          "ar": "شركة \"هيوما\" العالمية للتكنولوجيا تختار \"نارفو\" الإماراتية المتخصصة في تقنيات القطاعات الحيوية أول استثمار لها في الشرق الأوسط.",
           "src_ar": "وام",
-          "en": "Masdar signs an agreement to develop a 400 MW floating solar plant in Malaysia, the largest of its kind the company has developed.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "القطاع المصرفي الإماراتي يعلن التزاما جماعيا بتخصيص 54 مليار درهم لتمويل المياه والتمويل الأزرق، ضمن تعهده بتوفير تريليون درهم للتمويل المستدام.",
-          "src_ar": "وام",
-          "en": "The UAE banking sector announces a collective commitment to allocate AED 54 billion to water and blue finance, within its pledge to provide AED 1 trillion in sustainable finance.",
+          "en": "Global technology company Huma picks the UAE's Narvo, specialised in vital-sectors technologies, as its first investment in the Middle East.",
           "src_en": "WAM"
         }
       ]
@@ -72,10 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لاعب كرة السلة الأمريكي السابق ماليك بيزلي يقر بالذنب في قضية اتهامه بالتلاعب في مراهنات مرتبطة بأدائه في المباريات مقابل عمولات.",
-          "src_ar": "رويترز",
-          "en": "Former NBA player Malik Beasley pleads guilty in a criminal case accusing him of rigging bets on his performance in games in exchange for kickbacks.",
-          "src_en": "Reuters"
+          "ar": "محمد صلاح يقود طرابزون سبور أمام يابلونتس الليلة في دوري المؤتمر الأوروبي، فيما يلتقي بيراميدز مع منتخب السويس بتروجت ويستضيف غزل المحلة الأهلي في الدوري المصري.",
+          "src_ar": "في الجول",
+          "en": "Mohamed Salah leads Trabzonspor against Jablonec tonight in the UEFA Conference League, while Pyramids face Petrojet and Ghazl El Mahalla host Al Ahly in the Egyptian league.",
+          "src_en": "FilGoal"
         }
       ]
     }
