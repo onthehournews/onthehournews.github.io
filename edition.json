@@ -1,44 +1,38 @@
 {
-  "id": "2026-12-10T08:00",
+  "id": "2026-12-10T09:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رويترز: موعد انتهاء التمويل الحكومي الأمريكي مساء الجمعة يمثل أول فرصة للديمقراطيين للوفاء بتعهدهم المستمر منذ أشهر بإنهاء حرب الرئيس ترمب على إيران.",
-          "src_ar": "رويترز",
-          "en": "Reuters: Friday's US government funding deadline is the Democrats' first chance to deliver on their months-old pledge to end President Trump's war on Iran.",
-          "src_en": "Reuters"
+          "ar": "ساعات ذكية وكاميرات لرصد الحالات الطارئة في دبي قبل طلب الإسعاف.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Smart watches and cameras to detect emergency cases in Dubai before ambulances are called.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "مجلس الاتحاد الأوروبي: اتفاق مع البرلمان الأوروبي لتسريع حركة القوات والمعدات عبر أوروبا، مع إمكانية توسيع القرار ليشمل حلفاء الناتو وأوكرانيا ومولدوفا.",
-          "src_ar": "العربية عاجل",
-          "en": "European Council: agreement with the European Parliament to speed up the movement of troops and equipment across Europe, with the possibility of extending it to NATO allies, Ukraine and Moldova.",
-          "src_en": "Al Arabiya Urgent"
-        },
-        {
-          "ar": "الدفاع المدني في غزة: غرق خيام ومخيمات بأكملها بفعل الأمطار، والتنسيق جارٍ مع البلديات في كل المحافظات للحد من التداعيات.",
+          "ar": "الدفاع المدني في غزة: انتشال جثمان امرأة مسنة توفيت إثر انهيار سقف شقة في منطقة تل الهوى، والبحث جارٍ عن شخصين مفقودين تحت الأنقاض بعد إجلاء 11 أسرة نازحة من العمارة.",
           "src_ar": "الجزيرة",
-          "en": "Gaza Civil Defense: entire tents and camps have been flooded by the rains, and coordination is under way with municipalities in all governorates to limit the impact.",
+          "en": "Gaza Civil Defense: the body of an elderly woman who died after an apartment ceiling collapsed in Tel al-Hawa was recovered, and crews are searching for two missing people under the rubble after evacuating 11 displaced families from the building.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزارة الصحة الفلسطينية: استشهاد شاب برصاص مستوطن جنوب بيت لحم.",
+          "ar": "الكنيست يعقد اليوم جلسة مرتقبة للتصويت على الحكومة الجديدة برئاسة غادي آيزنكوت.",
           "src_ar": "الجزيرة",
-          "en": "Palestinian Health Ministry: a young man was shot dead by a settler south of Bethlehem.",
+          "en": "The Knesset holds an expected session today to vote on the new government headed by Gadi Eisenkot.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مقتل 12 شخصاً على الأقل جراء عاصفة قوية ضربت باراغواي ليلاً، برياح بلغت سرعتها نحو 100 كيلومتر في الساعة اقتلعت الأشجار ومزقت أسطح المنازل وتسببت في انقطاع واسع للكهرباء.",
+          "ar": "مجلس النواب الأميركي يقر حظراً على شراء المسؤولين الحكوميين للأسهم.",
           "src_ar": "رويترز",
-          "en": "A powerful storm killed at least 12 people in Paraguay overnight, as winds of up to 63 mph brought down trees, tore off roofs and caused widespread power outages.",
+          "en": "The US House passes a ban on government officials buying stocks.",
           "src_en": "Reuters"
         }
       ]
@@ -48,16 +42,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "إنفيديا تكشف عن تحقيقات تجريها هيئة الأوراق المالية والبورصات الأميركية ووزارتا العدل والتجارة وسلطات في عدة ولايات، تتعلق بشركة ميغاسبيد وعملاء حاليين وسابقين للشركة والامتثال لضوابط التصدير.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Nvidia discloses investigations by the US SEC, the Departments of Justice and Commerce, and authorities in several states, related to Megaspeed, current and former customers, and export-control compliance.",
-          "src_en": "CNBC Arabia"
+          "ar": "الكويت تخفض سعر البيع الرسمي لخام التصدير الكويتي إلى آسيا لشهر يناير إلى 10 دولارات للبرميل مقابل متوسط أسعار عمان/دبي، بحسب وثيقة تسعير اطلعت عليها رويترز.",
+          "src_ar": "رويترز",
+          "en": "Kuwait cut the official selling price of its crude exports to Asia for January to a $10 per barrel differential to the Oman/Dubai average, according to a pricing document seen by Reuters.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "«اتصالات»: الذكاء الاصطناعي والبنية التحتية الرقمية يقودان مرحلة النمو الجديدة، و«etisalat AIO» فرصة لتوسيع العروض المؤسسية والحكومية وتعزيز القدرات التنافسية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Etisalat: AI and digital infrastructure are driving the new growth phase, with etisalat AIO an opportunity to expand corporate and government offerings and boost competitiveness.",
-          "src_en": "Emirates Today"
+          "ar": "الذهب يتراجع 1.2% في المعاملات الفورية إلى 3788.19 دولار للأونصة، بعد تسجيله أعلى مستوى في 3 أسابيع في الجلسة السابقة، مع تقييم المستثمرين قرار الفدرالي برفع الفائدة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Gold fell 1.2% in spot trading to $3,788.19 an ounce, after hitting a three-week high in the previous session, as investors assessed the Fed's rate hike.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -66,9 +60,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بيراميدز يواجه بتروجت مساء الخميس على ستاد السويس الجديد ضمن الجولة العاشرة من الدوري المصري، ساعياً لاستغلال تعثر الزمالك.",
+          "ar": "الأهلي يخوض مواجهة غزل المحلة مساء اليوم ضمن الدوري المصري، وسط سعي مدربه قمصان لاستعادة توازن الفريق في المسابقة.",
           "src_ar": "يلا كورة",
-          "en": "Pyramids face Petrojet on Thursday evening at the New Suez Stadium in round 10 of the Egyptian league, looking to capitalise on Zamalek's slip.",
+          "en": "Al Ahly face Ghazl El Mahalla this evening in the Egyptian league, as coach Qamsan seeks to restore the team's balance in the competition.",
           "src_en": "Yallakora"
         }
       ]
