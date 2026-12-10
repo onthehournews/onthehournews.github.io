@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-10T14:00",
+  "id": "2026-12-10T15:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رئيس الوزراء المصري مصطفى مدبولي يقول إن زيادة أسعار الوقود لا تتجاوز 10% وفرضتها التطورات العالمية، وإن لا نية حاليا لأي تغيير في أسعار الكهرباء، كاشفا أن الحكومة تدرس تطبيق العمل عن بعد لفترة لتوفير فاتورة الوقود.",
-          "src_ar": "سي إن بي سي عربية, الشرق بلومبرغ مصر, سكاي نيوز عربية",
-          "en": "Egyptian Prime Minister Mostafa Madbouly says the fuel price increase does not exceed 10% and was imposed by global developments, with no current intention to change electricity prices, revealing the government is studying remote work for a period to save the fuel bill.",
-          "src_en": "CNBC Arabia, Asharq Bloomberg Egypt, Sky News Arabia"
+          "ar": "حزب الله يعلن يوم احتجاج شعبي ضد الحكومة اللبنانية وقراراتها، وأنصاره يقطعون طرقات في محيط القصر الجمهوري في بعبدا ومحيط السراي الحكومي في بيروت، فيما يقاطع وزراء الحزب وحركة أمل جلسة مجلس الوزراء وينتشر الجيش على الطرق المؤدية إلى القصر.",
+          "src_ar": "سكاي نيوز عربية, الجزيرة",
+          "en": "Hezbollah declares a popular protest day against the Lebanese government and its decisions, with supporters blocking roads around the presidential palace in Baabda and the government Serail in Beirut, while the party's and Amal's ministers boycott the cabinet session and the army deploys on roads to the palace.",
+          "src_en": "Sky News Arabia, Al Jazeera"
         },
         {
-          "ar": "الرئيس الروسي فلاديمير بوتين يقول إن بلاده لم تخطط أبدا لمهاجمة أوروبا ومستعدة لتوقيع ضمانات أمنية ضمن التسوية بشأن أوكرانيا، مؤكدا في الوقت نفسه عزم موسكو تعزيز وجودها العسكري في كالينينغراد وأن التحرير الكامل لدونيتسك هو الهدف الرئيسي لعمليتها العسكرية.",
-          "src_ar": "العربية, سكاي نيوز عربية",
-          "en": "Russian President Vladimir Putin says his country never planned to attack Europe and is ready to sign security guarantees within a Ukraine settlement, while affirming Moscow will boost its military presence in Kaliningrad and that the full liberation of Donetsk is the main goal of its military operation.",
-          "src_en": "Al Arabiya, Sky News Arabia"
-        },
-        {
-          "ar": "حماس ترفض اتهامات مجلس السلام بالتدخل في توزيع المساعدات بغزة، وتعدها محاولة لتحميلها مسؤولية تعطيل الاتفاق وانحيازا ضد الفلسطينيين.",
-          "src_ar": "الجزيرة",
-          "en": "Hamas rejects the Peace Council's accusations of interfering in aid distribution in Gaza, calling them an attempt to blame it for stalling the agreement and bias against Palestinians.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تركيا تقول إنها تلقت ردودا إيجابية من الولايات المتحدة بشأن تزويدها بمقاتلات إف-35 وتحديث مقاتلات إف-16.",
+          "ar": "جادي آيزينكوت يعلن رسميا تشكيلته للحكومة الإسرائيلية المرتقبة: يائير لابيد للخارجية، وأفيغدور ليبرمان للدفاع، ويائير غولان للأمن الداخلي، وليران أفيشار للمالية.",
           "src_ar": "العربية",
-          "en": "Turkey says it has received positive responses from the United States on supplying it with F-35 fighter jets and upgrading F-16s.",
+          "en": "Gadi Eisenkot officially announces his lineup for the incoming Israeli government: Yair Lapid for foreign affairs, Avigdor Lieberman for defense, Yair Golan for internal security, and Liran Avishar for finance.",
           "src_en": "Al Arabiya"
+        },
+        {
+          "ar": "كوريا الجنوبية والولايات المتحدة تؤكدان مجددا هدف نزع السلاح النووي لكوريا الشمالية خلال محادثات بينهما.",
+          "src_ar": "رويترز",
+          "en": "South Korea and the United States reaffirm the goal of North Korea's denuclearisation at talks.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -42,28 +36,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر ترفع أسعار الغاز الطبيعي للمصانع بنحو 19%، وتستثني قطاع الأسمنت.",
+          "ar": "وزير المالية المصري أحمد كجوك يقول إن الحكومة تستعد للإعلان عن زيادة جديدة في الحد الأدنى للأجور خلال الفترة المقبلة.",
           "src_ar": "العربية مصر",
-          "en": "Egypt raises natural gas prices for factories by about 19%, exempting the cement sector.",
+          "en": "Egyptian Finance Minister Ahmed Kouchouk says the government is preparing to announce a new minimum wage increase in the coming period.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "شركة \"ديب سيك\" الصينية للذكاء الاصطناعي تخطط لطرح أولي في بكين مطلع فبراير، وتتطلع لتقييم بـ250 مليار دولار.",
-          "src_ar": "العربية Business",
-          "en": "Chinese AI company DeepSeek plans an initial public offering in Beijing in early February, eyeing a $250 billion valuation.",
-          "src_en": "Al Arabiya Business"
+          "ar": "وزير التموين المصري: الدولة ستتحمل أكثر من مليار جنيه دعما إضافيا لرغيف الخبز نتيجة زيادة أسعار الوقود، مع تثبيت سعر الخبز المدعم.",
+          "src_ar": "رويترز, الشرق بلومبرغ مصر",
+          "en": "Egypt's supply minister says the state will bear over 1 billion pounds in additional bread subsidy due to the fuel price increase, with the subsidised bread price unchanged.",
+          "src_en": "Reuters, Asharq Bloomberg Egypt"
         },
         {
-          "ar": "السعودية تقود جهود إعادة تنشيط الممر الاقتصادي بين الهند والشرق الأوسط وأوروبا.",
-          "src_ar": "العربية Business",
-          "en": "Saudi Arabia leads efforts to reactivate the economic corridor between India, the Middle East and Europe.",
-          "src_en": "Al Arabiya Business"
+          "ar": "سلطنة عمان توقع اتفاقيات بقيمة 4.26 مليار دولار لتنفيذ مشروعات تنموية كبرى في مسقط ووجهة جبلية، في إطار تنويع الاقتصاد.",
+          "src_ar": "العربية Business, سي إن بي سي عربية",
+          "en": "Oman signs agreements worth $4.26 billion for major development projects in Muscat and a mountain destination, as part of economic diversification.",
+          "src_en": "Al Arabiya Business, CNBC Arabia"
         },
         {
-          "ar": "وحدة \"هنغدا\" التابعة لـ\"إيفرغراند\" الصينية تتلقى مطالبات من دائنين بقيمة 180 مليار دولار، بحسب وثيقة.",
-          "src_ar": "رويترز",
-          "en": "China Evergrande's unit Hengda has received $180 billion in creditor claims, a document shows.",
-          "src_en": "Reuters"
+          "ar": "الإمارات تكشف عن \"راسم\"، محاكٍ قمري عالي الدقة يتيح للمهندسين اختبار المركبات الجوالة والتدريب على مهام لصالح مهمة الإمارات القمرية وأهدافها الفضائية المستقبلية.",
+          "src_ar": "جلف نيوز",
+          "en": "The UAE unveils RASIM, a high-fidelity lunar simulator enabling engineers to test rovers and rehearse missions for the Emirates Lunar Mission and future space goals.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -72,10 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إمام عاشور يعود إلى التشكيل المتوقع للأهلي أمام غزل المحلة في مباراتهما الليلة بالدوري المصري.",
-          "src_ar": "يلا كورة",
-          "en": "Imam Ashour returns to Al Ahly's expected lineup against Ghazl El Mahalla in tonight's Egyptian league match.",
-          "src_en": "Yallakora"
+          "ar": "مصطفى محمد يتلقى 3 عروض للرحيل عن كونيا سبور في يناير.",
+          "src_ar": "في الجول",
+          "en": "Mostafa Mohamed receives three offers to leave Konyaspor in January.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "أستون فيلا يمدد عقد مدربه أوناي إيمري حتى عام 2031.",
+          "src_ar": "في الجول, beIN سبورتس",
+          "en": "Aston Villa extends coach Unai Emery's contract until 2031.",
+          "src_en": "FilGoal, beIN Sports"
         }
       ]
     }
