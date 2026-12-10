@@ -1,38 +1,38 @@
 {
-  "id": "2026-12-10T09:00",
+  "id": "2026-12-10T10:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ساعات ذكية وكاميرات لرصد الحالات الطارئة في دبي قبل طلب الإسعاف.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Smart watches and cameras to detect emergency cases in Dubai before ambulances are called.",
-          "src_en": "Emirates Today"
+          "ar": "الدفاع الروسية: استهداف سفينتين تحملان شحنات عسكرية في ميناء تشورنومورسك الأوكراني ومصنعاً للمواد الكيميائية يُستخدم في إنتاج المتفجرات في تشيرنيهيف و4 محطات كهرباء فرعية غربي أوكرانيا؛ والسلطات الأوكرانية تعلن مقتل شخص وإصابة 8 في هجمات روسية على زابوريجيا ومحيطها.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
+          "en": "Russia's Defense Ministry said it struck two ships carrying military cargo in the Ukrainian port of Chornomorsk, a chemical plant used to produce explosives in Chernihiv, and four power substations in western Ukraine; Ukrainian authorities said one person was killed and eight wounded in Russian attacks on Zaporizhzhia and its surroundings.",
+          "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
         },
         {
-          "ar": "الدفاع المدني في غزة: انتشال جثمان امرأة مسنة توفيت إثر انهيار سقف شقة في منطقة تل الهوى، والبحث جارٍ عن شخصين مفقودين تحت الأنقاض بعد إجلاء 11 أسرة نازحة من العمارة.",
+          "ar": "لجنة طوارئ الشتاء في غزة: وفاة طفل بانهيار جدار على خيمة تؤوي نازحين غربي مدينة غزة، والدفاع المدني يتلقى نحو 6 آلاف نداء استغاثة مع نقص كبير في المعدات واستمرار الأمطار.",
           "src_ar": "الجزيرة",
-          "en": "Gaza Civil Defense: the body of an elderly woman who died after an apartment ceiling collapsed in Tel al-Hawa was recovered, and crews are searching for two missing people under the rubble after evacuating 11 displaced families from the building.",
+          "en": "Gaza's winter emergency committee: a child died when a wall collapsed on a tent sheltering displaced people west of Gaza City, as Civil Defense received about 6,000 distress calls and reported a severe equipment shortage amid continuing rains.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الكنيست يعقد اليوم جلسة مرتقبة للتصويت على الحكومة الجديدة برئاسة غادي آيزنكوت.",
-          "src_ar": "الجزيرة",
-          "en": "The Knesset holds an expected session today to vote on the new government headed by Gadi Eisenkot.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مجلس النواب الأميركي يقر حظراً على شراء المسؤولين الحكوميين للأسهم.",
+          "ar": "خدمة المناخ التابعة للاتحاد الأوروبي: نوفمبر أول شهر على الإطلاق يتجاوز فيه متوسط الحرارة العالمية درجتين مئويتين فوق مستويات ما قبل الثورة الصناعية، و2026 في طريقه لأن يضاهي على الأقل أكثر الأعوام حرارة.",
           "src_ar": "رويترز",
-          "en": "The US House passes a ban on government officials buying stocks.",
+          "en": "November was the first month on record when global average temperatures were more than 2 degrees Celsius above pre-industrial levels, putting 2026 on course to at least rival the hottest year yet, the EU climate service said.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "نيوزيلندا تحث على التحرك بشأن مفاتيح الحريق في طائرات إيرباص التي يمكن أن تتسبب في توقف المحركات عن العمل دون قصد.",
+          "src_ar": "رويترز",
+          "en": "New Zealand urges action on Airbus fire switches that can trigger unintended engine shutdowns.",
           "src_en": "Reuters"
         }
       ]
@@ -42,15 +42,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الكويت تخفض سعر البيع الرسمي لخام التصدير الكويتي إلى آسيا لشهر يناير إلى 10 دولارات للبرميل مقابل متوسط أسعار عمان/دبي، بحسب وثيقة تسعير اطلعت عليها رويترز.",
-          "src_ar": "رويترز",
-          "en": "Kuwait cut the official selling price of its crude exports to Asia for January to a $10 per barrel differential to the Oman/Dubai average, according to a pricing document seen by Reuters.",
-          "src_en": "Reuters"
+          "ar": "أسعار النفط ترتفع مع مخاوف من هجمات على سفن تجارية في الشرق الأوسط؛ خام برنت يصعد 0.3% إلى 89.97 دولار للبرميل.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oil prices rose as concerns over attacks on commercial ships in the Middle East outweighed expectations of higher supply; Brent crude gained 0.3% to $89.97 a barrel.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الذهب يتراجع 1.2% في المعاملات الفورية إلى 3788.19 دولار للأونصة، بعد تسجيله أعلى مستوى في 3 أسابيع في الجلسة السابقة، مع تقييم المستثمرين قرار الفدرالي برفع الفائدة.",
+          "ar": "مؤشر أسعار السلع للشركات في اليابان يرتفع 7.7% على أساس سنوي في نوفمبر متجاوزاً توقعات الأسواق، قبل اجتماع بنك اليابان في 18 ديسمبر وسط توقعات برفع الفائدة من 1.25% إلى 1.5%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Gold fell 1.2% in spot trading to $3,788.19 an ounce, after hitting a three-week high in the previous session, as investors assessed the Fed's rate hike.",
+          "en": "Japan's corporate goods price index rose 7.7% year on year in November, beating market expectations, ahead of the Bank of Japan's December 18 meeting amid expectations of a rate hike from 1.25% to 1.5%.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -60,9 +60,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يخوض مواجهة غزل المحلة مساء اليوم ضمن الدوري المصري، وسط سعي مدربه قمصان لاستعادة توازن الفريق في المسابقة.",
+          "ar": "مدرب الزمالك معتمد جمال: الفريق لم يكن جاهزاً من الناحية البدنية قبل مواجهة المصري.",
           "src_ar": "يلا كورة",
-          "en": "Al Ahly face Ghazl El Mahalla this evening in the Egyptian league, as coach Qamsan seeks to restore the team's balance in the competition.",
+          "en": "Zamalek coach Moatamed Gamal: the team was not physically ready before the Al Masry match.",
           "src_en": "Yallakora"
         }
       ]
