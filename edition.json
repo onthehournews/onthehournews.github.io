@@ -1,39 +1,39 @@
 {
-  "id": "2026-12-10T13:00",
+  "id": "2026-12-10T14:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية المصري بدر عبد العاطي يقول إن بلاده تقف قلبا وقالبا مع السعودية والخليج، وترفض جر المنطقة إلى حروب جديدة.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Minister Badr Abdelatty says his country stands wholeheartedly with Saudi Arabia and the Gulf, and rejects dragging the region into new wars.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "رئيس الوزراء المصري مصطفى مدبولي يقول إن زيادة أسعار الوقود لا تتجاوز 10% وفرضتها التطورات العالمية، وإن لا نية حاليا لأي تغيير في أسعار الكهرباء، كاشفا أن الحكومة تدرس تطبيق العمل عن بعد لفترة لتوفير فاتورة الوقود.",
+          "src_ar": "سي إن بي سي عربية, الشرق بلومبرغ مصر, سكاي نيوز عربية",
+          "en": "Egyptian Prime Minister Mostafa Madbouly says the fuel price increase does not exceed 10% and was imposed by global developments, with no current intention to change electricity prices, revealing the government is studying remote work for a period to save the fuel bill.",
+          "src_en": "CNBC Arabia, Asharq Bloomberg Egypt, Sky News Arabia"
         },
         {
-          "ar": "روسيا تقول إن حلف شمال الأطلسي يتدرب على إمكانية استخدام الأسلحة النووية في القطب الشمالي.",
-          "src_ar": "العربية",
-          "en": "Russia says NATO is training for the possible use of nuclear weapons in the Arctic.",
-          "src_en": "Al Arabiya"
-        },
-        {
-          "ar": "رئيسة وزراء إيطاليا جورجيا ميلوني تقول إن بلادها مستعدة لدعم الجيش اللبناني بعد انتهاء مهمة قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل).",
+          "ar": "الرئيس الروسي فلاديمير بوتين يقول إن بلاده لم تخطط أبدا لمهاجمة أوروبا ومستعدة لتوقيع ضمانات أمنية ضمن التسوية بشأن أوكرانيا، مؤكدا في الوقت نفسه عزم موسكو تعزيز وجودها العسكري في كالينينغراد وأن التحرير الكامل لدونيتسك هو الهدف الرئيسي لعمليتها العسكرية.",
           "src_ar": "العربية, سكاي نيوز عربية",
-          "en": "Italian Prime Minister Giorgia Meloni says her country is ready to support the Lebanese army after the end of the UNIFIL mission.",
+          "en": "Russian President Vladimir Putin says his country never planned to attack Europe and is ready to sign security guarantees within a Ukraine settlement, while affirming Moscow will boost its military presence in Kaliningrad and that the full liberation of Donetsk is the main goal of its military operation.",
           "src_en": "Al Arabiya, Sky News Arabia"
         },
         {
-          "ar": "مجلس النواب الأمريكي يقر حظرا على شراء المسؤولين الحكوميين للأسهم.",
-          "src_ar": "رويترز",
-          "en": "The US House of Representatives passes a ban on government officials buying stocks.",
-          "src_en": "Reuters"
+          "ar": "حماس ترفض اتهامات مجلس السلام بالتدخل في توزيع المساعدات بغزة، وتعدها محاولة لتحميلها مسؤولية تعطيل الاتفاق وانحيازا ضد الفلسطينيين.",
+          "src_ar": "الجزيرة",
+          "en": "Hamas rejects the Peace Council's accusations of interfering in aid distribution in Gaza, calling them an attempt to blame it for stalling the agreement and bias against Palestinians.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تركيا تقول إنها تلقت ردودا إيجابية من الولايات المتحدة بشأن تزويدها بمقاتلات إف-35 وتحديث مقاتلات إف-16.",
+          "src_ar": "العربية",
+          "en": "Turkey says it has received positive responses from the United States on supplying it with F-35 fighter jets and upgrading F-16s.",
+          "src_en": "Al Arabiya"
         }
       ]
     },
@@ -42,28 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "صادرات الذهب المصرية تتراجع بقيمة 2.7 مليار دولار، بينما تقفز الواردات 14 مرة.",
+          "ar": "مصر ترفع أسعار الغاز الطبيعي للمصانع بنحو 19%، وتستثني قطاع الأسمنت.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian gold exports fall by $2.7 billion while imports jump 14-fold.",
+          "en": "Egypt raises natural gas prices for factories by about 19%, exempting the cement sector.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "السعودية ترسي 158 مشروعا للمقاولات بقيمة 46 مليار دولار منذ بداية 2026.",
+          "ar": "شركة \"ديب سيك\" الصينية للذكاء الاصطناعي تخطط لطرح أولي في بكين مطلع فبراير، وتتطلع لتقييم بـ250 مليار دولار.",
           "src_ar": "العربية Business",
-          "en": "Saudi Arabia awards 158 contracting projects worth $46 billion since the start of 2026.",
+          "en": "Chinese AI company DeepSeek plans an initial public offering in Beijing in early February, eyeing a $250 billion valuation.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "المركزي الإماراتي: المعروض النقدي يرتفع 9.70% على أساس سنوي في أكتوبر، وإقراض البنوك يزيد 16.33%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The UAE Central Bank says money supply rose 9.70% year on year in October, with bank lending up 16.33%.",
-          "src_en": "CNBC Arabia"
+          "ar": "السعودية تقود جهود إعادة تنشيط الممر الاقتصادي بين الهند والشرق الأوسط وأوروبا.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Arabia leads efforts to reactivate the economic corridor between India, the Middle East and Europe.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "شركة \"هيوما\" العالمية للتكنولوجيا تختار \"نارفو\" الإماراتية المتخصصة في تقنيات القطاعات الحيوية أول استثمار لها في الشرق الأوسط.",
-          "src_ar": "وام",
-          "en": "Global technology company Huma picks the UAE's Narvo, specialised in vital-sectors technologies, as its first investment in the Middle East.",
-          "src_en": "WAM"
+          "ar": "وحدة \"هنغدا\" التابعة لـ\"إيفرغراند\" الصينية تتلقى مطالبات من دائنين بقيمة 180 مليار دولار، بحسب وثيقة.",
+          "src_ar": "رويترز",
+          "en": "China Evergrande's unit Hengda has received $180 billion in creditor claims, a document shows.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,10 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "محمد صلاح يقود طرابزون سبور أمام يابلونتس الليلة في دوري المؤتمر الأوروبي، فيما يلتقي بيراميدز مع منتخب السويس بتروجت ويستضيف غزل المحلة الأهلي في الدوري المصري.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Salah leads Trabzonspor against Jablonec tonight in the UEFA Conference League, while Pyramids face Petrojet and Ghazl El Mahalla host Al Ahly in the Egyptian league.",
-          "src_en": "FilGoal"
+          "ar": "إمام عاشور يعود إلى التشكيل المتوقع للأهلي أمام غزل المحلة في مباراتهما الليلة بالدوري المصري.",
+          "src_ar": "يلا كورة",
+          "en": "Imam Ashour returns to Al Ahly's expected lineup against Ghazl El Mahalla in tonight's Egyptian league match.",
+          "src_en": "Yallakora"
         }
       ]
     }
