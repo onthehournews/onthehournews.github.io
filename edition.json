@@ -1,27 +1,45 @@
 {
-  "id": "2026-12-10T05:00",
+  "id": "2026-12-10T06:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ترمب: نحن في طور الانتصار بالحرب مع إيران، ولا يمكننا وقفها لأن إيران لا يمكنها أبدا أن تمتلك سلاحا نوويا، فيما يطالب الديمقراطيون بإعادة القوات إلى الوطن وإنهاء الحرب.",
-          "src_ar": "الجزيرة عاجل، العربية عاجل",
-          "en": "Trump: we are winning the war with Iran, and we cannot stop it because Iran can never have a nuclear weapon, while Democrats demand bringing the troops home and ending the war.",
-          "src_en": "Al Jazeera Urgent, Al Arabiya Urgent"
+          "ar": "روبيو: استراتيجيتنا هي فرض تكاليف اقتصادية على إيران وستظل كذلك في المستقبل المنظور.",
+          "src_ar": "الجزيرة",
+          "en": "Rubio: our strategy is to impose economic costs on Iran, and it will remain so for the foreseeable future.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مجلس النواب الأميركي يقر مشروع تمويل مؤقتا بأغلبية 344 صوتا لتفادي إغلاق الحكومة، قبل انتهاء المهلة منتصف ليل الجمعة.",
-          "src_ar": "رويترز، سي إن بي سي عربية",
-          "en": "The US House approves a temporary funding bill by 344 votes to avert a government shutdown, ahead of the deadline at midnight on Friday.",
-          "src_en": "Reuters, CNBC Arabia"
+          "ar": "وزير الخارجية الإيراني: الأزمة الحالية لا يمكن حلها عسكريا، وحالة اللاحرب واللاسلم لا تصب في مصلحة دول المنطقة ويجب وضع حد لها.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's foreign minister: the current crisis cannot be solved militarily, and the state of no war and no peace is not in the interest of the region's countries and must end.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "وسائل إعلام تابعة للحوثيين: غارات جوية على مديرية شعوب في العاصمة اليمنية صنعاء.",
+          "src_ar": "الجزيرة",
+          "en": "Houthi-affiliated media: air strikes on the Shu'ub district in the Yemeni capital Sanaa.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مجلس الشيوخ الأميركي يفشل في تمرير إجراء تشريعي لتمويل حكومي لتفادي الإغلاق.",
+          "src_ar": "العربية عاجل",
+          "en": "The US Senate fails to pass a legislative measure to fund the government and avert a shutdown.",
+          "src_en": "Al Arabiya Urgent"
+        },
+        {
+          "ar": "هجمات إلكترونية تستهدف أنظمة إعانات البطالة في 17 ولاية أميركية على الأقل، و7 ولايات أوقفت بواباتها الإلكترونية، بحسب مصادر لوكالة أسوشيتد برس.",
+          "src_ar": "الجزيرة عاجل، العربية عاجل",
+          "en": "Cyberattacks target unemployment benefit systems in at least 17 US states, and 7 states have suspended their online portals, according to sources cited by the Associated Press.",
+          "src_en": "Al Jazeera Urgent, Al Arabiya Urgent"
         }
       ]
     },
@@ -30,16 +48,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مؤشر نيكاي 225 الياباني يرتفع إلى 60,309.76 نقطة، بمكاسب يومية تبلغ 954.77 نقطة أو 1.61%.",
+          "ar": "أحجام تداول عقود الخيارات في الولايات المتحدة تسجل أعلى مستوياتها على الإطلاق في 2026، بمتوسط يومي 71.5 مليون عقد.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's Nikkei 225 rises to 60,309.76 points, a daily gain of 954.77 points, or 1.61%.",
+          "en": "US options trading volumes hit their highest levels ever in 2026, averaging 71.5 million contracts a day.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "سامسونغ وإس كيه هاينكس وميكرون تفقد مجتمعة نحو 960 مليار دولار من قيمتها السوقية منذ أكتوبر، ومحللو بيرنشتاين يتوقعون بلوغ أسعار رقائق الذاكرة ذروتها خلال عام.",
-          "src_ar": "العربية Business",
-          "en": "Samsung, SK Hynix and Micron have together lost about $960 billion in market value since October, and Bernstein analysts expect memory chip prices to peak within a year.",
-          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -48,9 +60,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "شيكا وعبده يحيى يقودان قائمة غزل المحلة أمام الأهلي في الدوري المصري.",
+          "ar": "أيندهوفن يخطف التعادل أمام أتلتيكو مدريد في دوري أبطال أوروبا.",
           "src_ar": "يلا كورة",
-          "en": "Chika and Abdo Yahia lead the Ghazl El-Mahalla squad against Al Ahly in the Egyptian league.",
+          "en": "Eindhoven snatch a draw against Atletico Madrid in the Champions League.",
           "src_en": "Yallakora"
         }
       ]
