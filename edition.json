@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-11T00:00",
+  "id": "2026-12-11T01:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مسؤولون أميركيون يحثون شركات الشحن ومتعاملي النفط على زيادة حركة الملاحة عبر مضيق هرمز من دون عرض دعم عسكري إضافي، بحسب أربعة مطلعين.",
-          "src_ar": "رويترز",
-          "en": "US officials urged shipping companies and oil traders to increase traffic through the Strait of Hormuz without offering additional military support, four people familiar with the talks said.",
-          "src_en": "Reuters"
+          "ar": "الكنيست يمنح الثقة لحكومة غادي آيزنكوت بأغلبية 58 صوتا مقابل 50، وآيزنكوت يؤدي اليمين رئيسا للوزراء خلفا لبنيامين نتنياهو.",
+          "src_ar": "رويترز، الجزيرة، العربية، سكاي نيوز عربية",
+          "en": "Israel’s Knesset approves Gadi Eisenkot’s government by 58 votes to 50. Eisenkot is sworn in as prime minister, succeeding Benjamin Netanyahu.",
+          "src_en": "Reuters, Al Jazeera, Al Arabiya, Sky News Arabia"
         },
         {
-          "ar": "دول الاتحاد الأوروبي تتفق على فرض عقوبات على ثلاثة إيرانيين وكيان واحد على خلفية هجوم إلكتروني استهدف متاجر فرنسية، بحسب دبلوماسيين.",
-          "src_ar": "رويترز، العربية، سكاي نيوز عربية",
-          "en": "EU member states agree to sanction three Iranians and one entity over a cyberattack on French supermarkets, according to diplomats.",
-          "src_en": "Reuters, Al Arabiya, Sky News Arabia"
+          "ar": "جهاز حماية وتنمية البحيرات والثروة السمكية في مصر يعلن تشكيل لجنتين حكوميتين لمواجهة التعديات على البحيرات ومتابعة جودة مياهها.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt’s lakes and fisheries agency announces two government committees to tackle encroachment on lakes and monitor their water quality.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الكنيست يبدأ التصويت على منح الثقة لحكومة غادي آيزنكوت.",
+          "ar": "الغرفة الدولية للملاحة تقول إن نحو 6 آلاف بحار عالقون على متن 400 سفينة في مضيق هرمز.",
           "src_ar": "الجزيرة",
-          "en": "Israel’s Knesset begins voting on whether to grant confidence to Gadi Eisenkot’s government.",
+          "en": "The International Chamber of Shipping says about 6,000 seafarers are stranded aboard 400 ships in the Strait of Hormuz.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "اشتباكات بين مناصري حزب الله والقوى الأمنية قرب السراي الحكومي في وسط بيروت.",
-          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية",
-          "en": "Hezbollah supporters clash with security forces near the Grand Serail in central Beirut.",
-          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia"
+          "ar": "وزير الخارجية الإماراتي عبد الله بن زايد ورئيس الوزراء اللبناني نواف سلام يبحثان هاتفيا العلاقات الثنائية والتطورات الإقليمية، والإمارات تؤكد دعم أمن لبنان واستقراره.",
+          "src_ar": "وام، سكاي نيوز عربية",
+          "en": "UAE Foreign Minister Abdullah bin Zayed and Lebanese Prime Minister Nawaf Salam discuss bilateral ties and regional developments by phone, with the UAE reaffirming support for Lebanon’s security and stability.",
+          "src_en": "WAM, Sky News Arabia"
         },
         {
-          "ar": "تركيا تعيد رئيسي بلديتين مؤيدين للأكراد في جنوب شرق البلاد إلى منصبيهما بعد نحو عامين من عزلهما، بحسب وزارة الداخلية.",
+          "ar": "رئيس بلدية كييف يقول إن روسيا هاجمت العاصمة الأوكرانية بصواريخ باليستية واستهدفت منشأة للبنية التحتية.",
           "src_ar": "رويترز",
-          "en": "Turkey reinstates two pro-Kurdish mayors in the country’s southeast about two years after removing them from office, the interior ministry says.",
+          "en": "Kyiv’s mayor says Russia attacked the Ukrainian capital with ballistic missiles and targeted an infrastructure facility.",
           "src_en": "Reuters"
         }
       ]
@@ -48,21 +48,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الرقابة المالية في مصر توافق على طلبات سبع شركات أوراق مالية لمزاولة البيع على المكشوف، ليرتفع عدد الشركات المرخص لها إلى عشر.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Egypt’s financial regulator approves seven securities firms to offer short selling, bringing the number of licensed firms to ten.",
-          "src_en": "CNBC Arabia"
+          "ar": "عجز الميزانية الأميركية يتسع إلى 182.6 مليار دولار في نوفمبر من 173.3 مليار دولار في الشهر نفسه قبل عام.",
+          "src_ar": "العربية Business",
+          "en": "The US budget deficit widens to $182.6 billion in November from $173.3 billion a year earlier.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "سلطنة عمان توقع اتفاقية محدثة للاستكشاف والإنتاج في منطقة الامتياز رقم 62 بمحافظة الداخلية.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman signs an updated exploration and production agreement for Block 62 in Al Dakhiliyah Governorate.",
-          "src_en": "Oman News Centre"
-        },
-        {
-          "ar": "تونس تعلن اتفاقا مع إيطاليا لتقديم منح بقيمة 48 مليون يورو لدعم قطاعات الطاقة والأمن الغذائي والصيد البحري.",
+          "ar": "آي بي إم تتوقع أن تدر الحوسبة الكمية ما يصل إلى 30 مليار دولار من الإيرادات السنوية خلال عقد.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Tunisia announces an agreement with Italy for €48 million in grants to support energy, food security and fisheries.",
+          "en": "IBM projects that quantum computing could generate up to $30 billion in annual revenue within a decade.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,16 +66,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أحمد سيد زيزو يعود للتسجيل مع الأهلي في الدوري المصري، ويحرز هدف التقدم أمام غزل المحلة في الدقيقة 68.",
-          "src_ar": "في الجول",
-          "en": "Ahmed Sayed Zizo ends his Egyptian league scoring drought for Al Ahly with a 68th-minute go-ahead goal against Ghazl El Mahalla.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "طرابزون سبور يفوز على يابلونك 2-0 في دوري المؤتمر الأوروبي.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Trabzonspor beat Jablonec 2-0 in the UEFA Conference League.",
-          "src_en": "beIN Sports"
+          "ar": "الأهلي يفوز على غزل المحلة 2-1 في الدوري المصري ويرفع رصيده إلى 23 نقطة.",
+          "src_ar": "العربية مصر، في الجول",
+          "en": "Al Ahly beat Ghazl El Mahalla 2-1 in the Egyptian league, taking their tally to 23 points.",
+          "src_en": "Al Arabiya Egypt, FilGoal"
         }
       ]
     }
