@@ -1,33 +1,27 @@
 {
-  "id": "2026-12-10T15:00",
+  "id": "2026-12-10T16:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حزب الله يعلن يوم احتجاج شعبي ضد الحكومة اللبنانية وقراراتها، وأنصاره يقطعون طرقات في محيط القصر الجمهوري في بعبدا ومحيط السراي الحكومي في بيروت، فيما يقاطع وزراء الحزب وحركة أمل جلسة مجلس الوزراء وينتشر الجيش على الطرق المؤدية إلى القصر.",
-          "src_ar": "سكاي نيوز عربية, الجزيرة",
-          "en": "Hezbollah declares a popular protest day against the Lebanese government and its decisions, with supporters blocking roads around the presidential palace in Baabda and the government Serail in Beirut, while the party's and Amal's ministers boycott the cabinet session and the army deploys on roads to the palace.",
-          "src_en": "Sky News Arabia, Al Jazeera"
+          "ar": "وزير الخارجية المصري بدر عبد العاطي ونظيره الألماني يوهان فاديفول يعقدان الدورة الأولى للحوار الاستراتيجي الوزاري بين البلدين في القاهرة، لتعزيز الشراكة السياسية والاقتصادية والتنموية.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Foreign Minister Badr Abdelatty and his German counterpart Johann Wadephul hold the first session of the two countries' ministerial strategic dialogue in Cairo, to boost political, economic and development partnership.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "جادي آيزينكوت يعلن رسميا تشكيلته للحكومة الإسرائيلية المرتقبة: يائير لابيد للخارجية، وأفيغدور ليبرمان للدفاع، ويائير غولان للأمن الداخلي، وليران أفيشار للمالية.",
+          "ar": "محمد حميدتي يقر في مقابلة مع وكالة أسوشيتد برس بارتكاب بعض قواته انتهاكات في الفاشر لكنه ينفي مسؤوليته الشخصية، ويستبعد إنهاء الحرب قائلا إن الجيش لن يقبل بالسلام.",
           "src_ar": "العربية",
-          "en": "Gadi Eisenkot officially announces his lineup for the incoming Israeli government: Yair Lapid for foreign affairs, Avigdor Lieberman for defense, Yair Golan for internal security, and Liran Avishar for finance.",
+          "en": "Mohamed Hamdan Dagalo (Hemedti) acknowledges in an Associated Press interview that some of his forces committed violations in El Fasher but denies personal responsibility, and rules out ending the war, saying the army will not accept peace.",
           "src_en": "Al Arabiya"
-        },
-        {
-          "ar": "كوريا الجنوبية والولايات المتحدة تؤكدان مجددا هدف نزع السلاح النووي لكوريا الشمالية خلال محادثات بينهما.",
-          "src_ar": "رويترز",
-          "en": "South Korea and the United States reaffirm the goal of North Korea's denuclearisation at talks.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -36,28 +30,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير المالية المصري أحمد كجوك يقول إن الحكومة تستعد للإعلان عن زيادة جديدة في الحد الأدنى للأجور خلال الفترة المقبلة.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Finance Minister Ahmed Kouchouk says the government is preparing to announce a new minimum wage increase in the coming period.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "هيئة كهرباء ومياه دبي تختار \"مصدر\" صاحبة أفضل عرض لتنفيذ المرحلة السابعة من مجمع محمد بن راشد للطاقة الشمسية باستثمارات تصل إلى 2.98 مليار دولار.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Dubai Electricity and Water Authority picks Masdar with the best bid to build the seventh phase of the Mohammed bin Rashid Solar Park, with investments of up to $2.98 billion.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وزير التموين المصري: الدولة ستتحمل أكثر من مليار جنيه دعما إضافيا لرغيف الخبز نتيجة زيادة أسعار الوقود، مع تثبيت سعر الخبز المدعم.",
-          "src_ar": "رويترز, الشرق بلومبرغ مصر",
-          "en": "Egypt's supply minister says the state will bear over 1 billion pounds in additional bread subsidy due to the fuel price increase, with the subsidised bread price unchanged.",
-          "src_en": "Reuters, Asharq Bloomberg Egypt"
+          "ar": "\"سي إم إيه سي جي إم\" تكشف عن مشروع مشترك بقيمة 500 مليون دولار في ميناء جدة.",
+          "src_ar": "العربية Business",
+          "en": "CMA CGM unveils a $500 million joint venture in Jeddah port.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "سلطنة عمان توقع اتفاقيات بقيمة 4.26 مليار دولار لتنفيذ مشروعات تنموية كبرى في مسقط ووجهة جبلية، في إطار تنويع الاقتصاد.",
-          "src_ar": "العربية Business, سي إن بي سي عربية",
-          "en": "Oman signs agreements worth $4.26 billion for major development projects in Muscat and a mountain destination, as part of economic diversification.",
-          "src_en": "Al Arabiya Business, CNBC Arabia"
+          "ar": "أبوظبي تطلق التحالف العالمي للمياه لخدمة أكثر من 350 مليون شخص.",
+          "src_ar": "وام",
+          "en": "Abu Dhabi launches the Global Water Alliance to serve more than 350 million people.",
+          "src_en": "WAM"
         },
         {
-          "ar": "الإمارات تكشف عن \"راسم\"، محاكٍ قمري عالي الدقة يتيح للمهندسين اختبار المركبات الجوالة والتدريب على مهام لصالح مهمة الإمارات القمرية وأهدافها الفضائية المستقبلية.",
-          "src_ar": "جلف نيوز",
-          "en": "The UAE unveils RASIM, a high-fidelity lunar simulator enabling engineers to test rovers and rehearse missions for the Emirates Lunar Mission and future space goals.",
-          "src_en": "Gulf News"
+          "ar": "الجفاف الحاد وموجة الحر يهددان بتراجع إنتاج تونس من زيت الزيتون بنسبة 40% هذا الموسم، ما يهدد أحد أهم صادراتها الزراعية.",
+          "src_ar": "رويترز, العربية Business",
+          "en": "Severe drought and an exceptional heatwave threaten to cut Tunisia's olive oil output by 40% this season, endangering one of its most important agricultural exports.",
+          "src_en": "Reuters, Al Arabiya Business"
         }
       ]
     },
@@ -66,16 +60,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصطفى محمد يتلقى 3 عروض للرحيل عن كونيا سبور في يناير.",
+          "ar": "تريزيجيه أساسي مع الرياض ضد أبها في الدوري السعودي.",
           "src_ar": "في الجول",
-          "en": "Mostafa Mohamed receives three offers to leave Konyaspor in January.",
+          "en": "Trezeguet starts for Al Riyadh against Abha in the Saudi league.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "أستون فيلا يمدد عقد مدربه أوناي إيمري حتى عام 2031.",
-          "src_ar": "في الجول, beIN سبورتس",
-          "en": "Aston Villa extends coach Unai Emery's contract until 2031.",
-          "src_en": "FilGoal, beIN Sports"
+          "ar": "مصدر في الاتحاد الليبي لكرة القدم يقول إن بلاده تقدمت بطلب استضافة إحدى نسختي كأس أمم إفريقيا 2031 أو 2033.",
+          "src_ar": "في الجول",
+          "en": "A Libyan football federation source says the country has bid to host either the 2031 or 2033 Africa Cup of Nations.",
+          "src_en": "FilGoal"
         }
       ]
     }
