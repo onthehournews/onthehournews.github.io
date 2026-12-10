@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-10T06:00",
+  "id": "2026-12-10T07:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "روبيو: استراتيجيتنا هي فرض تكاليف اقتصادية على إيران وستظل كذلك في المستقبل المنظور.",
-          "src_ar": "الجزيرة",
-          "en": "Rubio: our strategy is to impose economic costs on Iran, and it will remain so for the foreseeable future.",
-          "src_en": "Al Jazeera"
+          "ar": "نيويورك تايمز: قائد القيادة المركزية الأميركية الأدميرال براد كوبر وجّه قبل 13 يوما من بدء الحرب على إيران رسالة سرية حذر فيها من تحول إيران إلى دولة فاشلة ومن ظهور نظام أكثر تطرفا.",
+          "src_ar": "الجزيرة عاجل، سكاي نيوز عربية-عاجل، العربية عاجل",
+          "en": "The New York Times: US Central Command chief Admiral Brad Cooper sent a confidential letter 13 days before the war on Iran began, warning of Iran turning into a failed state and of a more extreme regime emerging.",
+          "src_en": "Al Jazeera Urgent, Sky News Arabia Urgent, Al Arabiya Urgent"
         },
         {
-          "ar": "وزير الخارجية الإيراني: الأزمة الحالية لا يمكن حلها عسكريا، وحالة اللاحرب واللاسلم لا تصب في مصلحة دول المنطقة ويجب وضع حد لها.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's foreign minister: the current crisis cannot be solved militarily, and the state of no war and no peace is not in the interest of the region's countries and must end.",
-          "src_en": "Al Jazeera"
+          "ar": "سفراء الاتحاد الأوروبي يفشلون في التوصل إلى اتفاق بشأن الحزمة 22 من العقوبات على روسيا، بحسب مراسل الجزيرة.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "EU ambassadors fail to reach agreement on the 22nd package of sanctions on Russia, according to Al Jazeera's correspondent.",
+          "src_en": "Al Jazeera Urgent"
         },
         {
-          "ar": "وسائل إعلام تابعة للحوثيين: غارات جوية على مديرية شعوب في العاصمة اليمنية صنعاء.",
-          "src_ar": "الجزيرة",
-          "en": "Houthi-affiliated media: air strikes on the Shu'ub district in the Yemeni capital Sanaa.",
-          "src_en": "Al Jazeera"
+          "ar": "مقتل شخص في هجوم بمسيرة استهدف مروحية الرئيس الكولومبي، بحسب فرانس برس، والرئيس يقول إن التحقيقات الأولية تشير إلى أن الهجوم في مدينة باستو ربما استهدف أمنه الشخصي.",
+          "src_ar": "العربية عاجل، الجزيرة",
+          "en": "One person is killed in a drone attack that targeted the Colombian president's helicopter, according to AFP, and the president says preliminary investigations suggest the attack in the city of Pasto may have targeted his personal security.",
+          "src_en": "Al Arabiya Urgent, Al Jazeera"
         },
         {
-          "ar": "مجلس الشيوخ الأميركي يفشل في تمرير إجراء تشريعي لتمويل حكومي لتفادي الإغلاق.",
-          "src_ar": "العربية عاجل",
-          "en": "The US Senate fails to pass a legislative measure to fund the government and avert a shutdown.",
-          "src_en": "Al Arabiya Urgent"
+          "ar": "نائب الرئيس الأميركي فانس: سأدرس بجدية مطلع العام المقبل ما إذا كنت سأترشح لانتخابات الرئاسة.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "US Vice President Vance: I will seriously consider at the start of next year whether to run for president.",
+          "src_en": "Al Jazeera Urgent"
         },
         {
-          "ar": "هجمات إلكترونية تستهدف أنظمة إعانات البطالة في 17 ولاية أميركية على الأقل، و7 ولايات أوقفت بواباتها الإلكترونية، بحسب مصادر لوكالة أسوشيتد برس.",
-          "src_ar": "الجزيرة عاجل، العربية عاجل",
-          "en": "Cyberattacks target unemployment benefit systems in at least 17 US states, and 7 states have suspended their online portals, according to sources cited by the Associated Press.",
-          "src_en": "Al Jazeera Urgent, Al Arabiya Urgent"
+          "ar": "القناة 13 الإسرائيلية: الكنيست أبلغ نتنياهو بأن عليه أن يخلي مكتبه صباح اليوم الخميس.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Israel's Channel 13: the Knesset has told Netanyahu he must vacate his office this Thursday morning.",
+          "src_en": "Al Jazeera Urgent"
         }
       ]
     },
@@ -48,9 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أحجام تداول عقود الخيارات في الولايات المتحدة تسجل أعلى مستوياتها على الإطلاق في 2026، بمتوسط يومي 71.5 مليون عقد.",
+          "ar": "فانس: علينا ضمان عدم وصول رقائق إنفيديا المتطورة إلى الصين أو أي دولة منافسة، والرئيس التنفيذي لإنفيديا جنسن هوانغ ليس قيد التحقيق.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Vance: we must ensure Nvidia's advanced chips do not reach China or any rival country, and Nvidia CEO Jensen Huang is not under investigation.",
+          "src_en": "Al Jazeera Urgent"
+        },
+        {
+          "ar": "الذهب في المعاملات الفورية ينخفض 0.5% إلى 3815.42 دولار للأونصة بعد تسجيله أعلى مستوى في 3 أسابيع خلال جلسة الأربعاء.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "US options trading volumes hit their highest levels ever in 2026, averaging 71.5 million contracts a day.",
+          "en": "Spot gold falls 0.5% to $3,815.42 an ounce after hitting a three-week high in Wednesday's session.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "اتفاق بين مجلس الاتحاد الأوروبي والبرلمان الأوروبي بشأن اليورو الرقمي وضمانات استخدام النقد، ويلزم التشريع الجديد المتاجر والشركات بقبول الأوراق النقدية والعملات المعدنية باليورو.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The EU Council and the European Parliament reach an agreement on the digital euro and safeguards for the use of cash, and the new legislation requires shops and businesses to accept euro banknotes and coins.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -60,9 +72,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أيندهوفن يخطف التعادل أمام أتلتيكو مدريد في دوري أبطال أوروبا.",
+          "ar": "لقطات لم تُذع من مباراة الزمالك والمصري، أبرزها لافتة الجماهير (صور).",
           "src_ar": "يلا كورة",
-          "en": "Eindhoven snatch a draw against Atletico Madrid in the Champions League.",
+          "en": "Unaired shots from the Zamalek v Al Masry match, most notably the fans' banner (photos).",
           "src_en": "Yallakora"
         }
       ]
