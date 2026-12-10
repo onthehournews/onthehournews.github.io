@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-11T02:00",
+  "id": "2026-12-11T03:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انهيار مبنى من خمسة طوابق في إمبابة بالجيزة، وفرق الحماية المدنية تباشر أعمال الإنقاذ ورفع الأنقاض.",
-          "src_ar": "العربية مصر",
-          "en": "A five-storey building collapses in Imbaba, Giza, and civil defence teams begin rescue and rubble-clearing work.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "وزير الخارجية الإماراتي عبد الله بن زايد يبحث هاتفيا مع نظيره الإسرائيلي الجديد يائير لابيد العلاقات الثنائية والتطورات الإقليمية.",
-          "src_ar": "وام، سكاي نيوز عربية",
-          "en": "UAE Foreign Minister Abdullah bin Zayed and his newly appointed Israeli counterpart Yair Lapid discuss bilateral ties and regional developments by phone.",
-          "src_en": "WAM, Sky News Arabia"
-        },
-        {
-          "ar": "حماس تطالب الحكومة الإسرائيلية الجديدة بالالتزام بوقف إطلاق النار والانسحاب وإدخال المساعدات إلى غزة.",
+          "ar": "مجلس النواب الأميركي يقر قرارا يهدف إلى تقييد صلاحيات الرئيس دونالد ترامب بشأن الحرب ضد إيران.",
           "src_ar": "الجزيرة، العربية",
-          "en": "Hamas calls on Israel’s new government to uphold the ceasefire, withdraw and allow aid into Gaza.",
+          "en": "The US House passes a resolution aimed at limiting President Donald Trump’s war powers regarding Iran.",
           "src_en": "Al Jazeera, Al Arabiya"
+        },
+        {
+          "ar": "رويترز: مؤتمر الأمم المتحدة للمياه في أبوظبي يستقطب تعهدات تمويلية جديدة تتصدرها حزمة إماراتية بقيمة 43.2 مليار دولار.",
+          "src_ar": "رويترز",
+          "en": "The UN Water Conference in Abu Dhabi draws new funding pledges led by a $43.2 billion package from the UAE, Reuters reports.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "موريتانيا والسنغال وغامبيا وغينيا بيساو توقع اتفاقا للإدارة المستدامة للحوض المائي السنغالي الموريتاني.",
+          "src_ar": "الجزيرة",
+          "en": "Mauritania, Senegal, The Gambia and Guinea-Bissau sign an agreement on sustainable management of the Senegal–Mauritania water basin.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,9 +36,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مجموعة ميدياوان تجري محادثات مع ليونزغيت، منتجة سلسلة «ألعاب الجوع»، بشأن اندماج محتمل، بحسب مصادر لرويترز.",
+          "ar": "رئيس الوزراء الكندي مارك كارني يقول إن المحادثات التجارية بين كندا والولايات المتحدة لم تحرز تقدما منذ الشهر الماضي.",
           "src_ar": "رويترز",
-          "en": "Mediawan is in talks with Hunger Games studio Lionsgate over a possible merger, sources tell Reuters.",
+          "en": "Canadian Prime Minister Mark Carney says US–Canada trade talks have made no progress since last month.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "رئيس مجلس إدارة مجموعة أوزون الليبية يقول إن الشركة استثمرت قرابة مليار دولار في شبكة كابلات بحرية تربط شمال أفريقيا بجنوب أوروبا.",
+          "src_ar": "رويترز",
+          "en": "The chairman of Libya’s Ozone Group says the company invested nearly $1 billion in a new subsea cable network linking North Africa and southern Europe.",
           "src_en": "Reuters"
         }
       ]
@@ -48,16 +54,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يدرس تقديم شكوى ضد الحكم طارق مجدي بعد مباراته أمام غزل المحلة.",
+          "ar": "إقالة سيد عيد من تدريب منتخب السويس بتروجت، بحسب في الجول.",
           "src_ar": "في الجول",
-          "en": "Al Ahly are considering filing a complaint against referee Tarek Magdy after their match against Ghazl El Mahalla.",
+          "en": "Montakhab El Suez Petrojet dismiss coach Sayed Eid, according to FilGoal.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "موناكو ينتزع التعادل 2-2 أمام برايتون ويحافظ على صدارة ترتيب دوري المؤتمر الأوروبي.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Monaco salvage a 2-2 draw with Brighton and stay top of the UEFA Conference League standings.",
-          "src_en": "beIN Sports"
+          "ar": "ميلان يفوز على سندرلاند 3-0 في الدوري الأوروبي.",
+          "src_ar": "بي إن سبورتس، يلا كورة",
+          "en": "AC Milan beat Sunderland 3-0 in the UEFA Europa League.",
+          "src_en": "beIN Sports, Yallakora"
         }
       ]
     }
