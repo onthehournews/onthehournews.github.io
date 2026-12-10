@@ -1,39 +1,39 @@
 {
-  "id": "2026-12-10T20:00",
+  "id": "2026-12-10T21:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الهلال الأحمر المصري يعلن إرسال قافلة «زاد العزة» رقم 331 إلى غزة، محملة بنحو 47 ألف سلة غذائية وأكثر من 644 طنا من الدقيق.",
-          "src_ar": "الجزيرة",
-          "en": "The Egyptian Red Crescent says it has sent its 331st Zad Al-Ezza convoy to Gaza, carrying about 47,000 food baskets and more than 644 tonnes of flour.",
-          "src_en": "Al Jazeera"
+          "ar": "مصر واليابان تدعوان إلى تعاون دولي لمواجهة ندرة المياه والجفاف وإلى اتفاق يحظر استخدام المياه كسلاح.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt and Japan call for international cooperation on water scarcity and drought, and for an agreement banning the use of water as a weapon.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ترامب يقول إن إيران تريد التوصل إلى اتفاق، وإن واشنطن لن تقبل إلا باتفاق يخدم مصالحها.",
-          "src_ar": "الجزيرة",
-          "en": "Trump says Iran wants a deal and that Washington will only accept one that serves US interests.",
-          "src_en": "Al Jazeera"
+          "ar": "إغلاق المدارس والجامعات في عدد من المحافظات الإيرانية بسبب نقص الطاقة.",
+          "src_ar": "العربية Business",
+          "en": "Schools and universities in several Iranian provinces close because of energy shortages.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "غادي آيزنكوت يقول أمام الكنيست إنه سيعمل على منع إيران من امتلاك قدرات نووية وتنفيذ خطة ترامب في غزة.",
-          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية",
-          "en": "Gadi Eisenkot tells the Knesset he will work to prevent Iran from acquiring nuclear capabilities and to implement Trump’s plan for Gaza.",
-          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia"
+          "ar": "وزارة الخارجية الإماراتية تطلق خدمة لتصديق المستندات مدعومة بالذكاء الاصطناعي.",
+          "src_ar": "وام",
+          "en": "The UAE Ministry of Foreign Affairs launches an AI-assisted document attestation service.",
+          "src_en": "WAM"
         },
         {
-          "ar": "بريطانيا تمنع مواطني إريتريا من زيارتها، ردا على رفض أسمرة استقبال بعض مواطنيها المرحلين من المملكة المتحدة.",
-          "src_ar": "رويترز",
-          "en": "Britain bans visits by Eritrean nationals in response to Eritrea’s refusal to take back some of its citizens deported from the UK.",
-          "src_en": "Reuters"
+          "ar": "الولايات المتحدة تنهي وضع الحماية المؤقتة للبنان، بحسب السجل الفدرالي الأميركي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The United States is ending Lebanon’s Temporary Protected Status designation, according to the US Federal Register.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -42,21 +42,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الجنيه المصري يتراجع نحو 0.6% أمام الدولار خلال أسبوع، ليبلغ متوسط سعر الدولار 54.2 جنيه للشراء و54.3 جنيه للبيع، وفق بيانات البنك المركزي.",
+          "ar": "صندوق النقد الدولي يرحب باستئناف مصر آلية التسعير التلقائي للوقود، في خطوة تمهد لصرف 2.3 مليار دولار هذا الشهر.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The Egyptian pound falls about 0.6% against the dollar over the week, with the dollar averaging EGP 54.2 to buy and EGP 54.3 to sell, according to central bank data.",
+          "en": "The IMF welcomes Egypt’s resumption of automatic fuel pricing, a step that paves the way for a $2.3 billion disbursement this month.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "صافي مشتريات المستثمرين الأجانب من أذون الخزانة المصرية يبلغ نحو 257.5 مليون دولار خلال الأسبوع، وفق تقرير البورصة المصرية.",
+          "ar": "ست من تسع مؤسسات مالية استطلعت آراءها الشرق بلومبرغ تتوقع أن يثبت البنك المركزي المصري الفائدة في اجتماعه يوم 17 ديسمبر.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Foreign investors made about $257.5 million in net purchases of Egyptian treasury bills over the week, according to the Egyptian Exchange.",
+          "en": "Six of nine financial institutions surveyed by Asharq Bloomberg expect Egypt’s central bank to hold interest rates at its December 17 meeting.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "مسح لرويترز: إنتاج أوبك في نوفمبر بلغ نحو 90% من مستواه قبل الحرب.",
+          "ar": "ترامب يقول إن الولايات المتحدة ستمدد الهدنة التجارية مع الصين قبيل اجتماعه مع شي جين بينغ الأسبوع المقبل.",
           "src_ar": "العربية Business",
-          "en": "A Reuters survey puts OPEC’s November output at about 90% of its prewar level.",
+          "en": "Trump says the United States will extend its trade truce with China ahead of his meeting with Xi Jinping next week.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -66,22 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حرس الحدود يواصل ملاحقة الصدارة في دوري المحترفين المصري، فيما تعثر فاركو ومالية كفر الزيات.",
-          "en": "Haras El Hodoud keep up their chase for top spot in Egypt’s second tier as Pharco and Maleyet Kafr El Zayat drop points.",
-          "src_ar": "يلا كورة",
-          "src_en": "Yallakora"
+          "ar": "أشرف بنشرقي يقود هجوم الأهلي أمام غزل المحلة، وأكرم توفيق وحسين الشحات ضمن التشكيل الأساسي.",
+          "src_ar": "في الجول",
+          "en": "Achraf Bencharki leads Al Ahly’s attack against Ghazl El Mahalla, with Akram Tawfik and Hussein El Shahat also starting.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "إسبانيا تتأهل إلى نهائي كأس العالم تحت 17 عاما بعد الفوز على السنغال 4-2 بركلات الترجيح، إثر التعادل دون أهداف.",
-          "src_ar": "بي إن سبورتس، يلا كورة",
-          "en": "Spain reach the Under-17 World Cup final after beating Senegal 4-2 on penalties following a goalless draw.",
-          "src_en": "beIN Sports, Yallakora"
-        },
-        {
-          "ar": "أستون فيلا يمدد عقد مدربه أوناي إيمري حتى 2031.",
-          "src_ar": "رويترز",
-          "en": "Aston Villa extend manager Unai Emery’s contract until 2031.",
-          "src_en": "Reuters"
+          "ar": "إيطاليا تتأهل إلى نهائي كأس العالم تحت 17 عاما بفوزها على فرنسا 3-0.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Italy reach the Under-17 World Cup final with a 3-0 win over France.",
+          "src_en": "beIN Sports"
         }
       ]
     }
