@@ -1,45 +1,33 @@
 {
-  "id": "2026-12-11T01:00",
+  "id": "2026-12-11T02:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الكنيست يمنح الثقة لحكومة غادي آيزنكوت بأغلبية 58 صوتا مقابل 50، وآيزنكوت يؤدي اليمين رئيسا للوزراء خلفا لبنيامين نتنياهو.",
-          "src_ar": "رويترز، الجزيرة، العربية، سكاي نيوز عربية",
-          "en": "Israel’s Knesset approves Gadi Eisenkot’s government by 58 votes to 50. Eisenkot is sworn in as prime minister, succeeding Benjamin Netanyahu.",
-          "src_en": "Reuters, Al Jazeera, Al Arabiya, Sky News Arabia"
-        },
-        {
-          "ar": "جهاز حماية وتنمية البحيرات والثروة السمكية في مصر يعلن تشكيل لجنتين حكوميتين لمواجهة التعديات على البحيرات ومتابعة جودة مياهها.",
+          "ar": "انهيار مبنى من خمسة طوابق في إمبابة بالجيزة، وفرق الحماية المدنية تباشر أعمال الإنقاذ ورفع الأنقاض.",
           "src_ar": "العربية مصر",
-          "en": "Egypt’s lakes and fisheries agency announces two government committees to tackle encroachment on lakes and monitor their water quality.",
+          "en": "A five-storey building collapses in Imbaba, Giza, and civil defence teams begin rescue and rubble-clearing work.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الغرفة الدولية للملاحة تقول إن نحو 6 آلاف بحار عالقون على متن 400 سفينة في مضيق هرمز.",
-          "src_ar": "الجزيرة",
-          "en": "The International Chamber of Shipping says about 6,000 seafarers are stranded aboard 400 ships in the Strait of Hormuz.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وزير الخارجية الإماراتي عبد الله بن زايد ورئيس الوزراء اللبناني نواف سلام يبحثان هاتفيا العلاقات الثنائية والتطورات الإقليمية، والإمارات تؤكد دعم أمن لبنان واستقراره.",
+          "ar": "وزير الخارجية الإماراتي عبد الله بن زايد يبحث هاتفيا مع نظيره الإسرائيلي الجديد يائير لابيد العلاقات الثنائية والتطورات الإقليمية.",
           "src_ar": "وام، سكاي نيوز عربية",
-          "en": "UAE Foreign Minister Abdullah bin Zayed and Lebanese Prime Minister Nawaf Salam discuss bilateral ties and regional developments by phone, with the UAE reaffirming support for Lebanon’s security and stability.",
+          "en": "UAE Foreign Minister Abdullah bin Zayed and his newly appointed Israeli counterpart Yair Lapid discuss bilateral ties and regional developments by phone.",
           "src_en": "WAM, Sky News Arabia"
         },
         {
-          "ar": "رئيس بلدية كييف يقول إن روسيا هاجمت العاصمة الأوكرانية بصواريخ باليستية واستهدفت منشأة للبنية التحتية.",
-          "src_ar": "رويترز",
-          "en": "Kyiv’s mayor says Russia attacked the Ukrainian capital with ballistic missiles and targeted an infrastructure facility.",
-          "src_en": "Reuters"
+          "ar": "حماس تطالب الحكومة الإسرائيلية الجديدة بالالتزام بوقف إطلاق النار والانسحاب وإدخال المساعدات إلى غزة.",
+          "src_ar": "الجزيرة، العربية",
+          "en": "Hamas calls on Israel’s new government to uphold the ceasefire, withdraw and allow aid into Gaza.",
+          "src_en": "Al Jazeera, Al Arabiya"
         }
       ]
     },
@@ -48,16 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "عجز الميزانية الأميركية يتسع إلى 182.6 مليار دولار في نوفمبر من 173.3 مليار دولار في الشهر نفسه قبل عام.",
-          "src_ar": "العربية Business",
-          "en": "The US budget deficit widens to $182.6 billion in November from $173.3 billion a year earlier.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "آي بي إم تتوقع أن تدر الحوسبة الكمية ما يصل إلى 30 مليار دولار من الإيرادات السنوية خلال عقد.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "IBM projects that quantum computing could generate up to $30 billion in annual revenue within a decade.",
-          "src_en": "CNBC Arabia"
+          "ar": "مجموعة ميدياوان تجري محادثات مع ليونزغيت، منتجة سلسلة «ألعاب الجوع»، بشأن اندماج محتمل، بحسب مصادر لرويترز.",
+          "src_ar": "رويترز",
+          "en": "Mediawan is in talks with Hunger Games studio Lionsgate over a possible merger, sources tell Reuters.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -66,10 +48,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يفوز على غزل المحلة 2-1 في الدوري المصري ويرفع رصيده إلى 23 نقطة.",
-          "src_ar": "العربية مصر، في الجول",
-          "en": "Al Ahly beat Ghazl El Mahalla 2-1 in the Egyptian league, taking their tally to 23 points.",
-          "src_en": "Al Arabiya Egypt, FilGoal"
+          "ar": "الأهلي يدرس تقديم شكوى ضد الحكم طارق مجدي بعد مباراته أمام غزل المحلة.",
+          "src_ar": "في الجول",
+          "en": "Al Ahly are considering filing a complaint against referee Tarek Magdy after their match against Ghazl El Mahalla.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "موناكو ينتزع التعادل 2-2 أمام برايتون ويحافظ على صدارة ترتيب دوري المؤتمر الأوروبي.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Monaco salvage a 2-2 draw with Brighton and stay top of the UEFA Conference League standings.",
+          "src_en": "beIN Sports"
         }
       ]
     }
