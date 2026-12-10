@@ -1,33 +1,21 @@
 {
-  "id": "2026-12-10T18:00",
+  "id": "2026-12-10T19:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يوجه بإقامة منظومة جديدة للنقل النهري في القاهرة بالتنسيق مع هيئة قناة السويس.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian President Abdel Fattah el-Sisi directs the establishment of a new river transport system in Cairo in coordination with the Suez Canal Authority.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "الحكومة البريطانية تقول للعربية إنها مستعدة لتنفيذ مهمة إزالة الألغام وتأمين مضيق هرمز، وتؤكد أن هجمات إيران ضد السفن غير مقبولة وأن عليها العودة للدبلوماسية.",
-          "src_ar": "العربية",
-          "en": "The British government tells Al Arabiya it is ready to carry out a mine-clearing mission and secure the Strait of Hormuz, saying Iran's attacks on ships are unacceptable and that it must return to diplomacy.",
-          "src_en": "Al Arabiya"
-        },
-        {
-          "ar": "الجيش الإيراني يستبعد التوصل إلى اتفاق ويؤكد استعداده للحرب في ظل استمرار الضغوط.",
-          "src_ar": "الجزيرة",
-          "en": "The Iranian army rules out reaching an agreement and confirms its readiness for war amid continuing pressure.",
-          "src_en": "Al Jazeera"
+          "ar": "مطار شانغي في سنغافورة يحقق في خرق طال بيانات 1.7 مليون مسافر.",
+          "src_ar": "رويترز، الشرق بلومبرغ مصر",
+          "en": "Singapore's Changi Airport is investigating a data breach affecting 1.7 million passengers.",
+          "src_en": "Reuters, Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -36,28 +24,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مؤشر أسعار المستهلكين في الولايات المتحدة ينمو 3.7% في نوفمبر على أساس سنوي تماشيا مع التوقعات، والمؤشر الأساسي يرتفع 2.9%، فيما تراجعت العقود الآجلة لمؤشرات وول ستريت بعد صدور البيانات.",
-          "src_ar": "العربية Business، سي إن بي سي عربية",
-          "en": "US consumer prices rise 3.7% year on year in November, in line with expectations, with the core index up 2.9%, while Wall Street index futures fall after the data.",
-          "src_en": "Al Arabiya Business, CNBC Arabia"
+          "ar": "البنك المركزي المصري يعلن ارتفاع التضخم الأساسي السنوي إلى 14.3% في نوفمبر من 13.1% في أكتوبر.",
+          "src_ar": "رويترز، سي إن بي سي عربية، الشرق بلومبرغ مصر، العربية Business",
+          "en": "Egypt's central bank says annual core inflation rose to 14.3% in November from 13.1% in October.",
+          "src_en": "Reuters, CNBC Arabia, Asharq Bloomberg Egypt, Al Arabiya Business"
         },
         {
-          "ar": "الإمارات تخصص 94 مليون دولار لمشاريع المياه والصرف الصحي في 12 دولة.",
-          "src_ar": "وام، الإمارات اليوم",
-          "en": "The UAE allocates $94 million for water and sanitation projects in 12 countries.",
-          "src_en": "WAM, Emirates Today"
+          "ar": "فودافون تعتزم استثمار نحو 160 مليار جنيه في مصر خلال ثلاث سنوات، خصوصا لتطوير البنية التحتية الرقمية وتحسين جودة الخدمات.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Vodafone plans to invest about EGP 160 billion in Egypt over three years, with a focus on digital infrastructure and service quality.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "بنك باركليز يتوقع أن يبلغ متوسط سعر خام برنت 88 دولارا للبرميل في عام 2027.",
-          "src_ar": "رويترز",
-          "en": "Barclays expects Brent crude to average $88 a barrel in 2027.",
-          "src_en": "Reuters"
+          "ar": "الإمارات ومدغشقر توقعان اتفاقية للتعاون الاقتصادي والفني لتوسيع التجارة والاستثمار بين البلدين.",
+          "src_ar": "وام",
+          "en": "The UAE and Madagascar sign an economic and technical cooperation agreement to expand trade and investment.",
+          "src_en": "WAM"
         },
         {
-          "ar": "سعر الذهب في مصر يخالف الاتجاه العالمي والفجوة السعرية تقفز 26%.",
-          "src_ar": "العربية مصر، العربية Business",
-          "en": "Gold prices in Egypt defy the global trend as the price gap jumps 26%.",
-          "src_en": "Al Arabiya Egypt, Al Arabiya Business"
+          "ar": "سينومي سنترز تعلن الحصول على تمويل بقيمة 480 مليون دولار من بنك الرياض لمشروع وستفيلد جدة.",
+          "src_ar": "العربية Business",
+          "en": "Cenomi Centers announces $480 million in financing from Riyad Bank for Westfield Jeddah.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -66,10 +54,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "روبرتو مارتينيز يتولى تدريب منتخب قطر خلفا لجولين لوبتيجي.",
-          "src_ar": "في الجول",
-          "en": "Roberto Martinez takes over as coach of the Qatar national team, succeeding Julen Lopetegui.",
-          "src_en": "FilGoal"
+          "ar": "محمد أبو غوش ينضم إلى نادي الحسين قادما من شباب الأردن، بحسب مراسل بي إن سبورتس.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Mohammad Abu Ghosh joins Al Hussein from Shabab Al Ordon, according to a beIN Sports correspondent.",
+          "src_en": "beIN Sports"
         }
       ]
     }
