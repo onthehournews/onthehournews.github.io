@@ -1,45 +1,33 @@
 {
-  "id": "2026-12-10T17:00",
+  "id": "2026-12-10T18:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أحالت نيابة أمن الدولة العليا الصحفيين الستة بمنصة \"متصدقش\" إلى المحاكمة الجنائية العاجلة أمام محكمة جنايات أمن الدولة.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's State Security prosecution refers the six journalists of the Mitasaddeqsh platform to an urgent criminal trial before a State Security court.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الرئيس المصري عبد الفتاح السيسي يوجه بإقامة منظومة جديدة للنقل النهري في القاهرة بالتنسيق مع هيئة قناة السويس.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian President Abdel Fattah el-Sisi directs the establishment of a new river transport system in Cairo in coordination with the Suez Canal Authority.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قائد القيادة المركزية الأميركية \"سنتكوم\" يقول إن 20 سفينة حربية ومئات الطائرات تشارك في الحصار على إيران، وإن الضغوط منعت إيران من تصدير نفط بعائدات تجاوزت 35 مليار دولار.",
+          "ar": "الحكومة البريطانية تقول للعربية إنها مستعدة لتنفيذ مهمة إزالة الألغام وتأمين مضيق هرمز، وتؤكد أن هجمات إيران ضد السفن غير مقبولة وأن عليها العودة للدبلوماسية.",
           "src_ar": "العربية",
-          "en": "The commander of US CENTCOM says 20 warships and hundreds of aircraft are taking part in the blockade on Iran, and that the pressure has prevented Iran from exporting oil worth more than $35 billion.",
+          "en": "The British government tells Al Arabiya it is ready to carry out a mine-clearing mission and secure the Strait of Hormuz, saying Iran's attacks on ships are unacceptable and that it must return to diplomacy.",
           "src_en": "Al Arabiya"
         },
         {
-          "ar": "الإمارات تطلق \"بيان أبوظبي المشترك بشأن تعزيز هطول الأمطار من أجل الأمن المائي\".",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The UAE launches the \"Joint Abu Dhabi Statement on enhancing rainfall for water security\".",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "الرئيس الروسي فلاديمير بوتين يقول إن موسكو لن تفرض قيودا على صادرات الحبوب هذا العام.",
-          "src_ar": "رويترز، سي إن بي سي عربية",
-          "en": "Russian President Vladimir Putin says Moscow will not impose restrictions on grain exports this year.",
-          "src_en": "Reuters, CNBC Arabia"
-        },
-        {
-          "ar": "الحكومة اللبنانية تؤجل جلستها إلى الأسبوع المقبل بعد أن حال قطع مناصري حزب الله للطرق دون وصول وزراء إلى السراي الحكومي في اليوم العاشر للاحتجاجات، فيما عين مجلس القضاء الأعلى القاضي ناجي الدحداح محققا عدليا في قضية متفجرات ضهر البيدر.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
-          "en": "The Lebanese government postpones its session to next week after road blocks by Hezbollah supporters prevented ministers from reaching the Grand Serail on the tenth day of protests, while the Higher Judicial Council appointed Judge Naji al-Dahdah as judicial investigator in the Dahr al-Baidar explosives case.",
-          "src_en": "Al Arabiya, Sky News Arabia, Al Jazeera"
+          "ar": "الجيش الإيراني يستبعد التوصل إلى اتفاق ويؤكد استعداده للحرب في ظل استمرار الضغوط.",
+          "src_ar": "الجزيرة",
+          "en": "The Iranian army rules out reaching an agreement and confirms its readiness for war amid continuing pressure.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +36,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "محافظة القاهرة تعدل تعريفة ركوب سيارات السرفيس والأقاليم والتاكسي الأبيض عقب قرار تعديل أسعار البنزين.",
-          "src_ar": "العربية مصر",
-          "en": "Cairo governorate adjusts service, intercity and white taxi fares following the fuel price decision.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مؤشر أسعار المستهلكين في الولايات المتحدة ينمو 3.7% في نوفمبر على أساس سنوي تماشيا مع التوقعات، والمؤشر الأساسي يرتفع 2.9%، فيما تراجعت العقود الآجلة لمؤشرات وول ستريت بعد صدور البيانات.",
+          "src_ar": "العربية Business، سي إن بي سي عربية",
+          "en": "US consumer prices rise 3.7% year on year in November, in line with expectations, with the core index up 2.9%, while Wall Street index futures fall after the data.",
+          "src_en": "Al Arabiya Business, CNBC Arabia"
         },
         {
-          "ar": "البنك المركزي التركي يبقي سعر الفائدة الرئيسي عند 36% كما كان متوقعا.",
-          "src_ar": "رويترز، العربية Business",
-          "en": "Turkey's central bank keeps its main interest rate at 36% as expected.",
-          "src_en": "Reuters, Al Arabiya Business"
+          "ar": "الإمارات تخصص 94 مليون دولار لمشاريع المياه والصرف الصحي في 12 دولة.",
+          "src_ar": "وام، الإمارات اليوم",
+          "en": "The UAE allocates $94 million for water and sanitation projects in 12 countries.",
+          "src_en": "WAM, Emirates Today"
         },
         {
-          "ar": "سلطنة عمان توقع اتفاقيات بقيمة 1.64 مليار ريال (4.26 مليار دولار) لمشاريع تنموية.",
+          "ar": "بنك باركليز يتوقع أن يبلغ متوسط سعر خام برنت 88 دولارا للبرميل في عام 2027.",
           "src_ar": "رويترز",
-          "en": "Oman signs agreements worth 1.64 billion riyals ($4.26 billion) for development projects.",
+          "en": "Barclays expects Brent crude to average $88 a barrel in 2027.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "سعر الذهب في مصر يخالف الاتجاه العالمي والفجوة السعرية تقفز 26%.",
+          "src_ar": "العربية مصر، العربية Business",
+          "en": "Gold prices in Egypt defy the global trend as the price gap jumps 26%.",
+          "src_en": "Al Arabiya Egypt, Al Arabiya Business"
         }
       ]
     },
@@ -72,9 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر من نادي الزمالك يؤكد أن النادي يرفض بشكل قاطع أي تغيير في لائحة كأس السوبر مهما كان.",
+          "ar": "روبرتو مارتينيز يتولى تدريب منتخب قطر خلفا لجولين لوبتيجي.",
           "src_ar": "في الجول",
-          "en": "A Zamalek source says the club categorically rejects any change to the Super Cup regulations.",
+          "en": "Roberto Martinez takes over as coach of the Qatar national team, succeeding Julen Lopetegui.",
           "src_en": "FilGoal"
         }
       ]
