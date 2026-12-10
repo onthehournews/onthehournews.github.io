@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-10T07:00",
+  "id": "2026-12-10T08:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نيويورك تايمز: قائد القيادة المركزية الأميركية الأدميرال براد كوبر وجّه قبل 13 يوما من بدء الحرب على إيران رسالة سرية حذر فيها من تحول إيران إلى دولة فاشلة ومن ظهور نظام أكثر تطرفا.",
-          "src_ar": "الجزيرة عاجل، سكاي نيوز عربية-عاجل، العربية عاجل",
-          "en": "The New York Times: US Central Command chief Admiral Brad Cooper sent a confidential letter 13 days before the war on Iran began, warning of Iran turning into a failed state and of a more extreme regime emerging.",
-          "src_en": "Al Jazeera Urgent, Sky News Arabia Urgent, Al Arabiya Urgent"
+          "ar": "رويترز: موعد انتهاء التمويل الحكومي الأمريكي مساء الجمعة يمثل أول فرصة للديمقراطيين للوفاء بتعهدهم المستمر منذ أشهر بإنهاء حرب الرئيس ترمب على إيران.",
+          "src_ar": "رويترز",
+          "en": "Reuters: Friday's US government funding deadline is the Democrats' first chance to deliver on their months-old pledge to end President Trump's war on Iran.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "سفراء الاتحاد الأوروبي يفشلون في التوصل إلى اتفاق بشأن الحزمة 22 من العقوبات على روسيا، بحسب مراسل الجزيرة.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "EU ambassadors fail to reach agreement on the 22nd package of sanctions on Russia, according to Al Jazeera's correspondent.",
-          "src_en": "Al Jazeera Urgent"
+          "ar": "مجلس الاتحاد الأوروبي: اتفاق مع البرلمان الأوروبي لتسريع حركة القوات والمعدات عبر أوروبا، مع إمكانية توسيع القرار ليشمل حلفاء الناتو وأوكرانيا ومولدوفا.",
+          "src_ar": "العربية عاجل",
+          "en": "European Council: agreement with the European Parliament to speed up the movement of troops and equipment across Europe, with the possibility of extending it to NATO allies, Ukraine and Moldova.",
+          "src_en": "Al Arabiya Urgent"
         },
         {
-          "ar": "مقتل شخص في هجوم بمسيرة استهدف مروحية الرئيس الكولومبي، بحسب فرانس برس، والرئيس يقول إن التحقيقات الأولية تشير إلى أن الهجوم في مدينة باستو ربما استهدف أمنه الشخصي.",
-          "src_ar": "العربية عاجل، الجزيرة",
-          "en": "One person is killed in a drone attack that targeted the Colombian president's helicopter, according to AFP, and the president says preliminary investigations suggest the attack in the city of Pasto may have targeted his personal security.",
-          "src_en": "Al Arabiya Urgent, Al Jazeera"
+          "ar": "الدفاع المدني في غزة: غرق خيام ومخيمات بأكملها بفعل الأمطار، والتنسيق جارٍ مع البلديات في كل المحافظات للحد من التداعيات.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza Civil Defense: entire tents and camps have been flooded by the rains, and coordination is under way with municipalities in all governorates to limit the impact.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "نائب الرئيس الأميركي فانس: سأدرس بجدية مطلع العام المقبل ما إذا كنت سأترشح لانتخابات الرئاسة.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "US Vice President Vance: I will seriously consider at the start of next year whether to run for president.",
-          "src_en": "Al Jazeera Urgent"
+          "ar": "وزارة الصحة الفلسطينية: استشهاد شاب برصاص مستوطن جنوب بيت لحم.",
+          "src_ar": "الجزيرة",
+          "en": "Palestinian Health Ministry: a young man was shot dead by a settler south of Bethlehem.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "القناة 13 الإسرائيلية: الكنيست أبلغ نتنياهو بأن عليه أن يخلي مكتبه صباح اليوم الخميس.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "Israel's Channel 13: the Knesset has told Netanyahu he must vacate his office this Thursday morning.",
-          "src_en": "Al Jazeera Urgent"
+          "ar": "مقتل 12 شخصاً على الأقل جراء عاصفة قوية ضربت باراغواي ليلاً، برياح بلغت سرعتها نحو 100 كيلومتر في الساعة اقتلعت الأشجار واقتلعت أسطح المنازل وتسببت في انقطاع واسع للكهرباء.",
+          "src_ar": "رويترز",
+          "en": "A powerful storm killed at least 12 people in Paraguay overnight, as winds of up to 63 mph brought down trees, tore off roofs and caused widespread power outages.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,22 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "فانس: علينا ضمان عدم وصول رقائق إنفيديا المتطورة إلى الصين أو أي دولة منافسة، والرئيس التنفيذي لإنفيديا جنسن هوانغ ليس قيد التحقيق.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "Vance: we must ensure Nvidia's advanced chips do not reach China or any rival country, and Nvidia CEO Jensen Huang is not under investigation.",
-          "src_en": "Al Jazeera Urgent"
-        },
-        {
-          "ar": "الذهب في المعاملات الفورية ينخفض 0.5% إلى 3815.42 دولار للأونصة بعد تسجيله أعلى مستوى في 3 أسابيع خلال جلسة الأربعاء.",
+          "ar": "إنفيديا تكشف عن تحقيقات تجريها هيئة الأوراق المالية والبورصات الأميركية ووزارتا العدل والتجارة وسلطات في عدة ولايات، تتعلق بشركة ميغاسبيد وعملاء حاليين وسابقين للشركة والامتثال لضوابط التصدير.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Spot gold falls 0.5% to $3,815.42 an ounce after hitting a three-week high in Wednesday's session.",
+          "en": "Nvidia discloses investigations by the US SEC, the Departments of Justice and Commerce, and authorities in several states, related to Megaspeed, current and former customers, and export-control compliance.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "اتفاق بين مجلس الاتحاد الأوروبي والبرلمان الأوروبي بشأن اليورو الرقمي وضمانات استخدام النقد، ويلزم التشريع الجديد المتاجر والشركات بقبول الأوراق النقدية والعملات المعدنية باليورو.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The EU Council and the European Parliament reach an agreement on the digital euro and safeguards for the use of cash, and the new legislation requires shops and businesses to accept euro banknotes and coins.",
-          "src_en": "CNBC Arabia"
+          "ar": "«اتصالات»: الذكاء الاصطناعي والبنية التحتية الرقمية يقودان مرحلة النمو الجديدة، و«etisalat AIO» فرصة لتوسيع العروض المؤسسية والحكومية وتعزيز القدرات التنافسية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Etisalat: AI and digital infrastructure are driving the new growth phase, with etisalat AIO an opportunity to expand corporate and government offerings and boost competitiveness.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -72,9 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لقطات لم تُذع من مباراة الزمالك والمصري، أبرزها لافتة الجماهير (صور).",
+          "ar": "بيراميدز يواجه بتروجت مساء الخميس على ستاد السويس الجديد ضمن الجولة العاشرة من الدوري المصري، ساعياً لاستغلال تعثر الزمالك.",
           "src_ar": "يلا كورة",
-          "en": "Unaired shots from the Zamalek v Al Masry match, most notably the fans' banner (photos).",
+          "en": "Pyramids face Petrojet on Thursday evening at the New Suez Stadium in round 10 of the Egyptian league, looking to capitalise on Zamalek's slip.",
           "src_en": "Yallakora"
         }
       ]
