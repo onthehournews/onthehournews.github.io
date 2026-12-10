@@ -1,38 +1,44 @@
 {
-  "id": "2026-12-10T23:00",
+  "id": "2026-12-11T00:00",
   "date": {
-    "ar": "الخميس 10 ديسمبر 2026",
-    "en": "Thursday 10 December 2026"
+    "ar": "الجمعة 11 ديسمبر 2026",
+    "en": "Friday 11 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية المصري بدر عبد العاطي يبحث مع نظيره السوداني محيي الدين سالم التطورات في ولاية النيل الأزرق والحشود العسكرية في المنطقة الحدودية الشرقية.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Minister Badr Abdelatty and his Sudanese counterpart Mohieldin Salem discuss developments in Blue Nile state and a military buildup in the eastern border area.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مسؤولون أميركيون يحثون شركات الشحن ومتعاملي النفط على زيادة حركة الملاحة عبر مضيق هرمز من دون عرض دعم عسكري إضافي، بحسب أربعة مطلعين.",
+          "src_ar": "رويترز",
+          "en": "US officials urged shipping companies and oil traders to increase traffic through the Strait of Hormuz without offering additional military support, four people familiar with the talks said.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "وكالة الإمارات للمساعدات الدولية توقع اتفاقيتين بقيمة إجمالية تبلغ 10 ملايين دولار لتوفير المياه النظيفة وخدمات الصرف الصحي للنازحين والمجتمعات المضيفة في منطقة البحيرات الكبرى بأفريقيا.",
-          "src_ar": "وام",
-          "en": "The UAE Aid Agency signs two agreements worth $10 million in total to provide clean water and sanitation to displaced people and host communities in Africa’s Great Lakes region.",
-          "src_en": "WAM"
+          "ar": "دول الاتحاد الأوروبي تتفق على فرض عقوبات على ثلاثة إيرانيين وكيان واحد على خلفية هجوم إلكتروني استهدف متاجر فرنسية، بحسب دبلوماسيين.",
+          "src_ar": "رويترز، العربية، سكاي نيوز عربية",
+          "en": "EU member states agree to sanction three Iranians and one entity over a cyberattack on French supermarkets, according to diplomats.",
+          "src_en": "Reuters, Al Arabiya, Sky News Arabia"
         },
         {
-          "ar": "رئيس الوزراء اللبناني نواف سلام يؤكد في كلمة أن حكومته لن تتراجع عن قرار حصر السلاح بيد الدولة.",
+          "ar": "الكنيست يبدأ التصويت على منح الثقة لحكومة غادي آيزنكوت.",
+          "src_ar": "الجزيرة",
+          "en": "Israel’s Knesset begins voting on whether to grant confidence to Gadi Eisenkot’s government.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "اشتباكات بين مناصري حزب الله والقوى الأمنية قرب السراي الحكومي في وسط بيروت.",
           "src_ar": "الجزيرة، العربية، سكاي نيوز عربية",
-          "en": "In an address, Lebanese Prime Minister Nawaf Salam says his government will not back down on its decision to bring all weapons under state control.",
+          "en": "Hezbollah supporters clash with security forces near the Grand Serail in central Beirut.",
           "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia"
         },
         {
-          "ar": "هيئة لرصد الأمن الغذائي مدعومة من الأمم المتحدة تحذر من خطر المجاعة في ثماني مناطق بجنوب السودان العام المقبل.",
+          "ar": "تركيا تعيد رئيسي بلديتين مؤيدين للأكراد في جنوب شرق البلاد إلى منصبيهما بعد نحو عامين من عزلهما، بحسب وزارة الداخلية.",
           "src_ar": "رويترز",
-          "en": "A UN-backed food security monitor warns that eight areas of South Sudan are at risk of famine next year.",
+          "en": "Turkey reinstates two pro-Kurdish mayors in the country’s southeast about two years after removing them from office, the interior ministry says.",
           "src_en": "Reuters"
         }
       ]
@@ -42,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار الخضروات في مصر ترتفع 40.5% على أساس سنوي في نوفمبر، فيما تضاعفت أسعار الطماطم والبطاطس خلال عام.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Vegetable prices in Egypt rose 40.5% year on year in November, while tomato and potato prices doubled over the year.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "فيتش ترفع توقعها لمتوسط سعر خام برنت لعام 2026 إلى 90 دولارا للبرميل، مقابل 87 دولارا في تقديرها السابق.",
+          "ar": "الرقابة المالية في مصر توافق على طلبات سبع شركات أوراق مالية لمزاولة البيع على المكشوف، ليرتفع عدد الشركات المرخص لها إلى عشر.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Fitch raises its forecast for the average 2026 Brent crude price to $90 a barrel from $87.",
+          "en": "Egypt’s financial regulator approves seven securities firms to offer short selling, bringing the number of licensed firms to ten.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أسعار القمح في بورصة يورونكست تتعافى من أدنى مستوى في ثلاثة أسابيع، فيما ساعدت مناقصة استيراد سعودية على دعم أسعار القمح في شيكاغو.",
-          "src_ar": "رويترز",
-          "en": "Euronext wheat prices rebound from a three-week low, while a Saudi import tender helps support Chicago wheat prices.",
-          "src_en": "Reuters"
+          "ar": "سلطنة عمان توقع اتفاقية محدثة للاستكشاف والإنتاج في منطقة الامتياز رقم 62 بمحافظة الداخلية.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman signs an updated exploration and production agreement for Block 62 in Al Dakhiliyah Governorate.",
+          "src_en": "Oman News Centre"
+        },
+        {
+          "ar": "تونس تعلن اتفاقا مع إيطاليا لتقديم منح بقيمة 48 مليون يورو لدعم قطاعات الطاقة والأمن الغذائي والصيد البحري.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Tunisia announces an agreement with Italy for €48 million in grants to support energy, food security and fisheries.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -66,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي وغزل المحلة يتعادلان بهدف لكل فريق عند نهاية الشوط الأول، وعلي محمود يسجل أول أهدافه بقميص الأهلي.",
+          "ar": "أحمد سيد زيزو يعود للتسجيل مع الأهلي في الدوري المصري، ويحرز هدف التقدم أمام غزل المحلة في الدقيقة 68.",
           "src_ar": "في الجول",
-          "en": "Al Ahly and Ghazl El Mahalla are level at 1-1 at halftime, with Ali Mahmoud scoring his first goal for Al Ahly.",
+          "en": "Ahmed Sayed Zizo ends his Egyptian league scoring drought for Al Ahly with a 68th-minute go-ahead goal against Ghazl El Mahalla.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "محمد صلاح يصنع هدف تقدم طرابزون سبور أمام يابلونك في دوري المؤتمر الأوروبي، ليرفع رصيده إلى 21 مساهمة تهديفية في 21 مباراة مع الفريق التركي.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Salah sets up Trabzonspor’s opening goal against Jablonec in the Conference League, taking him to 21 goal contributions in 21 appearances for the Turkish club.",
-          "src_en": "FilGoal"
+          "ar": "طرابزون سبور يفوز على يابلونك 2-0 في دوري المؤتمر الأوروبي.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Trabzonspor beat Jablonec 2-0 in the UEFA Conference League.",
+          "src_en": "beIN Sports"
         }
       ]
     }
