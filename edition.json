@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-11T03:00",
+  "id": "2026-12-11T04:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مجلس النواب الأميركي يقر قرارا يهدف إلى تقييد صلاحيات الرئيس دونالد ترامب بشأن الحرب ضد إيران.",
-          "src_ar": "الجزيرة، العربية",
-          "en": "The US House passes a resolution aimed at limiting President Donald Trump’s war powers regarding Iran.",
-          "src_en": "Al Jazeera, Al Arabiya"
+          "ar": "مطار دبي الدولي يستعد لاستقبال 7 ملايين مسافر خلال ديسمبر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai International Airport expects to handle 7 million passengers in December.",
+          "src_en": "Emarat Al Youm"
         },
         {
-          "ar": "رويترز: مؤتمر الأمم المتحدة للمياه في أبوظبي يستقطب تعهدات تمويلية جديدة تتصدرها حزمة إماراتية بقيمة 43.2 مليار دولار.",
-          "src_ar": "رويترز",
-          "en": "The UN Water Conference in Abu Dhabi draws new funding pledges led by a $43.2 billion package from the UAE, Reuters reports.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "موريتانيا والسنغال وغامبيا وغينيا بيساو توقع اتفاقا للإدارة المستدامة للحوض المائي السنغالي الموريتاني.",
+          "ar": "كندا تفرض عقوبات على خمسة أفراد إيرانيين وكيانين تديرهما الدولة، وتقول إنهم ضالعون في انتهاكات جسيمة لحقوق الإنسان.",
           "src_ar": "الجزيرة",
-          "en": "Mauritania, Senegal, The Gambia and Guinea-Bissau sign an agreement on sustainable management of the Senegal–Mauritania water basin.",
+          "en": "Canada sanctions five Iranian individuals and two state-run entities over alleged serious human rights violations.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رئيسة المفوضية الأوروبية أورسولا فون دير لاين تقول إنها لا تعتزم الترشح لولاية ثالثة.",
+          "src_ar": "رويترز",
+          "en": "European Commission President Ursula von der Leyen says she does not intend to seek a third term.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,15 +36,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رئيس الوزراء الكندي مارك كارني يقول إن المحادثات التجارية بين كندا والولايات المتحدة لم تحرز تقدما منذ الشهر الماضي.",
+          "ar": "عجز الميزانية الأميركية يبلغ 587 مليار دولار في أول شهرين من السنة المالية 2027.",
           "src_ar": "رويترز",
-          "en": "Canadian Prime Minister Mark Carney says US–Canada trade talks have made no progress since last month.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "رئيس مجلس إدارة مجموعة أوزون الليبية يقول إن الشركة استثمرت قرابة مليار دولار في شبكة كابلات بحرية تربط شمال أفريقيا بجنوب أوروبا.",
-          "src_ar": "رويترز",
-          "en": "The chairman of Libya’s Ozone Group says the company invested nearly $1 billion in a new subsea cable network linking North Africa and southern Europe.",
+          "en": "The US budget deficit reaches $587 billion in the first two months of fiscal year 2027.",
           "src_en": "Reuters"
         }
       ]
@@ -54,16 +48,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إقالة سيد عيد من تدريب منتخب السويس بتروجت، بحسب في الجول.",
-          "src_ar": "في الجول",
-          "en": "Montakhab El Suez Petrojet dismiss coach Sayed Eid, according to FilGoal.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "ميلان يفوز على سندرلاند 3-0 في الدوري الأوروبي.",
-          "src_ar": "بي إن سبورتس، يلا كورة",
-          "en": "AC Milan beat Sunderland 3-0 in the UEFA Europa League.",
-          "src_en": "beIN Sports, Yallakora"
+          "ar": "المغربي أمين عدلي، لاعب بورنموث، يكسر جزءا من إحدى أسنانه أثناء تسجيله أمام فيكتوريا بلزن.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Bournemouth’s Moroccan forward Amine Adli chips a tooth while scoring against Viktoria Plzen.",
+          "src_en": "beIN Sports"
         }
       ]
     }
