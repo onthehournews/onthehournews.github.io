@@ -1,38 +1,38 @@
 {
-  "id": "2026-12-10T22:00",
+  "id": "2026-12-10T23:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر والسودان يبحثان تعزيز التعاون في النقل والبنية التحتية، وفي مقدمته مشروع الربط السككي بين البلدين.",
+          "ar": "وزير الخارجية المصري بدر عبد العاطي يبحث مع نظيره السوداني محيي الدين سالم التطورات في ولاية النيل الأزرق والحشود العسكرية في المنطقة الحدودية الشرقية.",
           "src_ar": "العربية مصر",
-          "en": "Egypt and Sudan discuss closer cooperation on transport and infrastructure, with a proposed rail link at the top of the agenda.",
+          "en": "Egyptian Foreign Minister Badr Abdelatty and his Sudanese counterpart Mohieldin Salem discuss developments in Blue Nile state and a military buildup in the eastern border area.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وزيرا خارجية مصر والإمارات يبحثان هاتفيا تعزيز العلاقات الثنائية والتطورات الإقليمية.",
-          "src_ar": "العربية مصر",
-          "en": "The foreign ministers of Egypt and the UAE discuss bilateral ties and regional developments by phone.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وكالة الإمارات للمساعدات الدولية توقع اتفاقيتين بقيمة إجمالية تبلغ 10 ملايين دولار لتوفير المياه النظيفة وخدمات الصرف الصحي للنازحين والمجتمعات المضيفة في منطقة البحيرات الكبرى بأفريقيا.",
+          "src_ar": "وام",
+          "en": "The UAE Aid Agency signs two agreements worth $10 million in total to provide clean water and sanitation to displaced people and host communities in Africa’s Great Lakes region.",
+          "src_en": "WAM"
         },
         {
-          "ar": "الأزهر يطلق مبادرة لتدريب ألف سفير لنشر اللغة العربية عالميا.",
-          "src_ar": "غلف نيوز",
-          "en": "Al-Azhar launches an initiative to train 1,000 ambassadors to promote the Arabic language worldwide.",
-          "src_en": "Gulf News"
+          "ar": "رئيس الوزراء اللبناني نواف سلام يؤكد في كلمة أن حكومته لن تتراجع عن قرار حصر السلاح بيد الدولة.",
+          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية",
+          "en": "In an address, Lebanese Prime Minister Nawaf Salam says his government will not back down on its decision to bring all weapons under state control.",
+          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia"
         },
         {
-          "ar": "الحاكم المعين من موسكو لمنطقة لوغانسك الأوكرانية يقول إن ثلاثة أشخاص قتلوا في هجوم أوكراني على المنطقة الخاضعة للسيطرة الروسية.",
-          "en": "The Moscow-appointed governor of Ukraine’s Luhansk region says three people were killed in a Ukrainian attack on the Russian-controlled area.",
+          "ar": "هيئة لرصد الأمن الغذائي مدعومة من الأمم المتحدة تحذر من خطر المجاعة في ثماني مناطق بجنوب السودان العام المقبل.",
           "src_ar": "رويترز",
+          "en": "A UN-backed food security monitor warns that eight areas of South Sudan are at risk of famine next year.",
           "src_en": "Reuters"
         }
       ]
@@ -42,22 +42,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شحنات خام مشروع «فوستوك أويل» الروسي تتحول من طريق بحر الشمال إلى مسار أطول يمر حول أوروبا وعبر قناة السويس، بحسب متعاملين وبيانات شحن.",
-          "src_ar": "رويترز، العربية Business",
-          "en": "Crude shipments from Russia’s Vostok Oil project are shifting from the Northern Sea Route to a longer route around Europe and through the Suez Canal, according to traders and shipping data.",
-          "src_en": "Reuters, Al Arabiya Business"
+          "ar": "أسعار الخضروات في مصر ترتفع 40.5% على أساس سنوي في نوفمبر، فيما تضاعفت أسعار الطماطم والبطاطس خلال عام.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Vegetable prices in Egypt rose 40.5% year on year in November, while tomato and potato prices doubled over the year.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "اتفاق لتطوير منشأة لصيانة الطائرات وإصلاحها في دبي الجنوب باستثمار 230 مليون درهم، ومن المقرر افتتاحها في 2029.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "An agreement to develop an AED 230 million aircraft maintenance and repair facility at Dubai South calls for it to open in 2029.",
-          "src_en": "Dubai Media Office"
+          "ar": "فيتش ترفع توقعها لمتوسط سعر خام برنت لعام 2026 إلى 90 دولارا للبرميل، مقابل 87 دولارا في تقديرها السابق.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Fitch raises its forecast for the average 2026 Brent crude price to $90 a barrel from $87.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "السعودية توقع اتفاقا لمنحة وقود بقيمة 150 مليون دولار للمساعدة في تشغيل أكثر من 70 محطة كهرباء في اليمن، بحسب وكالة الأنباء السعودية.",
-          "src_ar": "رويترز، سي إن بي سي عربية",
-          "en": "Saudi Arabia signs a $150 million fuel grant agreement to help run more than 70 power plants in Yemen, according to the Saudi Press Agency.",
-          "src_en": "Reuters, CNBC Arabia"
+          "ar": "أسعار القمح في بورصة يورونكست تتعافى من أدنى مستوى في ثلاثة أسابيع، فيما ساعدت مناقصة استيراد سعودية على دعم أسعار القمح في شيكاغو.",
+          "src_ar": "رويترز",
+          "en": "Euronext wheat prices rebound from a three-week low, while a Saudi import tender helps support Chicago wheat prices.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -66,9 +66,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بيراميدز يفوز على منتخب السويس بتروجت 2-0 ويتصدر الدوري المصري برصيد 30 نقطة، محققا فوزه العشرين تواليا في جميع البطولات.",
+          "ar": "الأهلي وغزل المحلة يتعادلان بهدف لكل فريق عند نهاية الشوط الأول، وعلي محمود يسجل أول أهدافه بقميص الأهلي.",
           "src_ar": "في الجول",
-          "en": "Pyramids beat Montakhab El Suez Petrojet 2-0 to lead the Egyptian league with 30 points, earning their 20th consecutive win in all competitions.",
+          "en": "Al Ahly and Ghazl El Mahalla are level at 1-1 at halftime, with Ali Mahmoud scoring his first goal for Al Ahly.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "محمد صلاح يصنع هدف تقدم طرابزون سبور أمام يابلونك في دوري المؤتمر الأوروبي، ليرفع رصيده إلى 21 مساهمة تهديفية في 21 مباراة مع الفريق التركي.",
+          "src_ar": "في الجول",
+          "en": "Mohamed Salah sets up Trabzonspor’s opening goal against Jablonec in the Conference League, taking him to 21 goal contributions in 21 appearances for the Turkish club.",
           "src_en": "FilGoal"
         }
       ]
