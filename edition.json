@@ -1,21 +1,39 @@
 {
-  "id": "2026-12-10T19:00",
+  "id": "2026-12-10T20:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مطار شانغي في سنغافورة يحقق في خرق طال بيانات 1.7 مليون مسافر.",
-          "src_ar": "رويترز، الشرق بلومبرغ مصر",
-          "en": "Singapore's Changi Airport is investigating a data breach affecting 1.7 million passengers.",
-          "src_en": "Reuters, Asharq Bloomberg Egypt"
+          "ar": "الهلال الأحمر المصري يعلن إرسال قافلة «زاد العزة» رقم 331 إلى غزة، محملة بنحو 47 ألف سلة غذائية وأكثر من 644 طنا من الدقيق.",
+          "src_ar": "الجزيرة",
+          "en": "The Egyptian Red Crescent says it has sent its 331st Zad Al-Ezza convoy to Gaza, carrying about 47,000 food baskets and more than 644 tonnes of flour.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ترامب يقول إن إيران تريد التوصل إلى اتفاق، وإن واشنطن لن تقبل إلا باتفاق يخدم مصالحها.",
+          "src_ar": "الجزيرة",
+          "en": "Trump says Iran wants a deal and that Washington will only accept one that serves US interests.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "غادي آيزنكوت يقول أمام الكنيست إنه سيعمل على منع إيران من امتلاك قدرات نووية وتنفيذ خطة ترامب في غزة.",
+          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية",
+          "en": "Gadi Eisenkot tells the Knesset he will work to prevent Iran from acquiring nuclear capabilities and to implement Trump’s plan for Gaza.",
+          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia"
+        },
+        {
+          "ar": "بريطانيا تمنع مواطني إريتريا من زيارتها، ردا على رفض أسمرة استقبال بعض مواطنيها المرحلين من المملكة المتحدة.",
+          "src_ar": "رويترز",
+          "en": "Britain bans visits by Eritrean nationals in response to Eritrea’s refusal to take back some of its citizens deported from the UK.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -24,27 +42,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البنك المركزي المصري يعلن ارتفاع التضخم الأساسي السنوي إلى 14.3% في نوفمبر من 13.1% في أكتوبر.",
-          "src_ar": "رويترز، سي إن بي سي عربية، الشرق بلومبرغ مصر، العربية Business",
-          "en": "Egypt's central bank says annual core inflation rose to 14.3% in November from 13.1% in October.",
-          "src_en": "Reuters, CNBC Arabia, Asharq Bloomberg Egypt, Al Arabiya Business"
-        },
-        {
-          "ar": "فودافون تعتزم استثمار نحو 160 مليار جنيه في مصر خلال ثلاث سنوات، خصوصا لتطوير البنية التحتية الرقمية وتحسين جودة الخدمات.",
+          "ar": "الجنيه المصري يتراجع نحو 0.6% أمام الدولار خلال أسبوع، ليبلغ متوسط سعر الدولار 54.2 جنيه للشراء و54.3 جنيه للبيع، وفق بيانات البنك المركزي.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Vodafone plans to invest about EGP 160 billion in Egypt over three years, with a focus on digital infrastructure and service quality.",
+          "en": "The Egyptian pound falls about 0.6% against the dollar over the week, with the dollar averaging EGP 54.2 to buy and EGP 54.3 to sell, according to central bank data.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "الإمارات ومدغشقر توقعان اتفاقية للتعاون الاقتصادي والفني لتوسيع التجارة والاستثمار بين البلدين.",
-          "src_ar": "وام",
-          "en": "The UAE and Madagascar sign an economic and technical cooperation agreement to expand trade and investment.",
-          "src_en": "WAM"
+          "ar": "صافي مشتريات المستثمرين الأجانب من أذون الخزانة المصرية يبلغ نحو 257.5 مليون دولار خلال الأسبوع، وفق تقرير البورصة المصرية.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Foreign investors made about $257.5 million in net purchases of Egyptian treasury bills over the week, according to the Egyptian Exchange.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "سينومي سنترز تعلن الحصول على تمويل بقيمة 480 مليون دولار من بنك الرياض لمشروع وستفيلد جدة.",
+          "ar": "مسح لرويترز: إنتاج أوبك في نوفمبر بلغ نحو 90% من مستواه قبل الحرب.",
           "src_ar": "العربية Business",
-          "en": "Cenomi Centers announces $480 million in financing from Riyad Bank for Westfield Jeddah.",
+          "en": "A Reuters survey puts OPEC’s November output at about 90% of its prewar level.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -54,10 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "محمد أبو غوش ينضم إلى نادي الحسين قادما من شباب الأردن، بحسب مراسل بي إن سبورتس.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Mohammad Abu Ghosh joins Al Hussein from Shabab Al Ordon, according to a beIN Sports correspondent.",
-          "src_en": "beIN Sports"
+          "ar": "حرس الحدود يواصل ملاحقة الصدارة في دوري المحترفين المصري، فيما تعثر فاركو ومالية كفر الزيات.",
+          "en": "Haras El Hodoud keep up their chase for top spot in Egypt’s second tier as Pharco and Maleyet Kafr El Zayat drop points.",
+          "src_ar": "يلا كورة",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "إسبانيا تتأهل إلى نهائي كأس العالم تحت 17 عاما بعد الفوز على السنغال 4-2 بركلات الترجيح، إثر التعادل دون أهداف.",
+          "src_ar": "بي إن سبورتس، يلا كورة",
+          "en": "Spain reach the Under-17 World Cup final after beating Senegal 4-2 on penalties following a goalless draw.",
+          "src_en": "beIN Sports, Yallakora"
+        },
+        {
+          "ar": "أستون فيلا يمدد عقد مدربه أوناي إيمري حتى 2031.",
+          "src_ar": "رويترز",
+          "en": "Aston Villa extend manager Unai Emery’s contract until 2031.",
+          "src_en": "Reuters"
         }
       ]
     }
