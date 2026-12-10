@@ -1,27 +1,45 @@
 {
-  "id": "2026-12-10T16:00",
+  "id": "2026-12-10T17:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية المصري بدر عبد العاطي ونظيره الألماني يوهان فاديفول يعقدان الدورة الأولى للحوار الاستراتيجي الوزاري بين البلدين في القاهرة، لتعزيز الشراكة السياسية والاقتصادية والتنموية.",
+          "ar": "أحالت نيابة أمن الدولة العليا الصحفيين الستة بمنصة \"متصدقش\" إلى المحاكمة الجنائية العاجلة أمام محكمة جنايات أمن الدولة.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Minister Badr Abdelatty and his German counterpart Johann Wadephul hold the first session of the two countries' ministerial strategic dialogue in Cairo, to boost political, economic and development partnership.",
+          "en": "Egypt's State Security prosecution refers the six journalists of the Mitasaddeqsh platform to an urgent criminal trial before a State Security court.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "محمد حميدتي يقر في مقابلة مع وكالة أسوشيتد برس بارتكاب بعض قواته انتهاكات في الفاشر لكنه ينفي مسؤوليته الشخصية، ويستبعد إنهاء الحرب قائلا إن الجيش لن يقبل بالسلام.",
+          "ar": "قائد القيادة المركزية الأميركية \"سنتكوم\" يقول إن 20 سفينة حربية ومئات الطائرات تشارك في الحصار على إيران، وإن الضغوط منعت إيران من تصدير نفط بعائدات تجاوزت 35 مليار دولار.",
           "src_ar": "العربية",
-          "en": "Mohamed Hamdan Dagalo (Hemedti) acknowledges in an Associated Press interview that some of his forces committed violations in El Fasher but denies personal responsibility, and rules out ending the war, saying the army will not accept peace.",
+          "en": "The commander of US CENTCOM says 20 warships and hundreds of aircraft are taking part in the blockade on Iran, and that the pressure has prevented Iran from exporting oil worth more than $35 billion.",
           "src_en": "Al Arabiya"
+        },
+        {
+          "ar": "الإمارات تطلق \"بيان أبوظبي المشترك بشأن تعزيز هطول الأمطار من أجل الأمن المائي\".",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The UAE launches the \"Joint Abu Dhabi Statement on enhancing rainfall for water security\".",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "الرئيس الروسي فلاديمير بوتين يقول إن موسكو لن تفرض قيودا على صادرات الحبوب هذا العام.",
+          "src_ar": "رويترز، سي إن بي سي عربية",
+          "en": "Russian President Vladimir Putin says Moscow will not impose restrictions on grain exports this year.",
+          "src_en": "Reuters, CNBC Arabia"
+        },
+        {
+          "ar": "الحكومة اللبنانية تؤجل جلستها إلى الأسبوع المقبل بعد أن حال قطع مناصري حزب الله للطرق دون وصول وزراء إلى السراي الحكومي في اليوم العاشر للاحتجاجات، فيما عين مجلس القضاء الأعلى القاضي ناجي الدحداح محققا عدليا في قضية متفجرات ضهر البيدر.",
+          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل، الجزيرة",
+          "en": "The Lebanese government postpones its session to next week after road blocks by Hezbollah supporters prevented ministers from reaching the Grand Serail on the tenth day of protests, while the Higher Judicial Council appointed Judge Naji al-Dahdah as judicial investigator in the Dahr al-Baidar explosives case.",
+          "src_en": "Al Arabiya, Sky News Arabia, Al Jazeera"
         }
       ]
     },
@@ -30,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "هيئة كهرباء ومياه دبي تختار \"مصدر\" صاحبة أفضل عرض لتنفيذ المرحلة السابعة من مجمع محمد بن راشد للطاقة الشمسية باستثمارات تصل إلى 2.98 مليار دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Dubai Electricity and Water Authority picks Masdar with the best bid to build the seventh phase of the Mohammed bin Rashid Solar Park, with investments of up to $2.98 billion.",
-          "src_en": "CNBC Arabia"
+          "ar": "محافظة القاهرة تعدل تعريفة ركوب سيارات السرفيس والأقاليم والتاكسي الأبيض عقب قرار تعديل أسعار البنزين.",
+          "src_ar": "العربية مصر",
+          "en": "Cairo governorate adjusts service, intercity and white taxi fares following the fuel price decision.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "\"سي إم إيه سي جي إم\" تكشف عن مشروع مشترك بقيمة 500 مليون دولار في ميناء جدة.",
-          "src_ar": "العربية Business",
-          "en": "CMA CGM unveils a $500 million joint venture in Jeddah port.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أبوظبي تطلق التحالف العالمي للمياه لخدمة أكثر من 350 مليون شخص.",
-          "src_ar": "وام",
-          "en": "Abu Dhabi launches the Global Water Alliance to serve more than 350 million people.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "الجفاف الحاد وموجة الحر يهددان بتراجع إنتاج تونس من زيت الزيتون بنسبة 40% هذا الموسم، ما يهدد أحد أهم صادراتها الزراعية.",
-          "src_ar": "رويترز, العربية Business",
-          "en": "Severe drought and an exceptional heatwave threaten to cut Tunisia's olive oil output by 40% this season, endangering one of its most important agricultural exports.",
+          "ar": "البنك المركزي التركي يبقي سعر الفائدة الرئيسي عند 36% كما كان متوقعا.",
+          "src_ar": "رويترز، العربية Business",
+          "en": "Turkey's central bank keeps its main interest rate at 36% as expected.",
           "src_en": "Reuters, Al Arabiya Business"
+        },
+        {
+          "ar": "سلطنة عمان توقع اتفاقيات بقيمة 1.64 مليار ريال (4.26 مليار دولار) لمشاريع تنموية.",
+          "src_ar": "رويترز",
+          "en": "Oman signs agreements worth 1.64 billion riyals ($4.26 billion) for development projects.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -60,15 +72,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تريزيجيه أساسي مع الرياض ضد أبها في الدوري السعودي.",
+          "ar": "مصدر من نادي الزمالك يؤكد أن النادي يرفض بشكل قاطع أي تغيير في لائحة كأس السوبر مهما كان.",
           "src_ar": "في الجول",
-          "en": "Trezeguet starts for Al Riyadh against Abha in the Saudi league.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "مصدر في الاتحاد الليبي لكرة القدم يقول إن بلاده تقدمت بطلب استضافة إحدى نسختي كأس أمم إفريقيا 2031 أو 2033.",
-          "src_ar": "في الجول",
-          "en": "A Libyan football federation source says the country has bid to host either the 2031 or 2033 Africa Cup of Nations.",
+          "en": "A Zamalek source says the club categorically rejects any change to the Super Cup regulations.",
           "src_en": "FilGoal"
         }
       ]
