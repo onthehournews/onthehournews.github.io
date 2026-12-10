@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-10T10:00",
+  "id": "2026-12-10T11:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الدفاع الروسية: استهداف سفينتين تحملان شحنات عسكرية في ميناء تشورنومورسك الأوكراني ومصنعاً للمواد الكيميائية يُستخدم في إنتاج المتفجرات في تشيرنيهيف و4 محطات كهرباء فرعية غربي أوكرانيا؛ والسلطات الأوكرانية تعلن مقتل شخص وإصابة 8 في هجمات روسية على زابوريجيا ومحيطها.",
-          "src_ar": "العربية عاجل، سكاي نيوز عربية-عاجل",
-          "en": "Russia's Defense Ministry said it struck two ships carrying military cargo in the Ukrainian port of Chornomorsk, a chemical plant used to produce explosives in Chernihiv, and four power substations in western Ukraine; Ukrainian authorities said one person was killed and eight wounded in Russian attacks on Zaporizhzhia and its surroundings.",
-          "src_en": "Al Arabiya Urgent, Sky News Arabia Urgent"
+          "ar": "التضخم السنوي في المدن المصرية يتسارع إلى 14.3% في نوفمبر مقارنة بـ12.7% في أكتوبر، بحسب الجهاز المركزي للتعبئة العامة والإحصاء.",
+          "src_ar": "سي إن بي سي عربية، العربية Business، الشرق بلومبرغ مصر، رويترز",
+          "en": "Annual urban consumer inflation in Egypt accelerated to 14.3% in November from 12.7% in October, according to the state statistics agency CAPMAS.",
+          "src_en": "CNBC Arabia, Al Arabiya Business, Asharq Bloomberg Egypt, Reuters"
         },
         {
-          "ar": "لجنة طوارئ الشتاء في غزة: وفاة طفل بانهيار جدار على خيمة تؤوي نازحين غربي مدينة غزة، والدفاع المدني يتلقى نحو 6 آلاف نداء استغاثة مع نقص كبير في المعدات واستمرار الأمطار.",
-          "src_ar": "الجزيرة",
-          "en": "Gaza's winter emergency committee: a child died when a wall collapsed on a tent sheltering displaced people west of Gaza City, as Civil Defense received about 6,000 distress calls and reported a severe equipment shortage amid continuing rains.",
-          "src_en": "Al Jazeera"
+          "ar": "الدفاع المدني السعودي يطلق إنذارات تحذيرية من خطر في منطقة جازان ومدينة أبها ومحافظة خميس مشيط، ويعلن لاحقاً زوال الخطر في جازان.",
+          "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
+          "en": "Saudi Civil Defense issued alerts warning of danger in the Jazan region, the city of Abha and the Khamis Mushait governorate, and later announced the danger had passed in Jazan.",
+          "src_en": "Al Jazeera, Sky News Arabia Urgent"
         },
         {
-          "ar": "خدمة المناخ التابعة للاتحاد الأوروبي: نوفمبر أول شهر على الإطلاق يتجاوز فيه متوسط الحرارة العالمية درجتين مئويتين فوق مستويات ما قبل الثورة الصناعية، و2026 في طريقه لأن يضاهي على الأقل أكثر الأعوام حرارة.",
-          "src_ar": "رويترز",
-          "en": "November was the first month on record when global average temperatures were more than 2 degrees Celsius above pre-industrial levels, putting 2026 on course to at least rival the hottest year yet, the EU climate service said.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "نيوزيلندا تحث على التحرك بشأن مفاتيح الحريق في طائرات إيرباص التي يمكن أن تتسبب في توقف المحركات عن العمل دون قصد.",
-          "src_ar": "رويترز",
-          "en": "New Zealand urges action on Airbus fire switches that can trigger unintended engine shutdowns.",
-          "src_en": "Reuters"
+          "ar": "هيئة البث الإسرائيلية: مسؤول أمني يحذر من أن التحريض على مواقع التواصل يذكّر بأجواء ما قبل اغتيال رابين.",
+          "src_ar": "سكاي نيوز عربية-عاجل",
+          "en": "Israel's Broadcasting Corporation: a security official warns that incitement on social media recalls the atmosphere before the Rabin assassination.",
+          "src_en": "Sky News Arabia Urgent"
         }
       ]
     },
@@ -42,15 +36,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار النفط ترتفع مع مخاوف من هجمات على سفن تجارية في الشرق الأوسط؛ خام برنت يصعد 0.3% إلى 89.97 دولار للبرميل.",
+          "ar": "الإنتاج الصناعي في السعودية يرتفع 2.1% على أساس سنوي في أكتوبر، وسط ارتفاع نشاط التعدين واستغلال المحاجر 5.6%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices rose as concerns over attacks on commercial ships in the Middle East outweighed expectations of higher supply; Brent crude gained 0.3% to $89.97 a barrel.",
+          "en": "Saudi industrial production rose 2.1% year on year in October, with mining and quarrying activity up 5.6%.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "مؤشر أسعار السلع للشركات في اليابان يرتفع 7.7% على أساس سنوي في نوفمبر متجاوزاً توقعات الأسواق، قبل اجتماع بنك اليابان في 18 ديسمبر وسط توقعات برفع الفائدة من 1.25% إلى 1.5%.",
+          "ar": "شركة B Capital الاستثمارية العالمية، التي تدير أصولاً تتجاوز 13 مليار دولار، تختار شركة AIREV الإماراتية المتخصصة في الذكاء الاصطناعي أول استثمار لها في الدولة.",
+          "src_ar": "وام",
+          "en": "Global investment firm B Capital, which manages over $13 billion in assets, chooses UAE-based AI company AIREV as its first investment in the country.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "TSMC التايوانية تعلن ارتفاع إيراداتها في نوفمبر 63.5% على أساس سنوي إلى نحو 17 مليار دولار، رغم تراجعها 4.3% عن الشهر السابق.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's corporate goods price index rose 7.7% year on year in November, beating market expectations, ahead of the Bank of Japan's December 18 meeting amid expectations of a rate hike from 1.25% to 1.5%.",
+          "en": "Taiwan's TSMC reports November revenue up 63.5% year on year to about $17 billion, despite a 4.3% dip from the previous month.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -60,9 +60,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مدرب الزمالك معتمد جمال: الفريق لم يكن جاهزاً من الناحية البدنية قبل مواجهة المصري.",
+          "ar": "غزل المحلة يستبعد 3 لاعبين من حساباته قبل مواجهة الأهلي مساء اليوم في الدوري المصري.",
           "src_ar": "يلا كورة",
-          "en": "Zamalek coach Moatamed Gamal: the team was not physically ready before the Al Masry match.",
+          "en": "Ghazl El Mahalla exclude three players from their plans ahead of this evening's Egyptian league match against Al Ahly.",
           "src_en": "Yallakora"
         }
       ]
