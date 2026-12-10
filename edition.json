@@ -1,27 +1,27 @@
 {
-  "id": "2026-12-10T04:00",
+  "id": "2026-12-10T05:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزارة البترول المصرية تبرر زيادة أسعار الوقود بارتفاع أسعار النفط عالميا، إذ بلغ متوسط خام برنت نحو 110 دولارات للبرميل في أكتوبر ونوفمبر مقابل 97 دولارا في الربع الأول من العام المالي، وبارتفاع سعر صرف الدولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Egypt's Petroleum Ministry justifies the fuel increase by higher global oil prices, with Brent averaging about $110 a barrel in October and November against $97 in the first quarter of the fiscal year, and by a higher dollar exchange rate.",
-          "src_en": "CNBC Arabia"
+          "ar": "ترمب: نحن في طور الانتصار بالحرب مع إيران، ولا يمكننا وقفها لأن إيران لا يمكنها أبدا أن تمتلك سلاحا نوويا، فيما يطالب الديمقراطيون بإعادة القوات إلى الوطن وإنهاء الحرب.",
+          "src_ar": "الجزيرة عاجل، العربية عاجل",
+          "en": "Trump: we are winning the war with Iran, and we cannot stop it because Iran can never have a nuclear weapon, while Democrats demand bringing the troops home and ending the war.",
+          "src_en": "Al Jazeera Urgent, Al Arabiya Urgent"
         },
         {
-          "ar": "مجلس النواب الأميركي يحبط مجددا مشروع قرار للديمقراطيين يسعى لتوجيه اتهامات للرئيس ترمب بهدف عزله.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "The US House again blocks a Democratic resolution seeking to bring charges against President Trump with the aim of impeaching him.",
-          "src_en": "Al Jazeera Urgent"
+          "ar": "مجلس النواب الأميركي يقر مشروع تمويل مؤقتا بأغلبية 344 صوتا لتفادي إغلاق الحكومة، قبل انتهاء المهلة منتصف ليل الجمعة.",
+          "src_ar": "رويترز، سي إن بي سي عربية",
+          "en": "The US House approves a temporary funding bill by 344 votes to avert a government shutdown, ahead of the deadline at midnight on Friday.",
+          "src_en": "Reuters, CNBC Arabia"
         }
       ]
     },
@@ -30,10 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أغنى رجل في إفريقيا يختار مصر لإنشاء مصفاة نفط جديدة بطاقة إنتاجية 700 ألف برميل يوميا.",
-          "src_ar": "العربية مصر",
-          "en": "Africa's richest man picks Egypt to build a new oil refinery with a capacity of 700,000 barrels a day.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مؤشر نيكاي 225 الياباني يرتفع إلى 60,309.76 نقطة، بمكاسب يومية تبلغ 954.77 نقطة أو 1.61%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Japan's Nikkei 225 rises to 60,309.76 points, a daily gain of 954.77 points, or 1.61%.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "سامسونغ وإس كيه هاينكس وميكرون تفقد مجتمعة نحو 960 مليار دولار من قيمتها السوقية منذ أكتوبر، ومحللو بيرنشتاين يتوقعون بلوغ أسعار رقائق الذاكرة ذروتها خلال عام.",
+          "src_ar": "العربية Business",
+          "en": "Samsung, SK Hynix and Micron have together lost about $960 billion in market value since October, and Bernstein analysts expect memory chip prices to peak within a year.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -42,10 +48,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مورينيو بعد الفوز على أرسنال: لن أنسى مباراتي رقم 200.",
-          "src_ar": "في الجول",
-          "en": "Mourinho after the win over Arsenal: I will not forget my 200th match.",
-          "src_en": "FilGoal"
+          "ar": "شيكا وعبده يحيى يقودان قائمة غزل المحلة أمام الأهلي في الدوري المصري.",
+          "src_ar": "يلا كورة",
+          "en": "Chika and Abdo Yahia lead the Ghazl El-Mahalla squad against Al Ahly in the Egyptian league.",
+          "src_en": "Yallakora"
         }
       ]
     }
