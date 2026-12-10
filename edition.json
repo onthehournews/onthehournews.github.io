@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-10T11:00",
+  "id": "2026-12-10T12:00",
   "date": {
     "ar": "الخميس 10 ديسمبر 2026",
     "en": "Thursday 10 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "التضخم السنوي في المدن المصرية يتسارع إلى 14.3% في نوفمبر مقارنة بـ12.7% في أكتوبر، بحسب الجهاز المركزي للتعبئة العامة والإحصاء.",
-          "src_ar": "سي إن بي سي عربية، العربية Business، الشرق بلومبرغ مصر، رويترز",
-          "en": "Annual urban consumer inflation in Egypt accelerated to 14.3% in November from 12.7% in October, according to the state statistics agency CAPMAS.",
-          "src_en": "CNBC Arabia, Al Arabiya Business, Asharq Bloomberg Egypt, Reuters"
+          "ar": "الجيش الإيراني يقول إن الحرب على بلاده محتملة وإنه مستعد لها، متهما \"العدو\" بمحاولة إثارة احتجاجات اقتصادية قبيل ذكرى أحداث يناير.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's army says war on the country is probable and that it is ready, accusing \"the enemy\" of trying to stir economic protests ahead of the anniversary of the January events.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الدفاع المدني السعودي يطلق إنذارات تحذيرية من خطر في منطقة جازان ومدينة أبها ومحافظة خميس مشيط، ويعلن لاحقاً زوال الخطر في جازان.",
-          "src_ar": "الجزيرة، سكاي نيوز عربية-عاجل",
-          "en": "Saudi Civil Defense issued alerts warning of danger in the Jazan region, the city of Abha and the Khamis Mushait governorate, and later announced the danger had passed in Jazan.",
-          "src_en": "Al Jazeera, Sky News Arabia Urgent"
+          "ar": "مجلس السلام في غزة يطالب حركة حماس بتفكيك بنيتها التحتية العسكرية بشكل نهائي ونزع سلاحها.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Gaza's Peace Council demands Hamas permanently dismantle its military infrastructure and disarm.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "هيئة البث الإسرائيلية: مسؤول أمني يحذر من أن التحريض على مواقع التواصل يذكّر بأجواء ما قبل اغتيال رابين.",
-          "src_ar": "سكاي نيوز عربية-عاجل",
-          "en": "Israel's Broadcasting Corporation: a security official warns that incitement on social media recalls the atmosphere before the Rabin assassination.",
-          "src_en": "Sky News Arabia Urgent"
+          "ar": "اليابان تقول إن كوريا الشمالية أطلقت مقذوفا قد يكون صاروخا باليستيا.",
+          "src_ar": "العربية",
+          "en": "Japan says North Korea fired a projectile that may be a ballistic missile.",
+          "src_en": "Al Arabiya"
         }
       ]
     },
@@ -36,22 +36,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الإنتاج الصناعي في السعودية يرتفع 2.1% على أساس سنوي في أكتوبر، وسط ارتفاع نشاط التعدين واستغلال المحاجر 5.6%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi industrial production rose 2.1% year on year in October, with mining and quarrying activity up 5.6%.",
-          "src_en": "CNBC Arabia"
+          "ar": "الحكومة القطرية تتوقع عجزا في موازنة 2027 بقيمة 19.7 مليار ريال.",
+          "src_ar": "العربية Business",
+          "en": "Qatar's government expects a deficit of 19.7 billion riyals in the 2027 budget.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "شركة B Capital الاستثمارية العالمية، التي تدير أصولاً تتجاوز 13 مليار دولار، تختار شركة AIREV الإماراتية المتخصصة في الذكاء الاصطناعي أول استثمار لها في الدولة.",
+          "ar": "\"أكوا\" تحقق الإغلاق المالي لمحطة الزور الشمالية في الكويت بقيمة 3.66 مليار دولار.",
+          "src_ar": "العربية Business",
+          "en": "ACWA achieves financial close for Kuwait's Zour North plant at a value of $3.66 billion.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "صادرات السيارات الصينية تتجاوز 10 ملايين سيارة لأول مرة في 2026.",
+          "src_ar": "العربية Business",
+          "en": "Chinese car exports exceed 10 million vehicles for the first time in 2026.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "\"مصدر\" توقع اتفاقية لتطوير محطة للطاقة الشمسية العائمة في ماليزيا بقدرة 400 ميغاواط، تعد أكبر محطة من نوعها تطورها الشركة.",
           "src_ar": "وام",
-          "en": "Global investment firm B Capital, which manages over $13 billion in assets, chooses UAE-based AI company AIREV as its first investment in the country.",
+          "en": "Masdar signs an agreement to develop a 400 MW floating solar plant in Malaysia, the largest of its kind the company has developed.",
           "src_en": "WAM"
         },
         {
-          "ar": "TSMC التايوانية تعلن ارتفاع إيراداتها في نوفمبر 63.5% على أساس سنوي إلى نحو 17 مليار دولار، رغم تراجعها 4.3% عن الشهر السابق.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Taiwan's TSMC reports November revenue up 63.5% year on year to about $17 billion, despite a 4.3% dip from the previous month.",
-          "src_en": "CNBC Arabia"
+          "ar": "القطاع المصرفي الإماراتي يعلن التزاما جماعيا بتخصيص 54 مليار درهم لتمويل المياه والتمويل الأزرق، ضمن تعهده بتوفير تريليون درهم للتمويل المستدام.",
+          "src_ar": "وام",
+          "en": "The UAE banking sector announces a collective commitment to allocate AED 54 billion to water and blue finance, within its pledge to provide AED 1 trillion in sustainable finance.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -60,10 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "غزل المحلة يستبعد 3 لاعبين من حساباته قبل مواجهة الأهلي مساء اليوم في الدوري المصري.",
-          "src_ar": "يلا كورة",
-          "en": "Ghazl El Mahalla exclude three players from their plans ahead of this evening's Egyptian league match against Al Ahly.",
-          "src_en": "Yallakora"
+          "ar": "لاعب كرة السلة الأمريكي السابق ماليك بيزلي يقر بالذنب في قضية اتهامه بالتلاعب في مراهنات مرتبطة بأدائه في المباريات مقابل عمولات.",
+          "src_ar": "رويترز",
+          "en": "Former NBA player Malik Beasley pleads guilty in a criminal case accusing him of rigging bets on his performance in games in exchange for kickbacks.",
+          "src_en": "Reuters"
         }
       ]
     }
