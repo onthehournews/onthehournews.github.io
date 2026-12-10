@@ -60,16 +60,27 @@ self.addEventListener('push', (event) => {
   try { data = event.data ? event.data.json() : {}; } catch (e) {}
   const lang = data.lang === 'en' ? 'en' : 'ar';
   const title = data.title || (lang === 'en' ? 'On The Hour News' : 'أخبار كل ساعة');
-  event.waitUntil(self.registration.showNotification(title, {
-    body: data.body || '',
-    icon: '/icons/icon-192.png',
-    badge: '/icons/icon-192.png',
-    tag: data.tag || 'oth-edition',
-    renotify: true,
-    lang: lang,
-    dir: lang === 'ar' ? 'rtl' : 'ltr',
-    data: { url: data.url || '/' }
-  }));
+  const baseTag = data.tag || 'oth-edition';
+  event.waitUntil((async () => {
+    // Each edition must alert as a NEW notification: iOS does not re-alert when a
+    // notification is replaced under the same tag. So close our previous
+    // notifications and show this one under a unique tag.
+    try {
+      if (self.registration.getNotifications) {
+        const open = await self.registration.getNotifications();
+        open.forEach((n) => { if (n.tag && n.tag.indexOf('oth-') === 0) n.close(); });
+      }
+    } catch (e) {}
+    await self.registration.showNotification(title, {
+      body: data.body || '',
+      icon: '/icons/icon-192.png',
+      badge: '/icons/icon-192.png',
+      tag: baseTag + '-' + Date.now(),
+      lang: lang,
+      dir: lang === 'ar' ? 'rtl' : 'ltr',
+      data: { url: data.url || '/' }
+    });
+  })());
 });
 
 self.addEventListener('notificationclick', (event) => {
