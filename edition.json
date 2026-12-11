@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-11T20:00",
+  "id": "2026-12-11T21:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزارة الداخلية المصرية تعلن ضبط شحنة مخدرات تُقدّر قيمتها بأكثر من 1.5 مليار جنيه وإحباط محاولة تهريبها في مطروح.",
+          "ar": "وزارة الداخلية المصرية تعلن توسيع منظومة الرادارات لتشمل 9 طرق ومحاور رئيسية لرصد تجاوزات السرعة ومخالفات سيارات النقل.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Interior Ministry says it foiled a smuggling attempt in Matrouh and seized drugs worth more than EGP 1.5 billion.",
+          "en": "Egypt's Interior Ministry says it has expanded radar monitoring to nine major roads and corridors to detect speeding and truck lane violations.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الإمارات وبولندا تعقدان الجولة الأولى من المشاورات القنصلية في وارسو.",
+          "ar": "اللجنة المصرية في غزة تعلن استعدادها لتوفير خيام للأسر المقيمة في مبانٍ مهددة بالانهيار وتدعوها إلى إخلائها.",
+          "src_ar": "العربية مصر",
+          "en": "The Egyptian Committee in Gaza says it is ready to provide tents to families living in buildings at risk of collapse and urges them to evacuate.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "القيادة المركزية الأميركية تقول إنها غيرت مسار 170 سفينة تجارية منذ بدء الحصار الأميركي على إيران.",
+          "src_ar": "العربية، سكاي نيوز عربية",
+          "en": "US Central Command says it has redirected 170 commercial vessels since the start of the US blockade on Iran.",
+          "src_en": "Al Arabiya, Sky News Arabia"
+        },
+        {
+          "ar": "80 من رؤساء الدول والحكومات يؤيدون إعلان أبوظبي بشأن المياه، الذي يحدد أهدافاً مشتركة للتعاون الدولي في هذا المجال.",
           "src_ar": "وام",
-          "en": "The UAE and Poland hold their first round of consular consultations in Warsaw.",
+          "en": "Eighty heads of state and government endorse the Abu Dhabi Water Declaration, which sets shared goals for international cooperation on water.",
           "src_en": "WAM"
         },
         {
-          "ar": "سفراء الاتحاد الأوروبي يتفقون على الحزمة الـ22 من العقوبات على روسيا وتمديد العقوبات الاقتصادية القائمة 36 شهراً، بحسب دبلوماسيين تحدثوا لرويترز.",
-          "src_ar": "سكاي نيوز عربية، سي إن بي سي عربية",
-          "en": "EU ambassadors agree on a 22nd package of sanctions against Russia and a 36-month extension of existing economic sanctions, diplomats tell Reuters.",
-          "src_en": "Sky News Arabia, CNBC Arabia"
-        },
-        {
-          "ar": "مسعد بولس، كبير مستشاري الرئيس الأميركي للشؤون العربية والأفريقية، يدعو مجلس الأمن إلى تحرك حاسم لمواجهة الأزمة الإنسانية في السودان.",
-          "src_ar": "الجزيرة، العربية",
-          "en": "Massad Boulos, the US president's senior adviser for Arab and African affairs, calls for decisive UN Security Council action on Sudan's humanitarian crisis.",
-          "src_en": "Al Jazeera, Al Arabiya"
-        },
-        {
-          "ar": "محكمة استئناف اتحادية أميركية تمنع إدارة ترمب من معاقبة السيناتور مارك كيلي على دعوته العسكريين إلى رفض الأوامر غير القانونية، معتبرة أن العقوبة قد تنتهك حرية التعبير.",
-          "src_ar": "رويترز",
-          "en": "A US federal appeals court blocks the Trump administration from punishing Senator Mark Kelly for urging troops to refuse unlawful orders, finding that the move likely violated free speech protections.",
-          "src_en": "Reuters"
+          "ar": "مجلس الأمن الدولي يوافق بالإجماع على تمديد نظام العقوبات على السودان شهرين.",
+          "src_ar": "الجزيرة",
+          "en": "The UN Security Council unanimously agrees to extend the Sudan sanctions regime for two months.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,10 +48,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مجلس الذهب العالمي يقول إن أسعار الذهب قد ترتفع بين 10% و20% في 2027 في حال ضعف الاقتصاد العالمي وتراجع عوائد السندات، وهو أحد السيناريوهات التي يطرحها المجلس.",
-          "src_ar": "الجزيرة",
-          "en": "The World Gold Council says gold prices could rise 10% to 20% in 2027 if the global economy weakens and bond yields fall, one of several scenarios it outlines.",
-          "src_en": "Al Jazeera"
+          "ar": "البرلمان الألماني يقر سقفاً لأسعار الوقود من المقرر أن يبدأ تطبيقه في يناير لمدة أربعة أشهر قابلة للتمديد.",
+          "src_ar": "العربية بزنس",
+          "en": "Germany's parliament approves a fuel price cap due to take effect in January for an initial four months, with an option to extend it.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -60,9 +60,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يتعادل مع مسار بهدف في الوقت بدل الضائع لتنتهي المباراة 2-2، وينتزع صدارة الدوري المصري للسيدات بفارق الأهداف.",
+          "ar": "معتمد جمال يجتمع بلاعبي الزمالك قبل المران ضمن استعدادات الفريق لمواجهة سموحة في الدوري المصري الممتاز.",
           "src_ar": "يلا كورة",
-          "en": "Al Ahly scores a stoppage-time equaliser to draw 2-2 with Masar and take the lead in the Egyptian Women's League on goal difference.",
+          "en": "Zamalek coach Moatamed Gamal meets with his players before training as the team prepares to face Smouha in the Egyptian Premier League.",
           "src_en": "Yallakora"
         }
       ]
