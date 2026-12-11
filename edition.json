@@ -1,32 +1,26 @@
 {
-  "id": "2026-12-11T10:00",
+  "id": "2026-12-11T11:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "جمارك أبوظبي تطلق نظاما مدعوما بالذكاء الاصطناعي لمعالجة المستندات وتبسيط إجراءات التخليص الجمركي.",
-          "src_ar": "وام",
-          "en": "Abu Dhabi Customs launches an AI-powered system to process documents and simplify customs clearance.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "روسيا تقول إن ضربة واسعة استهدفت منشآت عسكرية ومنشآت للطاقة والنقل في كييف ومناطق أخرى من أوكرانيا.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Russia says a large-scale strike targeted military, energy and transport facilities in Kyiv and elsewhere in Ukraine.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "مجمع ناصر الطبي يقول إن سبعة أشخاص، معظمهم نساء وأطفال، أصيبوا في قصف إسرائيلي طال خيمة للنازحين في مواصي خان يونس.",
+          "ar": "مجلس الأمن يعقد جلسة لمناقشة تمديد العقوبات على السودان وسط معارضة من روسيا والصين.",
           "src_ar": "الجزيرة",
-          "en": "Nasser Medical Complex says seven people, mostly women and children, were injured in an Israeli strike on a tent for displaced people in Al-Mawasi, Khan Younis.",
+          "en": "The UN Security Council is due to discuss extending sanctions on Sudan amid opposition from Russia and China.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مسؤول عسكري يمني يقول إن القوات الحكومية أحبطت محاولة للحوثيين لاقتحام مدينة تعز.",
+          "src_ar": "الجزيرة",
+          "en": "A Yemeni military official says government forces thwarted a Houthi attempt to enter the city of Taiz.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,10 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اتفاق لتطوير منشأة لصيانة الطائرات في دبي الجنوب بقيمة 230 مليون درهم، ومن المقرر افتتاحها في 2029.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A deal has been signed to develop an AED 230 million aircraft maintenance facility in Dubai South, scheduled to open in 2029.",
-          "src_en": "Emarat Al Youm"
+          "ar": "إعمار العقارية تتلقى طلبات قبول لعرضها النقدي تمثل أكثر من 16.83% من رأسمال إعمار للتطوير.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Emaar Properties receives acceptances for its cash offer representing more than 16.83% of Emaar Development’s share capital.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "مشغل شبكة الكهرباء في تكساس يقول إن الطلب على الكهرباء قد يصل إلى ثلاثة أمثاله خلال ثماني سنوات مع توسع مراكز البيانات.",
+          "src_ar": "رويترز",
+          "en": "Texas’s grid operator says power demand could triple over eight years as data centers expand.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,10 +48,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مدرب يابلونك يقول إن خروج محمد صلاح لاعب طرابزون سبور أتاح له تجربة تغييرات تكتيكية خلال مواجهة الفريقين.",
-          "src_ar": "يلا كورة",
-          "en": "Jablonec’s coach says Trabzonspor’s Mohamed Salah coming off gave him a chance to try tactical changes during the match.",
-          "src_en": "Yallakora"
+          "ar": "الرئيس الأميركي دونالد ترامب يوقع قانونا يتيح إنشاء منظمات جديدة للملاكمة الاحترافية تعمل إلى جانب الهيئات التقليدية.",
+          "src_ar": "رويترز",
+          "en": "US President Donald Trump signs a law allowing new professional boxing organizations to operate alongside traditional sanctioning bodies.",
+          "src_en": "Reuters"
         }
       ]
     }
