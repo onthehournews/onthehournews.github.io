@@ -1,26 +1,26 @@
 {
-  "id": "2026-12-11T07:00",
+  "id": "2026-12-11T08:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية الفرنسي يدعو الصين إلى المساعدة في تجنب التصعيد في حرب أوكرانيا.",
-          "src_ar": "العربية",
-          "en": "France’s foreign minister urges China to help prevent escalation in the war in Ukraine.",
-          "src_en": "Al Arabiya"
+          "ar": "التحالف بقيادة السعودية يقول إنه اعترض ودمر طائرتين مسيرتين أطلقهما الحوثيون باتجاه منطقة الرياض وجنوب المملكة.",
+          "src_ar": "الجزيرة، سكاي نيوز عربية، العربية",
+          "en": "The Saudi-led coalition says it intercepted and destroyed two drones launched by the Houthis toward the Riyadh region and southern Saudi Arabia.",
+          "src_en": "Al Jazeera, Sky News Arabia, Al Arabiya"
         },
         {
-          "ar": "رئيس مجلس السيادة السوداني عبد الفتاح البرهان يقول إن حكومته لا تعارض الهدنة، لكنها تخشى استغلالها لتحقيق أهداف عسكرية.",
+          "ar": "مجلس السلام الخاص بغزة يقول إنه يتطلع إلى مواصلة تنفيذ خطة الرئيس الأميركي دونالد ترامب للسلام.",
           "src_ar": "الجزيرة",
-          "en": "Sudan’s sovereign council chief Abdel Fattah al-Burhan says his government is open to a truce but fears it could be used to achieve military objectives.",
+          "en": "The Gaza Board of Peace says it looks forward to continuing to implement US President Donald Trump’s peace plan.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -30,15 +30,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العقود الآجلة للخام الأميركي تتراجع 2% خلال التداولات إلى 80.24 دولارا للبرميل.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US crude futures fall 2% during trading to $80.24 a barrel.",
-          "src_en": "CNBC Arabia"
+          "ar": "بيانات تريب دوت كوم تظهر أن حجوزات تذاكر درجة رجال الأعمال في الإمارات زادت إلى أكثر من الضعف في النصف الأول من 2026.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Business-class flight bookings in the UAE more than doubled in the first half of 2026, Trip.com data shows.",
+          "src_en": "Emarat Al Youm"
         },
         {
-          "ar": "شركة كارنيفال للرحلات البحرية توافق على دفع غرامة مدنية قدرها 10.1 مليون دولار بسبب مخالفات تتعلق بتلوث المياه، بحسب وزارة العدل الأميركية.",
+          "ar": "مفاوضات بين شركة بورتر إيرلاينز الكندية وطياريها تحرز تقدما قد يجنب الشركة إضرابا.",
           "src_ar": "رويترز",
-          "en": "Cruise operator Carnival agrees to pay a $10.1 million civil penalty over water pollution violations, the US Justice Department says.",
+          "en": "Canada’s Porter Airlines and its pilots make progress in talks that could avert a strike.",
           "src_en": "Reuters"
         }
       ]
@@ -48,9 +48,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لاعب غزل المحلة أحمد العش يعتذر لجماهير الأهلي عما بدر منه خلال مباراة الفريقين في الدوري المصري.",
+          "ar": "لاعب الأهلي عمر الساعي ينسب تألقه أمام غزل المحلة إلى العمل الجماعي ويقول إن فريقه استعد جيدا للمباراة.",
           "src_ar": "يلا كورة",
-          "en": "Ghazl El Mahalla player Ahmed El Ash apologizes to Al Ahly fans for his conduct during the teams’ Egyptian league match.",
+          "en": "Al Ahly’s Omar El Saai credits teamwork for his performance against Ghazl El Mahalla and says his side prepared well for the match.",
           "src_en": "Yallakora"
         }
       ]
