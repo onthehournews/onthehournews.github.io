@@ -1,27 +1,33 @@
 {
-  "id": "2026-12-11T12:00",
+  "id": "2026-12-11T13:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وكالة الإمارات للمساعدات الدولية تخصص 30 مليون دولار لدعم خدمات المياه والصحة والحماية للمجتمعات المتضررة من الأزمات والكوارث في شرق أفريقيا.",
-          "src_ar": "وام",
-          "en": "The UAE Aid Agency allocates $30 million for water, health and protection services for communities affected by crises and disasters in East Africa.",
-          "src_en": "WAM"
+          "ar": "حريق يندلع في مركز تجاري بمنطقة التجمع الخامس شرقي القاهرة.",
+          "src_ar": "العربية مصر",
+          "en": "A fire breaks out at a shopping center in the Fifth Settlement in eastern Cairo.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مجلس إدارة مبادلة للاستثمار يستعرض تقدم خطة استخدام الذكاء الاصطناعي في أنشطة الشركة الاستثمارية والمؤسسية.",
-          "src_ar": "وام",
-          "en": "Mubadala Investment Company’s board reviews progress on its plan to use AI in investment and corporate operations.",
-          "src_en": "WAM"
+          "ar": "أوكرانيا تقول إن قصفا روسيا تسبب في حريق بمحطة طاقة في خيرسون.",
+          "src_ar": "العربية",
+          "en": "Ukraine says Russian shelling caused a fire at an energy facility in Kherson.",
+          "src_en": "Al Arabiya"
+        },
+        {
+          "ar": "الأمين العام للأمم المتحدة يرحب باتفاق زعيمي القبارصة اليونانيين والأتراك على فتح معبرين جديدين.",
+          "src_ar": "رويترز",
+          "en": "The UN secretary-general welcomes an agreement between Greek Cypriot and Turkish Cypriot leaders to open two new crossings.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -30,16 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الدولار يرتفع نحو 0.6% أمام الجنيه المصري خلال الأسبوع، بحسب بيانات البنك المركزي المصري.",
-          "src_ar": "العربية مصر",
-          "en": "The dollar rises about 0.6% against the Egyptian pound over the week, according to Egypt’s central bank.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "استثمارات بنوك الإمارات ترتفع 16% على أساس سنوي إلى 965.8 مليار درهم بنهاية أكتوبر، بحسب بيانات المصرف المركزي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "UAE bank investments rise 16% year on year to AED 965.8 billion at the end of October, according to central bank data.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "غولدمان ساكس يتوقع استمرار تراجع أسعار شحن ناقلات النفط الخام في 2027 مع بقائها عند أكثر من مثلي متوسطاتها التاريخية.",
-          "src_ar": "سي إن بي سي عربية، العربية بزنس",
-          "en": "Goldman Sachs expects crude oil tanker freight rates to keep falling in 2027 but remain more than twice their historical averages.",
-          "src_en": "CNBC Arabia, Al Arabiya Business"
+          "ar": "الاقتصاد البريطاني يسجل نموا صفريا في أكتوبر.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The UK economy records no growth in October.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -48,10 +54,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أبوظبي تستضيف السبت النسخة الـ34 من كأس رئيس الدولة للخيول العربية الأصيلة، وتشمل سبعة أشواط بجوائز إجمالية قدرها 10.8 مليون درهم.",
-          "src_ar": "وام",
-          "en": "Abu Dhabi hosts the 34th UAE President’s Cup for Purebred Arabian Horses on Saturday, with seven races and AED 10.8 million in total prizes.",
-          "src_en": "WAM"
+          "ar": "برشلونة يدرس إعارة المهاجم المصري حمزة عبد الكريم في فترة الانتقالات الشتوية، بحسب يلا كورة.",
+          "src_ar": "يلا كورة",
+          "en": "Barcelona are considering loaning out Egyptian forward Hamza Abdelkarim in the winter transfer window, Yallakora reports.",
+          "src_en": "Yallakora"
         }
       ]
     }
