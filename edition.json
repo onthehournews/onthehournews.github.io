@@ -1,44 +1,32 @@
 {
-  "id": "2026-12-11T22:00",
+  "id": "2026-12-11T23:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ترمب يقول إن بوتين وافق على هدنتين في أوكرانيا من 31 ديسمبر إلى 2 يناير ومن 6 إلى 8 يناير، ويعلن استكمال ترتيبات تبادل 3404 أسرى بين البلدين. ولم تعلن كييف موافقتها على الهدنتين حتى الآن.",
-          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية، رويترز",
-          "en": "Trump says Putin agreed to two pauses in fighting in Ukraine, from 31 December to 2 January and from 6 to 8 January. He says arrangements were finalised to exchange 3,404 prisoners between the two countries. Kyiv has yet to publicly confirm its acceptance of the two pauses.",
-          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia, Reuters"
+          "ar": "شركة حفيت للقطارات تعلن إنجاز 60% من مشروع الربط السككي بين الإمارات وعُمان.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Hafeet Rail says the railway project linking the UAE and Oman is 60% complete.",
+          "src_en": "Emarat Al Youm"
         },
         {
-          "ar": "وزارة الصحة المصرية تقول إنها فحصت نحو 25.8 مليون مواطن ضمن مبادرة الكشف المبكر عن الأمراض المزمنة والاعتلال الكلوي منذ إطلاقها في سبتمبر 2021.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Health Ministry says it has screened about 25.8 million people for chronic disease and kidney disease since launching its early detection initiative in September 2021.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزيرا خارجية الإمارات والبحرين يبحثان هاتفياً العلاقات الثنائية والتطورات الإقليمية وجهود تعزيز الأمن والاستقرار.",
+          "src_ar": "وام",
+          "en": "The UAE and Bahraini foreign ministers discuss bilateral ties, regional developments and efforts to strengthen security and stability in a phone call.",
+          "src_en": "WAM"
         },
         {
-          "ar": "وزير النقل المصري كامل الوزير يتفقد مجرى نهر الكونغو لبحث التعاون في تطوير الملاحة النهرية وتأهيل الموانئ والممرات الملاحية.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Transport Minister Kamel El-Wazir inspects the Congo River to explore cooperation on river navigation and on upgrading ports and waterways.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "رئيس الإمارات ونائباه يهنئون غادي آيزنكوت بمناسبة أدائه اليمين رئيساً لوزراء إسرائيل.",
-          "src_ar": "وام، سكاي نيوز عربية",
-          "en": "The UAE president and his two deputies congratulate Gadi Eisenkot on being sworn in as Israel's prime minister.",
-          "src_en": "WAM, Sky News Arabia"
-        },
-        {
-          "ar": "مجلس الشيوخ الأميركي يصوّت بأغلبية 85 مقابل 14 لإنهاء النقاش حول مشروع قانون تمويل الحكومة، متجاوزاً عقبة إجرائية من دون إقرار المشروع نهائياً.",
+          "ar": "الأمم المتحدة تحذر من تفاقم الأزمة الإنسانية في تعز باليمن، وتقول إن حركة الشاحنات تراجعت 80% منذ أكتوبر وسط قيود على وصول الإمدادات.",
           "src_ar": "الجزيرة",
-          "en": "The US Senate votes 85–14 to end debate on a government funding bill, clearing a procedural hurdle without giving the bill final approval.",
+          "en": "The UN warns that the humanitarian crisis in Yemen's Taiz is worsening and says truck traffic has dropped 80% since October amid restrictions on supplies reaching the city.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,10 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "إنتاج الحبوب في المملكة المتحدة يتراجع إلى أدنى مستوى في أكثر من 40 عاماً في 2026، بعد موجات حر وجفاف.",
-          "src_ar": "العربية بزنس",
-          "en": "UK cereal production falls to its lowest level in more than 40 years in 2026, following heatwaves and drought.",
-          "src_en": "Al Arabiya Business"
+          "ar": "دبلوماسيان برازيليان يقولان لرويترز إن البرازيل تقود معارضة مقترحات أميركية بشأن الطاقة والتجارة قبيل قمة مجموعة العشرين.",
+          "src_ar": "رويترز",
+          "en": "Two Brazilian diplomats tell Reuters that Brazil is leading opposition to US energy and trade proposals ahead of the G20 summit.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -60,9 +48,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عدي الدباغ ومحمد حمد ومحمد السيد ومحمد إسماعيل يشاركون في التدريبات الجماعية للزمالك قبل مواجهة سموحة في الدوري المصري الممتاز.",
+          "ar": "منتخب تونس يتأهل إلى بطولة العالم لكرة اليد للسيدات 2027 بعد فوزه على مصر 26-24 برميات الترجيح، عقب انتهاء الوقت الأصلي بالتعادل 22-22.",
+          "src_ar": "في الجول",
+          "en": "Tunisia qualifies for the 2027 Women's World Handball Championship after beating Egypt 26-24 on penalties following a 22-22 draw in regulation.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "مصدر في المقاولون العرب يقول ليلا كورة إن باسم علي سيتولى منصب مدير الكرة بالنادي خلفاً لطلعت محرم، الذي تولى تدريب الفريق الأول.",
           "src_ar": "يلا كورة",
-          "en": "Oday Dabbagh, Mohamed Hamd, Mohamed El Sayed and Mohamed Ismail take part in Zamalek's team training ahead of the Egyptian Premier League match against Smouha.",
+          "en": "An Arab Contractors club source tells Yallakora that Bassem Ali will take over as director of football from Talaat Moharram, who has become first-team coach.",
           "src_en": "Yallakora"
         }
       ]
