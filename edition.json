@@ -1,32 +1,26 @@
 {
-  "id": "2026-12-11T14:00",
+  "id": "2026-12-11T15:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الحكومة الإيرانية تعلن السبت عطلة رسمية بهدف توفير الطاقة.",
-          "src_ar": "العربية، سكاي نيوز عربية",
-          "en": "Iran’s government declares Saturday a public holiday to save energy.",
-          "src_en": "Al Arabiya, Sky News Arabia"
+          "ar": "نتائج الفصل الدراسي الأول للصفوف من الثالث إلى الثاني عشر في الإمارات تصدر من 4 إلى 6 يناير.",
+          "src_ar": "الإمارات اليوم",
+          "en": "First-term results for grades 3 through 12 in the UAE are due to be released from January 4 to 6.",
+          "src_en": "Emarat Al Youm"
         },
         {
-          "ar": "الإمارات تصدر مرسوما بقانون اتحادي يعدل بعض أحكام قانون الإجراءات الضريبية.",
-          "src_ar": "وام",
-          "en": "The UAE issues a federal decree-law amending some provisions of its tax procedures law.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "الخارجية الصينية تقول إن الرئيس شي جين بينغ سيزور ميامي من 13 إلى 16 ديسمبر لحضور قمة مجموعة العشرين.",
+          "ar": "مجلس الشيوخ الأميركي يقر مشروع قانون بشأن سلامة الطيران.",
           "src_ar": "رويترز",
-          "en": "China’s foreign ministry says President Xi Jinping will visit Miami from December 13 to 16 to attend the G20 summit.",
+          "en": "The US Senate approves an aviation safety bill.",
           "src_en": "Reuters"
         }
       ]
@@ -36,16 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "نيسان تعتزم استثمار 1.4 مليار دولار في مصانعها الأميركية حتى 2030 لتحديثها وإنتاج طرازات جديدة تشمل سيارات هجينة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Nissan plans to invest $1.4 billion in its US plants through 2030 to modernize them and produce new models, including hybrids.",
-          "src_en": "CNBC Arabia"
+          "ar": "شركة إديسون الإيطالية تقول إنها ستتسلم شحنة من الغاز الطبيعي المسال من قطر للطاقة الأسبوع المقبل.",
+          "src_ar": "رويترز",
+          "en": "Italy’s Edison says it will receive a liquefied natural gas cargo from QatarEnergy next week.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "وكالة الطاقة الدولية تخفض توقعاتها لإمدادات النفط العالمية في 2027 بمقدار 1.3 مليون برميل يوميا إلى 106.9 مليون برميل يوميا.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The International Energy Agency cuts its 2027 global oil supply forecast by 1.3 million barrels a day to 106.9 million.",
-          "src_en": "CNBC Arabia"
+          "ar": "ريلاينس توافق على دفع 1.77 مليار دولار للحكومة الهندية لتسوية نزاع بشأن انتقال الغاز بين الحقول.",
+          "src_ar": "رويترز",
+          "en": "Reliance agrees to pay the Indian government $1.77 billion to settle a dispute over gas migration between fields.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,9 +48,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "منتخب مصر لسيدات كرة اليد يواجه تونس في مباراة تحديد المركز الخامس ببطولة أفريقيا، والفائز يحجز آخر بطاقة أفريقية إلى بطولة العالم.",
+          "ar": "الزمالك ينفي أنه طلب عدم إسناد مبارياته إلى الحكم أمين عمر.",
           "src_ar": "يلا كورة",
-          "en": "Egypt face Tunisia in the African Women’s Handball Championship fifth-place match, with the winner taking Africa’s final spot at the World Championship.",
+          "en": "Zamalek denies asking for referee Amin Omar to be kept off its matches.",
           "src_en": "Yallakora"
         }
       ]
