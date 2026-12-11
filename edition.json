@@ -1,45 +1,39 @@
 {
-  "id": "2026-12-11T18:00",
+  "id": "2026-12-11T19:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "بعثة أثرية مصرية ألمانية تكتشف حجرة الدفن الأصلية للملك ساحورع داخل هرمه بمنطقة أبوصير بعد 4500 عام من الغموض.",
+          "ar": "مصرع شخص إثر انهيار سقف داخل عقار قديم بمنطقة أبو قير شرقي الإسكندرية.",
           "src_ar": "العربية مصر",
-          "en": "A joint Egyptian-German archaeological mission uncovers the original burial chamber of King Sahure inside his pyramid at Abusir after 4,500 years of mystery.",
+          "en": "One person is killed after a ceiling collapses inside an old building in Abu Qir, eastern Alexandria.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "كاميرا الجزيرة ترصد سفناً متوقفة في المياه الإقليمية الإيرانية بمضيق هرمز وسط تصاعد التوتر مع الولايات المتحدة.",
+          "ar": "منظمة الأمم المتحدة للسياحة تختار قرية شيص في الشارقة ضمن قائمة أفضل القرى السياحية لعام 2026.",
+          "src_ar": "وام، الإمارات اليوم",
+          "en": "UN Tourism names Shees in Sharjah one of its Best Tourism Villages for 2026.",
+          "src_en": "WAM, Emarat Al Youm"
+        },
+        {
+          "ar": "مسؤول أوكراني يقول إن 20 شخصاً على الأقل قُتلوا في ضربة روسية استهدفت حافلة في زابوريجيا جنوبي أوكرانيا.",
+          "src_ar": "العربية، سكاي نيوز عربية",
+          "en": "A Ukrainian official says at least 20 people were killed in a Russian strike on a bus in Zaporizhzhia, southern Ukraine.",
+          "src_en": "Al Arabiya, Sky News Arabia"
+        },
+        {
+          "ar": "الجزيرة تفيد بنزوح أكثر من 60 ألف شخص خلال أسبوع إلى الدمازين بولاية النيل الأزرق السودانية، وسط نقص حاد في المياه والغذاء والمأوى.",
           "src_ar": "الجزيرة",
-          "en": "Al Jazeera's camera spots ships stationary in Iranian territorial waters in the Strait of Hormuz amid rising tension with the United States.",
+          "en": "Al Jazeera reports that more than 60,000 people have been displaced to Damazin in Sudan's Blue Nile state in a week, amid severe shortages of water, food and shelter.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "التحالف يعلن اعتراض وتدمير طائرة مسيّرة أطلقها الحوثيون باتجاه المنطقة الغربية في السعودية.",
-          "src_ar": "سكاي نيوز عربية، العربية",
-          "en": "The coalition announces the interception and destruction of a drone launched by the Houthis toward Saudi Arabia's western region.",
-          "src_en": "Sky News Arabia, Al Arabiya"
-        },
-        {
-          "ar": "نيابة عن رئيس الدولة، ولي عهد أبوظبي يرأس وفد الإمارات للمشاركة في أعمال قمة مجموعة العشرين بالولايات المتحدة.",
-          "src_ar": "وام",
-          "en": "On behalf of the UAE President, the Crown Prince of Abu Dhabi leads the UAE delegation to the G20 summit in the United States.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "مقتل أربعة أشخاص في انفجار سيارة وسط كييف، والادعاء العام يتعامل مع الحادث كعمل إرهابي. ونقلت وكالة فرانس برس عن مصادرها أن ثلاثة من القتلى مسؤولون عسكريون أوكرانيون كبار.",
-          "src_ar": "العربية، سكاي نيوز عربية، الجزيرة",
-          "en": "Four people are killed in a car explosion in central Kyiv. Prosecutors are treating it as an act of terrorism. AFP, citing sources, reported that three of those killed were senior Ukrainian military officials.",
-          "src_en": "Al Arabiya, Sky News Arabia, Al Jazeera"
         }
       ]
     },
@@ -48,10 +42,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "منظمة التجارة العالمية تتوقع أن تظل تجارة السلع العالمية قوية حتى نهاية العام مدعومة بارتفاع طلبيات التصدير.",
-          "src_ar": "رويترز، العربية",
-          "en": "The World Trade Organization expects global goods trade to remain strong through the end of the year, supported by rising export orders.",
-          "src_en": "Reuters, Al Arabiya"
+          "ar": "جهاد أزعور، المسؤول الإقليمي في صندوق النقد الدولي، يقول إن التعاون مع مصر سيستمر بعد انتهاء البرنامج التمويلي، ويحدد الاستقرار الاقتصادي وتمكين القطاع الخاص وخفض الدين العام أولويات للمرحلة المقبلة.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "IMF regional director Jihad Azour says cooperation with Egypt will continue after its financing programme ends. He identifies economic stability, a stronger private sector and lower public debt as priorities.",
+          "src_en": "Asharq Bloomberg"
         }
       ]
     },
@@ -60,10 +54,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الاتحاد الأفريقي لكرة القدم «كاف» يعلن إقامة 3 حفلات افتتاح في كينيا وتنزانيا وأوغندا، الدول المستضيفة لكأس أمم أفريقيا 2027، في سابقة هي الأولى بتاريخ البطولة.",
-          "src_ar": "في الجول، يلا كورة",
-          "en": "The Confederation of African Football (CAF) announces three opening ceremonies in Kenya, Tanzania and Uganda, the hosts of the 2027 Africa Cup of Nations, a first in the tournament's history.",
-          "src_en": "FilGoal, Yallakora"
+          "ar": "الإسماعيلي يدخل منطقة الهبوط في دوري المحترفين المصري بعد خسارته 2-1 أمام كهرباء الإسماعيلية في الجولة الـ16.",
+          "src_ar": "يلا كورة",
+          "en": "Ismaily drops into the relegation zone in Egypt's second tier after losing 2-1 to Kahraba Ismailia in round 16.",
+          "src_en": "Yallakora"
         }
       ]
     }
