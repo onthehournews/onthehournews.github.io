@@ -1,27 +1,27 @@
 {
-  "id": "2026-12-11T16:00",
+  "id": "2026-12-11T17:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وكالة الإمارات للفضاء تكشف أولى صور القمر الاصطناعي العربي 813 وتنضم إلى تحالف الفضاء من أجل المحيطات.",
-          "src_ar": "وام",
-          "en": "The UAE Space Agency releases the first images from Arab Satellite 813 and joins the Space4Ocean Alliance.",
-          "src_en": "WAM"
+          "ar": "وزارة العمل المصرية تحذر من صفحات تنتحل صفتها وتروج لإعلانات وظائف ومنح وهمية.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt’s Ministry of Labour warns of pages impersonating it and advertising fake jobs and grants.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "هيومن رايتس ووتش تدعو إلى التحقيق في قصف الجيش الإثيوبي وحلفائه بلدتين في تيغراي باعتباره جرائم حرب محتملة.",
-          "src_ar": "رويترز",
-          "en": "Human Rights Watch calls for shelling of two Tigray towns by Ethiopia’s army and allied forces to be investigated as possible war crimes.",
-          "src_en": "Reuters"
+          "ar": "ولي العهد السعودي محمد بن سلمان يلغي مشاركته في قمة مجموعة العشرين، ووزير الخارجية يرأس وفد المملكة، بحسب مسؤول سعودي.",
+          "src_ar": "العربية، رويترز",
+          "en": "Saudi Crown Prince Mohammed bin Salman will skip the G20 summit, and the foreign minister will lead the Saudi delegation, a Saudi official says.",
+          "src_en": "Al Arabiya, Reuters"
         }
       ]
     },
@@ -30,10 +30,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شركة بتروجت المصرية تفوز بعقد قيمته نحو 125 مليون دولار لبناء منصة بحرية لإنتاج الغاز.",
-          "src_ar": "الشرق بلومبرغ",
-          "en": "Egypt’s Petrojet wins a contract worth about $125 million to build an offshore gas production platform.",
-          "src_en": "Asharq Bloomberg"
+          "ar": "التضخم في فرنسا يتباطأ إلى 3.1% على أساس سنوي في نوفمبر من 3.7% في أكتوبر، وفق مؤشر أسعار المستهلكين المنسق أوروبيا.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "France’s annual inflation slows to 3.1% in November from 3.7% in October, measured by the EU-harmonized consumer price index.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -42,10 +42,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مانشستر يونايتد يوافق على خوض مباريات ودية في فيتنام صيف 2027، بحسب ذا أثليتك.",
-          "src_ar": "في الجول",
-          "en": "Manchester United have agreed to play preseason friendlies in Vietnam in summer 2027, according to The Athletic.",
-          "src_en": "FilGoal"
+          "ar": "الأهلي يعلن استمرار سامي قمصان مديرا فنيا للفريق الأول لكرة القدم حتى نهاية الموسم.",
+          "src_ar": "في الجول، بي إن سبورتس، العربية مصر",
+          "en": "Al Ahly confirm that Sami Komsan will remain head coach of the men’s first team until the end of the season.",
+          "src_en": "FilGoal, beIN Sports, Al Arabiya Egypt"
+        },
+        {
+          "ar": "ياسر إدريس، رئيس اللجنة الأولمبية المصرية، يجتمع مع قيادات أولمبية أفريقية لمناقشة الاستعدادات لدورة الألعاب الأفريقية 2027 في مصر.",
+          "src_ar": "يلا كورة",
+          "en": "Egyptian Olympic Committee president Yasser Idris meets African Olympic officials to discuss preparations for the 2027 African Games in Egypt.",
+          "src_en": "Yallakora"
         }
       ]
     }
