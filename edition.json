@@ -1,32 +1,32 @@
 {
-  "id": "2026-12-11T09:00",
+  "id": "2026-12-11T10:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "السلطات الروسية تقول إن هجمات بطائرات مسيرة تسببت في حريق قرب ميناء أوست لوغا.",
+          "ar": "جمارك أبوظبي تطلق نظاما مدعوما بالذكاء الاصطناعي لمعالجة المستندات وتبسيط إجراءات التخليص الجمركي.",
+          "src_ar": "وام",
+          "en": "Abu Dhabi Customs launches an AI-powered system to process documents and simplify customs clearance.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "روسيا تقول إن ضربة واسعة استهدفت منشآت عسكرية ومنشآت للطاقة والنقل في كييف ومناطق أخرى من أوكرانيا.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Russian authorities say drone attacks caused a fire near the port of Ust-Luga.",
+          "en": "Russia says a large-scale strike targeted military, energy and transport facilities in Kyiv and elsewhere in Ukraine.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "رئيس الوزراء التايلاندي أنوتين تشارنفيراكول يتجاوز تصويتا لحجب الثقة بدعم 346 من أصل 499 عضوا في مجلس النواب.",
-          "src_ar": "رويترز",
-          "en": "Thai Prime Minister Anutin Charnvirakul survives a no-confidence vote with the backing of 346 of the 499 members of the lower house.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "القاضية الجنوب أفريقية نافي بيلاي تتسلم جائزة نوبل للسلام لعام 2026 في أوسلو.",
+          "ar": "مجمع ناصر الطبي يقول إن سبعة أشخاص، معظمهم نساء وأطفال، أصيبوا في قصف إسرائيلي طال خيمة للنازحين في مواصي خان يونس.",
           "src_ar": "الجزيرة",
-          "en": "South African judge Navi Pillay receives the 2026 Nobel Peace Prize in Oslo.",
+          "en": "Nasser Medical Complex says seven people, mostly women and children, were injured in an Israeli strike on a tent for displaced people in Al-Mawasi, Khan Younis.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,16 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تعاونية الاتحاد تخصص 100 مليون درهم لتوسعة اتحاد مول.",
+          "ar": "اتفاق لتطوير منشأة لصيانة الطائرات في دبي الجنوب بقيمة 230 مليون درهم، ومن المقرر افتتاحها في 2029.",
           "src_ar": "الإمارات اليوم",
-          "en": "Union Coop is investing AED 100 million to expand Etihad Mall.",
+          "en": "A deal has been signed to develop an AED 230 million aircraft maintenance facility in Dubai South, scheduled to open in 2029.",
           "src_en": "Emarat Al Youm"
-        },
-        {
-          "ar": "الذهب يتراجع 0.8% إلى 3650.79 دولارا للأونصة، مسجلا أدنى مستوى منذ 4 ديسمبر.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Gold falls 0.8% to $3,650.79 an ounce, its lowest level since December 4.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -54,9 +48,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الرجاء المغربي يتوصل إلى اتفاق مبدئي لتجديد عقدي أيوب العملود وآدم النفاتي.",
+          "ar": "مدرب يابلونك يقول إن خروج محمد صلاح لاعب طرابزون سبور أتاح له تجربة تغييرات تكتيكية خلال مواجهة الفريقين.",
           "src_ar": "يلا كورة",
-          "en": "Morocco’s Raja Casablanca reaches a preliminary agreement to renew the contracts of Ayoub El Amloud and Adam Ennafati.",
+          "en": "Jablonec’s coach says Trabzonspor’s Mohamed Salah coming off gave him a chance to try tactical changes during the match.",
           "src_en": "Yallakora"
         }
       ]
