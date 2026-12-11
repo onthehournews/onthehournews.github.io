@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-11T21:00",
+  "id": "2026-12-11T22:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزارة الداخلية المصرية تعلن توسيع منظومة الرادارات لتشمل 9 طرق ومحاور رئيسية لرصد تجاوزات السرعة ومخالفات سيارات النقل.",
+          "ar": "ترمب يقول إن بوتين وافق على هدنتين في أوكرانيا من 31 ديسمبر إلى 2 يناير ومن 6 إلى 8 يناير، ويعلن استكمال ترتيبات تبادل 3404 أسرى بين البلدين. ولم تعلن كييف موافقتها على الهدنتين حتى الآن.",
+          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية، رويترز",
+          "en": "Trump says Putin agreed to two pauses in fighting in Ukraine, from 31 December to 2 January and from 6 to 8 January. He says arrangements were finalised to exchange 3,404 prisoners between the two countries. Kyiv has yet to publicly confirm its acceptance of the two pauses.",
+          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia, Reuters"
+        },
+        {
+          "ar": "وزارة الصحة المصرية تقول إنها فحصت نحو 25.8 مليون مواطن ضمن مبادرة الكشف المبكر عن الأمراض المزمنة والاعتلال الكلوي منذ إطلاقها في سبتمبر 2021.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Interior Ministry says it has expanded radar monitoring to nine major roads and corridors to detect speeding and truck lane violations.",
+          "en": "Egypt's Health Ministry says it has screened about 25.8 million people for chronic disease and kidney disease since launching its early detection initiative in September 2021.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "اللجنة المصرية في غزة تعلن استعدادها لتوفير خيام للأسر المقيمة في مبانٍ مهددة بالانهيار وتدعوها إلى إخلائها.",
+          "ar": "وزير النقل المصري كامل الوزير يتفقد مجرى نهر الكونغو لبحث التعاون في تطوير الملاحة النهرية وتأهيل الموانئ والممرات الملاحية.",
           "src_ar": "العربية مصر",
-          "en": "The Egyptian Committee in Gaza says it is ready to provide tents to families living in buildings at risk of collapse and urges them to evacuate.",
+          "en": "Egyptian Transport Minister Kamel El-Wazir inspects the Congo River to explore cooperation on river navigation and on upgrading ports and waterways.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "القيادة المركزية الأميركية تقول إنها غيرت مسار 170 سفينة تجارية منذ بدء الحصار الأميركي على إيران.",
-          "src_ar": "العربية، سكاي نيوز عربية",
-          "en": "US Central Command says it has redirected 170 commercial vessels since the start of the US blockade on Iran.",
-          "src_en": "Al Arabiya, Sky News Arabia"
+          "ar": "رئيس الإمارات ونائباه يهنئون غادي آيزنكوت بمناسبة أدائه اليمين رئيساً لوزراء إسرائيل.",
+          "src_ar": "وام، سكاي نيوز عربية",
+          "en": "The UAE president and his two deputies congratulate Gadi Eisenkot on being sworn in as Israel's prime minister.",
+          "src_en": "WAM, Sky News Arabia"
         },
         {
-          "ar": "80 من رؤساء الدول والحكومات يؤيدون إعلان أبوظبي بشأن المياه، الذي يحدد أهدافاً مشتركة للتعاون الدولي في هذا المجال.",
-          "src_ar": "وام",
-          "en": "Eighty heads of state and government endorse the Abu Dhabi Water Declaration, which sets shared goals for international cooperation on water.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "مجلس الأمن الدولي يوافق بالإجماع على تمديد نظام العقوبات على السودان شهرين.",
+          "ar": "مجلس الشيوخ الأميركي يصوّت بأغلبية 85 مقابل 14 لإنهاء النقاش حول مشروع قانون تمويل الحكومة، متجاوزاً عقبة إجرائية من دون إقرار المشروع نهائياً.",
           "src_ar": "الجزيرة",
-          "en": "The UN Security Council unanimously agrees to extend the Sudan sanctions regime for two months.",
+          "en": "The US Senate votes 85–14 to end debate on a government funding bill, clearing a procedural hurdle without giving the bill final approval.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,9 +48,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البرلمان الألماني يقر سقفاً لأسعار الوقود من المقرر أن يبدأ تطبيقه في يناير لمدة أربعة أشهر قابلة للتمديد.",
+          "ar": "إنتاج الحبوب في المملكة المتحدة يتراجع إلى أدنى مستوى في أكثر من 40 عاماً في 2026، بعد موجات حر وجفاف.",
           "src_ar": "العربية بزنس",
-          "en": "Germany's parliament approves a fuel price cap due to take effect in January for an initial four months, with an option to extend it.",
+          "en": "UK cereal production falls to its lowest level in more than 40 years in 2026, following heatwaves and drought.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -60,9 +60,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "معتمد جمال يجتمع بلاعبي الزمالك قبل المران ضمن استعدادات الفريق لمواجهة سموحة في الدوري المصري الممتاز.",
+          "ar": "عدي الدباغ ومحمد حمد ومحمد السيد ومحمد إسماعيل يشاركون في التدريبات الجماعية للزمالك قبل مواجهة سموحة في الدوري المصري الممتاز.",
           "src_ar": "يلا كورة",
-          "en": "Zamalek coach Moatamed Gamal meets with his players before training as the team prepares to face Smouha in the Egyptian Premier League.",
+          "en": "Oday Dabbagh, Mohamed Hamd, Mohamed El Sayed and Mohamed Ismail take part in Zamalek's team training ahead of the Egyptian Premier League match against Smouha.",
           "src_en": "Yallakora"
         }
       ]
