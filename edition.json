@@ -1,26 +1,26 @@
 {
-  "id": "2026-12-11T15:00",
+  "id": "2026-12-11T16:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نتائج الفصل الدراسي الأول للصفوف من الثالث إلى الثاني عشر في الإمارات تصدر من 4 إلى 6 يناير.",
-          "src_ar": "الإمارات اليوم",
-          "en": "First-term results for grades 3 through 12 in the UAE are due to be released from January 4 to 6.",
-          "src_en": "Emarat Al Youm"
+          "ar": "وكالة الإمارات للفضاء تكشف أولى صور القمر الاصطناعي العربي 813 وتنضم إلى تحالف الفضاء من أجل المحيطات.",
+          "src_ar": "وام",
+          "en": "The UAE Space Agency releases the first images from Arab Satellite 813 and joins the Space4Ocean Alliance.",
+          "src_en": "WAM"
         },
         {
-          "ar": "مجلس الشيوخ الأميركي يقر مشروع قانون بشأن سلامة الطيران.",
+          "ar": "هيومن رايتس ووتش تدعو إلى التحقيق في قصف الجيش الإثيوبي وحلفائه بلدتين في تيغراي باعتباره جرائم حرب محتملة.",
           "src_ar": "رويترز",
-          "en": "The US Senate approves an aviation safety bill.",
+          "en": "Human Rights Watch calls for shelling of two Tigray towns by Ethiopia’s army and allied forces to be investigated as possible war crimes.",
           "src_en": "Reuters"
         }
       ]
@@ -30,16 +30,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شركة إديسون الإيطالية تقول إنها ستتسلم شحنة من الغاز الطبيعي المسال من قطر للطاقة الأسبوع المقبل.",
-          "src_ar": "رويترز",
-          "en": "Italy’s Edison says it will receive a liquefied natural gas cargo from QatarEnergy next week.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "ريلاينس توافق على دفع 1.77 مليار دولار للحكومة الهندية لتسوية نزاع بشأن انتقال الغاز بين الحقول.",
-          "src_ar": "رويترز",
-          "en": "Reliance agrees to pay the Indian government $1.77 billion to settle a dispute over gas migration between fields.",
-          "src_en": "Reuters"
+          "ar": "شركة بتروجت المصرية تفوز بعقد قيمته نحو 125 مليون دولار لبناء منصة بحرية لإنتاج الغاز.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "Egypt’s Petrojet wins a contract worth about $125 million to build an offshore gas production platform.",
+          "src_en": "Asharq Bloomberg"
         }
       ]
     },
@@ -48,10 +42,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الزمالك ينفي أنه طلب عدم إسناد مبارياته إلى الحكم أمين عمر.",
-          "src_ar": "يلا كورة",
-          "en": "Zamalek denies asking for referee Amin Omar to be kept off its matches.",
-          "src_en": "Yallakora"
+          "ar": "مانشستر يونايتد يوافق على خوض مباريات ودية في فيتنام صيف 2027، بحسب ذا أثليتك.",
+          "src_ar": "في الجول",
+          "en": "Manchester United have agreed to play preseason friendlies in Vietnam in summer 2027, according to The Athletic.",
+          "src_en": "FilGoal"
         }
       ]
     }
