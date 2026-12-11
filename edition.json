@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-12T00:00",
+  "id": "2026-12-12T01:00",
   "date": {
     "ar": "السبت 12 ديسمبر 2026",
     "en": "Saturday 12 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "سقوط أجزاء من عقار سكني في سيدي بشر بالإسكندرية يتسبب في تلف خمس سيارات، وكان قد صدر قرار بترميم العقار.",
+          "ar": "الشرطة تستجيب لإطلاق نار في مركز إسلامي في ميلووكي بولاية ويسكونسن الأميركية. ونقلت شبكة إيه بي سي عن مسؤولين أن شخصاً قُتل وآخر أُصيب، وأن شخصاً ثانياً يُعتقد أنه مطلق النار قُتل أيضاً.",
+          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية",
+          "en": "Police respond to a shooting at an Islamic centre in Milwaukee, Wisconsin. ABC News cites officials as saying one person was killed, another injured, and a second person believed to be the gunman was also killed.",
+          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia"
+        },
+        {
+          "ar": "مصر تعزّي الصومال في ضحايا تحطم مروحية عسكرية صومالية، وتقول إن الحادث أسفر عن مقتل 13 شخصاً.",
           "src_ar": "العربية مصر",
-          "en": "Debris falling from a residential building in Alexandria's Sidi Bishr district damages five cars. A repair order had previously been issued for the building.",
+          "en": "Egypt offers condolences to Somalia after a Somali military helicopter crash that it says killed 13 people.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "انطلاق مهرجان ليوا الدولي 2027 في منطقة الظفرة بأبوظبي.",
-          "src_ar": "وام",
-          "en": "The 2027 Liwa International Festival opens in Abu Dhabi's Al Dhafra region.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "فايننشال تايمز تفيد بأن ترمب تحدث هاتفياً مع زيلينسكي بعد إعلان الرئيس الأميركي موافقة بوتين على هدنتين خلال الأعياد.",
-          "src_ar": "العربية، سكاي نيوز عربية",
-          "en": "The Financial Times reports that Trump spoke by phone with Zelensky after the US president announced Putin's agreement to two holiday truces.",
-          "src_en": "Al Arabiya, Sky News Arabia"
+          "ar": "رايان إير تقول إن خرقاً للبيانات كشف معلومات شخصية وأرقام حجوزات لنحو نصف مليون مسافر.",
+          "src_ar": "الجزيرة",
+          "en": "Ryanair says a data breach exposed personal information and booking references for about half a million passengers.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,10 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العقود الآجلة لخام برنت تهبط 6% لتستقر عند 84.77 دولار للبرميل عند التسوية.",
-          "src_ar": "سي إن بي سي عربية، سكاي نيوز عربية",
-          "en": "Brent crude futures fall 6% to settle at $84.77 a barrel.",
-          "src_en": "CNBC Arabia, Sky News Arabia"
+          "ar": "الواردات الأميركية من أشباه الموصلات ترتفع 2.2 مليار دولار في أكتوبر إلى مستوى قياسي عند 16.5 مليار دولار، بحسب بيانات مكتب الإحصاء الأميركي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US semiconductor imports rise by $2.2 billion in October to a record $16.5 billion, according to US Census Bureau data.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -48,10 +48,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الاتحاد يدرك التعادل في الدقائق الأخيرة أمام الأهلي، لينتهي ديربي جدة بالتعادل 1-1 في الدوري السعودي للمحترفين.",
-          "src_ar": "يلا كورة، في الجول، بي إن سبورتس",
-          "en": "Al Ittihad scores a late equaliser against Al Ahli as the Jeddah derby ends 1–1 in the Saudi Pro League.",
-          "src_en": "Yallakora, FilGoal, beIN Sports"
+          "ar": "الأهلي يفوز على سي إن إس إس من الكونغو الديمقراطية 93 مقابل 64 في مستهل مشواره ببطولة أفريقيا للأندية لكرة السلة للسيدات.",
+          "src_ar": "في الجول",
+          "en": "Al Ahly opens its Women's Basketball League Africa campaign with a 93–64 win over CNSS of the Democratic Republic of the Congo.",
+          "src_en": "FilGoal"
         }
       ]
     }
