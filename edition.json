@@ -1,27 +1,27 @@
 {
-  "id": "2026-12-12T02:00",
+  "id": "2026-12-12T03:00",
   "date": {
     "ar": "السبت 12 ديسمبر 2026",
     "en": "Saturday 12 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "13:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية المصري بدر عبد العاطي يبحث مع نظيره الإسرائيلي يائير لابيد الأوضاع في غزة والضفة الغربية، ويشدد على إتاحة وصول المساعدات إلى غزة.",
-          "src_ar": "الجزيرة",
-          "en": "Egyptian Foreign Minister Badr Abdelatty discusses Gaza and the West Bank with his Israeli counterpart, Yair Lapid, and calls for humanitarian aid to reach Gaza.",
-          "src_en": "Al Jazeera"
+          "ar": "شرطة ميلووكي تؤكد وفاة المشتبه به في إطلاق النار على مركز إسلامي، وتقول إن الهجوم أسفر عن مقتل شخص آخر وإصابة شخص، وإنها تعتقد أنه استهدف الجالية المسلمة في المدينة.",
+          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية",
+          "en": "Milwaukee police confirm the suspect in the Islamic centre shooting died. Police say the attack killed one other person and injured another, and they believe it targeted the city's Muslim community.",
+          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia"
         },
         {
-          "ar": "التحالف بقيادة السعودية يقول إن الدفاع الجوي اعترض ودمر صاروخين باليستيين أطلقهما الحوثيون باتجاه الرياض.",
-          "src_ar": "العربية، سكاي نيوز عربية",
-          "en": "The Saudi-led coalition says air defences intercepted and destroyed two ballistic missiles launched by the Houthis toward Riyadh.",
-          "src_en": "Al Arabiya, Sky News Arabia"
+          "ar": "زيلينسكي يقول إنه يؤيد المقترح الأميركي لوقف إطلاق النار خلال الأعياد، بعد اتصال هاتفي مع ترمب.",
+          "src_ar": "رويترز",
+          "en": "Zelensky says he supports the US proposal for a holiday ceasefire after a phone call with Trump.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -30,9 +30,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسهم ديل تتراجع مع تجدد المخاوف بشأن ارتباطها بشركة إن سكيل، التي أوقفت مؤقتاً العمل في مشروع مركز بيانات للذكاء الاصطناعي في ولاية فرجينيا الغربية بسبب صعوبات في التمويل.",
+          "ar": "سائقون يرفعون دعوى مقترحة بصفتها جماعية ضد أوبر في محكمة اتحادية أميركية، ويتهمون الشركة بتحميلهم مبالغ زائدة مقابل التأمين التجاري على السيارات.",
           "src_ar": "رويترز",
-          "en": "Dell shares fall amid renewed concern over its exposure to Nscale, which has temporarily paused work on a West Virginia AI data centre project as it seeks financing.",
+          "en": "Drivers file a proposed class action against Uber in US federal court, alleging that the company overcharges them for commercial auto insurance.",
           "src_en": "Reuters"
         }
       ]
@@ -42,10 +42,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الإسماعيلي يعلن رحيل مدربه أحمد عبد المنعم «كشري» وجهازه المعاون بعد الخسارة أمام كهرباء الإسماعيلية.",
-          "src_ar": "في الجول، العربية مصر، يلا كورة",
-          "en": "Ismaily announces the departure of coach Ahmed Abdel Moneim, known as Koshary, and his staff after the loss to Kahraba Ismailia.",
-          "src_en": "FilGoal, Al Arabiya Egypt, Yallakora"
+          "ar": "فروزينوني يفوز على أودينيزي 3-2 بهدف في الوقت بدل الضائع في الدوري الإيطالي، والمصري عمر فايد يعود للمشاركة بعد غيابه عن خمس مباريات.",
+          "src_ar": "في الجول",
+          "en": "Frosinone beats Udinese 3–2 with a stoppage-time winner in Serie A, as Egypt's Omar Fayed returns after missing five matches.",
+          "src_en": "FilGoal"
         }
       ]
     }
