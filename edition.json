@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-11T04:00",
+  "id": "2026-12-11T05:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مطار دبي الدولي يستعد لاستقبال 7 ملايين مسافر خلال ديسمبر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai International Airport expects to handle 7 million passengers in December.",
-          "src_en": "Emarat Al Youm"
-        },
-        {
-          "ar": "كندا تفرض عقوبات على خمسة أفراد إيرانيين وكيانين تديرهما الدولة، وتقول إنهم ضالعون في انتهاكات جسيمة لحقوق الإنسان.",
-          "src_ar": "الجزيرة",
-          "en": "Canada sanctions five Iranian individuals and two state-run entities over alleged serious human rights violations.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رئيسة المفوضية الأوروبية أورسولا فون دير لاين تقول إنها لا تعتزم الترشح لولاية ثالثة.",
+          "ar": "رواية «لا بريد إلى غزة» للكاتب الفلسطيني محمد جبعيتي تفوز بجائزة نجيب محفوظ للأدب التي تنظمها دار نشر الجامعة الأميركية بالقاهرة.",
           "src_ar": "رويترز",
-          "en": "European Commission President Ursula von der Leyen says she does not intend to seek a third term.",
+          "en": "Palestinian author Mohammed Jebaiti wins the Naguib Mahfouz Medal for Literature, organized by the American University in Cairo Press, for his novel No Mail to Gaza.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "إقامة دبي تتعاون مع ديل لتطوير بنيتها الرقمية وتعزيز استخدام الذكاء الاصطناعي والأمن السيبراني في الخدمات الحكومية.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai’s residency authority partners with Dell to improve its digital infrastructure, AI and cybersecurity for government services.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "جمعيات حقوقية تونسية تنظم وقفة في اليوم العالمي لحقوق الإنسان دفاعا عن ضحايا الاستبداد قبل الثورة.",
+          "src_ar": "الجزيرة",
+          "en": "Tunisian rights groups hold a Human Rights Day protest in support of victims of repression before the revolution.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,10 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "عجز الميزانية الأميركية يبلغ 587 مليار دولار في أول شهرين من السنة المالية 2027.",
-          "src_ar": "رويترز",
-          "en": "The US budget deficit reaches $587 billion in the first two months of fiscal year 2027.",
-          "src_en": "Reuters"
+          "ar": "مؤشر نيكاي الياباني يتراجع 1.7% في التعاملات المبكرة بعد موجة بيع في وول ستريت.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Japan’s Nikkei falls 1.7% in early trading after a Wall Street sell-off.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -48,10 +48,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "المغربي أمين عدلي، لاعب بورنموث، يكسر جزءا من إحدى أسنانه أثناء تسجيله أمام فيكتوريا بلزن.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Bournemouth’s Moroccan forward Amine Adli chips a tooth while scoring against Viktoria Plzen.",
-          "src_en": "beIN Sports"
+          "ar": "الأوزبكي جافوخير سينداروف يتوج بطلا للعالم في الشطرنج بعد فوزه على الهندي جوكش دوماراجو في جنيف بنتيجة 7.5 مقابل 5.5.",
+          "src_ar": "رويترز",
+          "en": "Uzbekistan’s Javokhir Sindarov wins the world chess championship in Geneva, beating India’s Gukesh Dommaraju 7.5 to 5.5.",
+          "src_en": "Reuters"
         }
       ]
     }
