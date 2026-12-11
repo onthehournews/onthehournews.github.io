@@ -1,26 +1,32 @@
 {
-  "id": "2026-12-11T08:00",
+  "id": "2026-12-11T09:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "التحالف بقيادة السعودية يقول إنه اعترض ودمر طائرتين مسيرتين أطلقهما الحوثيون باتجاه منطقة الرياض وجنوب المملكة.",
-          "src_ar": "الجزيرة، سكاي نيوز عربية، العربية",
-          "en": "The Saudi-led coalition says it intercepted and destroyed two drones launched by the Houthis toward the Riyadh region and southern Saudi Arabia.",
-          "src_en": "Al Jazeera, Sky News Arabia, Al Arabiya"
+          "ar": "السلطات الروسية تقول إن هجمات بطائرات مسيرة تسببت في حريق قرب ميناء أوست لوغا.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Russian authorities say drone attacks caused a fire near the port of Ust-Luga.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "مجلس السلام الخاص بغزة يقول إنه يتطلع إلى مواصلة تنفيذ خطة الرئيس الأميركي دونالد ترامب للسلام.",
+          "ar": "رئيس الوزراء التايلاندي أنوتين تشارنفيراكول يتجاوز تصويتا لحجب الثقة بدعم 346 من أصل 499 عضوا في مجلس النواب.",
+          "src_ar": "رويترز",
+          "en": "Thai Prime Minister Anutin Charnvirakul survives a no-confidence vote with the backing of 346 of the 499 members of the lower house.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "القاضية الجنوب أفريقية نافي بيلاي تتسلم جائزة نوبل للسلام لعام 2026 في أوسلو.",
           "src_ar": "الجزيرة",
-          "en": "The Gaza Board of Peace says it looks forward to continuing to implement US President Donald Trump’s peace plan.",
+          "en": "South African judge Navi Pillay receives the 2026 Nobel Peace Prize in Oslo.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -30,16 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بيانات تريب دوت كوم تظهر أن حجوزات تذاكر درجة رجال الأعمال في الإمارات زادت إلى أكثر من الضعف في النصف الأول من 2026.",
+          "ar": "تعاونية الاتحاد تخصص 100 مليون درهم لتوسعة اتحاد مول.",
           "src_ar": "الإمارات اليوم",
-          "en": "Business-class flight bookings in the UAE more than doubled in the first half of 2026, Trip.com data shows.",
+          "en": "Union Coop is investing AED 100 million to expand Etihad Mall.",
           "src_en": "Emarat Al Youm"
         },
         {
-          "ar": "مفاوضات بين شركة بورتر إيرلاينز الكندية وطياريها تحرز تقدما قد يجنب الشركة إضرابا.",
-          "src_ar": "رويترز",
-          "en": "Canada’s Porter Airlines and its pilots make progress in talks that could avert a strike.",
-          "src_en": "Reuters"
+          "ar": "الذهب يتراجع 0.8% إلى 3650.79 دولارا للأونصة، مسجلا أدنى مستوى منذ 4 ديسمبر.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Gold falls 0.8% to $3,650.79 an ounce, its lowest level since December 4.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -48,9 +54,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لاعب الأهلي عمر الساعي ينسب تألقه أمام غزل المحلة إلى العمل الجماعي ويقول إن فريقه استعد جيدا للمباراة.",
+          "ar": "الرجاء المغربي يتوصل إلى اتفاق مبدئي لتجديد عقدي أيوب العملود وآدم النفاتي.",
           "src_ar": "يلا كورة",
-          "en": "Al Ahly’s Omar El Saai credits teamwork for his performance against Ghazl El Mahalla and says his side prepared well for the match.",
+          "en": "Morocco’s Raja Casablanca reaches a preliminary agreement to renew the contracts of Ayoub El Amloud and Adam Ennafati.",
           "src_en": "Yallakora"
         }
       ]
