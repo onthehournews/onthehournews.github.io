@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-11T19:00",
+  "id": "2026-12-11T20:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصرع شخص إثر انهيار سقف داخل عقار قديم بمنطقة أبو قير شرقي الإسكندرية.",
+          "ar": "وزارة الداخلية المصرية تعلن ضبط شحنة مخدرات تُقدّر قيمتها بأكثر من 1.5 مليار جنيه وإحباط محاولة تهريبها في مطروح.",
           "src_ar": "العربية مصر",
-          "en": "One person is killed after a ceiling collapses inside an old building in Abu Qir, eastern Alexandria.",
+          "en": "Egypt's Interior Ministry says it foiled a smuggling attempt in Matrouh and seized drugs worth more than EGP 1.5 billion.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "منظمة الأمم المتحدة للسياحة تختار قرية شيص في الشارقة ضمن قائمة أفضل القرى السياحية لعام 2026.",
-          "src_ar": "وام، الإمارات اليوم",
-          "en": "UN Tourism names Shees in Sharjah one of its Best Tourism Villages for 2026.",
-          "src_en": "WAM, Emarat Al Youm"
+          "ar": "الإمارات وبولندا تعقدان الجولة الأولى من المشاورات القنصلية في وارسو.",
+          "src_ar": "وام",
+          "en": "The UAE and Poland hold their first round of consular consultations in Warsaw.",
+          "src_en": "WAM"
         },
         {
-          "ar": "مسؤول أوكراني يقول إن 20 شخصاً على الأقل قُتلوا في ضربة روسية استهدفت حافلة في زابوريجيا جنوبي أوكرانيا.",
-          "src_ar": "العربية، سكاي نيوز عربية",
-          "en": "A Ukrainian official says at least 20 people were killed in a Russian strike on a bus in Zaporizhzhia, southern Ukraine.",
-          "src_en": "Al Arabiya, Sky News Arabia"
+          "ar": "سفراء الاتحاد الأوروبي يتفقون على الحزمة الـ22 من العقوبات على روسيا وتمديد العقوبات الاقتصادية القائمة 36 شهراً، بحسب دبلوماسيين تحدثوا لرويترز.",
+          "src_ar": "سكاي نيوز عربية، سي إن بي سي عربية",
+          "en": "EU ambassadors agree on a 22nd package of sanctions against Russia and a 36-month extension of existing economic sanctions, diplomats tell Reuters.",
+          "src_en": "Sky News Arabia, CNBC Arabia"
         },
         {
-          "ar": "الجزيرة تفيد بنزوح أكثر من 60 ألف شخص خلال أسبوع إلى الدمازين بولاية النيل الأزرق السودانية، وسط نقص حاد في المياه والغذاء والمأوى.",
-          "src_ar": "الجزيرة",
-          "en": "Al Jazeera reports that more than 60,000 people have been displaced to Damazin in Sudan's Blue Nile state in a week, amid severe shortages of water, food and shelter.",
-          "src_en": "Al Jazeera"
+          "ar": "مسعد بولس، كبير مستشاري الرئيس الأميركي للشؤون العربية والأفريقية، يدعو مجلس الأمن إلى تحرك حاسم لمواجهة الأزمة الإنسانية في السودان.",
+          "src_ar": "الجزيرة، العربية",
+          "en": "Massad Boulos, the US president's senior adviser for Arab and African affairs, calls for decisive UN Security Council action on Sudan's humanitarian crisis.",
+          "src_en": "Al Jazeera, Al Arabiya"
+        },
+        {
+          "ar": "محكمة استئناف اتحادية أميركية تمنع إدارة ترمب من معاقبة السيناتور مارك كيلي على دعوته العسكريين إلى رفض الأوامر غير القانونية، معتبرة أن العقوبة قد تنتهك حرية التعبير.",
+          "src_ar": "رويترز",
+          "en": "A US federal appeals court blocks the Trump administration from punishing Senator Mark Kelly for urging troops to refuse unlawful orders, finding that the move likely violated free speech protections.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -42,10 +48,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "جهاد أزعور، المسؤول الإقليمي في صندوق النقد الدولي، يقول إن التعاون مع مصر سيستمر بعد انتهاء البرنامج التمويلي، ويحدد الاستقرار الاقتصادي وتمكين القطاع الخاص وخفض الدين العام أولويات للمرحلة المقبلة.",
-          "src_ar": "الشرق بلومبرغ",
-          "en": "IMF regional director Jihad Azour says cooperation with Egypt will continue after its financing programme ends. He identifies economic stability, a stronger private sector and lower public debt as priorities.",
-          "src_en": "Asharq Bloomberg"
+          "ar": "مجلس الذهب العالمي يقول إن أسعار الذهب قد ترتفع بين 10% و20% في 2027 في حال ضعف الاقتصاد العالمي وتراجع عوائد السندات، وهو أحد السيناريوهات التي يطرحها المجلس.",
+          "src_ar": "الجزيرة",
+          "en": "The World Gold Council says gold prices could rise 10% to 20% in 2027 if the global economy weakens and bond yields fall, one of several scenarios it outlines.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,9 +60,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الإسماعيلي يدخل منطقة الهبوط في دوري المحترفين المصري بعد خسارته 2-1 أمام كهرباء الإسماعيلية في الجولة الـ16.",
+          "ar": "الأهلي يتعادل مع مسار بهدف في الوقت بدل الضائع لتنتهي المباراة 2-2، وينتزع صدارة الدوري المصري للسيدات بفارق الأهداف.",
           "src_ar": "يلا كورة",
-          "en": "Ismaily drops into the relegation zone in Egypt's second tier after losing 2-1 to Kahraba Ismailia in round 16.",
+          "en": "Al Ahly scores a stoppage-time equaliser to draw 2-2 with Masar and take the lead in the Egyptian Women's League on goal difference.",
           "src_en": "Yallakora"
         }
       ]
