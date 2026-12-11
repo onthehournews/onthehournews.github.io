@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-11T23:00",
+  "id": "2026-12-12T00:00",
   "date": {
-    "ar": "الجمعة 11 ديسمبر 2026",
-    "en": "Friday 11 December 2026"
+    "ar": "السبت 12 ديسمبر 2026",
+    "en": "Saturday 12 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شركة حفيت للقطارات تعلن إنجاز 60% من مشروع الربط السككي بين الإمارات وعُمان.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Hafeet Rail says the railway project linking the UAE and Oman is 60% complete.",
-          "src_en": "Emarat Al Youm"
+          "ar": "سقوط أجزاء من عقار سكني في سيدي بشر بالإسكندرية يتسبب في تلف خمس سيارات، وكان قد صدر قرار بترميم العقار.",
+          "src_ar": "العربية مصر",
+          "en": "Debris falling from a residential building in Alexandria's Sidi Bishr district damages five cars. A repair order had previously been issued for the building.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وزيرا خارجية الإمارات والبحرين يبحثان هاتفياً العلاقات الثنائية والتطورات الإقليمية وجهود تعزيز الأمن والاستقرار.",
+          "ar": "انطلاق مهرجان ليوا الدولي 2027 في منطقة الظفرة بأبوظبي.",
           "src_ar": "وام",
-          "en": "The UAE and Bahraini foreign ministers discuss bilateral ties, regional developments and efforts to strengthen security and stability in a phone call.",
+          "en": "The 2027 Liwa International Festival opens in Abu Dhabi's Al Dhafra region.",
           "src_en": "WAM"
         },
         {
-          "ar": "الأمم المتحدة تحذر من تفاقم الأزمة الإنسانية في تعز باليمن، وتقول إن حركة الشاحنات تراجعت 80% منذ أكتوبر وسط قيود على وصول الإمدادات.",
-          "src_ar": "الجزيرة",
-          "en": "The UN warns that the humanitarian crisis in Yemen's Taiz is worsening and says truck traffic has dropped 80% since October amid restrictions on supplies reaching the city.",
-          "src_en": "Al Jazeera"
+          "ar": "فايننشال تايمز تفيد بأن ترمب تحدث هاتفياً مع زيلينسكي بعد إعلان الرئيس الأميركي موافقة بوتين على هدنتين خلال الأعياد.",
+          "src_ar": "العربية، سكاي نيوز عربية",
+          "en": "The Financial Times reports that Trump spoke by phone with Zelensky after the US president announced Putin's agreement to two holiday truces.",
+          "src_en": "Al Arabiya, Sky News Arabia"
         }
       ]
     },
@@ -36,10 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "دبلوماسيان برازيليان يقولان لرويترز إن البرازيل تقود معارضة مقترحات أميركية بشأن الطاقة والتجارة قبيل قمة مجموعة العشرين.",
-          "src_ar": "رويترز",
-          "en": "Two Brazilian diplomats tell Reuters that Brazil is leading opposition to US energy and trade proposals ahead of the G20 summit.",
-          "src_en": "Reuters"
+          "ar": "العقود الآجلة لخام برنت تهبط 6% لتستقر عند 84.77 دولار للبرميل عند التسوية.",
+          "src_ar": "سي إن بي سي عربية، سكاي نيوز عربية",
+          "en": "Brent crude futures fall 6% to settle at $84.77 a barrel.",
+          "src_en": "CNBC Arabia, Sky News Arabia"
         }
       ]
     },
@@ -48,16 +48,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "منتخب تونس يتأهل إلى بطولة العالم لكرة اليد للسيدات 2027 بعد فوزه على مصر 26-24 برميات الترجيح، عقب انتهاء الوقت الأصلي بالتعادل 22-22.",
-          "src_ar": "في الجول",
-          "en": "Tunisia qualifies for the 2027 Women's World Handball Championship after beating Egypt 26-24 on penalties following a 22-22 draw in regulation.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "مصدر في المقاولون العرب يقول ليلا كورة إن باسم علي سيتولى منصب مدير الكرة بالنادي خلفاً لطلعت محرم، الذي تولى تدريب الفريق الأول.",
-          "src_ar": "يلا كورة",
-          "en": "An Arab Contractors club source tells Yallakora that Bassem Ali will take over as director of football from Talaat Moharram, who has become first-team coach.",
-          "src_en": "Yallakora"
+          "ar": "الاتحاد يدرك التعادل في الدقائق الأخيرة أمام الأهلي، لينتهي ديربي جدة بالتعادل 1-1 في الدوري السعودي للمحترفين.",
+          "src_ar": "يلا كورة، في الجول، بي إن سبورتس",
+          "en": "Al Ittihad scores a late equaliser against Al Ahli as the Jeddah derby ends 1–1 in the Saudi Pro League.",
+          "src_en": "Yallakora, FilGoal, beIN Sports"
         }
       ]
     }
