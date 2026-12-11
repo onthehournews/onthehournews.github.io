@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-11T05:00",
+  "id": "2026-12-11T06:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رواية «لا بريد إلى غزة» للكاتب الفلسطيني محمد جبعيتي تفوز بجائزة نجيب محفوظ للأدب التي تنظمها دار نشر الجامعة الأميركية بالقاهرة.",
-          "src_ar": "رويترز",
-          "en": "Palestinian author Mohammed Jebaiti wins the Naguib Mahfouz Medal for Literature, organized by the American University in Cairo Press, for his novel No Mail to Gaza.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "إقامة دبي تتعاون مع ديل لتطوير بنيتها الرقمية وتعزيز استخدام الذكاء الاصطناعي والأمن السيبراني في الخدمات الحكومية.",
+          "ar": "شرطة دبي تتعاون مع هيوليت باكارد إنتربرايز لتطوير بنيتها الرقمية وتبني تقنيات الذكاء الاصطناعي.",
           "src_ar": "غلف نيوز",
-          "en": "Dubai’s residency authority partners with Dell to improve its digital infrastructure, AI and cybersecurity for government services.",
+          "en": "Dubai Police partners with Hewlett Packard Enterprise to improve its digital infrastructure and adopt AI technologies.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "جمعيات حقوقية تونسية تنظم وقفة في اليوم العالمي لحقوق الإنسان دفاعا عن ضحايا الاستبداد قبل الثورة.",
-          "src_ar": "الجزيرة",
-          "en": "Tunisian rights groups hold a Human Rights Day protest in support of victims of repression before the revolution.",
-          "src_en": "Al Jazeera"
+          "ar": "السلطات الفنزويلية تقول إن زلزالا بلغت قوته 4.6 درجة لم يتسبب في أضرار كبيرة.",
+          "src_ar": "رويترز",
+          "en": "Venezuelan authorities say a magnitude 4.6 earthquake caused no significant damage.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "وفاة المغني وكاتب الأغاني الأميركي دون ماكلين، صاحب أغنية «أمريكان باي»، عن 81 عاما.",
+          "src_ar": "رويترز",
+          "en": "American singer-songwriter Don McLean, best known for American Pie, dies at 81.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,10 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مؤشر نيكاي الياباني يتراجع 1.7% في التعاملات المبكرة بعد موجة بيع في وول ستريت.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Japan’s Nikkei falls 1.7% in early trading after a Wall Street sell-off.",
-          "src_en": "CNBC Arabia"
+          "ar": "مجلس النواب التونسي يحيل مشروع موازنة الدولة إلى الرئيس للتصديق النهائي.",
+          "src_ar": "الجزيرة",
+          "en": "Tunisia’s parliament sends the draft state budget to the president for final approval.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,10 +48,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأوزبكي جافوخير سينداروف يتوج بطلا للعالم في الشطرنج بعد فوزه على الهندي جوكش دوماراجو في جنيف بنتيجة 7.5 مقابل 5.5.",
-          "src_ar": "رويترز",
-          "en": "Uzbekistan’s Javokhir Sindarov wins the world chess championship in Geneva, beating India’s Gukesh Dommaraju 7.5 to 5.5.",
-          "src_en": "Reuters"
+          "ar": "لاعب الزمالك السابق تامر عبد الحميد ينتقد مجلس إدارة النادي ويتحدث عن أزمة ألعاب الصالات.",
+          "src_ar": "يلا كورة",
+          "en": "Former Zamalek player Tamer Abdel Hamid criticizes the club’s board and discusses problems facing its indoor sports teams.",
+          "src_en": "Yallakora"
         }
       ]
     }
