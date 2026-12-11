@@ -1,27 +1,51 @@
 {
-  "id": "2026-12-11T17:00",
+  "id": "2026-12-11T18:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزارة العمل المصرية تحذر من صفحات تنتحل صفتها وتروج لإعلانات وظائف ومنح وهمية.",
+          "ar": "بعثة أثرية مصرية ألمانية تكتشف حجرة الدفن الأصلية للملك ساحورع داخل هرمه بمنطقة أبوصير بعد 4500 عام من الغموض.",
           "src_ar": "العربية مصر",
-          "en": "Egypt’s Ministry of Labour warns of pages impersonating it and advertising fake jobs and grants.",
+          "en": "A joint Egyptian-German archaeological mission uncovers the original burial chamber of King Sahure inside his pyramid at Abusir after 4,500 years of mystery.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ولي العهد السعودي محمد بن سلمان يلغي مشاركته في قمة مجموعة العشرين، ووزير الخارجية يرأس وفد المملكة، بحسب مسؤول سعودي.",
-          "src_ar": "العربية، رويترز",
-          "en": "Saudi Crown Prince Mohammed bin Salman will skip the G20 summit, and the foreign minister will lead the Saudi delegation, a Saudi official says.",
-          "src_en": "Al Arabiya, Reuters"
+          "ar": "كاميرا الجزيرة ترصد سفناً متوقفة في المياه الإقليمية الإيرانية بمضيق هرمز وسط تصاعد التوتر مع الولايات المتحدة.",
+          "src_ar": "الجزيرة",
+          "en": "Al Jazeera's camera spots ships stationary in Iranian territorial waters in the Strait of Hormuz amid rising tension with the United States.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "التحالف يعلن اعتراض وتدمير طائرة مسيّرة أطلقها الحوثيون باتجاه المنطقة الغربية في السعودية.",
+          "src_ar": "سكاي نيوز عربية، العربية",
+          "en": "The coalition announces the interception and destruction of a drone launched by the Houthis toward Saudi Arabia's western region.",
+          "src_en": "Sky News Arabia, Al Arabiya"
+        },
+        {
+          "ar": "نيابة عن رئيس الدولة، ولي عهد أبوظبي يرأس وفد الإمارات للمشاركة في أعمال قمة مجموعة العشرين بالولايات المتحدة.",
+          "src_ar": "وام",
+          "en": "On behalf of the UAE President, the Crown Prince of Abu Dhabi leads the UAE delegation to the G20 summit in the United States.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "مقتل 4 أشخاص بينهم 3 مسؤولين عسكريين أوكرانيين كبار في انفجار سيارة وسط كييف، والادعاء العام يتعامل مع الحادث كعمل إرهابي.",
+          "src_ar": "العربية، سكاي نيوز عربية، الجزيرة",
+          "en": "Four people, including three senior Ukrainian military officials, are killed in a car explosion in central Kyiv, and the prosecutor's office treats it as a terrorist act.",
+          "src_en": "Al Arabiya, Sky News Arabia, Al Jazeera"
+        },
+        {
+          "ar": "غادي آيزنكوت يتولى رئاسة الحكومة الإسرائيلية الجديدة ويؤكد في أول تصريحاته عدم وجود فراغ في السلطة، ويعقد اجتماعات أمنية وسياسية بينها لقاء مع نتنياهو.",
+          "src_ar": "العربية، سكاي نيوز عربية",
+          "en": "Gadi Eisenkot takes office as Israel's new prime minister, says in his first remarks that there is no vacuum of authority, and holds security and political meetings including one with Netanyahu.",
+          "src_en": "Al Arabiya, Sky News Arabia"
         }
       ]
     },
@@ -30,10 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "التضخم في فرنسا يتباطأ إلى 3.1% على أساس سنوي في نوفمبر من 3.7% في أكتوبر، وفق مؤشر أسعار المستهلكين المنسق أوروبيا.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "France’s annual inflation slows to 3.1% in November from 3.7% in October, measured by the EU-harmonized consumer price index.",
-          "src_en": "CNBC Arabia"
+          "ar": "منظمة التجارة العالمية تتوقع أن تظل تجارة السلع العالمية قوية حتى نهاية العام مدعومة بارتفاع طلبيات التصدير.",
+          "src_ar": "رويترز، العربية",
+          "en": "The World Trade Organization expects global goods trade to remain strong through the end of the year, supported by rising export orders.",
+          "src_en": "Reuters, Al Arabiya"
+        },
+        {
+          "ar": "الدولار يصعد إلى أعلى مستوى في 21 شهراً مع ابتعاد المستثمرين عن الأسهم.",
+          "src_ar": "رويترز",
+          "en": "The dollar climbs to a 21-month high as investors retreat from equities.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -42,16 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يعلن استمرار سامي قمصان مديرا فنيا للفريق الأول لكرة القدم حتى نهاية الموسم.",
-          "src_ar": "في الجول، بي إن سبورتس، العربية مصر",
-          "en": "Al Ahly confirm that Sami Komsan will remain head coach of the men’s first team until the end of the season.",
-          "src_en": "FilGoal, beIN Sports, Al Arabiya Egypt"
-        },
-        {
-          "ar": "ياسر إدريس، رئيس اللجنة الأولمبية المصرية، يجتمع مع قيادات أولمبية أفريقية لمناقشة الاستعدادات لدورة الألعاب الأفريقية 2027 في مصر.",
-          "src_ar": "يلا كورة",
-          "en": "Egyptian Olympic Committee president Yasser Idris meets African Olympic officials to discuss preparations for the 2027 African Games in Egypt.",
-          "src_en": "Yallakora"
+          "ar": "الاتحاد الأفريقي لكرة القدم «كاف» يعلن إقامة 3 حفلات افتتاح في كينيا وتنزانيا وأوغندا، الدول المستضيفة لكأس أمم أفريقيا 2027، في سابقة هي الأولى بتاريخ البطولة.",
+          "src_ar": "في الجول، يلا كورة",
+          "en": "The Confederation of African Football (CAF) announces three opening ceremonies in Kenya, Tanzania and Uganda, the hosts of the 2027 Africa Cup of Nations, a first in the tournament's history.",
+          "src_en": "FilGoal, Yallakora"
         }
       ]
     }
