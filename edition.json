@@ -1,38 +1,26 @@
 {
-  "id": "2026-12-12T03:00",
+  "id": "2026-12-12T04:00",
   "date": {
     "ar": "السبت 12 ديسمبر 2026",
     "en": "Saturday 12 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
-    {
-      "ar": "",
-      "en": "",
-      "items": [
-        {
-          "ar": "شرطة ميلووكي تؤكد وفاة المشتبه به في إطلاق النار على مركز إسلامي، وتقول إن الهجوم أسفر عن مقتل شخص آخر وإصابة شخص، وإنها تعتقد أنه استهدف الجالية المسلمة في المدينة.",
-          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية",
-          "en": "Milwaukee police confirm the suspect in the Islamic centre shooting died. Police say the attack killed one other person and injured another, and they believe it targeted the city's Muslim community.",
-          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia"
-        },
-        {
-          "ar": "زيلينسكي يقول إنه يؤيد المقترح الأميركي لوقف إطلاق النار خلال الأعياد، بعد اتصال هاتفي مع ترمب.",
-          "src_ar": "رويترز",
-          "en": "Zelensky says he supports the US proposal for a holiday ceasefire after a phone call with Trump.",
-          "src_en": "Reuters"
-        }
-      ]
-    },
     {
       "ar": "اقتصاد",
       "en": "Economy",
       "items": [
         {
-          "ar": "سائقون يرفعون دعوى مقترحة بصفتها جماعية ضد أوبر في محكمة اتحادية أميركية، ويتهمون الشركة بتحميلهم مبالغ زائدة مقابل التأمين التجاري على السيارات.",
+          "ar": "صندوق النقد الدولي يكمل المراجعات النهائية لاتفاقيتَي تمويل مع مصر، ما يتيح لها سحب نحو 2.3 مليار دولار فوراً.",
+          "src_ar": "رويترز، الشرق بلومبرغ، سي إن بي سي عربية، العربية بزنس",
+          "en": "The IMF completes the final reviews of two financing arrangements with Egypt, allowing the country to draw about $2.3 billion immediately.",
+          "src_en": "Reuters, Asharq Bloomberg, CNBC Arabia, Al Arabiya Business"
+        },
+        {
+          "ar": "ديلويت تقول إن حادثاً أمنياً إلكترونياً طال بيانات شخصية مرتبطة بسجلات رواتب موظفيها في الولايات المتحدة، وإن عملاءها وأنظمتهم لم يتأثروا.",
           "src_ar": "رويترز",
-          "en": "Drivers file a proposed class action against Uber in US federal court, alleging that the company overcharges them for commercial auto insurance.",
+          "en": "Deloitte says a cybersecurity incident affected personal information linked to US employee payroll records, but that no clients or client systems were affected.",
           "src_en": "Reuters"
         }
       ]
@@ -42,12 +30,12 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فروزينوني يفوز على أودينيزي 3-2 بهدف في الوقت بدل الضائع في الدوري الإيطالي، والمصري عمر فايد يعود للمشاركة بعد غيابه عن خمس مباريات.",
-          "src_ar": "في الجول",
-          "en": "Frosinone beats Udinese 3–2 with a stoppage-time winner in Serie A, as Egypt's Omar Fayed returns after missing five matches.",
-          "src_en": "FilGoal"
+          "ar": "مصدر في الأهلي يقول ليلا كورة إن إدارة الكرة ستجتمع مع المدرب سامي قمصان لمناقشة احتياجات الفريق واللاعبين المرشحين للرحيل في فترة الانتقالات الشتوية.",
+          "src_ar": "يلا كورة",
+          "en": "An Al Ahly source tells Yallakora that the club's football management will meet coach Sami Komsan to discuss squad needs and which players could leave in the winter transfer window.",
+          "src_en": "Yallakora"
         }
       ]
     }
   ]
-}
+    }
