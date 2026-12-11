@@ -1,33 +1,27 @@
 {
-  "id": "2026-12-11T06:00",
+  "id": "2026-12-11T07:00",
   "date": {
     "ar": "الجمعة 11 ديسمبر 2026",
     "en": "Friday 11 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شرطة دبي تتعاون مع هيوليت باكارد إنتربرايز لتطوير بنيتها الرقمية وتبني تقنيات الذكاء الاصطناعي.",
-          "src_ar": "غلف نيوز",
-          "en": "Dubai Police partners with Hewlett Packard Enterprise to improve its digital infrastructure and adopt AI technologies.",
-          "src_en": "Gulf News"
+          "ar": "وزير الخارجية الفرنسي يدعو الصين إلى المساعدة في تجنب التصعيد في حرب أوكرانيا.",
+          "src_ar": "العربية",
+          "en": "France’s foreign minister urges China to help prevent escalation in the war in Ukraine.",
+          "src_en": "Al Arabiya"
         },
         {
-          "ar": "السلطات الفنزويلية تقول إن زلزالا بلغت قوته 4.6 درجة لم يتسبب في أضرار كبيرة.",
-          "src_ar": "رويترز",
-          "en": "Venezuelan authorities say a magnitude 4.6 earthquake caused no significant damage.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "وفاة المغني وكاتب الأغاني الأميركي دون ماكلين، صاحب أغنية «أمريكان باي»، عن 81 عاما.",
-          "src_ar": "رويترز",
-          "en": "American singer-songwriter Don McLean, best known for American Pie, dies at 81.",
-          "src_en": "Reuters"
+          "ar": "رئيس مجلس السيادة السوداني عبد الفتاح البرهان يقول إن حكومته لا تعارض الهدنة، لكنها تخشى استغلالها لتحقيق أهداف عسكرية.",
+          "src_ar": "الجزيرة",
+          "en": "Sudan’s sovereign council chief Abdel Fattah al-Burhan says his government is open to a truce but fears it could be used to achieve military objectives.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,10 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مجلس النواب التونسي يحيل مشروع موازنة الدولة إلى الرئيس للتصديق النهائي.",
-          "src_ar": "الجزيرة",
-          "en": "Tunisia’s parliament sends the draft state budget to the president for final approval.",
-          "src_en": "Al Jazeera"
+          "ar": "العقود الآجلة للخام الأميركي تتراجع 2% خلال التداولات إلى 80.24 دولارا للبرميل.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US crude futures fall 2% during trading to $80.24 a barrel.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "شركة كارنيفال للرحلات البحرية توافق على دفع غرامة مدنية قدرها 10.1 مليون دولار بسبب مخالفات تتعلق بتلوث المياه، بحسب وزارة العدل الأميركية.",
+          "src_ar": "رويترز",
+          "en": "Cruise operator Carnival agrees to pay a $10.1 million civil penalty over water pollution violations, the US Justice Department says.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,9 +48,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لاعب الزمالك السابق تامر عبد الحميد ينتقد مجلس إدارة النادي ويتحدث عن أزمة ألعاب الصالات.",
+          "ar": "لاعب غزل المحلة أحمد العش يعتذر لجماهير الأهلي عما بدر منه خلال مباراة الفريقين في الدوري المصري.",
           "src_ar": "يلا كورة",
-          "en": "Former Zamalek player Tamer Abdel Hamid criticizes the club’s board and discusses problems facing its indoor sports teams.",
+          "en": "Ghazl El Mahalla player Ahmed El Ash apologizes to Al Ahly fans for his conduct during the teams’ Egyptian league match.",
           "src_en": "Yallakora"
         }
       ]
