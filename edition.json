@@ -1,33 +1,27 @@
 {
-  "id": "2026-12-12T05:00",
+  "id": "2026-12-12T06:00",
   "date": {
     "ar": "السبت 12 ديسمبر 2026",
     "en": "Saturday 12 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب ناقلة أثناء خروجها من مضيق هرمز شمال شرقي خصب في عُمان، وإن جميع أفراد الطاقم بخير ولم يُبلّغ عن أي أثر بيئي.",
-          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية، رويترز",
-          "en": "UK Maritime Trade Operations says an unknown projectile struck a tanker as it left the Strait of Hormuz northeast of Khasab, Oman. All crew were reported safe, with no environmental impact reported.",
-          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia, Reuters"
-        },
-        {
-          "ar": "ويز إير تقول إن طرفاً غير مصرح له وصل إلى عناوين بريد إلكتروني وبصمات رقمية لكلمات مرور بعض العملاء، وتطلب من المتضررين تغيير كلمات مرورهم.",
-          "src_ar": "الجزيرة",
-          "en": "Wizz Air says an unauthorised party accessed some customers' email addresses and password hashes, and asks affected customers to change their passwords.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "إدارة الغذاء والدواء الأميركية توافق على استخدام حبوب «فاوندايو» من شركة إيلي ليلي لعلاج السكري من النوع الثاني لدى البالغين.",
+          "ar": "المحكمة العليا الأميركية توقف مؤقتاً تنفيذ حكم كان من شأنه إعادة الحماية من الترحيل لفنزويليين في الولايات المتحدة.",
           "src_ar": "رويترز",
-          "en": "The US Food and Drug Administration approves Eli Lilly's Foundayo pill to treat type 2 diabetes in adults.",
+          "en": "The US Supreme Court temporarily stays a ruling that would have restored deportation protections for Venezuelans in the United States.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "المنظمة التونسية للأطباء الشبان تعلن إضراباً في 21 و22 ديسمبر احتجاجاً على مستحقات المناوبات وظروف التدريب.",
+          "src_ar": "الجزيرة",
+          "en": "Tunisia's junior doctors' organisation announces a strike on 21 and 22 December over on-call pay and training conditions.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,9 +30,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بوما تتوقع خسارة تشغيلية أكبر في 2026 بعد خفض القيمة الدفترية لمستحقات لدى شريك ترخيص في الولايات المتحدة.",
+          "ar": "إنفيديا تعتزم تأجير رقائق الذكاء الاصطناعي لمزودي الخدمات السحابية خارج الولايات المتحدة بدلاً من بيعها لهم، وفق رويترز.",
           "src_ar": "رويترز",
-          "en": "Puma expects a larger operating loss in 2026 after writing down receivables from a US licensing partner.",
+          "en": "Nvidia plans to rent AI chips to overseas cloud providers rather than sell them outright, Reuters reports.",
           "src_en": "Reuters"
         }
       ]
@@ -48,9 +42,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر في الأهلي يقول ليلا كورة إن النادي سمح لأحمد خالد «كباكا» باختيار وجهته تمهيداً لإعارته في يناير، ويدرس إعارة ياسين مرعي أيضاً.",
+          "ar": "المتحدث باسم أهلي طرابلس ينفي في تصريحات ليلا كورة اهتمام النادي بالتعاقد مع المصريين مصطفى محمد ومصطفى فتحي.",
           "src_ar": "يلا كورة",
-          "en": "An Al Ahly source tells Yallakora that the club has given Ahmed Khaled, known as Kabaka, the green light to choose a club for a January loan and is also considering loaning out Yassin Marei.",
+          "en": "An Al Ahli Tripoli spokesperson tells Yallakora the club is not interested in signing Egyptian players Mostafa Mohamed or Mostafa Fathi.",
           "src_en": "Yallakora"
         }
       ]
