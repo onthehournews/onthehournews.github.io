@@ -1,27 +1,21 @@
 {
-  "id": "2026-12-12T06:00",
+  "id": "2026-12-12T07:00",
   "date": {
     "ar": "السبت 12 ديسمبر 2026",
     "en": "Saturday 12 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "المحكمة العليا الأميركية توقف مؤقتاً تنفيذ حكم كان من شأنه إعادة الحماية من الترحيل لفنزويليين في الولايات المتحدة.",
-          "src_ar": "رويترز",
-          "en": "The US Supreme Court temporarily stays a ruling that would have restored deportation protections for Venezuelans in the United States.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "المنظمة التونسية للأطباء الشبان تعلن إضراباً في 21 و22 ديسمبر احتجاجاً على مستحقات المناوبات وظروف التدريب.",
-          "src_ar": "الجزيرة",
-          "en": "Tunisia's junior doctors' organisation announces a strike on 21 and 22 December over on-call pay and training conditions.",
-          "src_en": "Al Jazeera"
+          "ar": "مجلس الشيوخ الأميركي يقر مشروع قانون مؤقتاً لتمويل الحكومة حتى 19 مارس 2027، ويحيله إلى الرئيس للتوقيع.",
+          "src_ar": "الجزيرة، العربية",
+          "en": "The US Senate passes a stopgap bill to fund the government through 19 March 2027 and sends it to the president for signature.",
+          "src_en": "Al Jazeera, Al Arabiya"
         }
       ]
     },
@@ -30,9 +24,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "إنفيديا تعتزم تأجير رقائق الذكاء الاصطناعي لمزودي الخدمات السحابية خارج الولايات المتحدة بدلاً من بيعها لهم، وفق رويترز.",
+          "ar": "وثيقة تسعير اطلعت عليها رويترز تفيد بأن أدنوك حددت سعر البيع الرسمي لخام مربان في يناير عند علاوة 3 دولارات للبرميل فوق خام دبي، بانخفاض دولار عن الشهر السابق.",
           "src_ar": "رويترز",
-          "en": "Nvidia plans to rent AI chips to overseas cloud providers rather than sell them outright, Reuters reports.",
+          "en": "A pricing document seen by Reuters shows ADNOC set its January official selling price for Murban crude at a $3-per-barrel premium to Dubai crude, down $1 from the previous month.",
           "src_en": "Reuters"
         }
       ]
@@ -42,9 +36,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "المتحدث باسم أهلي طرابلس ينفي في تصريحات ليلا كورة اهتمام النادي بالتعاقد مع المصريين مصطفى محمد ومصطفى فتحي.",
+          "ar": "موقع «سوفا سكور» يختار لاعبي الأهلي أشرف داري وياسر إبراهيم ومروان عطية ضمن تشكيلته المثالية للجولة الثانية من دور المجموعات في كأس الكونفدرالية الأفريقية.",
           "src_ar": "يلا كورة",
-          "en": "An Al Ahli Tripoli spokesperson tells Yallakora the club is not interested in signing Egyptian players Mostafa Mohamed or Mostafa Fathi.",
+          "en": "Sofascore names Al Ahly players Achraf Dari, Yasser Ibrahim and Marwan Attia in its team of the second round of CAF Confederation Cup group matches.",
           "src_en": "Yallakora"
         }
       ]
