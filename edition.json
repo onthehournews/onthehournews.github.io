@@ -1,26 +1,44 @@
 {
-  "id": "2026-12-12T04:00",
+  "id": "2026-12-12T05:00",
   "date": {
     "ar": "السبت 12 ديسمبر 2026",
     "en": "Saturday 12 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
+    {
+      "ar": "",
+      "en": "",
+      "items": [
+        {
+          "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب ناقلة أثناء خروجها من مضيق هرمز شمال شرقي خصب في عُمان، وإن جميع أفراد الطاقم بخير ولم يُبلّغ عن أي أثر بيئي.",
+          "src_ar": "الجزيرة، العربية، سكاي نيوز عربية، رويترز",
+          "en": "UK Maritime Trade Operations says an unknown projectile struck a tanker as it left the Strait of Hormuz northeast of Khasab, Oman. All crew were reported safe, with no environmental impact reported.",
+          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia, Reuters"
+        },
+        {
+          "ar": "ويز إير تقول إن طرفاً غير مصرح له وصل إلى عناوين بريد إلكتروني وبصمات رقمية لكلمات مرور بعض العملاء، وتطلب من المتضررين تغيير كلمات مرورهم.",
+          "src_ar": "الجزيرة",
+          "en": "Wizz Air says an unauthorised party accessed some customers' email addresses and password hashes, and asks affected customers to change their passwords.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "إدارة الغذاء والدواء الأميركية توافق على استخدام حبوب «فاوندايو» من شركة إيلي ليلي لعلاج السكري من النوع الثاني لدى البالغين.",
+          "src_ar": "رويترز",
+          "en": "The US Food and Drug Administration approves Eli Lilly's Foundayo pill to treat type 2 diabetes in adults.",
+          "src_en": "Reuters"
+        }
+      ]
+    },
     {
       "ar": "اقتصاد",
       "en": "Economy",
       "items": [
         {
-          "ar": "صندوق النقد الدولي يكمل المراجعات النهائية لاتفاقيتَي تمويل مع مصر، ما يتيح لها سحب نحو 2.3 مليار دولار فوراً.",
-          "src_ar": "رويترز، الشرق بلومبرغ، سي إن بي سي عربية، العربية بزنس",
-          "en": "The IMF completes the final reviews of two financing arrangements with Egypt, allowing the country to draw about $2.3 billion immediately.",
-          "src_en": "Reuters, Asharq Bloomberg, CNBC Arabia, Al Arabiya Business"
-        },
-        {
-          "ar": "ديلويت تقول إن حادثاً أمنياً إلكترونياً طال بيانات شخصية مرتبطة بسجلات رواتب موظفيها في الولايات المتحدة، وإن عملاءها وأنظمتهم لم يتأثروا.",
+          "ar": "بوما تتوقع خسارة تشغيلية أكبر في 2026 بعد خفض القيمة الدفترية لمستحقات لدى شريك ترخيص في الولايات المتحدة.",
           "src_ar": "رويترز",
-          "en": "Deloitte says a cybersecurity incident affected personal information linked to US employee payroll records, but that no clients or client systems were affected.",
+          "en": "Puma expects a larger operating loss in 2026 after writing down receivables from a US licensing partner.",
           "src_en": "Reuters"
         }
       ]
@@ -30,12 +48,12 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر في الأهلي يقول ليلا كورة إن إدارة الكرة ستجتمع مع المدرب سامي قمصان لمناقشة احتياجات الفريق واللاعبين المرشحين للرحيل في فترة الانتقالات الشتوية.",
+          "ar": "مصدر في الأهلي يقول ليلا كورة إن النادي سمح لأحمد خالد «كباكا» باختيار وجهته تمهيداً لإعارته في يناير، ويدرس إعارة ياسين مرعي أيضاً.",
           "src_ar": "يلا كورة",
-          "en": "An Al Ahly source tells Yallakora that the club's football management will meet coach Sami Komsan to discuss squad needs and which players could leave in the winter transfer window.",
+          "en": "An Al Ahly source tells Yallakora that the club has given Ahmed Khaled, known as Kabaka, the green light to choose a club for a January loan and is also considering loaning out Yassin Marei.",
           "src_en": "Yallakora"
         }
       ]
     }
   ]
-    }
+}
