@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-13T21:00",
+  "id": "2026-12-13T22:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رئيس الوزراء المصري مصطفى مدبولي يقول إن موقع مصر اللوجستي بين أفريقيا وآسيا وأوروبا يتيح فرصًا غير مسبوقة لتعزيز حركة التجارة وتأسيس شراكات تخدم الأسواق الدولية.",
-          "en": "Egyptian Prime Minister Mostafa Madbouly says Egypt's logistical location between Africa, Asia and Europe offers unprecedented opportunities to boost trade and establish partnerships serving international markets.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "ثماني دول عربية وإسلامية تدين الغارة الإسرائيلية الأخيرة على غزة وتعرب عن قلقها من انتهاكات وقف إطلاق النار، مع التشديد على ضرورة دعم قوة الاستقرار الدولية.",
+          "en": "Eight Arab and Islamic countries condemn the latest Israeli strike on Gaza and voice concern over ceasefire violations, stressing the need to support the international stabilisation force.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية ووام",
+          "src_en": "Al Jazeera, Sky News Arabia and WAM"
         },
         {
-          "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان سيجتمع مع الرئيس الأميركي دونالد ترامب ويدعو إلى خفض التصعيد بشأن إيران، وفق موقع أكسيوس.",
-          "en": "Saudi Defence Minister Prince Khalid bin Salman will meet US President Donald Trump and urge de-escalation over Iran, according to Axios.",
-          "src_ar": "CNBC عربية ورويترز",
-          "src_en": "CNBC Arabia and Reuters"
+          "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان يجري محادثات مع نائب الرئيس الأميركي جي دي فانس في واشنطن.",
+          "en": "Saudi Defence Minister Prince Khalid bin Salman holds talks with US Vice President JD Vance in Washington.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "مهرجان «شتانا في حتّا» في دبي يقدّم لزوّاره أكثر من 25 فعالية متنوعة و120 ورشة عمل على ضفاف بحيرة ليم، ويستمر حتى 3 يناير 2027.",
-          "en": "Dubai's Hatta Festival offers visitors more than 25 diverse activities and 120 workshops on the banks of Leem Lake, running until 3 January 2027.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "src_en": "Dubai Media Office"
+          "ar": "محمد بن راشد يقول إن الإمارات الأولى عالميًا في عدد الشهادات الممنوحة في مجال الذكاء الاصطناعي.",
+          "en": "Mohammed bin Rashid says the UAE ranks first globally in the number of certificates granted in artificial intelligence.",
+          "src_ar": "وام",
+          "src_en": "WAM"
         },
         {
-          "ar": "رئيس المكتب السياسي لحركة حماس خليل الحية يؤكد العمل على تطبيق تفاهمات وقف إطلاق النار في قطاع غزة بكل مراحلها وحفظ الوحدة الجغرافية والسياسية للأرض الفلسطينية.",
-          "en": "Hamas political bureau chief Khalil al-Hayya affirms work to implement the Gaza ceasefire understandings in all their phases and to preserve the geographic and political unity of Palestinian land.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "مقاتلو فاغنر يتجهون مجددًا إلى أوكرانيا مع سعي روسيا لتعزيز وجودها العسكري هناك واستعداد كييف لهجوم محتمل جديد، وفق مسؤولين ومحللين.",
+          "en": "Wagner fighters are heading back to Ukraine as Russia seeks to boost its military presence there and Kyiv prepares for a possible new offensive, according to officials and analysts.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         },
         {
-          "ar": "استشهاد ثلاثة فلسطينيين جراء استهداف إسرائيلي في دير البلح وسط قطاع غزة، ونُقلت جثامينهم إلى مستشفى شهداء الأقصى.",
-          "en": "Three Palestinians are killed in an Israeli strike in Deir al-Balah in the central Gaza Strip, and their bodies are taken to Al-Aqsa Martyrs Hospital.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "الجيش الإسرائيلي يقول إنه قتل قائد قوة الرضوان التابعة لحزب الله في جنوب لبنان.",
+          "en": "The Israeli army says it has killed the commander of Hezbollah's Radwan Force in southern Lebanon.",
+          "src_ar": "رويترز عربي والجزيرة",
+          "src_en": "Reuters Arabic and Al Jazeera"
+        },
+        {
+          "ar": "ارتفاع عدد قتلى انفجار مصنع عسكري في بلغراد إلى 6 وإصابة 12 آخرين، وفق وزارة الداخلية الصربية.",
+          "en": "The death toll from an explosion at a military plant in Belgrade has risen to six, with 12 others injured, according to Serbia's interior ministry.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "src_en": "Al Jazeera and Sky News Arabia"
         }
       ]
     },
@@ -48,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البنك المركزي المصري يبيع أذون خزانة بقيمة 145.5 مليار جنيه نيابة عن وزارة المالية، والعائد يصل إلى 26.3%.",
-          "en": "Egypt's central bank sells treasury bills worth 145.5 billion pounds on behalf of the finance ministry, with yields reaching 26.3%.",
+          "ar": "مستشارة رئيس الجمهورية للشؤون الاقتصادية هالة السعيد تقول إن انتهاء برنامج صندوق النقد الدولي يجب أن يمثل بداية مرحلة جديدة من الإصلاح الاقتصادي في مصر وليس نهايته، وإن مصر بحاجة إلى خارطة طريق اقتصادية واضحة لمرحلة ما بعد البرنامج.",
+          "en": "Presidential economic adviser Hala El-Said says the end of the IMF programme should mark the start of a new phase of economic reform in Egypt, not its end, and that Egypt needs a clear economic roadmap for the post-programme period.",
           "src_ar": "الشرق بلومبرغ – مصر",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "فيتنام تتجه إلى إلغاء الرسوم الجمركية على جميع السلع الصناعية الأميركية ومعظم المنتجات الزراعية ضمن اتفاق تجاري مرتقب، وفق رويترز.",
-          "en": "Vietnam is set to scrap tariffs on all US industrial goods and most agricultural products under an anticipated trade deal, according to Reuters.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "وكالة فيتش ترفع توقعها لسعر خام برنت إلى 80 دولارًا للبرميل خلال عام 2027 نتيجة استمرار المخاوف الجيوسياسية.",
-          "en": "Fitch raises its forecast for Brent crude to $80 a barrel in 2027 amid continued geopolitical concerns.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "البنك المركزي المصري يطرح أذون خزانة بقيمة 65 مليار جنيه لأجل 273 و364 يومًا.",
+          "en": "Egypt's central bank offers treasury bills worth 65 billion pounds with 273- and 364-day maturities.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "محمد صلاح يسجل هدفًا رائعًا بتسديدة بعيدة لطرابزون سبور في شباك فنربخشة بالدوري التركي.",
-          "en": "Mohamed Salah scores a superb long-range goal for Trabzonspor against Fenerbahce in the Turkish league.",
+          "ar": "الأهلي يحسم قمة كرة اليد أمام الزمالك بفوز 25-22 ويتصدر ترتيب الدوري.",
+          "en": "Al Ahly win the handball derby against Zamalek 25-22 to top the league standings.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
         },
         {
-          "ar": "عجمان يفوز على خورفكان 5-4 في مباراة مثيرة بدوري المحترفين الإماراتي.",
-          "en": "Ajman beat Khorfakkan 5-4 in a thrilling UAE Pro League match.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emarat Al Youm"
+          "ar": "فنربخشة يهزم طرابزون سبور 3-1 في الدوري التركي.",
+          "en": "Fenerbahce beat Trabzonspor 3-1 in the Turkish league.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     }
