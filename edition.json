@@ -1,44 +1,44 @@
 {
-  "cairo": "4:00 PM",
+  "cairo": "5:00 PM",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "id": "2026-12-13T18:00",
+  "id": "2026-12-13T19:00",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية المصري يرحب بتصريحات وزير خارجية إسرائيل، مؤكداً أن معاناة الفلسطينيين في غزة لن تحقق الأمن لإسرائيل.",
-          "en": "Egypt's foreign minister welcomes remarks by Israel's foreign minister, saying the suffering of Palestinians in Gaza will not bring security to Israel.",
+          "ar": "اضطراب في حركة الطيران بمطار الأقصر الدولي بسبب سوء الأحوال الجوية وانخفاض مستوى الرؤية، وتحويل عدد من الرحلات القادمة إلى مطار الغردقة الدولي لحين تحسن الأحوال الجوية.",
+          "en": "Flights at Luxor International Airport are disrupted by bad weather and low visibility, with a number of incoming flights diverted to Hurghada International Airport until conditions improve.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يتوجه إلى ميامي للمشاركة في قمة مجموعة العشرين بدعوة من الرئيس الأميركي دونالد ترامب.",
-          "en": "Egyptian President Abdel Fattah el-Sisi heads to Miami to take part in the G20 summit at the invitation of US President Donald Trump.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "الشيخ شخبوط بن نهيان يفتتح مركز الشيخة فاطمة بنت مبارك العالمي لأبحاث مسببات الأمراض وصحة الإنسان.",
-          "en": "Sheikh Shakhbout bin Nahyan opens the Sheikha Fatima bint Mubarak Global Centre for Pathogen and Human Health Research.",
-          "src_ar": "وام",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "استشهاد ثلاثة فلسطينيين في قصف شنته مسيرات إسرائيلية بستة صواريخ على خيمة تؤوي عائلة نازحة وتجمعاً في قطاع غزة.",
-          "en": "Three Palestinians are killed in Israeli drone strikes with six missiles on a tent sheltering a displaced family and a gathering in the Gaza Strip.",
+          "ar": "وزير الخارجية الإيراني عباس عراقجي يلتقي في طرابلس رئيس حكومة الوحدة الوطنية الليبية عبد الحميد الدبيبة خلال زيارته إلى ليبيا.",
+          "en": "Iranian Foreign Minister Abbas Araghchi meets Libyan Government of National Unity Prime Minister Abdul Hamid Dbeibeh in Tripoli during his visit to Libya.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "19.5 مليون شخص يواجهون الجوع الحاد في السودان، وبرنامج الأغذية العالمي يعلن اضطراره إلى تقليص مساعداته.",
-          "en": "19.5 million people face acute hunger in Sudan, and the World Food Programme says it is forced to cut its assistance.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "وزارة الدفاع الروسية تعلن استهداف مركز لوجستي في منطقة أوديسا ومحطة قطارات في منطقة دنيبروبيتروفسك، وقصف محطات فرعية للكهرباء تدعم الصناعات العسكرية الأوكرانية في فينيتسا وتيرنوبيل ودنيبروبيتروفسك.",
+          "en": "Russia's defence ministry says it targeted a logistics centre in the Odesa region and a train station in the Dnipropetrovsk region, and struck electricity substations supporting Ukraine's military industries in Vinnytsia, Ternopil and Dnipropetrovsk.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "الجيش الإسرائيلي يقول إنه أسقط طائرة مسيّرة أُطلقت من غزة باتجاه إسرائيل.",
+          "en": "The Israeli military says it intercepted a drone launched from Gaza towards Israel.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الجيش السوري يقول إنه قتل قائد خلية تابعة لتنظيم الدولة في عملية بحلب، فيما قُتل عنصر من قوات المهام الخاصة وأُصيب آخرون خلال عملية أمنية ضد خلية مسلحة في بلدة عرادة بريف حلب الجنوبي.",
+          "en": "The Syrian army says it killed an Islamic State cell leader in an operation in Aleppo, while a special forces member was killed and others wounded during a security operation against an armed cell in the town of Arada in the southern Aleppo countryside.",
+          "src_ar": "رويترز والجزيرة",
+          "src_en": "Reuters and Al Jazeera"
         }
       ]
     },
@@ -47,22 +47,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العربية Business تفيد باستكمال برنامج التمويل لمصر مع صندوق النقد الدولي بإجمالي 9.5 مليار دولار.",
-          "en": "Al Arabiya Business reports the completion of Egypt's financing programme with the International Monetary Fund, totalling $9.5 billion.",
+          "ar": "إيرادات مصر من قناة السويس ترتفع إلى 4.2 مليار دولار في العام المالي الماضي.",
+          "en": "Egypt's Suez Canal revenues rise to $4.2 billion in the past fiscal year.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "الضريبة التكميلية في السعودية ستكلف الشركات 5 مليارات ريال في عام 2027، بحسب الجزيرة كابيتال.",
+          "en": "Saudi Arabia's supplementary tax will cost companies 5 billion riyals in 2027, according to Al Jazeera Capital.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "حاكم دبي يعتمد موازنة قياسية بقيمة 110 مليارات دولار للأعوام 2027 إلى 2029.",
-          "en": "Dubai's ruler approves a record $110 billion budget for 2027 to 2029.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "تقرير أميركي يتوقع ارتفاعاً قياسياً لإنتاج القمح في المغرب.",
-          "en": "A US report forecasts a record rise in Morocco's wheat production.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
+          "ar": "أسعار الذهب ترتفع مع تراجع الدولار وترقب بيانات التضخم الأميركية.",
+          "en": "Gold prices rise as the dollar falls and markets await US inflation data.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -71,19 +71,19 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لاتسيو يهزم روما في ديربي العاصمة الإيطالية، ليحقق أول فوز عليه منذ مارس 2023 بعد ست مباريات دون انتصار، ويواصل سجله الخالي من الهزائم بعد 15 جولة.",
-          "en": "Lazio beat Roma in the Italian capital derby for their first win over their rivals since March 2023 after six matches without victory, extending their unbeaten run to 15 rounds.",
+          "ar": "لجنة المسابقات ترفض طلب بيراميدز تأجيل مباراته أمام سيراميكا كليوباترا، ورئيسها طه عزت يؤكد تطبيق اللائحة.",
+          "en": "The competitions committee rejects Pyramids' request to postpone their match against Ceramica Cleopatra, with its head Taha Ezzat confirming the regulations will be applied.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
         },
         {
-          "ar": "أحمد نذير يعود إلى التدريبات الجماعية لبيراميدز بعد تعافيه من الإصابة.",
-          "en": "Ahmed Nazir returns to Pyramids group training after recovering from injury.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "كلباء يفاجئ الوحدة بهدفين في دوري المحترفين الإماراتي.",
+          "en": "Kalba surprise Al Wahda with two goals in the UAE Pro League.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emarat Al Youm"
         }
       ]
     }
   ],
-  "uae": "6:00 PM"
+  "uae": "7:00 PM"
 }
