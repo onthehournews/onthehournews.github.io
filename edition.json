@@ -1,27 +1,33 @@
 {
-  "id": "2026-12-13T06:00",
+  "id": "2026-12-13T07:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن الرئيس الروسي فلاديمير بوتين سيشارك عن بُعد في قمة مجموعة العشرين.",
-          "en": "US President Donald Trump says Russian President Vladimir Putin will attend the G20 summit remotely.",
-          "src_ar": "العربية",
-          "src_en": "Al Arabiya"
+          "ar": "دبي تعتزم إطلاق خدمة التاكسي الجوي التجارية في النصف الأول من 2027، بعد إنجاز محطتين وبدء العمل على محطة ثالثة قرب دبي مول.",
+          "en": "Dubai plans to launch commercial air taxi services in the first half of 2027. Two stations are complete and a third is under construction near Dubai Mall.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "إدارة الضمان الاجتماعي الأميركية تعلّق مؤقتاً اتصالها بشبكة التأمين ضد البطالة تحسّباً لهجمات إلكترونية، وفق أسوشيتد برس.",
-          "en": "The US Social Security Administration has temporarily suspended its connection to the unemployment insurance network as a precaution against cyberattacks, the Associated Press reports.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "السفارة الصينية تقول إن أكثر من 20 عاملاً صينياً أصيبوا في انفجار بمنشأة دفاعية في صربيا.",
+          "en": "China’s embassy says more than 20 Chinese workers were injured in a blast at a defence facility in Serbia.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "نُقل سكان فارّون من عنف العصابات في هايتي إلى مناطق آمنة بعدما تسبّب القتال في نزوح الآلاف.",
+          "en": "Haitians fleeing gang violence were ferried to safety as fighting displaced thousands.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -30,16 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مكتب رئيس الوزراء الكندي يقول إن الاتفاق التجاري الجديد مع الهند يلغي الرسوم الجمركية على أكثر من 95% من السلع المصدّرة من كندا إلى الهند.",
-          "en": "Canada’s prime minister’s office says the new trade agreement with India removes tariffs on more than 95% of goods exported from Canada to India.",
+          "ar": "وزارة التعليم المغربية تقرّ زيادة شهرية تعادل نحو 50 دولاراً اعتباراً من يناير، ومنحة سنوية تعادل نحو 500 دولار للعاملين في المناطق النائية.",
+          "en": "Morocco’s education ministry approves a monthly increase equivalent to about $50 starting in January and an annual allowance equivalent to about $500 for staff in remote areas.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "واردات الصين من الذهب تبلغ 209 مليارات دولار خلال الأشهر العشرة الأولى من 2026.",
-          "en": "China’s gold imports reached $209 billion in the first ten months of 2026.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -48,8 +48,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "كومو يقلب تأخره إلى فوز بهدفين مقابل هدف على بولونيا ويقلّص الفارق مع متصدري الدوري الإيطالي.",
-          "en": "Como come from behind to beat Bologna 2–1 and close the gap on the Serie A leaders.",
+          "ar": "الملاكم بيفول يفوز على سميث ويحتفظ بألقابه العالمية.",
+          "en": "Boxer Bivol beats Smith to retain his world titles.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
