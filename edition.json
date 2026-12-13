@@ -1,27 +1,27 @@
 {
-  "id": "2026-12-13T08:00",
+  "id": "2026-12-13T09:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "درجات الحرارة في الإمارات قد تنخفض إلى 7 درجات مئوية الأحد، مع توقعات بتشكّل الضباب خلال الأيام المقبلة.",
-          "en": "Temperatures in the UAE could fall to 7°C on Sunday, with fog expected in the coming days.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "احتجاجات في أربع محافظات تونسية تنديداً بتدهور الأوضاع الاقتصادية والحقوقية.",
-          "en": "Protests take place in four Tunisian governorates over worsening economic and human rights conditions.",
+          "ar": "متظاهرون في ألمانيا يطالبون بحظر حزب البديل من أجل ألمانيا اليميني المتطرف بعد نجاحه في ولاية ساكسونيا-أنهالت.",
+          "en": "Protesters in Germany call for a ban on the far-right Alternative for Germany party after its success in Saxony-Anhalt.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تونس تفتتح الدورة السابعة والثلاثين من أيام قرطاج السينمائية بالتزامن مع مرور 60 عاماً على تأسيس المهرجان.",
+          "en": "Tunisia opens the 37th Carthage Film Festival, marking 60 years since the festival was founded.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -30,16 +30,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار العقارات تتراجع في بعض المناطق في مصر مع ضعف القدرة الشرائية، بعد سنوات من الارتفاعات الكبيرة.",
-          "en": "Property prices are falling in some parts of Egypt as purchasing power weakens after years of sharp increases.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "تراجع أسعار الذهب ينعش الطلب على السبائك والمشغولات.",
-          "en": "Lower gold prices revive demand for bullion and jewellery.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emarat Al Youm"
+          "ar": "وزير التجارة الدولية الكندي يقول إن الهند وافقت على شراء محاصيل كندية دون رسوم جمركية ضمن حصص محددة.",
+          "en": "Canada’s international trade minister says India has agreed to buy Canadian crops duty-free up to specified quotas.",
+          "src_ar": "سي إن بي سي عربية، رويترز",
+          "src_en": "CNBC Arabia, Reuters"
         }
       ]
     },
@@ -48,8 +42,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "غريفز تصبح أول امرأة تفوز على منافس من دون أن تخسر أي مجموعة في بطولة العالم لرمي السهام.",
-          "en": "Greaves becomes the first woman to win a match without dropping a set at the World Darts Championship.",
+          "ar": "مينيسوتا وايلد يضع لاعبه كيريل كابريزوف على قائمة المصابين.",
+          "en": "The Minnesota Wild place Kirill Kaprizov on injured reserve.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
