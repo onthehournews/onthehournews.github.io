@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-13T22:00",
+  "id": "2026-12-13T23:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ثماني دول عربية وإسلامية تدين الغارة الإسرائيلية الأخيرة على غزة وتعرب عن قلقها من انتهاكات وقف إطلاق النار، مع التشديد على ضرورة دعم قوة الاستقرار الدولية.",
-          "en": "Eight Arab and Islamic countries condemn the latest Israeli strike on Gaza and voice concern over ceasefire violations, stressing the need to support the international stabilisation force.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية ووام",
-          "src_en": "Al Jazeera, Sky News Arabia and WAM"
+          "ar": "إيران تنفي صلتها بهجمات على منشآت نفطية في الخليج.",
+          "en": "Iran denies any link to attacks on oil facilities in the Gulf.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان يجري محادثات مع نائب الرئيس الأميركي جي دي فانس في واشنطن.",
-          "en": "Saudi Defence Minister Prince Khalid bin Salman holds talks with US Vice President JD Vance in Washington.",
+          "ar": "أبوظبي تطلق منصة مدعومة بالذكاء الاصطناعي لدعم المهنيين المبدعين.",
+          "en": "Abu Dhabi launches an AI-powered platform to support creative professionals.",
           "src_ar": "غلف نيوز",
           "src_en": "Gulf News"
         },
         {
-          "ar": "محمد بن راشد يقول إن الإمارات الأولى عالميًا في عدد الشهادات الممنوحة في مجال الذكاء الاصطناعي.",
-          "en": "Mohammed bin Rashid says the UAE ranks first globally in the number of certificates granted in artificial intelligence.",
-          "src_ar": "وام",
-          "src_en": "WAM"
+          "ar": "سلطان عُمان يزور عددًا من ولايات محافظتي البريمي والظاهرة.",
+          "en": "Oman's Sultan visits a number of wilayats in Al Buraimi and Al Dhahirah governorates.",
+          "src_ar": "مركز الأخبار",
+          "src_en": "News Center"
         },
         {
-          "ar": "مقاتلو فاغنر يتجهون مجددًا إلى أوكرانيا مع سعي روسيا لتعزيز وجودها العسكري هناك واستعداد كييف لهجوم محتمل جديد، وفق مسؤولين ومحللين.",
-          "en": "Wagner fighters are heading back to Ukraine as Russia seeks to boost its military presence there and Kyiv prepares for a possible new offensive, according to officials and analysts.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "جيش الاحتلال الإسرائيلي يعتقل 12 فلسطينيًا خلال اقتحامه بلدة بيتا جنوبي نابلس بالضفة الغربية.",
+          "en": "The Israeli occupation army arrests 12 Palestinians during a raid on the town of Beita, south of Nablus in the West Bank.",
+          "src_ar": "الجزيرة – عاجل",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "الجيش الإسرائيلي يقول إنه قتل قائد قوة الرضوان التابعة لحزب الله في جنوب لبنان.",
-          "en": "The Israeli army says it has killed the commander of Hezbollah's Radwan Force in southern Lebanon.",
-          "src_ar": "رويترز عربي والجزيرة",
-          "src_en": "Reuters Arabic and Al Jazeera"
+          "ar": "حماس تقول إن تصريحات يائير لابيد بخصوص إلقاء السلاح تأتي ضمن دعايته الانتخابية وحملته للوصول إلى رئاسة الحكومة.",
+          "en": "Hamas says Yair Lapid's statements about laying down arms are part of his election propaganda and his campaign to reach the premiership.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ارتفاع عدد قتلى انفجار مصنع عسكري في بلغراد إلى 6 وإصابة 12 آخرين، وفق وزارة الداخلية الصربية.",
-          "en": "The death toll from an explosion at a military plant in Belgrade has risen to six, with 12 others injured, according to Serbia's interior ministry.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "الرئيس الصيني شي جين بينغ يصل إلى مدينة ميامي بولاية فلوريدا الأمريكية استعدادًا لحضوره قمة مجموعة العشرين.",
+          "en": "Chinese President Xi Jinping arrives in Miami, Florida, ahead of attending the G20 summit.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مفوضية العون الإنساني بولاية شمال كردفان في السودان تعلن نزوح نحو ألف أسرة باتجاه مدينتي الأبيض وأم روابة.",
+          "en": "The Humanitarian Aid Commission in Sudan's North Kordofan state says about 1,000 families have been displaced towards the cities of El Obeid and Um Rawaba.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,16 +60,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مستشارة رئيس الجمهورية للشؤون الاقتصادية هالة السعيد تقول إن انتهاء برنامج صندوق النقد الدولي يجب أن يمثل بداية مرحلة جديدة من الإصلاح الاقتصادي في مصر وليس نهايته، وإن مصر بحاجة إلى خارطة طريق اقتصادية واضحة لمرحلة ما بعد البرنامج.",
-          "en": "Presidential economic adviser Hala El-Said says the end of the IMF programme should mark the start of a new phase of economic reform in Egypt, not its end, and that Egypt needs a clear economic roadmap for the post-programme period.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "البنك المركزي المصري يطرح أذون خزانة بقيمة 65 مليار جنيه لأجل 273 و364 يومًا.",
-          "en": "Egypt's central bank offers treasury bills worth 65 billion pounds with 273- and 364-day maturities.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "رامز الخياط، الرئيس التنفيذي لشركة أرامكو السعودية لتداول المنتجات البترولية، يقول إن الشركة تخطط لإطلاق منصة تداول جديدة.",
+          "en": "Ramez Al-Khayyat, CEO of Saudi Aramco's petroleum products trading company, says the company plans to launch a new trading platform.",
+          "src_ar": "اقتصاد الشرق مع بلومبرغ",
+          "src_en": "Asharq Business with Bloomberg"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يحسم قمة كرة اليد أمام الزمالك بفوز 25-22 ويتصدر ترتيب الدوري.",
-          "en": "Al Ahly win the handball derby against Zamalek 25-22 to top the league standings.",
+          "ar": "وائل جمعة يقول إن أزمة نادي الزمالك أكبر بكثير من أن تُحل ببيع لاعبين، فالأزمة مالية.",
+          "en": "Wael Gomaa says Zamalek's crisis is far bigger than can be solved by selling players, as the crisis is financial.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
         },
         {
-          "ar": "فنربخشة يهزم طرابزون سبور 3-1 في الدوري التركي.",
-          "en": "Fenerbahce beat Trabzonspor 3-1 in the Turkish league.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "إنتر ميلان يتعادل 3-3 مع ضيفه تورينو في الدوري الإيطالي رغم تسجيل لاوتارو مارتينيز هدفين، بينهما هدف في الدقيقة 89، بعد عودة حامل اللقب من تأخره ثلاث مرات.",
+          "en": "Inter Milan draw 3-3 with visitors Torino in Serie A despite two goals from Lautaro Martinez, including one in the 89th minute, as the defending champions came from behind three times.",
+          "src_ar": "رويترز عربي",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
