@@ -1,21 +1,27 @@
 {
-  "id": "2026-12-13T05:00",
+  "id": "2026-12-13T06:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن عائلة المهاجر الصيني الذي قُتل في مترو نيويورك وصلت إلى الولايات المتحدة.",
-          "en": "US President Donald Trump says the family of the Chinese immigrant killed on the New York subway has arrived in the United States.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن الرئيس الروسي فلاديمير بوتين سيشارك عن بُعد في قمة مجموعة العشرين.",
+          "en": "US President Donald Trump says Russian President Vladimir Putin will attend the G20 summit remotely.",
+          "src_ar": "العربية",
+          "src_en": "Al Arabiya"
+        },
+        {
+          "ar": "إدارة الضمان الاجتماعي الأميركية تعلّق مؤقتاً اتصالها بشبكة التأمين ضد البطالة تحسّباً لهجمات إلكترونية، وفق أسوشيتد برس.",
+          "en": "The US Social Security Administration has temporarily suspended its connection to the unemployment insurance network as a precaution against cyberattacks, the Associated Press reports.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -24,16 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "كندا والهند تقتربان من اتفاق تجاري واسع النطاق بعد محادثات بين البلدين.",
-          "en": "Canada and India move closer to a major trade agreement after talks.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "مكتب رئيس الوزراء الكندي يقول إن الاتفاق التجاري الجديد مع الهند يلغي الرسوم الجمركية على أكثر من 95% من السلع المصدّرة من كندا إلى الهند.",
+          "en": "Canada’s prime minister’s office says the new trade agreement with India removes tariffs on more than 95% of goods exported from Canada to India.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مجلس الشيوخ في بيرو يصوّت لإنهاء برنامج التعدين غير الرسمي رغم الاحتجاجات.",
-          "en": "Peru’s Senate votes to end an informal mining scheme despite protests.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "واردات الصين من الذهب تبلغ 209 مليارات دولار خلال الأشهر العشرة الأولى من 2026.",
+          "en": "China’s gold imports reached $209 billion in the first ten months of 2026.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -42,8 +48,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ليفربول يتعادل مع ليدز يونايتد في الدوري الإنجليزي.",
-          "en": "Liverpool draw with Leeds United in the Premier League.",
+          "ar": "كومو يقلب تأخره إلى فوز بهدفين مقابل هدف على بولونيا ويقلّص الفارق مع متصدري الدوري الإيطالي.",
+          "en": "Como come from behind to beat Bologna 2–1 and close the gap on the Serie A leaders.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
