@@ -1,33 +1,44 @@
 {
-  "id": "2026-12-13T17:00",
+  "cairo": "4:00 PM",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "id": "2026-12-13T18:00",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزارة الطيران المدني المصرية تعلن تحويل الرحلات القادمة إلى مطار مرسى علم مؤقتاً إلى الغردقة بعد انفجار إطار طائرة أثناء الهبوط وتوقّفها على المدرج.",
-          "en": "Egypt’s civil aviation ministry says inbound flights to Marsa Alam were temporarily diverted to Hurghada after a plane’s tyre burst on landing and the plane stopped on the runway.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "وزير الخارجية المصري يرحب بتصريحات وزير خارجية إسرائيل، مؤكداً أن معاناة الفلسطينيين في غزة لن تحقق الأمن لإسرائيل.",
+          "en": "Egypt's foreign minister welcomes remarks by Israel's foreign minister, saying the suffering of Palestinians in Gaza will not bring security to Israel.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حكومة الإمارات تعتمد تعديلات على القانون الاتحادي لتنظيم التبرعات، تشمل متطلبات التسجيل والتقارير المالية السنوية وفق غلف نيوز.",
-          "en": "The UAE approves amendments to its federal donations law, including registration and annual financial reporting requirements, Gulf News reports.",
-          "src_ar": "وام، غلف نيوز",
-          "src_en": "WAM, Gulf News"
+          "ar": "الرئيس المصري عبد الفتاح السيسي يتوجه إلى ميامي للمشاركة في قمة مجموعة العشرين بدعوة من الرئيس الأميركي دونالد ترامب.",
+          "en": "Egyptian President Abdel Fattah el-Sisi heads to Miami to take part in the G20 summit at the invitation of US President Donald Trump.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الإمارات اليوم تفيد بارتفاع حصيلة انفجارات مصنع المتفجرات في صربيا إلى 13 قتيلاً ونحو 1800 مصاب.",
-          "en": "Emarat Al Youm reports that the toll from the Serbian explosives factory blasts has risen to 13 dead and about 1,800 injured.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emarat Al Youm"
+          "ar": "الشيخ شخبوط بن نهيان يفتتح مركز الشيخة فاطمة بنت مبارك العالمي لأبحاث مسببات الأمراض وصحة الإنسان.",
+          "en": "Sheikh Shakhbout bin Nahyan opens the Sheikha Fatima bint Mubarak Global Centre for Pathogen and Human Health Research.",
+          "src_ar": "وام",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "استشهاد ثلاثة فلسطينيين في قصف شنته مسيرات إسرائيلية بستة صواريخ على خيمة تؤوي عائلة نازحة وتجمعاً في قطاع غزة.",
+          "en": "Three Palestinians are killed in Israeli drone strikes with six missiles on a tent sheltering a displaced family and a gathering in the Gaza Strip.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "19.5 مليون شخص يواجهون الجوع الحاد في السودان، وبرنامج الأغذية العالمي يعلن اضطراره إلى تقليص مساعداته.",
+          "en": "19.5 million people face acute hunger in Sudan, and the World Food Programme says it is forced to cut its assistance.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,14 +47,20 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير التموين المصري يعلن استمرار مبادرة تخفيض الأسعار عبر 600 منفذ حتى نهاية رمضان.",
-          "en": "Egypt’s supply minister says the price reduction programme will continue at 600 outlets through the end of Ramadan.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "العربية Business تفيد باستكمال برنامج التمويل لمصر مع صندوق النقد الدولي بإجمالي 9.5 مليار دولار.",
+          "en": "Al Arabiya Business reports the completion of Egypt's financing programme with the International Monetary Fund, totalling $9.5 billion.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "دار كريستيز للمزادات تسجّل إيرادات قياسية بلغت 8.5 مليار دولار في 2026.",
-          "en": "Auction house Christie’s records revenue of $8.5 billion in 2026, a record high.",
+          "ar": "حاكم دبي يعتمد موازنة قياسية بقيمة 110 مليارات دولار للأعوام 2027 إلى 2029.",
+          "en": "Dubai's ruler approves a record $110 billion budget for 2027 to 2029.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "تقرير أميركي يتوقع ارتفاعاً قياسياً لإنتاج القمح في المغرب.",
+          "en": "A US report forecasts a record rise in Morocco's wheat production.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         }
@@ -54,12 +71,19 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لاعب فاركو كاظم صبري يعتذر للجهاز الفني وزملائه عما بدر منه خلال مباراة ديروط في دوري المحترفين المصري.",
-          "en": "Pharco player Kazem Sabry apologises to the coaching staff and his teammates for his conduct during the Egyptian second-tier match against Dayrout.",
+          "ar": "لاتسيو يهزم روما في ديربي العاصمة الإيطالية، ليحقق أول فوز عليه منذ مارس 2023 بعد ست مباريات دون انتصار، ويواصل سجله الخالي من الهزائم بعد 15 جولة.",
+          "en": "Lazio beat Roma in the Italian capital derby for their first win over their rivals since March 2023 after six matches without victory, extending their unbeaten run to 15 rounds.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "أحمد نذير يعود إلى التدريبات الجماعية لبيراميدز بعد تعافيه من الإصابة.",
+          "en": "Ahmed Nazir returns to Pyramids group training after recovering from injury.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
         }
       ]
     }
-  ]
+  ],
+  "uae": "6:00 PM"
 }
