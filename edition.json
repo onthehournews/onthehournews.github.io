@@ -1,33 +1,27 @@
 {
-  "id": "2026-12-13T07:00",
+  "id": "2026-12-13T08:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "دبي تعتزم إطلاق خدمة التاكسي الجوي التجارية في النصف الأول من 2027، بعد إنجاز محطتين وبدء العمل على محطة ثالثة قرب دبي مول.",
-          "en": "Dubai plans to launch commercial air taxi services in the first half of 2027. Two stations are complete and a third is under construction near Dubai Mall.",
+          "ar": "درجات الحرارة في الإمارات قد تنخفض إلى 7 درجات مئوية الأحد، مع توقعات بتشكّل الضباب خلال الأيام المقبلة.",
+          "en": "Temperatures in the UAE could fall to 7°C on Sunday, with fog expected in the coming days.",
           "src_ar": "غلف نيوز",
           "src_en": "Gulf News"
         },
         {
-          "ar": "السفارة الصينية تقول إن أكثر من 20 عاملاً صينياً أصيبوا في انفجار بمنشأة دفاعية في صربيا.",
-          "en": "China’s embassy says more than 20 Chinese workers were injured in a blast at a defence facility in Serbia.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "نُقل سكان فارّون من عنف العصابات في هايتي إلى مناطق آمنة بعدما تسبّب القتال في نزوح الآلاف.",
-          "en": "Haitians fleeing gang violence were ferried to safety as fighting displaced thousands.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "احتجاجات في أربع محافظات تونسية تنديداً بتدهور الأوضاع الاقتصادية والحقوقية.",
+          "en": "Protests take place in four Tunisian governorates over worsening economic and human rights conditions.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,10 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزارة التعليم المغربية تقرّ زيادة شهرية تعادل نحو 50 دولاراً اعتباراً من يناير، ومنحة سنوية تعادل نحو 500 دولار للعاملين في المناطق النائية.",
-          "en": "Morocco’s education ministry approves a monthly increase equivalent to about $50 starting in January and an annual allowance equivalent to about $500 for staff in remote areas.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "أسعار العقارات تتراجع في بعض المناطق في مصر مع ضعف القدرة الشرائية، بعد سنوات من الارتفاعات الكبيرة.",
+          "en": "Property prices are falling in some parts of Egypt as purchasing power weakens after years of sharp increases.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "تراجع أسعار الذهب ينعش الطلب على السبائك والمشغولات.",
+          "en": "Lower gold prices revive demand for bullion and jewellery.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emarat Al Youm"
         }
       ]
     },
@@ -48,8 +48,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الملاكم بيفول يفوز على سميث ويحتفظ بألقابه العالمية.",
-          "en": "Boxer Bivol beats Smith to retain his world titles.",
+          "ar": "غريفز تصبح أول امرأة تفوز على منافس من دون أن تخسر أي مجموعة في بطولة العالم لرمي السهام.",
+          "en": "Greaves becomes the first woman to win a match without dropping a set at the World Darts Championship.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
