@@ -1,27 +1,21 @@
 {
-  "id": "2026-12-13T09:00",
+  "id": "2026-12-13T10:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "متظاهرون في ألمانيا يطالبون بحظر حزب البديل من أجل ألمانيا اليميني المتطرف بعد نجاحه في ولاية ساكسونيا-أنهالت.",
-          "en": "Protesters in Germany call for a ban on the far-right Alternative for Germany party after its success in Saxony-Anhalt.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تونس تفتتح الدورة السابعة والثلاثين من أيام قرطاج السينمائية بالتزامن مع مرور 60 عاماً على تأسيس المهرجان.",
-          "en": "Tunisia opens the 37th Carthage Film Festival, marking 60 years since the festival was founded.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "سلطان عُمان يبدأ زيارة لعدد من ولايات محافظتي البريمي والظاهرة.",
+          "en": "Oman’s sultan begins a visit to several districts in Al Buraimi and Al Dhahirah governorates.",
+          "src_ar": "مركز الأخبار",
+          "src_en": "Oman News Center"
         }
       ]
     },
@@ -30,10 +24,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير التجارة الدولية الكندي يقول إن الهند وافقت على شراء محاصيل كندية دون رسوم جمركية ضمن حصص محددة.",
-          "en": "Canada’s international trade minister says India has agreed to buy Canadian crops duty-free up to specified quotas.",
-          "src_ar": "سي إن بي سي عربية، رويترز",
-          "src_en": "CNBC Arabia, Reuters"
+          "ar": "مصر تستهدف توفير 25 مليار جنيه من رفع أسعار الوقود حتى مارس 2027.",
+          "en": "Egypt aims to save EGP 25 billion from higher fuel prices through March 2027.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "شركة المملكة القابضة توقّع مذكرة تفاهم غير ملزمة مع صندوق الاستثمارات العامة السعودي لبحث شراء حصة تبلغ 17% في بنك الرياض.",
+          "en": "Kingdom Holding signs a nonbinding memorandum with Saudi Arabia’s Public Investment Fund to explore buying a 17% stake in Riyad Bank.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "لوبريف توقّع اتفاقية مع أرامكو السعودية لتوريد زيت الوقود إلى منشأتها في جدة لمدة عشر سنوات، مع إمكانية التجديد.",
+          "en": "Luberef signs a ten-year fuel oil supply agreement with Saudi Aramco for its Jeddah facility, with an option to renew.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -42,8 +48,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مينيسوتا وايلد يضع لاعبه كيريل كابريزوف على قائمة المصابين.",
-          "en": "The Minnesota Wild place Kirill Kaprizov on injured reserve.",
+          "ar": "باريس سان جيرمان يفوز على باريس إف سي بهدفين دون رد ويوسّع الفارق في صدارة الدوري الفرنسي.",
+          "en": "Paris Saint-Germain beat Paris FC 2–0 in the derby to extend their lead in Ligue 1.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
