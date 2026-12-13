@@ -1,55 +1,49 @@
 {
-  "id": "2026-12-13T23:00",
+  "id": "2026-12-14T00:00",
   "date": {
-    "ar": "الأحد 13 ديسمبر 2026",
-    "en": "Sunday 13 December 2026"
+    "ar": "الاثنين 14 ديسمبر 2026",
+    "en": "Monday 14 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "إيران تنفي صلتها بهجمات على منشآت نفطية في الخليج.",
-          "en": "Iran denies any link to attacks on oil facilities in the Gulf.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
+          "ar": "انفجار إطار طائرة إيطالية أثناء هبوطها في مطار مرسى علم بمصر، وتحويل رحلات إلى مطار الغردقة.",
+          "en": "A tyre of an Italian plane bursts during its landing at Marsa Alam airport in Egypt, and flights are diverted to Hurghada airport.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أبوظبي تطلق منصة مدعومة بالذكاء الاصطناعي لدعم المهنيين المبدعين.",
-          "en": "Abu Dhabi launches an AI-powered platform to support creative professionals.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "سلطان عُمان يزور عددًا من ولايات محافظتي البريمي والظاهرة.",
-          "en": "Oman's Sultan visits a number of wilayats in Al Buraimi and Al Dhahirah governorates.",
-          "src_ar": "مركز الأخبار",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "جيش الاحتلال الإسرائيلي يعتقل 12 فلسطينيًا خلال اقتحامه بلدة بيتا جنوبي نابلس بالضفة الغربية.",
-          "en": "The Israeli occupation army arrests 12 Palestinians during a raid on the town of Beita, south of Nablus in the West Bank.",
-          "src_ar": "الجزيرة – عاجل",
-          "src_en": "Al Jazeera Breaking"
-        },
-        {
-          "ar": "حماس تقول إن تصريحات يائير لابيد بخصوص إلقاء السلاح تأتي ضمن دعايته الانتخابية وحملته للوصول إلى رئاسة الحكومة.",
-          "en": "Hamas says Yair Lapid's statements about laying down arms are part of his election propaganda and his campaign to reach the premiership.",
+          "ar": "الحرس الثوري الإيراني يؤكد أن مضيق هرمز لا يزال تحت مراقبة إيران الاستخباراتية.",
+          "en": "Iran's Revolutionary Guard says the Strait of Hormuz remains under Iranian intelligence monitoring.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الصيني شي جين بينغ يصل إلى مدينة ميامي بولاية فلوريدا الأمريكية استعدادًا لحضوره قمة مجموعة العشرين.",
-          "en": "Chinese President Xi Jinping arrives in Miami, Florida, ahead of attending the G20 summit.",
+          "ar": "وزير الخارجية الإيراني عباس عراقجي يزور طرابلس، في أول زيارة لوزير خارجية إيراني إلى ليبيا منذ 15 عامًا.",
+          "en": "Iranian Foreign Minister Abbas Araghchi visits Tripoli, in the first visit by an Iranian foreign minister to Libya in 15 years.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يعقد أول اجتماع لتقييم الوضع الأمني مع رؤساء الأجهزة الأمنية.",
+          "en": "Israeli Prime Minister Gadi Eisenkot holds his first security-assessment meeting with the heads of the security agencies.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مفوضية العون الإنساني بولاية شمال كردفان في السودان تعلن نزوح نحو ألف أسرة باتجاه مدينتي الأبيض وأم روابة.",
-          "en": "The Humanitarian Aid Commission in Sudan's North Kordofan state says about 1,000 families have been displaced towards the cities of El Obeid and Um Rawaba.",
+          "ar": "ممثل برنامج الأغذية العالمي في فلسطين شون هيوز يقول إن ثلثي سكان غزة، أي 1.4 مليون شخص، يعانون من الجوع.",
+          "en": "The World Food Programme representative in Palestine, Sean Hughes, says two-thirds of Gaza's population, 1.4 million people, are suffering from hunger.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الجيش التركي يبدأ تدريبات بالذخيرة الحية شرقي البحر المتوسط بمشاركة سفن حربية وخفر سواحل.",
+          "en": "The Turkish army begins live-fire exercises in the eastern Mediterranean with the participation of warships and coast guard vessels.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -60,10 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رامز الخياط، الرئيس التنفيذي لشركة أرامكو السعودية لتداول المنتجات البترولية، يقول إن الشركة تخطط لإطلاق منصة تداول جديدة.",
-          "en": "Ramez Al-Khayyat, CEO of Saudi Aramco's petroleum products trading company, says the company plans to launch a new trading platform.",
-          "src_ar": "اقتصاد الشرق مع بلومبرغ",
-          "src_en": "Asharq Business with Bloomberg"
+          "ar": "وزير التخطيط والتنمية الاقتصادية والتعاون الدولي المصري أحمد رستم يقول إن تقديرات الحكومة مع البنك الدولي تشير إلى أن زيادة مشاركة المرأة في سوق العمل قد تسهم في سد فجوات اقتصادية، وإن برنامجًا اقتصاديًا يولي الأولوية للمرأة قيد الإعداد.",
+          "en": "Egypt's Minister of Planning, Economic Development and International Cooperation Ahmed Rostom says government estimates with the World Bank indicate that increasing women's participation in the labour market could help close economic gaps, and that an economic programme prioritising women is being prepared.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "رئيس الهيئة السعودية للمياه المهندس عبدالله العبدالكريم يقول إن الهيئة تعمل على توطين 7 مكونات رئيسية في صناعة تحلية المياه.",
+          "en": "The head of the Saudi Water Authority, Abdullah Al-Abdulkarim, says the authority is working to localise seven key components in the water desalination industry.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,14 +72,14 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "وائل جمعة يقول إن أزمة نادي الزمالك أكبر بكثير من أن تُحل ببيع لاعبين، فالأزمة مالية.",
-          "en": "Wael Gomaa says Zamalek's crisis is far bigger than can be solved by selling players, as the crisis is financial.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "الموافقة على حضور 45,700 مشجع لمباراة الزمالك ويانج أفريكانز السبت المقبل في دوري أبطال أفريقيا، بواقع 44,200 مشجع للزمالك و1,500 مشجع للفريق التنزاني.",
+          "en": "Approval has been given for 45,700 fans to attend Zamalek's match against Young Africans next Saturday in the CAF Champions League, with 44,200 Zamalek fans and 1,500 fans of the Tanzanian team.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "إنتر ميلان يتعادل 3-3 مع ضيفه تورينو في الدوري الإيطالي رغم تسجيل لاوتارو مارتينيز هدفين، بينهما هدف في الدقيقة 89، بعد عودة حامل اللقب من تأخره ثلاث مرات.",
-          "en": "Inter Milan draw 3-3 with visitors Torino in Serie A despite two goals from Lautaro Martinez, including one in the 89th minute, as the defending champions came from behind three times.",
+          "ar": "بايرن ميونيخ حامل لقب الدوري الألماني يخسر 3-1 أمام هوفنهايم، لتتفاقم أزمته في الدفاع عن اللقب.",
+          "en": "Bundesliga champions Bayern Munich lose 3-1 to Hoffenheim, deepening their crisis in defending the title.",
           "src_ar": "رويترز عربي",
           "src_en": "Reuters Arabic"
         }
