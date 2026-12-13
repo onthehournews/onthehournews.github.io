@@ -1,44 +1,39 @@
 {
-  "cairo": "5:00 PM",
+  "id": "2026-12-13T20:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "id": "2026-12-13T19:00",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اضطراب في حركة الطيران بمطار الأقصر الدولي بسبب سوء الأحوال الجوية وانخفاض مستوى الرؤية، وتحويل عدد من الرحلات القادمة إلى مطار الغردقة الدولي لحين تحسن الأحوال الجوية.",
-          "en": "Flights at Luxor International Airport are disrupted by bad weather and low visibility, with a number of incoming flights diverted to Hurghada International Airport until conditions improve.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "وزير الخارجية الإيراني عباس عراقجي يلتقي في طرابلس رئيس حكومة الوحدة الوطنية الليبية عبد الحميد الدبيبة خلال زيارته إلى ليبيا.",
-          "en": "Iranian Foreign Minister Abbas Araghchi meets Libyan Government of National Unity Prime Minister Abdul Hamid Dbeibeh in Tripoli during his visit to Libya.",
+          "ar": "البحرية التابعة للحرس الثوري الإيراني تقول إن انفجارات استهدفت ناقلتي نفط في مضيق هرمز.",
+          "en": "The Iranian Revolutionary Guard navy says explosions targeted two oil tankers in the Strait of Hormuz.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزارة الدفاع الروسية تعلن استهداف مركز لوجستي في منطقة أوديسا ومحطة قطارات في منطقة دنيبروبيتروفسك، وقصف محطات فرعية للكهرباء تدعم الصناعات العسكرية الأوكرانية في فينيتسا وتيرنوبيل ودنيبروبيتروفسك.",
-          "en": "Russia's defence ministry says it targeted a logistics centre in the Odesa region and a train station in the Dnipropetrovsk region, and struck electricity substations supporting Ukraine's military industries in Vinnytsia, Ternopil and Dnipropetrovsk.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
+          "ar": "الدفاع المدني في الشارقة يصدر خمس إرشادات للسلامة للوقاية من حرائق أعمال اللحام.",
+          "en": "Sharjah Civil Defence issues five safety guidelines to prevent welding-related fires.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "الجيش الإسرائيلي يقول إنه أسقط طائرة مسيّرة أُطلقت من غزة باتجاه إسرائيل.",
-          "en": "The Israeli military says it intercepted a drone launched from Gaza towards Israel.",
+          "ar": "إصابة فتى في خان يونس جنوبي قطاع غزة جراء انفجار جسم مشبوه من مخلفات الحرب الإسرائيلية على القطاع.",
+          "en": "A boy is injured in Khan Younis in the southern Gaza Strip by the explosion of a suspicious object left over from Israel's war on the enclave.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رئيسة المفوضية الأوروبية أورسولا فون دير لاين تقول إنها تحدثت هاتفياً مع جادي آيزينكوت لتهنئته بالفوز.",
+          "en": "European Commission President Ursula von der Leyen says she spoke by phone with Gadi Eisenkot to congratulate him on his win.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
-        },
-        {
-          "ar": "الجيش السوري يقول إنه قتل قائد خلية تابعة لتنظيم الدولة في عملية بحلب، فيما قُتل عنصر من قوات المهام الخاصة وأُصيب آخرون خلال عملية أمنية ضد خلية مسلحة في بلدة عرادة بريف حلب الجنوبي.",
-          "en": "The Syrian army says it killed an Islamic State cell leader in an operation in Aleppo, while a special forces member was killed and others wounded during a security operation against an armed cell in the town of Arada in the southern Aleppo countryside.",
-          "src_ar": "رويترز والجزيرة",
-          "src_en": "Reuters and Al Jazeera"
         }
       ]
     },
@@ -47,22 +42,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "إيرادات مصر من قناة السويس ترتفع إلى 4.2 مليار دولار في العام المالي الماضي.",
-          "en": "Egypt's Suez Canal revenues rise to $4.2 billion in the past fiscal year.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "الضريبة التكميلية في السعودية ستكلف الشركات 5 مليارات ريال في عام 2027، بحسب الجزيرة كابيتال.",
-          "en": "Saudi Arabia's supplementary tax will cost companies 5 billion riyals in 2027, according to Al Jazeera Capital.",
+          "ar": "البنك المركزي التركي يبقي أسعار الفائدة دون تغيير عند 36% وسط ضغوط متزايدة على الليرة وتراجع الاحتياطيات.",
+          "en": "Turkey's central bank keeps interest rates unchanged at 36% amid growing pressure on the lira and falling reserves.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أسعار الذهب ترتفع مع تراجع الدولار وترقب بيانات التضخم الأميركية.",
-          "en": "Gold prices rise as the dollar falls and markets await US inflation data.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -71,19 +54,18 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لجنة المسابقات ترفض طلب بيراميدز تأجيل مباراته أمام سيراميكا كليوباترا، ورئيسها طه عزت يؤكد تطبيق اللائحة.",
-          "en": "The competitions committee rejects Pyramids' request to postpone their match against Ceramica Cleopatra, with its head Taha Ezzat confirming the regulations will be applied.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "آرسنال يستعيد توازنه بفوز عريض 4-1 على ضيفه بورنموث في الدوري الإنجليزي الممتاز.",
+          "en": "Arsenal regain their balance with a big 4-1 win over visitors Bournemouth in the English Premier League.",
+          "src_ar": "beIN Sports",
+          "src_en": "beIN Sports"
         },
         {
-          "ar": "كلباء يفاجئ الوحدة بهدفين في دوري المحترفين الإماراتي.",
-          "en": "Kalba surprise Al Wahda with two goals in the UAE Pro League.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emarat Al Youm"
+          "ar": "برايتون يعود إلى سكة الانتصارات في الدوري الإنجليزي الممتاز بفوز ثمين 2-1 على ضيفه إيفرتون.",
+          "en": "Brighton return to winning ways in the English Premier League with a valuable 2-1 win over visitors Everton.",
+          "src_ar": "beIN Sports",
+          "src_en": "beIN Sports"
         }
       ]
     }
-  ],
-  "uae": "7:00 PM"
+  ]
 }
