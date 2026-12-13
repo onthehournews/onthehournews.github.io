@@ -1,25 +1,31 @@
 {
-  "id": "2026-12-13T15:00",
+  "id": "2026-12-13T16:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رئاسة الوزراء الإسرائيلية تقول إن غادي آيزنكوت أبلغ المحكمة العليا بأنه يعتزم الموافقة الاثنين على تشكيل لجنة تحقيق رسمية في أحداث السابع من أكتوبر.",
-          "en": "Israel’s prime minister’s office says Gadi Eisenkot has told the Supreme Court he intends to approve a formal inquiry into the October 7 events on Monday.",
-          "src_ar": "الجزيرة، سكاي نيوز عربية، العربية",
-          "src_en": "Al Jazeera, Sky News Arabia, Al Arabiya"
+          "ar": "مدغشقر تستعين بخبرة شركة العاصمة الإدارية للتنمية العمرانية المصرية في إنشاء عاصمتها الجديدة.",
+          "en": "Madagascar is drawing on the expertise of Egypt’s Administrative Capital for Urban Development company to build its new capital.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "اليونيسف تقول إن نحو 400 ألف فلسطيني في غزة يواجهون خطراً شديداً من الفيضانات، من بين نحو 1.36 مليون يعيشون في خيام ومآوٍ مؤقتة.",
-          "en": "UNICEF says about 400,000 Palestinians in Gaza face a severe risk of flooding, out of roughly 1.36 million living in tents and temporary shelters.",
+          "ar": "الإمارات تعلن الجمعة 1 يناير 2027 عطلة رسمية للجهات الحكومية الاتحادية والقطاع الخاص بمناسبة رأس السنة الميلادية.",
+          "en": "The UAE announces Friday, January 1, 2027, as a New Year’s Day holiday for federal government entities and the private sector.",
+          "src_ar": "وام، غلف نيوز، الإمارات اليوم",
+          "src_en": "WAM, Gulf News, Emarat Al Youm"
+        },
+        {
+          "ar": "برنامج الأغذية العالمي يقول إن 19.5 مليون شخص في السودان يواجهون الجوع الحاد، وإن نقص التمويل أجبره على وقف المساعدة الغذائية لنحو مليون شخص منذ أغسطس.",
+          "en": "The World Food Programme says 19.5 million people in Sudan face acute hunger and a funding shortfall has forced it to stop food assistance for about one million people since August.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -30,16 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير التخطيط المصري يقول إن الحكومة تعتزم إقرار نحو 20 إجراءً وتعديلاً تشريعياً خلال أربع سنوات ضمن برنامج التحول الاقتصادي المقرر إطلاقه في ديسمبر.",
-          "en": "Egypt’s planning minister says the government intends to adopt about 20 measures and legislative changes over four years as part of an economic transformation programme due to launch in December.",
+          "ar": "الهيئة العامة للرقابة المالية في مصر تمنح سبع شركات موافقات للتأسيس والترخيص في أنشطة مالية غير مصرفية.",
+          "en": "Egypt’s Financial Regulatory Authority grants seven companies approvals for incorporation and licensing in non-bank financial activities.",
           "src_ar": "سي إن بي سي عربية",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ميرسك تقول إن اضطرابات الشحن في مضيق هرمز قد تستمر خلال الربع الأول من 2027.",
-          "en": "Maersk says shipping disruptions in the Strait of Hormuz could continue through the first quarter of 2027.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
+          "ar": "الإمارات تنضم إلى منتدى الإدارة الضريبية التابع لمنظمة التعاون الاقتصادي والتنمية بصفة عضو مشارك.",
+          "en": "The UAE joins the OECD’s Forum on Tax Administration as an associate member.",
+          "src_ar": "وام",
+          "src_en": "WAM"
         }
       ]
     },
@@ -48,10 +54,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "نيو إنغلاند ريفولوشن يتوّج بلقب القسم الشرقي في الدوري الأميركي لكرة القدم بفوزه على شارلوت بهدفين دون رد، ويواجه فانكوفر وايتكابس في النهائي.",
-          "en": "New England Revolution beat Charlotte 2–0 to win the MLS Eastern Conference and will face Vancouver Whitecaps in the final.",
-          "src_ar": "بي إن سبورتس",
-          "src_en": "beIN Sports"
+          "ar": "نادي الوحدات الأردني ينفي رحيل مدربه المصري عماد النحاس، ويوضح أن سفره إلى مصر جاء في إجازة خاصة لمدة يومين.",
+          "en": "Jordan’s Al Wehdat deny that Egyptian coach Emad El Nahas has left the club, saying he travelled to Egypt on two days of personal leave.",
+          "src_ar": "في الجول، يلا كورة",
+          "src_en": "FilGoal, Yallakora"
         }
       ]
     }
