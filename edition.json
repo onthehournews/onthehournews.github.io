@@ -1,21 +1,33 @@
 {
-  "id": "2026-12-13T10:00",
+  "id": "2026-12-13T11:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "سلطان عُمان يبدأ زيارة لعدد من ولايات محافظتي البريمي والظاهرة.",
-          "en": "Oman’s sultan begins a visit to several districts in Al Buraimi and Al Dhahirah governorates.",
+          "ar": "عُمان تحتل المرتبة الثانية عالمياً في مؤشر جرد البيانات المفتوحة لعام 2026–2027، بعد تقدّمها ثمانية مراكز مقارنة بعام 2024.",
+          "en": "Oman ranks second globally in the 2026–2027 Open Data Inventory, up eight places from 2024.",
           "src_ar": "مركز الأخبار",
           "src_en": "Oman News Center"
+        },
+        {
+          "ar": "دول أطراف في اتفاقية حظر الأسلحة البيولوجية تتفق في جنيف على تمهيد الطريق لوضع إجراءات للتحقّق من الالتزام بالاتفاقية.",
+          "en": "Countries party to the Biological Weapons Convention agree in Geneva to lay the groundwork for measures to verify compliance with the treaty.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "الشرطة تحتجز الناشط اليميني جيك لانغ قرب ميلووكي إثر مواجهة خارج مسجد شهد إطلاق نار أسفر عن مقتل شخص في اليوم السابق.",
+          "en": "Police detain right-wing activist Jake Lang near Milwaukee after a confrontation outside a mosque where a man was fatally shot the previous day.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -24,22 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تستهدف توفير 25 مليار جنيه من رفع أسعار الوقود حتى مارس 2027.",
-          "en": "Egypt aims to save EGP 25 billion from higher fuel prices through March 2027.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مصر تستهدف وضع خطة لإعادة الهيكلة المالية لبنك الاستثمار القومي.",
+          "en": "Egypt aims to develop a financial restructuring plan for its National Investment Bank.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "شركة المملكة القابضة توقّع مذكرة تفاهم غير ملزمة مع صندوق الاستثمارات العامة السعودي لبحث شراء حصة تبلغ 17% في بنك الرياض.",
-          "en": "Kingdom Holding signs a nonbinding memorandum with Saudi Arabia’s Public Investment Fund to explore buying a 17% stake in Riyad Bank.",
+          "ar": "استئناف تحميل النفط السعودي من ميناء سيدي كرير المصري، وفق بلومبرغ.",
+          "en": "Saudi oil loading has resumed at Egypt’s Sidi Kerir port, Bloomberg reports.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "لوبريف توقّع اتفاقية مع أرامكو السعودية لتوريد زيت الوقود إلى منشأتها في جدة لمدة عشر سنوات، مع إمكانية التجديد.",
-          "en": "Luberef signs a ten-year fuel oil supply agreement with Saudi Aramco for its Jeddah facility, with an option to renew.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
+          "ar": "ملاحة القطرية ونافيجيتور غاز تخططان لإطلاق مشروع مشترك مناصفةً لنقل الأمونيا.",
+          "en": "Qatar’s Milaha and Navigator Gas plan an equally owned joint venture to ship ammonia.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -48,8 +60,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "باريس سان جيرمان يفوز على باريس إف سي بهدفين دون رد ويوسّع الفارق في صدارة الدوري الفرنسي.",
-          "en": "Paris Saint-Germain beat Paris FC 2–0 in the derby to extend their lead in Ligue 1.",
+          "ar": "جمال موراي يسجّل 31 نقطة في فوز دنفر ناغتس على يوتا جاز بنتيجة 137 مقابل 123 في دوري كرة السلة الأميركي للمحترفين.",
+          "en": "Jamal Murray scores 31 points as the Denver Nuggets beat the Utah Jazz 137–123 in the NBA.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
