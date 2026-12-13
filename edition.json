@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-14T00:00",
+  "id": "2026-12-14T01:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انفجار إطار طائرة إيطالية أثناء هبوطها في مطار مرسى علم بمصر، وتحويل رحلات إلى مطار الغردقة.",
-          "en": "A tyre of an Italian plane bursts during its landing at Marsa Alam airport in Egypt, and flights are diverted to Hurghada airport.",
+          "ar": "الهلال الأحمر المصري يستقبل الدفعة الـ111 من المرضى والجرحى الفلسطينيين القادمين عبر معبر رفح.",
+          "en": "The Egyptian Red Crescent receives the 111th batch of Palestinian patients and wounded arriving through the Rafah crossing.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الحرس الثوري الإيراني يؤكد أن مضيق هرمز لا يزال تحت مراقبة إيران الاستخباراتية.",
-          "en": "Iran's Revolutionary Guard says the Strait of Hormuz remains under Iranian intelligence monitoring.",
+          "ar": "وكالة أنباء الإمارات تستعرض حصاد قطاع الفضاء الإماراتي في عام 2026، من استكشاف المريخ إلى بناء اقتصاد مداري.",
+          "en": "WAM reviews the UAE space sector's achievements in 2026, from Mars exploration to building an orbital economy.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "مقتل 14 شخصًا وإصابة 1800 في انفجار بمصنع ذخيرة في العاصمة الصربية بلغراد.",
+          "en": "Fourteen people are killed and 1,800 injured in an explosion at an ammunition factory in the Serbian capital, Belgrade.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزير الخارجية الإيراني عباس عراقجي يزور طرابلس، في أول زيارة لوزير خارجية إيراني إلى ليبيا منذ 15 عامًا.",
-          "en": "Iranian Foreign Minister Abbas Araghchi visits Tripoli, in the first visit by an Iranian foreign minister to Libya in 15 years.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "مصدر في مستشفى الشفاء يقول إن فلسطينيين اثنين استشهدا بقصف إسرائيلي على جباليا البلد شمالي قطاع غزة.",
+          "en": "A source at Al-Shifa Hospital says two Palestinians were killed in Israeli shelling on Jabalia al-Balad in the northern Gaza Strip.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يعقد أول اجتماع لتقييم الوضع الأمني مع رؤساء الأجهزة الأمنية.",
-          "en": "Israeli Prime Minister Gadi Eisenkot holds his first security-assessment meeting with the heads of the security agencies.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "مسؤولة الشؤون الإنسانية بالأمم المتحدة تقول إن المنظمة تعمل على توفير الإمدادات الشتوية لسكان غزة.",
+          "en": "The UN humanitarian affairs official says the organisation is working to provide winter supplies to Gaza's residents.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "ممثل برنامج الأغذية العالمي في فلسطين شون هيوز يقول إن ثلثي سكان غزة، أي 1.4 مليون شخص، يعانون من الجوع.",
-          "en": "The World Food Programme representative in Palestine, Sean Hughes, says two-thirds of Gaza's population, 1.4 million people, are suffering from hunger.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الجيش التركي يبدأ تدريبات بالذخيرة الحية شرقي البحر المتوسط بمشاركة سفن حربية وخفر سواحل.",
-          "en": "The Turkish army begins live-fire exercises in the eastern Mediterranean with the participation of warships and coast guard vessels.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "الأمن الداخلي في حلب ينفذ عمليتين أمنيتين متزامنتين استهدفتا وكرين لتنظيم داعش.",
+          "en": "Internal security forces in Aleppo carry out two simultaneous security operations targeting two ISIS dens.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -54,14 +54,8 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير التخطيط والتنمية الاقتصادية والتعاون الدولي المصري أحمد رستم يقول إن تقديرات الحكومة مع البنك الدولي تشير إلى أن زيادة مشاركة المرأة في سوق العمل قد تسهم في سد فجوات اقتصادية، وإن برنامجًا اقتصاديًا يولي الأولوية للمرأة قيد الإعداد.",
-          "en": "Egypt's Minister of Planning, Economic Development and International Cooperation Ahmed Rostom says government estimates with the World Bank indicate that increasing women's participation in the labour market could help close economic gaps, and that an economic programme prioritising women is being prepared.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "رئيس الهيئة السعودية للمياه المهندس عبدالله العبدالكريم يقول إن الهيئة تعمل على توطين 7 مكونات رئيسية في صناعة تحلية المياه.",
-          "en": "The head of the Saudi Water Authority, Abdullah Al-Abdulkarim, says the authority is working to localise seven key components in the water desalination industry.",
+          "ar": "مجلس إدارة البنك الإسلامي للتنمية يوافق على تمويل بقيمة 1.8 مليار دولار لمشاريع تنموية في تسع دول أعضاء.",
+          "en": "The Islamic Development Bank's board approves $1.8 billion in financing for development projects in nine member countries.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
         }
@@ -72,16 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الموافقة على حضور 45,700 مشجع لمباراة الزمالك ويانج أفريكانز السبت المقبل في دوري أبطال أفريقيا، بواقع 44,200 مشجع للزمالك و1,500 مشجع للفريق التنزاني.",
-          "en": "Approval has been given for 45,700 fans to attend Zamalek's match against Young Africans next Saturday in the CAF Champions League, with 44,200 Zamalek fans and 1,500 fans of the Tanzanian team.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "براين مبيومو يقلص الفارق لمانشستر يونايتد أمام كريستال بالاس لتصبح النتيجة 2-1 في الدقيقة 81.",
+          "en": "Bryan Mbeumo pulls a goal back for Manchester United against Crystal Palace, making it 2-1 in the 81st minute.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "بايرن ميونيخ حامل لقب الدوري الألماني يخسر 3-1 أمام هوفنهايم، لتتفاقم أزمته في الدفاع عن اللقب.",
-          "en": "Bundesliga champions Bayern Munich lose 3-1 to Hoffenheim, deepening their crisis in defending the title.",
+          "ar": "موناكو يخسر 4-2 أمام مضيفه ستاد رين في الدوري الفرنسي، ويهدر فرصة التقدم للمركز الثاني رغم تسجيل فولارين بالوجون هدفين.",
+          "en": "Monaco lose 4-2 away to Stade Rennais in Ligue 1, missing the chance to move into second place despite two goals from Folarin Balogun.",
           "src_ar": "رويترز عربي",
           "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "إبراهيم محمد حكمًا لمباراة الأهلي وبترول أسيوط، ويعاونه محمود الدسوقي حكمًا لتقنية الفيديو.",
+          "en": "Ibrahim Mohamed will referee the Al Ahly vs Petrojet match, assisted by Mahmoud El-Desouky as video assistant referee.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         }
       ]
     }
