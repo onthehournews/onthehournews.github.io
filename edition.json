@@ -1,1 +1,53 @@
-{"id":"2026-12-13T04:00","date":{"ar":"الأحد 13 ديسمبر 2026","en":"Sunday 13 December 2026"},"uae":"4:00 AM","cairo":"2:00 AM","sections":[{"ar":"","en":"","items":[{"ar":"وزير الخارجية الإيراني عباس عراقجي يصل إلى العاصمة الليبية طرابلس على رأس وفد سياسي واقتصادي.","src_ar":"الجزيرة","en":"Iranian Foreign Minister Abbas Araghchi arrives in Libya’s capital, Tripoli, leading a political and economic delegation.","src_en":"Al Jazeera"},{"ar":"كوريا الشمالية تحذّر اليابان من أن نشرها صواريخ قد يجعلها أهدافاً لأسلحة بيونغ يانغ الاستراتيجية.","src_ar":"رويترز","en":"North Korea warns Japan that its missile deployments could become targets for Pyongyang’s strategic weapons.","src_en":"Reuters"}]},{"ar":"اقتصاد","en":"Economy","items":[{"ar":"صادرات أشباه الموصلات عالمياً تسجّل مستوى قياسياً عند 600 مليار دولار في الربع الثالث من 2026، بعد ارتفاعها للربع السادس على التوالي.","src_ar":"سي إن بي سي عربية","en":"Global semiconductor exports reach a record $600 billion in the third quarter of 2026, their sixth consecutive quarterly increase.","src_en":"CNBC Arabia"},{"ar":"مجلس إدارة «بيبسيكو» يعتزم دراسة أسماء مرشحين لخلافة الرئيس التنفيذي رامون لاغوارتا، بحسب صحيفة «وول ستريت جورنال».","src_ar":"رويترز","en":"PepsiCo’s board plans to consider candidates to succeed CEO Ramon Laguarta, The Wall Street Journal reports.","src_en":"Reuters"}]},{"ar":"رياضة","en":"Sport","items":[{"ar":"بوروسيا دورتموند يفوز على أوغسبورغ 4-2 ويوسّع الفارق في صدارة الدوري الألماني إلى أربع نقاط، بعدما ساهم جوي فيرمان في أهداف الفريق الأربعة.","src_ar":"رويترز","en":"Borussia Dortmund beat Augsburg 4–2 to extend their Bundesliga lead to four points, with Joey Veerman involved in all four goals.","src_en":"Reuters"}]}]}
+{
+  "id": "2026-12-13T05:00",
+  "date": {
+    "ar": "الأحد 13 ديسمبر 2026",
+    "en": "Sunday 13 December 2026"
+  },
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
+  "sections": [
+    {
+      "ar": "",
+      "en": "",
+      "items": [
+        {
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن عائلة المهاجر الصيني الذي قُتل في مترو نيويورك وصلت إلى الولايات المتحدة.",
+          "en": "US President Donald Trump says the family of the Chinese immigrant killed on the New York subway has arrived in the United States.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "كندا والهند تقتربان من اتفاق تجاري واسع النطاق بعد محادثات بين البلدين.",
+          "en": "Canada and India move closer to a major trade agreement after talks.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "مجلس الشيوخ في بيرو يصوّت لإنهاء برنامج التعدين غير الرسمي رغم الاحتجاجات.",
+          "en": "Peru’s Senate votes to end an informal mining scheme despite protests.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "ليفربول يتعادل مع ليدز يونايتد في الدوري الإنجليزي.",
+          "en": "Liverpool draw with Leeds United in the Premier League.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        }
+      ]
+    }
+  ]
+}
