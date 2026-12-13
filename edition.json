@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-13T16:00",
+  "id": "2026-12-13T17:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مدغشقر تستعين بخبرة شركة العاصمة الإدارية للتنمية العمرانية المصرية في إنشاء عاصمتها الجديدة.",
-          "en": "Madagascar is drawing on the expertise of Egypt’s Administrative Capital for Urban Development company to build its new capital.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزارة الطيران المدني المصرية تعلن تحويل الرحلات القادمة إلى مطار مرسى علم مؤقتاً إلى الغردقة بعد انفجار إطار طائرة أثناء الهبوط وتوقّفها على المدرج.",
+          "en": "Egypt’s civil aviation ministry says inbound flights to Marsa Alam were temporarily diverted to Hurghada after a plane’s tyre burst on landing and the plane stopped on the runway.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "الإمارات تعلن الجمعة 1 يناير 2027 عطلة رسمية للجهات الحكومية الاتحادية والقطاع الخاص بمناسبة رأس السنة الميلادية.",
-          "en": "The UAE announces Friday, January 1, 2027, as a New Year’s Day holiday for federal government entities and the private sector.",
-          "src_ar": "وام، غلف نيوز، الإمارات اليوم",
-          "src_en": "WAM, Gulf News, Emarat Al Youm"
+          "ar": "حكومة الإمارات تعتمد تعديلات على القانون الاتحادي لتنظيم التبرعات، تشمل متطلبات التسجيل والتقارير المالية السنوية وفق غلف نيوز.",
+          "en": "The UAE approves amendments to its federal donations law, including registration and annual financial reporting requirements, Gulf News reports.",
+          "src_ar": "وام، غلف نيوز",
+          "src_en": "WAM, Gulf News"
         },
         {
-          "ar": "برنامج الأغذية العالمي يقول إن 19.5 مليون شخص في السودان يواجهون الجوع الحاد، وإن نقص التمويل أجبره على وقف المساعدة الغذائية لنحو مليون شخص منذ أغسطس.",
-          "en": "The World Food Programme says 19.5 million people in Sudan face acute hunger and a funding shortfall has forced it to stop food assistance for about one million people since August.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "الإمارات اليوم تفيد بارتفاع حصيلة انفجارات مصنع المتفجرات في صربيا إلى 13 قتيلاً ونحو 1800 مصاب.",
+          "en": "Emarat Al Youm reports that the toll from the Serbian explosives factory blasts has risen to 13 dead and about 1,800 injured.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emarat Al Youm"
         }
       ]
     },
@@ -36,16 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الهيئة العامة للرقابة المالية في مصر تمنح سبع شركات موافقات للتأسيس والترخيص في أنشطة مالية غير مصرفية.",
-          "en": "Egypt’s Financial Regulatory Authority grants seven companies approvals for incorporation and licensing in non-bank financial activities.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "وزير التموين المصري يعلن استمرار مبادرة تخفيض الأسعار عبر 600 منفذ حتى نهاية رمضان.",
+          "en": "Egypt’s supply minister says the price reduction programme will continue at 600 outlets through the end of Ramadan.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الإمارات تنضم إلى منتدى الإدارة الضريبية التابع لمنظمة التعاون الاقتصادي والتنمية بصفة عضو مشارك.",
-          "en": "The UAE joins the OECD’s Forum on Tax Administration as an associate member.",
-          "src_ar": "وام",
-          "src_en": "WAM"
+          "ar": "دار كريستيز للمزادات تسجّل إيرادات قياسية بلغت 8.5 مليار دولار في 2026.",
+          "en": "Auction house Christie’s records revenue of $8.5 billion in 2026, a record high.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -54,10 +54,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "نادي الوحدات الأردني ينفي رحيل مدربه المصري عماد النحاس، ويوضح أن سفره إلى مصر جاء في إجازة خاصة لمدة يومين.",
-          "en": "Jordan’s Al Wehdat deny that Egyptian coach Emad El Nahas has left the club, saying he travelled to Egypt on two days of personal leave.",
-          "src_ar": "في الجول، يلا كورة",
-          "src_en": "FilGoal, Yallakora"
+          "ar": "لاعب فاركو كاظم صبري يعتذر للجهاز الفني وزملائه عما بدر منه خلال مباراة ديروط في دوري المحترفين المصري.",
+          "en": "Pharco player Kazem Sabry apologises to the coaching staff and his teammates for his conduct during the Egyptian second-tier match against Dayrout.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         }
       ]
     }
