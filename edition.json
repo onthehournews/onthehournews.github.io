@@ -1,49 +1,48 @@
 {
-  "id": "2026-12-14T03:00",
+  "cairo": "2:00 AM",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "id": "2026-12-14T04:00",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الهيئة العامة للأرصاد الجوية في مصر تحذر من تعرض مناطق في الإسكندرية ومطروح لأمطار متفاوتة الشدة.",
-          "en": "Egypt's Meteorological Authority warns that areas in Alexandria and Matrouh will see rain of varying intensity.",
+          "ar": "الباحثة المصرية رانيا يسري تتولى رئاسة هيئة التدريس بجامعة واشنطن، لتمثل 19 ألف أستاذ جامعي في الولايات المتحدة.",
+          "en": "Egyptian researcher Rania Yousry becomes head of the faculty at the University of Washington, representing 19,000 university professors in the United States.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "نيابة عن رئيس الدولة، ولي عهد أبوظبي يصل إلى مدينة ميامي الأمريكية للمشاركة في أعمال قمة مجموعة العشرين.",
-          "en": "On behalf of the UAE President, the Crown Prince of Abu Dhabi arrives in Miami, USA, to take part in the G20 summit.",
-          "src_ar": "وكالة أنباء الإمارات والإمارات اليوم",
-          "src_en": "WAM and Emirates Today"
+          "ar": "رئيس الاتحاد العالمي لحدائق الحيوان والأحياء المائية ديفيد فيلد يشيد بأعمال تطوير حديقة الحيوان بالجيزة، والافتتاح الكامل مستهدف في 2027.",
+          "en": "David Field, president of the World Association of Zoos and Aquariums, praises the development work at Giza Zoo, with the full opening targeted for 2027.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "شرطة أبوظبي تعلن اندلاع حريق في منطقة مصفح دون وقوع إصابات.",
-          "en": "Abu Dhabi Police announce a fire broke out in the Musaffah area with no injuries.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "الرئيس الأمريكي دونالد ترامب يقول إن مناقشات قمة مجموعة العشرين ستركز على السلام بدلا من الحرب، ويأمل أن يبدي قادة المجموعة احتراما للرئيس الروسي فلاديمير بوتين خلال المحادثات.",
+          "en": "US President Donald Trump says G20 summit discussions will focus on peace rather than war, and hopes the group's leaders will show respect to Russian President Vladimir Putin during the talks.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "رئيس الوزراء البريطاني آندي برنهام يتعهد بمواجهة الرئيس الروسي فلاديمير بوتين إذا شارك الأخير في قمة العشرين عبر تطبيق زوم.",
-          "en": "British Prime Minister Andy Burnham pledges to confront Russian President Vladimir Putin if the latter takes part in the G20 summit via Zoom.",
+          "ar": "جلف نيوز توضح كيفية التحقق من مطابقة مساكن النوم المشتركة في دبي لقواعد السكن المشترك الجديدة، بما يشمل التصاريح.",
+          "en": "Gulf News explains how to verify whether Dubai bedspaces comply with the new shared housing rules, including permits.",
+          "src_ar": "جلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "السلطات المحلية في مأرب تعلن استهداف الحوثيين للمدينة فجر اليوم بأربعة صواريخ باليستية، ليرتفع الإجمالي إلى ستة صواريخ خلال ساعات.",
+          "en": "Local authorities in Marib announce the Houthis targeted the city at dawn today with four ballistic missiles, bringing the total to six missiles within hours.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "القوات الحكومية اليمنية تقول إن مليشيا الحوثي قصفت مستشفى الثورة العام في مدينة تعز.",
-          "en": "Yemeni government forces say the Houthi militia shelled Al-Thawra General Hospital in the city of Taiz.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الحوثيون يقولون إن غارات جوية مكثفة استهدفت مدرسة وأبراج اتصالات بمديرية صبر الموادم في تعز.",
-          "en": "The Houthis say intensive air strikes targeted a school and telecommunications towers in Sabr al-Mawadim district in Taiz.",
+          "ar": "مصادر محلية تقول إن دوي انفجارات سُمع جراء قصف بالمسيرات جنوبي الخرطوم وشرقها.",
+          "en": "Local sources say explosions were heard from drone shelling south and east of Khartoum.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -54,8 +53,14 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "حساب الخزانة العامة الأمريكية يتراجع بمقدار 226 مليار دولار خلال أسبوعين إلى أدنى مستوى في خمسة أشهر.",
-          "en": "The US Treasury General Account falls by $226 billion in two weeks to its lowest level in five months.",
+          "ar": "أسعار النفط تتكبد خسائر أسبوعية حادة، إذ تراجع خام غرب تكساس الوسيط بنسبة 25.9% من 104.12 دولار إلى 77.20 دولار للبرميل، وخام برنت بنسبة 27.9% من 117.64 دولار إلى 84.77 دولار للبرميل.",
+          "en": "Oil prices suffer sharp weekly losses, with US West Texas Intermediate crude falling 25.9% from $104.12 to $77.20 a barrel and Brent crude falling 27.9% from $117.64 to $84.77 a barrel.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "العقود الآجلة للأسهم الأمريكية ترتفع قبل افتتاح أولى جلسات الأسبوع، إذ صعد مؤشر داو جونز 156 نقطة أو 0.3% ومؤشر ستاندرد آند بورز 500 بنسبة 0.5%.",
+          "en": "US stock futures rise ahead of the week's first session, with the Dow Jones up 156 points or 0.3% and the S&P 500 up 0.5%.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
         }
@@ -66,18 +71,19 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ريال مدريد يكتسح أوساسونا بخماسية دون رد في الدوري الإسباني، ليعزز مركزه الثاني ويقلص الفارق مع برشلونة المتصدر إلى 8 نقاط.",
-          "en": "Real Madrid thrash Osasuna 5-0 in La Liga to strengthen second place and cut the gap with leaders Barcelona to eight points.",
-          "src_ar": "في الجول وbeIN Sports",
-          "src_en": "FilGoal and beIN Sports"
+          "ar": "النجم المصري محمد صلاح يسجل هدفا بطريقة مميزة رغم خسارة فريقه.",
+          "en": "Egyptian star Mohamed Salah scores a goal in distinctive fashion despite his team's defeat.",
+          "src_ar": "beIN Sports",
+          "src_en": "beIN Sports"
         },
         {
-          "ar": "أرسنال يوسع الفارق في صدارة الدوري الإنجليزي، مع صحوة لبرايتون.",
-          "en": "Arsenal widen their lead at the top of the Premier League, with Brighton enjoying a revival.",
-          "src_ar": "يلاكورة",
-          "src_en": "Yallakora"
+          "ar": "لاتسيو يتصدر سباق لقب الدوري الإيطالي مع تعثر قطبي ميلان وفقدانهما النقاط.",
+          "en": "Lazio seize control of the Serie A title race as the Milan rivals drop points.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     }
-  ]
+  ],
+  "uae": "4:00 AM"
 }
