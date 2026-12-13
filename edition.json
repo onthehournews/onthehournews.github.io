@@ -1,25 +1,25 @@
 {
-  "id": "2026-12-13T14:00",
+  "id": "2026-12-13T15:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزراء خارجية دول الخليج والاتحاد الأوروبي يجتمعون في بروكسل لبحث التطورات الإقليمية والتحديات الأمنية في الشرق الأوسط.",
-          "en": "Gulf and European Union foreign ministers meet in Brussels to discuss regional developments and security challenges in the Middle East.",
-          "src_ar": "الجزيرة، العربية Business",
-          "src_en": "Al Jazeera, Al Arabiya Business"
+          "ar": "رئاسة الوزراء الإسرائيلية تقول إن غادي آيزنكوت أبلغ المحكمة العليا بأنه يعتزم الموافقة الاثنين على تشكيل لجنة تحقيق رسمية في أحداث السابع من أكتوبر.",
+          "en": "Israel’s prime minister’s office says Gadi Eisenkot has told the Supreme Court he intends to approve a formal inquiry into the October 7 events on Monday.",
+          "src_ar": "الجزيرة، سكاي نيوز عربية، العربية",
+          "src_en": "Al Jazeera, Sky News Arabia, Al Arabiya"
         },
         {
-          "ar": "لجنة طوارئ الشتاء في غزة تطلب مساعدة دولية لتوفير 80 مضخة لسحب المياه بعد غمر مخيمات النازحين.",
-          "en": "Gaza’s winter emergency committee appeals for international help to provide 80 pumps after displacement camps flooded.",
+          "ar": "اليونيسف تقول إن نحو 400 ألف فلسطيني في غزة يواجهون خطراً شديداً من الفيضانات، من بين نحو 1.36 مليون يعيشون في خيام ومآوٍ مؤقتة.",
+          "en": "UNICEF says about 400,000 Palestinians in Gaza face a severe risk of flooding, out of roughly 1.36 million living in tents and temporary shelters.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -30,16 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصلحة الضرائب المصرية تحدد 31 ديسمبر آخر موعد لتلقي الطلبات الجديدة لإنهاء المنازعات الضريبية.",
-          "en": "Egypt’s Tax Authority sets December 31 as the deadline for new applications to settle tax disputes.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزير التخطيط المصري يقول إن الحكومة تعتزم إقرار نحو 20 إجراءً وتعديلاً تشريعياً خلال أربع سنوات ضمن برنامج التحول الاقتصادي المقرر إطلاقه في ديسمبر.",
+          "en": "Egypt’s planning minister says the government intends to adopt about 20 measures and legislative changes over four years as part of an economic transformation programme due to launch in December.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الجنيه المصري يرتفع بنحو 26 قرشاً أمام الدولار في التعاملات الصباحية، ويسجّل 53.93 جنيه للشراء و54.03 للبيع للدولار في البنك الأهلي المصري.",
-          "en": "The Egyptian pound strengthens by about 26 piastres against the dollar in morning trading. The National Bank of Egypt quotes EGP 53.93 to buy a dollar and EGP 54.03 to sell it.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "ميرسك تقول إن اضطرابات الشحن في مضيق هرمز قد تستمر خلال الربع الأول من 2027.",
+          "en": "Maersk says shipping disruptions in the Strait of Hormuz could continue through the first quarter of 2027.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -48,8 +48,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ريفر بليت يتوّج بلقب المرحلة الختامية من الدوري الأرجنتيني بفوزه على روساريو سنترال بركلات الترجيح 4 مقابل 2 بعد تعادل سلبي، ويضمن العودة إلى كأس ليبرتادوريس.",
-          "en": "River Plate win Argentina’s Clausura and qualify for the Copa Libertadores after beating Rosario Central 4–2 on penalties following a goalless draw.",
+          "ar": "نيو إنغلاند ريفولوشن يتوّج بلقب القسم الشرقي في الدوري الأميركي لكرة القدم بفوزه على شارلوت بهدفين دون رد، ويواجه فانكوفر وايتكابس في النهائي.",
+          "en": "New England Revolution beat Charlotte 2–0 to win the MLS Eastern Conference and will face Vancouver Whitecaps in the final.",
           "src_ar": "بي إن سبورتس",
           "src_en": "beIN Sports"
         }
