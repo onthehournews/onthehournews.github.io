@@ -1,27 +1,27 @@
 {
-  "id": "2026-12-13T13:00",
+  "id": "2026-12-13T14:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "سكاي نيوز عربية تفيد بإغلاق المعابر البرية بين إسرائيل وكل من مصر والأردن أمام المسافرين والبضائع بسبب إضراب الموظفين.",
-          "en": "Sky News Arabia reports that Israel’s land crossings with Egypt and Jordan closed to passengers and goods because of a staff strike.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
+          "ar": "وزراء خارجية دول الخليج والاتحاد الأوروبي يجتمعون في بروكسل لبحث التطورات الإقليمية والتحديات الأمنية في الشرق الأوسط.",
+          "en": "Gulf and European Union foreign ministers meet in Brussels to discuss regional developments and security challenges in the Middle East.",
+          "src_ar": "الجزيرة، العربية Business",
+          "src_en": "Al Jazeera, Al Arabiya Business"
         },
         {
-          "ar": "حصيلة انفجارات منشأة دفاعية قرب بلغراد ترتفع إلى 11 قتيلاً وأكثر من 1700 مصاب، بحسب مركز الأخبار العُماني.",
-          "en": "The toll from the explosions at a defence facility near Belgrade has risen to 11 dead and more than 1,700 injured, Oman News Center reports.",
-          "src_ar": "مركز الأخبار",
-          "src_en": "Oman News Center"
+          "ar": "لجنة طوارئ الشتاء في غزة تطلب مساعدة دولية لتوفير 80 مضخة لسحب المياه بعد غمر مخيمات النازحين.",
+          "en": "Gaza’s winter emergency committee appeals for international help to provide 80 pumps after displacement camps flooded.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -30,10 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "محمد بن راشد يعتمد أكبر موازنة في تاريخ دبي للأعوام 2027–2029، بإجمالي نفقات يبلغ 403.5 مليار درهم.",
-          "en": "Mohammed bin Rashid approves Dubai’s largest budget to date, with AED 403.5 billion in spending over 2027–2029.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي، غلف نيوز، الإمارات اليوم",
-          "src_en": "Dubai Media Office, Gulf News, Emarat Al Youm"
+          "ar": "مصلحة الضرائب المصرية تحدد 31 ديسمبر آخر موعد لتلقي الطلبات الجديدة لإنهاء المنازعات الضريبية.",
+          "en": "Egypt’s Tax Authority sets December 31 as the deadline for new applications to settle tax disputes.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "الجنيه المصري يرتفع بنحو 26 قرشاً أمام الدولار في التعاملات الصباحية، ويسجّل 53.93 جنيه للشراء و54.03 للبيع للدولار في البنك الأهلي المصري.",
+          "en": "The Egyptian pound strengthens by about 26 piastres against the dollar in morning trading. The National Bank of Egypt quotes EGP 53.93 to buy a dollar and EGP 54.03 to sell it.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -42,10 +48,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أتلانتا هوكس يقلب تأخره ليحقق أول فوز له في بورتلاند منذ 2017 في دوري كرة السلة الأميركي للمحترفين.",
-          "en": "The Atlanta Hawks rally for their first NBA win in Portland since 2017.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "ريفر بليت يتوّج بلقب المرحلة الختامية من الدوري الأرجنتيني بفوزه على روساريو سنترال بركلات الترجيح 4 مقابل 2 بعد تعادل سلبي، ويضمن العودة إلى كأس ليبرتادوريس.",
+          "en": "River Plate win Argentina’s Clausura and qualify for the Copa Libertadores after beating Rosario Central 4–2 on penalties following a goalless draw.",
+          "src_ar": "بي إن سبورتس",
+          "src_en": "beIN Sports"
         }
       ]
     }
