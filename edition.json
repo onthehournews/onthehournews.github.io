@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-13T11:00",
+  "id": "2026-12-13T12:00",
   "date": {
     "ar": "الأحد 13 ديسمبر 2026",
     "en": "Sunday 13 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "عُمان تحتل المرتبة الثانية عالمياً في مؤشر جرد البيانات المفتوحة لعام 2026–2027، بعد تقدّمها ثمانية مراكز مقارنة بعام 2024.",
-          "en": "Oman ranks second globally in the 2026–2027 Open Data Inventory, up eight places from 2024.",
-          "src_ar": "مركز الأخبار",
-          "src_en": "Oman News Center"
+          "ar": "هيئة الأرصاد الجوية المصرية تتوقع احتمال هطول أمطار رعدية في الوجه البحري قد تمتد إلى القاهرة مساء الأحد.",
+          "en": "Egypt’s weather authority says thunderstorms are possible in the Nile Delta and could reach Cairo on Sunday evening.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "دول أطراف في اتفاقية حظر الأسلحة البيولوجية تتفق في جنيف على تمهيد الطريق لوضع إجراءات للتحقّق من الالتزام بالاتفاقية.",
-          "en": "Countries party to the Biological Weapons Convention agree in Geneva to lay the groundwork for measures to verify compliance with the treaty.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "الكرملين يؤكد أن الرئيس الروسي فلاديمير بوتين سيشارك في قمة مجموعة العشرين عبر الفيديو.",
+          "en": "The Kremlin confirms Russian President Vladimir Putin will join the G20 summit by video.",
+          "src_ar": "العربية",
+          "src_en": "Al Arabiya"
         },
         {
-          "ar": "الشرطة تحتجز الناشط اليميني جيك لانغ قرب ميلووكي إثر مواجهة خارج مسجد شهد إطلاق نار أسفر عن مقتل شخص في اليوم السابق.",
-          "en": "Police detain right-wing activist Jake Lang near Milwaukee after a confrontation outside a mosque where a man was fatally shot the previous day.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "وكالة وفا تقول إن القوات الإسرائيلية اعتقلت 30 فلسطينياً في مناطق متفرقة من الضفة الغربية المحتلة.",
+          "en": "The Palestinian news agency WAFA says Israeli forces arrested 30 Palestinians across the occupied West Bank.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,22 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تستهدف وضع خطة لإعادة الهيكلة المالية لبنك الاستثمار القومي.",
-          "en": "Egypt aims to develop a financial restructuring plan for its National Investment Bank.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "واردات مصر من الأدوية ترتفع 32.5% في الربع الثالث.",
+          "en": "Egypt’s pharmaceutical imports rose 32.5% in the third quarter.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "استئناف تحميل النفط السعودي من ميناء سيدي كرير المصري، وفق بلومبرغ.",
-          "en": "Saudi oil loading has resumed at Egypt’s Sidi Kerir port, Bloomberg reports.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "ملاحة القطرية ونافيجيتور غاز تخططان لإطلاق مشروع مشترك مناصفةً لنقل الأمونيا.",
-          "en": "Qatar’s Milaha and Navigator Gas plan an equally owned joint venture to ship ammonia.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "أسترازينيكا تقترب من صفقة لشراء شركة «ريذم» المتخصصة في أدوية السمنة مقابل 10 مليارات دولار، بحسب فايننشال تايمز.",
+          "en": "AstraZeneca is nearing a $10 billion deal to buy obesity drugmaker Rhythm, the Financial Times reports.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -60,8 +54,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "جمال موراي يسجّل 31 نقطة في فوز دنفر ناغتس على يوتا جاز بنتيجة 137 مقابل 123 في دوري كرة السلة الأميركي للمحترفين.",
-          "en": "Jamal Murray scores 31 points as the Denver Nuggets beat the Utah Jazz 137–123 in the NBA.",
+          "ar": "جايلن جونسون لاعب أتلانتا هوكس يغادر مباراة السبت في دوري كرة السلة الأميركي للمحترفين بسبب إصابة في الكاحل.",
+          "en": "Atlanta Hawks forward Jalen Johnson left Saturday’s NBA game with an ankle injury.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
