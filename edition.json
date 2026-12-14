@@ -1,49 +1,43 @@
 {
-  "id": "2026-12-14T19:00",
+  "id": "2026-12-14T20:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رئيسة الشركة المصرية لنقل الكهرباء منى رزق: نستعد لطرح مناقصات المهمات والمعدات اللازمة لمشروع الربط الكهربائي مع اليونان في 2028، ومصر تستهدف تشغيل المرحلة الأولى بقدرة 1500 ميغاواط.",
-          "en": "Egyptian Electricity Transmission Company chair Mona Rizk: we are preparing to tender the equipment needed for the electricity interconnection project with Greece in 2028, and Egypt aims to operate the first phase with a capacity of 1,500 megawatts.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تعديلات جديدة على قانون الكهرباء في مصر تغلظ العقوبات على المخالفين بغرامات تصل إلى مليوني جنيه.",
+          "en": "New amendments to Egypt's electricity law toughen penalties for violators with fines of up to two million pounds.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "جماعة الحوثي اليمنية المتحالفة مع إيران تصدر تحذيرا بإخلاء ميناء جدة السعودي، قائلة إنه سيكون هدفا لهجماتها.",
-          "en": "Yemen's Iran-allied Houthi group issues a warning to evacuate Saudi Arabia's Jeddah port, saying it will be a target of its attacks.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "دبي تنفذ بنجاح أول رحلة تشغيل تجريبي للتاكسي الجوي الكهربائي «جوبي» بقيادة طيار، وحمدان بن محمد يتابع الإطلاق التجريبي من مقصورة طائرته.",
+          "en": "Dubai successfully carries out the first piloted trial flight of the Joby electric air taxi, with Hamdan bin Mohammed following the trial launch from his aircraft cabin.",
+          "src_ar": "وكالة أنباء الإمارات والإمارات اليوم",
+          "src_en": "WAM and Emirates Today"
         },
         {
-          "ar": "الإمارات تفوز بعضوية اللجنة الدولية الإنسانية لتقصي الحقائق.",
-          "en": "The UAE wins membership of the International Humanitarian Fact-Finding Commission.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "التحالف الذي تقوده السعودية في اليمن يعلن إحباط محاولة هجوم للحوثيين بطائرة مسيرة على موقع مدني في الرياض.",
+          "en": "The Saudi-led coalition in Yemen announces it foiled a Houthi drone attack attempt on a civilian site in Riyadh.",
+          "src_ar": "رويترز العربية وسكاي نيوز عربية",
+          "src_en": "Reuters Arabic and Sky News Arabia"
         },
         {
-          "ar": "وزارة الدفاع الروسية تعلن وقفا لإطلاق النار مع أوكرانيا اعتبارا من الساعة 00:01 بتوقيت موسكو في 24 ديسمبر إلى الساعة 00:01 في 26 منه، بمناسبة عيد الميلاد بالتقويم الغربي.",
-          "en": "Russia's defence ministry announces a ceasefire with Ukraine from 00:01 Moscow time on 24 December to 00:01 on 26 December, on the occasion of Western Christmas.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "القوات الحكومية اليمنية تقول إنها نفذت غارات على مواقع للحوثيين في ميلات بالضباب غربي مدينة تعز.",
+          "en": "Yemeni government forces say they carried out strikes on Houthi positions in Milat in Al-Dhabab, west of the city of Taiz.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الكرملين ينتظر ردا من البيت الأبيض بشأن مقترح إنشاء صندوق مشترك بين روسيا والولايات المتحدة لإعادة إعمار أوكرانيا.",
-          "en": "The Kremlin awaits a White House response on a proposal to create a joint Russia-US fund for Ukraine's reconstruction.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "وزارة الصحة في غزة تحذر من كارثة تضع حياة مئات المرضى والجرحى أمام خطر الموت خلال دقائق إن واصلت إسرائيل منع دخول الوقود.",
-          "en": "Gaza's health ministry warns of a catastrophe putting the lives of hundreds of patients and wounded at risk of death within minutes if Israel continues to block fuel entry.",
+          "ar": "إصابة فلسطينيين اثنين برصاص قوات الاحتلال في بلدة سنجل شمال رام الله بالضفة الغربية.",
+          "en": "Two Palestinians are wounded by occupation forces' fire in the town of Sinjil, north of Ramallah in the West Bank.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -54,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الحكومة المصرية ترفع سعر توريد أردب القمح للموسم الحالي بزيادة 350 جنيها إلى 2850 جنيها، بحسب وزير الزراعة علاء فاروق.",
-          "en": "Egypt's government raises the wheat supply price per ardeb for the current season by 350 pounds to 2,850 pounds, according to Agriculture Minister Alaa Farouk.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "شركة «أكوا» السعودية تطور 1.2 غيغاواط من طاقة الرياح في مصر وتتطلع إلى دخول سوق بطاريات التخزين.",
+          "en": "Saudi company ACWA is developing 1.2 gigawatts of wind power in Egypt and looking to enter the battery storage market.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "صندوق الاستثمارات العامة السعودي يبرم شراكات مع 18 من مديري الصناديق لتيسير الاستثمار بالقطاع العقاري السعودي.",
-          "en": "Saudi Arabia's Public Investment Fund signs partnerships with 18 fund managers to facilitate investment in the Saudi real estate sector.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
+          "ar": "قطر للطاقة ستخفض إمدادات الغاز إلى شركة بترونت الهندية بمقدار الثلث في عام 2027.",
+          "en": "QatarEnergy will cut gas supplies to India's Petronet by a third in 2027.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "المؤشرات الأميركية ترتفع في مستهل جلسة الاثنين، مع مكاسب تفوق 1% لناسداك، وصعود مؤشر إس آند بي 500 بنحو 0.74% وداو جونز بنحو 0.1%.",
-          "en": "US indices rise at the start of Monday's session, with Nasdaq gaining more than 1%, the S&P 500 up about 0.74% and the Dow Jones up about 0.1%.",
-          "src_ar": "العربية Business وCNBC عربية",
-          "src_en": "Al Arabiya Business and CNBC Arabia"
+          "ar": "شركة ستيلانتيس، المالكة لعلامة كرايسلر، تعتزم خفض الإنتاج في تسعة مصانع بأميركا الشمالية مطلع عام 2027، في إطار التكيف مع ظروف السوق وتقليص مخزونات المركبات.",
+          "en": "Stellantis, owner of the Chrysler brand, plans to cut production at nine North American plants in early 2027, as part of adapting to market conditions and reducing vehicle inventories.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تشكيل الزمالك أمام سموحة بالدوري المصري يشهد عودة عدي الدباغ إلى الهجوم وغياب عبد الله السعيد للإصابة، والمباراة تنطلق في السابعة مساء بتوقيت دبي.",
-          "en": "Zamalek's lineup against Smouha in the Egyptian league sees Oday Dabbagh return to attack and Abdallah El Said absent through injury, with the match kicking off at 7:00 PM Dubai time.",
-          "src_ar": "في الجول ويلا كورة",
-          "src_en": "FilGoal and Yallakora"
+          "ar": "التعادل السلبي يحسم الشوط الأول بين سموحة والزمالك في الدوري المصري، وحارس سموحة حسين تيمور يتصدى لثلاث فرص محققة لمهاجمي الزمالك.",
+          "en": "A goalless draw ends the first half between Smouha and Zamalek in the Egyptian league, with Smouha goalkeeper Hussein Taimour saving three clear chances from Zamalek's forwards.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "نادي تفينتي الهولندي يرفض التعليق على أنباء إمكانية استعارة المصري حمزة عبد الكريم من برشلونة.",
+          "en": "Dutch club Twente declines to comment on reports it could loan Egyptian Hamza Abdelkarim from Barcelona.",
+          "src_ar": "العربية مصر ويلا كورة",
+          "src_en": "Al Arabiya Egypt and Yallakora"
         }
       ]
     }
