@@ -1,55 +1,37 @@
 {
-  "id": "2026-12-14T08:00",
+  "id": "2026-12-14T09:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الحرس الثوري الإيراني يقول إنه استهدف بصواريخ ومسيرات موقعا تابعا لأمريكا في قاعدة جوية بالكويت، ودمّر مركز اتصالات للطائرات المسيرة الأمريكية في قاعدة بالكويت.",
-          "en": "Iran's Revolutionary Guard says it targeted a US site at an air base in Kuwait with missiles and drones, and destroyed a US drone communications centre at a base in Kuwait.",
+          "ar": "الرئيس الأمريكي دونالد ترامب يقول: نرغب في رؤية إيران تنعم بالازدهار، ونحن لا نريد شن هجوم عليها.",
+          "en": "US President Donald Trump says: We want to see Iran prosper, and we do not want to launch an attack on it.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأمريكي دونالد ترامب يعلّق على احتمال استئناف إسرائيل ضرباتها على إيران.",
-          "en": "US President Donald Trump comments on the possibility of Israel resuming its strikes on Iran.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "توقعات بطقس معتدل إلى غائم جزئيا في الإمارات.",
-          "en": "Fair to partly cloudy weather is expected in the UAE.",
+          "ar": "وفاة طالبين إثر سقوطهما في بئر مصعد بمدرسة خاصة في الرياض، وسط غضب ومخاوف بشأن السلامة من أسرهما.",
+          "en": "Two students die after falling into a lift shaft at a private school in Riyadh, sparking outrage and safety concerns from their families.",
           "src_ar": "غلف نيوز",
           "src_en": "Gulf News"
         },
         {
-          "ar": "الصومال يعيد تشغيل الخطوط الجوية الصومالية بتمويل وطني بعد توقف دام 35 عاما.",
-          "en": "Somalia relaunches Somali Airlines with national funding after a 35-year halt.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "مستخدمون حول العالم يبلغون عن عطل في خدمة واتس آب.",
+          "en": "Users around the world report an outage in the WhatsApp service.",
+          "src_ar": "العربية عاجل والعربية Business",
+          "src_en": "Al Arabiya Breaking and Al Arabiya Business"
         },
         {
-          "ar": "الرئيس الصيني شي جين بينغ يلتقي رئيس المجلس الأوروبي كوستا ورئيسة المفوضية الأوروبية فون دير لاين في ميامي.",
-          "en": "Chinese President Xi Jinping meets European Council President Costa and European Commission President von der Leyen in Miami.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "رئيسة وزراء اليابان تصل إلى ميامي للمشاركة في قمة قادة.",
-          "en": "Japan's prime minister arrives in Miami to take part in a leaders' summit.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الجزائر والصين تجريان مباحثات برلمانية رفيعة لتعميق التعاون والشراكة الاستراتيجية الشاملة.",
-          "en": "Algeria and China hold high-level parliamentary talks to deepen cooperation and their comprehensive strategic partnership.",
+          "ar": "الشرطة الأمريكية تعلن اعتقال 16 شخصا على صلة بهجوم على حفل تخرج جامعة براون بولاية رود آيلاند.",
+          "en": "US police announce the arrest of 16 people in connection with an attack on a Brown University graduation ceremony in Rhode Island.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -60,8 +42,14 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "نسبة قطاع تكنولوجيا المعلومات ضمن مؤشر S&P 500 تتراجع إلى 0.82 نقطة، منخفضة بمقدار 0.13 نقطة منذ سبتمبر.",
-          "en": "The information technology sector's share within the S&P 500 index falls to 0.82 points, down 0.13 points since September.",
+          "ar": "ركود السيارات يشعل حرب العروض في مصر، مع خصومات سخية بنهاية العام لتصريف المخزون.",
+          "en": "A car-market slump sparks a battle of offers in Egypt, with generous year-end discounts to clear inventory.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "رئيس مايكروسوفت براد سميث يرى أن غياب ثقة الجمهور في سلامة الذكاء الاصطناعي قد يقوّض الاستفادة منه.",
+          "en": "Microsoft President Brad Smith says a lack of public trust in the safety of artificial intelligence could undermine benefiting from it.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
         }
@@ -72,10 +60,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "في الدوري الإيطالي، أموريم يثير غضب أليجري بسبب 16 دقيقة.",
-          "en": "In the Italian league, Amorim angers Allegri over 16 minutes.",
-          "src_ar": "يلاكورة",
-          "src_en": "Yallakora"
+          "ar": "مصدر من الزمالك يقول إن صبحي وناصر منسي مستبعدان من مباراة الفريق أمام سموحة في الدوري المصري اليوم.",
+          "en": "A Zamalek source says Sobhy and Nasser Mansi are excluded from the team's match against Smouha in the Egyptian league today.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         }
       ]
     }
