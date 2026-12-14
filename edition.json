@@ -1,50 +1,51 @@
 {
-  "cairo": "4:00 PM",
+  "id": "2026-12-14T19:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "id": "2026-12-14T18:00",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الزراعة علاء فاروق يعلن استيراد 118 حيوانا وطائرا من جنوب إفريقيا لدعم خطط تطوير حديقة حيوان الجيزة وإعادة تأهيل الحيوانات داخلها.",
-          "en": "Agriculture Minister Alaa Farouk announces the import of 118 animals and birds from South Africa to support development plans for Giza Zoo and the rehabilitation of its animals.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "رئيسة الشركة المصرية لنقل الكهرباء منى رزق: نستعد لطرح مناقصات المهمات والمعدات اللازمة لمشروع الربط الكهربائي مع اليونان في 2028، ومصر تستهدف تشغيل المرحلة الأولى بقدرة 1500 ميغاواط.",
+          "en": "Egyptian Electricity Transmission Company chair Mona Rizk: we are preparing to tender the equipment needed for the electricity interconnection project with Greece in 2028, and Egypt aims to operate the first phase with a capacity of 1,500 megawatts.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "توقعات بضباب وانخفاض في مدى الرؤية صباح 15 ديسمبر في الإمارات، يعقبه غبار ورياح قوية في أجزاء من الدولة.",
-          "en": "Fog and low visibility are expected on the morning of 15 December in the UAE, followed by dusty skies and strong winds across parts of the country.",
-          "src_ar": "جلف نيوز",
-          "src_en": "Gulf News"
+          "ar": "جماعة الحوثي اليمنية المتحالفة مع إيران تصدر تحذيرا بإخلاء ميناء جدة السعودي، قائلة إنه سيكون هدفا لهجماتها.",
+          "en": "Yemen's Iran-allied Houthi group issues a warning to evacuate Saudi Arabia's Jeddah port, saying it will be a target of its attacks.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "زيلينسكي: أوكرانيا مستعدة لعقد انتخابات خلال 60 إلى 90 يوما إذا توافرت الضمانات الأمنية اللازمة، وأطلب من الشركاء الأميركيين والأوروبيين المساعدة في ضمان أمن العملية الانتخابية.",
-          "en": "Zelensky: Ukraine is ready to hold elections within 60 to 90 days if the necessary security guarantees are in place, and I ask American and European partners to help ensure the security of the electoral process.",
+          "ar": "الإمارات تفوز بعضوية اللجنة الدولية الإنسانية لتقصي الحقائق.",
+          "en": "The UAE wins membership of the International Humanitarian Fact-Finding Commission.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "وزارة الدفاع الروسية تعلن وقفا لإطلاق النار مع أوكرانيا اعتبارا من الساعة 00:01 بتوقيت موسكو في 24 ديسمبر إلى الساعة 00:01 في 26 منه، بمناسبة عيد الميلاد بالتقويم الغربي.",
+          "en": "Russia's defence ministry announces a ceasefire with Ukraine from 00:01 Moscow time on 24 December to 00:01 on 26 December, on the occasion of Western Christmas.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "الكرملين ينتظر ردا من البيت الأبيض بشأن مقترح إنشاء صندوق مشترك بين روسيا والولايات المتحدة لإعادة إعمار أوكرانيا.",
+          "en": "The Kremlin awaits a White House response on a proposal to create a joint Russia-US fund for Ukraine's reconstruction.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "وزارة الصحة في غزة تحذر من كارثة تضع حياة مئات المرضى والجرحى أمام خطر الموت خلال دقائق إن واصلت إسرائيل منع دخول الوقود.",
+          "en": "Gaza's health ministry warns of a catastrophe putting the lives of hundreds of patients and wounded at risk of death within minutes if Israel continues to block fuel entry.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الدفاع الروسية: أسقطنا 93 مسيرة أوكرانية خلال الليلة الماضية فوق مناطق روسية عدة.",
-          "en": "Russia's defence ministry: we shot down 93 Ukrainian drones last night over several Russian regions.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مصادر: اتفاق وقف إطلاق النار في غزة يدخل حيز التنفيذ اعتبارا من 24 ديسمبر وحتى 26 منه.",
-          "en": "Sources: the Gaza ceasefire agreement enters into force from 24 December until 26 December.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قاض لبناني يستدعي 30 شخصا بينهم رئيس وزراء سابق للتحقيق في انفجار مرفأ بيروت عام 2020 الذي قتل 220 شخصا وأصاب الآلاف.",
-          "en": "A Lebanese judge summons 30 people, including a former prime minister, for investigation into the 2020 Beirut port explosion that killed 220 people and injured thousands.",
-          "src_ar": "الجزيرة وجلف نيوز",
-          "src_en": "Al Jazeera and Gulf News"
         }
       ]
     },
@@ -53,20 +54,20 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير المالية المصري: الدين العام يتراجع إلى 84% من الناتج المحلي، ونستهدف خفضه إلى 75% بحلول 2028.",
-          "en": "Egypt's finance minister: public debt has fallen to 84% of GDP, and we aim to reduce it to 75% by 2028.",
+          "ar": "الحكومة المصرية ترفع سعر توريد أردب القمح للموسم الحالي بزيادة 350 جنيها إلى 2850 جنيها، بحسب وزير الزراعة علاء فاروق.",
+          "en": "Egypt's government raises the wheat supply price per ardeb for the current season by 350 pounds to 2,850 pounds, according to Agriculture Minister Alaa Farouk.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "صندوق الاستثمارات العامة السعودي يبرم شراكات مع 18 من مديري الصناديق لتيسير الاستثمار بالقطاع العقاري السعودي.",
+          "en": "Saudi Arabia's Public Investment Fund signs partnerships with 18 fund managers to facilitate investment in the Saudi real estate sector.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "مطار دبي الدولي يستقبل 95.2 مليون مسافر خلال أول 11 شهرا من عام 2026، بزيادة 3.4% على أساس سنوي، ليقترب من تجاوز حاجز 100 مليون مسافر للمرة الأولى في تاريخه، بحسب بيانات مطارات دبي.",
-          "en": "Dubai International Airport received 95.2 million passengers in the first 11 months of 2026, up 3.4% year on year, approaching the 100 million passenger mark for the first time in its history, according to Dubai Airports data.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أوبك تخفض توقعاتها لنمو الطلب العالمي على النفط في 2026 بمقدار 120 ألف برميل يوميا إلى 1.4 مليون برميل يوميا.",
-          "en": "OPEC cuts its forecast for global oil demand growth in 2026 by 120,000 barrels per day to 1.4 million barrels per day.",
+          "ar": "المؤشرات الأميركية ترتفع في مستهل جلسة الاثنين، مع مكاسب تفوق 1% لناسداك، وصعود مؤشر إس آند بي 500 بنحو 0.74% وداو جونز بنحو 0.1%.",
+          "en": "US indices rise at the start of Monday's session, with Nasdaq gaining more than 1%, the S&P 500 up about 0.74% and the Dow Jones up about 0.1%.",
           "src_ar": "العربية Business وCNBC عربية",
           "src_en": "Al Arabiya Business and CNBC Arabia"
         }
@@ -77,13 +78,12 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عصام عبد الفتاح: الزمالك وبيراميدز لم يطلبا حكاما أجانب لمباراتهما حتى الآن، والمهلة تنتهي اليوم، وإذا لم يتقدم أي منهما بطلب رسمي فسيُدار اللقاء بطاقم تحكيم مصري.",
-          "en": "Essam Abdel Fattah: Zamalek and Pyramids have not yet requested foreign referees for their match, the deadline ends today, and if neither submits an official request the match will be officiated by an Egyptian refereeing crew.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "تشكيل الزمالك أمام سموحة بالدوري المصري يشهد عودة عدي الدباغ إلى الهجوم وغياب عبد الله السعيد للإصابة، والمباراة تنطلق في السابعة مساء بتوقيت دبي.",
+          "en": "Zamalek's lineup against Smouha in the Egyptian league sees Oday Dabbagh return to attack and Abdallah El Said absent through injury, with the match kicking off at 7:00 PM Dubai time.",
+          "src_ar": "في الجول ويلا كورة",
+          "src_en": "FilGoal and Yallakora"
         }
       ]
     }
-  ],
-  "uae": "6:00 PM"
+  ]
 }
