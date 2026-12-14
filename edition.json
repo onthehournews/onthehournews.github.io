@@ -1,39 +1,51 @@
 {
-  "id": "2026-12-14T15:00",
+  "id": "2026-12-14T16:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حاكم الشارقة يوجه بسداد مديونيات 170 حالة بما يزيد على 60 مليون درهم.",
-          "en": "The Ruler of Sharjah directs the settlement of debts for 170 cases amounting to more than 60 million dirhams.",
-          "src_ar": "الإمارات اليوم وGulf News",
-          "src_en": "Emirates Today and Gulf News"
-        },
-        {
-          "ar": "بعد 12 يوما من التحركات وقطع الطرق، التصعيد في لبنان يصل إلى مصرف لبنان.",
-          "en": "After 12 days of protests and road closures, the escalation in Lebanon reaches Banque du Liban.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "البرلمان الياباني يقر خفض ضريبة الاستهلاك على المواد الغذائية إلى 1% لمدة عامين اعتبارا من أبريل.",
-          "en": "Japan's parliament approves cutting the consumption tax on foodstuffs to 1% for two years starting in April.",
+          "ar": "استطلاع رأي لإن بي سي نيوز: أغلبية الأمريكيين يرون أنه ينبغي السعي لإنهاء الحرب مع إيران حتى وإن لم تتحقق بعض الأهداف، ويرون ضرورة إنهاء أو تقليص الدعم العسكري لإسرائيل.",
+          "en": "An NBC News poll: a majority of Americans believe ending the war with Iran should be pursued even if some goals are not achieved, and see a need to end or reduce military support for Israel.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "منصات «ميتا» تستعيد خدمتها تدريجيا بعد عطل عالمي.",
-          "en": "Meta platforms are gradually restoring service after a global outage.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "الاتحاد الأوروبي يفرض عقوبات على جهات إيرانية بعد هجمات إلكترونية استهدفت فرنسا والاتحاد الأوروبي.",
+          "en": "The European Union imposes sanctions on Iranian entities after cyberattacks targeting France and the European Union.",
+          "src_ar": "سكاي نيوز عربية والعربية Business",
+          "src_en": "Sky News Arabia and Al Arabiya Business"
+        },
+        {
+          "ar": "الإمارات تدين بشدة تجدد الهجوم الإيراني العدواني على الكويت.",
+          "en": "The UAE strongly condemns the renewed aggressive Iranian attack on Kuwait.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "ولي عهد الفجيرة يستقبل ممثلي اليونسكو ويتسلم شهادة الاعتراف بإدراج وادي الوريعة في قائمة التراث الطبيعي العالمي.",
+          "en": "The Crown Prince of Fujairah receives UNESCO representatives and the certificate recognising Wadi Wurayah's inclusion on the World Natural Heritage list.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "الاستخبارات البريطانية ترجح تصعيد روسيا هجماتها على أوكرانيا وتكثيف هجماتها الهجينة في أوروبا خلال 2027.",
+          "en": "British intelligence expects Russia to escalate its attacks on Ukraine and intensify its hybrid attacks in Europe during 2027.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "منسقة العمليات في منظمة أطباء بلا حدود بالسودان ساندرا لامارك: نشهد زيادة حادة في الهجمات بالمسيّرات على جبهات القتال وخارجها، بما في ذلك على مواقع وبنى تحتية مدنية.",
+          "en": "Sandra Lamarche, operations coordinator for Doctors Without Borders in Sudan: we are seeing a sharp increase in drone attacks on and beyond the front lines, including on civilian sites and infrastructure.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,26 +54,14 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البورصة المصرية تبدأ الخميس المقبل التطبيق الرسمي لآلية اقتراض الأوراق المالية بغرض البيع «الشورت سيلينج».",
-          "en": "The Egyptian stock exchange begins next Thursday the official implementation of the securities borrowing mechanism for short selling.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "مصر توقف تصدير فائض السكر اعتبارا من يناير المقبل.",
+          "en": "Egypt halts exports of surplus sugar starting next January.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "الجهاز المركزي للإحصاء في مصر: التبادل التجاري بين مصر ومجموعة دول العشرين ارتفع 24.2% في الأشهر العشرة الأولى من العام إلى 98.9 مليار دولار.",
-          "en": "Egypt's Central Agency for Public Mobilisation and Statistics: trade between Egypt and the G20 countries rose 24.2% in the first ten months of the year to 98.9 billion dollars.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "78% من الشركات في الإمارات تزيد إنفاقها على الذكاء الاصطناعي.",
-          "en": "78% of firms in the UAE are boosting their spending on artificial intelligence.",
-          "src_ar": "Gulf News",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "بنوك وول ستريت تتوقع ارتفاع الأسهم الأميركية بنحو 20% في عام 2027.",
-          "en": "Wall Street banks expect US stocks to rise by about 20% in 2027.",
+          "ar": "أسهم القيمة في وول ستريت ترتفع 18% منذ بداية 2026 مقابل خسائر بنسبة 9.8% لأسهم النمو وفق مؤشرات راسل 1000، في أكبر تفوق لأسهم القيمة على أسهم النمو منذ عام 2000.",
+          "en": "Wall Street value stocks rise 18% since the start of 2026 against losses of 9.8% for growth stocks according to Russell 1000 indexes, in value stocks' biggest outperformance of growth stocks since 2000.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         }
@@ -72,10 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عصام عبد الفتاح يقول إن أمين عمر مستمر مع الزمالك، ويعرب عن استغرابه من تناقض غزل المحلة أمام الأهلي.",
-          "en": "Essam Abdel Fattah says Amin Omar will continue with Zamalek and expresses surprise at Ghazl El Mahalla's inconsistency against Al Ahly.",
-          "src_ar": "يلا كورة",
-          "src_en": "Yallakora"
+          "ar": "مارتن لاندالوسي يتوج بلقب بطولة الجيل القادم، المخصصة لأفضل اللاعبين البالغ عمرهم 20 عاما أو أقل، ليصبح ثاني إسباني يفوز باللقب بعد كارلوس ألكاراز في 2021.",
+          "en": "Martin Landaluce wins the Next Gen title, for the best players aged 20 or under, becoming the second Spaniard to win the title after Carlos Alcaraz in 2021.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
