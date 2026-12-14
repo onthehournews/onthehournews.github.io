@@ -1,43 +1,49 @@
 {
-  "id": "2026-12-14T23:00",
+  "id": "2026-12-15T00:00",
   "date": {
-    "ar": "الاثنين 14 ديسمبر 2026",
-    "en": "Monday 14 December 2026"
+    "ar": "الثلاثاء 15 ديسمبر 2026",
+    "en": "Tuesday 15 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يدعو إلى دمج الدول النامية في سلاسل الإمداد العالمية، ويقول إن مصر تعمل على تحسين بيئة الأعمال.",
-          "en": "Egyptian President Abdel Fattah El-Sisi calls for integrating developing countries into global supply chains and says Egypt is working to improve the business environment.",
+          "ar": "الرئيس المصري عبد الفتاح السيسي يقول خلال الجلسة الأولى لقمة مجموعة العشرين في ميامي إن المجموعة قادرة على الاضطلاع بدور فاعل في معالجة ارتفاع تكاليف التمويل وتزايد أعباء الديون.",
+          "en": "Egyptian President Abdel Fattah El-Sisi says during the first session of the G20 summit in Miami that the group can play an effective role in addressing rising financing costs and growing debt burdens.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "الحرس الثوري الإيراني يقول إن انفجارين وقعا في ناقلتي نفط جنوب مضيق هرمز وشرقه إثر اصطدامهما بألغام بحرية.",
+          "en": "Iran's Revolutionary Guard says two explosions occurred on two oil tankers south and east of the Strait of Hormuz after they struck sea mines.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مسؤول كبير في الفاتيكان ينقل إلى الرئيس الإيراني مسعود بزشكيان قلق البابا ليو، ويدعو إلى الحوار من أجل السلام.",
-          "en": "A senior Vatican official conveys Pope Leo's concern to Iranian President Masoud Pezeshkian and calls for dialogue for peace.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "أمين مجلس الأمن القومي الإيراني يقول إنه لا مفاوضات ولا فتح لمضيق هرمز قبل تنفيذ واشنطن شروط إيران السبعة.",
+          "en": "The secretary of Iran's Supreme National Security Council says there will be no negotiations and no opening of the Strait of Hormuz before Washington implements Iran's seven conditions.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ولي عهد أبوظبي الشيخ خالد بن محمد بن زايد يقول أمام قمة مجموعة العشرين إن دولة الإمارات تؤمن بأن النمو الاقتصادي يقوم على الثقة والانفتاح، وإنها طورت خدمات حكومية تستبق الاحتياجات وتنجز بأقل وقت وجهد.",
-          "en": "Abu Dhabi Crown Prince Sheikh Khalid bin Mohammed bin Zayed tells the G20 summit that the UAE believes economic growth is based on trust and openness, and that it has developed government services that anticipate needs and are completed with the least time and effort.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "رئيس الوزراء البريطاني آندي بيرنهام يقول خلال قمة مجموعة العشرين إن بلاده تدعم جهود الرئيس الأميركي دونالد ترامب من أجل السلام في أوكرانيا، ويدعو الرئيس الروسي فلاديمير بوتين إلى إنهاء الحرب.",
-          "en": "British Prime Minister Andy Burnham says during the G20 summit that his country supports US President Donald Trump's efforts for peace in Ukraine and calls on Russian President Vladimir Putin to end the war.",
+          "ar": "ولي العهد السعودي محمد بن سلمان يقول خلال قمة مجموعة العشرين إن الاقتصاد العالمي يمر بمرحلة حرجة تتزايد فيها المخاطر التي تهدد استقرار الأسواق وآفاق النمو.",
+          "en": "Saudi Crown Prince Mohammed bin Salman tells the G20 summit that the global economy is going through a critical phase with growing risks threatening market stability and growth prospects.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "رئيسة المفوضية الأوروبية تقول إنه لا ازدهار في ظل الحروب، سواء في الشرق الأوسط أو أوكرانيا.",
-          "en": "The president of the European Commission says there is no prosperity amid wars, whether in the Middle East or Ukraine.",
+          "ar": "المستشار الألماني فريدريش ميرتس يقول إن هدنة عيد الميلاد في أوكرانيا غير كافية وإن الرئيس الروسي فلاديمير بوتين سيتجنب المفاوضات، ويؤكد استعداد بلاده للدخول في مفاوضات مع روسيا.",
+          "en": "German Chancellor Friedrich Merz says a Christmas truce in Ukraine is not enough and Russian President Vladimir Putin will avoid negotiations, while affirming his country's readiness to enter negotiations with Russia.",
+          "src_ar": "رويترز العربية والجزيرة",
+          "src_en": "Reuters Arabic and Al Jazeera"
+        },
+        {
+          "ar": "قتيلة ومصابة في هجوم بمسيرات استهدف أحياء سكنية في الخرطوم.",
+          "en": "A woman is killed and another wounded in a drone attack targeting residential neighbourhoods in Khartoum.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -48,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العراق يوقف تدفق النفط عبر خط الأنابيب كركوك - جيهان عقب تسرب، نقلا عن مسؤولين يعملان في مجال النفط.",
-          "en": "Iraq halts oil flows through the Kirkuk-Ceyhan pipeline after a leak, according to two oil officials.",
-          "src_ar": "رويترز العربية وسكاي نيوز عربية - عاجل وCNBC عربية",
-          "src_en": "Reuters Arabic, Sky News Arabia Breaking and CNBC Arabia"
+          "ar": "وزارة النفط العراقية تنفي تعليق تدفقات النفط عبر خط الأنابيب بين العراق وتركيا، وتؤكد استمرار العمليات.",
+          "en": "Iraq's oil ministry denies suspending oil flows through the pipeline between Iraq and Turkey and confirms operations are continuing.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "غولدمان ساكس تخفض توقعاتها لنمو الاقتصاد الأميركي بمقدار 30 نقطة أساس إلى 2%.",
-          "en": "Goldman Sachs cuts its US economic growth forecast by 30 basis points to 2%.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
+          "ar": "العقود الآجلة للخام الأميركي ترتفع 32 سنتا، أو 0.41%، لتبلغ عند التسوية 77.52 دولارا للبرميل، لتعوض خسائر الجلسات الأربع الماضية.",
+          "en": "US crude futures rise 32 cents, or 0.41%, to settle at $77.52 a barrel, recouping losses from the previous four sessions.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -66,20 +72,14 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إبراهيم عادل يسجل الهدف الثاني لنورشيلاند أمام لينبي في كأس الدنمارك بعدما صنع الهدف الأول.",
-          "en": "Ibrahim Adel scores Nordsjaelland's second goal against Lyngby in the Danish Cup after assisting the first.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "الأهلي يتقدم على بترول أسيوط 4-1 في الدوري المصري، وسجل محمد هاني الهدف الرابع في الدقيقة 76.",
+          "en": "Al Ahly lead Petrol Asyut 4-1 in the Egyptian league, with Mohamed Hany scoring the fourth goal in the 76th minute.",
+          "src_ar": "في الجول ويلا كورة",
+          "src_en": "FilGoal and Yallakora"
         },
         {
-          "ar": "الأهلي يتقدم على بترول أسيوط 1-0 في الشوط الأول بالدوري المصري بهدف أشرف بنشرقي.",
-          "en": "Al Ahly lead Petrol Asyut 1-0 at halftime in the Egyptian league through Achraf Bencharki's goal.",
-          "src_ar": "يلا كورة",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "بيراميدز يتقدم على البنك الأهلي 1-0 في الشوط الأول بالدوري المصري بهدف زيكو في الدقيقة 30.",
-          "en": "Pyramids lead National Bank 1-0 at halftime in the Egyptian league through Ziko's goal in the 30th minute.",
+          "ar": "بيراميدز يتقدم على البنك الأهلي 1-0 قرب نهاية مباراتهما في الدوري المصري، بعد إهدار أحمد أمين قفة ركلة جزاء للبنك الأهلي وإلغاء هدف لعبد القادر بداعي التسلل.",
+          "en": "Pyramids lead National Bank 1-0 late in their Egyptian league match, after Ahmed Amin Qoffa missed a penalty for National Bank and a goal by Abdelkader was disallowed for offside.",
           "src_ar": "في الجول ويلا كورة",
           "src_en": "FilGoal and Yallakora"
         }
