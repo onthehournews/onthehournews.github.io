@@ -1,45 +1,44 @@
 {
-  "id": "2026-12-14T20:00",
+  "cairo": "7:00 PM",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "id": "2026-12-14T21:00",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تعديلات جديدة على قانون الكهرباء في مصر تغلظ العقوبات على المخالفين بغرامات تصل إلى مليوني جنيه.",
-          "en": "New amendments to Egypt's electricity law toughen penalties for violators with fines of up to two million pounds.",
+          "ar": "الرئيس المصري عبد الفتاح السيسي يصل إلى مقر انعقاد قمة مجموعة العشرين في ميامي وسط مراسم استقبال رسمية.",
+          "en": "Egyptian President Abdel Fattah El-Sisi arrives at the venue of the G20 summit in Miami amid an official welcoming ceremony.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "دبي تنفذ بنجاح أول رحلة تشغيل تجريبي للتاكسي الجوي الكهربائي «جوبي» بقيادة طيار، وحمدان بن محمد يتابع الإطلاق التجريبي من مقصورة طائرته.",
-          "en": "Dubai successfully carries out the first piloted trial flight of the Joby electric air taxi, with Hamdan bin Mohammed following the trial launch from his aircraft cabin.",
-          "src_ar": "وكالة أنباء الإمارات والإمارات اليوم",
-          "src_en": "WAM and Emirates Today"
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إنه يرغب في إبرام اتفاقين لإنهاء الحرب الأميركية مع إيران وتلك الناشئة عن الغزو الروسي لأوكرانيا، ويتوقع بحث قضايا التجارة والحرب والسلام في قمة مجموعة العشرين في ميامي.",
+          "en": "US President Donald Trump says he wants to reach two agreements to end the American war with Iran and the one arising from Russia's invasion of Ukraine, and expects trade, war and peace issues to be discussed at the G20 summit in Miami.",
+          "src_ar": "رويترز العربية والجزيرة وسكاي نيوز عربية",
+          "src_en": "Reuters Arabic, Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "التحالف الذي تقوده السعودية في اليمن يعلن إحباط محاولة هجوم للحوثيين بطائرة مسيرة على موقع مدني في الرياض.",
-          "en": "The Saudi-led coalition in Yemen announces it foiled a Houthi drone attack attempt on a civilian site in Riyadh.",
-          "src_ar": "رويترز العربية وسكاي نيوز عربية",
-          "src_en": "Reuters Arabic and Sky News Arabia"
+          "ar": "موجة جديدة من الهجمات السيبرانية من قراصنة مرتبطين بإيران تطال وكالة حماية البيئة الأميركية ونحو 80 وكالة حكومية أخرى على المستويات الفيدرالية والولايات والمحلية، عقب الكشف عن ثغرة في برمجيات مايكروسوفت.",
+          "en": "A fresh wave of cyberattacks by Iran-linked hackers hits the US Environmental Protection Agency and nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in Microsoft software.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         },
         {
-          "ar": "القوات الحكومية اليمنية تقول إنها نفذت غارات على مواقع للحوثيين في ميلات بالضباب غربي مدينة تعز.",
-          "en": "Yemeni government forces say they carried out strikes on Houthi positions in Milat in Al-Dhabab, west of the city of Taiz.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "ولي العهد السعودي يقول إن حماية أمن الممرات البحرية واستقرار أسواق الطاقة مسؤولية مشتركة، وإن المنطقة تعيش مرحلة حرجة بسبب التوترات الجيوسياسية.",
+          "en": "The Saudi Crown Prince says protecting the security of maritime corridors and the stability of energy markets is a shared responsibility, and that the region is going through a critical phase due to geopolitical tensions.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "إصابة فلسطينيين اثنين برصاص قوات الاحتلال في بلدة سنجل شمال رام الله بالضفة الغربية.",
-          "en": "Two Palestinians are wounded by occupation forces' fire in the town of Sinjil, north of Ramallah in the West Bank.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "رئيس الوزراء البريطاني يقول إن إيران يجب ألا تمتلك سلاحا نوويا أبدا، ويدين الغزو غير القانوني الذي تتعرض له أوكرانيا مؤكدا الوقوف معها والسعي إلى سلام دائم.",
+          "en": "The British Prime Minister says Iran must never possess a nuclear weapon, and condemns the illegal invasion Ukraine is facing, affirming support for it and the pursuit of a lasting peace.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "src_en": "Al Jazeera and Sky News Arabia"
         }
       ]
     },
@@ -48,22 +47,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شركة «أكوا» السعودية تطور 1.2 غيغاواط من طاقة الرياح في مصر وتتطلع إلى دخول سوق بطاريات التخزين.",
-          "en": "Saudi company ACWA is developing 1.2 gigawatts of wind power in Egypt and looking to enter the battery storage market.",
+          "ar": "مصر تطلب من موردي الغاز الطبيعي المسال تأجيل شحنات في ظل ضعف الطلب، و«إيجاس» تخفض وارداتها المخطط لها في ديسمبر من 12 شحنة إلى 3 فقط، مع تأجيل نحو 24 شحنة كان مقررا توريدها بين يوليو وديسمبر إلى العام المقبل.",
+          "en": "Egypt asks liquefied natural gas suppliers to defer shipments amid weak demand, with EGAS cutting its planned December imports from 12 shipments to just 3, and around 24 shipments scheduled between July and December deferred to next year.",
           "src_ar": "الشرق بلومبرغ مصر",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قطر للطاقة ستخفض إمدادات الغاز إلى شركة بترونت الهندية بمقدار الثلث في عام 2027.",
-          "en": "QatarEnergy will cut gas supplies to India's Petronet by a third in 2027.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "أسعار الذهب تتراجع خلال تعاملات الاثنين تحت ضغط ارتفاع الدولار، وسعر الذهب في مصر يتراجع والفجوة السعرية ترتفع.",
+          "en": "Gold prices fall during Monday trading under pressure from a stronger dollar, while the gold price in Egypt declines and the price gap rises.",
+          "src_ar": "CNBC عربية والعربية مصر",
+          "src_en": "CNBC Arabia and Al Arabiya Egypt"
         },
         {
-          "ar": "شركة ستيلانتيس، المالكة لعلامة كرايسلر، تعتزم خفض الإنتاج في تسعة مصانع بأميركا الشمالية مطلع عام 2027، في إطار التكيف مع ظروف السوق وتقليص مخزونات المركبات.",
-          "en": "Stellantis, owner of the Chrysler brand, plans to cut production at nine North American plants in early 2027, as part of adapting to market conditions and reducing vehicle inventories.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "ليبيا تقدر خسائر إغلاق حقل الحمادة بأكثر من 56 مليون دولار.",
+          "en": "Libya estimates losses from the closure of the Hamada field at more than $56 million.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,18 +71,19 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "التعادل السلبي يحسم الشوط الأول بين سموحة والزمالك في الدوري المصري، وحارس سموحة حسين تيمور يتصدى لثلاث فرص محققة لمهاجمي الزمالك.",
-          "en": "A goalless draw ends the first half between Smouha and Zamalek in the Egyptian league, with Smouha goalkeeper Hussein Taimour saving three clear chances from Zamalek's forwards.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "سموحة يتقدم على الزمالك 1-0 في الدوري المصري بهدف محمد مكرونة في الدقيقة 74 من هجمة مرتدة، ليتأخر الزمالك في النتيجة لأول مرة بالدوري منذ مواجهة الأهلي في الجولة التاسعة.",
+          "en": "Smouha lead Zamalek 1-0 in the Egyptian league through Mohamed Makarona's 74th-minute goal from a counterattack, leaving Zamalek trailing in the league for the first time since facing Al Ahly in round nine.",
+          "src_ar": "في الجول ويلا كورة",
+          "src_en": "FilGoal and Yallakora"
         },
         {
-          "ar": "نادي تفينتي الهولندي يرفض التعليق على أنباء إمكانية استعارة المصري حمزة عبد الكريم من برشلونة.",
-          "en": "Dutch club Twente declines to comment on reports it could loan Egyptian Hamza Abdelkarim from Barcelona.",
-          "src_ar": "العربية مصر ويلا كورة",
-          "src_en": "Al Arabiya Egypt and Yallakora"
+          "ar": "نائب رئيس اتحاد كرة السلة المصري يقول إنه تم قيد بيير جاكسون، محترف الزمالك، في قائمة الفريق قبل ساعات من مباراة السوبر أمام الأهلي.",
+          "en": "The vice president of the Egyptian Basketball Federation says Zamalek's foreign player Pierre Jackson was registered in the team squad hours before the Super Cup match against Al Ahly.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         }
       ]
     }
-  ]
+  ],
+  "uae": "9:00 PM"
 }
