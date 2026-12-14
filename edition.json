@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-14T12:00",
+  "id": "2026-12-14T13:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الحرس الثوري الإيراني يقول إن الكويت يجب ألا تسمح بشن هجمات من أراضيها.",
-          "en": "Iran's Revolutionary Guard says Kuwait must not allow attacks from its territory.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "«الأوكازيون الشتوي» في مصر ينطلق رسميا غدا بخصومات تصل إلى 90%.",
+          "en": "Egypt's winter sale officially launches tomorrow with discounts of up to 90%.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "طقس الإمارات: أمطار وضباب متوقعان في أجزاء من الدولة.",
-          "en": "UAE weather: rain and fog are expected in parts of the country.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "الإعلان عن مواعيد عيد الفطر 2027 في الإمارات.",
-          "en": "Eid Al Fitr 2027 dates are announced in the UAE.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أوكرانيا تعلن مقتل 15 شخصا في قصف روسي على زابوروجيا.",
-          "en": "Ukraine says 15 people were killed in Russian shelling on Zaporizhzhia.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "لندن تتهم روسيا بشن هجمات سيبرانية.",
-          "en": "London accuses Russia of launching cyber attacks.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "المنظمة الدولية للهجرة تعلن نزوح أكثر من 100 ألف شخص في السودان خلال أسبوعين.",
-          "en": "The International Organization for Migration says more than 100,000 people have been displaced in Sudan over two weeks.",
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن السبيل الوحيد لخسارة الولايات المتحدة الحرب ضد إيران هو أن يمنع الديمقراطيون إتمامها.",
+          "en": "US President Donald Trump says the only way the United States could lose the war against Iran is if Democrats prevent it from being completed.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "إيران تعلن استهداف موقع في الكويت، والدفاعات الكويتية تؤكد تصديها لمسيّرات.",
+          "en": "Iran announces targeting a site in Kuwait, and Kuwaiti defences confirm intercepting drones.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حمدان بن محمد يعيّن محمد عبدالرحمن إبراهيم مديرا تنفيذيا لمركز دبي للخبرة القضائية.",
+          "en": "Hamdan bin Mohammed appoints Mohammed Abdulrahman Ibrahim as executive director of the Dubai Judicial Expertise Centre.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "دبلوماسيون يقولون إن دول الاتحاد الأوروبي توصلت إلى اتفاق سياسي بشأن المجموعة 22 من العقوبات على روسيا.",
+          "en": "Diplomats say European Union countries have reached a political agreement on the 22nd package of sanctions on Russia.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "مناصرو حزب الله يقطعون الطريق في منطقة الأوزاعي جنوب بيروت.",
+          "en": "Hezbollah supporters cut the road in the Ouzai area south of Beirut.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -54,20 +54,20 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تتيح البيع على المكشوف في البورصة لأول مرة.",
-          "en": "Egypt allows short selling on the stock exchange for the first time.",
+          "ar": "أوراسكوم للإنشاءات توقع عقدا بقيمة 12 مليار جنيه مصري لإنشاء محطة طاقة شمسية.",
+          "en": "Orascom Construction signs a contract worth 12 billion Egyptian pounds to build a solar power plant.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أسعار النفط ترتفع مع تلويح ترامب بالتصعيد ضد إيران.",
+          "en": "Oil prices rise as Trump hints at escalation against Iran.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "«موانئ دبي» تعلن إتمام إصدار سندات بقيمة 700 مليون دولار.",
-          "en": "DP World announces the completion of a 700 million dollar bond issuance.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "اتصالات السعودية توقع اتفاقية مع «هيوماين» لتطوير البنية التحتية للذكاء الاصطناعي.",
-          "en": "Saudi Telecom Company signs an agreement with Humain to develop artificial intelligence infrastructure.",
+          "ar": "أسعار الذهب تتراجع 1% دون 3700 دولار مع تحسن شهية المخاطرة.",
+          "en": "Gold prices fall 1% below 3,700 dollars as risk appetite improves.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         }
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "«صباحك أوروبي» يتناول رسالة دي زيربي إلى مرموش، وموعد عودة بيدري، وإصابة دي بروين.",
-          "en": "\"Your European Morning\" covers De Zerbi's message to Marmoush, the date of Pedri's return, and De Bruyne's injury.",
-          "src_ar": "يلاكورة",
-          "src_en": "Yallakora"
+          "ar": "شيكاجو بولز يفوز على هيوستن روكتس 115-107 في دوري كرة السلة الأميركي، وسجل جوردان هوكينز 19 نقطة.",
+          "en": "The Chicago Bulls beat the Houston Rockets 115-107 in the NBA, with Jordan Hawkins scoring 19 points.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
