@@ -1,49 +1,43 @@
 {
-  "id": "2026-12-15T00:00",
+  "id": "2026-12-15T01:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يقول خلال الجلسة الأولى لقمة مجموعة العشرين في ميامي إن المجموعة قادرة على الاضطلاع بدور فاعل في معالجة ارتفاع تكاليف التمويل وتزايد أعباء الديون.",
-          "en": "Egyptian President Abdel Fattah El-Sisi says during the first session of the G20 summit in Miami that the group can play an effective role in addressing rising financing costs and growing debt burdens.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "مصر ترفع واردات الغاز الطبيعي المسال إلى مستوى قياسي في 2026 مع زيادة الطلب المحلي وتراجع الإنتاج، وتخفض في المقابل صادراتها من الغاز إلى الأردن، بحسب مصادر مطلعة.",
+          "en": "Egypt raises liquefied natural gas imports to a record level in 2026 amid rising domestic demand and declining production, while cutting its gas exports to Jordan, according to informed sources.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الحرس الثوري الإيراني يقول إن انفجارين وقعا في ناقلتي نفط جنوب مضيق هرمز وشرقه إثر اصطدامهما بألغام بحرية.",
-          "en": "Iran's Revolutionary Guard says two explosions occurred on two oil tankers south and east of the Strait of Hormuz after they struck sea mines.",
+          "ar": "الناطق باسم الحوثيين يقول إن 173 غارة جوية استهدفت صنعاء و9 محافظات أخرى خلال 24 ساعة.",
+          "en": "The Houthi spokesman says 173 air strikes targeted Sanaa and nine other provinces within 24 hours.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أمين مجلس الأمن القومي الإيراني يقول إنه لا مفاوضات ولا فتح لمضيق هرمز قبل تنفيذ واشنطن شروط إيران السبعة.",
-          "en": "The secretary of Iran's Supreme National Security Council says there will be no negotiations and no opening of the Strait of Hormuz before Washington implements Iran's seven conditions.",
+          "ar": "الاتحاد الأوروبي يوافق على حزمة العقوبات رقم 22 ضد روسيا بسبب غزوها الشامل لأوكرانيا، وتشمل توسيع الإجراءات ضد واردات الطاقة ومزيدا من التدابير ضد البنوك.",
+          "en": "The European Union approves its 22nd sanctions package against Russia over its full-scale invasion of Ukraine, including expanded measures against energy imports and further measures against banks.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "رئيس الحكومة الإسرائيلية غادي آيزنكوت يعلن مصادقة حكومته بالإجماع على تشكيل لجنة تحقيق رسمية في هجوم 7 أكتوبر.",
+          "en": "Israeli Prime Minister Gadi Eisenkot announces his government has unanimously approved forming an official commission of inquiry into the 7 October attack.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ولي العهد السعودي محمد بن سلمان يقول خلال قمة مجموعة العشرين إن الاقتصاد العالمي يمر بمرحلة حرجة تتزايد فيها المخاطر التي تهدد استقرار الأسواق وآفاق النمو.",
-          "en": "Saudi Crown Prince Mohammed bin Salman tells the G20 summit that the global economy is going through a critical phase with growing risks threatening market stability and growth prospects.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "المستشار الألماني فريدريش ميرتس يقول إن هدنة عيد الميلاد في أوكرانيا غير كافية وإن الرئيس الروسي فلاديمير بوتين سيتجنب المفاوضات، ويؤكد استعداد بلاده للدخول في مفاوضات مع روسيا.",
-          "en": "German Chancellor Friedrich Merz says a Christmas truce in Ukraine is not enough and Russian President Vladimir Putin will avoid negotiations, while affirming his country's readiness to enter negotiations with Russia.",
-          "src_ar": "رويترز العربية والجزيرة",
-          "src_en": "Reuters Arabic and Al Jazeera"
-        },
-        {
-          "ar": "قتيلة ومصابة في هجوم بمسيرات استهدف أحياء سكنية في الخرطوم.",
-          "en": "A woman is killed and another wounded in a drone attack targeting residential neighbourhoods in Khartoum.",
+          "ar": "الرئيس الفرنسي إيمانويل ماكرون يدعو إلى وقف فوري لإطلاق النار في غزة ولبنان ويحذر من اتساع رقعة الحرب في المنطقة.",
+          "en": "French President Emmanuel Macron calls for an immediate ceasefire in Gaza and Lebanon and warns against the war spreading across the region.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -54,14 +48,14 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزارة النفط العراقية تنفي تعليق تدفقات النفط عبر خط الأنابيب بين العراق وتركيا، وتؤكد استمرار العمليات.",
-          "en": "Iraq's oil ministry denies suspending oil flows through the pipeline between Iraq and Turkey and confirms operations are continuing.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "تباين حاد في المواقف بقمة العشرين، إذ دعا الرئيس الصيني شي جين بينغ إلى تعزيز التعاون التجاري، بينما دافع الرئيس الأميركي دونالد ترامب عن الرسوم الجمركية باعتبارها محركا للاستثمار والنمو.",
+          "en": "Sharp divergence at the G20 summit, as Chinese President Xi Jinping calls for stronger trade cooperation while US President Donald Trump defends tariffs as a driver of investment and growth.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "العقود الآجلة للخام الأميركي ترتفع 32 سنتا، أو 0.41%، لتبلغ عند التسوية 77.52 دولارا للبرميل، لتعوض خسائر الجلسات الأربع الماضية.",
-          "en": "US crude futures rise 32 cents, or 0.41%, to settle at $77.52 a barrel, recouping losses from the previous four sessions.",
+          "ar": "ليبيا تسعى إلى استقطاب استثمارات بقيمة 100 مليار دولار في قطاع الطاقة خلال السنوات العشر المقبلة، بحسب وزير النفط والغاز المكلف خليفة عبد الصادق.",
+          "en": "Libya seeks to attract $100 billion in energy-sector investment over the next ten years, according to acting oil and gas minister Khalifa Abdulsadek.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
         }
@@ -72,14 +66,20 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يتقدم على بترول أسيوط 4-1 في الدوري المصري، وسجل محمد هاني الهدف الرابع في الدقيقة 76.",
-          "en": "Al Ahly lead Petrol Asyut 4-1 in the Egyptian league, with Mohamed Hany scoring the fourth goal in the 76th minute.",
+          "ar": "الأهلي يفوز على بترول أسيوط 4-1 في الدوري المصري ويضمن المركز الثاني برصيد 26 نقطة، بفارق 7 نقاط عن بيراميدز المتصدر.",
+          "en": "Al Ahly beat Petrol Asyut 4-1 in the Egyptian league to secure second place with 26 points, seven points behind leaders Pyramids.",
+          "src_ar": "في الجول وبي إن سبورتس",
+          "src_en": "FilGoal and beIN Sports"
+        },
+        {
+          "ar": "بيراميدز يفوز على البنك الأهلي بهدفين نظيفين ويحافظ على صدارة الدوري المصري.",
+          "en": "Pyramids beat National Bank 2-0 to maintain their lead in the Egyptian league.",
           "src_ar": "في الجول ويلا كورة",
           "src_en": "FilGoal and Yallakora"
         },
         {
-          "ar": "بيراميدز يتقدم على البنك الأهلي 1-0 قرب نهاية مباراتهما في الدوري المصري، بعد إهدار أحمد أمين قفة ركلة جزاء للبنك الأهلي وإلغاء هدف لعبد القادر بداعي التسلل.",
-          "en": "Pyramids lead National Bank 1-0 late in their Egyptian league match, after Ahmed Amin Qoffa missed a penalty for National Bank and a goal by Abdelkader was disallowed for offside.",
+          "ar": "الزمالك يتوج بطلا لكأس السوبر المصري لكرة السلة بعد فوزه على الأهلي بنتيجة 100-77.",
+          "en": "Zamalek win the Egyptian Basketball Super Cup after beating Al Ahly 100-77.",
           "src_ar": "في الجول ويلا كورة",
           "src_en": "FilGoal and Yallakora"
         }
