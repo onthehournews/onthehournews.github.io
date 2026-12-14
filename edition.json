@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-15T02:00",
+  "id": "2026-12-15T03:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الحرس الثوري الإيراني يقول إن مضيق هرمز مغلق بالكامل أمام السفن التابعة للولايات المتحدة وإسرائيل والدول المتحالفة معهما.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's Revolutionary Guard says the Strait of Hormuz is completely closed to ships belonging to the United States, Israel and their allied countries.",
-          "src_en": "Al Jazeera"
+          "ar": "بدء تحريك الطائرة الإيطالية من ممر الهبوط بمطار مرسى علم تمهيدا لاستئناف التشغيل.",
+          "src_ar": "العربية مصر",
+          "en": "Work begins to move the Italian plane from the landing runway at Marsa Alam Airport in preparation for resuming operations.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الجيش الإسرائيلي يعلن تنفيذ هجمات على مواقع وبنى تحتية لحزب الله في منطقة البقاع شرق لبنان وجنوب لبنان، بينها مواقع لتصنيع الصواريخ.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The Israeli army announces attacks on Hezbollah positions and infrastructure in the Bekaa region of eastern Lebanon and in southern Lebanon, including missile-manufacturing sites.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "استطلاع لرويترز وإبسوس يظهر أن شريحة واسعة من الأميركيين ترى بلادها أكثر انقساما منها متحدة، وأن نسبة تأييد الرئيس دونالد ترامب ما زالت قرب أدنى مستوى في مسيرته السياسية.",
+          "src_ar": "رويترز",
+          "en": "A Reuters/Ipsos poll finds a wide swath of Americans see their nation as more divided than united, with President Donald Trump's approval rating holding near the lowest level of his political career.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إنه من الصعب جدا فرض رقابة على وصول الرقائق الإلكترونية إلى الصين.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump says it is very difficult to impose controls on China's access to electronic chips.",
-          "src_en": "Al Jazeera"
+          "ar": "زعيم كوريا الشمالية يزور منشأة للأسلحة النووية.",
+          "src_ar": "رويترز العربية",
+          "en": "North Korea's leader visits a nuclear-weapons facility.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -36,21 +36,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الولايات المتحدة والهند توقعان اتفاقية تجارية على هامش قمة مجموعة العشرين في دورال بولاية فلوريدا، وتتعهد الهند بشراء 100 طائرة بوينغ واستثمار 500 مليار دولار في الولايات المتحدة، بحسب الرئيس الأميركي دونالد ترامب.",
-          "src_ar": "رويترز ورويترز العربية",
-          "en": "The United States and India sign a trade deal on the sidelines of a G20 summit in Doral, Florida, with India committing to buy 100 Boeing planes and invest $500 billion in the United States, according to US President Donald Trump.",
-          "src_en": "Reuters and Reuters Arabic"
-        },
-        {
-          "ar": "الرئيس الأميركي دونالد ترامب والرئيس الفيتنامي تو لام يوقعان اتفاقية تجارية بين البلدين.",
+          "ar": "قطر تبلغ بعض المشترين في آسيا وأوروبا بأن تدفقات الغاز الطبيعي المسال ستزداد في عام 2027.",
           "src_ar": "رويترز",
-          "en": "US President Donald Trump and Vietnamese President To Lam sign a trade agreement between the two countries.",
+          "en": "Qatar tells some Asian and European buyers that liquefied natural gas flows will increase in 2027.",
           "src_en": "Reuters"
         },
         {
-          "ar": "الجنيه الإسترليني يتراجع بفعل مخاوف تتعلق بالتضخم.",
+          "ar": "معدل التضخم السنوي في كندا ينخفض بشدة إلى 2.4% في نوفمبر.",
           "src_ar": "رويترز",
-          "en": "Sterling falls on inflation concerns.",
+          "en": "Canada's annual inflation rate falls sharply to 2.4% in November.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "المحكمة العليا الأميركية ترفض النظر في قضية حظر استيراد ساعة أبل.",
+          "src_ar": "رويترز",
+          "en": "The US Supreme Court turns down the Apple Watch import-ban case.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "تقييم بنك مونزو البريطاني يبلغ 9.4 مليار دولار في أحدث جولة لجمع التمويل.",
+          "src_ar": "رويترز",
+          "en": "Britain's Monzo Bank is valued at $9.4 billion in its latest fundraising.",
           "src_en": "Reuters"
         }
       ]
@@ -60,16 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سامي قمصان يقول إن أفشة غاب بسبب إجراء عملية استئصال الزائدة، وإنه من المهم جدا أن يستعيد كامل لياقته.",
-          "src_ar": "في الجول",
-          "en": "Sami Qomsan says Afsha was absent after undergoing appendix-removal surgery, and that it is very important for him to regain full fitness.",
-          "src_en": "FilGoal"
+          "ar": "بمشاركة محدودة لعمر مرموش، هال سيتي يفوز على توتنهام بهدفين نظيفين في الدوري الإنجليزي.",
+          "src_ar": "يلا كورة",
+          "en": "With limited participation from Omar Marmoush, Hull City beat Tottenham 2-0 in the English Premier League.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "مونزا يفاجئ يوفنتوس ويفوز عليه بهدفين مقابل هدف في الدوري الإيطالي.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Monza surprise Juventus with a 2-1 win in Serie A.",
-          "src_en": "beIN Sports"
+          "ar": "محمود الخطيب يخضع لجراحة دقيقة صباح اليوم الثلاثاء.",
+          "src_ar": "في الجول",
+          "en": "Mahmoud El Khatib undergoes delicate surgery on Tuesday morning.",
+          "src_en": "FilGoal"
         }
       ]
     }
