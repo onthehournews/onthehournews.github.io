@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-14T16:00",
+  "id": "2026-12-14T17:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "استطلاع رأي لإن بي سي نيوز: أغلبية الأمريكيين يرون أنه ينبغي السعي لإنهاء الحرب مع إيران حتى وإن لم تتحقق بعض الأهداف، ويرون ضرورة إنهاء أو تقليص الدعم العسكري لإسرائيل.",
-          "en": "An NBC News poll: a majority of Americans believe ending the war with Iran should be pursued even if some goals are not achieved, and see a need to end or reduce military support for Israel.",
+          "ar": "الخارجية القطرية تدين بشدة الاعتداءات الإيرانية المتكررة على الكويت، وآخرها اليوم.",
+          "en": "Qatar's foreign ministry strongly condemns the repeated Iranian attacks on Kuwait, the latest of them today.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الاتحاد الأوروبي يفرض عقوبات على جهات إيرانية بعد هجمات إلكترونية استهدفت فرنسا والاتحاد الأوروبي.",
-          "en": "The European Union imposes sanctions on Iranian entities after cyberattacks targeting France and the European Union.",
-          "src_ar": "سكاي نيوز عربية والعربية Business",
-          "src_en": "Sky News Arabia and Al Arabiya Business"
+          "ar": "بيان حكومي عراقي: لجنة مشتركة بين العراق والكويت ستبدأ أعمالها خلال أيام وترفع توصياتها لقيادتي البلدين، وبغداد تدعو إلى حلول توافقية تضمن مصالح البلدين.",
+          "en": "An Iraqi government statement: a joint Iraq-Kuwait committee will begin work within days and submit its recommendations to both countries' leaderships, with Baghdad calling for consensual solutions safeguarding both countries' interests.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الإمارات تدين بشدة تجدد الهجوم الإيراني العدواني على الكويت.",
-          "en": "The UAE strongly condemns the renewed aggressive Iranian attack on Kuwait.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "دبلوماسيون: سفراء الاتحاد الأوروبي يعطون الضوء الأخضر السياسي لحزمة العقوبات الثانية والعشرين على روسيا.",
+          "en": "Diplomats: European Union ambassadors give the political green light to the twenty-second sanctions package on Russia.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "ولي عهد الفجيرة يستقبل ممثلي اليونسكو ويتسلم شهادة الاعتراف بإدراج وادي الوريعة في قائمة التراث الطبيعي العالمي.",
-          "en": "The Crown Prince of Fujairah receives UNESCO representatives and the certificate recognising Wadi Wurayah's inclusion on the World Natural Heritage list.",
+          "ar": "رئيس الوزراء البريطاني آندي بيرنام يقول إن بريطانيا شبه متأكدة من أن روسيا خلف هجوم إلكتروني على قطاع الطاقة.",
+          "en": "British Prime Minister Andy Burnham says Britain is almost certain Russia is behind a cyberattack on the energy sector.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "الحكومة اللبنانية تعلن إصابة نحو 150 عنصرا من الجيش والقوى الأمنية على خلفية الاحتجاجات في البلاد.",
+          "en": "The Lebanese government announces that around 150 army and security personnel were injured amid the protests in the country.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مهرجان الشيخ زايد يستعد لتنظيم واحدة من أكبر احتفالات رأس السنة في العالم، مستهدفا تسجيل 7 أرقام قياسية جديدة في موسوعة غينيس.",
+          "en": "The Sheikh Zayed Festival prepares to host one of the world's largest New Year celebrations, aiming to set 7 new Guinness World Records.",
           "src_ar": "وكالة أنباء الإمارات",
           "src_en": "WAM"
-        },
-        {
-          "ar": "الاستخبارات البريطانية ترجح تصعيد روسيا هجماتها على أوكرانيا وتكثيف هجماتها الهجينة في أوروبا خلال 2027.",
-          "en": "British intelligence expects Russia to escalate its attacks on Ukraine and intensify its hybrid attacks in Europe during 2027.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "منسقة العمليات في منظمة أطباء بلا حدود بالسودان ساندرا لامارك: نشهد زيادة حادة في الهجمات بالمسيّرات على جبهات القتال وخارجها، بما في ذلك على مواقع وبنى تحتية مدنية.",
-          "en": "Sandra Lamarche, operations coordinator for Doctors Without Borders in Sudan: we are seeing a sharp increase in drone attacks on and beyond the front lines, including on civilian sites and infrastructure.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر توقف تصدير فائض السكر اعتبارا من يناير المقبل.",
-          "en": "Egypt halts exports of surplus sugar starting next January.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "اتفاق جديد في مصر لحفر 14 بئرا جديدة باستثمارات 900 مليون دولار لزيادة إنتاج الغاز بأكثر من 400 مليون قدم مكعب.",
+          "en": "A new agreement in Egypt to drill 14 new wells with investments of 900 million dollars to increase gas production by more than 400 million cubic feet.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أسهم القيمة في وول ستريت ترتفع 18% منذ بداية 2026 مقابل خسائر بنسبة 9.8% لأسهم النمو وفق مؤشرات راسل 1000، في أكبر تفوق لأسهم القيمة على أسهم النمو منذ عام 2000.",
-          "en": "Wall Street value stocks rise 18% since the start of 2026 against losses of 9.8% for growth stocks according to Russell 1000 indexes, in value stocks' biggest outperformance of growth stocks since 2000.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
+          "ar": "ميرسك تستهدف استكمال العودة الكاملة لخدماتها الملاحية عبر قناة السويس خلال الربع الأول من 2027، ورئيس هيئة القناة أسامة ربيع يقول إن القناة جاهزة للعمل بكامل طاقتها.",
+          "en": "Maersk aims to complete the full return of its shipping services through the Suez Canal during the first quarter of 2027, and Suez Canal Authority chief Osama Rabie says the canal is ready to operate at full capacity.",
+          "src_ar": "الشرق بلومبرغ مصر والعربية مصر",
+          "src_en": "Asharq Bloomberg Egypt and Al Arabiya Egypt"
+        },
+        {
+          "ar": "حمدان بن محمد: نجحت دبي حتى اليوم باستقطاب ودعم نمو 16 شركة مليارية بقيمة 244.4 مليار درهم.",
+          "en": "Hamdan bin Mohammed: Dubai has so far succeeded in attracting and supporting the growth of 16 billion-dirham companies worth 244.4 billion dirhams.",
+          "src_ar": "الإمارات اليوم والمكتب الإعلامي لحكومة دبي",
+          "src_en": "Emirates Today and Dubai Media Office"
         }
       ]
     },
@@ -72,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مارتن لاندالوسي يتوج بلقب بطولة الجيل القادم، المخصصة لأفضل اللاعبين البالغ عمرهم 20 عاما أو أقل، ليصبح ثاني إسباني يفوز باللقب بعد كارلوس ألكاراز في 2021.",
-          "en": "Martin Landaluce wins the Next Gen title, for the best players aged 20 or under, becoming the second Spaniard to win the title after Carlos Alcaraz in 2021.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "عصام عبد الفتاح: اليوم هو الموعد الأخير لطلب حكام أجانب لمباراة الزمالك وبيراميدز.",
+          "en": "Essam Abdel Fattah: today is the deadline to request foreign referees for the Zamalek-Pyramids match.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         }
       ]
     }
