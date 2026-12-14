@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-14T06:00",
+  "id": "2026-12-14T07:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأمريكي دونالد ترامب يقول إن على الولايات المتحدة إنهاء حرب إيران وإنها قريبة من تحقيق ذلك، مؤكدا أنها لن تسمح لإيران بامتلاك سلاح نووي، وإن الأمر متروك لإسرائيل إذا كانت ستستأنف الضربات ضد إيران.",
-          "en": "US President Donald Trump says the United States must end the Iran war and is close to doing so, stressing it will not allow Iran to possess a nuclear weapon, and that it is up to Israel whether it resumes strikes against Iran.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "الرئيس الأمريكي دونالد ترامب يلوّح باستخدام حق النقض ضد مشروع قانون الدفاع الأمريكي إذا تضمّن قيودا على تمويل العمليات.",
+          "en": "US President Donald Trump threatens to veto the US defence bill if it includes restrictions on funding operations.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الرئيس الأمريكي دونالد ترامب يقول: علينا أن نطلب من الحوثيين وقف إطلاق الصواريخ على السعودية.",
-          "en": "US President Donald Trump says: we must ask the Houthis to stop firing missiles at Saudi Arabia.",
+          "ar": "هيئة التجارة البحرية البريطانية تقول إن ناقلة أُصيبت بمقذوف مجهول أثناء خروجها من مضيق هرمز، ما أدى إلى اندلاع حريق على متنها، من دون تقارير عن إصابات بشرية، مع بلاغ عن حادث على بعد 11 ميلا بحريا شمال شرقي ليما في سلطنة عمان.",
+          "en": "The UK maritime trade authority says a tanker was hit by an unknown projectile while exiting the Strait of Hormuz, causing a fire on board, with no reports of casualties, and a reported incident 11 nautical miles northeast of Lima in Oman.",
+          "src_ar": "الجزيرة وCNBC عربية وسكاي نيوز عربية",
+          "src_en": "Al Jazeera, CNBC Arabia and Sky News Arabia"
+        },
+        {
+          "ar": "الجيش الكويتي يقول إن دفاعات البلاد الجوية تتصدى لهجمات مسيّرات «معادية».",
+          "en": "The Kuwaiti army says the country's air defences are engaging attacks by \"hostile\" drones.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "وسائل إعلام يمنية تابعة لأنصار الله الحوثيين تقول إن غارات استهدفت صنعاء فجر اليوم الاثنين.",
+          "en": "Yemeni media affiliated with the Houthi Ansar Allah say strikes targeted Sanaa at dawn on Monday.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "إيران تقول إن خمس ناقلات أصيبت بألغام بحرية في مضيق هرمز، بينما تنفي الولايات المتحدة هذه الرواية.",
-          "en": "Iran says five tankers were hit by naval mines in the Strait of Hormuz, while the United States disputes the account.",
+          "ar": "غلف نيوز تنشر تفاصيل عطلة رأس السنة في الإمارات لعام 2027، ومن يحصل على عطلة نهاية أسبوع من ثلاثة أيام، وحقوق الموظفين العاملين في الأول من يناير بموجب قوانين العمل.",
+          "en": "Gulf News publishes details of the UAE New Year holiday for 2027, who gets a three-day weekend, and what employees working on January 1 are entitled to under labour laws.",
           "src_ar": "غلف نيوز",
           "src_en": "Gulf News"
         },
         {
-          "ar": "تصعيد ميداني في تعز وسط محاولات حوثية لاقتحام مواقع القوات الحكومية، واستمرار الحصار.",
-          "en": "A field escalation in Taiz amid Houthi attempts to storm government forces' positions, with the siege continuing.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مقتل 14 شخصا في زلزال بمقاطعة غانسو شمال غربي الصين.",
-          "en": "Fourteen people are killed in an earthquake in Gansu province in northwestern China.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "إعلام صيني يقول إن حصيلة قتلى الزلزال في شمال غربي البلاد ارتفعت إلى 39 شخصا.",
+          "en": "Chinese media say the death toll from the earthquake in the northwest of the country has risen to 39 people.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -48,10 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "إيران تقطع إمدادات الغاز عن «إيران مول»، أكبر مركز تجاري في البلاد، بسبب الاستهلاك المفرط للطاقة.",
-          "en": "Iran cuts gas supplies to Iran Mall, the country's largest shopping centre, due to excessive energy consumption.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "المغرب يعلن التوجه إلى رفع حصة الطاقات المتجددة إلى 60% من إجمالي إنتاج الطاقة.",
+          "en": "Morocco announces plans to raise the share of renewable energy to 60% of total energy production.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,14 +66,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ريال مدريد يرسّخ وصافته لترتيب الدوري الإسباني برصيد 40 نقطة، خلف برشلونة المتصدر برصيد 48 نقطة.",
-          "en": "Real Madrid consolidate second place in the Spanish league standings with 40 points, behind leaders Barcelona on 48 points.",
-          "src_ar": "يلاكورة",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "الزمالك يواجه سموحة في الدوري المصري اليوم في الخامسة مساء بتوقيت القاهرة، والأهلي يلتقي بترول أسيوط في الثامنة مساء.",
-          "en": "Zamalek face Smouha in the Egyptian league today at 5:00 PM Cairo time, and Al Ahly meet Petrol Asyut at 8:00 PM.",
+          "ar": "بيراميدز يتأهب لمواجهة البنك الأهلي في الدوري المصري اليوم في الثامنة مساء بتوقيت القاهرة.",
+          "en": "Pyramids prepare to face Bank Al Ahly in the Egyptian league today at 8:00 PM Cairo time.",
           "src_ar": "يلاكورة",
           "src_en": "Yallakora"
         }
