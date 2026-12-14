@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-14T14:00",
+  "id": "2026-12-14T15:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن النصر الكامل على إيران سيتحقق قريبا.",
-          "en": "US President Donald Trump says complete victory over Iran will be achieved soon.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
+          "ar": "حاكم الشارقة يوجه بسداد مديونيات 170 حالة بما يزيد على 60 مليون درهم.",
+          "en": "The Ruler of Sharjah directs the settlement of debts for 170 cases amounting to more than 60 million dirhams.",
+          "src_ar": "الإمارات اليوم وGulf News",
+          "src_en": "Emirates Today and Gulf News"
         },
         {
-          "ar": "حمدان بن محمد ينشر فيديو يوثق تنفيذ أول رحلة تشغيل تجريبي للتاكسي الجوي بين محطتي المطار ودبي مارينا.",
-          "en": "Hamdan bin Mohammed publishes a video documenting the first trial operational flight of the air taxi between the Airport and Dubai Marina stations.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "بعد 12 يوما من التحركات وقطع الطرق، التصعيد في لبنان يصل إلى مصرف لبنان.",
+          "en": "After 12 days of protests and road closures, the escalation in Lebanon reaches Banque du Liban.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وزارة الدفاع الروسية تقول إنها استهدفت 4 سفن شحن محملة بأسلحة وعتاد عسكري للقوات الأوكرانية قرب أوديسا.",
-          "en": "Russia's Defence Ministry says it targeted 4 cargo ships loaded with weapons and military equipment for Ukrainian forces near Odesa.",
+          "ar": "البرلمان الياباني يقر خفض ضريبة الاستهلاك على المواد الغذائية إلى 1% لمدة عامين اعتبارا من أبريل.",
+          "en": "Japan's parliament approves cutting the consumption tax on foodstuffs to 1% for two years starting in April.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الحكومة الإسرائيلية توافق بالإجماع على تشكيل لجنة تحقيق رسمية في هجوم 7 أكتوبر.",
-          "en": "The Israeli government unanimously approves forming an official inquiry committee into the 7 October attack.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "المحقق العدلي في قضية مرفأ بيروت يصدر مذكرات تبليغ بحق 30 شخصا بينهم سياسيون ورجال أمن وقضاء.",
-          "en": "The judicial investigator in the Beirut port case issues notification warrants against 30 people, including politicians, security officials and judges.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الجيش السوداني يعلن التصدي لمسيرات استهدفت الخرطوم ويتهم الدعم السريع بإطلاقها من إثيوبيا.",
-          "en": "The Sudanese army announces it repelled drones that targeted Khartoum and accuses the Rapid Support Forces of launching them from Ethiopia.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "منصات «ميتا» تستعيد خدمتها تدريجيا بعد عطل عالمي.",
+          "en": "Meta platforms are gradually restoring service after a global outage.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -54,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سعر الدولار في مصر يرتفع مقابل الجنيه، وأعلى سعر في بنك أبوظبي الإسلامي عند 54.21 جنيه للشراء و54.31 جنيه للبيع.",
-          "en": "The dollar price in Egypt rises against the pound, with the highest rate at Abu Dhabi Islamic Bank at 54.21 pounds for buying and 54.31 pounds for selling.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "البورصة المصرية تبدأ الخميس المقبل التطبيق الرسمي لآلية اقتراض الأوراق المالية بغرض البيع «الشورت سيلينج».",
+          "en": "The Egyptian stock exchange begins next Thursday the official implementation of the securities borrowing mechanism for short selling.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تحالف بقيادة «عمانتل» يبني مركز بيانات للذكاء الاصطناعي بنحو 1.5 مليار دولار.",
-          "en": "A consortium led by Omantel is building an artificial intelligence data centre for about 1.5 billion dollars.",
+          "ar": "الجهاز المركزي للإحصاء في مصر: التبادل التجاري بين مصر ومجموعة دول العشرين ارتفع 24.2% في الأشهر العشرة الأولى من العام إلى 98.9 مليار دولار.",
+          "en": "Egypt's Central Agency for Public Mobilisation and Statistics: trade between Egypt and the G20 countries rose 24.2% in the first ten months of the year to 98.9 billion dollars.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "78% من الشركات في الإمارات تزيد إنفاقها على الذكاء الاصطناعي.",
+          "en": "78% of firms in the UAE are boosting their spending on artificial intelligence.",
+          "src_ar": "Gulf News",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "بنوك وول ستريت تتوقع ارتفاع الأسهم الأميركية بنحو 20% في عام 2027.",
+          "en": "Wall Street banks expect US stocks to rise by about 20% in 2027.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "«بتكوين» تفشل في الصمود فوق 50 ألف دولار مع استمرار ضعف الطلب الأميركي.",
-          "en": "Bitcoin fails to hold above 50,000 dollars as US demand remains weak.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -78,10 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "توماس ريس يقول إنه قرر استبدال محمد صلاح في الشوط الثاني تخوفا من مخاطر التعرض لإصابة.",
-          "en": "Thomas Reis says he decided to substitute Mohamed Salah in the second half for fear of the risk of injury.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "عصام عبد الفتاح يقول إن أمين عمر مستمر مع الزمالك، ويعرب عن استغرابه من تناقض غزل المحلة أمام الأهلي.",
+          "en": "Essam Abdel Fattah says Amin Omar will continue with Zamalek and expresses surprise at Ghazl El Mahalla's inconsistency against Al Ahly.",
+          "src_ar": "يلا كورة",
+          "src_en": "Yallakora"
         }
       ]
     }
