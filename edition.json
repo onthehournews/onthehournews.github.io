@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-14T05:00",
+  "id": "2026-12-14T06:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأمريكي دونالد ترامب يقول بشأن الحرب مع إيران: قد ننتقل إلى الهجوم، وقد نقوم بعملية هجومية ضد إيران.",
-          "en": "US President Donald Trump says on the war with Iran: we may move to the offensive, and may carry out an offensive operation against Iran.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية وCNBC عربية",
-          "src_en": "Al Jazeera, Sky News Arabia and CNBC Arabia"
+          "ar": "الرئيس الأمريكي دونالد ترامب يقول إن على الولايات المتحدة إنهاء حرب إيران وإنها قريبة من تحقيق ذلك، مؤكدا أنها لن تسمح لإيران بامتلاك سلاح نووي، وإن الأمر متروك لإسرائيل إذا كانت ستستأنف الضربات ضد إيران.",
+          "en": "US President Donald Trump says the United States must end the Iran war and is close to doing so, stressing it will not allow Iran to possess a nuclear weapon, and that it is up to Israel whether it resumes strikes against Iran.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "وزير الخارجية الإيراني عباس عراقجي يصل إلى العاصمة نيامي في ثاني محطات جولته الإفريقية، حيث استقبله نظيره النيجري باكاري ياو سانغاري.",
-          "en": "Iranian Foreign Minister Abbas Araghchi arrives in the capital Niamey on the second stop of his African tour, where he was received by his Nigerien counterpart Bakari Yaou Sangaré.",
+          "ar": "الرئيس الأمريكي دونالد ترامب يقول: علينا أن نطلب من الحوثيين وقف إطلاق الصواريخ على السعودية.",
+          "en": "US President Donald Trump says: we must ask the Houthis to stop firing missiles at Saudi Arabia.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "لجنة تحقيق رسمية مرتقبة في أحداث 7 أكتوبر 2023، بعد إعلان رئيس الوزراء الإسرائيلي غادي آيزنكوت اعتزام حكومته إقرار تشكيلها في 14 ديسمبر.",
-          "en": "An official inquiry committee into the events of 7 October 2023 is expected, after Israeli Prime Minister Gadi Eisenkot announced his government intends to approve its formation on 14 December.",
+          "ar": "إيران تقول إن خمس ناقلات أصيبت بألغام بحرية في مضيق هرمز، بينما تنفي الولايات المتحدة هذه الرواية.",
+          "en": "Iran says five tankers were hit by naval mines in the Strait of Hormuz, while the United States disputes the account.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "تصعيد ميداني في تعز وسط محاولات حوثية لاقتحام مواقع القوات الحكومية، واستمرار الحصار.",
+          "en": "A field escalation in Taiz amid Houthi attempts to storm government forces' positions, with the siege continuing.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رئيس كوريا الجنوبية لي جاي ميونغ يقول إنه يدعم إجراء محادثات نووية مع كوريا الشمالية ويؤكد مجددا هدف نزع السلاح النووي، وإن الرئيس الأمريكي دونالد ترامب والزعيم الكوري الشمالي كيم جونغ أون يريان ضرورة لعقد لقاء بينهما رغم أن توقيته غير محدد.",
-          "en": "South Korean President Lee Jae-myung says he supports nuclear talks with North Korea and reaffirms the goal of denuclearisation, and that US President Donald Trump and North Korean leader Kim Jong Un both see the need for a meeting, although its timing is undetermined.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "مقتل 14 شخصا في زلزال بمقاطعة غانسو شمال غربي الصين.",
+          "en": "Fourteen people are killed in an earthquake in Gansu province in northwestern China.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,8 +48,8 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مؤشر نيكاي الياباني يفتتح تعاملات الاثنين على ارتفاع بنحو 0.96%، مدفوعا بعمليات شراء بعد الخسائر الحادة في الجلسة السابقة وتفاؤل المستثمرين باستمرار زخم قطاع التكنولوجيا.",
-          "en": "Japan's Nikkei index opens Monday trading up about 0.96%, driven by buying after heavy losses in the previous session and investor optimism over continued technology-sector momentum.",
+          "ar": "إيران تقطع إمدادات الغاز عن «إيران مول»، أكبر مركز تجاري في البلاد، بسبب الاستهلاك المفرط للطاقة.",
+          "en": "Iran cuts gas supplies to Iran Mall, the country's largest shopping centre, due to excessive energy consumption.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
         }
@@ -54,16 +60,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لجنة الحكام تكشف حالات الجولة العاشرة من الدوري المصري، مع إنصاف الزمالك وتأييد إلغاء هدفي الأهلي.",
-          "en": "The referees committee reveals its review of the tenth round of the Egyptian league, vindicating Zamalek and supporting the disallowing of Al Ahly's two goals.",
+          "ar": "ريال مدريد يرسّخ وصافته لترتيب الدوري الإسباني برصيد 40 نقطة، خلف برشلونة المتصدر برصيد 48 نقطة.",
+          "en": "Real Madrid consolidate second place in the Spanish league standings with 40 points, behind leaders Barcelona on 48 points.",
           "src_ar": "يلاكورة",
           "src_en": "Yallakora"
         },
         {
-          "ar": "فريق أستون مارتن في فورمولا 1 ينهي شراكته مع شركة أونداس، التي كانت قد أعلنت في أغسطس الماضي أنها ستصنع الجيل القادم من المسيرات العسكرية التكتيكية الهجومية لإسرائيل.",
-          "en": "The Aston Martin Formula 1 team ends its partnership with Ondas, which had announced last August that it would manufacture the next generation of tactical attack drones for Israel.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "الزمالك يواجه سموحة في الدوري المصري اليوم في الخامسة مساء بتوقيت القاهرة، والأهلي يلتقي بترول أسيوط في الثامنة مساء.",
+          "en": "Zamalek face Smouha in the Egyptian league today at 5:00 PM Cairo time, and Al Ahly meet Petrol Asyut at 8:00 PM.",
+          "src_ar": "يلاكورة",
+          "src_en": "Yallakora"
         }
       ]
     }
