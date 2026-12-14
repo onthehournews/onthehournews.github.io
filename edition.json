@@ -1,51 +1,50 @@
 {
-  "id": "2026-12-14T17:00",
+  "cairo": "4:00 PM",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "id": "2026-12-14T18:00",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الخارجية القطرية تدين بشدة الاعتداءات الإيرانية المتكررة على الكويت، وآخرها اليوم.",
-          "en": "Qatar's foreign ministry strongly condemns the repeated Iranian attacks on Kuwait, the latest of them today.",
+          "ar": "وزير الزراعة علاء فاروق يعلن استيراد 118 حيوانا وطائرا من جنوب إفريقيا لدعم خطط تطوير حديقة حيوان الجيزة وإعادة تأهيل الحيوانات داخلها.",
+          "en": "Agriculture Minister Alaa Farouk announces the import of 118 animals and birds from South Africa to support development plans for Giza Zoo and the rehabilitation of its animals.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "توقعات بضباب وانخفاض في مدى الرؤية صباح 15 ديسمبر في الإمارات، يعقبه غبار ورياح قوية في أجزاء من الدولة.",
+          "en": "Fog and low visibility are expected on the morning of 15 December in the UAE, followed by dusty skies and strong winds across parts of the country.",
+          "src_ar": "جلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "زيلينسكي: أوكرانيا مستعدة لعقد انتخابات خلال 60 إلى 90 يوما إذا توافرت الضمانات الأمنية اللازمة، وأطلب من الشركاء الأميركيين والأوروبيين المساعدة في ضمان أمن العملية الانتخابية.",
+          "en": "Zelensky: Ukraine is ready to hold elections within 60 to 90 days if the necessary security guarantees are in place, and I ask American and European partners to help ensure the security of the electoral process.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "بيان حكومي عراقي: لجنة مشتركة بين العراق والكويت ستبدأ أعمالها خلال أيام وترفع توصياتها لقيادتي البلدين، وبغداد تدعو إلى حلول توافقية تضمن مصالح البلدين.",
-          "en": "An Iraqi government statement: a joint Iraq-Kuwait committee will begin work within days and submit its recommendations to both countries' leaderships, with Baghdad calling for consensual solutions safeguarding both countries' interests.",
+          "ar": "الدفاع الروسية: أسقطنا 93 مسيرة أوكرانية خلال الليلة الماضية فوق مناطق روسية عدة.",
+          "en": "Russia's defence ministry: we shot down 93 Ukrainian drones last night over several Russian regions.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دبلوماسيون: سفراء الاتحاد الأوروبي يعطون الضوء الأخضر السياسي لحزمة العقوبات الثانية والعشرين على روسيا.",
-          "en": "Diplomats: European Union ambassadors give the political green light to the twenty-second sanctions package on Russia.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "مصادر: اتفاق وقف إطلاق النار في غزة يدخل حيز التنفيذ اعتبارا من 24 ديسمبر وحتى 26 منه.",
+          "en": "Sources: the Gaza ceasefire agreement enters into force from 24 December until 26 December.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "رئيس الوزراء البريطاني آندي بيرنام يقول إن بريطانيا شبه متأكدة من أن روسيا خلف هجوم إلكتروني على قطاع الطاقة.",
-          "en": "British Prime Minister Andy Burnham says Britain is almost certain Russia is behind a cyberattack on the energy sector.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "الحكومة اللبنانية تعلن إصابة نحو 150 عنصرا من الجيش والقوى الأمنية على خلفية الاحتجاجات في البلاد.",
-          "en": "The Lebanese government announces that around 150 army and security personnel were injured amid the protests in the country.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مهرجان الشيخ زايد يستعد لتنظيم واحدة من أكبر احتفالات رأس السنة في العالم، مستهدفا تسجيل 7 أرقام قياسية جديدة في موسوعة غينيس.",
-          "en": "The Sheikh Zayed Festival prepares to host one of the world's largest New Year celebrations, aiming to set 7 new Guinness World Records.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "src_en": "WAM"
+          "ar": "قاض لبناني يستدعي 30 شخصا بينهم رئيس وزراء سابق للتحقيق في انفجار مرفأ بيروت عام 2020 الذي قتل 220 شخصا وأصاب الآلاف.",
+          "en": "A Lebanese judge summons 30 people, including a former prime minister, for investigation into the 2020 Beirut port explosion that killed 220 people and injured thousands.",
+          "src_ar": "الجزيرة وجلف نيوز",
+          "src_en": "Al Jazeera and Gulf News"
         }
       ]
     },
@@ -54,22 +53,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اتفاق جديد في مصر لحفر 14 بئرا جديدة باستثمارات 900 مليون دولار لزيادة إنتاج الغاز بأكثر من 400 مليون قدم مكعب.",
-          "en": "A new agreement in Egypt to drill 14 new wells with investments of 900 million dollars to increase gas production by more than 400 million cubic feet.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزير المالية المصري: الدين العام يتراجع إلى 84% من الناتج المحلي، ونستهدف خفضه إلى 75% بحلول 2028.",
+          "en": "Egypt's finance minister: public debt has fallen to 84% of GDP, and we aim to reduce it to 75% by 2028.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ميرسك تستهدف استكمال العودة الكاملة لخدماتها الملاحية عبر قناة السويس خلال الربع الأول من 2027، ورئيس هيئة القناة أسامة ربيع يقول إن القناة جاهزة للعمل بكامل طاقتها.",
-          "en": "Maersk aims to complete the full return of its shipping services through the Suez Canal during the first quarter of 2027, and Suez Canal Authority chief Osama Rabie says the canal is ready to operate at full capacity.",
-          "src_ar": "الشرق بلومبرغ مصر والعربية مصر",
-          "src_en": "Asharq Bloomberg Egypt and Al Arabiya Egypt"
+          "ar": "مطار دبي الدولي يستقبل 95.2 مليون مسافر خلال أول 11 شهرا من عام 2026، بزيادة 3.4% على أساس سنوي، ليقترب من تجاوز حاجز 100 مليون مسافر للمرة الأولى في تاريخه، بحسب بيانات مطارات دبي.",
+          "en": "Dubai International Airport received 95.2 million passengers in the first 11 months of 2026, up 3.4% year on year, approaching the 100 million passenger mark for the first time in its history, according to Dubai Airports data.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "حمدان بن محمد: نجحت دبي حتى اليوم باستقطاب ودعم نمو 16 شركة مليارية بقيمة 244.4 مليار درهم.",
-          "en": "Hamdan bin Mohammed: Dubai has so far succeeded in attracting and supporting the growth of 16 billion-dirham companies worth 244.4 billion dirhams.",
-          "src_ar": "الإمارات اليوم والمكتب الإعلامي لحكومة دبي",
-          "src_en": "Emirates Today and Dubai Media Office"
+          "ar": "أوبك تخفض توقعاتها لنمو الطلب العالمي على النفط في 2026 بمقدار 120 ألف برميل يوميا إلى 1.4 مليون برميل يوميا.",
+          "en": "OPEC cuts its forecast for global oil demand growth in 2026 by 120,000 barrels per day to 1.4 million barrels per day.",
+          "src_ar": "العربية Business وCNBC عربية",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         }
       ]
     },
@@ -78,12 +77,13 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عصام عبد الفتاح: اليوم هو الموعد الأخير لطلب حكام أجانب لمباراة الزمالك وبيراميدز.",
-          "en": "Essam Abdel Fattah: today is the deadline to request foreign referees for the Zamalek-Pyramids match.",
+          "ar": "عصام عبد الفتاح: الزمالك وبيراميدز لم يطلبا حكاما أجانب لمباراتهما حتى الآن، والمهلة تنتهي اليوم، وإذا لم يتقدم أي منهما بطلب رسمي فسيُدار اللقاء بطاقم تحكيم مصري.",
+          "en": "Essam Abdel Fattah: Zamalek and Pyramids have not yet requested foreign referees for their match, the deadline ends today, and if neither submits an official request the match will be officiated by an Egyptian refereeing crew.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
         }
       ]
     }
-  ]
+  ],
+  "uae": "6:00 PM"
 }
