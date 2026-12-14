@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-14T11:00",
+  "id": "2026-12-14T12:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يصل إلى مطار ميامي الدولي للمشاركة في أعمال قمة مجموعة العشرين.",
-          "en": "Egyptian President Abdel Fattah El-Sisi arrives at Miami International Airport to take part in the G20 summit.",
-          "src_ar": "رئاسة الجمهورية المصرية",
-          "src_en": "Egyptian Presidency"
-        },
-        {
-          "ar": "وزارة الخارجية الكويتية تدين تكرار الاعتداءات الإيرانية على البلاد، وآخرها فجر الاثنين بالطائرات المسيرة.",
-          "en": "Kuwait's foreign ministry condemns the repeated Iranian attacks on the country, the latest of them at dawn on Monday with drones.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وكالة الإمارات للمساعدات الدولية توقع اتفاقية بقيمة 11 مليون دولار مع مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية «أوتشا»، ضمن حزمة مساعدات إنسانية بقيمة 550 مليون دولار لدعم السودان.",
-          "en": "The UAE Agency for International Aid signs an 11 million dollar agreement with the UN Office for the Coordination of Humanitarian Affairs (OCHA), as part of a 550 million dollar humanitarian aid package to support Sudan.",
-          "src_ar": "وام",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "رئيس الوزراء البريطاني بيرنهام يتعهد بمواجهة الرئيس الروسي فلاديمير بوتين بشأن أوكرانيا في قمة مجموعة العشرين.",
-          "en": "UK Prime Minister Burnham vows to call out Russian President Vladimir Putin over Ukraine at the G20 summit.",
+          "ar": "الحرس الثوري الإيراني يقول إن الكويت يجب ألا تسمح بشن هجمات من أراضيها.",
+          "en": "Iran's Revolutionary Guard says Kuwait must not allow attacks from its territory.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         },
         {
-          "ar": "الشكاوى بشأن انقطاع خدمات تطبيقات «ميتا» على مستوى العالم تبدأ في التراجع تدريجيا، مع تأكيد مستخدمين عودة الخدمات.",
-          "en": "Complaints about the global outage of Meta's apps begin to gradually decline, with users confirming services are returning.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "طقس الإمارات: أمطار وضباب متوقعان في أجزاء من الدولة.",
+          "en": "UAE weather: rain and fog are expected in parts of the country.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "انفجار في منجم للفحم بولاية البنغال الغربية في شرق الهند يسقط قتيلا ويحاصر عمالا، بحسب السلطات والشركة المشغلة.",
-          "en": "An explosion in a coal mine in the eastern Indian state of West Bengal kills one person and traps workers, according to authorities and the operating company.",
-          "src_ar": "رويترز عربي",
-          "src_en": "Reuters Arabic"
+          "ar": "الإعلان عن مواعيد عيد الفطر 2027 في الإمارات.",
+          "en": "Eid Al Fitr 2027 dates are announced in the UAE.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أوكرانيا تعلن مقتل 15 شخصا في قصف روسي على زابوروجيا.",
+          "en": "Ukraine says 15 people were killed in Russian shelling on Zaporizhzhia.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "لندن تتهم روسيا بشن هجمات سيبرانية.",
+          "en": "London accuses Russia of launching cyber attacks.",
+          "src_ar": "سكاي نيوز عربية",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "المنظمة الدولية للهجرة تعلن نزوح أكثر من 100 ألف شخص في السودان خلال أسبوعين.",
+          "en": "The International Organization for Migration says more than 100,000 people have been displaced in Sudan over two weeks.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,20 +54,20 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شركة «سكاتك» النرويجية للطاقة المتجددة تستهدف تنفيذ مشروع لإنتاج الكهرباء من الطاقة الشمسية بقدرة 50 ميغاواط في الوادي الجديد بمصر، ضمن خطة لضخ استثمارات جديدة في مصر بنحو 5 مليارات دولار خلال العامين المقبلين.",
-          "en": "Norwegian renewable energy company Scatec aims to build a 50-megawatt solar power project in Egypt's New Valley, as part of a plan to invest about 5 billion dollars in new projects in Egypt over the next two years.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "شركة «اتصالات» الإماراتية توقع اتفاقية للاستحواذ على 25% من مجموعة iQ.",
-          "en": "UAE telecoms company e& signs an agreement to acquire 25% of the iQ group.",
+          "ar": "مصر تتيح البيع على المكشوف في البورصة لأول مرة.",
+          "en": "Egypt allows short selling on the stock exchange for the first time.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن الولايات المتحدة تقترب كثيرا من إبرام اتفاق تجاري مع الهند.",
-          "en": "US President Donald Trump says the United States is very close to concluding a trade agreement with India.",
+          "ar": "«موانئ دبي» تعلن إتمام إصدار سندات بقيمة 700 مليون دولار.",
+          "en": "DP World announces the completion of a 700 million dollar bond issuance.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "اتصالات السعودية توقع اتفاقية مع «هيوماين» لتطوير البنية التحتية للذكاء الاصطناعي.",
+          "en": "Saudi Telecom Company signs an agreement with Humain to develop artificial intelligence infrastructure.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         }
@@ -78,8 +78,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "النادي الأهلي يستقر على التعاقد مع البولندي أندريه كاسبرزاك مخططا جديدا للأحمال في جهاز سامي قمصان المدير الفني للفريق.",
-          "en": "Al Ahly settles on signing Polish coach Andrzej Kasperczak as the new fitness planner in head coach Samy Komsan's staff.",
+          "ar": "«صباحك أوروبي» يتناول رسالة دي زيربي إلى مرموش، وموعد عودة بيدري، وإصابة دي بروين.",
+          "en": "\"Your European Morning\" covers De Zerbi's message to Marmoush, the date of Pedri's return, and De Bruyne's injury.",
           "src_ar": "يلاكورة",
           "src_en": "Yallakora"
         }
