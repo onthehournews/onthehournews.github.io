@@ -1,43 +1,43 @@
 {
-  "id": "2026-12-14T22:00",
+  "id": "2026-12-14T23:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يلتقي كوستا في ميامي على هامش قمة مجموعة العشرين.",
-          "en": "Egyptian President Abdel Fattah El-Sisi meets Costa in Miami on the sidelines of the G20 summit.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "عبد الله بن زايد يدين، خلال اتصال هاتفي مع وزير خارجية الكويت، الهجوم الإيراني المتجدد بالطائرات المسيرة على الكويت.",
-          "en": "Abdullah bin Zayed condemns, during a phone call with Kuwait's foreign minister, the renewed Iranian drone attack on Kuwait.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول في قمة مجموعة العشرين إن إيران لا يمكن أن تمتلك سلاحا نوويا.",
-          "en": "US President Donald Trump says at the G20 summit that Iran cannot possess a nuclear weapon.",
+          "ar": "الرئيس المصري عبد الفتاح السيسي يدعو إلى دمج الدول النامية في سلاسل الإمداد العالمية، ويقول إن مصر تعمل على تحسين بيئة الأعمال.",
+          "en": "Egyptian President Abdel Fattah El-Sisi calls for integrating developing countries into global supply chains and says Egypt is working to improve the business environment.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الروسي فلاديمير بوتين يعلن استعداد بلاده للتعاون مع أوكرانيا والولايات المتحدة والدول الأوروبية، ويدعو إلى فرض سيطرة البشرية على الذكاء الاصطناعي وتجنب استخدامه غير المنضبط في المجال العسكري.",
-          "en": "Russian President Vladimir Putin announces his country's readiness to cooperate with Ukraine, the United States and European countries, and calls for humanity to exert control over artificial intelligence and avoid its uncontrolled use in the military field.",
+          "ar": "مسؤول كبير في الفاتيكان ينقل إلى الرئيس الإيراني مسعود بزشكيان قلق البابا ليو، ويدعو إلى الحوار من أجل السلام.",
+          "en": "A senior Vatican official conveys Pope Leo's concern to Iranian President Masoud Pezeshkian and calls for dialogue for peace.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "ولي عهد أبوظبي الشيخ خالد بن محمد بن زايد يقول أمام قمة مجموعة العشرين إن دولة الإمارات تؤمن بأن النمو الاقتصادي يقوم على الثقة والانفتاح، وإنها طورت خدمات حكومية تستبق الاحتياجات وتنجز بأقل وقت وجهد.",
+          "en": "Abu Dhabi Crown Prince Sheikh Khalid bin Mohammed bin Zayed tells the G20 summit that the UAE believes economic growth is based on trust and openness, and that it has developed government services that anticipate needs and are completed with the least time and effort.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "رئيس الوزراء البريطاني آندي بيرنهام يقول خلال قمة مجموعة العشرين إن بلاده تدعم جهود الرئيس الأميركي دونالد ترامب من أجل السلام في أوكرانيا، ويدعو الرئيس الروسي فلاديمير بوتين إلى إنهاء الحرب.",
+          "en": "British Prime Minister Andy Burnham says during the G20 summit that his country supports US President Donald Trump's efforts for peace in Ukraine and calls on Russian President Vladimir Putin to end the war.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "المكتب الإعلامي الحكومي في قطاع غزة يفيد باستشهاد 31 فلسطينيا منذ تسلم غادي آيزنكوت رئاسة الحكومة.",
-          "en": "The Government Media Office in the Gaza Strip reports that 31 Palestinians have been killed since Gadi Eisenkot took over as head of the government.",
+          "ar": "رئيسة المفوضية الأوروبية تقول إنه لا ازدهار في ظل الحروب، سواء في الشرق الأوسط أو أوكرانيا.",
+          "en": "The president of the European Commission says there is no prosperity amid wars, whether in the Middle East or Ukraine.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         }
@@ -48,14 +48,14 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "المرحلة الأولى من «حي محمد بن راشد الوقفي» تشمل 335 وحدة سكنية ومرافق صحية وتعليمية حتى عام 2030.",
-          "en": "The first phase of the Mohammed bin Rashid Endowment District includes 335 housing units and health and educational facilities through 2030.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "العراق يوقف تدفق النفط عبر خط الأنابيب كركوك - جيهان عقب تسرب، نقلا عن مسؤولين يعملان في مجال النفط.",
+          "en": "Iraq halts oil flows through the Kirkuk-Ceyhan pipeline after a leak, according to two oil officials.",
+          "src_ar": "رويترز العربية وسكاي نيوز عربية - عاجل وCNBC عربية",
+          "src_en": "Reuters Arabic, Sky News Arabia Breaking and CNBC Arabia"
         },
         {
-          "ar": "الرئيس البرازيلي لولا دا سيلفا يقول إن هناك أكثر من 3000 ملياردير حول العالم، وفي الوقت نفسه لا يزال الفقر قائما.",
-          "en": "Brazilian President Lula da Silva says there are more than 3,000 billionaires around the world, while poverty still persists at the same time.",
+          "ar": "غولدمان ساكس تخفض توقعاتها لنمو الاقتصاد الأميركي بمقدار 30 نقطة أساس إلى 2%.",
+          "en": "Goldman Sachs cuts its US economic growth forecast by 30 basis points to 2%.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         }
@@ -66,16 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سموحة يفوز على الزمالك 1-0 في الدوري المصري بهدف محمد مكرونة، ليرفع رصيده إلى 15 نقطة في المركز العاشر، بينما يبقى الزمالك ثالثا برصيد 23 نقطة بعد الجولة 11.",
-          "en": "Smouha beat Zamalek 1-0 in the Egyptian league through Mohamed Makarona's goal, raising their tally to 15 points in tenth place, while Zamalek remain third with 23 points after round 11.",
-          "src_ar": "العربية مصر ويلا كورة",
-          "src_en": "Al Arabiya Egypt and Yallakora"
+          "ar": "إبراهيم عادل يسجل الهدف الثاني لنورشيلاند أمام لينبي في كأس الدنمارك بعدما صنع الهدف الأول.",
+          "en": "Ibrahim Adel scores Nordsjaelland's second goal against Lyngby in the Danish Cup after assisting the first.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "إمام عاشور يعود إلى تشكيل الأهلي أمام بترول أسيوط في الدوري المصري بعد غياب دام 54 يوما.",
-          "en": "Imam Ashour returns to Al Ahly's lineup against Petrol Asyut in the Egyptian league after an absence of 54 days.",
+          "ar": "الأهلي يتقدم على بترول أسيوط 1-0 في الشوط الأول بالدوري المصري بهدف أشرف بنشرقي.",
+          "en": "Al Ahly lead Petrol Asyut 1-0 at halftime in the Egyptian league through Achraf Bencharki's goal.",
           "src_ar": "يلا كورة",
           "src_en": "Yallakora"
+        },
+        {
+          "ar": "بيراميدز يتقدم على البنك الأهلي 1-0 في الشوط الأول بالدوري المصري بهدف زيكو في الدقيقة 30.",
+          "en": "Pyramids lead National Bank 1-0 at halftime in the Egyptian league through Ziko's goal in the 30th minute.",
+          "src_ar": "في الجول ويلا كورة",
+          "src_en": "FilGoal and Yallakora"
         }
       ]
     }
