@@ -1,44 +1,32 @@
 {
-  "id": "2026-12-15T01:00",
+  "id": "2026-12-15T02:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر ترفع واردات الغاز الطبيعي المسال إلى مستوى قياسي في 2026 مع زيادة الطلب المحلي وتراجع الإنتاج، وتخفض في المقابل صادراتها من الغاز إلى الأردن، بحسب مصادر مطلعة.",
-          "en": "Egypt raises liquefied natural gas imports to a record level in 2026 amid rising domestic demand and declining production, while cutting its gas exports to Jordan, according to informed sources.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "الناطق باسم الحوثيين يقول إن 173 غارة جوية استهدفت صنعاء و9 محافظات أخرى خلال 24 ساعة.",
-          "en": "The Houthi spokesman says 173 air strikes targeted Sanaa and nine other provinces within 24 hours.",
+          "ar": "الحرس الثوري الإيراني يقول إن مضيق هرمز مغلق بالكامل أمام السفن التابعة للولايات المتحدة وإسرائيل والدول المتحالفة معهما.",
           "src_ar": "الجزيرة",
+          "en": "Iran's Revolutionary Guard says the Strait of Hormuz is completely closed to ships belonging to the United States, Israel and their allied countries.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الاتحاد الأوروبي يوافق على حزمة العقوبات رقم 22 ضد روسيا بسبب غزوها الشامل لأوكرانيا، وتشمل توسيع الإجراءات ضد واردات الطاقة ومزيدا من التدابير ضد البنوك.",
-          "en": "The European Union approves its 22nd sanctions package against Russia over its full-scale invasion of Ukraine, including expanded measures against energy imports and further measures against banks.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "الجيش الإسرائيلي يعلن تنفيذ هجمات على مواقع وبنى تحتية لحزب الله في منطقة البقاع شرق لبنان وجنوب لبنان، بينها مواقع لتصنيع الصواريخ.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The Israeli army announces attacks on Hezbollah positions and infrastructure in the Bekaa region of eastern Lebanon and in southern Lebanon, including missile-manufacturing sites.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "رئيس الحكومة الإسرائيلية غادي آيزنكوت يعلن مصادقة حكومته بالإجماع على تشكيل لجنة تحقيق رسمية في هجوم 7 أكتوبر.",
-          "en": "Israeli Prime Minister Gadi Eisenkot announces his government has unanimously approved forming an official commission of inquiry into the 7 October attack.",
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إنه من الصعب جدا فرض رقابة على وصول الرقائق الإلكترونية إلى الصين.",
           "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الرئيس الفرنسي إيمانويل ماكرون يدعو إلى وقف فوري لإطلاق النار في غزة ولبنان ويحذر من اتساع رقعة الحرب في المنطقة.",
-          "en": "French President Emmanuel Macron calls for an immediate ceasefire in Gaza and Lebanon and warns against the war spreading across the region.",
-          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump says it is very difficult to impose controls on China's access to electronic chips.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,16 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تباين حاد في المواقف بقمة العشرين، إذ دعا الرئيس الصيني شي جين بينغ إلى تعزيز التعاون التجاري، بينما دافع الرئيس الأميركي دونالد ترامب عن الرسوم الجمركية باعتبارها محركا للاستثمار والنمو.",
-          "en": "Sharp divergence at the G20 summit, as Chinese President Xi Jinping calls for stronger trade cooperation while US President Donald Trump defends tariffs as a driver of investment and growth.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "الولايات المتحدة والهند توقعان اتفاقية تجارية على هامش قمة مجموعة العشرين في دورال بولاية فلوريدا، وتتعهد الهند بشراء 100 طائرة بوينغ واستثمار 500 مليار دولار في الولايات المتحدة، بحسب الرئيس الأميركي دونالد ترامب.",
+          "src_ar": "رويترز ورويترز العربية",
+          "en": "The United States and India sign a trade deal on the sidelines of a G20 summit in Doral, Florida, with India committing to buy 100 Boeing planes and invest $500 billion in the United States, according to US President Donald Trump.",
+          "src_en": "Reuters and Reuters Arabic"
         },
         {
-          "ar": "ليبيا تسعى إلى استقطاب استثمارات بقيمة 100 مليار دولار في قطاع الطاقة خلال السنوات العشر المقبلة، بحسب وزير النفط والغاز المكلف خليفة عبد الصادق.",
-          "en": "Libya seeks to attract $100 billion in energy-sector investment over the next ten years, according to acting oil and gas minister Khalifa Abdulsadek.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "الرئيس الأميركي دونالد ترامب والرئيس الفيتنامي تو لام يوقعان اتفاقية تجارية بين البلدين.",
+          "src_ar": "رويترز",
+          "en": "US President Donald Trump and Vietnamese President To Lam sign a trade agreement between the two countries.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الجنيه الإسترليني يتراجع بفعل مخاوف تتعلق بالتضخم.",
+          "src_ar": "رويترز",
+          "en": "Sterling falls on inflation concerns.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -66,22 +60,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يفوز على بترول أسيوط 4-1 في الدوري المصري ويضمن المركز الثاني برصيد 26 نقطة، بفارق 7 نقاط عن بيراميدز المتصدر.",
-          "en": "Al Ahly beat Petrol Asyut 4-1 in the Egyptian league to secure second place with 26 points, seven points behind leaders Pyramids.",
-          "src_ar": "في الجول وبي إن سبورتس",
-          "src_en": "FilGoal and beIN Sports"
+          "ar": "سامي قمصان يقول إن أفشة غاب بسبب إجراء عملية استئصال الزائدة، وإنه من المهم جدا أن يستعيد كامل لياقته.",
+          "src_ar": "في الجول",
+          "en": "Sami Qomsan says Afsha was absent after undergoing appendix-removal surgery, and that it is very important for him to regain full fitness.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "بيراميدز يفوز على البنك الأهلي بهدفين نظيفين ويحافظ على صدارة الدوري المصري.",
-          "en": "Pyramids beat National Bank 2-0 to maintain their lead in the Egyptian league.",
-          "src_ar": "في الجول ويلا كورة",
-          "src_en": "FilGoal and Yallakora"
-        },
-        {
-          "ar": "الزمالك يتوج بطلا لكأس السوبر المصري لكرة السلة بعد فوزه على الأهلي بنتيجة 100-77.",
-          "en": "Zamalek win the Egyptian Basketball Super Cup after beating Al Ahly 100-77.",
-          "src_ar": "في الجول ويلا كورة",
-          "src_en": "FilGoal and Yallakora"
+          "ar": "مونزا يفاجئ يوفنتوس ويفوز عليه بهدفين مقابل هدف في الدوري الإيطالي.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Monza surprise Juventus with a 2-1 win in Serie A.",
+          "src_en": "beIN Sports"
         }
       ]
     }
