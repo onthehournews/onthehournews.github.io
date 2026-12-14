@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-15T03:00",
+  "id": "2026-12-15T04:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "بدء تحريك الطائرة الإيطالية من ممر الهبوط بمطار مرسى علم تمهيدا لاستئناف التشغيل.",
+          "ar": "المتنبئة الجوية بهيئة الأرصاد الجوية منار غانم تقول إن شدة المنخفض الجوي المنتظر قلّت عن المتوقع.",
           "src_ar": "العربية مصر",
-          "en": "Work begins to move the Italian plane from the landing runway at Marsa Alam Airport in preparation for resuming operations.",
+          "en": "Meteorologist Manar Ghanem of the Meteorological Authority says the expected weather depression will be less intense than forecast.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "استطلاع لرويترز وإبسوس يظهر أن شريحة واسعة من الأميركيين ترى بلادها أكثر انقساما منها متحدة، وأن نسبة تأييد الرئيس دونالد ترامب ما زالت قرب أدنى مستوى في مسيرته السياسية.",
+          "ar": "هيئة التجارة البحرية البريطانية تعلن تلقي بلاغ عن تعرض ناقلة نفط كانت تعبر مضيق هرمز لضربة بمقذوف مجهول.",
+          "src_ar": "الجزيرة",
+          "en": "The UK Maritime Trade Operations authority says it received a report that an oil tanker transiting the Strait of Hormuz was hit by an unknown projectile.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن شركة أنثروبيك تشكل مشكلة خطيرة للغاية، وإنها أُخرجت من أنظمة الحكومة الأميركية وإن منصتها غير آمنة لأي شخص.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US President Donald Trump says Anthropic poses a very serious problem, that it has been removed from US government systems, and that its platform is unsafe for anyone.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "سكان يقولون إن مدينة خاضعة للسيطرة الروسية في أوكرانيا تتعرض لهجوم متواصل بالطائرات المسيّرة.",
           "src_ar": "رويترز",
-          "en": "A Reuters/Ipsos poll finds a wide swath of Americans see their nation as more divided than united, with President Donald Trump's approval rating holding near the lowest level of his political career.",
+          "en": "Residents say a city in Russian-controlled Ukraine has come under sustained drone attack.",
           "src_en": "Reuters"
         },
         {
-          "ar": "زعيم كوريا الشمالية يزور منشأة للأسلحة النووية.",
-          "src_ar": "رويترز العربية",
-          "en": "North Korea's leader visits a nuclear-weapons facility.",
-          "src_en": "Reuters Arabic"
+          "ar": "دبلوماسيون يقولون إن فرنسا تسعى إلى تصويت في الأمم المتحدة هذا الأسبوع بشأن تقليص دور قوات حفظ السلام في لبنان.",
+          "src_ar": "رويترز",
+          "en": "Diplomats say France is seeking a UN vote this week on a reduced role for peacekeepers in Lebanon.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,27 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قطر تبلغ بعض المشترين في آسيا وأوروبا بأن تدفقات الغاز الطبيعي المسال ستزداد في عام 2027.",
-          "src_ar": "رويترز",
-          "en": "Qatar tells some Asian and European buyers that liquefied natural gas flows will increase in 2027.",
-          "src_en": "Reuters"
+          "ar": "العقود الآجلة لمؤشرات الأسهم الأميركية ترتفع بشكل طفيف في تعاملات مساء الاثنين، إذ صعدت عقود داو جونز 102 نقطة أو بنحو 0.2%، وS&P 500 بنحو 0.4%، وناسداك 100 بنحو 0.5%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US stock index futures rise slightly in Monday evening trading, with Dow Jones futures up 102 points, or about 0.2%, S&P 500 futures up about 0.4%, and Nasdaq 100 futures up about 0.5%.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "معدل التضخم السنوي في كندا ينخفض بشدة إلى 2.4% في نوفمبر.",
-          "src_ar": "رويترز",
-          "en": "Canada's annual inflation rate falls sharply to 2.4% in November.",
-          "src_en": "Reuters"
+          "ar": "سعر بتكوين يتراجع إلى ما دون 46 ألف دولار، وسعر الإيثيريوم ينخفض إلى ما دون 1400 دولار مع ازدياد زخم عمليات البيع.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Bitcoin falls below $46,000 and Ether drops below $1,400 as selling momentum builds.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "المحكمة العليا الأميركية ترفض النظر في قضية حظر استيراد ساعة أبل.",
+          "ar": "أسهم بوينغ تتراجع مع إثارة إصلاح لمحركات جي إي مخاوف جديدة من تأخير طائرات 777X.",
           "src_ar": "رويترز",
-          "en": "The US Supreme Court turns down the Apple Watch import-ban case.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "تقييم بنك مونزو البريطاني يبلغ 9.4 مليار دولار في أحدث جولة لجمع التمويل.",
-          "src_ar": "رويترز",
-          "en": "Britain's Monzo Bank is valued at $9.4 billion in its latest fundraising.",
+          "en": "Boeing shares slide as a GE engine fix raises fresh fears of delays to the 777X.",
           "src_en": "Reuters"
         }
       ]
@@ -66,16 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بمشاركة محدودة لعمر مرموش، هال سيتي يفوز على توتنهام بهدفين نظيفين في الدوري الإنجليزي.",
-          "src_ar": "يلا كورة",
-          "en": "With limited participation from Omar Marmoush, Hull City beat Tottenham 2-0 in the English Premier League.",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "محمود الخطيب يخضع لجراحة دقيقة صباح اليوم الثلاثاء.",
-          "src_ar": "في الجول",
-          "en": "Mahmoud El Khatib undergoes delicate surgery on Tuesday morning.",
-          "src_en": "FilGoal"
+          "ar": "صدارة الدوري تتقلب ثلاث مرات في جولة واحدة، والجزيرة يتصدر بقرار تاليسكا.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The league lead changes hands three times in a single round, with Al Jazira taking top spot through a Talisca decision.",
+          "src_en": "Emirates Today"
         }
       ]
     }
