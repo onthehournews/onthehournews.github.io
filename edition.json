@@ -1,50 +1,39 @@
 {
-  "cairo": "2:00 AM",
+  "id": "2026-12-14T05:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "id": "2026-12-14T04:00",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الباحثة المصرية رانيا يسري تتولى رئاسة هيئة التدريس بجامعة واشنطن، لتمثل 19 ألف أستاذ جامعي في الولايات المتحدة.",
-          "en": "Egyptian researcher Rania Yousry becomes head of the faculty at the University of Washington, representing 19,000 university professors in the United States.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الرئيس الأمريكي دونالد ترامب يقول بشأن الحرب مع إيران: قد ننتقل إلى الهجوم، وقد نقوم بعملية هجومية ضد إيران.",
+          "en": "US President Donald Trump says on the war with Iran: we may move to the offensive, and may carry out an offensive operation against Iran.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية وCNBC عربية",
+          "src_en": "Al Jazeera, Sky News Arabia and CNBC Arabia"
         },
         {
-          "ar": "رئيس الاتحاد العالمي لحدائق الحيوان والأحياء المائية ديفيد فيلد يشيد بأعمال تطوير حديقة الحيوان بالجيزة، والافتتاح الكامل مستهدف في 2027.",
-          "en": "David Field, president of the World Association of Zoos and Aquariums, praises the development work at Giza Zoo, with the full opening targeted for 2027.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "الرئيس الأمريكي دونالد ترامب يقول إن مناقشات قمة مجموعة العشرين ستركز على السلام بدلا من الحرب، ويأمل أن يبدي قادة المجموعة احتراما للرئيس الروسي فلاديمير بوتين خلال المحادثات.",
-          "en": "US President Donald Trump says G20 summit discussions will focus on peace rather than war, and hopes the group's leaders will show respect to Russian President Vladimir Putin during the talks.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "جلف نيوز توضح كيفية التحقق من مطابقة مساكن النوم المشتركة في دبي لقواعد السكن المشترك الجديدة، بما يشمل التصاريح.",
-          "en": "Gulf News explains how to verify whether Dubai bedspaces comply with the new shared housing rules, including permits.",
-          "src_ar": "جلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "السلطات المحلية في مأرب تعلن استهداف الحوثيين للمدينة فجر اليوم بأربعة صواريخ باليستية، ليرتفع الإجمالي إلى ستة صواريخ خلال ساعات.",
-          "en": "Local authorities in Marib announce the Houthis targeted the city at dawn today with four ballistic missiles, bringing the total to six missiles within hours.",
+          "ar": "وزير الخارجية الإيراني عباس عراقجي يصل إلى العاصمة نيامي في ثاني محطات جولته الإفريقية، حيث استقبله نظيره النيجري باكاري ياو سانغاري.",
+          "en": "Iranian Foreign Minister Abbas Araghchi arrives in the capital Niamey on the second stop of his African tour, where he was received by his Nigerien counterpart Bakari Yaou Sangaré.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مصادر محلية تقول إن دوي انفجارات سُمع جراء قصف بالمسيرات جنوبي الخرطوم وشرقها.",
-          "en": "Local sources say explosions were heard from drone shelling south and east of Khartoum.",
+          "ar": "لجنة تحقيق رسمية مرتقبة في أحداث 7 أكتوبر 2023، بعد إعلان رئيس الوزراء الإسرائيلي غادي آيزنكوت اعتزام حكومته إقرار تشكيلها في 14 ديسمبر.",
+          "en": "An official inquiry committee into the events of 7 October 2023 is expected, after Israeli Prime Minister Gadi Eisenkot announced his government intends to approve its formation on 14 December.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رئيس كوريا الجنوبية لي جاي ميونغ يقول إنه يدعم إجراء محادثات نووية مع كوريا الشمالية ويؤكد مجددا هدف نزع السلاح النووي، وإن الرئيس الأمريكي دونالد ترامب والزعيم الكوري الشمالي كيم جونغ أون يريان ضرورة لعقد لقاء بينهما رغم أن توقيته غير محدد.",
+          "en": "South Korean President Lee Jae-myung says he supports nuclear talks with North Korea and reaffirms the goal of denuclearisation, and that US President Donald Trump and North Korean leader Kim Jong Un both see the need for a meeting, although its timing is undetermined.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -53,14 +42,8 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار النفط تتكبد خسائر أسبوعية حادة، إذ تراجع خام غرب تكساس الوسيط بنسبة 25.9% من 104.12 دولار إلى 77.20 دولار للبرميل، وخام برنت بنسبة 27.9% من 117.64 دولار إلى 84.77 دولار للبرميل.",
-          "en": "Oil prices suffer sharp weekly losses, with US West Texas Intermediate crude falling 25.9% from $104.12 to $77.20 a barrel and Brent crude falling 27.9% from $117.64 to $84.77 a barrel.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "العقود الآجلة للأسهم الأمريكية ترتفع قبل افتتاح أولى جلسات الأسبوع، إذ صعد مؤشر داو جونز 156 نقطة أو 0.3% ومؤشر ستاندرد آند بورز 500 بنسبة 0.5%.",
-          "en": "US stock futures rise ahead of the week's first session, with the Dow Jones up 156 points or 0.3% and the S&P 500 up 0.5%.",
+          "ar": "مؤشر نيكاي الياباني يفتتح تعاملات الاثنين على ارتفاع بنحو 0.96%، مدفوعا بعمليات شراء بعد الخسائر الحادة في الجلسة السابقة وتفاؤل المستثمرين باستمرار زخم قطاع التكنولوجيا.",
+          "en": "Japan's Nikkei index opens Monday trading up about 0.96%, driven by buying after heavy losses in the previous session and investor optimism over continued technology-sector momentum.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
         }
@@ -71,19 +54,18 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "النجم المصري محمد صلاح يسجل هدفا بطريقة مميزة رغم خسارة فريقه.",
-          "en": "Egyptian star Mohamed Salah scores a goal in distinctive fashion despite his team's defeat.",
-          "src_ar": "beIN Sports",
-          "src_en": "beIN Sports"
+          "ar": "لجنة الحكام تكشف حالات الجولة العاشرة من الدوري المصري، مع إنصاف الزمالك وتأييد إلغاء هدفي الأهلي.",
+          "en": "The referees committee reveals its review of the tenth round of the Egyptian league, vindicating Zamalek and supporting the disallowing of Al Ahly's two goals.",
+          "src_ar": "يلاكورة",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "لاتسيو يتصدر سباق لقب الدوري الإيطالي مع تعثر قطبي ميلان وفقدانهما النقاط.",
-          "en": "Lazio seize control of the Serie A title race as the Milan rivals drop points.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "فريق أستون مارتن في فورمولا 1 ينهي شراكته مع شركة أونداس، التي كانت قد أعلنت في أغسطس الماضي أنها ستصنع الجيل القادم من المسيرات العسكرية التكتيكية الهجومية لإسرائيل.",
+          "en": "The Aston Martin Formula 1 team ends its partnership with Ondas, which had announced last August that it would manufacture the next generation of tactical attack drones for Israel.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
-  ],
-  "uae": "4:00 AM"
+  ]
 }
