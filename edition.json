@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-14T13:00",
+  "id": "2026-12-14T14:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "«الأوكازيون الشتوي» في مصر ينطلق رسميا غدا بخصومات تصل إلى 90%.",
-          "en": "Egypt's winter sale officially launches tomorrow with discounts of up to 90%.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن النصر الكامل على إيران سيتحقق قريبا.",
+          "en": "US President Donald Trump says complete victory over Iran will be achieved soon.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن السبيل الوحيد لخسارة الولايات المتحدة الحرب ضد إيران هو أن يمنع الديمقراطيون إتمامها.",
-          "en": "US President Donald Trump says the only way the United States could lose the war against Iran is if Democrats prevent it from being completed.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "إيران تعلن استهداف موقع في الكويت، والدفاعات الكويتية تؤكد تصديها لمسيّرات.",
-          "en": "Iran announces targeting a site in Kuwait, and Kuwaiti defences confirm intercepting drones.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "حمدان بن محمد يعيّن محمد عبدالرحمن إبراهيم مديرا تنفيذيا لمركز دبي للخبرة القضائية.",
-          "en": "Hamdan bin Mohammed appoints Mohammed Abdulrahman Ibrahim as executive director of the Dubai Judicial Expertise Centre.",
+          "ar": "حمدان بن محمد ينشر فيديو يوثق تنفيذ أول رحلة تشغيل تجريبي للتاكسي الجوي بين محطتي المطار ودبي مارينا.",
+          "en": "Hamdan bin Mohammed publishes a video documenting the first trial operational flight of the air taxi between the Airport and Dubai Marina stations.",
           "src_ar": "الإمارات اليوم",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "دبلوماسيون يقولون إن دول الاتحاد الأوروبي توصلت إلى اتفاق سياسي بشأن المجموعة 22 من العقوبات على روسيا.",
-          "en": "Diplomats say European Union countries have reached a political agreement on the 22nd package of sanctions on Russia.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
+          "ar": "وزارة الدفاع الروسية تقول إنها استهدفت 4 سفن شحن محملة بأسلحة وعتاد عسكري للقوات الأوكرانية قرب أوديسا.",
+          "en": "Russia's Defence Ministry says it targeted 4 cargo ships loaded with weapons and military equipment for Ukrainian forces near Odesa.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مناصرو حزب الله يقطعون الطريق في منطقة الأوزاعي جنوب بيروت.",
-          "en": "Hezbollah supporters cut the road in the Ouzai area south of Beirut.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
+          "ar": "الحكومة الإسرائيلية توافق بالإجماع على تشكيل لجنة تحقيق رسمية في هجوم 7 أكتوبر.",
+          "en": "The Israeli government unanimously approves forming an official inquiry committee into the 7 October attack.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "المحقق العدلي في قضية مرفأ بيروت يصدر مذكرات تبليغ بحق 30 شخصا بينهم سياسيون ورجال أمن وقضاء.",
+          "en": "The judicial investigator in the Beirut port case issues notification warrants against 30 people, including politicians, security officials and judges.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الجيش السوداني يعلن التصدي لمسيرات استهدفت الخرطوم ويتهم الدعم السريع بإطلاقها من إثيوبيا.",
+          "en": "The Sudanese army announces it repelled drones that targeted Khartoum and accuses the Rapid Support Forces of launching them from Ethiopia.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أوراسكوم للإنشاءات توقع عقدا بقيمة 12 مليار جنيه مصري لإنشاء محطة طاقة شمسية.",
-          "en": "Orascom Construction signs a contract worth 12 billion Egyptian pounds to build a solar power plant.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "سعر الدولار في مصر يرتفع مقابل الجنيه، وأعلى سعر في بنك أبوظبي الإسلامي عند 54.21 جنيه للشراء و54.31 جنيه للبيع.",
+          "en": "The dollar price in Egypt rises against the pound, with the highest rate at Abu Dhabi Islamic Bank at 54.21 pounds for buying and 54.31 pounds for selling.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أسعار النفط ترتفع مع تلويح ترامب بالتصعيد ضد إيران.",
-          "en": "Oil prices rise as Trump hints at escalation against Iran.",
+          "ar": "تحالف بقيادة «عمانتل» يبني مركز بيانات للذكاء الاصطناعي بنحو 1.5 مليار دولار.",
+          "en": "A consortium led by Omantel is building an artificial intelligence data centre for about 1.5 billion dollars.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أسعار الذهب تتراجع 1% دون 3700 دولار مع تحسن شهية المخاطرة.",
-          "en": "Gold prices fall 1% below 3,700 dollars as risk appetite improves.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
+          "ar": "«بتكوين» تفشل في الصمود فوق 50 ألف دولار مع استمرار ضعف الطلب الأميركي.",
+          "en": "Bitcoin fails to hold above 50,000 dollars as US demand remains weak.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "شيكاجو بولز يفوز على هيوستن روكتس 115-107 في دوري كرة السلة الأميركي، وسجل جوردان هوكينز 19 نقطة.",
-          "en": "The Chicago Bulls beat the Houston Rockets 115-107 in the NBA, with Jordan Hawkins scoring 19 points.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
+          "ar": "توماس ريس يقول إنه قرر استبدال محمد صلاح في الشوط الثاني تخوفا من مخاطر التعرض لإصابة.",
+          "en": "Thomas Reis says he decided to substitute Mohamed Salah in the second half for fear of the risk of injury.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         }
       ]
     }
