@@ -1,33 +1,51 @@
 {
-  "id": "2026-12-14T10:00",
+  "id": "2026-12-14T11:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان يقول خلال لقائه الرئيس الأميركي دونالد ترامب إن العلاقات الاستراتيجية مع الولايات المتحدة قائمة ويركز الطرفان على ترسيخها، وإن المملكة تواصل البحث عن سبل خفض التصعيد في المنطقة.",
-          "en": "Saudi Defence Minister Prince Khalid bin Salman says during his meeting with US President Donald Trump that strategic relations with the United States are in place and both sides focus on consolidating them, and that the kingdom continues to seek ways to de-escalate in the region.",
-          "src_ar": "العربية عاجل",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "الرئيس المصري عبد الفتاح السيسي يصل إلى مطار ميامي الدولي للمشاركة في أعمال قمة مجموعة العشرين.",
+          "en": "Egyptian President Abdel Fattah El-Sisi arrives at Miami International Airport to take part in the G20 summit.",
+          "src_ar": "رئاسة الجمهورية المصرية",
+          "src_en": "Egyptian Presidency"
         },
         {
-          "ar": "مبعوث الرئيس الروسي فلاديمير بوتين يقول إن موسكو تجري لقاءات مع الأميركيين لاستعادة العلاقات بين البلدين.",
-          "en": "Russian President Vladimir Putin's envoy says Moscow is holding meetings with the Americans to restore relations between the two countries.",
-          "src_ar": "العربية عاجل",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "وزارة الخارجية الكويتية تدين تكرار الاعتداءات الإيرانية على البلاد، وآخرها فجر الاثنين بالطائرات المسيرة.",
+          "en": "Kuwait's foreign ministry condemns the repeated Iranian attacks on the country, the latest of them at dawn on Monday with drones.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "حصيلة قتلى الزلزال الذي ضرب شمال غربي الصين ترتفع إلى 61 شخصا.",
-          "en": "The death toll from the earthquake that struck northwestern China rises to 61 people.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "وكالة الإمارات للمساعدات الدولية توقع اتفاقية بقيمة 11 مليون دولار مع مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية «أوتشا»، ضمن حزمة مساعدات إنسانية بقيمة 550 مليون دولار لدعم السودان.",
+          "en": "The UAE Agency for International Aid signs an 11 million dollar agreement with the UN Office for the Coordination of Humanitarian Affairs (OCHA), as part of a 550 million dollar humanitarian aid package to support Sudan.",
+          "src_ar": "وام",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "رئيس الوزراء البريطاني بيرنهام يتعهد بمواجهة الرئيس الروسي فلاديمير بوتين بشأن أوكرانيا في قمة مجموعة العشرين.",
+          "en": "UK Prime Minister Burnham vows to call out Russian President Vladimir Putin over Ukraine at the G20 summit.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الشكاوى بشأن انقطاع خدمات تطبيقات «ميتا» على مستوى العالم تبدأ في التراجع تدريجيا، مع تأكيد مستخدمين عودة الخدمات.",
+          "en": "Complaints about the global outage of Meta's apps begin to gradually decline, with users confirming services are returning.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "انفجار في منجم للفحم بولاية البنغال الغربية في شرق الهند يسقط قتيلا ويحاصر عمالا، بحسب السلطات والشركة المشغلة.",
+          "en": "An explosion in a coal mine in the eastern Indian state of West Bengal kills one person and traps workers, according to authorities and the operating company.",
+          "src_ar": "رويترز عربي",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -36,26 +54,20 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "محمد أبو باشا، رئيس وحدة تحليل الاقتصاد الكلي في «إي إف جي هيرميس»، يقول في مذكرة بحثية إن أسعار الوقود في مصر لا تزال دون مستويات استرداد التكلفة، ما يرجح زيادة جديدة في مارس.",
-          "en": "Mohamed Abu Basha, head of macroeconomic analysis at EFG Hermes, says in a research note that fuel prices in Egypt remain below cost-recovery levels, making a further increase in March likely.",
+          "ar": "شركة «سكاتك» النرويجية للطاقة المتجددة تستهدف تنفيذ مشروع لإنتاج الكهرباء من الطاقة الشمسية بقدرة 50 ميغاواط في الوادي الجديد بمصر، ضمن خطة لضخ استثمارات جديدة في مصر بنحو 5 مليارات دولار خلال العامين المقبلين.",
+          "en": "Norwegian renewable energy company Scatec aims to build a 50-megawatt solar power project in Egypt's New Valley, as part of a plan to invest about 5 billion dollars in new projects in Egypt over the next two years.",
           "src_ar": "الشرق بلومبرغ مصر",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "شركة «الموسى للكابلات» تعتزم بدء الإنتاج التجاري بمصنعها في مصر خلال عام 2027.",
-          "en": "Al Mousa Cables plans to start commercial production at its factory in Egypt during 2027.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "شركة «اتصالات» الإماراتية توقع اتفاقية للاستحواذ على 25% من مجموعة iQ.",
+          "en": "UAE telecoms company e& signs an agreement to acquire 25% of the iQ group.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الجمعية العمومية لشركة أوريدو توافق على بيع أبراج شبكة الشركة إلى الشركة الكويتية للأبراج المتكاملة بقيمة إجمالية 235.7 مليون دولار.",
-          "en": "Ooredoo's general assembly approves the sale of the company's network towers to Kuwait's Integrated Tower Company for a total of 235.7 million dollars.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "مجلس إدارة شركة المراعي يوصي بتوزيع أرباح نقدية على المساهمين بقيمة إجمالية 1.2 مليار ريال عن العام المالي 2026، بواقع 1.20 ريال للسهم.",
-          "en": "Almarai's board recommends distributing cash dividends to shareholders totalling 1.2 billion riyals for fiscal year 2026, at 1.20 riyals per share.",
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن الولايات المتحدة تقترب كثيرا من إبرام اتفاق تجاري مع الهند.",
+          "en": "US President Donald Trump says the United States is very close to concluding a trade agreement with India.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         }
@@ -66,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أكاديمية أرسنال تستعد لتطوير لاعبي كرة قدم مقيمين في الإمارات تتراوح أعمارهم بين 3 و17 عاما عبر تدريب نخبوي.",
-          "en": "Arsenal's academy is set to develop UAE-based footballers aged 3 to 17 through elite coaching.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
+          "ar": "النادي الأهلي يستقر على التعاقد مع البولندي أندريه كاسبرزاك مخططا جديدا للأحمال في جهاز سامي قمصان المدير الفني للفريق.",
+          "en": "Al Ahly settles on signing Polish coach Andrzej Kasperczak as the new fitness planner in head coach Samy Komsan's staff.",
+          "src_ar": "يلاكورة",
+          "src_en": "Yallakora"
         }
       ]
     }
