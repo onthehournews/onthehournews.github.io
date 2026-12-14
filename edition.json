@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-14T07:00",
+  "id": "2026-12-14T08:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأمريكي دونالد ترامب يلوّح باستخدام حق النقض ضد مشروع قانون الدفاع الأمريكي إذا تضمّن قيودا على تمويل العمليات.",
-          "en": "US President Donald Trump threatens to veto the US defence bill if it includes restrictions on funding operations.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "هيئة التجارة البحرية البريطانية تقول إن ناقلة أُصيبت بمقذوف مجهول أثناء خروجها من مضيق هرمز، ما أدى إلى اندلاع حريق على متنها، من دون تقارير عن إصابات بشرية، مع بلاغ عن حادث على بعد 11 ميلا بحريا شمال شرقي ليما في سلطنة عمان.",
-          "en": "The UK maritime trade authority says a tanker was hit by an unknown projectile while exiting the Strait of Hormuz, causing a fire on board, with no reports of casualties, and a reported incident 11 nautical miles northeast of Lima in Oman.",
-          "src_ar": "الجزيرة وCNBC عربية وسكاي نيوز عربية",
-          "src_en": "Al Jazeera, CNBC Arabia and Sky News Arabia"
-        },
-        {
-          "ar": "الجيش الكويتي يقول إن دفاعات البلاد الجوية تتصدى لهجمات مسيّرات «معادية».",
-          "en": "The Kuwaiti army says the country's air defences are engaging attacks by \"hostile\" drones.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "وسائل إعلام يمنية تابعة لأنصار الله الحوثيين تقول إن غارات استهدفت صنعاء فجر اليوم الاثنين.",
-          "en": "Yemeni media affiliated with the Houthi Ansar Allah say strikes targeted Sanaa at dawn on Monday.",
+          "ar": "الحرس الثوري الإيراني يقول إنه استهدف بصواريخ ومسيرات موقعا تابعا لأمريكا في قاعدة جوية بالكويت، ودمّر مركز اتصالات للطائرات المسيرة الأمريكية في قاعدة بالكويت.",
+          "en": "Iran's Revolutionary Guard says it targeted a US site at an air base in Kuwait with missiles and drones, and destroyed a US drone communications centre at a base in Kuwait.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "غلف نيوز تنشر تفاصيل عطلة رأس السنة في الإمارات لعام 2027، ومن يحصل على عطلة نهاية أسبوع من ثلاثة أيام، وحقوق الموظفين العاملين في الأول من يناير بموجب قوانين العمل.",
-          "en": "Gulf News publishes details of the UAE New Year holiday for 2027, who gets a three-day weekend, and what employees working on January 1 are entitled to under labour laws.",
+          "ar": "الرئيس الأمريكي دونالد ترامب يعلّق على احتمال استئناف إسرائيل ضرباتها على إيران.",
+          "en": "US President Donald Trump comments on the possibility of Israel resuming its strikes on Iran.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "توقعات بطقس معتدل إلى غائم جزئيا في الإمارات.",
+          "en": "Fair to partly cloudy weather is expected in the UAE.",
           "src_ar": "غلف نيوز",
           "src_en": "Gulf News"
         },
         {
-          "ar": "إعلام صيني يقول إن حصيلة قتلى الزلزال في شمال غربي البلاد ارتفعت إلى 39 شخصا.",
-          "en": "Chinese media say the death toll from the earthquake in the northwest of the country has risen to 39 people.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
+          "ar": "الصومال يعيد تشغيل الخطوط الجوية الصومالية بتمويل وطني بعد توقف دام 35 عاما.",
+          "en": "Somalia relaunches Somali Airlines with national funding after a 35-year halt.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الرئيس الصيني شي جين بينغ يلتقي رئيس المجلس الأوروبي كوستا ورئيسة المفوضية الأوروبية فون دير لاين في ميامي.",
+          "en": "Chinese President Xi Jinping meets European Council President Costa and European Commission President von der Leyen in Miami.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "رئيسة وزراء اليابان تصل إلى ميامي للمشاركة في قمة قادة.",
+          "en": "Japan's prime minister arrives in Miami to take part in a leaders' summit.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الجزائر والصين تجريان مباحثات برلمانية رفيعة لتعميق التعاون والشراكة الاستراتيجية الشاملة.",
+          "en": "Algeria and China hold high-level parliamentary talks to deepen cooperation and their comprehensive strategic partnership.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,10 +60,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "المغرب يعلن التوجه إلى رفع حصة الطاقات المتجددة إلى 60% من إجمالي إنتاج الطاقة.",
-          "en": "Morocco announces plans to raise the share of renewable energy to 60% of total energy production.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "نسبة قطاع تكنولوجيا المعلومات ضمن مؤشر S&P 500 تتراجع إلى 0.82 نقطة، منخفضة بمقدار 0.13 نقطة منذ سبتمبر.",
+          "en": "The information technology sector's share within the S&P 500 index falls to 0.82 points, down 0.13 points since September.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -66,8 +72,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بيراميدز يتأهب لمواجهة البنك الأهلي في الدوري المصري اليوم في الثامنة مساء بتوقيت القاهرة.",
-          "en": "Pyramids prepare to face Bank Al Ahly in the Egyptian league today at 8:00 PM Cairo time.",
+          "ar": "في الدوري الإيطالي، أموريم يثير غضب أليجري بسبب 16 دقيقة.",
+          "en": "In the Italian league, Amorim angers Allegri over 16 minutes.",
           "src_ar": "يلاكورة",
           "src_en": "Yallakora"
         }
