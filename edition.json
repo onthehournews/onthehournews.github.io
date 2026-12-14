@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-14T09:00",
+  "id": "2026-12-14T10:00",
   "date": {
     "ar": "الاثنين 14 ديسمبر 2026",
     "en": "Monday 14 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأمريكي دونالد ترامب يقول: نرغب في رؤية إيران تنعم بالازدهار، ونحن لا نريد شن هجوم عليها.",
-          "en": "US President Donald Trump says: We want to see Iran prosper, and we do not want to launch an attack on it.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان يقول خلال لقائه الرئيس الأميركي دونالد ترامب إن العلاقات الاستراتيجية مع الولايات المتحدة قائمة ويركز الطرفان على ترسيخها، وإن المملكة تواصل البحث عن سبل خفض التصعيد في المنطقة.",
+          "en": "Saudi Defence Minister Prince Khalid bin Salman says during his meeting with US President Donald Trump that strategic relations with the United States are in place and both sides focus on consolidating them, and that the kingdom continues to seek ways to de-escalate in the region.",
+          "src_ar": "العربية عاجل",
+          "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "وفاة طالبين إثر سقوطهما في بئر مصعد بمدرسة خاصة في الرياض، وسط غضب ومخاوف بشأن السلامة من أسرهما.",
-          "en": "Two students die after falling into a lift shaft at a private school in Riyadh, sparking outrage and safety concerns from their families.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
+          "ar": "مبعوث الرئيس الروسي فلاديمير بوتين يقول إن موسكو تجري لقاءات مع الأميركيين لاستعادة العلاقات بين البلدين.",
+          "en": "Russian President Vladimir Putin's envoy says Moscow is holding meetings with the Americans to restore relations between the two countries.",
+          "src_ar": "العربية عاجل",
+          "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "مستخدمون حول العالم يبلغون عن عطل في خدمة واتس آب.",
-          "en": "Users around the world report an outage in the WhatsApp service.",
-          "src_ar": "العربية عاجل والعربية Business",
-          "src_en": "Al Arabiya Breaking and Al Arabiya Business"
-        },
-        {
-          "ar": "الشرطة الأمريكية تعلن اعتقال 16 شخصا على صلة بهجوم على حفل تخرج جامعة براون بولاية رود آيلاند.",
-          "en": "US police announce the arrest of 16 people in connection with an attack on a Brown University graduation ceremony in Rhode Island.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "حصيلة قتلى الزلزال الذي ضرب شمال غربي الصين ترتفع إلى 61 شخصا.",
+          "en": "The death toll from the earthquake that struck northwestern China rises to 61 people.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -42,16 +36,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ركود السيارات يشعل حرب العروض في مصر، مع خصومات سخية بنهاية العام لتصريف المخزون.",
-          "en": "A car-market slump sparks a battle of offers in Egypt, with generous year-end discounts to clear inventory.",
+          "ar": "محمد أبو باشا، رئيس وحدة تحليل الاقتصاد الكلي في «إي إف جي هيرميس»، يقول في مذكرة بحثية إن أسعار الوقود في مصر لا تزال دون مستويات استرداد التكلفة، ما يرجح زيادة جديدة في مارس.",
+          "en": "Mohamed Abu Basha, head of macroeconomic analysis at EFG Hermes, says in a research note that fuel prices in Egypt remain below cost-recovery levels, making a further increase in March likely.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "شركة «الموسى للكابلات» تعتزم بدء الإنتاج التجاري بمصنعها في مصر خلال عام 2027.",
+          "en": "Al Mousa Cables plans to start commercial production at its factory in Egypt during 2027.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "رئيس مايكروسوفت براد سميث يرى أن غياب ثقة الجمهور في سلامة الذكاء الاصطناعي قد يقوّض الاستفادة منه.",
-          "en": "Microsoft President Brad Smith says a lack of public trust in the safety of artificial intelligence could undermine benefiting from it.",
+          "ar": "الجمعية العمومية لشركة أوريدو توافق على بيع أبراج شبكة الشركة إلى الشركة الكويتية للأبراج المتكاملة بقيمة إجمالية 235.7 مليون دولار.",
+          "en": "Ooredoo's general assembly approves the sale of the company's network towers to Kuwait's Integrated Tower Company for a total of 235.7 million dollars.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "مجلس إدارة شركة المراعي يوصي بتوزيع أرباح نقدية على المساهمين بقيمة إجمالية 1.2 مليار ريال عن العام المالي 2026، بواقع 1.20 ريال للسهم.",
+          "en": "Almarai's board recommends distributing cash dividends to shareholders totalling 1.2 billion riyals for fiscal year 2026, at 1.20 riyals per share.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -60,10 +66,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر من الزمالك يقول إن صبحي وناصر منسي مستبعدان من مباراة الفريق أمام سموحة في الدوري المصري اليوم.",
-          "en": "A Zamalek source says Sobhy and Nasser Mansi are excluded from the team's match against Smouha in the Egyptian league today.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "أكاديمية أرسنال تستعد لتطوير لاعبي كرة قدم مقيمين في الإمارات تتراوح أعمارهم بين 3 و17 عاما عبر تدريب نخبوي.",
+          "en": "Arsenal's academy is set to develop UAE-based footballers aged 3 to 17 through elite coaching.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
         }
       ]
     }
