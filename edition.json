@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-15T05:00",
+  "id": "2026-12-15T06:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وفد من حركة حماس برئاسة خليل الحية يصل القاهرة لبحث ترتيبات المرحلة الثانية من اتفاق غزة.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية",
-          "en": "A Hamas delegation headed by Khalil al-Hayya arrives in Cairo to discuss arrangements for the second phase of the Gaza agreement.",
-          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya"
+          "ar": "الرئيس عبد الفتاح السيسي يلتقي عددا من رؤساء وفود الدول المشاركة في قمة مجموعة العشرين في ميامي.",
+          "src_ar": "رئاسة الجمهورية",
+          "en": "President Abdel Fattah el-Sisi meets a number of heads of delegations taking part in the G20 summit in Miami.",
+          "src_en": "Egyptian Presidency"
         },
         {
-          "ar": "الرئيس عبد الفتاح السيسي يؤكد خلال اتصال هاتفي مع رئيس الوزراء البريطاني ضرورة تنفيذ اتفاق غزة كاملا.",
-          "src_ar": "العربية مصر",
-          "en": "President Abdel Fattah el-Sisi stresses during a phone call with the British prime minister the need to implement the Gaza agreement in full.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مسؤول أمني إيراني كبير يقول إن إيران أصدرت أوامر تهدف إلى كسر الحصار البحري الأميركي.",
+          "src_ar": "رويترز",
+          "en": "A top Iranian security official says Iran has issued orders aimed at breaking the US naval blockade.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "الجيش والحرس الثوري الإيراني يقولان إن 8 ناقلات نفط تعرضت لحوادث بسبب ألغام بحرية في مضيق هرمز خلال الأيام الماضية.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's army and Revolutionary Guard say 8 oil tankers were involved in incidents caused by sea mines in the Strait of Hormuz over the past few days.",
-          "src_en": "Al Jazeera"
+          "ar": "مهرجان الشيخ زايد في أبوظبي يعد باحتفال استثنائي برأس السنة يتضمن عروض طائرات مسيرة.",
+          "src_ar": "جلف نيوز",
+          "en": "Abu Dhabi's Sheikh Zayed Festival promises a spectacular New Year celebration featuring drone shows.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "التحالف الذي تقوده السعودية يقول إنه اعترض ودمر صاروخا باليستيا أطلقه الحوثيون باتجاه الرياض.",
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن إنهاء الحرب بين روسيا وأوكرانيا يتطلب تعاون الطرفين.",
           "src_ar": "رويترز العربية",
-          "en": "The Saudi-led coalition says it intercepted and destroyed a ballistic missile launched by the Houthis towards Riyadh.",
+          "en": "US President Donald Trump says ending the war between Russia and Ukraine requires cooperation from both sides.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "الجيش الإسرائيلي يقول إنه نفذ ضربة في جنوب لبنان استهدفت عنصرا في حزب الله.",
-          "src_ar": "الجزيرة والعربية وسكاي نيوز عربية ورويترز العربية",
-          "en": "The Israeli military says it carried out a strike in southern Lebanon targeting a Hezbollah member.",
-          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia and Reuters Arabic"
+          "ar": "الجيش الإسرائيلي يقول إنه نفذ غارة في منطقة البقاع بلبنان بعد رصد نشاط لعناصر تابعين لحزب الله.",
+          "src_ar": "الجزيرة",
+          "en": "The Israeli military says it carried out a raid in Lebanon's Bekaa region after spotting activity by Hezbollah members.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "فنزويلا تقول إن أي ضربات أميركية ستكون عملا عدوانيا وإنها ستطلب اجتماعا لمجلس الأمن.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية",
-          "en": "Venezuela says any US strikes would be an act of aggression and that it will seek a Security Council meeting.",
-          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya"
+          "ar": "الرئيسة الفنزويلية المؤقتة ديلسي رودريغيز تقول إن العفو يشمل أكثر من 300 شخص رهن الاحتجاز.",
+          "src_ar": "الجزيرة",
+          "en": "Venezuela's interim president Delcy Rodriguez says an amnesty covers more than 300 people in detention.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار النفط ترتفع في التعاملات المبكرة اليوم الثلاثاء مع تقييم المستثمرين لاحتمال شن الولايات المتحدة ضربات على فنزويلا، في وقت لا تزال فيه التوترات مع إيران قائمة.",
-          "src_ar": "رويترز العربية",
-          "en": "Oil prices rise in early trading on Tuesday as investors assess the possibility of US strikes on Venezuela, while tensions with Iran remain.",
-          "src_en": "Reuters Arabic"
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن الولايات المتحدة تعمل على اتفاق لإرسال النفط إلى الصين.",
+          "src_ar": "رويترز",
+          "en": "US President Donald Trump says the United States is working on a deal to send oil to China.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "الذهب يستقر قرب مستوى قياسي مرتفع اليوم الثلاثاء مع ترقب المستثمرين لمحضر اجتماع مجلس الاحتياطي الاتحادي.",
-          "src_ar": "رويترز العربية",
-          "en": "Gold holds near a record high on Tuesday as investors await the minutes of the Federal Reserve meeting.",
-          "src_en": "Reuters Arabic"
+          "ar": "قطاع الإسكان في الولايات المتحدة يشهد حالة ركود، إذ يفوق عدد البائعين عدد المشترين في أكبر فارق منذ بدء شركة ريدفين تسجيل البيانات عام 2013.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The US housing sector is in a slump, with sellers outnumbering buyers by the widest gap since Redfin began recording data in 2013.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "صادرات الصناعة التقليدية المغربية تسجل نموا بثلاثة أضعاف بين عامي 2015 و2025 وتصل إلى 122 بلدا.",
+          "src_ar": "الجزيرة",
+          "en": "Morocco's traditional-industry exports grow threefold between 2015 and 2025, reaching 122 countries.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -72,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مدافع إنتر ميلان أتشيربي يغيب عن بقية الموسم بسبب إصابة في الركبة.",
-          "src_ar": "رويترز",
-          "en": "Inter Milan defender Acerbi will miss the rest of the season with a knee injury.",
-          "src_en": "Reuters"
+          "ar": "مصدر بالزمالك يقول إن عبد الناصر محمد يتعرض لحملات ممنهجة، وإن النادي سيستأنف أي قرار ضده.",
+          "src_ar": "يلا كورة",
+          "en": "A Zamalek source says Abdel Nasser Mohamed is facing systematic campaigns and that the club will appeal any decision against him.",
+          "src_en": "Yallakora"
         }
       ]
     }
