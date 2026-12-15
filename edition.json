@@ -1,50 +1,39 @@
 {
-  "cairo": "8:00 PM",
+  "id": "2026-12-15T23:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "id": "2026-12-15T22:00",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يقول إن مصر تبذل جهوداً دبلوماسية لاحتواء التوترات الإقليمية، ويؤكد أهمية إيجاد حلول عملية لضمان أمن الطاقة وحماية ممرات الملاحة البحرية.",
-          "en": "President Abdel Fattah El-Sisi says Egypt is making diplomatic efforts to contain regional tensions, stressing the importance of practical solutions to ensure energy security and protect maritime navigation routes.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "الرئيس عبد الفتاح السيسي يلتقي قائدي كينيا وفنلندا على هامش قمة مجموعة العشرين.",
+          "src_ar": "رئاسة الجمهورية المصرية",
+          "en": "President Abdel Fattah El-Sisi meets the leaders of Kenya and Finland on the sidelines of the G20 summit.",
+          "src_en": "Egyptian Presidency"
         },
         {
-          "ar": "إسرائيل تبحث نقل 4 آلاف شرطي فلسطيني إلى مصر لتأهيلهم للعمل في غزة ضمن قوة شرطة مدنية، استجابة لضغوط أميركية.",
-          "en": "Israel is considering transferring 4,000 Palestinian police officers to Egypt to train them to work in Gaza as part of a civilian police force, in response to US pressure.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إنهم سيتحدثون عن اتفاق إيران وربما وقف إطلاق النار.",
+          "src_ar": "العربية عاجل",
+          "en": "US President Donald Trump says they will talk about an Iran deal and possibly a ceasefire.",
+          "src_en": "Al Arabiya Breaking"
         },
         {
-          "ar": "بحرية الحرس الثوري الإيراني تقول إنها استولت على ثالث مسيّرة بحرية أميركية في مضيق هرمز.",
-          "en": "Iran's Revolutionary Guard navy says it has seized a third US maritime drone in the Strait of Hormuz.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "مخيمات شتوية من 14 إلى 31 ديسمبر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Winter camps run from 14 to 31 December.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "جماعة الحوثي اليمنية تقول إنها استهدفت مطار الملك خالد الدولي في العاصمة السعودية الرياض.",
-          "en": "Yemen's Houthi group says it targeted King Khalid International Airport in the Saudi capital, Riyadh.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "وساطة إماراتية أميركية جديدة بين روسيا وأوكرانيا تنجح في إطلاق 1000 أسير، وروسيا تعلن عودة جنود لها من الأسر في أوكرانيا ضمن عملية تبادل جرت في بيلاروسيا.",
-          "en": "New UAE-US mediation between Russia and Ukraine succeeds in securing the release of 1,000 prisoners, and Russia announces the return of its soldiers from captivity in Ukraine as part of an exchange that took place in Belarus.",
-          "src_ar": "وكالة أنباء الإمارات ورويترز العربية والجزيرة",
-          "src_en": "WAM, Reuters Arabic and Al Jazeera"
-        },
-        {
-          "ar": "العاهل المغربي الملك محمد السادس يعيّن زينب بنتهيلة أول سفيرة للمغرب لدى إسرائيل، بعد ست سنوات من تطبيع العلاقات الدبلوماسية.",
-          "en": "Morocco's King Mohammed VI appoints Zineb Bentahila as Morocco's first ambassador to Israel, six years after the normalisation of diplomatic ties.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
+          "ar": "مشروع قرار فرنسي في مجلس الأمن الدولي بشأن لبنان وإسرائيل، يشمل إنهاء مهمة قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل).",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "A French draft resolution at the UN Security Council on Lebanon and Israel includes ending the mandate of the UN Interim Force in Lebanon (UNIFIL).",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -53,16 +42,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تسند 26 منطقة جديدة لاستكشاف الذهب والفوسفات والكاولين لمستثمرين محليين ودوليين، ضمن نتائج الدفعة الثانية من الطروحات التعدينية.",
-          "en": "Egypt awards 26 new areas for gold, phosphate and kaolin exploration to local and international investors, as part of the results of the second round of mining offerings.",
-          "src_ar": "سي إن بي سي عربية والعربية بزنس",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
-        },
-        {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إنه سيحاول إقناع الرئيس الصيني شي جين بينغ بشراء 250 طائرة أخرى من طراز بوينغ، على هامش قمة مجموعة العشرين في ميامي.",
-          "en": "US President Donald Trump says he will try to persuade Chinese President Xi Jinping to buy another 250 Boeing aircraft, on the sidelines of the G20 summit in Miami.",
-          "src_ar": "العربية بزنس وسي إن بي سي عربية",
-          "src_en": "Al Arabiya Business and CNBC Arabia"
+          "ar": "الرئيس التنفيذي لشركة «بي بي» يقول إن أبوظبي عادت إلى طبيعتها، وإن الرميلة عادت إلى العمليات الطبيعية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "BP's chief executive says Abu Dhabi is back to normal and Rumaila has returned to normal operations.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -71,19 +54,18 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "وكيل حمزة عبد الكريم ينفي صحة التقارير التي تحدثت عن اقتراب رحيله معاراً عن برشلونة في يناير.",
-          "en": "Hamza Abdel Karim's agent denies reports that he is close to leaving Barcelona on loan in January.",
-          "src_ar": "في الجول ويلا كورة",
-          "src_en": "FilGoal and Yallakora"
+          "ar": "تقارير تفيد بأن هيثم حسن يرحب بالانتقال إلى الأهلي في يناير.",
+          "src_ar": "يلا كورة",
+          "en": "Reports say Haitham Hassan welcomes a move to Al Ahly in January.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "بيرسي تاو يقول إن صنداونز أصبح في مستوى مختلف عن بقية الفرق.",
-          "en": "Percy Tau says Mamelodi Sundowns are now at a different level from the rest of the teams.",
-          "src_ar": "يلا كورة",
-          "src_en": "Yallakora"
+          "ar": "الأهلي يخسر أمام جاكرتا بهايانكارا 2-3 في بطولة العالم للأندية للكرة الطائرة، بعد خسارة الشوط الحاسم 10-15.",
+          "src_ar": "في الجول",
+          "en": "Al Ahly lose 2-3 to Jakarta Bhayangkara at the Men's Club World Volleyball Championship, losing the deciding set 10-15.",
+          "src_en": "FilGoal"
         }
       ]
     }
-  ],
-  "uae": "10:00 PM"
+  ]
 }
