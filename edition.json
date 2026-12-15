@@ -1,39 +1,39 @@
 {
-  "id": "2026-12-15T19:00",
+  "id": "2026-12-15T20:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رئيس الوزراء مصطفى مدبولي يقول إن مصر تستضيف دورة الألعاب الأفريقية 2027 ببنية رياضية أحدث وخبرة أكبر، خلال مراسم الإعلان عن الشعار والتميمة.",
-          "src_ar": "العربية مصر ويلا كورة",
-          "en": "Prime Minister Mostafa Madbouly says Egypt will host the 2027 African Games with newer sports infrastructure and greater experience, during the ceremony unveiling the logo and mascot.",
-          "src_en": "Al Arabiya Egypt and Yallakora"
+          "ar": "محمد بن راشد يكرّم الجراح مجدي يعقوب في القاهرة ويمنحه وسام محمد بن راشد آل مكتوم للعمل الإنساني.",
+          "src_ar": "الإمارات اليوم ووكالة أنباء الإمارات والعربية مصر",
+          "en": "Mohammed bin Rashid honours surgeon Magdi Yacoub in Cairo and awards him the Mohammed bin Rashid Al Maktoum Medal for Humanitarian Work.",
+          "src_en": "Emirates Today, WAM and Al Arabiya Egypt"
         },
         {
-          "ar": "عجمان تنهي الدفع النقدي في جميع خطوط الحافلات المحلية اعتباراً من 15 يناير 2027، مع التحول إلى البطاقات والمحافظ الرقمية.",
-          "src_ar": "غلف نيوز",
-          "en": "Ajman will end cash payments on all local bus routes from 15 January 2027, moving to cards and digital wallets.",
-          "src_en": "Gulf News"
+          "ar": "الرئيس عبد الفتاح السيسي يجري مباحثات ودية مع الرئيسين الأميركي والتركي على هامش قمة مجموعة العشرين.",
+          "src_ar": "الرئاسة المصرية",
+          "en": "President Abdel Fattah El-Sisi holds friendly talks with the US and Turkish presidents on the sidelines of the G20 summit.",
+          "src_en": "Egyptian Presidency"
         },
         {
-          "ar": "خالد بن محمد بن زايد يزور الفرع الجديد للعلامة الإماراتية «سادل» في مدينة ميامي الأمريكية.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Khaled bin Mohammed bin Zayed visits the new Miami branch of the Emirati brand Saddle.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "رئيس نادي الأسير الفلسطيني عبد الله الزغاري يقول إن قوات الاحتلال اعتقلت 400 فلسطيني في الضفة الغربية والقدس.",
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن الولايات المتحدة لن تسمح لإيران بالحصول على سلاح نووي.",
           "src_ar": "الجزيرة",
-          "en": "The head of the Palestinian Prisoners' Club, Abdullah al-Zaghari, says Israeli forces arrested 400 Palestinians in the West Bank and Jerusalem.",
+          "en": "US President Donald Trump says the United States will not allow Iran to obtain a nuclear weapon.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ترامب يقول إن قضية منظومة «إس-400» مع تركيا حُلّت، وإن تركيا ستحصل على مقاتلات «إف-35».",
+          "src_ar": "سكاي نيوز عربية ورويترز العربية والجزيرة",
+          "en": "Trump says the S-400 issue with Turkey has been resolved and that Turkey will get F-35 jets.",
+          "src_en": "Sky News Arabia, Reuters Arabic and Al Jazeera"
         }
       ]
     },
@@ -42,22 +42,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ليبيا تعلّق العمليات في 4 موانئ لتصدير النفط بسبب سوء الأحوال الجوية، منها رأس لانوف والزويتينة.",
-          "src_ar": "العربية Business ورويترز العربية",
-          "en": "Libya suspends operations at four oil export terminals due to bad weather, including Ras Lanuf and Zueitina.",
-          "src_en": "Al Arabiya Business and Reuters Arabic"
+          "ar": "مصر تحتاج إلى تمويل بقيمة 153 مليار دولار خلال السنوات الخمس المقبلة حتى عام 2031، بحسب صندوق النقد الدولي.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt needs $153 billion in financing over the next five years to 2031, according to the IMF.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "عجز ميزان المدفوعات في لبنان يبلغ 2.64 مليار دولار في الأشهر العشرة الأولى.",
-          "src_ar": "الجزيرة",
-          "en": "Lebanon's balance-of-payments deficit reaches $2.64 billion in the first ten months.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "بنك الاحتياطي الأسترالي يبيع نحو 36 طناً مترياً من الذهب، أي ما يقرب من نصف احتياطياته.",
+          "ar": "إيرادات قناة السويس تتضاعف منذ بداية ديسمبر إلى 373 مليون دولار مقابل 186 مليون دولار.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The Reserve Bank of Australia sells about 36 metric tonnes of gold, nearly half of its reserves.",
+          "en": "Suez Canal revenues have doubled since the start of December to $373 million, compared with $186 million.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "وزير الطاقة السعودي الأمير عبد العزيز بن سلمان يقول إن «أوبك+» ستحدد حصص الإنتاج بمجرد حل القضايا الأمنية.",
+          "src_ar": "رويترز العربية",
+          "en": "Saudi Energy Minister Prince Abdulaziz bin Salman says OPEC+ will set production quotas once security issues are resolved.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -66,22 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر في اتحاد الكرة يقول إن الاتحاد استقر على مشاركة الأهلي في كأس السوبر المصري بصفته حامل اللقب.",
-          "src_ar": "في الجول ويلا كورة",
-          "en": "A source at the Egyptian Football Association says the association has settled on Al Ahly taking part in the Egyptian Super Cup as title holders.",
-          "src_en": "FilGoal and Yallakora"
+          "ar": "محمود الخطيب يتعافى بعد خضوعه لعملية جراحية.",
+          "src_ar": "في الجول",
+          "en": "Mahmoud El Khatib is recovering after undergoing surgery.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "تشيلسي يدخل في مفاوضات لضم فودين.",
+          "ar": "مدرب باريس سان جيرمان لويس إنريكي يقول إن فريقه كان يتوقع مواجهة بالميراس، وإنه لن يدخل النهائي أمام صنداونز باعتباره الأفضل.",
           "src_ar": "يلا كورة",
-          "en": "Chelsea enter negotiations to sign Foden.",
+          "en": "Paris Saint-Germain coach Luis Enrique says his team had expected to face Palmeiras and will not go into the final against Sundowns as the favourites.",
           "src_en": "Yallakora"
-        },
-        {
-          "ar": "إثيوبيا تنفي سحب ملف استضافة كأس الأمم الأفريقية 2028.",
-          "src_ar": "في الجول ويلا كورة",
-          "en": "Ethiopia denies withdrawing its bid to host the 2028 Africa Cup of Nations.",
-          "src_en": "FilGoal and Yallakora"
         }
       ]
     }
