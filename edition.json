@@ -1,44 +1,32 @@
 {
-  "id": "2026-12-15T11:00",
+  "id": "2026-12-15T12:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إنه قال لرئيس الوزراء الإسرائيلي إن عليه أن يكون مسؤولاً عن سوريا ولبنان وعدم التدخل.",
+          "ar": "منصور بن زايد يطلق مبادرة «إحياء» لإعادة تأهيل 150 كيلومتراً مربعاً من مناطق الصيد في الدولة.",
+          "src_ar": "وام",
+          "en": "Mansour bin Zayed launches the \"Ihyaa\" initiative to rehabilitate 150 square kilometres of fishing areas in the country.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "مستوطنون يهاجمون منزلاً فلسطينياً ويرشقونه بالحجارة في مسافر يطا جنوبي الخليل بالضفة الغربية.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump says he told the Israeli prime minister that he must be responsible regarding Syria and Lebanon and not intervene.",
+          "en": "Settlers attack a Palestinian home and throw stones at it in Masafer Yatta, south of Hebron in the West Bank.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "السلطة القضائية في إيران تعلن إعدام رجل أُدين بالتجسس لصالح جهاز الموساد الإسرائيلي.",
+          "ar": "الاحتلال الإسرائيلي يشن حملة اقتحامات ومداهمات مكثفة في عدد من البلدات والمخيمات بالضفة الغربية.",
           "src_ar": "الجزيرة",
-          "en": "Iran's judiciary announces the execution of a man convicted of spying for Israel's Mossad intelligence agency.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رجل هندي في أبوظبي يفوز بالجائزة الكبرى في سحب «بيغ تيكيت» بقيمة 20 مليون درهم.",
-          "src_ar": "جلف نيوز",
-          "en": "An Indian man in Abu Dhabi wins the Dh20 million Big Ticket jackpot.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "وزارة الخارجية السودانية تدين استهداف قوات الدعم السريع مدينة الأبيض بولاية شمال كردفان بالمسيرات.",
-          "src_ar": "الجزيرة",
-          "en": "Sudan's foreign ministry condemns the Rapid Support Forces' drone targeting of El Obeid city in North Kordofan state.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "عودة نحو 50 جندياً فرنسياً إلى تشاد بعد عامين من إنهاء التعاون العسكري بين باريس ونجامينا، في مؤشر على تقارب دفاعي جديد بين البلدين.",
-          "src_ar": "الجزيرة",
-          "en": "Around 50 French soldiers return to Chad, two years after Paris and N'Djamena ended military cooperation, in a sign of new defence rapprochement between the two countries.",
+          "en": "Israeli forces launch an intensive campaign of incursions and raids in a number of towns and camps in the West Bank.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,16 +36,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العملة الإيرانية تتراجع إلى مستوى قياسي منخفض مقابل الدولار، إذ يتداول الريال عند 1.307 مليون ريال مقابل الدولار، مع تزايد المخاوف من احتمالية حدوث مواجهة عسكرية جديدة مع إسرائيل.",
+          "ar": "مجموعة «بروج» الدولية تدرس طرح أسهم جديدة في البورصة لجمع ما يصل إلى 4 مليارات دولار.",
+          "src_ar": "العربية Business",
+          "en": "Borouge International is considering issuing new shares on the stock market to raise up to $4 billion.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "بنك الدوحة يدرج سندات بقيمة 625 مليون ريال في بورصة قطر.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The Iranian currency falls to a record low against the dollar, with the rial trading at 1.307 million rials per dollar, amid growing fears of a possible new military confrontation with Israel.",
+          "en": "Doha Bank lists bonds worth 625 million riyals on the Qatar Stock Exchange.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "صندوق أبوظبي السيادي يبحث خططاً للاستثمار في قطاع الفنادق بالهند بالتعاون مع مجموعة شاندوكا، ضمن محفظة استثمارات في قطاع الضيافة قد تصل قيمتها إلى مليار دولار.",
-          "src_ar": "سي إن بي سي عربية ورويترز",
-          "en": "Abu Dhabi's sovereign wealth fund is discussing plans to invest in India's hotel sector in cooperation with the Chandauka group, as part of a hospitality investment portfolio that could reach $1 billion.",
-          "src_en": "CNBC Arabia and Reuters"
+          "ar": "ارتفاع معدل البطالة في بريطانيا إلى 4.7% خلال أكتوبر، بأعلى من التوقعات.",
+          "src_ar": "العربية Business",
+          "en": "The unemployment rate in Britain rises to 4.7% in October, higher than expectations.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "إم آي إس تعلن ترسية 3 مشاريع مع سدايا بقيمة تتجاوز 941 مليون ريال.",
+          "src_ar": "العربية Business",
+          "en": "MIS announces the award of 3 projects with SDAIA worth more than 941 million riyals.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -66,9 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حسين عبد اللطيف يعلن رحيله عن منتخب مصر مواليد 2009.",
+          "ar": "مصدر يكشف موقف محمد صلاح من مباراة طرابزون المقبلة بعد سفره إلى إنجلترا.",
           "src_ar": "يلا كورة",
-          "en": "Hussein Abdel Latif announces his departure from Egypt's 2009-born national team.",
+          "en": "A source reveals Mohamed Salah's position regarding Trabzon's upcoming match after his travel to England.",
           "src_en": "Yallakora"
         }
       ]
