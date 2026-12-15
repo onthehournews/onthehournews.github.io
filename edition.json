@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-15T10:00",
+  "id": "2026-12-15T11:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير المالية المصري يقول إن مخصصات برامج الحماية الاجتماعية زادت بنسبة 25%.",
-          "src_ar": "العربية - مصر",
-          "en": "Egypt's finance minister says allocations for social protection programmes have increased by 25%.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إنه قال لرئيس الوزراء الإسرائيلي إن عليه أن يكون مسؤولاً عن سوريا ولبنان وعدم التدخل.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump says he told the Israeli prime minister that he must be responsible regarding Syria and Lebanon and not intervene.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "السفينة القطرية «الخرسعة» تتعرض لحادث قرب مضيق هرمز دون الإبلاغ عن إصابات.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Qatari vessel Al Kharsaah is involved in an incident near the Strait of Hormuz, with no injuries reported.",
-          "src_en": "CNBC Arabia"
+          "ar": "السلطة القضائية في إيران تعلن إعدام رجل أُدين بالتجسس لصالح جهاز الموساد الإسرائيلي.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's judiciary announces the execution of a man convicted of spying for Israel's Mossad intelligence agency.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "محمد بن زايد يبحث مع رئيس ماليزيا تعزيز التعاون والتطورات الإقليمية والدولية.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Mohamed bin Zayed discusses strengthening cooperation and regional and international developments with the President of Malaysia.",
-          "src_en": "WAM"
+          "ar": "رجل هندي في أبوظبي يفوز بالجائزة الكبرى في سحب «بيغ تيكيت» بقيمة 20 مليون درهم.",
+          "src_ar": "جلف نيوز",
+          "en": "An Indian man in Abu Dhabi wins the Dh20 million Big Ticket jackpot.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "بيان لثماني دول عربية وإسلامية يعبر عن القلق إزاء تقارير عن حشود عسكرية على طول الحدود الشرقية لقطاع غزة.",
-          "src_ar": "الجزيرة ورويترز العربية",
-          "en": "A statement by eight Arab and Islamic countries expresses concern over reports of military build-ups along the eastern border of the Gaza Strip.",
-          "src_en": "Al Jazeera and Reuters Arabic"
+          "ar": "وزارة الخارجية السودانية تدين استهداف قوات الدعم السريع مدينة الأبيض بولاية شمال كردفان بالمسيرات.",
+          "src_ar": "الجزيرة",
+          "en": "Sudan's foreign ministry condemns the Rapid Support Forces' drone targeting of El Obeid city in North Kordofan state.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الجيش الإسرائيلي يقول إنه هاجم عنصرين في حزب الله في منطقتي تبنين وبنت جبيل جنوبي لبنان.",
-          "src_ar": "الجزيرة - عاجل والعربية - مصر",
-          "en": "The Israeli army says it attacked two Hezbollah members in the Tebnine and Bint Jbeil areas of southern Lebanon.",
-          "src_en": "Al Jazeera Breaking and Al Arabiya Egypt"
-        },
-        {
-          "ar": "الشرطة الهندية تقول إن ثمانية أشخاص على الأقل قتلوا وأصيب تسعة آخرون في انفجار بموقع لاستخراج الأحجار في ولاية أندرا براديش جنوبي الهند.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "Indian police say at least eight people were killed and nine others injured in an explosion at a stone quarrying site in Andhra Pradesh state in southern India.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "عودة نحو 50 جندياً فرنسياً إلى تشاد بعد عامين من إنهاء التعاون العسكري بين باريس ونجامينا، في مؤشر على تقارب دفاعي جديد بين البلدين.",
+          "src_ar": "الجزيرة",
+          "en": "Around 50 French soldiers return to Chad, two years after Paris and N'Djamena ended military cooperation, in a sign of new defence rapprochement between the two countries.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أكوا مصر تعتزم تنفيذ محطتي رياح في الغردقة بملياري دولار.",
-          "src_ar": "الشرق بلومبرغ - مصر",
-          "en": "ACWA Egypt plans to build two wind power plants in Hurghada for $2 billion.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "التضخم في السعودية يسجل 1.7% في نوفمبر على أساس سنوي، وسط ارتفاع أسعار السكن والمياه.",
+          "ar": "العملة الإيرانية تتراجع إلى مستوى قياسي منخفض مقابل الدولار، إذ يتداول الريال عند 1.307 مليون ريال مقابل الدولار، مع تزايد المخاوف من احتمالية حدوث مواجهة عسكرية جديدة مع إسرائيل.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Inflation in Saudi Arabia records 1.7% year on year in November, amid rising housing and water prices.",
+          "en": "The Iranian currency falls to a record low against the dollar, with the rial trading at 1.307 million rials per dollar, amid growing fears of a possible new military confrontation with Israel.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الدولار يتراجع إلى أدنى مستوى في أربع سنوات أمام اليورو.",
-          "src_ar": "العربية Business",
-          "en": "The dollar falls to its lowest level in four years against the euro.",
-          "src_en": "Al Arabiya Business"
+          "ar": "صندوق أبوظبي السيادي يبحث خططاً للاستثمار في قطاع الفنادق بالهند بالتعاون مع مجموعة شاندوكا، ضمن محفظة استثمارات في قطاع الضيافة قد تصل قيمتها إلى مليار دولار.",
+          "src_ar": "سي إن بي سي عربية ورويترز",
+          "en": "Abu Dhabi's sovereign wealth fund is discussing plans to invest in India's hotel sector in cooperation with the Chandauka group, as part of a hospitality investment portfolio that could reach $1 billion.",
+          "src_en": "CNBC Arabia and Reuters"
         }
       ]
     },
@@ -78,10 +66,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إعلان قائمة منتخب مصر لمواجهة الأردن في كأس العرب، بعودة مصطفى محمد واستبعاد صلاح ومصطفى شوبير.",
-          "src_ar": "في الجول",
-          "en": "Egypt's squad to face Jordan in the Arab Cup is announced, with Mostafa Mohamed returning and Salah and Mostafa Shobeir left out.",
-          "src_en": "FilGoal"
+          "ar": "حسين عبد اللطيف يعلن رحيله عن منتخب مصر مواليد 2009.",
+          "src_ar": "يلا كورة",
+          "en": "Hussein Abdel Latif announces his departure from Egypt's 2009-born national team.",
+          "src_en": "Yallakora"
         }
       ]
     }
