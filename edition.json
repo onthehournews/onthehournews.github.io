@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-15T17:00",
+  "id": "2026-12-15T18:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رئيسة الشركة المصرية لنقل الكهرباء منى رزق تقول إن الشركة تستعد لطرح مناقصات المهمات والمعدات اللازمة لمشروع الربط الكهربائي مع اليونان في 2028، وإن مصر تستهدف تشغيل المرحلة الأولى بقدرة 1500 ميغاواط بحلول 2031.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Mona Rizk, chair of the Egyptian Electricity Transmission Company, says the company is preparing to tender the supplies and equipment needed for the electricity interconnection project with Greece in 2028, and Egypt targets operating the first phase, with a capacity of 1,500 megawatts, by 2031.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "رئيس مجلس أمناء مؤسسة مجدي يعقوب للقلب الدكتور مجدي إسحاق يقول إن المستشفى الجديد في القاهرة يضم أكبر مركز أبحاث في أوروبا وليس الشرق الأوسط فقط.",
+          "ar": "شرم الشيخ تستقبل أول رحلة طيران مباشرة من مدينة كوبنهاغن الدنماركية.",
           "src_ar": "العربية مصر",
-          "en": "Dr Magdi Ishak, chairman of the board of trustees of the Magdi Yacoub Heart Foundation, says the new hospital in Cairo includes the largest research centre in Europe, not only in the Middle East.",
+          "en": "Sharm El Sheikh receives the first direct flight from the Danish city of Copenhagen.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إنها تلقت بلاغاً متأخراً عن إصابة سفينة بضائع سائبة بمقذوف مجهول على بعد 17 ميلاً بحرياً شمال شرقي خصب في سلطنة عُمان بتاريخ 14 ديسمبر، وإن وضع الطاقم غير مؤكد.",
-          "src_ar": "سي إن بي سي عربية والجزيرة",
-          "en": "The United Kingdom Maritime Trade Operations says it received a late report that a bulk cargo ship was hit by an unknown projectile 17 nautical miles northeast of Khasab in Oman on 14 December, and the crew's condition is uncertain.",
-          "src_en": "CNBC Arabia and Al Jazeera"
+          "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن إيران مستعدة للتفاوض على برنامجها النووي السلمي فقط، وإنها لن تتفاوض على قدراتها الدفاعية والصاروخية.",
+          "src_ar": "العربية عاجل والجزيرة عاجل",
+          "en": "Iranian Foreign Minister Abbas Araghchi says Iran is ready to negotiate only over its peaceful nuclear programme, and will not negotiate over its defence and missile capabilities.",
+          "src_en": "Al Arabiya Breaking and Al Jazeera Breaking"
         },
         {
-          "ar": "خالد بن محمد بن زايد يلتقي عدداً من الطلبة الإماراتيين الدارسين في ولاية فلوريدا الأمريكية.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Khaled bin Mohamed bin Zayed meets a number of Emirati students studying in the US state of Florida.",
-          "src_en": "WAM"
+          "ar": "ضباب كثيف على مناطق متفرقة من دولة الإمارات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dense fog covers scattered areas of the UAE.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "روسيا وأوكرانيا تبادلتا 1702 أسير من كل جانب بوساطة بيلاروسيا وبدعم من واشنطن.",
-          "src_ar": "الجزيرة",
-          "en": "Russia and Ukraine exchanged 1,702 prisoners from each side, mediated by Belarus and with support from Washington.",
-          "src_en": "Al Jazeera"
+          "ar": "الرئيس اللبناني جوزيف عون يقول إن لا أحد يريد الحرب في لبنان، وإن حصر السلاح بيد الدولة قرار لا رجعة فيه.",
+          "src_ar": "الجزيرة عاجل والعربية عاجل",
+          "en": "Lebanese President Joseph Aoun says no one wants war in Lebanon, and that restricting weapons to the state is an irreversible decision.",
+          "src_en": "Al Jazeera Breaking and Al Arabiya Breaking"
         },
         {
-          "ar": "رئيس الوزراء اللبناني نواف سلام يقول إنه رغم الاستفزاز لا يريد أي مواجهة، وإن الدور الأول للقوى الأمنية هو حماية المواطن، وإنه يريد استكمال تطبيق اتفاق الطائف.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "Lebanese Prime Minister Nawaf Salam says that despite provocation he does not want any confrontation, the primary role of the security forces is to protect citizens, and he wants to complete implementation of the Taif Agreement.",
-          "src_en": "Sky News Arabia and Al Jazeera"
+          "ar": "الجيش الإسرائيلي يعلن اعتراض صاروخ أُطلق من اليمن.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "The Israeli army announces it intercepted a missile launched from Yemen.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "الجيش السوداني يعلن السيطرة على منطقة جديدة في كردفان، ومقتل مدنيين في قصف لقوات الدعم السريع على الفاشر.",
+          "src_ar": "الجزيرة عاجل والعربية عاجل",
+          "en": "The Sudanese army announces it has taken control of a new area in Kordofan, and civilians were killed in Rapid Support Forces shelling of El Fasher.",
+          "src_en": "Al Jazeera Breaking and Al Arabiya Breaking"
         }
       ]
     },
@@ -54,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "30 صفقة محتملة بقيمة 6 مليارات دولار، مع استثمارات أجنبية وخليجية تستهدف السوق المصرية في 2027.",
-          "src_ar": "العربية مصر",
-          "en": "30 potential deals worth $6 billion, with foreign and Gulf investments targeting the Egyptian market in 2027.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مؤشر أسعار المنتجين في الولايات المتحدة يرتفع 0.1% في أكتوبر على أساس شهري، مقابل توقعات بارتفاعه 0.3%.",
+          "src_ar": "العربية Business وسي إن بي سي عربية",
+          "en": "The US producer price index rose 0.1% in October month on month, against expectations of a 0.3% rise.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         },
         {
-          "ar": "سوريا تمنح شركة سبيس إكس التابعة لإيلون ماسك ترخيصاً لتقديم خدمات الإنترنت الفضائي ستارلينك.",
-          "src_ar": "سي إن بي سي عربية والعربية Business",
-          "en": "Syria grants Elon Musk's SpaceX a licence to provide Starlink satellite internet services.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
+          "ar": "أنغولا توافق على استحواذ قطر للطاقة على 27.5% من المنطقة 28.",
+          "src_ar": "العربية Business",
+          "en": "Angola approves QatarEnergy's acquisition of 27.5% of Block 28.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تشيلسي ينافس أرسنال على مدافع إشبيلية.",
-          "src_ar": "في الجول",
-          "en": "Chelsea are competing with Arsenal for a Sevilla defender.",
-          "src_en": "FilGoal"
+          "ar": "لامين يامال يحطم الرقم القياسي ويصبح الأعلى قيمة في تاريخ كرة القدم.",
+          "src_ar": "يلا كورة",
+          "en": "Lamine Yamal breaks the record to become the most valuable player in football history.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "تزايد فرصة استمرار أليسون مع ليفربول.",
+          "ar": "الاتحاد الأوروبي لكرة القدم يتحرك لحماية اللاعبين من ضغط المباريات، مع 3 أسابيع إجازة ويوم راحة أسبوعي.",
           "src_ar": "يلا كورة",
-          "en": "The chances of Alisson staying with Liverpool are increasing.",
+          "en": "UEFA moves to protect players from fixture congestion, with three weeks of holiday and a weekly rest day.",
           "src_en": "Yallakora"
         }
       ]
