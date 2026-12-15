@@ -1,32 +1,32 @@
 {
-  "id": "2026-12-15T12:00",
+  "id": "2026-12-15T13:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "منصور بن زايد يطلق مبادرة «إحياء» لإعادة تأهيل 150 كيلومتراً مربعاً من مناطق الصيد في الدولة.",
-          "src_ar": "وام",
-          "en": "Mansour bin Zayed launches the \"Ihyaa\" initiative to rehabilitate 150 square kilometres of fishing areas in the country.",
-          "src_en": "WAM"
+          "ar": "الرئيس عبد الفتاح السيسي يشارك في حفل الاستقبال الرسمي الذي عقده الرئيس الأميركي دونالد ترامب.",
+          "src_ar": "رئاسة الجمهورية المصرية",
+          "en": "President Abdel Fattah El-Sisi participates in the official reception hosted by US President Donald Trump.",
+          "src_en": "Egyptian Presidency"
         },
         {
-          "ar": "مستوطنون يهاجمون منزلاً فلسطينياً ويرشقونه بالحجارة في مسافر يطا جنوبي الخليل بالضفة الغربية.",
-          "src_ar": "الجزيرة",
-          "en": "Settlers attack a Palestinian home and throw stones at it in Masafer Yatta, south of Hebron in the West Bank.",
-          "src_en": "Al Jazeera"
+          "ar": "هيئة بحرية بريطانية تفيد بتعرض ناقلة غاز لضربة بمقذوف مجهول غرب خصب في عُمان داخل مضيق هرمز أمس.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "A British maritime authority reports that a gas tanker was hit by an unknown projectile west of Khasab in Oman, inside the Strait of Hormuz, yesterday.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "الاحتلال الإسرائيلي يشن حملة اقتحامات ومداهمات مكثفة في عدد من البلدات والمخيمات بالضفة الغربية.",
+          "ar": "هيئة شؤون الأسرى ونادي الأسير يفيدان باستشهاد عبد الكريم سقا إثر ضربه من قبل الاحتلال بعد اعتقاله من منزله.",
           "src_ar": "الجزيرة",
-          "en": "Israeli forces launch an intensive campaign of incursions and raids in a number of towns and camps in the West Bank.",
+          "en": "The Commission of Detainees' Affairs and the Palestinian Prisoners Club report the death of Abdel Karim Saqa after he was beaten by Israeli forces following his arrest from his home.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,27 +36,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مجموعة «بروج» الدولية تدرس طرح أسهم جديدة في البورصة لجمع ما يصل إلى 4 مليارات دولار.",
-          "src_ar": "العربية Business",
-          "en": "Borouge International is considering issuing new shares on the stock market to raise up to $4 billion.",
-          "src_en": "Al Arabiya Business"
+          "ar": "مسؤول يقول إن شركة «أباتشي» الأميركية تستهدف إضافة نحو 60 مليون قدم مكعبة يومياً إلى إنتاجها من الغاز الطبيعي في مصر، وتسعى لربط 3 آبار بالإنتاج في حقلي «السلام» و«طارق» بالصحراء الغربية غرب وادي النيل.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "An official says US company Apache targets adding about 60 million cubic feet per day to its natural gas production in Egypt, and seeks to tie 3 wells into production at the Salam and Tarek fields in the Western Desert, west of the Nile Valley.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "بنك الدوحة يدرج سندات بقيمة 625 مليون ريال في بورصة قطر.",
+          "ar": "شركة «إي فاينانس» للاستثمارات المالية والرقمية المصرية تعلن توزيع كوبون نقدي بقيمة 0.114 جنيه للسهم.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Doha Bank lists bonds worth 625 million riyals on the Qatar Stock Exchange.",
+          "en": "Egypt's e-finance for Financial and Digital Investments announces a cash coupon distribution of 0.114 pounds per share.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ارتفاع معدل البطالة في بريطانيا إلى 4.7% خلال أكتوبر، بأعلى من التوقعات.",
+          "ar": "البنك المركزي العراقي يصدر تحذيراً جديداً بسبب الجوائز الاحتيالية.",
           "src_ar": "العربية Business",
-          "en": "The unemployment rate in Britain rises to 4.7% in October, higher than expectations.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "إم آي إس تعلن ترسية 3 مشاريع مع سدايا بقيمة تتجاوز 941 مليون ريال.",
-          "src_ar": "العربية Business",
-          "en": "MIS announces the award of 3 projects with SDAIA worth more than 941 million riyals.",
+          "en": "Iraq's central bank issues a new warning over fraudulent prizes.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -66,9 +60,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر يكشف موقف محمد صلاح من مباراة طرابزون المقبلة بعد سفره إلى إنجلترا.",
+          "ar": "نيمار يحسم مصيره مع سانتوس باتفاق على البقاء حتى عام 2027.",
+          "src_ar": "في الجول",
+          "en": "Neymar settles his future with Santos with an agreement to stay until 2027.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "ليفربول يبدأ محادثات تجديد عقد فان دايك.",
           "src_ar": "يلا كورة",
-          "en": "A source reveals Mohamed Salah's position regarding Trabzon's upcoming match after his travel to England.",
+          "en": "Liverpool begins talks to renew Van Dijk's contract.",
           "src_en": "Yallakora"
         }
       ]
