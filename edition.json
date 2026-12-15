@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-15T16:00",
+  "id": "2026-12-15T17:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يقول إن مصر حريصة على تعزيز التعاون مع دول الجوار والحفاظ على الأمن والاستقرار في المنطقة، وإنها لن تسمح بأي تهديد لأمنها القومي.",
-          "src_ar": "الشرق مصر",
-          "en": "President Abdel Fattah El-Sisi says Egypt is keen to strengthen cooperation with neighbouring countries and preserve security and stability in the region, and will not allow any threat to its national security.",
+          "ar": "رئيسة الشركة المصرية لنقل الكهرباء منى رزق تقول إن الشركة تستعد لطرح مناقصات المهمات والمعدات اللازمة لمشروع الربط الكهربائي مع اليونان في 2028، وإن مصر تستهدف تشغيل المرحلة الأولى بقدرة 1500 ميغاواط بحلول 2031.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Mona Rizk, chair of the Egyptian Electricity Transmission Company, says the company is preparing to tender the supplies and equipment needed for the electricity interconnection project with Greece in 2028, and Egypt targets operating the first phase, with a capacity of 1,500 megawatts, by 2031.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "وزير النقل كامل الوزير يقول إن مشروعات النقل الجماعي الأخضر الجاري تنفيذها تشمل خطوط القطار الكهربائي السريع الثلاثة ومونوريلي شرق النيل وغرب النيل والقطار الكهربائي الخفيف والخطين الثالث والرابع لمترو الأنفاق وشبكة الأتوبيس الترددي السريع.",
+          "ar": "رئيس مجلس أمناء مؤسسة مجدي يعقوب للقلب الدكتور مجدي إسحاق يقول إن المستشفى الجديد في القاهرة يضم أكبر مركز أبحاث في أوروبا وليس الشرق الأوسط فقط.",
           "src_ar": "العربية مصر",
-          "en": "Transport Minister Kamel El-Wazir says the sustainable green mass-transit projects under way include the three high-speed electric train lines, the East and West Nile monorails, the light rail transit, Cairo Metro lines three and four, and the bus rapid transit network.",
+          "en": "Dr Magdi Ishak, chairman of the board of trustees of the Magdi Yacoub Heart Foundation, says the new hospital in Cairo includes the largest research centre in Europe, not only in the Middle East.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "إيران تواجه صعوبات متزايدة في تصدير نفطها مع تشديد العقوبات الأميركية وتراجع عدد المشترين وتراكم الخام في ناقلات عائمة، وتدرس خيارات لمواصلة التصدير عبر منافذ بديلة.",
-          "src_ar": "رويترز العربية وسي إن بي سي عربية",
-          "en": "Iran faces growing difficulties exporting its oil as US sanctions tighten, buyers decline and crude accumulates on floating tankers, and is studying options to keep exporting through alternative outlets.",
-          "src_en": "Reuters Arabic and CNBC Arabia"
+          "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إنها تلقت بلاغاً متأخراً عن إصابة سفينة بضائع سائبة بمقذوف مجهول على بعد 17 ميلاً بحرياً شمال شرقي خصب في سلطنة عُمان بتاريخ 14 ديسمبر، وإن وضع الطاقم غير مؤكد.",
+          "src_ar": "سي إن بي سي عربية والجزيرة",
+          "en": "The United Kingdom Maritime Trade Operations says it received a late report that a bulk cargo ship was hit by an unknown projectile 17 nautical miles northeast of Khasab in Oman on 14 December, and the crew's condition is uncertain.",
+          "src_en": "CNBC Arabia and Al Jazeera"
         },
         {
-          "ar": "روسيا تقول إنها تعرضت لهجمات سيبرانية واسعة استهدفت بنيتها التحتية الرقمية، وإنها تعمل على صدها وتعزيز أمنها السيبراني.",
+          "ar": "خالد بن محمد بن زايد يلتقي عدداً من الطلبة الإماراتيين الدارسين في ولاية فلوريدا الأمريكية.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Khaled bin Mohamed bin Zayed meets a number of Emirati students studying in the US state of Florida.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "روسيا وأوكرانيا تبادلتا 1702 أسير من كل جانب بوساطة بيلاروسيا وبدعم من واشنطن.",
           "src_ar": "الجزيرة",
-          "en": "Russia says it has faced large-scale cyberattacks targeting its digital infrastructure and is working to repel them and strengthen its cybersecurity.",
+          "en": "Russia and Ukraine exchanged 1,702 prisoners from each side, mediated by Belarus and with support from Washington.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "استشهاد وإصابة عدد من الفلسطينيين في غارات إسرائيلية استهدفت مناطق متفرقة من قطاع غزة، وسط استمرار العمليات العسكرية وتدهور الأوضاع الإنسانية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "A number of Palestinians were killed and wounded in Israeli strikes targeting separate areas of the Gaza Strip, amid continued military operations and deteriorating humanitarian conditions.",
-          "src_en": "Sky News Arabia"
+          "ar": "رئيس الوزراء اللبناني نواف سلام يقول إنه رغم الاستفزاز لا يريد أي مواجهة، وإن الدور الأول للقوى الأمنية هو حماية المواطن، وإنه يريد استكمال تطبيق اتفاق الطائف.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Lebanese Prime Minister Nawaf Salam says that despite provocation he does not want any confrontation, the primary role of the security forces is to protect citizens, and he wants to complete implementation of the Taif Agreement.",
+          "src_en": "Sky News Arabia and Al Jazeera"
         }
       ]
     },
@@ -48,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "صندوق النقد الدولي يقول إن مصر نفذت إصلاحات اقتصادية مهمة وإن الاقتصاد المصري بدأ يظهر علامات على التعافي مع تحسن مؤشرات النمو وتراجع معدلات التضخم.",
+          "ar": "30 صفقة محتملة بقيمة 6 مليارات دولار، مع استثمارات أجنبية وخليجية تستهدف السوق المصرية في 2027.",
           "src_ar": "العربية مصر",
-          "en": "The International Monetary Fund says Egypt has implemented important economic reforms and its economy has begun to show signs of recovery, with improving growth indicators and declining inflation.",
+          "en": "30 potential deals worth $6 billion, with foreign and Gulf investments targeting the Egyptian market in 2027.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أوبر تعلن رفع أسعار رحلاتها في مصر بنسبة تصل إلى 20% اعتباراً من اليوم، مع تطبيق حد أدنى للأجرة، على خلفية ارتفاع تكاليف التشغيل وأسعار الوقود.",
-          "src_ar": "العربية مصر",
-          "en": "Uber announces raising its ride prices in Egypt by up to 20% from today, with a minimum fare applied, against a backdrop of rising operating costs and fuel prices.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أسواق الإمارات تغلق على تباين في ختام تعاملات اليوم الثلاثاء، مع ارتفاع مؤشر سوق دبي المالي وتراجع مؤشر سوق أبوظبي للأوراق المالية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "UAE markets close mixed at the end of Tuesday's trading, with the Dubai Financial Market index rising and the Abu Dhabi Securities Exchange index falling.",
-          "src_en": "CNBC Arabia"
+          "ar": "سوريا تمنح شركة سبيس إكس التابعة لإيلون ماسك ترخيصاً لتقديم خدمات الإنترنت الفضائي ستارلينك.",
+          "src_ar": "سي إن بي سي عربية والعربية Business",
+          "en": "Syria grants Elon Musk's SpaceX a licence to provide Starlink satellite internet services.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ليفربول يسعى لتخفيض سعر شراء أراوخو.",
-          "src_ar": "يلا كورة",
-          "en": "Liverpool are seeking to reduce the purchase price for Araujo.",
-          "src_en": "Yallakora"
+          "ar": "تشيلسي ينافس أرسنال على مدافع إشبيلية.",
+          "src_ar": "في الجول",
+          "en": "Chelsea are competing with Arsenal for a Sevilla defender.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "أحمد عبد العزيز يقول إن الأهلي يحتاج إلى تدعيمات قوية في فترة الانتقالات المقبلة، وإن الفريق قادر على المنافسة على كل البطولات إذا حافظ على الاستقرار الفني والإداري.",
-          "src_ar": "في الجول",
-          "en": "Ahmed Abdel Aziz says Al Ahly need strong reinforcements in the coming transfer window, and the team can compete for all titles if it maintains technical and administrative stability.",
-          "src_en": "FilGoal"
+          "ar": "تزايد فرصة استمرار أليسون مع ليفربول.",
+          "src_ar": "يلا كورة",
+          "en": "The chances of Alisson staying with Liverpool are increasing.",
+          "src_en": "Yallakora"
         }
       ]
     }
