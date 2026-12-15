@@ -1,39 +1,51 @@
 {
-  "id": "2026-12-15T23:00",
+  "id": "2026-12-16T00:00",
   "date": {
-    "ar": "الثلاثاء 15 ديسمبر 2026",
-    "en": "Tuesday 15 December 2026"
+    "ar": "الأربعاء 16 ديسمبر 2026",
+    "en": "Wednesday 16 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يلتقي قائدي كينيا وفنلندا على هامش قمة مجموعة العشرين.",
-          "src_ar": "رئاسة الجمهورية المصرية",
-          "en": "President Abdel Fattah El-Sisi meets the leaders of Kenya and Finland on the sidelines of the G20 summit.",
-          "src_en": "Egyptian Presidency"
+          "ar": "مصر للطيران تستأنف رحلاتها إلى الدمام.",
+          "src_ar": "العربية مصر",
+          "en": "EgyptAir resumes its flights to Dammam.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إنهم سيتحدثون عن اتفاق إيران وربما وقف إطلاق النار.",
-          "src_ar": "العربية عاجل",
-          "en": "US President Donald Trump says they will talk about an Iran deal and possibly a ceasefire.",
-          "src_en": "Al Arabiya Breaking"
+          "ar": "وزير الخارجية الإيراني يقول إن العدوان والتدخلات الأميركية عرّضت الأمن والاستقرار في مضيق هرمز للخطر.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's foreign minister says US aggression and interventions have endangered security and stability in the Strait of Hormuz.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مخيمات شتوية من 14 إلى 31 ديسمبر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Winter camps run from 14 to 31 December.",
-          "src_en": "Emirates Today"
+          "ar": "قادة العالم يتصادمون بشأن إيران في قمة مجموعة العشرين، والرئيس الأميركي دونالد ترامب يدافع عن العقوبات والحصار البحري.",
+          "src_ar": "غلف نيوز",
+          "en": "World leaders clash over Iran at the G20 summit, and US President Donald Trump defends the sanctions and naval blockade.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "مشروع قرار فرنسي في مجلس الأمن الدولي بشأن لبنان وإسرائيل، يشمل إنهاء مهمة قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل).",
+          "ar": "ويتكوف وكوشنر سيحضران عملية تبادل للأسرى بين روسيا وأوكرانيا في بيلاروسيا يوم الأربعاء.",
+          "src_ar": "سكاي نيوز عربية عاجل نقلاً عن أكسيوس",
+          "en": "Witkoff and Kushner will attend a prisoner exchange between Russia and Ukraine in Belarus on Wednesday.",
+          "src_en": "Sky News Arabia Breaking, citing Axios"
+        },
+        {
+          "ar": "انفجارات عنيفة في وسط العاصمة الأوكرانية كييف.",
           "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "A French draft resolution at the UN Security Council on Lebanon and Israel includes ending the mandate of the UN Interim Force in Lebanon (UNIFIL).",
+          "en": "Violent explosions in central Kyiv, the Ukrainian capital.",
           "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "مناصرون لحزب الله يطلقون مفرقعات نارية باتجاه القوى الأمنية في محيط السراي الحكومي في بيروت، ويغلقون جسر الرينغ وطريق سليم سلام ويحرقون الإطارات.",
+          "src_ar": "الجزيرة",
+          "en": "Hezbollah supporters fire fireworks towards security forces near the Grand Serail in Beirut, and close the Ring bridge and Salim Salam road and burn tyres.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,9 +54,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الرئيس التنفيذي لشركة «بي بي» يقول إن أبوظبي عادت إلى طبيعتها، وإن الرميلة عادت إلى العمليات الطبيعية.",
+          "ar": "العقود الآجلة للخام الأميركي تهبط 1.44 دولار أو 1.86% لتسجل عند التسوية 76.08 دولاراً للبرميل، وخام برنت يهبط 1.61 دولار أو 1.9% ليسجل عند التسوية 83.17 دولاراً.",
+          "src_ar": "سي إن بي سي عربية والعربية بزنس",
+          "en": "US crude futures fall $1.44, or 1.86%, to settle at $76.08 a barrel, and Brent crude falls $1.61, or 1.9%, to settle at $83.17.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
+        },
+        {
+          "ar": "المغرب يوقع 4 اتفاقيات قروض بقيمة 500 مليون يورو (536 مليون دولار) مع بنك التنمية الألماني KfW.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "BP's chief executive says Abu Dhabi is back to normal and Rumaila has returned to normal operations.",
+          "en": "Morocco signs four loan agreements worth €500 million ($536 million) with German development bank KfW.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -54,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تقارير تفيد بأن هيثم حسن يرحب بالانتقال إلى الأهلي في يناير.",
+          "ar": "الأهلي يحصل على الموافقة على حضور 40 ألف مشجع أمام الرجاء في كأس الكونفدرالية.",
           "src_ar": "يلا كورة",
-          "en": "Reports say Haitham Hassan welcomes a move to Al Ahly in January.",
+          "en": "Al Ahly obtain approval for 40,000 fans to attend the match against Raja in the Confederation Cup.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "الأهلي يخسر أمام جاكرتا بهايانكارا 2-3 في بطولة العالم للأندية للكرة الطائرة، بعد خسارة الشوط الحاسم 10-15.",
+          "ar": "غابرييل جيسوس يقود هجوم برشلونة في التشكيل أمام ريال سرقسطة في كأس ملك إسبانيا.",
           "src_ar": "في الجول",
-          "en": "Al Ahly lose 2-3 to Jakarta Bhayangkara at the Men's Club World Volleyball Championship, losing the deciding set 10-15.",
+          "en": "Gabriel Jesus leads Barcelona's attack in the lineup against Real Zaragoza in the Copa del Rey.",
           "src_en": "FilGoal"
         }
       ]
