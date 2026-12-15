@@ -1,57 +1,50 @@
 {
-  "id": "2026-12-15T21:00",
+  "cairo": "8:00 PM",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "id": "2026-12-15T22:00",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يلتقي رئيسة المكسيك كلوديا شينباوم ورئيسة وزراء اليابان ساناي تاكايتشي على هامش قمة مجموعة العشرين في ميامي، ويؤكد حرص مصر على تعزيز التعاون الاقتصادي والاستثماري مع البلدين.",
+          "ar": "الرئيس عبد الفتاح السيسي يقول إن مصر تبذل جهوداً دبلوماسية لاحتواء التوترات الإقليمية، ويؤكد أهمية إيجاد حلول عملية لضمان أمن الطاقة وحماية ممرات الملاحة البحرية.",
+          "en": "President Abdel Fattah El-Sisi says Egypt is making diplomatic efforts to contain regional tensions, stressing the importance of practical solutions to ensure energy security and protect maritime navigation routes.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "إسرائيل تبحث نقل 4 آلاف شرطي فلسطيني إلى مصر لتأهيلهم للعمل في غزة ضمن قوة شرطة مدنية، استجابة لضغوط أميركية.",
+          "en": "Israel is considering transferring 4,000 Palestinian police officers to Egypt to train them to work in Gaza as part of a civilian police force, in response to US pressure.",
           "src_ar": "العربية مصر",
-          "en": "President Abdel Fattah El-Sisi meets Mexican President Claudia Sheinbaum and Japanese Prime Minister Sanae Takaichi on the sidelines of the G20 summit in Miami, affirming Egypt's keenness to strengthen economic and investment cooperation with both countries.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن حركة السفن عبر مضيق هرمز تسير بانتظام كبير، وإن إيران ترغب في التوصل إلى اتفاق مع الولايات المتحدة ولا تصدّر شيئاً بسبب الحصار.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "US President Donald Trump says shipping through the Strait of Hormuz is proceeding very regularly, and that Iran wants to reach a deal with the United States and is exporting nothing because of the blockade.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "ترامب يقول لقادة مجموعة العشرين إنه يأمل التوصل إلى اتفاق تبيع بموجبه الولايات المتحدة كمية كبيرة من النفط إلى الصين لتقوم بتكريره.",
-          "src_ar": "رويترز العربية وسكاي نيوز عربية وسي إن بي سي عربية والعربية بزنس",
-          "en": "Trump tells G20 leaders he hopes to reach a deal under which the United States sells a large amount of oil to China for it to refine.",
-          "src_en": "Reuters Arabic, Sky News Arabia, CNBC Arabia and Al Arabiya Business"
-        },
-        {
-          "ar": "مصدر أمني عراقي يقول إن الناقلة «بيور بوينت» تعرضت لهجوم بطائرة مسيّرة قبالة سواحل البصرة.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "An Iraqi security source says the tanker Pure Point was attacked by a drone off the coast of Basra.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "الحوثيون يقولون إن عشرات القتلى والجرحى سقطوا في غارات سعودية استهدفت محطة وقود في صعدة، مع تجدد القصف على مناطق حدودية.",
+          "ar": "بحرية الحرس الثوري الإيراني تقول إنها استولت على ثالث مسيّرة بحرية أميركية في مضيق هرمز.",
+          "en": "Iran's Revolutionary Guard navy says it has seized a third US maritime drone in the Strait of Hormuz.",
           "src_ar": "الجزيرة",
-          "en": "The Houthis say dozens were killed and wounded in Saudi strikes that targeted a fuel station in Saada, with shelling renewed on border areas.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دبي تعزز إجراءات الأمن في الفنادق استعداداً لاحتفالات رأس السنة 2027.",
+          "ar": "جماعة الحوثي اليمنية تقول إنها استهدفت مطار الملك خالد الدولي في العاصمة السعودية الرياض.",
+          "en": "Yemen's Houthi group says it targeted King Khalid International Airport in the Saudi capital, Riyadh.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "وساطة إماراتية أميركية جديدة بين روسيا وأوكرانيا تنجح في إطلاق 1000 أسير، وروسيا تعلن عودة جنود لها من الأسر في أوكرانيا ضمن عملية تبادل جرت في بيلاروسيا.",
+          "en": "New UAE-US mediation between Russia and Ukraine succeeds in securing the release of 1,000 prisoners, and Russia announces the return of its soldiers from captivity in Ukraine as part of an exchange that took place in Belarus.",
+          "src_ar": "وكالة أنباء الإمارات ورويترز العربية والجزيرة",
+          "src_en": "WAM, Reuters Arabic and Al Jazeera"
+        },
+        {
+          "ar": "العاهل المغربي الملك محمد السادس يعيّن زينب بنتهيلة أول سفيرة للمغرب لدى إسرائيل، بعد ست سنوات من تطبيع العلاقات الدبلوماسية.",
+          "en": "Morocco's King Mohammed VI appoints Zineb Bentahila as Morocco's first ambassador to Israel, six years after the normalisation of diplomatic ties.",
           "src_ar": "غلف نيوز",
-          "en": "Dubai enhances hotel security measures ahead of New Year 2027 celebrations.",
           "src_en": "Gulf News"
-        },
-        {
-          "ar": "المتحدث باسم الخارجية الأميركية يقول إن الولايات المتحدة تبيع أسلحة لحلف شمال الأطلسي وبعضها يصل إلى أوكرانيا، وإن وقت السلام قد حان.",
-          "src_ar": "الجزيرة",
-          "en": "The US State Department spokesperson says the United States sells weapons to NATO and some of them reach Ukraine, and that the time for peace has come.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,16 +53,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "صندوق النقد الدولي يعلن التوصل إلى اتفاق على مستوى الخبراء مع مصر بشأن المراجعتين الخامسة والسادسة لبرنامج الإصلاح الاقتصادي والمراجعة الأولى لبرنامج تسهيل المرونة والاستدامة، بما يتيح لمصر نحو 2.7 مليار دولار ونحو 274 مليون دولار بعد موافقة المجلس التنفيذي.",
-          "src_ar": "سي إن بي سي عربية والعربية مصر والعربية بزنس",
-          "en": "The IMF announces a staff-level agreement with Egypt on the fifth and sixth reviews of the economic reform programme and the first review of the Resilience and Sustainability Facility, giving Egypt about $2.7 billion and about $274 million after Executive Board approval.",
-          "src_en": "CNBC Arabia, Al Arabiya Egypt and Al Arabiya Business"
+          "ar": "مصر تسند 26 منطقة جديدة لاستكشاف الذهب والفوسفات والكاولين لمستثمرين محليين ودوليين، ضمن نتائج الدفعة الثانية من الطروحات التعدينية.",
+          "en": "Egypt awards 26 new areas for gold, phosphate and kaolin exploration to local and international investors, as part of the results of the second round of mining offerings.",
+          "src_ar": "سي إن بي سي عربية والعربية بزنس",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
         },
         {
-          "ar": "أسعار النفط تتراجع بأكثر من دولارين للبرميل، وخام برنت يهبط إلى أدنى مستوى في أربعة أشهر وسط مخاوف بشأن الطلب.",
-          "src_ar": "سي إن بي سي عربية ورويترز العربية",
-          "en": "Oil prices fall by more than two dollars a barrel, with Brent crude dropping to a four-month low amid demand concerns.",
-          "src_en": "CNBC Arabia and Reuters Arabic"
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إنه سيحاول إقناع الرئيس الصيني شي جين بينغ بشراء 250 طائرة أخرى من طراز بوينغ، على هامش قمة مجموعة العشرين في ميامي.",
+          "en": "US President Donald Trump says he will try to persuade Chinese President Xi Jinping to buy another 250 Boeing aircraft, on the sidelines of the G20 summit in Miami.",
+          "src_ar": "العربية بزنس وسي إن بي سي عربية",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         }
       ]
     },
@@ -78,12 +71,19 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "النادي الأهلي يتنازل عن الشكوى المقدمة ضد كريم حسن شحاتة لدى المجلس الأعلى لتنظيم الإعلام.",
+          "ar": "وكيل حمزة عبد الكريم ينفي صحة التقارير التي تحدثت عن اقتراب رحيله معاراً عن برشلونة في يناير.",
+          "en": "Hamza Abdel Karim's agent denies reports that he is close to leaving Barcelona on loan in January.",
           "src_ar": "في الجول ويلا كورة",
-          "en": "Al Ahly withdraws its complaint against Karim Hassan Shehata filed with the Supreme Council for Media Regulation.",
           "src_en": "FilGoal and Yallakora"
+        },
+        {
+          "ar": "بيرسي تاو يقول إن صنداونز أصبح في مستوى مختلف عن بقية الفرق.",
+          "en": "Percy Tau says Mamelodi Sundowns are now at a different level from the rest of the teams.",
+          "src_ar": "يلا كورة",
+          "src_en": "Yallakora"
         }
       ]
     }
-  ]
+  ],
+  "uae": "10:00 PM"
 }
