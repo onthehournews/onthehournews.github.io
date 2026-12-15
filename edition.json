@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-15T15:00",
+  "id": "2026-12-15T16:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "طفل يبلغ من العمر 11 عاماً يغادر مستشفى مجدي يعقوب للقلب بأسوان بحالة صحية جيدة بعد نجاح عملية زرع قلب له.",
+          "ar": "الرئيس عبد الفتاح السيسي يقول إن مصر حريصة على تعزيز التعاون مع دول الجوار والحفاظ على الأمن والاستقرار في المنطقة، وإنها لن تسمح بأي تهديد لأمنها القومي.",
+          "src_ar": "الشرق مصر",
+          "en": "President Abdel Fattah El-Sisi says Egypt is keen to strengthen cooperation with neighbouring countries and preserve security and stability in the region, and will not allow any threat to its national security.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "وزير النقل كامل الوزير يقول إن مشروعات النقل الجماعي الأخضر الجاري تنفيذها تشمل خطوط القطار الكهربائي السريع الثلاثة ومونوريلي شرق النيل وغرب النيل والقطار الكهربائي الخفيف والخطين الثالث والرابع لمترو الأنفاق وشبكة الأتوبيس الترددي السريع.",
           "src_ar": "العربية مصر",
-          "en": "An 11-year-old child leaves the Magdi Yacoub Heart Hospital in Aswan in good health after a successful heart transplant operation.",
+          "en": "Transport Minister Kamel El-Wazir says the sustainable green mass-transit projects under way include the three high-speed electric train lines, the East and West Nile monorails, the light rail transit, Cairo Metro lines three and four, and the bus rapid transit network.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "المجلس التنفيذي لإمارة الشارقة، برئاسة ولي العهد، يصدر قراراً بتنظيم منشآت الأمن الخاصة ويستعرض مؤشرات التأمين الصحي في الإمارة.",
-          "src_ar": "وام",
-          "en": "The Sharjah Executive Council, chaired by the Crown Prince, issues a decision regulating private security facilities and reviews health insurance indicators in the emirate.",
-          "src_en": "WAM"
+          "ar": "إيران تواجه صعوبات متزايدة في تصدير نفطها مع تشديد العقوبات الأميركية وتراجع عدد المشترين وتراكم الخام في ناقلات عائمة، وتدرس خيارات لمواصلة التصدير عبر منافذ بديلة.",
+          "src_ar": "رويترز العربية وسي إن بي سي عربية",
+          "en": "Iran faces growing difficulties exporting its oil as US sanctions tighten, buyers decline and crude accumulates on floating tankers, and is studying options to keep exporting through alternative outlets.",
+          "src_en": "Reuters Arabic and CNBC Arabia"
         },
         {
-          "ar": "وكالة الأنباء البيلاروسية الرسمية «بيلتا» تنشر مشاهد قالت إنها توثق هبوط أول طائرة تقل أسرى حرب أوكرانيين.",
+          "ar": "روسيا تقول إنها تعرضت لهجمات سيبرانية واسعة استهدفت بنيتها التحتية الرقمية، وإنها تعمل على صدها وتعزيز أمنها السيبراني.",
           "src_ar": "الجزيرة",
-          "en": "Belarus's official Belta news agency publishes footage it says documents the landing of the first plane carrying Ukrainian prisoners of war.",
+          "en": "Russia says it has faced large-scale cyberattacks targeting its digital infrastructure and is working to repel them and strengthen its cybersecurity.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن زورقاً صغيراً مجهولاً اقترب من سفينة شحن على بعد 98 ميلاً قبالة اليمن.",
-          "src_ar": "رويترز العربية",
-          "en": "The UK Maritime Trade Operations says a small unknown boat approached a cargo ship 98 miles off Yemen.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "الحوثيون يقولون إن حصيلة الغارات الجوية خلال 24 ساعة بلغت 174 غارة، وهي الأعلى منذ أغسطس الماضي.",
-          "src_ar": "الجزيرة",
-          "en": "The Houthis say the tally of airstrikes over 24 hours reached 174, the highest since last August.",
-          "src_en": "Al Jazeera"
+          "ar": "استشهاد وإصابة عدد من الفلسطينيين في غارات إسرائيلية استهدفت مناطق متفرقة من قطاع غزة، وسط استمرار العمليات العسكرية وتدهور الأوضاع الإنسانية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "A number of Palestinians were killed and wounded in Israeli strikes targeting separate areas of the Gaza Strip, amid continued military operations and deteriorating humanitarian conditions.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -48,21 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزارة الصناعة المصرية تعلن إطلاق تمويل ميسر لتركيب محطات طاقة شمسية بفائدة 14% لمدة 5 سنوات.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's Ministry of Industry announces the launch of concessional financing for installing solar power stations at 14% interest over 5 years.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "صندوق النقد الدولي يقول إن مصر نفذت إصلاحات اقتصادية مهمة وإن الاقتصاد المصري بدأ يظهر علامات على التعافي مع تحسن مؤشرات النمو وتراجع معدلات التضخم.",
+          "src_ar": "العربية مصر",
+          "en": "The International Monetary Fund says Egypt has implemented important economic reforms and its economy has begun to show signs of recovery, with improving growth indicators and declining inflation.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مسح «إس إن بي كابيتال» يظهر أن 41% من المستثمرين يتوقعون تحسن معنويات السوق السعودية خلال الربع الأول من 2027، و44% يتوقعون ارتفاع مؤشرها بنهاية 2026.",
-          "src_ar": "العربية Business",
-          "en": "An SNB Capital survey shows 41% of investors expect Saudi market sentiment to improve in the first quarter of 2027, and 44% expect its index to rise by the end of 2026.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أوبر تعلن رفع أسعار رحلاتها في مصر بنسبة تصل إلى 20% اعتباراً من اليوم، مع تطبيق حد أدنى للأجرة، على خلفية ارتفاع تكاليف التشغيل وأسعار الوقود.",
+          "src_ar": "العربية مصر",
+          "en": "Uber announces raising its ride prices in Egypt by up to 20% from today, with a minimum fare applied, against a backdrop of rising operating costs and fuel prices.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "هيئة المنافسة الفرنسية تفرض غرامة قدرها 228 مليون يورو على شركة «ميتا» بسبب إساءة استخدام موقعها المهيمن في سوق الإعلانات الرقمية في فرنسا.",
+          "ar": "أسواق الإمارات تغلق على تباين في ختام تعاملات اليوم الثلاثاء، مع ارتفاع مؤشر سوق دبي المالي وتراجع مؤشر سوق أبوظبي للأوراق المالية.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "France's competition authority imposes a 228 million euro fine on Meta for abusing its dominant position in France's digital advertising market.",
+          "en": "UAE markets close mixed at the end of Tuesday's trading, with the Dubai Financial Market index rising and the Abu Dhabi Securities Exchange index falling.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر يقول إن عقوبة عبد الناصر محمد لم تُحدد بعد.",
+          "ar": "ليفربول يسعى لتخفيض سعر شراء أراوخو.",
           "src_ar": "يلا كورة",
-          "en": "A source says Abdel Nasser Mohamed's punishment has not yet been determined.",
+          "en": "Liverpool are seeking to reduce the purchase price for Araujo.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "تقرير تركي يكشف موعداً مبدئياً لعودة محمد صلاح للمشاركة في المباريات.",
-          "src_ar": "يلا كورة",
-          "en": "A Turkish report reveals a preliminary date for Mohamed Salah's return to playing matches.",
-          "src_en": "Yallakora"
+          "ar": "أحمد عبد العزيز يقول إن الأهلي يحتاج إلى تدعيمات قوية في فترة الانتقالات المقبلة، وإن الفريق قادر على المنافسة على كل البطولات إذا حافظ على الاستقرار الفني والإداري.",
+          "src_ar": "في الجول",
+          "en": "Ahmed Abdel Aziz says Al Ahly need strong reinforcements in the coming transfer window, and the team can compete for all titles if it maintains technical and administrative stability.",
+          "src_en": "FilGoal"
         }
       ]
     }
