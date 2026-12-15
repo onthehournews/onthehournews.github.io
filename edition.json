@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-16T02:00",
+  "id": "2026-12-16T03:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يغادر مدينة ميامي الأميركية متوجهاً إلى القاهرة، عقب مشاركته في قمة مجموعة العشرين.",
-          "src_ar": "رئاسة جمهورية مصر العربية والعربية مصر",
-          "en": "Egyptian President Abdel Fattah el-Sisi leaves the US city of Miami for Cairo after taking part in the G20 summit.",
-          "src_en": "Egyptian Presidency and Al Arabiya Egypt"
+          "ar": "الرئيس الأميركي دونالد ترمب يقول للرئيس المصري عبد الفتاح السيسي عقب انتهاء كلمته في الجلسة العامة الثانية بقمة مجموعة العشرين: «شكراً جزيلاً.. أنت جنرال حقيقي عظيم».",
+          "src_ar": "العربية مصر",
+          "en": "US President Donald Trump tells Egyptian President Abdel Fattah el-Sisi after his speech at the G20 summit's second plenary session: \"Thank you very much.. you are a truly great general.\"",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "استطلاع حديث أجرته رويترز يظهر استقرار نسبة تأييد أداء الرئيس الأميركي دونالد ترامب عند 32%.",
+          "ar": "محافظة الوادي الجديد في مصر تعلن تشكيل لجنة علمية بالتنسيق مع جامعة الوادي الجديد لمعاينة الفالق الأرضي الذي رُصد بقرية الصحوة التابعة لمركز الداخلة، وتحديد طبيعته وأسباب حدوثه ومدى تأثيره.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's New Valley governorate announces a scientific committee, in coordination with New Valley University, to inspect the ground fault detected in Al-Sahwa village in Dakhla, and determine its nature, causes and impact.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إن إيران تريد عقد صفقة قوية، وإنها لن تمتلك سلاحاً نووياً أبداً.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "US President Donald Trump says Iran wants to make a strong deal and will never possess a nuclear weapon.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "سائقون في دبي قد يتمكنون قريباً من تجديد رخصة القيادة من المنزل عبر فحص نظر يعمل بالذكاء الاصطناعي من خلال تطبيق هيئة الطرق والمواصلات، بما يلغي الحاجة إلى زيارة مراكز البصريات.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai motorists may soon renew their driving licence from home with an AI-powered eye test via the RTA app, eliminating trips to optical centres.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إنه اتصل بالرئيس الروسي فلاديمير بوتين وتواصل مع أوكرانيا، واتفقوا على وقف إطلاق النار أيام 24 و25 و26 ديسمبر، وإن روسيا وأوكرانيا استجابتا لدعوته إلى تمديد وقف إطلاق النار خلال فترة أعياد الميلاد.",
           "src_ar": "الجزيرة",
-          "en": "A recent Reuters poll shows approval of US President Donald Trump's performance steady at 32%.",
+          "en": "US President Donald Trump says he called Russian President Vladimir Putin and contacted Ukraine, and they agreed on a ceasefire on 24, 25 and 26 December, and that Russia and Ukraine responded to his call to extend the ceasefire over the Christmas period.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزارة الخارجية السعودية تقول إن المملكة ستستضيف قمة قادة مجموعة العشرين في عام 2030.",
-          "src_ar": "رويترز العربية",
-          "en": "Saudi Arabia's foreign ministry says the kingdom will host the G20 leaders' summit in 2030.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "رئيس بلدية كييف فيتالي كليتشكو يقول إن أربعة أشخاص لقوا حتفهم وأُصيب ثلاثة آخرون في هجوم صاروخي روسي على كييف.",
-          "src_ar": "رويترز العربية",
-          "en": "Kyiv Mayor Vitali Klitschko says four people were killed and three others wounded in a Russian missile attack on Kyiv.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "البيان الختامي لقمة مجموعة العشرين في ميامي الأميركية يخلو من أي إشارة إلى الحرب في أوكرانيا.",
+          "ar": "محكمة الاستئناف التونسية تصدر حكماً ابتدائياً بالسجن المؤبد على زعيم حركة النهضة راشد الغنوشي.",
           "src_ar": "الجزيرة",
-          "en": "The final statement of the G20 summit in Miami makes no reference to the war in Ukraine.",
+          "en": "Tunisia's Court of Appeal issues an initial ruling sentencing Ennahda movement leader Rached Ghannouchi to life imprisonment.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رئيس الوزراء العراقي يأمر بحل ثلاثة ألوية مرتبطة بكتائب حزب الله، وهيئة الحشد الشعبي تدعو عناصر الألوية 45 و46 و47 إلى الالتحاق بالمعسكرات البديلة.",
-          "src_ar": "رويترز العربية والجزيرة",
-          "en": "Iraq's prime minister orders the dissolution of three brigades linked to Kataib Hezbollah, and the Popular Mobilisation Forces call on members of brigades 45, 46 and 47 to report to alternative camps.",
-          "src_en": "Reuters Arabic and Al Jazeera"
         }
       ]
     },
@@ -54,10 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مؤشر داو جونز ينخفض قرابة 800 نقطة في ختام تعاملات الثلاثاء متأثراً بخسائر أسهم إنفيديا، فيما تراجع مؤشر ناسداك بنحو 0.87%.",
-          "src_ar": "العربية بزنس وCNBC عربية",
-          "en": "The Dow Jones falls nearly 800 points at Tuesday's close, hit by losses in Nvidia shares, while the Nasdaq declines about 0.87%.",
-          "src_en": "Al Arabiya Business and CNBC Arabia"
+          "ar": "مبيعات المنازل القائمة في الولايات المتحدة تتراجع بنسبة 14.7% في نوفمبر إلى أدنى مستوى منذ يوليو 2010، وفق الرابطة الوطنية للوسطاء العقاريين.",
+          "src_ar": "CNBC عربية",
+          "en": "Existing home sales in the United States fall 14.7% in November to their lowest level since July 2010, according to the National Association of Realtors.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إن أسعار الفائدة في الولايات المتحدة ينبغي أن تكون الأدنى في العالم، وإن خفضها بمقدار نقطة مئوية واحدة يوفر 650 مليار دولار ويحمي مئات الآلاف من الوظائف.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump says interest rates in the United States should be the lowest in the world, and that cutting them by one percentage point would save 650 billion dollars and protect hundreds of thousands of jobs.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -66,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "برشلونة يتقدم على ريال سرقسطة بنتيجة 3-0 في كأس ملك إسبانيا.",
+          "ar": "برشلونة يُقصي ريال سرقسطة من كأس ملك إسبانيا رغم اللعب بعشرة لاعبين.",
           "src_ar": "يلا كورة",
-          "en": "Barcelona lead Real Zaragoza 3-0 in the Copa del Rey.",
+          "en": "Barcelona eliminate Real Zaragoza from the Copa del Rey despite playing with ten men.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "مانشستر سيتي يتقدم على برادفورد سيتي بنتيجة 5-0 في كأس كاراباو.",
-          "src_ar": "يلا كورة",
-          "en": "Manchester City lead Bradford City 5-0 in the Carabao Cup.",
-          "src_en": "Yallakora"
+          "ar": "مانشستر سيتي ينتصر على برادفورد سيتي بخماسية دون رد ويتأهل إلى نصف نهائي كأس الرابطة الإنجليزية.",
+          "src_ar": "في الجول ويلا كورة",
+          "en": "Manchester City beat Bradford City 5-0 to reach the semi-finals of the English League Cup.",
+          "src_en": "FilGoal and Yallakora"
         }
       ]
     }
