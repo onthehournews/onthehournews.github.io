@@ -1,39 +1,57 @@
 {
-  "id": "2026-12-15T20:00",
+  "id": "2026-12-15T21:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "محمد بن راشد يكرّم الجراح مجدي يعقوب في القاهرة ويمنحه وسام محمد بن راشد آل مكتوم للعمل الإنساني.",
-          "src_ar": "الإمارات اليوم ووكالة أنباء الإمارات والعربية مصر",
-          "en": "Mohammed bin Rashid honours surgeon Magdi Yacoub in Cairo and awards him the Mohammed bin Rashid Al Maktoum Medal for Humanitarian Work.",
-          "src_en": "Emirates Today, WAM and Al Arabiya Egypt"
+          "ar": "الرئيس عبد الفتاح السيسي يلتقي رئيسة المكسيك كلوديا شينباوم ورئيسة وزراء اليابان ساناي تاكايتشي على هامش قمة مجموعة العشرين في ميامي، ويؤكد حرص مصر على تعزيز التعاون الاقتصادي والاستثماري مع البلدين.",
+          "src_ar": "العربية مصر",
+          "en": "President Abdel Fattah El-Sisi meets Mexican President Claudia Sheinbaum and Japanese Prime Minister Sanae Takaichi on the sidelines of the G20 summit in Miami, affirming Egypt's keenness to strengthen economic and investment cooperation with both countries.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الرئيس عبد الفتاح السيسي يجري مباحثات ودية مع الرئيسين الأميركي والتركي على هامش قمة مجموعة العشرين.",
-          "src_ar": "الرئاسة المصرية",
-          "en": "President Abdel Fattah El-Sisi holds friendly talks with the US and Turkish presidents on the sidelines of the G20 summit.",
-          "src_en": "Egyptian Presidency"
+          "ar": "الرئيس الأميركي دونالد ترامب يقول إن حركة السفن عبر مضيق هرمز تسير بانتظام كبير، وإن إيران ترغب في التوصل إلى اتفاق مع الولايات المتحدة ولا تصدّر شيئاً بسبب الحصار.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "US President Donald Trump says shipping through the Strait of Hormuz is proceeding very regularly, and that Iran wants to reach a deal with the United States and is exporting nothing because of the blockade.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن الولايات المتحدة لن تسمح لإيران بالحصول على سلاح نووي.",
+          "ar": "ترامب يقول لقادة مجموعة العشرين إنه يأمل التوصل إلى اتفاق تبيع بموجبه الولايات المتحدة كمية كبيرة من النفط إلى الصين لتقوم بتكريره.",
+          "src_ar": "رويترز العربية وسكاي نيوز عربية وسي إن بي سي عربية والعربية بزنس",
+          "en": "Trump tells G20 leaders he hopes to reach a deal under which the United States sells a large amount of oil to China for it to refine.",
+          "src_en": "Reuters Arabic, Sky News Arabia, CNBC Arabia and Al Arabiya Business"
+        },
+        {
+          "ar": "مصدر أمني عراقي يقول إن الناقلة «بيور بوينت» تعرضت لهجوم بطائرة مسيّرة قبالة سواحل البصرة.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "An Iraqi security source says the tanker Pure Point was attacked by a drone off the coast of Basra.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "الحوثيون يقولون إن عشرات القتلى والجرحى سقطوا في غارات سعودية استهدفت محطة وقود في صعدة، مع تجدد القصف على مناطق حدودية.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump says the United States will not allow Iran to obtain a nuclear weapon.",
+          "en": "The Houthis say dozens were killed and wounded in Saudi strikes that targeted a fuel station in Saada, with shelling renewed on border areas.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ترامب يقول إن قضية منظومة «إس-400» مع تركيا حُلّت، وإن تركيا ستحصل على مقاتلات «إف-35».",
-          "src_ar": "سكاي نيوز عربية ورويترز العربية والجزيرة",
-          "en": "Trump says the S-400 issue with Turkey has been resolved and that Turkey will get F-35 jets.",
-          "src_en": "Sky News Arabia, Reuters Arabic and Al Jazeera"
+          "ar": "دبي تعزز إجراءات الأمن في الفنادق استعداداً لاحتفالات رأس السنة 2027.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai enhances hotel security measures ahead of New Year 2027 celebrations.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "المتحدث باسم الخارجية الأميركية يقول إن الولايات المتحدة تبيع أسلحة لحلف شمال الأطلسي وبعضها يصل إلى أوكرانيا، وإن وقت السلام قد حان.",
+          "src_ar": "الجزيرة",
+          "en": "The US State Department spokesperson says the United States sells weapons to NATO and some of them reach Ukraine, and that the time for peace has come.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,22 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تحتاج إلى تمويل بقيمة 153 مليار دولار خلال السنوات الخمس المقبلة حتى عام 2031، بحسب صندوق النقد الدولي.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt needs $153 billion in financing over the next five years to 2031, according to the IMF.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "صندوق النقد الدولي يعلن التوصل إلى اتفاق على مستوى الخبراء مع مصر بشأن المراجعتين الخامسة والسادسة لبرنامج الإصلاح الاقتصادي والمراجعة الأولى لبرنامج تسهيل المرونة والاستدامة، بما يتيح لمصر نحو 2.7 مليار دولار ونحو 274 مليون دولار بعد موافقة المجلس التنفيذي.",
+          "src_ar": "سي إن بي سي عربية والعربية مصر والعربية بزنس",
+          "en": "The IMF announces a staff-level agreement with Egypt on the fifth and sixth reviews of the economic reform programme and the first review of the Resilience and Sustainability Facility, giving Egypt about $2.7 billion and about $274 million after Executive Board approval.",
+          "src_en": "CNBC Arabia, Al Arabiya Egypt and Al Arabiya Business"
         },
         {
-          "ar": "إيرادات قناة السويس تتضاعف منذ بداية ديسمبر إلى 373 مليون دولار مقابل 186 مليون دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Suez Canal revenues have doubled since the start of December to $373 million, compared with $186 million.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "وزير الطاقة السعودي الأمير عبد العزيز بن سلمان يقول إن «أوبك+» ستحدد حصص الإنتاج بمجرد حل القضايا الأمنية.",
-          "src_ar": "رويترز العربية",
-          "en": "Saudi Energy Minister Prince Abdulaziz bin Salman says OPEC+ will set production quotas once security issues are resolved.",
-          "src_en": "Reuters Arabic"
+          "ar": "أسعار النفط تتراجع بأكثر من دولارين للبرميل، وخام برنت يهبط إلى أدنى مستوى في أربعة أشهر وسط مخاوف بشأن الطلب.",
+          "src_ar": "سي إن بي سي عربية ورويترز العربية",
+          "en": "Oil prices fall by more than two dollars a barrel, with Brent crude dropping to a four-month low amid demand concerns.",
+          "src_en": "CNBC Arabia and Reuters Arabic"
         }
       ]
     },
@@ -66,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "محمود الخطيب يتعافى بعد خضوعه لعملية جراحية.",
-          "src_ar": "في الجول",
-          "en": "Mahmoud El Khatib is recovering after undergoing surgery.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "مدرب باريس سان جيرمان لويس إنريكي يقول إن فريقه كان يتوقع مواجهة بالميراس، وإنه لن يدخل النهائي أمام صنداونز باعتباره الأفضل.",
-          "src_ar": "يلا كورة",
-          "en": "Paris Saint-Germain coach Luis Enrique says his team had expected to face Palmeiras and will not go into the final against Sundowns as the favourites.",
-          "src_en": "Yallakora"
+          "ar": "النادي الأهلي يتنازل عن الشكوى المقدمة ضد كريم حسن شحاتة لدى المجلس الأعلى لتنظيم الإعلام.",
+          "src_ar": "في الجول ويلا كورة",
+          "en": "Al Ahly withdraws its complaint against Karim Hassan Shehata filed with the Supreme Council for Media Regulation.",
+          "src_en": "FilGoal and Yallakora"
         }
       ]
     }
