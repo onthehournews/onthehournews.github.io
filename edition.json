@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-16T00:00",
+  "id": "2026-12-16T01:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر للطيران تستأنف رحلاتها إلى الدمام.",
+          "ar": "الرئيس المصري عبد الفتاح السيسي يقول إن بناء السدود على الأنهار العابرة للحدود يجب أن يلتزم بقواعد القانون.",
           "src_ar": "العربية مصر",
-          "en": "EgyptAir resumes its flights to Dammam.",
+          "en": "Egyptian President Abdel Fattah el-Sisi says building dams on transboundary rivers must comply with the rules of law.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وزير الخارجية الإيراني يقول إن العدوان والتدخلات الأميركية عرّضت الأمن والاستقرار في مضيق هرمز للخطر.",
+          "ar": "أمين مجلس الأمن القومي الإيراني يقول إن القوات الإيرانية تلقت أوامر وستنفذ المراحل المقبلة لكسر الحصار وفق جدول زمني، وإن خطوات ملموسة تُتخذ حالياً لكسر الحصار الأميركي.",
+          "src_ar": "الجزيرة والعربية بزنس",
+          "en": "Iran's Supreme National Security Council secretary says Iranian forces have received orders and will carry out the next stages to break the blockade according to a timetable, and that concrete steps are now being taken to break the US blockade.",
+          "src_en": "Al Jazeera and Al Arabiya Business"
+        },
+        {
+          "ar": "الرئيس الأوكراني فولوديمير زيلينسكي يقول إن روسيا لم تنفذ أي هجوم ناجح على الجبهة الأوكرانية في عام 2026.",
+          "src_ar": "رويترز العربية",
+          "en": "Ukrainian President Volodymyr Zelenskyy says Russia has not carried out any successful offensive on the Ukrainian front in 2026.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قناة المسيرة التابعة لجماعة الحوثي اليمنية تقول إن شخصين على الأقل قُتلا وأُصيب ثمانية آخرون جراء غارة سعودية على مركز طبي في مدينة المخا اليمنية.",
+          "src_ar": "رويترز العربية نقلاً عن قناة المسيرة",
+          "en": "Yemen's Houthi-run Al-Masirah channel says at least two people were killed and eight others wounded in a Saudi strike on a medical centre in the Yemeni city of Mokha.",
+          "src_en": "Reuters Arabic, citing Al-Masirah"
+        },
+        {
+          "ar": "مبعوث الإيغاد إلى السودان يقول إنهم يسعون لجلوس الأطراف إلى طاولة المفاوضات بالتنسيق مع الاتحاد الإفريقي.",
           "src_ar": "الجزيرة",
-          "en": "Iran's foreign minister says US aggression and interventions have endangered security and stability in the Strait of Hormuz.",
+          "en": "The IGAD envoy to Sudan says they are working to bring the parties to the negotiating table in coordination with the African Union.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قادة العالم يتصادمون بشأن إيران في قمة مجموعة العشرين، والرئيس الأميركي دونالد ترامب يدافع عن العقوبات والحصار البحري.",
-          "src_ar": "غلف نيوز",
-          "en": "World leaders clash over Iran at the G20 summit, and US President Donald Trump defends the sanctions and naval blockade.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "ويتكوف وكوشنر سيحضران عملية تبادل للأسرى بين روسيا وأوكرانيا في بيلاروسيا يوم الأربعاء.",
-          "src_ar": "سكاي نيوز عربية عاجل نقلاً عن أكسيوس",
-          "en": "Witkoff and Kushner will attend a prisoner exchange between Russia and Ukraine in Belarus on Wednesday.",
-          "src_en": "Sky News Arabia Breaking, citing Axios"
-        },
-        {
-          "ar": "انفجارات عنيفة في وسط العاصمة الأوكرانية كييف.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Violent explosions in central Kyiv, the Ukrainian capital.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "مناصرون لحزب الله يطلقون مفرقعات نارية باتجاه القوى الأمنية في محيط السراي الحكومي في بيروت، ويغلقون جسر الرينغ وطريق سليم سلام ويحرقون الإطارات.",
-          "src_ar": "الجزيرة",
-          "en": "Hezbollah supporters fire fireworks towards security forces near the Grand Serail in Beirut, and close the Ring bridge and Salim Salam road and burn tyres.",
-          "src_en": "Al Jazeera"
+          "ar": "جهاز مكافحة الإرهاب العراقي يحذر من الانسياق وراء أي دعوات تخرج عن قرار الدولة.",
+          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
+          "en": "Iraq's Counter-Terrorism Service warns against following any calls that go against the state's decision.",
+          "src_en": "Sky News Arabia Breaking and Al Jazeera"
         }
       ]
     },
@@ -54,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العقود الآجلة للخام الأميركي تهبط 1.44 دولار أو 1.86% لتسجل عند التسوية 76.08 دولاراً للبرميل، وخام برنت يهبط 1.61 دولار أو 1.9% ليسجل عند التسوية 83.17 دولاراً.",
-          "src_ar": "سي إن بي سي عربية والعربية بزنس",
-          "en": "US crude futures fall $1.44, or 1.86%, to settle at $76.08 a barrel, and Brent crude falls $1.61, or 1.9%, to settle at $83.17.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
+          "ar": "دبي تعزز زخمها السياحي، مع ارتفاع البحث عن الرحلات بنسبة 17.9% والحجوزات بنسبة 11.5% خلال أسبوع.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai strengthens its tourism momentum, with flight searches up 17.9% and bookings up 11.5% in a week.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "المغرب يوقع 4 اتفاقيات قروض بقيمة 500 مليون يورو (536 مليون دولار) مع بنك التنمية الألماني KfW.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Morocco signs four loan agreements worth €500 million ($536 million) with German development bank KfW.",
-          "src_en": "CNBC Arabia"
+          "ar": "أسعار المنتجين في الولايات المتحدة تتراجع على أساس شهري خلال نوفمبر، وسط انخفاض أسعار الطاقة.",
+          "src_ar": "رويترز العربية",
+          "en": "US producer prices fall on a monthly basis in November, amid declining energy prices.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يحصل على الموافقة على حضور 40 ألف مشجع أمام الرجاء في كأس الكونفدرالية.",
-          "src_ar": "يلا كورة",
-          "en": "Al Ahly obtain approval for 40,000 fans to attend the match against Raja in the Confederation Cup.",
-          "src_en": "Yallakora"
+          "ar": "سيراميكا كليوباترا يتعادل مع وادي دجلة بنتيجة 1-1 في الدوري المصري، ليتأجل الفوز الأول لمؤمن سليمان في الدوري.",
+          "src_ar": "في الجول",
+          "en": "Ceramica Cleopatra draw 1-1 with Wadi Degla in the Egyptian league, delaying Moamen Soliman's first league win.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "غابرييل جيسوس يقود هجوم برشلونة في التشكيل أمام ريال سرقسطة في كأس ملك إسبانيا.",
-          "src_ar": "في الجول",
-          "en": "Gabriel Jesus leads Barcelona's attack in the lineup against Real Zaragoza in the Copa del Rey.",
-          "src_en": "FilGoal"
+          "ar": "الاتحاد الإسباني يدين الهجوم على حافلة برشلونة قبل مواجهة ريال سرقسطة في كأس ملك إسبانيا، ويقول إنه يجب أن يسود الاحترام.",
+          "src_ar": "يلا كورة",
+          "en": "The Spanish federation condemns the attack on Barcelona's bus before the Copa del Rey match against Real Zaragoza, saying respect must prevail.",
+          "src_en": "Yallakora"
         }
       ]
     }
