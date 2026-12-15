@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-15T06:00",
+  "id": "2026-12-15T07:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يلتقي عددا من رؤساء وفود الدول المشاركة في قمة مجموعة العشرين في ميامي.",
-          "src_ar": "رئاسة الجمهورية",
-          "en": "President Abdel Fattah el-Sisi meets a number of heads of delegations taking part in the G20 summit in Miami.",
-          "src_en": "Egyptian Presidency"
+          "ar": "القيادة المركزية الأميركية تنفي اصطدام سفن بألغام في مضيق هرمز، وتؤكد تسيير دوريات متواصلة وتأمين العبور.",
+          "src_ar": "الجزيرة",
+          "en": "US Central Command denies that ships hit mines in the Strait of Hormuz and confirms it is running continuous patrols and securing passage.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مسؤول أمني إيراني كبير يقول إن إيران أصدرت أوامر تهدف إلى كسر الحصار البحري الأميركي.",
-          "src_ar": "رويترز",
-          "en": "A top Iranian security official says Iran has issued orders aimed at breaking the US naval blockade.",
-          "src_en": "Reuters"
+          "ar": "الرئيس الكولومبي يطالب بحماية المواطنين والتواصل مع دول الجوار بعد زلزال بقوة 7.3 درجات ضرب منطقة لافلوريدا.",
+          "src_ar": "الجزيرة",
+          "en": "Colombia's president calls for protecting citizens and contacting neighbouring countries after a 7.3-magnitude earthquake struck the La Florida area.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مهرجان الشيخ زايد في أبوظبي يعد باحتفال استثنائي برأس السنة يتضمن عروض طائرات مسيرة.",
+          "ar": "مقتل 5 أشخاص في قصف جوي ومدفعي إسرائيلي على خان يونس وغزة.",
+          "src_ar": "الجزيرة",
+          "en": "Five people are killed in Israeli air and artillery shelling on Khan Younis and Gaza.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قوات الاحتلال تعتقل مراسل الجزيرة ليث جعار من منزله في بلدة علار شمال طولكرم بالضفة الغربية.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli occupation forces arrest Al Jazeera correspondent Laith Jaar from his home in the town of Alar, north of Tulkarm in the West Bank.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "برواز دبي يستعد لاحتفال ليلة رأس السنة 2027 بأكبر عرض للألعاب النارية والطائرات المسيرة والليزر.",
           "src_ar": "جلف نيوز",
-          "en": "Abu Dhabi's Sheikh Zayed Festival promises a spectacular New Year celebration featuring drone shows.",
+          "en": "Dubai Frame is preparing for New Year's Eve 2027 with its biggest fireworks, drone and laser show.",
           "src_en": "Gulf News"
-        },
-        {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن إنهاء الحرب بين روسيا وأوكرانيا يتطلب تعاون الطرفين.",
-          "src_ar": "رويترز العربية",
-          "en": "US President Donald Trump says ending the war between Russia and Ukraine requires cooperation from both sides.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "الجيش الإسرائيلي يقول إنه نفذ غارة في منطقة البقاع بلبنان بعد رصد نشاط لعناصر تابعين لحزب الله.",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli military says it carried out a raid in Lebanon's Bekaa region after spotting activity by Hezbollah members.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الرئيسة الفنزويلية المؤقتة ديلسي رودريغيز تقول إن العفو يشمل أكثر من 300 شخص رهن الاحتجاز.",
-          "src_ar": "الجزيرة",
-          "en": "Venezuela's interim president Delcy Rodriguez says an amnesty covers more than 300 people in detention.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن الولايات المتحدة تعمل على اتفاق لإرسال النفط إلى الصين.",
-          "src_ar": "رويترز",
-          "en": "US President Donald Trump says the United States is working on a deal to send oil to China.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قطاع الإسكان في الولايات المتحدة يشهد حالة ركود، إذ يفوق عدد البائعين عدد المشترين في أكبر فارق منذ بدء شركة ريدفين تسجيل البيانات عام 2013.",
+          "ar": "الودائع الدولارية في البنوك المصرية ترتفع 16 مليار دولار خلال 11 شهرا.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The US housing sector is in a slump, with sellers outnumbering buyers by the widest gap since Redfin began recording data in 2013.",
+          "en": "Dollar deposits at Egyptian banks rise by $16 billion over 11 months.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "صادرات الصناعة التقليدية المغربية تسجل نموا بثلاثة أضعاف بين عامي 2015 و2025 وتصل إلى 122 بلدا.",
-          "src_ar": "الجزيرة",
-          "en": "Morocco's traditional-industry exports grow threefold between 2015 and 2025, reaching 122 countries.",
-          "src_en": "Al Jazeera"
+          "ar": "أسعار النفط تتراجع مع طغيان مخاوف فائض المعروض العالمي في عام 2027.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oil prices fall as fears of a global supply surplus in 2027 dominate.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "طيران الإمارات يوظف طيارين لأسطوليه من طرازي A350 وA380 مع توسع شبكة الشركة التي تتخذ دبي مقرا لها.",
+          "src_ar": "جلف نيوز",
+          "en": "Emirates is hiring pilots for its A350 and A380 fleets as the Dubai-based airline expands its network.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -78,9 +72,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر بالزمالك يقول إن عبد الناصر محمد يتعرض لحملات ممنهجة، وإن النادي سيستأنف أي قرار ضده.",
+          "ar": "حسين عبد اللطيف يعلن رحيله عن منتخب مصر مواليد 2009.",
           "src_ar": "يلا كورة",
-          "en": "A Zamalek source says Abdel Nasser Mohamed is facing systematic campaigns and that the club will appeal any decision against him.",
+          "en": "Hussein Abdel Latif announces his departure from Egypt's 2009-born national team.",
           "src_en": "Yallakora"
         }
       ]
