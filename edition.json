@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-15T14:00",
+  "id": "2026-12-15T15:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اتفاق بين مصر وسوريا لتعزيز النقل الجوي وتوسيع الرحلات بين البلدين.",
+          "ar": "طفل يبلغ من العمر 11 عاماً يغادر مستشفى مجدي يعقوب للقلب بأسوان بحالة صحية جيدة بعد نجاح عملية زرع قلب له.",
           "src_ar": "العربية مصر",
-          "en": "An agreement between Egypt and Syria to enhance air transport and expand flights between the two countries.",
+          "en": "An 11-year-old child leaves the Magdi Yacoub Heart Hospital in Aswan in good health after a successful heart transplant operation.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "نائب وزير الخارجية الإيراني يقول إن إغلاق مضيق هرمز كان رداً على العدوان الأميركي الإسرائيلي، وإنه لا يمكن تجاهل أمن إيران.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's deputy foreign minister says closing the Strait of Hormuz was a response to the US-Israeli aggression, and that Iran's security cannot be ignored.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "عبدالله بن زايد يشهد احتفال وزارة الخارجية بعيد الاتحاد الـ55.",
+          "ar": "المجلس التنفيذي لإمارة الشارقة، برئاسة ولي العهد، يصدر قراراً بتنظيم منشآت الأمن الخاصة ويستعرض مؤشرات التأمين الصحي في الإمارة.",
           "src_ar": "وام",
-          "en": "Abdullah bin Zayed attends the Ministry of Foreign Affairs celebration of the 55th Eid Al Etihad.",
+          "en": "The Sharjah Executive Council, chaired by the Crown Prince, issues a decision regulating private security facilities and reviews health insurance indicators in the emirate.",
           "src_en": "WAM"
         },
         {
-          "ar": "عمدة موسكو يقول إن الدفاعات الجوية اعترضت 27 مسيرة أوكرانية فوق العاصمة.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "Moscow's mayor says air defences intercepted 27 Ukrainian drones over the capital.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "وكالة الأنباء البيلاروسية الرسمية «بيلتا» تنشر مشاهد قالت إنها توثق هبوط أول طائرة تقل أسرى حرب أوكرانيين.",
+          "src_ar": "الجزيرة",
+          "en": "Belarus's official Belta news agency publishes footage it says documents the landing of the first plane carrying Ukrainian prisoners of war.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "مسؤولة السياسة الخارجية بالاتحاد الأوروبي تقول إن سياسات الاستيطان والضم بالضفة الغربية تجعل حل الدولتين مستحيلاً، وتطالب إسرائيل بإلغاء مخططاتها للاستيلاء على أراضي رأس العوجا بالضفة الغربية.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية - عاجل",
-          "en": "The EU foreign policy chief says settlement and annexation policies in the West Bank make the two-state solution impossible, and calls on Israel to cancel its plans to seize land in Ras al-Auja in the West Bank.",
-          "src_en": "Al Jazeera and Sky News Arabia Breaking"
+          "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن زورقاً صغيراً مجهولاً اقترب من سفينة شحن على بعد 98 ميلاً قبالة اليمن.",
+          "src_ar": "رويترز العربية",
+          "en": "The UK Maritime Trade Operations says a small unknown boat approached a cargo ship 98 miles off Yemen.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "الحوثيون يقولون إن حصيلة الغارات الجوية خلال 24 ساعة بلغت 174 غارة، وهي الأعلى منذ أغسطس الماضي.",
+          "src_ar": "الجزيرة",
+          "en": "The Houthis say the tally of airstrikes over 24 hours reached 174, the highest since last August.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اقتصاد مصر ينمو بنسبة 5.8% على أساس سنوي في الربع الأول من العام المالي 2026/2027، مدعوماً بقطاعي الصناعات التحويلية غير البترولية والاتصالات.",
+          "ar": "وزارة الصناعة المصرية تعلن إطلاق تمويل ميسر لتركيب محطات طاقة شمسية بفائدة 14% لمدة 5 سنوات.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's economy grows by 5.8% year on year in the first quarter of fiscal year 2026/2027, supported by the non-oil manufacturing and telecommunications sectors.",
+          "en": "Egypt's Ministry of Industry announces the launch of concessional financing for installing solar power stations at 14% interest over 5 years.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "شركة «الدار» الإماراتية تطور مشروعاً متعدد الاستخدامات في دبي بقيمة تتجاوز 30 مليار درهم.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "UAE company Aldar is developing a mixed-use project in Dubai worth more than 30 billion dirhams.",
-          "src_en": "CNBC Arabia"
+          "ar": "مسح «إس إن بي كابيتال» يظهر أن 41% من المستثمرين يتوقعون تحسن معنويات السوق السعودية خلال الربع الأول من 2027، و44% يتوقعون ارتفاع مؤشرها بنهاية 2026.",
+          "src_ar": "العربية Business",
+          "en": "An SNB Capital survey shows 41% of investors expect Saudi market sentiment to improve in the first quarter of 2027, and 44% expect its index to rise by the end of 2026.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "شركة «إنفيديا» تحصل على تراخيص لبيع رقائق H200 في الصين، لكن من دون مبيعات حتى الآن، بحسب رئيسها التنفيذي جنسن هوانغ.",
-          "src_ar": "العربية Business وسي إن بي سي عربية",
-          "en": "Nvidia obtains licences to sell H200 chips in China, but with no sales so far, according to its CEO Jensen Huang.",
-          "src_en": "Al Arabiya Business and CNBC Arabia"
+          "ar": "هيئة المنافسة الفرنسية تفرض غرامة قدرها 228 مليون يورو على شركة «ميتا» بسبب إساءة استخدام موقعها المهيمن في سوق الإعلانات الرقمية في فرنسا.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "France's competition authority imposes a 228 million euro fine on Meta for abusing its dominant position in France's digital advertising market.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "نادي الاتحاد يفتح الباب أمام رحيل محترفه بعد صفقة لم تحقق النجاح.",
+          "ar": "مصدر يقول إن عقوبة عبد الناصر محمد لم تُحدد بعد.",
           "src_ar": "يلا كورة",
-          "en": "Al Ittihad opens the door to the departure of its foreign player after a deal that did not succeed.",
+          "en": "A source says Abdel Nasser Mohamed's punishment has not yet been determined.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "محمد سعيد «مكرونة» يقول إن قلة أعداد جمهور الزمالك كانت في صالح فريقه.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Said 'Makarona' says the small number of Zamalek fans was in his team's favour.",
-          "src_en": "FilGoal"
+          "ar": "تقرير تركي يكشف موعداً مبدئياً لعودة محمد صلاح للمشاركة في المباريات.",
+          "src_ar": "يلا كورة",
+          "en": "A Turkish report reveals a preliminary date for Mohamed Salah's return to playing matches.",
+          "src_en": "Yallakora"
         }
       ]
     }
