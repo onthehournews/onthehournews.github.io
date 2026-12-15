@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-15T18:00",
+  "id": "2026-12-15T19:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شرم الشيخ تستقبل أول رحلة طيران مباشرة من مدينة كوبنهاغن الدنماركية.",
-          "src_ar": "العربية مصر",
-          "en": "Sharm El Sheikh receives the first direct flight from the Danish city of Copenhagen.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "رئيس الوزراء مصطفى مدبولي يقول إن مصر تستضيف دورة الألعاب الأفريقية 2027 ببنية رياضية أحدث وخبرة أكبر، خلال مراسم الإعلان عن الشعار والتميمة.",
+          "src_ar": "العربية مصر ويلا كورة",
+          "en": "Prime Minister Mostafa Madbouly says Egypt will host the 2027 African Games with newer sports infrastructure and greater experience, during the ceremony unveiling the logo and mascot.",
+          "src_en": "Al Arabiya Egypt and Yallakora"
         },
         {
-          "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن إيران مستعدة للتفاوض على برنامجها النووي السلمي فقط، وإنها لن تتفاوض على قدراتها الدفاعية والصاروخية.",
-          "src_ar": "العربية عاجل والجزيرة عاجل",
-          "en": "Iranian Foreign Minister Abbas Araghchi says Iran is ready to negotiate only over its peaceful nuclear programme, and will not negotiate over its defence and missile capabilities.",
-          "src_en": "Al Arabiya Breaking and Al Jazeera Breaking"
+          "ar": "عجمان تنهي الدفع النقدي في جميع خطوط الحافلات المحلية اعتباراً من 15 يناير 2027، مع التحول إلى البطاقات والمحافظ الرقمية.",
+          "src_ar": "غلف نيوز",
+          "en": "Ajman will end cash payments on all local bus routes from 15 January 2027, moving to cards and digital wallets.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "ضباب كثيف على مناطق متفرقة من دولة الإمارات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dense fog covers scattered areas of the UAE.",
-          "src_en": "Emirates Today"
+          "ar": "خالد بن محمد بن زايد يزور الفرع الجديد للعلامة الإماراتية «سادل» في مدينة ميامي الأمريكية.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Khaled bin Mohammed bin Zayed visits the new Miami branch of the Emirati brand Saddle.",
+          "src_en": "WAM"
         },
         {
-          "ar": "الرئيس اللبناني جوزيف عون يقول إن لا أحد يريد الحرب في لبنان، وإن حصر السلاح بيد الدولة قرار لا رجعة فيه.",
-          "src_ar": "الجزيرة عاجل والعربية عاجل",
-          "en": "Lebanese President Joseph Aoun says no one wants war in Lebanon, and that restricting weapons to the state is an irreversible decision.",
-          "src_en": "Al Jazeera Breaking and Al Arabiya Breaking"
-        },
-        {
-          "ar": "الجيش الإسرائيلي يعلن اعتراض صاروخ أُطلق من اليمن.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "The Israeli army announces it intercepted a missile launched from Yemen.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "الجيش السوداني يعلن السيطرة على منطقة جديدة في كردفان، ومقتل مدنيين في قصف لقوات الدعم السريع على الفاشر.",
-          "src_ar": "الجزيرة عاجل والعربية عاجل",
-          "en": "The Sudanese army announces it has taken control of a new area in Kordofan, and civilians were killed in Rapid Support Forces shelling of El Fasher.",
-          "src_en": "Al Jazeera Breaking and Al Arabiya Breaking"
+          "ar": "رئيس نادي الأسير الفلسطيني عبد الله الزغاري يقول إن قوات الاحتلال اعتقلت 400 فلسطيني في الضفة الغربية والقدس.",
+          "src_ar": "الجزيرة",
+          "en": "The head of the Palestinian Prisoners' Club, Abdullah al-Zaghari, says Israeli forces arrested 400 Palestinians in the West Bank and Jerusalem.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,16 +42,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مؤشر أسعار المنتجين في الولايات المتحدة يرتفع 0.1% في أكتوبر على أساس شهري، مقابل توقعات بارتفاعه 0.3%.",
-          "src_ar": "العربية Business وسي إن بي سي عربية",
-          "en": "The US producer price index rose 0.1% in October month on month, against expectations of a 0.3% rise.",
-          "src_en": "Al Arabiya Business and CNBC Arabia"
+          "ar": "ليبيا تعلّق العمليات في 4 موانئ لتصدير النفط بسبب سوء الأحوال الجوية، منها رأس لانوف والزويتينة.",
+          "src_ar": "العربية Business ورويترز العربية",
+          "en": "Libya suspends operations at four oil export terminals due to bad weather, including Ras Lanuf and Zueitina.",
+          "src_en": "Al Arabiya Business and Reuters Arabic"
         },
         {
-          "ar": "أنغولا توافق على استحواذ قطر للطاقة على 27.5% من المنطقة 28.",
-          "src_ar": "العربية Business",
-          "en": "Angola approves QatarEnergy's acquisition of 27.5% of Block 28.",
-          "src_en": "Al Arabiya Business"
+          "ar": "عجز ميزان المدفوعات في لبنان يبلغ 2.64 مليار دولار في الأشهر العشرة الأولى.",
+          "src_ar": "الجزيرة",
+          "en": "Lebanon's balance-of-payments deficit reaches $2.64 billion in the first ten months.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "بنك الاحتياطي الأسترالي يبيع نحو 36 طناً مترياً من الذهب، أي ما يقرب من نصف احتياطياته.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The Reserve Bank of Australia sells about 36 metric tonnes of gold, nearly half of its reserves.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لامين يامال يحطم الرقم القياسي ويصبح الأعلى قيمة في تاريخ كرة القدم.",
+          "ar": "مصدر في اتحاد الكرة يقول إن الاتحاد استقر على مشاركة الأهلي في كأس السوبر المصري بصفته حامل اللقب.",
+          "src_ar": "في الجول ويلا كورة",
+          "en": "A source at the Egyptian Football Association says the association has settled on Al Ahly taking part in the Egyptian Super Cup as title holders.",
+          "src_en": "FilGoal and Yallakora"
+        },
+        {
+          "ar": "تشيلسي يدخل في مفاوضات لضم فودين.",
           "src_ar": "يلا كورة",
-          "en": "Lamine Yamal breaks the record to become the most valuable player in football history.",
+          "en": "Chelsea enter negotiations to sign Foden.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "الاتحاد الأوروبي لكرة القدم يتحرك لحماية اللاعبين من ضغط المباريات، مع 3 أسابيع إجازة ويوم راحة أسبوعي.",
-          "src_ar": "يلا كورة",
-          "en": "UEFA moves to protect players from fixture congestion, with three weeks of holiday and a weekly rest day.",
-          "src_en": "Yallakora"
+          "ar": "إثيوبيا تنفي سحب ملف استضافة كأس الأمم الأفريقية 2028.",
+          "src_ar": "في الجول ويلا كورة",
+          "en": "Ethiopia denies withdrawing its bid to host the 2028 Africa Cup of Nations.",
+          "src_en": "FilGoal and Yallakora"
         }
       ]
     }
