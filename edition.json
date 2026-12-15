@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-15T13:00",
+  "id": "2026-12-15T14:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يشارك في حفل الاستقبال الرسمي الذي عقده الرئيس الأميركي دونالد ترامب.",
-          "src_ar": "رئاسة الجمهورية المصرية",
-          "en": "President Abdel Fattah El-Sisi participates in the official reception hosted by US President Donald Trump.",
-          "src_en": "Egyptian Presidency"
+          "ar": "اتفاق بين مصر وسوريا لتعزيز النقل الجوي وتوسيع الرحلات بين البلدين.",
+          "src_ar": "العربية مصر",
+          "en": "An agreement between Egypt and Syria to enhance air transport and expand flights between the two countries.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "هيئة بحرية بريطانية تفيد بتعرض ناقلة غاز لضربة بمقذوف مجهول غرب خصب في عُمان داخل مضيق هرمز أمس.",
+          "ar": "نائب وزير الخارجية الإيراني يقول إن إغلاق مضيق هرمز كان رداً على العدوان الأميركي الإسرائيلي، وإنه لا يمكن تجاهل أمن إيران.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's deputy foreign minister says closing the Strait of Hormuz was a response to the US-Israeli aggression, and that Iran's security cannot be ignored.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "عبدالله بن زايد يشهد احتفال وزارة الخارجية بعيد الاتحاد الـ55.",
+          "src_ar": "وام",
+          "en": "Abdullah bin Zayed attends the Ministry of Foreign Affairs celebration of the 55th Eid Al Etihad.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "عمدة موسكو يقول إن الدفاعات الجوية اعترضت 27 مسيرة أوكرانية فوق العاصمة.",
           "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "A British maritime authority reports that a gas tanker was hit by an unknown projectile west of Khasab in Oman, inside the Strait of Hormuz, yesterday.",
+          "en": "Moscow's mayor says air defences intercepted 27 Ukrainian drones over the capital.",
           "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "هيئة شؤون الأسرى ونادي الأسير يفيدان باستشهاد عبد الكريم سقا إثر ضربه من قبل الاحتلال بعد اعتقاله من منزله.",
-          "src_ar": "الجزيرة",
-          "en": "The Commission of Detainees' Affairs and the Palestinian Prisoners Club report the death of Abdel Karim Saqa after he was beaten by Israeli forces following his arrest from his home.",
-          "src_en": "Al Jazeera"
+          "ar": "مسؤولة السياسة الخارجية بالاتحاد الأوروبي تقول إن سياسات الاستيطان والضم بالضفة الغربية تجعل حل الدولتين مستحيلاً، وتطالب إسرائيل بإلغاء مخططاتها للاستيلاء على أراضي رأس العوجا بالضفة الغربية.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية - عاجل",
+          "en": "The EU foreign policy chief says settlement and annexation policies in the West Bank make the two-state solution impossible, and calls on Israel to cancel its plans to seize land in Ras al-Auja in the West Bank.",
+          "src_en": "Al Jazeera and Sky News Arabia Breaking"
         }
       ]
     },
@@ -36,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مسؤول يقول إن شركة «أباتشي» الأميركية تستهدف إضافة نحو 60 مليون قدم مكعبة يومياً إلى إنتاجها من الغاز الطبيعي في مصر، وتسعى لربط 3 آبار بالإنتاج في حقلي «السلام» و«طارق» بالصحراء الغربية غرب وادي النيل.",
+          "ar": "اقتصاد مصر ينمو بنسبة 5.8% على أساس سنوي في الربع الأول من العام المالي 2026/2027، مدعوماً بقطاعي الصناعات التحويلية غير البترولية والاتصالات.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "An official says US company Apache targets adding about 60 million cubic feet per day to its natural gas production in Egypt, and seeks to tie 3 wells into production at the Salam and Tarek fields in the Western Desert, west of the Nile Valley.",
+          "en": "Egypt's economy grows by 5.8% year on year in the first quarter of fiscal year 2026/2027, supported by the non-oil manufacturing and telecommunications sectors.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "شركة «إي فاينانس» للاستثمارات المالية والرقمية المصرية تعلن توزيع كوبون نقدي بقيمة 0.114 جنيه للسهم.",
+          "ar": "شركة «الدار» الإماراتية تطور مشروعاً متعدد الاستخدامات في دبي بقيمة تتجاوز 30 مليار درهم.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Egypt's e-finance for Financial and Digital Investments announces a cash coupon distribution of 0.114 pounds per share.",
+          "en": "UAE company Aldar is developing a mixed-use project in Dubai worth more than 30 billion dirhams.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "البنك المركزي العراقي يصدر تحذيراً جديداً بسبب الجوائز الاحتيالية.",
-          "src_ar": "العربية Business",
-          "en": "Iraq's central bank issues a new warning over fraudulent prizes.",
-          "src_en": "Al Arabiya Business"
+          "ar": "شركة «إنفيديا» تحصل على تراخيص لبيع رقائق H200 في الصين، لكن من دون مبيعات حتى الآن، بحسب رئيسها التنفيذي جنسن هوانغ.",
+          "src_ar": "العربية Business وسي إن بي سي عربية",
+          "en": "Nvidia obtains licences to sell H200 chips in China, but with no sales so far, according to its CEO Jensen Huang.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         }
       ]
     },
@@ -60,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "نيمار يحسم مصيره مع سانتوس باتفاق على البقاء حتى عام 2027.",
-          "src_ar": "في الجول",
-          "en": "Neymar settles his future with Santos with an agreement to stay until 2027.",
-          "src_en": "FilGoal"
+          "ar": "نادي الاتحاد يفتح الباب أمام رحيل محترفه بعد صفقة لم تحقق النجاح.",
+          "src_ar": "يلا كورة",
+          "en": "Al Ittihad opens the door to the departure of its foreign player after a deal that did not succeed.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "ليفربول يبدأ محادثات تجديد عقد فان دايك.",
-          "src_ar": "يلا كورة",
-          "en": "Liverpool begins talks to renew Van Dijk's contract.",
-          "src_en": "Yallakora"
+          "ar": "محمد سعيد «مكرونة» يقول إن قلة أعداد جمهور الزمالك كانت في صالح فريقه.",
+          "src_ar": "في الجول",
+          "en": "Mohamed Said 'Makarona' says the small number of Zamalek fans was in his team's favour.",
+          "src_en": "FilGoal"
         }
       ]
     }
