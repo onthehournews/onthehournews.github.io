@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-15T07:00",
+  "id": "2026-12-15T08:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "القيادة المركزية الأميركية تنفي اصطدام سفن بألغام في مضيق هرمز، وتؤكد تسيير دوريات متواصلة وتأمين العبور.",
-          "src_ar": "الجزيرة",
-          "en": "US Central Command denies that ships hit mines in the Strait of Hormuz and confirms it is running continuous patrols and securing passage.",
-          "src_en": "Al Jazeera"
+          "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول إن تعافي إنتاج النفط في منطقة الخليج كشف حدود قدرة إيران على اتخاذ أسواق الطاقة العالمية رهينة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US Treasury Secretary Scott Bessent says the recovery of Gulf oil production has revealed the limits of Iran's ability to hold global energy markets hostage.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الرئيس الكولومبي يطالب بحماية المواطنين والتواصل مع دول الجوار بعد زلزال بقوة 7.3 درجات ضرب منطقة لافلوريدا.",
-          "src_ar": "الجزيرة",
-          "en": "Colombia's president calls for protecting citizens and contacting neighbouring countries after a 7.3-magnitude earthquake struck the La Florida area.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مقتل 5 أشخاص في قصف جوي ومدفعي إسرائيلي على خان يونس وغزة.",
-          "src_ar": "الجزيرة",
-          "en": "Five people are killed in Israeli air and artillery shelling on Khan Younis and Gaza.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قوات الاحتلال تعتقل مراسل الجزيرة ليث جعار من منزله في بلدة علار شمال طولكرم بالضفة الغربية.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli occupation forces arrest Al Jazeera correspondent Laith Jaar from his home in the town of Alar, north of Tulkarm in the West Bank.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "برواز دبي يستعد لاحتفال ليلة رأس السنة 2027 بأكبر عرض للألعاب النارية والطائرات المسيرة والليزر.",
+          "ar": "إغلاق طريق دبي العين باتجاه أبوظبي.",
           "src_ar": "جلف نيوز",
-          "en": "Dubai Frame is preparing for New Year's Eve 2027 with its biggest fireworks, drone and laser show.",
+          "en": "The Dubai–Al Ain Road is closed towards Abu Dhabi.",
           "src_en": "Gulf News"
+        },
+        {
+          "ar": "الرئيس الروسي فلاديمير بوتين يقول إن الأراضي التي تسيطر عليها روسيا جزء من روسيا الاتحادية وإن موسكو لن تتنازل عنها، وإن على أوكرانيا أن تصبح دولة محايدة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Russian President Vladimir Putin says the territories controlled by Russia are part of the Russian Federation and Moscow will not give them up, and that Ukraine must become a neutral state.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قتيل و15 مصابا في أوكرانيا وقتيلان في روسيا جراء هجمات متبادلة بين الجانبين.",
+          "src_ar": "الجزيرة",
+          "en": "One person is killed and 15 wounded in Ukraine and two are killed in Russia in reciprocal attacks between the two sides.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مصابان في قصف إسرائيلي على خيمة نازحين بمنطقة الأمل شمالي مدينة خان يونس في قطاع غزة.",
+          "src_ar": "الجزيرة",
+          "en": "Two people are wounded in Israeli shelling on a displaced people's tent in the Al-Amal area north of Khan Younis in the Gaza Strip.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "شهود عيان يقولون إن مستوطنين هاجموا فلسطينيين في حي بطن الهوى ببلدة سلوان في القدس المحتلة، واعتدوا على فلسطينيين في الخليل بالضفة الغربية المحتلة.",
+          "src_ar": "الجزيرة",
+          "en": "Eyewitnesses say settlers attacked Palestinians in the Batn al-Hawa neighbourhood of Silwan in occupied Jerusalem and assaulted Palestinians in Hebron in the occupied West Bank.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الودائع الدولارية في البنوك المصرية ترتفع 16 مليار دولار خلال 11 شهرا.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Dollar deposits at Egyptian banks rise by $16 billion over 11 months.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أسعار النفط تتراجع مع طغيان مخاوف فائض المعروض العالمي في عام 2027.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices fall as fears of a global supply surplus in 2027 dominate.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "طيران الإمارات يوظف طيارين لأسطوليه من طرازي A350 وA380 مع توسع شبكة الشركة التي تتخذ دبي مقرا لها.",
-          "src_ar": "جلف نيوز",
-          "en": "Emirates is hiring pilots for its A350 and A380 fleets as the Dubai-based airline expands its network.",
-          "src_en": "Gulf News"
+          "ar": "الرئيسة المكسيكية كلاوديا شينبوم تقول إن المكسيك والولايات المتحدة لن توقعا اتفاقا تجاريا في قمة مجموعة العشرين.",
+          "src_ar": "رويترز العربية",
+          "en": "Mexican President Claudia Sheinbaum says Mexico and the United States will not sign a trade agreement at the G20 summit.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -72,9 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حسين عبد اللطيف يعلن رحيله عن منتخب مصر مواليد 2009.",
+          "ar": "هال سيتي يفوز على توتنهام بهدفين في الدوري الإنجليزي، بمشاركة محدودة لعمر مرموش.",
           "src_ar": "يلا كورة",
-          "en": "Hussein Abdel Latif announces his departure from Egypt's 2009-born national team.",
+          "en": "Hull City beat Tottenham 2-0 in the Premier League, with limited participation from Omar Marmoush.",
           "src_en": "Yallakora"
         }
       ]
