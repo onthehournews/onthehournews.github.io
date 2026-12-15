@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-16T03:00",
+  "id": "2026-12-16T04:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول للرئيس المصري عبد الفتاح السيسي عقب انتهاء كلمته في الجلسة العامة الثانية بقمة مجموعة العشرين: «شكراً جزيلاً.. أنت جنرال حقيقي عظيم».",
+          "ar": "مصر ترفع أسعار الوقود للدراجات النارية.",
           "src_ar": "العربية مصر",
-          "en": "US President Donald Trump tells Egyptian President Abdel Fattah el-Sisi after his speech at the G20 summit's second plenary session: \"Thank you very much.. you are a truly great general.\"",
+          "en": "Egypt raises fuel prices for motorcycles.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "محافظة الوادي الجديد في مصر تعلن تشكيل لجنة علمية بالتنسيق مع جامعة الوادي الجديد لمعاينة الفالق الأرضي الذي رُصد بقرية الصحوة التابعة لمركز الداخلة، وتحديد طبيعته وأسباب حدوثه ومدى تأثيره.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's New Valley governorate announces a scientific committee, in coordination with New Valley University, to inspect the ground fault detected in Al-Sahwa village in Dakhla, and determine its nature, causes and impact.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إن إيران تريد عقد صفقة قوية، وإنها لن تمتلك سلاحاً نووياً أبداً.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "US President Donald Trump says Iran wants to make a strong deal and will never possess a nuclear weapon.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "سائقون في دبي قد يتمكنون قريباً من تجديد رخصة القيادة من المنزل عبر فحص نظر يعمل بالذكاء الاصطناعي من خلال تطبيق هيئة الطرق والمواصلات، بما يلغي الحاجة إلى زيارة مراكز البصريات.",
-          "src_ar": "غلف نيوز",
-          "en": "Dubai motorists may soon renew their driving licence from home with an AI-powered eye test via the RTA app, eliminating trips to optical centres.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إنه اتصل بالرئيس الروسي فلاديمير بوتين وتواصل مع أوكرانيا، واتفقوا على وقف إطلاق النار أيام 24 و25 و26 ديسمبر، وإن روسيا وأوكرانيا استجابتا لدعوته إلى تمديد وقف إطلاق النار خلال فترة أعياد الميلاد.",
+          "ar": "وزير الدفاع الأميركي بيت هيغسيث يعلن تنفيذ ضربات على أهداف في إيران.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump says he called Russian President Vladimir Putin and contacted Ukraine, and they agreed on a ceasefire on 24, 25 and 26 December, and that Russia and Ukraine responded to his call to extend the ceasefire over the Christmas period.",
+          "en": "US Secretary of Defense Pete Hegseth announces strikes on targets in Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "محكمة الاستئناف التونسية تصدر حكماً ابتدائياً بالسجن المؤبد على زعيم حركة النهضة راشد الغنوشي.",
+          "ar": "وسائل إعلام تابعة لأنصار الله الحوثيين تقول إن غارات جوية استهدفت العاصمة اليمنية صنعاء.",
           "src_ar": "الجزيرة",
-          "en": "Tunisia's Court of Appeal issues an initial ruling sentencing Ennahda movement leader Rached Ghannouchi to life imprisonment.",
+          "en": "Media affiliated with the Houthi Ansar Allah movement say airstrikes targeted the Yemeni capital, Sanaa.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تحذير من مواقع إلكترونية مزيفة تنتحل صفة جهات رسمية في الدولة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A warning has been issued about fake websites impersonating official entities in the country.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "الاتحاد الأوروبي يعلن حزمة عقوبات جديدة على روسيا.",
+          "src_ar": "الجزيرة",
+          "en": "The European Union announces a new package of sanctions on Russia.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الرئيس الفرنسي إيمانويل ماكرون يعلن أن فرنسا ستعترف بدولة فلسطين خلال مؤتمر دولي يعقد في نيويورك.",
+          "src_ar": "الجزيرة",
+          "en": "French President Emmanuel Macron announces that France will recognise the State of Palestine during an international conference to be held in New York.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مبيعات المنازل القائمة في الولايات المتحدة تتراجع بنسبة 14.7% في نوفمبر إلى أدنى مستوى منذ يوليو 2010، وفق الرابطة الوطنية للوسطاء العقاريين.",
-          "src_ar": "CNBC عربية",
-          "en": "Existing home sales in the United States fall 14.7% in November to their lowest level since July 2010, according to the National Association of Realtors.",
-          "src_en": "CNBC Arabia"
+          "ar": "البنك المركزي المصري يعلن تفاصيل مبادرة «شمس الصناعة»، التي توفر تمويلات بقيمة 12.5 مليار جنيه للقطاع الخاص الصناعي لإنشاء محطات الطاقة الشمسية، تغطي 70% من التكلفة الاستثمارية مقابل مساهمة المطور بنسبة 30% على الأقل، وبحد أقصى للتمويل 100 مليون جنيه للعميل.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's central bank announces details of the \"Shams Al-Sinaa\" initiative, providing 12.5 billion pounds in financing to the private industrial sector to build solar power stations, covering 70% of the investment cost against a developer contribution of at least 30%, with maximum financing of 100 million pounds per client.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إن أسعار الفائدة في الولايات المتحدة ينبغي أن تكون الأدنى في العالم، وإن خفضها بمقدار نقطة مئوية واحدة يوفر 650 مليار دولار ويحمي مئات الآلاف من الوظائف.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump says interest rates in the United States should be the lowest in the world, and that cutting them by one percentage point would save 650 billion dollars and protect hundreds of thousands of jobs.",
-          "src_en": "Al Jazeera"
+          "ar": "جون وليامز، رئيس بنك الاحتياطي الاتحادي في نيويورك، يقول إنه يتوقع مزيداً من تشديد السياسة النقدية في عام 2027.",
+          "src_ar": "رويترز العربية",
+          "en": "John Williams, president of the Federal Reserve Bank of New York, says he expects further monetary policy tightening in 2027.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "برشلونة يُقصي ريال سرقسطة من كأس ملك إسبانيا رغم اللعب بعشرة لاعبين.",
+          "ar": "مصدر يقول إن محمد صلاح خارج مواجهة النجم الأحمر، مع محاولات للحاق بمباراة كوجالي.",
           "src_ar": "يلا كورة",
-          "en": "Barcelona eliminate Real Zaragoza from the Copa del Rey despite playing with ten men.",
+          "en": "A source says Mohamed Salah is out of the Red Star match, with attempts being made for him to be fit for the Kocaeli match.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "مانشستر سيتي ينتصر على برادفورد سيتي بخماسية دون رد ويتأهل إلى نصف نهائي كأس الرابطة الإنجليزية.",
-          "src_ar": "في الجول ويلا كورة",
-          "en": "Manchester City beat Bradford City 5-0 to reach the semi-finals of the English League Cup.",
-          "src_en": "FilGoal and Yallakora"
+          "ar": "الزمالك يوضح موقفه من تغيير نظام كأس السوبر المصري.",
+          "src_ar": "يلا كورة",
+          "en": "Zamalek clarifies its position on changing the Egyptian Super Cup format.",
+          "src_en": "Yallakora"
         }
       ]
     }
