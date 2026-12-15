@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-16T01:00",
+  "id": "2026-12-16T02:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يقول إن بناء السدود على الأنهار العابرة للحدود يجب أن يلتزم بقواعد القانون.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian President Abdel Fattah el-Sisi says building dams on transboundary rivers must comply with the rules of law.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الرئيس المصري عبد الفتاح السيسي يغادر مدينة ميامي الأميركية متوجهاً إلى القاهرة، عقب مشاركته في قمة مجموعة العشرين.",
+          "src_ar": "رئاسة جمهورية مصر العربية والعربية مصر",
+          "en": "Egyptian President Abdel Fattah el-Sisi leaves the US city of Miami for Cairo after taking part in the G20 summit.",
+          "src_en": "Egyptian Presidency and Al Arabiya Egypt"
         },
         {
-          "ar": "أمين مجلس الأمن القومي الإيراني يقول إن القوات الإيرانية تلقت أوامر وستنفذ المراحل المقبلة لكسر الحصار وفق جدول زمني، وإن خطوات ملموسة تُتخذ حالياً لكسر الحصار الأميركي.",
-          "src_ar": "الجزيرة والعربية بزنس",
-          "en": "Iran's Supreme National Security Council secretary says Iranian forces have received orders and will carry out the next stages to break the blockade according to a timetable, and that concrete steps are now being taken to break the US blockade.",
-          "src_en": "Al Jazeera and Al Arabiya Business"
-        },
-        {
-          "ar": "الرئيس الأوكراني فولوديمير زيلينسكي يقول إن روسيا لم تنفذ أي هجوم ناجح على الجبهة الأوكرانية في عام 2026.",
-          "src_ar": "رويترز العربية",
-          "en": "Ukrainian President Volodymyr Zelenskyy says Russia has not carried out any successful offensive on the Ukrainian front in 2026.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "قناة المسيرة التابعة لجماعة الحوثي اليمنية تقول إن شخصين على الأقل قُتلا وأُصيب ثمانية آخرون جراء غارة سعودية على مركز طبي في مدينة المخا اليمنية.",
-          "src_ar": "رويترز العربية نقلاً عن قناة المسيرة",
-          "en": "Yemen's Houthi-run Al-Masirah channel says at least two people were killed and eight others wounded in a Saudi strike on a medical centre in the Yemeni city of Mokha.",
-          "src_en": "Reuters Arabic, citing Al-Masirah"
-        },
-        {
-          "ar": "مبعوث الإيغاد إلى السودان يقول إنهم يسعون لجلوس الأطراف إلى طاولة المفاوضات بالتنسيق مع الاتحاد الإفريقي.",
+          "ar": "استطلاع حديث أجرته رويترز يظهر استقرار نسبة تأييد أداء الرئيس الأميركي دونالد ترامب عند 32%.",
           "src_ar": "الجزيرة",
-          "en": "The IGAD envoy to Sudan says they are working to bring the parties to the negotiating table in coordination with the African Union.",
+          "en": "A recent Reuters poll shows approval of US President Donald Trump's performance steady at 32%.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "جهاز مكافحة الإرهاب العراقي يحذر من الانسياق وراء أي دعوات تخرج عن قرار الدولة.",
-          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
-          "en": "Iraq's Counter-Terrorism Service warns against following any calls that go against the state's decision.",
-          "src_en": "Sky News Arabia Breaking and Al Jazeera"
+          "ar": "وزارة الخارجية السعودية تقول إن المملكة ستستضيف قمة قادة مجموعة العشرين في عام 2030.",
+          "src_ar": "رويترز العربية",
+          "en": "Saudi Arabia's foreign ministry says the kingdom will host the G20 leaders' summit in 2030.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "رئيس بلدية كييف فيتالي كليتشكو يقول إن أربعة أشخاص لقوا حتفهم وأُصيب ثلاثة آخرون في هجوم صاروخي روسي على كييف.",
+          "src_ar": "رويترز العربية",
+          "en": "Kyiv Mayor Vitali Klitschko says four people were killed and three others wounded in a Russian missile attack on Kyiv.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "البيان الختامي لقمة مجموعة العشرين في ميامي الأميركية يخلو من أي إشارة إلى الحرب في أوكرانيا.",
+          "src_ar": "الجزيرة",
+          "en": "The final statement of the G20 summit in Miami makes no reference to the war in Ukraine.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رئيس الوزراء العراقي يأمر بحل ثلاثة ألوية مرتبطة بكتائب حزب الله، وهيئة الحشد الشعبي تدعو عناصر الألوية 45 و46 و47 إلى الالتحاق بالمعسكرات البديلة.",
+          "src_ar": "رويترز العربية والجزيرة",
+          "en": "Iraq's prime minister orders the dissolution of three brigades linked to Kataib Hezbollah, and the Popular Mobilisation Forces call on members of brigades 45, 46 and 47 to report to alternative camps.",
+          "src_en": "Reuters Arabic and Al Jazeera"
         }
       ]
     },
@@ -54,16 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "دبي تعزز زخمها السياحي، مع ارتفاع البحث عن الرحلات بنسبة 17.9% والحجوزات بنسبة 11.5% خلال أسبوع.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai strengthens its tourism momentum, with flight searches up 17.9% and bookings up 11.5% in a week.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "أسعار المنتجين في الولايات المتحدة تتراجع على أساس شهري خلال نوفمبر، وسط انخفاض أسعار الطاقة.",
-          "src_ar": "رويترز العربية",
-          "en": "US producer prices fall on a monthly basis in November, amid declining energy prices.",
-          "src_en": "Reuters Arabic"
+          "ar": "مؤشر داو جونز ينخفض قرابة 800 نقطة في ختام تعاملات الثلاثاء متأثراً بخسائر أسهم إنفيديا، فيما تراجع مؤشر ناسداك بنحو 0.87%.",
+          "src_ar": "العربية بزنس وCNBC عربية",
+          "en": "The Dow Jones falls nearly 800 points at Tuesday's close, hit by losses in Nvidia shares, while the Nasdaq declines about 0.87%.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         }
       ]
     },
@@ -72,15 +66,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سيراميكا كليوباترا يتعادل مع وادي دجلة بنتيجة 1-1 في الدوري المصري، ليتأجل الفوز الأول لمؤمن سليمان في الدوري.",
-          "src_ar": "في الجول",
-          "en": "Ceramica Cleopatra draw 1-1 with Wadi Degla in the Egyptian league, delaying Moamen Soliman's first league win.",
-          "src_en": "FilGoal"
+          "ar": "برشلونة يتقدم على ريال سرقسطة بنتيجة 3-0 في كأس ملك إسبانيا.",
+          "src_ar": "يلا كورة",
+          "en": "Barcelona lead Real Zaragoza 3-0 in the Copa del Rey.",
+          "src_en": "Yallakora"
         },
         {
-          "ar": "الاتحاد الإسباني يدين الهجوم على حافلة برشلونة قبل مواجهة ريال سرقسطة في كأس ملك إسبانيا، ويقول إنه يجب أن يسود الاحترام.",
+          "ar": "مانشستر سيتي يتقدم على برادفورد سيتي بنتيجة 5-0 في كأس كاراباو.",
           "src_ar": "يلا كورة",
-          "en": "The Spanish federation condemns the attack on Barcelona's bus before the Copa del Rey match against Real Zaragoza, saying respect must prevail.",
+          "en": "Manchester City lead Bradford City 5-0 in the Carabao Cup.",
           "src_en": "Yallakora"
         }
       ]
