@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-15T04:00",
+  "id": "2026-12-15T05:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "المتنبئة الجوية بهيئة الأرصاد الجوية منار غانم تقول إن شدة المنخفض الجوي المنتظر قلّت عن المتوقع.",
+          "ar": "وفد من حركة حماس برئاسة خليل الحية يصل القاهرة لبحث ترتيبات المرحلة الثانية من اتفاق غزة.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية",
+          "en": "A Hamas delegation headed by Khalil al-Hayya arrives in Cairo to discuss arrangements for the second phase of the Gaza agreement.",
+          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya"
+        },
+        {
+          "ar": "الرئيس عبد الفتاح السيسي يؤكد خلال اتصال هاتفي مع رئيس الوزراء البريطاني ضرورة تنفيذ اتفاق غزة كاملا.",
           "src_ar": "العربية مصر",
-          "en": "Meteorologist Manar Ghanem of the Meteorological Authority says the expected weather depression will be less intense than forecast.",
+          "en": "President Abdel Fattah el-Sisi stresses during a phone call with the British prime minister the need to implement the Gaza agreement in full.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "هيئة التجارة البحرية البريطانية تعلن تلقي بلاغ عن تعرض ناقلة نفط كانت تعبر مضيق هرمز لضربة بمقذوف مجهول.",
+          "ar": "الجيش والحرس الثوري الإيراني يقولان إن 8 ناقلات نفط تعرضت لحوادث بسبب ألغام بحرية في مضيق هرمز خلال الأيام الماضية.",
           "src_ar": "الجزيرة",
-          "en": "The UK Maritime Trade Operations authority says it received a report that an oil tanker transiting the Strait of Hormuz was hit by an unknown projectile.",
+          "en": "Iran's army and Revolutionary Guard say 8 oil tankers were involved in incidents caused by sea mines in the Strait of Hormuz over the past few days.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترامب يقول إن شركة أنثروبيك تشكل مشكلة خطيرة للغاية، وإنها أُخرجت من أنظمة الحكومة الأميركية وإن منصتها غير آمنة لأي شخص.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump says Anthropic poses a very serious problem, that it has been removed from US government systems, and that its platform is unsafe for anyone.",
-          "src_en": "CNBC Arabia"
+          "ar": "التحالف الذي تقوده السعودية يقول إنه اعترض ودمر صاروخا باليستيا أطلقه الحوثيون باتجاه الرياض.",
+          "src_ar": "رويترز العربية",
+          "en": "The Saudi-led coalition says it intercepted and destroyed a ballistic missile launched by the Houthis towards Riyadh.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "سكان يقولون إن مدينة خاضعة للسيطرة الروسية في أوكرانيا تتعرض لهجوم متواصل بالطائرات المسيّرة.",
-          "src_ar": "رويترز",
-          "en": "Residents say a city in Russian-controlled Ukraine has come under sustained drone attack.",
-          "src_en": "Reuters"
+          "ar": "الجيش الإسرائيلي يقول إنه نفذ ضربة في جنوب لبنان استهدفت عنصرا في حزب الله.",
+          "src_ar": "الجزيرة والعربية وسكاي نيوز عربية ورويترز العربية",
+          "en": "The Israeli military says it carried out a strike in southern Lebanon targeting a Hezbollah member.",
+          "src_en": "Al Jazeera, Al Arabiya, Sky News Arabia and Reuters Arabic"
         },
         {
-          "ar": "دبلوماسيون يقولون إن فرنسا تسعى إلى تصويت في الأمم المتحدة هذا الأسبوع بشأن تقليص دور قوات حفظ السلام في لبنان.",
-          "src_ar": "رويترز",
-          "en": "Diplomats say France is seeking a UN vote this week on a reduced role for peacekeepers in Lebanon.",
-          "src_en": "Reuters"
+          "ar": "فنزويلا تقول إن أي ضربات أميركية ستكون عملا عدوانيا وإنها ستطلب اجتماعا لمجلس الأمن.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية",
+          "en": "Venezuela says any US strikes would be an act of aggression and that it will seek a Security Council meeting.",
+          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya"
         }
       ]
     },
@@ -48,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العقود الآجلة لمؤشرات الأسهم الأميركية ترتفع بشكل طفيف في تعاملات مساء الاثنين، إذ صعدت عقود داو جونز 102 نقطة أو بنحو 0.2%، وS&P 500 بنحو 0.4%، وناسداك 100 بنحو 0.5%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US stock index futures rise slightly in Monday evening trading, with Dow Jones futures up 102 points, or about 0.2%, S&P 500 futures up about 0.4%, and Nasdaq 100 futures up about 0.5%.",
-          "src_en": "CNBC Arabia"
+          "ar": "أسعار النفط ترتفع في التعاملات المبكرة اليوم الثلاثاء مع تقييم المستثمرين لاحتمال شن الولايات المتحدة ضربات على فنزويلا، في وقت لا تزال فيه التوترات مع إيران قائمة.",
+          "src_ar": "رويترز العربية",
+          "en": "Oil prices rise in early trading on Tuesday as investors assess the possibility of US strikes on Venezuela, while tensions with Iran remain.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "سعر بتكوين يتراجع إلى ما دون 46 ألف دولار، وسعر الإيثيريوم ينخفض إلى ما دون 1400 دولار مع ازدياد زخم عمليات البيع.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Bitcoin falls below $46,000 and Ether drops below $1,400 as selling momentum builds.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أسهم بوينغ تتراجع مع إثارة إصلاح لمحركات جي إي مخاوف جديدة من تأخير طائرات 777X.",
-          "src_ar": "رويترز",
-          "en": "Boeing shares slide as a GE engine fix raises fresh fears of delays to the 777X.",
-          "src_en": "Reuters"
+          "ar": "الذهب يستقر قرب مستوى قياسي مرتفع اليوم الثلاثاء مع ترقب المستثمرين لمحضر اجتماع مجلس الاحتياطي الاتحادي.",
+          "src_ar": "رويترز العربية",
+          "en": "Gold holds near a record high on Tuesday as investors await the minutes of the Federal Reserve meeting.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -72,10 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "صدارة الدوري تتقلب ثلاث مرات في جولة واحدة، والجزيرة يتصدر بقرار تاليسكا.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The league lead changes hands three times in a single round, with Al Jazira taking top spot through a Talisca decision.",
-          "src_en": "Emirates Today"
+          "ar": "مدافع إنتر ميلان أتشيربي يغيب عن بقية الموسم بسبب إصابة في الركبة.",
+          "src_ar": "رويترز",
+          "en": "Inter Milan defender Acerbi will miss the rest of the season with a knee injury.",
+          "src_en": "Reuters"
         }
       ]
     }
