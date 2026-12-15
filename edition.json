@@ -1,33 +1,51 @@
 {
-  "id": "2026-12-15T09:00",
+  "id": "2026-12-15T10:00",
   "date": {
     "ar": "الثلاثاء 15 ديسمبر 2026",
     "en": "Tuesday 15 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس عبد الفتاح السيسي يشارك في حفل العشاء الرسمي لرؤساء الدول والحكومات وقريناتهم على هامش قمة مجموعة العشرين.",
-          "src_ar": "رئاسة الجمهورية",
-          "en": "President Abdel Fattah el-Sisi attends the official dinner for heads of state and government and their spouses on the sidelines of the G20 summit.",
-          "src_en": "Egyptian Presidency"
+          "ar": "وزير المالية المصري يقول إن مخصصات برامج الحماية الاجتماعية زادت بنسبة 25%.",
+          "src_ar": "العربية - مصر",
+          "en": "Egypt's finance minister says allocations for social protection programmes have increased by 25%.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "المركز الوطني للأرصاد يحذر من أمطار ورياح قوية تصل سرعتها إلى 50 كيلومترا في الساعة تضرب أجزاء من الإمارات.",
-          "src_ar": "جلف نيوز",
-          "en": "The National Center of Meteorology warns of rain and strong winds of up to 50km/h hitting parts of the UAE.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "كوريا الشمالية تطلق صواريخ باليستية باتجاه بحر اليابان، واليابان تدين الإطلاق، وكوريا الجنوبية تقول إن الصواريخ سقطت خارج المنطقة الاقتصادية الخالصة لليابان.",
+          "ar": "السفينة القطرية «الخرسعة» تتعرض لحادث قرب مضيق هرمز دون الإبلاغ عن إصابات.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "North Korea launches ballistic missiles towards the Sea of Japan, Japan condemns the launch, and South Korea says the missiles fell outside Japan's exclusive economic zone.",
+          "en": "The Qatari vessel Al Kharsaah is involved in an incident near the Strait of Hormuz, with no injuries reported.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "محمد بن زايد يبحث مع رئيس ماليزيا تعزيز التعاون والتطورات الإقليمية والدولية.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Mohamed bin Zayed discusses strengthening cooperation and regional and international developments with the President of Malaysia.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "بيان لثماني دول عربية وإسلامية يعبر عن القلق إزاء تقارير عن حشود عسكرية على طول الحدود الشرقية لقطاع غزة.",
+          "src_ar": "الجزيرة ورويترز العربية",
+          "en": "A statement by eight Arab and Islamic countries expresses concern over reports of military build-ups along the eastern border of the Gaza Strip.",
+          "src_en": "Al Jazeera and Reuters Arabic"
+        },
+        {
+          "ar": "الجيش الإسرائيلي يقول إنه هاجم عنصرين في حزب الله في منطقتي تبنين وبنت جبيل جنوبي لبنان.",
+          "src_ar": "الجزيرة - عاجل والعربية - مصر",
+          "en": "The Israeli army says it attacked two Hezbollah members in the Tebnine and Bint Jbeil areas of southern Lebanon.",
+          "src_en": "Al Jazeera Breaking and Al Arabiya Egypt"
+        },
+        {
+          "ar": "الشرطة الهندية تقول إن ثمانية أشخاص على الأقل قتلوا وأصيب تسعة آخرون في انفجار بموقع لاستخراج الأحجار في ولاية أندرا براديش جنوبي الهند.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "Indian police say at least eight people were killed and nine others injured in an explosion at a stone quarrying site in Andhra Pradesh state in southern India.",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -36,21 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أكوا مصر تنهي دراسة جدوى مشروع إقليمي للطاقة المتجددة في 4 دول عربية.",
-          "src_ar": "العربية - مصر",
-          "en": "ACWA Egypt completes a feasibility study for a regional renewable energy project in four Arab countries.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أكوا مصر تعتزم تنفيذ محطتي رياح في الغردقة بملياري دولار.",
+          "src_ar": "الشرق بلومبرغ - مصر",
+          "en": "ACWA Egypt plans to build two wind power plants in Hurghada for $2 billion.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "انتعاش الاستحواذات في مصر مع 30 صفقة محتملة بقيمة 6 مليارات دولار خلال عام.",
-          "src_ar": "العربية - مصر",
-          "en": "Acquisitions in Egypt rebound, with 30 potential deals worth $6 billion within a year.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "التضخم في السعودية يسجل 1.7% في نوفمبر على أساس سنوي، وسط ارتفاع أسعار السكن والمياه.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Inflation in Saudi Arabia records 1.7% year on year in November, amid rising housing and water prices.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الذهب يرتفع مع ترقب الأسواق بيانات التضخم الأميركية.",
+          "ar": "الدولار يتراجع إلى أدنى مستوى في أربع سنوات أمام اليورو.",
           "src_ar": "العربية Business",
-          "en": "Gold rises as markets await US inflation data.",
+          "en": "The dollar falls to its lowest level in four years against the euro.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -60,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فتح باب الحجز لمباراة الزمالك أمام يانج أفريكانز في دوري أبطال أفريقيا.",
-          "src_ar": "يلا كورة",
-          "en": "Ticket booking opens for Zamalek's match against Young Africans in the CAF Champions League.",
-          "src_en": "Yallakora"
+          "ar": "إعلان قائمة منتخب مصر لمواجهة الأردن في كأس العرب، بعودة مصطفى محمد واستبعاد صلاح ومصطفى شوبير.",
+          "src_ar": "في الجول",
+          "en": "Egypt's squad to face Jordan in the Arab Cup is announced, with Mostafa Mohamed returning and Salah and Mostafa Shobeir left out.",
+          "src_en": "FilGoal"
         }
       ]
     }
