@@ -1,44 +1,56 @@
 {
-  "id": "2026-12-16T06:00",
+  "id": "2026-12-16T07:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "لقاء مرتقب بين الرئيس الأميركي دونالد ترمب ورئيس الوزراء الإسرائيلي غادي آيزنكوت وسط توافق بشأن إيران.",
+          "ar": "شرطة عجمان تحذر السائقين وتدعوهم إلى القيادة بحذر وخفض السرعة على الطرق السريعة بسبب تدني مدى الرؤية نتيجة الضباب.",
+          "src_ar": "غلف نيوز",
+          "en": "Ajman Police warn motorists to drive carefully and reduce speed on highways due to low visibility caused by fog.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "وسائل إعلام تابعة لأنصار الله الحوثيين تقول إن غارة استهدفت مدينة المخا غربي تعز في اليمن.",
           "src_ar": "الجزيرة",
-          "en": "A meeting is expected between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot amid agreement regarding Iran.",
+          "en": "Media outlets affiliated with Yemen's Houthi Ansar Allah say a strike targeted the city of Mokha, west of Taiz in Yemen.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يهدد باستهداف جبل الفأس في إيران إذا استأنفت طهران نشاطها النووي فيه، ويقول إنه سيضرب الموقع إذا اضطر لذلك.",
+          "ar": "الرئيس الأوكراني فولوديمير زيلينسكي يقول بعد خطاب الرئيس الأميركي دونالد ترمب إن واشنطن ستتحقق من الأنباء الروسية بشأن الهجوم على مقر إقامة الرئيس الروسي فلاديمير بوتين، لكنها تعرف أنه ادعاء كاذب.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump threatens to target Pickaxe Mountain in Iran if Tehran resumes its nuclear activity there, saying he will strike the site if he has to.",
+          "en": "Ukrainian President Volodymyr Zelensky says after US President Donald Trump's speech that Washington will verify the Russian reports about an attack on Russian President Vladimir Putin's residence, but knows it is a false claim.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إن على الرئيس الأوكراني فولوديمير زيلينسكي أن يتنحى عن منصبه وألا يسعى لإعادة انتخابه إذا كان مستعداً حقاً للقيام بذلك.",
-          "src_ar": "رويترز العربية",
-          "en": "US President Donald Trump says Ukrainian President Volodymyr Zelensky should step down and not seek re-election if he is truly ready to do so.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "وحدة المصادر المفتوحة في الجزيرة توثق استمرار تمركز القوات الليبية بمدينة مصراتة بعد اشتباكات عنيفة بمحيط مطار المدينة.",
+          "ar": "الرئيس الأميركي دونالد ترمب يقول: «سيطرنا على فنزويلا في 48 دقيقة»، ويضيف أن الرئيس الفنزويلي السابق نيكولاس مادورو سيمثل أمام المحكمة.",
           "src_ar": "الجزيرة",
-          "en": "Al Jazeera's open-source unit documents the continued deployment of Libyan forces in Misrata after violent clashes around the city's airport.",
+          "en": "US President Donald Trump says, \"We took control of Venezuela in 48 minutes,\" adding that former Venezuelan President Nicolas Maduro will appear before court.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مواجهات عنيفة بين الشرطة الألمانية ومحتجين مناصرين للفلسطينيين خلال مظاهرة تضامنية في العاصمة برلين.",
+          "ar": "مراسل الجزيرة يقول إن 5 أشخاص قُتلوا في قصف مدفعي لقوات الدعم السريع على مدينة الدلنج بولاية جنوب كردفان في السودان.",
           "src_ar": "الجزيرة",
-          "en": "Violent clashes take place between German police and pro-Palestinian protesters during a solidarity demonstration in the capital, Berlin.",
+          "en": "Al Jazeera's correspondent says 5 people were killed in artillery shelling by the Rapid Support Forces on the city of Dilling in Sudan's South Kordofan state.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حركة النهضة التونسية تنفي امتلاك أي جهاز سري، وتعدّ الأحكام الصادرة بحق قياداتها انتقاماً سياسياً على خلفية توليها الحكم بعد الثورة.",
+          "src_ar": "الجزيرة",
+          "en": "Tunisia's Ennahda movement denies having any secret apparatus and considers the sentences issued against its leaders political revenge over its rule after the revolution.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الرئيس البرازيلي لولا دا سيلفا يعلن ترشحه لولاية رابعة في الانتخابات الرئاسية المقبلة، ويؤكد أنه سيفوز ولا يخشى أي منافس.",
+          "src_ar": "الجزيرة",
+          "en": "Brazilian President Luiz Inacio Lula da Silva announces he will run for a fourth term in the next presidential election, saying he will win and fears no rival.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,15 +60,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "صحيفة وول ستريت جورنال تنقل عن مسؤولين أميركيين أن استمرار تمديد الهدنة التجارية مع الصين لم يعد مؤكداً، وأن الصين لم تفِ بوعودها في اتفاق التجارة الذي يواجه تحديات.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Wall Street Journal quotes US officials as saying that extending the trade truce with China is no longer certain, and that China has not fulfilled its promises in the trade agreement, which faces challenges.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "متعاملون أوروبيون يقولون إن الديوان المهني للحبوب في الجزائر اشترى قمحاً للطحين في مناقصة دولية أُغلقت الثلاثاء 15 ديسمبر، بحسب رويترز.",
+          "ar": "الأسواق الإماراتية تفتتح تعاملات جلسة الأربعاء في المنطقة الخضراء، بدعم من أسهم البنوك والعقارات.",
           "src_ar": "CNBC عربية",
-          "en": "European traders say Algeria's state grains agency OAIC bought milling wheat in an international tender that closed on Tuesday 15 December, according to Reuters.",
+          "en": "UAE markets open Wednesday's trading session in the green, supported by banking and real estate stocks.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -66,10 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "وليد دعبس يقول إن محمود الخطيب مر بالعديد من الضغوطات، ويتمنى له الشفاء والعودة إلى مصر سالماً.",
-          "src_ar": "يلا كورة",
-          "en": "Walid Daabes says Mahmoud El Khatib has been through many pressures, and wishes him recovery and a safe return to Egypt.",
-          "src_en": "Yallakora"
+          "ar": "قضية فساد الاتحاد الجزائري لكرة القدم تغطي الفترة بين عامي 2017 و2023 وتشمل 3 رؤساء سابقين للاتحاد.",
+          "src_ar": "الجزيرة",
+          "en": "The Algerian Football Federation corruption case covers the period between 2017 and 2023 and includes 3 former federation presidents.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
