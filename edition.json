@@ -1,39 +1,39 @@
 {
-  "id": "2026-12-16T21:00",
+  "id": "2026-12-16T22:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تشييع جثامين 7 ضحايا في حادث بالصالحية الجديدة في محافظة الشرقية في مصر.",
+          "ar": "المفوضية الأوروبية تدرج مصر رسمياً ضمن قائمة الدول غير الأعضاء في منظمة التعاون الاقتصادي والتنمية التي يمكن اعتبارها آمنة لأغراض اللجوء.",
           "src_ar": "العربية مصر",
-          "en": "The bodies of 7 victims of an accident in New Salhiya in Egypt's Sharqia governorate are laid to rest.",
+          "en": "The European Commission officially lists Egypt among the non-OECD countries that can be considered safe for asylum purposes.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الخارجية الإيرانية تقول إن أي إجراء تتخذه طهران لمواجهة الحصار البحري يأتي في إطار الدفاع عن النفس.",
+          "ar": "تايوان تقول إن الصين سجنت جندياً سابقاً لمحاولته الانضمام إلى حرب أوكرانيا.",
+          "src_ar": "رويترز",
+          "en": "Taiwan says China has jailed an ex-soldier for attempting to join the Ukraine war.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "حزب الله يرفض أي مشروع قرار في مجلس الأمن لإنهاء مهمة اليونيفيل في لبنان.",
           "src_ar": "الجزيرة",
-          "en": "Iran's foreign ministry says any action Tehran takes to confront the naval blockade comes within the framework of self-defence.",
+          "en": "Hezbollah rejects any UN Security Council draft resolution to end the UNIFIL mission in Lebanon.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وسائل إعلام تابعة لجماعة أنصار الله الحوثيين تفيد بأن 3 غارات استهدفت جزيرة كمران على ساحل البحر الأحمر في الحديدة باليمن.",
-          "src_ar": "الجزيرة",
-          "en": "Media affiliated with the Houthi Ansar Allah group report that 3 raids targeted Kamaran Island on the Red Sea coast in Yemen's Hodeidah.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وفاة توأمين في غزة بعد إغلاق معبر كرم أبو سالم ومنع دخول الوقود اللازم لتشغيل المستشفيات.",
-          "src_ar": "الجزيرة",
-          "en": "Twins die in Gaza after the closure of the Kerem Shalom crossing and the blocking of fuel needed to operate hospitals.",
-          "src_en": "Al Jazeera"
+          "ar": "ارتفاع عدد قتلى قوات الأمم المتحدة جنوبي سوريا بقصف إسرائيلي إلى 4.",
+          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
+          "en": "The number of UN personnel killed in southern Syria in an Israeli strike rises to 4.",
+          "src_en": "Sky News Arabia Breaking and Al Jazeera"
         }
       ]
     },
@@ -42,22 +42,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير التموين المصري شريف فاروق يقول إن الحكومة دعمت المخابز الحرة بـ200 ألف طن قمح عبر البورصة السلعية بمتوسط سعر 16 ألف جنيه للطن، رغم تجاوز أسعار القمح 22.5 ألف جنيه.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's supply minister Sherif Farouk says the government supported private bakeries with 200,000 tonnes of wheat through the commodity exchange at an average price of 16,000 pounds per tonne, despite wheat prices exceeding 22,500 pounds.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "هيئة الربط الكهربائي الخليجي تستثمر 4 مليارات دولار لتوسعة الشبكة خلال 10 سنوات.",
+          "src_ar": "العربية Business",
+          "en": "The Gulf Cooperation Council Interconnection Authority is investing $4 billion to expand the grid over 10 years.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "صندوق الاستثمارات العامة السعودي يدمج «إي.إيه» و«سافي» تحت مظلة شركة عملاقة جديدة في مجال ألعاب الفيديو.",
-          "src_ar": "رويترز العربية",
-          "en": "Saudi Arabia's Public Investment Fund merges EA and Savvy under the umbrella of a new giant video-games company.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "الفضة في المعاملات الفورية تتراجع بأكثر من 3% إلى 41.51 دولار للأونصة بضغط من قوة الدولار، والبلاتين يتراجع بنحو 3% إلى 1268.50 دولار للأونصة.",
-          "src_ar": "CNBC عربية",
-          "en": "Spot silver falls by more than 3% to $41.51 an ounce under pressure from a strong dollar, and platinum drops by about 3% to $1,268.50 an ounce.",
-          "src_en": "CNBC Arabia"
+          "ar": "مؤشر ستاندرد آند بورز 500 يمحو 4 تريليونات دولار من قيمته السوقية خلال ديسمبر، واستحوذت «إنفيديا» وحدها على خُمس هذه الخسائر، بما يزيد على 800 مليار دولار.",
+          "src_ar": "العربية Business",
+          "en": "The S&P 500 wipes $4 trillion off its market value during December, with Nvidia alone accounting for a fifth of the losses, at more than $800 billion.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -66,22 +60,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فيران توريس يسجل الهدف الأول لباريس سان جيرمان في مرمى ماميلودي صنداونز في نهائي كأس القارات للأندية، وبيرسي تاو يغادر المباراة مصاباً بعد 18 دقيقة فقط.",
-          "src_ar": "في الجول",
-          "en": "Ferran Torres scores the first goal for Paris Saint-Germain against Mamelodi Sundowns in the FIFA Intercontinental Cup final, and Percy Tau leaves the match injured after just 18 minutes.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "فيفا يعتمد مقاعد كأس العالم 2030، بواقع 9 مقاعد مباشرة لإفريقيا و8 منتخبات في الملحق العالمي.",
-          "src_ar": "في الجول",
-          "en": "FIFA approves the 2030 World Cup slots, with 9 direct places for Africa and 8 teams in the global play-off.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "تقارير تفيد بأن الرجاء المغربي يستعد لمواجهة الأهلي في الكونفدرالية من دون معد بدني، بسبب ضياع جواز سفره.",
+          "ar": "مدير الكرة في الأهلي وائل جمعة ينفي وجود أي عروض رسمية أو مفاوضات شفهية من التعاون السعودي للتعاقد مع إمام عاشور.",
           "src_ar": "يلا كورة",
-          "en": "Reports say Morocco's Raja are preparing to face Al Ahly in the Confederation Cup without a fitness coach, because he lost his passport.",
+          "en": "Al Ahly football director Wael Gomaa denies any official offers or verbal negotiations from Saudi side Al Taawoun to sign Emam Ashour.",
           "src_en": "Yallakora"
+        },
+        {
+          "ar": "مصدر مقرب من آدم كايد يكشف حقيقة شكوى اللاعب ضد الزمالك في فيفا.",
+          "src_ar": "في الجول",
+          "en": "A source close to Adam Kayed reveals the truth about the player's complaint against Zamalek at FIFA.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "اتحاد أمريكا الجنوبية لكرة القدم «الكونميبول» يقول إن القارة قد تشارك بثمانية منتخبات في كأس العالم 2030.",
+          "src_ar": "رويترز العربية",
+          "en": "South America's football confederation CONMEBOL says the continent could take part with eight teams at the 2030 World Cup.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
