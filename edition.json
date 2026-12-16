@@ -1,45 +1,39 @@
 {
-  "id": "2026-12-16T19:00",
+  "id": "2026-12-16T20:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الإيراني يقول إن بلاده شكّلت مجلس الحرب الاقتصادية لضمان صمود الاقتصاد في مواجهة الضغوط والحرب المفروضة عليها.",
+          "ar": "الرئيس الأميركي دونالد ترمب يبدي، في ختام قمة العشرين في ميامي، استعداد واشنطن لتصدير مزيد من الرقائق الإلكترونية إلى الصين بعد توصله إلى توافق مع شي جين بينغ.",
           "src_ar": "الجزيرة",
-          "en": "Iran's president says his country has formed an Economic War Council to ensure the economy withstands the pressures and the war imposed on it.",
+          "en": "US President Donald Trump, at the close of the G20 summit in Miami, expresses Washington's readiness to export more electronic chips to China after reaching an understanding with Xi Jinping.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "سلطنة عُمان تحرز المركز الثاني عربياً في مؤشر الجاهزية الحكومية للذكاء الاصطناعي، والمركز 41 عالمياً ضمن 195 دولة.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman ranks second in the Arab world in the Government AI Readiness Index and 41st globally among 195 countries.",
-          "src_en": "News Center"
+          "ar": "التلفزيون الحكومي الروسي ينقل عن المفاوض الأميركي جاريد كوشنر رغبته في تنظيم عملية تبادل لأسرى الحرب بين روسيا وأوكرانيا على أساس «الجميع مقابل الجميع».",
+          "src_ar": "رويترز العربية",
+          "en": "Russian state television quotes US negotiator Jared Kushner as wanting to organise a prisoner-of-war exchange between Russia and Ukraine on an 'all for all' basis.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "طقس الإمارات غداً صحو إلى غائم جزئياً مع ارتفاع في درجات الحرارة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "UAE weather tomorrow will be fair to partly cloudy, with a rise in temperatures.",
-          "src_en": "Emirates Today"
+          "ar": "الخارجية السورية تندد بالهجوم الإسرائيلي على موقع للأمم المتحدة في جنوب البلاد، وسفير إسرائيل لدى الأمم المتحدة داني دانون يعرب عن أسفه للإصابة غير المتعمدة للمنشأة الأممية جنوبي سوريا.",
+          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
+          "en": "Syria's foreign ministry condemns the Israeli attack on a United Nations site in the south of the country, and Israel's ambassador to the UN, Danny Danon, expresses regret over the unintentional hit on the UN facility in southern Syria.",
+          "src_en": "Sky News Arabia Breaking and Al Jazeera"
         },
         {
-          "ar": "الجيش الإسرائيلي يقول إن قذيفة مدفعية أصابت بالخطأ منشأة تابعة للأمم المتحدة في جبل الشيخ جنوبي سوريا، والقناة 14 الإسرائيلية تتحدث عن مقتل شخصين على الأقل وإصابة نحو 10 آخرين.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
-          "en": "The Israeli army says an artillery shell mistakenly hit a United Nations facility on Mount Hermon in southern Syria, while Israel's Channel 14 reports at least two people killed and about 10 injured.",
-          "src_en": "Al Jazeera and Sky News Arabia Breaking"
-        },
-        {
-          "ar": "الرئيس التركي رجب طيب أردوغان يقول إن الحكومة الإسرائيلية السابقة ارتكبت جرائم ضد الإنسانية في غزة، وإن تركيا ستراقب ما إذا كانت الحكومة الإسرائيلية الجديدة ستكف عن «الوحشية» هناك.",
-          "src_ar": "الجزيرة ورويترز العربية",
-          "en": "Turkish President Recep Tayyip Erdogan says Israel's previous government committed crimes against humanity in Gaza, and that Turkey will monitor whether Israel's new government stops the 'brutality' there.",
-          "src_en": "Al Jazeera and Reuters Arabic"
+          "ar": "توبيخ قاضية لاستخدامها «شات جي بي تي» و«كوبايلوت» في صياغة 27 حكماً.",
+          "src_ar": "العربية Business",
+          "en": "A judge is reprimanded for using ChatGPT and Copilot to draft 27 rulings.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -48,21 +42,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مسؤول يقول إن مصر تترقب استثمارات تتجاوز 75 مليار جنيه في قطاع الدواء خلال عام 2027.",
+          "ar": "استطلاع أجرته رويترز يظهر أن من المتوقع أن يبقي البنك المركزي المصري على أسعار الفائدة دون تغيير غداً الخميس، رغم توقع أقلية من المحللين رفعها بعد التسارع الحاد في معدل التضخم خلال نوفمبر.",
           "src_ar": "العربية مصر",
-          "en": "An official says Egypt expects investments exceeding 75 billion pounds in the pharmaceutical sector during 2027.",
+          "en": "A Reuters poll shows Egypt's central bank is expected to keep interest rates unchanged tomorrow, Thursday, although a minority of analysts expect a rise after the sharp acceleration in inflation during November.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مجلس الوزراء المصري يوافق على تخصيص قطعتي أرض بالساحل الشمالي ومنطقة الهرم لشركتين لتطوير مشروعات عمرانية متكاملة، على أن تُسدد قيمة الأرض بالدولار الأميركي، الأولى بمساحة 4.15 مليون متر مربع لصالح شركة ريدكون والثانية بمنطقة أبو الهول السياحية بمساحة نحو 1.09 مليون متر مربع لصالح شركة ميدار.",
+          "ar": "«سامسونغ» ترفع استثماراتها في تكساس إلى 133 مليار دولار وتعتزم بناء 3 مصانع إضافية للرقائق المتقدمة بتقنية 2 نانومتر أو بتقنيات أكثر تطوراً.",
           "src_ar": "العربية Business",
-          "en": "Egypt's cabinet approves allocating two plots of land on the North Coast and in the Pyramids area to two companies for integrated urban projects, with the land value to be paid in US dollars: the first, 4.15 million square metres, to Redcon, and the second, about 1.09 million square metres in the the Sphinx tourist area, to Midar.",
+          "en": "Samsung raises its investments in Texas to $133 billion and plans to build 3 additional plants for advanced chips using 2-nanometre technology or more advanced technologies.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أسعار النفط تصعد بأكثر من 1% خلال تعاملات الأربعاء، مع ارتفاع خام برنت إلى نحو 62.4 دولار للبرميل وخام غرب تكساس الوسيط إلى 58.3 دولار.",
+          "ar": "عضوة مجلس محافظي الاحتياطي الفيدرالي الأميركي ميشيل بومان تحذر من احتمال تعرض سوق الأسهم لمزيد من الخسائر إذا جاءت العوائد المحققة من استثمارات الذكاء الاصطناعي دون التوقعات.",
           "src_ar": "CNBC عربية",
-          "en": "Oil prices rise by more than 1% during Wednesday trading, with Brent crude up to about $62.4 a barrel and West Texas Intermediate to $58.3.",
+          "en": "US Federal Reserve Board member Michelle Bowman warns that the stock market could face further losses if returns from artificial intelligence investments come in below expectations.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,10 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الرئيس الجزائري عبد المجيد تبون يقول إن الجزائر لن تستضيف كأس أمم إفريقيا للرجال أو السيدات في عامي 2027 أو 2028.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Algerian President Abdelmadjid Tebboune says Algeria will not host the men's or women's Africa Cup of Nations in 2027 or 2028.",
-          "src_en": "beIN Sports"
+          "ar": "إعلان التشكيلتين الأساسيتين لباريس سان جيرمان وماميلودي صنداونز قبل مواجهتهما في نهائي كأس القارات للأندية في قطر، وتوريس يقود هجوم سان جيرمان وبيرسي تاو أساسي مع صنداونز.",
+          "src_ar": "بي إن سبورتس وفي الجول",
+          "en": "The starting line-ups are announced for Paris Saint-Germain and Mamelodi Sundowns ahead of their meeting in the FIFA Intercontinental Cup final in Qatar, with Torres leading the PSG attack and Percy Tau starting for Sundowns.",
+          "src_en": "beIN Sports and FilGoal"
+        },
+        {
+          "ar": "الزمالك يكشف مستجدات حالة عبد الله السعيد، الذي يواصل تأهيله.",
+          "src_ar": "يلا كورة",
+          "en": "Zamalek reveal the latest on Abdallah El Said's condition, as he continues his rehabilitation.",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "الجزائرية إيمان خليف تفوز بأول نزال احترافي لها بعد عامين من الغياب والجدل.",
+          "src_ar": "يلا كورة",
+          "en": "Algeria's Imane Khelif wins her first professional bout after two years of absence and controversy.",
+          "src_en": "Yallakora"
         }
       ]
     }
