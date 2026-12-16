@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-16T23:00",
+  "id": "2026-12-17T00:00",
   "date": {
-    "ar": "الأربعاء 16 ديسمبر 2026",
-    "en": "Wednesday 16 December 2026"
+    "ar": "الخميس 17 ديسمبر 2026",
+    "en": "Thursday 17 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مراسل الجزيرة يفيد بوقوع انفجارات في العاصمة اليمنية صنعاء.",
+          "ar": "الخارجية الأميركية تقول إن سياسة الولايات المتحدة إزاء إيران تقوم على استهداف المصالح العسكرية للنظام.",
           "src_ar": "الجزيرة",
-          "en": "Al Jazeera's correspondent reports explosions in the Yemeni capital, Sanaa.",
+          "en": "The US State Department says US policy toward Iran is based on targeting the regime's military interests.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "المحكمة العليا الأمريكية ستنظر في النزاع المتعلق بمنح الجنسية للمهاجرين بالولادة.",
-          "src_ar": "رويترز",
-          "en": "The US Supreme Court will hear the dispute over immigrant birthright citizenship.",
-          "src_en": "Reuters"
+          "ar": "الفرق الفنية المشتركة بين الإمارات والكويت تبحث مستجدات المشاريع الأمنية والمرورية.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "The joint technical teams of the UAE and Kuwait discuss developments in security and traffic projects.",
+          "src_en": "WAM"
         },
         {
-          "ar": "الاتحاد الأوروبي والهند يوقعان اتفاقية للتجارة الحرة.",
-          "src_ar": "رويترز",
-          "en": "The European Union and India sign a free trade agreement.",
-          "src_en": "Reuters"
+          "ar": "الأمم المتحدة تعلن مقتل 4 جنود نيباليين في غارة إسرائيلية بسوريا، والجيش الإسرائيلي يعلن اعتذاره عن استهداف القوات الأممية.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The United Nations announces the killing of four Nepalese soldiers in an Israeli strike in Syria, and the Israeli army says it apologizes for targeting the UN forces.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "وزير الأمن الداخلي الأمريكي يعلن إنهاء وضع الحماية المؤقتة الممنوح للسودانيين المقيمين في الولايات المتحدة.",
-          "src_ar": "الجزيرة",
-          "en": "The US Secretary of Homeland Security announces the end of temporary protected status granted to Sudanese residing in the United States.",
-          "src_en": "Al Jazeera"
+          "ar": "أردوغان يقول إن إسرائيل كثفت هجماتها على غزة في الأيام الأخيرة وقتلت 18 فلسطينياً في انتهاك لوقف النار.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Erdogan says Israel has intensified its attacks on Gaza in recent days and killed 18 Palestinians in violation of the ceasefire.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "دول مجموعة السبع تدين العنف في كردفان بالسودان، بحسب بيان لوزراء الخارجية.",
+          "src_ar": "رويترز",
+          "en": "G7 nations condemn the violence in Sudan's Kordofan, foreign ministers say in a statement.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -42,21 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سعر عملة بتكوين المشفرة ينخفض بأكثر من 6% خلال تعاملات الأربعاء ليتداول عند نحو 42606 دولارات، وتراجع سهم «Coinbase Global» بنحو 5% وسهم «Strategy» بنسبة 7%.",
+          "ar": "الأموال الساخنة تواصل الخروج من مصر.",
+          "src_ar": "العربية مصر",
+          "en": "Hot money continues to leave Egypt.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "العقود الآجلة لخام برنت تسجل 67.10 دولار للبرميل عند التسوية.",
           "src_ar": "CNBC عربية",
-          "en": "The cryptocurrency Bitcoin falls by more than 6% during Wednesday trading to around $42,606, while Coinbase Global shares drop by about 5% and Strategy shares fall by 7%.",
+          "en": "Brent crude futures settle at $67.10 a barrel.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "«غوغل» ستدفع مليار دولار لتسوية تحقيق لجنة التجارة الفيدرالية الأمريكية بشأن مكافحة الاحتكار.",
+          "ar": "«بوينغ» ستبيع 10 طائرات من طراز 777-9 إلى شركة الخطوط الجوية الصينية في صفقة بقيمة 4.7 مليار دولار، بحسب مصدر.",
           "src_ar": "رويترز",
-          "en": "Google will pay $1 billion to settle the US Federal Trade Commission's antitrust probe, sources say.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "انخفاض أسعار البنزين يكبح مبيعات التجزئة الأمريكية، بينما يبقى إنفاق المستهلكين متماسكاً.",
-          "src_ar": "رويترز",
-          "en": "Lower gasoline prices curb US retail sales, while consumer spending remains resilient.",
+          "en": "Boeing will sell 10 777-9 jets to China Airlines in a deal worth $4.7 billion, a source says.",
           "src_en": "Reuters"
         }
       ]
@@ -66,22 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصطفى أوفا يسجل في الدقيقة 23 ليضع غزل المحلة في المقدمة أمام المصري بنتيجة 1-0 في الدوري المصري.",
-          "src_ar": "في الجول",
-          "en": "Mostafa Ofa scores in the 23rd minute to put Ghazl El Mahalla ahead 1-0 against Al Masry in the Egyptian league.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "بقيادة رونالدو، النصر يفوز على الفيحاء ويتصدر الدوري السعودي مؤقتاً.",
+          "ar": "فيتينيا يتوج رسمياً بجائزة أفضل لاعب في كأس إنتركونتيننتال.",
           "src_ar": "يلا كورة",
-          "en": "Led by Ronaldo, Al Nassr beat Al Fayha and temporarily top the Saudi league.",
+          "en": "Vitinha is officially crowned best player of the Intercontinental Cup.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "مدرب باريس سان جيرمان لويس إنريكي عقب التتويج بكأس إنتركونتيننتال: مواجهة بطل إفريقيا لم تكن سهلة.",
-          "src_ar": "في الجول",
-          "en": "Paris Saint-Germain coach Luis Enrique after winning the Intercontinental Cup: facing the African champions was not easy.",
-          "src_en": "FilGoal"
+          "ar": "باركولا يقود هجوم ليفربول أمام بورنموث في كأس الرابطة.",
+          "src_ar": "يلا كورة",
+          "en": "Barcola leads Liverpool's attack against Bournemouth in the League Cup.",
+          "src_en": "Yallakora"
         }
       ]
     }
