@@ -1,39 +1,39 @@
 {
-  "id": "2026-12-16T20:00",
+  "id": "2026-12-16T21:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يبدي، في ختام قمة العشرين في ميامي، استعداد واشنطن لتصدير مزيد من الرقائق الإلكترونية إلى الصين بعد توصله إلى توافق مع شي جين بينغ.",
+          "ar": "تشييع جثامين 7 ضحايا في حادث بالصالحية الجديدة في محافظة الشرقية في مصر.",
+          "src_ar": "العربية مصر",
+          "en": "The bodies of 7 victims of an accident in New Salhiya in Egypt's Sharqia governorate are laid to rest.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "الخارجية الإيرانية تقول إن أي إجراء تتخذه طهران لمواجهة الحصار البحري يأتي في إطار الدفاع عن النفس.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump, at the close of the G20 summit in Miami, expresses Washington's readiness to export more electronic chips to China after reaching an understanding with Xi Jinping.",
+          "en": "Iran's foreign ministry says any action Tehran takes to confront the naval blockade comes within the framework of self-defence.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "التلفزيون الحكومي الروسي ينقل عن المفاوض الأميركي جاريد كوشنر رغبته في تنظيم عملية تبادل لأسرى الحرب بين روسيا وأوكرانيا على أساس «الجميع مقابل الجميع».",
-          "src_ar": "رويترز العربية",
-          "en": "Russian state television quotes US negotiator Jared Kushner as wanting to organise a prisoner-of-war exchange between Russia and Ukraine on an 'all for all' basis.",
-          "src_en": "Reuters Arabic"
+          "ar": "وسائل إعلام تابعة لجماعة أنصار الله الحوثيين تفيد بأن 3 غارات استهدفت جزيرة كمران على ساحل البحر الأحمر في الحديدة باليمن.",
+          "src_ar": "الجزيرة",
+          "en": "Media affiliated with the Houthi Ansar Allah group report that 3 raids targeted Kamaran Island on the Red Sea coast in Yemen's Hodeidah.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الخارجية السورية تندد بالهجوم الإسرائيلي على موقع للأمم المتحدة في جنوب البلاد، وسفير إسرائيل لدى الأمم المتحدة داني دانون يعرب عن أسفه للإصابة غير المتعمدة للمنشأة الأممية جنوبي سوريا.",
-          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
-          "en": "Syria's foreign ministry condemns the Israeli attack on a United Nations site in the south of the country, and Israel's ambassador to the UN, Danny Danon, expresses regret over the unintentional hit on the UN facility in southern Syria.",
-          "src_en": "Sky News Arabia Breaking and Al Jazeera"
-        },
-        {
-          "ar": "توبيخ قاضية لاستخدامها «شات جي بي تي» و«كوبايلوت» في صياغة 27 حكماً.",
-          "src_ar": "العربية Business",
-          "en": "A judge is reprimanded for using ChatGPT and Copilot to draft 27 rulings.",
-          "src_en": "Al Arabiya Business"
+          "ar": "وفاة توأمين في غزة بعد إغلاق معبر كرم أبو سالم ومنع دخول الوقود اللازم لتشغيل المستشفيات.",
+          "src_ar": "الجزيرة",
+          "en": "Twins die in Gaza after the closure of the Kerem Shalom crossing and the blocking of fuel needed to operate hospitals.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,21 +42,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استطلاع أجرته رويترز يظهر أن من المتوقع أن يبقي البنك المركزي المصري على أسعار الفائدة دون تغيير غداً الخميس، رغم توقع أقلية من المحللين رفعها بعد التسارع الحاد في معدل التضخم خلال نوفمبر.",
-          "src_ar": "العربية مصر",
-          "en": "A Reuters poll shows Egypt's central bank is expected to keep interest rates unchanged tomorrow, Thursday, although a minority of analysts expect a rise after the sharp acceleration in inflation during November.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزير التموين المصري شريف فاروق يقول إن الحكومة دعمت المخابز الحرة بـ200 ألف طن قمح عبر البورصة السلعية بمتوسط سعر 16 ألف جنيه للطن، رغم تجاوز أسعار القمح 22.5 ألف جنيه.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt's supply minister Sherif Farouk says the government supported private bakeries with 200,000 tonnes of wheat through the commodity exchange at an average price of 16,000 pounds per tonne, despite wheat prices exceeding 22,500 pounds.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "«سامسونغ» ترفع استثماراتها في تكساس إلى 133 مليار دولار وتعتزم بناء 3 مصانع إضافية للرقائق المتقدمة بتقنية 2 نانومتر أو بتقنيات أكثر تطوراً.",
-          "src_ar": "العربية Business",
-          "en": "Samsung raises its investments in Texas to $133 billion and plans to build 3 additional plants for advanced chips using 2-nanometre technology or more advanced technologies.",
-          "src_en": "Al Arabiya Business"
+          "ar": "صندوق الاستثمارات العامة السعودي يدمج «إي.إيه» و«سافي» تحت مظلة شركة عملاقة جديدة في مجال ألعاب الفيديو.",
+          "src_ar": "رويترز العربية",
+          "en": "Saudi Arabia's Public Investment Fund merges EA and Savvy under the umbrella of a new giant video-games company.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "عضوة مجلس محافظي الاحتياطي الفيدرالي الأميركي ميشيل بومان تحذر من احتمال تعرض سوق الأسهم لمزيد من الخسائر إذا جاءت العوائد المحققة من استثمارات الذكاء الاصطناعي دون التوقعات.",
+          "ar": "الفضة في المعاملات الفورية تتراجع بأكثر من 3% إلى 41.51 دولار للأونصة بضغط من قوة الدولار، والبلاتين يتراجع بنحو 3% إلى 1268.50 دولار للأونصة.",
           "src_ar": "CNBC عربية",
-          "en": "US Federal Reserve Board member Michelle Bowman warns that the stock market could face further losses if returns from artificial intelligence investments come in below expectations.",
+          "en": "Spot silver falls by more than 3% to $41.51 an ounce under pressure from a strong dollar, and platinum drops by about 3% to $1,268.50 an ounce.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -66,21 +66,21 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إعلان التشكيلتين الأساسيتين لباريس سان جيرمان وماميلودي صنداونز قبل مواجهتهما في نهائي كأس القارات للأندية في قطر، وتوريس يقود هجوم سان جيرمان وبيرسي تاو أساسي مع صنداونز.",
-          "src_ar": "بي إن سبورتس وفي الجول",
-          "en": "The starting line-ups are announced for Paris Saint-Germain and Mamelodi Sundowns ahead of their meeting in the FIFA Intercontinental Cup final in Qatar, with Torres leading the PSG attack and Percy Tau starting for Sundowns.",
-          "src_en": "beIN Sports and FilGoal"
+          "ar": "فيران توريس يسجل الهدف الأول لباريس سان جيرمان في مرمى ماميلودي صنداونز في نهائي كأس القارات للأندية، وبيرسي تاو يغادر المباراة مصاباً بعد 18 دقيقة فقط.",
+          "src_ar": "في الجول",
+          "en": "Ferran Torres scores the first goal for Paris Saint-Germain against Mamelodi Sundowns in the FIFA Intercontinental Cup final, and Percy Tau leaves the match injured after just 18 minutes.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "الزمالك يكشف مستجدات حالة عبد الله السعيد، الذي يواصل تأهيله.",
-          "src_ar": "يلا كورة",
-          "en": "Zamalek reveal the latest on Abdallah El Said's condition, as he continues his rehabilitation.",
-          "src_en": "Yallakora"
+          "ar": "فيفا يعتمد مقاعد كأس العالم 2030، بواقع 9 مقاعد مباشرة لإفريقيا و8 منتخبات في الملحق العالمي.",
+          "src_ar": "في الجول",
+          "en": "FIFA approves the 2030 World Cup slots, with 9 direct places for Africa and 8 teams in the global play-off.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "الجزائرية إيمان خليف تفوز بأول نزال احترافي لها بعد عامين من الغياب والجدل.",
+          "ar": "تقارير تفيد بأن الرجاء المغربي يستعد لمواجهة الأهلي في الكونفدرالية من دون معد بدني، بسبب ضياع جواز سفره.",
           "src_ar": "يلا كورة",
-          "en": "Algeria's Imane Khelif wins her first professional bout after two years of absence and controversy.",
+          "en": "Reports say Morocco's Raja are preparing to face Al Ahly in the Confederation Cup without a fitness coach, because he lost his passport.",
           "src_en": "Yallakora"
         }
       ]
