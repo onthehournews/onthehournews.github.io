@@ -1,56 +1,56 @@
 {
-  "id": "2026-12-16T08:00",
+  "id": "2026-12-16T09:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إن الحصار الأميركي خفّض صادرات إيران النفطية إلى «الصفر»، ويهدد بشن ضربات.",
+          "ar": "عريس في مصر يثير جدلاً واسعاً بعد كشفه أنه استخدم أموال مهر عروسه لتمويل قراره اصطحاب والدته في رحلة عمرة، ما أثار صدمة في محافظة سوهاج.",
           "src_ar": "غلف نيوز",
-          "en": "US President Donald Trump says the US blockade has cut Iran's oil exports to \"zero\" and threatens strikes.",
+          "en": "A groom in Egypt has sparked widespread controversy after revealing that he used his bride's dowry money to fund his decision to take his mother on an Umrah trip, sparking shock in Sohag governorate.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "الرئيس اليمني رشاد العليمي يعلن رفع الحصار عن مدينة تعز وفتح الطرق المؤدية إليها.",
+          "ar": "الرئيس الأميركي دونالد ترمب يغادر سويسرا عقب اجتماعاته مع قادة أوروبيين ووزير الخارجية الإيراني عباس عراقجي.",
           "src_ar": "الجزيرة",
-          "en": "Yemeni President Rashad al-Alimi announces lifting the siege on the city of Taiz and opening the roads leading to it.",
+          "en": "US President Donald Trump leaves Switzerland after his meetings with European leaders and Iranian Foreign Minister Abbas Araghchi.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "طقس غير مستقر في الإمارات، مع توقعات بهطول أمطار وعواصف رعدية اعتباراً من يوم الجمعة.",
-          "src_ar": "غلف نيوز",
-          "en": "Unsettled weather in the UAE, with rainfall and thunderstorms expected from Friday.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "روبيو ولافروف يبحثان أوكرانيا والعلاقات الثنائية في اتصال هاتفي.",
-          "src_ar": "رويترز العربية",
-          "en": "Rubio and Lavrov discuss Ukraine and bilateral relations in a phone call.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "مسؤولة السياسة الخارجية بالاتحاد الأوروبي كايا كالاس تقول إن الاتحاد قلق إزاء التطورات في الضفة الغربية، ويرحب بتعهد الحكومة الإسرائيلية بالتراجع عن سياسات الاستيطان.",
+          "ar": "انفجارات في مدينة عدن جنوبي اليمن تستهدف خفر السواحل في مديرية التواهي.",
           "src_ar": "الجزيرة",
-          "en": "EU foreign policy chief Kaja Kallas says the EU is concerned about developments in the West Bank and welcomes the Israeli government's pledge to roll back settlement policies.",
+          "en": "Explosions in the southern Yemeni city of Aden target the coast guard in the Tawahi district.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الهلال الأحمر الليبي يرفع درجة تأهب فرق الطوارئ شرقي البلاد تحسباً لتداعيات المنخفض الجوي الذي يضرب المنطقة.",
+          "ar": "تصادم بين دراجتين رمليتين في ليوا يصيب طفلاً بكسور في الوجه.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A collision between two dune buggies in Liwa injures a child with facial fractures.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "السلطات الأوكرانية: مقتل 7 أشخاص وإصابة 24 آخرين جراء قصف روسي استهدف مبنى سكنياً في العاصمة كييف.",
           "src_ar": "الجزيرة",
-          "en": "The Libyan Red Crescent raises the alert level of emergency teams in the east of the country in anticipation of the effects of the low-pressure system hitting the region.",
+          "en": "Ukrainian authorities: 7 people killed and 24 others injured in Russian shelling that targeted a residential building in the capital, Kyiv.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تتزايد مخاوف السودانيين من اتساع نطاق الحرب مع استمرار القتال في عدة ولايات.",
+          "ar": "إعلام رسمي صيني: شي وترمب يتفقان على التعاون في قطاع أشباه الموصلات.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "Chinese official media: Xi and Trump agree on cooperation in the semiconductor sector.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "فرار سكان بالقوارب من منازلهم التي غمرتها مياه الفيضانات جراء ارتفاع منسوب نهر بيلكومايو في بلدة ناناوا بباراغواي، فيما أعلنت الأمانة الوطنية للطوارئ إجلاء 80% من سكان المناطق الحضرية بالبلدة إلى مراكز الإيواء.",
           "src_ar": "الجزيرة",
-          "en": "Sudanese fears grow over the widening scope of the war as fighting continues in several states.",
+          "en": "Residents flee by boat from their flood-submerged homes as the Pilcomayo River rises in the town of Nanawa, Paraguay, while the National Emergency Secretariat announced the evacuation of 80% of the town's urban residents to shelters.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,10 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أزمة غاز خانقة في إيران، والحكومة تدعو المواطنين إلى ترشيد الاستهلاك في ظل انخفاض درجات الحرارة، فيما نقلت إيران الغاز من دول الجوار.",
-          "src_ar": "CNBC عربية",
-          "en": "A stifling gas crisis in Iran, with the government calling on citizens to rationalize consumption amid falling temperatures, while Iran has imported gas from neighbouring countries.",
-          "src_en": "CNBC Arabia"
+          "ar": "فاتورة واردات مصر من الغاز المسال تقفز 50% إلى 13.2 مليار دولار في 2026.",
+          "src_ar": "العربية Business",
+          "en": "Egypt's liquefied gas import bill jumps 50% to 13.2 billion dollars in 2026.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "تراجعات عنيفة في سوق العملات المشفرة، وخسائر بتكوين تقترب من 100 ألف دولار خلال 24 ساعة.",
+          "src_ar": "العربية Business",
+          "en": "Sharp declines in the cryptocurrency market, with Bitcoin losses approaching 100,000 dollars in 24 hours.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الرجاء المغربي، منافس الأهلي في الكونفدرالية الأفريقية، ينجو من إيقاف القيد في انتقالات الشتاء.",
+          "ar": "مصدر: محمد صلاح خارج مواجهة النجم الأحمر، ومحاولات للحاق بمباراة كوجالي.",
           "src_ar": "يلا كورة",
-          "en": "Morocco's Raja, Al Ahly's opponent in the CAF Confederation Cup, escapes a registration ban in the winter transfer window.",
+          "en": "A source: Mohamed Salah is out of the Red Star match, with attempts to make the Kocaeli match.",
           "src_en": "Yallakora"
         }
       ]
