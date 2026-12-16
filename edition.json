@@ -1,57 +1,33 @@
 {
-  "id": "2026-12-16T09:00",
+  "id": "2026-12-16T10:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "عريس في مصر يثير جدلاً واسعاً بعد كشفه أنه استخدم أموال مهر عروسه لتمويل قراره اصطحاب والدته في رحلة عمرة، ما أثار صدمة في محافظة سوهاج.",
-          "src_ar": "غلف نيوز",
-          "en": "A groom in Egypt has sparked widespread controversy after revealing that he used his bride's dowry money to fund his decision to take his mother on an Umrah trip, sparking shock in Sohag governorate.",
-          "src_en": "Gulf News"
+          "ar": "فيديو متداول يظهر تجمع طائرات رسمية من الصين وتركيا ومصر في مدينة ميامي الأميركية بالتزامن مع قمة مجموعة العشرين.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "A circulating video shows official aircraft from China, Turkey and Egypt gathered in the US city of Miami coinciding with the G20 summit.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يغادر سويسرا عقب اجتماعاته مع قادة أوروبيين ووزير الخارجية الإيراني عباس عراقجي.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump leaves Switzerland after his meetings with European leaders and Iranian Foreign Minister Abbas Araghchi.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "انفجارات في مدينة عدن جنوبي اليمن تستهدف خفر السواحل في مديرية التواهي.",
-          "src_ar": "الجزيرة",
-          "en": "Explosions in the southern Yemeni city of Aden target the coast guard in the Tawahi district.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تصادم بين دراجتين رمليتين في ليوا يصيب طفلاً بكسور في الوجه.",
+          "ar": "شرطة دبي تحقق أمنية طفلين من أصحاب الهمم.",
           "src_ar": "الإمارات اليوم",
-          "en": "A collision between two dune buggies in Liwa injures a child with facial fractures.",
+          "en": "Dubai Police fulfil the wish of two children of determination.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "السلطات الأوكرانية: مقتل 7 أشخاص وإصابة 24 آخرين جراء قصف روسي استهدف مبنى سكنياً في العاصمة كييف.",
-          "src_ar": "الجزيرة",
-          "en": "Ukrainian authorities: 7 people killed and 24 others injured in Russian shelling that targeted a residential building in the capital, Kyiv.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "إعلام رسمي صيني: شي وترمب يتفقان على التعاون في قطاع أشباه الموصلات.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "Chinese official media: Xi and Trump agree on cooperation in the semiconductor sector.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "فرار سكان بالقوارب من منازلهم التي غمرتها مياه الفيضانات جراء ارتفاع منسوب نهر بيلكومايو في بلدة ناناوا بباراغواي، فيما أعلنت الأمانة الوطنية للطوارئ إجلاء 80% من سكان المناطق الحضرية بالبلدة إلى مراكز الإيواء.",
-          "src_ar": "الجزيرة",
-          "en": "Residents flee by boat from their flood-submerged homes as the Pilcomayo River rises in the town of Nanawa, Paraguay, while the National Emergency Secretariat announced the evacuation of 80% of the town's urban residents to shelters.",
-          "src_en": "Al Jazeera"
+          "ar": "السلطات الهندية: ارتفاع حصيلة قتلى انفجار منجم فحم في الهند إلى 18 شخصاً، مع استمرار فقدان عشرات العمال تحت الأرض وسباق فرق الإنقاذ للوصول إلى المحاصرين.",
+          "src_ar": "غلف نيوز",
+          "en": "Indian authorities: the death toll in a coal mine blast in India rises to 18, with dozens of workers still missing underground as rescue teams race to reach trapped miners.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -60,15 +36,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "فاتورة واردات مصر من الغاز المسال تقفز 50% إلى 13.2 مليار دولار في 2026.",
+          "ar": "تراجعت أسعار الذهب في التعاملات الفورية إلى 3687.67 دولار للأونصة، وسط تنامي توقعات رفع مجلس الاحتياطي الفدرالي الأميركي أسعار الفائدة مجدداً في يناير.",
           "src_ar": "العربية Business",
-          "en": "Egypt's liquefied gas import bill jumps 50% to 13.2 billion dollars in 2026.",
+          "en": "Gold prices fell in spot trading to 3,687.67 dollars an ounce, amid growing expectations that the US Federal Reserve will raise interest rates again in January.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "تراجعات عنيفة في سوق العملات المشفرة، وخسائر بتكوين تقترب من 100 ألف دولار خلال 24 ساعة.",
+          "ar": "وكالة فيتش تثبت تصنيف شركة أرامكو عند A+ مع نظرة مستقبلية مستقرة.",
           "src_ar": "العربية Business",
-          "en": "Sharp declines in the cryptocurrency market, with Bitcoin losses approaching 100,000 dollars in 24 hours.",
+          "en": "Fitch affirms Aramco's rating at A+ with a stable outlook.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "ارتفعت الصادرات السعودية غير البترولية بنسبة 15.2% على أساس سنوي خلال أكتوبر 2026 لتصل إلى 33.09 مليار ريال، مقارنة بـ28.7 مليار ريال في الشهر نفسه من العام الماضي، بحسب بيانات الهيئة العامة للإحصاء.",
+          "src_ar": "العربية Business",
+          "en": "Saudi non-oil exports rose 15.2% year on year in October 2026 to 33.09 billion riyals, compared with 28.7 billion riyals in the same month last year, according to General Authority for Statistics data.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "مجموعة تيكوم تحقق إيرادات بقيمة 2.4 مليار درهم خلال الأشهر التسعة الأولى من عام 2026 بزيادة 19% على أساس سنوي، فيما ارتفع صافي الربح إلى 1.3 مليار درهم.",
+          "src_ar": "العربية Business",
+          "en": "Tecom Group posts revenues of 2.4 billion dirhams in the first nine months of 2026, up 19% year on year, while net profit rises to 1.3 billion dirhams.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -78,9 +66,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر: محمد صلاح خارج مواجهة النجم الأحمر، ومحاولات للحاق بمباراة كوجالي.",
+          "ar": "السوبر الإماراتي القطري يشهد 4 مواجهات ترسم خريطة الألقاب.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE-Qatar Super Cup features four matches that shape the title map.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "ماميلودي صنداونز يتحدى باريس سان جيرمان في نهائي كأس إنتركونتيننتال.",
           "src_ar": "يلا كورة",
-          "en": "A source: Mohamed Salah is out of the Red Star match, with attempts to make the Kocaeli match.",
+          "en": "Mamelodi Sundowns challenge Paris Saint-Germain in the Intercontinental Cup final.",
           "src_en": "Yallakora"
         }
       ]
