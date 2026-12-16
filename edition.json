@@ -1,50 +1,56 @@
 {
-  "id": "2026-12-16T04:00",
+  "id": "2026-12-16T05:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر ترفع أسعار الوقود للدراجات النارية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt raises fuel prices for motorcycles.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "وزير الدفاع الأميركي بيت هيغسيث يعلن تنفيذ ضربات على أهداف في إيران.",
+          "ar": "القوات الحكومية اليمنية تقول إن دفاعاتها الجوية تتعامل مع مسيّرات تابعة لمليشيات الحوثي في مأرب.",
           "src_ar": "الجزيرة",
-          "en": "US Secretary of Defense Pete Hegseth announces strikes on targets in Iran.",
+          "en": "Yemeni government forces say their air defences are dealing with drones belonging to the Houthi militias in Marib.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وسائل إعلام تابعة لأنصار الله الحوثيين تقول إن غارات جوية استهدفت العاصمة اليمنية صنعاء.",
+          "ar": "استقبال جنود أوكرانيين عقب الإفراج عنهم في صفقة تبادل مع روسيا تمت في بيلاروسيا وشملت 500 جندي من كل جانب.",
           "src_ar": "الجزيرة",
-          "en": "Media affiliated with the Houthi Ansar Allah movement say airstrikes targeted the Yemeni capital, Sanaa.",
+          "en": "Ukrainian soldiers are received after their release in an exchange deal with Russia carried out in Belarus, involving 500 soldiers from each side.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تحذير من مواقع إلكترونية مزيفة تنتحل صفة جهات رسمية في الدولة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A warning has been issued about fake websites impersonating official entities in the country.",
-          "src_en": "Emirates Today"
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إنه يعتقد أن الرئيس الأوكراني فولوديمير زيلينسكي سيوقّع اتفاق السلام، وإنه لا يعلم إن كان سيعجبه.",
+          "src_ar": "CNBC عربية",
+          "en": "US President Donald Trump says he believes Ukrainian President Volodymyr Zelensky will sign the peace agreement, and that he does not know whether he will like it.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الاتحاد الأوروبي يعلن حزمة عقوبات جديدة على روسيا.",
+          "ar": "مواجهات بين أنصار حزب الله وعناصر من الجيش اللبناني في العاصمة بيروت.",
           "src_ar": "الجزيرة",
-          "en": "The European Union announces a new package of sanctions on Russia.",
+          "en": "Clashes take place between Hezbollah supporters and members of the Lebanese army in the capital, Beirut.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الفرنسي إيمانويل ماكرون يعلن أن فرنسا ستعترف بدولة فلسطين خلال مؤتمر دولي يعقد في نيويورك.",
+          "ar": "كوبا تعلن عفواً رئاسياً عن أكثر من 700 سجين.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Cuba announces a presidential pardon for more than 700 prisoners.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "الشرطة الألمانية في برلين تقول إنها أوقفت 3 أشخاص للاشتباه في إشعال النار في سيارات تسلا، وإنها تبحث عن مشتبه بهم آخرين وتحقق في دوافع سياسية محتملة.",
           "src_ar": "الجزيرة",
-          "en": "French President Emmanuel Macron announces that France will recognise the State of Palestine during an international conference to be held in New York.",
+          "en": "German police in Berlin say they have detained 3 people on suspicion of setting fire to Tesla cars, are searching for other suspects, and are investigating possible political motives.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الشرطة الإسرائيلية تقول إنها اعتقلت 4 أشخاص يشتبه بانتمائهم إلى جماعة «شبيبة التلال» المتطرفة لضلوعهم في هجمات إرهابية.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli police say they have arrested 4 people suspected of belonging to the extremist \"Hilltop Youth\" group over their involvement in terrorist attacks.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,15 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البنك المركزي المصري يعلن تفاصيل مبادرة «شمس الصناعة»، التي توفر تمويلات بقيمة 12.5 مليار جنيه للقطاع الخاص الصناعي لإنشاء محطات الطاقة الشمسية، تغطي 70% من التكلفة الاستثمارية مقابل مساهمة المطور بنسبة 30% على الأقل، وبحد أقصى للتمويل 100 مليون جنيه للعميل.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's central bank announces details of the \"Shams Al-Sinaa\" initiative, providing 12.5 billion pounds in financing to the private industrial sector to build solar power stations, covering 70% of the investment cost against a developer contribution of at least 30%, with maximum financing of 100 million pounds per client.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "الرئيس الأميركي دونالد ترمب يرفض وضع لوائح عالمية شاملة للذكاء الاصطناعي خلال قمة العشرين، وسط دعوات صينية وأوروبية لتعزيز الرقابة الدولية، وفق رويترز.",
+          "src_ar": "CNBC عربية",
+          "en": "US President Donald Trump rejects comprehensive global regulations for artificial intelligence during the G20 summit, amid Chinese and European calls to strengthen international oversight, according to Reuters.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "جون وليامز، رئيس بنك الاحتياطي الاتحادي في نيويورك، يقول إنه يتوقع مزيداً من تشديد السياسة النقدية في عام 2027.",
+          "ar": "إنتاج القمح الروسي يتجه لتجاوز 91 مليون طن في عام 2026.",
           "src_ar": "رويترز العربية",
-          "en": "John Williams, president of the Federal Reserve Bank of New York, says he expects further monetary policy tightening in 2027.",
+          "en": "Russian wheat production is heading to exceed 91 million tonnes in 2026.",
           "src_en": "Reuters Arabic"
         }
       ]
@@ -72,15 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مصدر يقول إن محمد صلاح خارج مواجهة النجم الأحمر، مع محاولات للحاق بمباراة كوجالي.",
+          "ar": "فليك يقول إنه فخور جداً بفريقه، وإن كانسيلو اعتذر له.",
           "src_ar": "يلا كورة",
-          "en": "A source says Mohamed Salah is out of the Red Star match, with attempts being made for him to be fit for the Kocaeli match.",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "الزمالك يوضح موقفه من تغيير نظام كأس السوبر المصري.",
-          "src_ar": "يلا كورة",
-          "en": "Zamalek clarifies its position on changing the Egyptian Super Cup format.",
+          "en": "Flick says he is very proud of his team, and that Cancelo apologised to him.",
           "src_en": "Yallakora"
         }
       ]
