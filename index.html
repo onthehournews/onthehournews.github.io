@@ -90,6 +90,11 @@ h1 { margin: 0; font-weight: 700; font-size: clamp(30px, 8vw, 44px); line-height
 .follow a { padding: 9px 22px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap; }
 .follow a:hover { filter: brightness(1.1); }
 footer { padding: 22px 4px 48px; color: var(--muted); font-size: 13px; font-weight: 300; line-height: 1.7; }
+
+.section-title.sec-0 { color: #2563eb; } .section-title.sec-1 { color: #15803d; } .section-title.sec-2 { color: #ea580c; }
+.items.sec-0 { background: #eff6ff; border-color: #bfdbfe; } .items.sec-1 { background: #f0fdf4; border-color: #bbf7d0; } .items.sec-2 { background: #fff7ed; border-color: #fed7aa; }
+.items.sec-0 .src { background: #dbeafe; color: #1d4ed8; } .items.sec-1 .src { background: #dcfce7; color: #15803d; } .items.sec-2 .src { background: #ffedd5; color: #c2410c; }
+.items.sec-0 li + li { border-top-color: #bfdbfe; } .items.sec-1 li + li { border-top-color: #bbf7d0; } .items.sec-2 li + li { border-top-color: #fed7aa; }
 </style>
 </head>
 <body>
@@ -253,8 +258,8 @@ function render() {
   EDITION.sections.forEach((s, i) => {
     if (!s.items.length) return;
     const title = s.title && s.title[l];
-    if (title) root.appendChild(el("h2", "section-title", title));
-    const ul = el("ul", "items");
+    if (title) root.appendChild(el("h2", "section-title sec-" + i, title));
+    const ul = el("ul", "items sec-" + i);
     if (!title && i === 0) ul.style.marginTop = "14px";
     s.items.forEach(it => {
       const li = el("li");
