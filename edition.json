@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-16T13:00",
+  "id": "2026-12-16T14:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصرع شخصين إثر اقتحام أتوبيس كهربائي صيدلية في الإسكندرية بعد فقدان السائق السيطرة عليه.",
-          "src_ar": "العربية مصر",
-          "en": "Two people die after an electric bus crashes into a pharmacy in Alexandria after the driver loses control of it.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مصر استقبلت خلال أول 11 شهراً من العام الحالي 19 مليون سائح، وهو ما يعادل عدد زوار البلاد خلال عام 2025 بأكمله.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt received 19 million tourists in the first 11 months of this year, equal to the country's total number of visitors in all of 2025.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "الحرس الثوري الإيراني يقول إنه استولى على قارب مسيّر أميركي ثالث في مضيق هرمز.",
-          "src_ar": "غلف نيوز",
-          "en": "Iran's Revolutionary Guard says it has seized a third US drone boat in the Strait of Hormuz.",
-          "src_en": "Gulf News"
+          "ar": "مسؤول إيراني يقول إن طهران قد تستهدف قريباً السفن الأمريكية التي تفرض الحصار.",
+          "src_ar": "رويترز العربية",
+          "en": "An Iranian official says Tehran may soon target the US ships imposing the blockade.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "القوات الحكومية اليمنية تعلن التصدي لمسيّرات وعربات تابعة للحوثيين في الجوف ومأرب.",
+          "ar": "حميد بن راشد يقول إن العلاقات الإماراتية البحرينية نموذج للأخوة والتلاحم بين الأشقاء.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Humaid bin Rashid says UAE-Bahrain relations are a model of brotherhood and cohesion between brothers.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "الرئيس الروسي فلاديمير بوتين يؤكد استعداد موسكو للعمل مع أوكرانيا والولايات المتحدة وأوروبا.",
           "src_ar": "الجزيرة",
-          "en": "Yemeni government forces announce they have repelled Houthi drones and vehicles in Al Jawf and Marib.",
+          "en": "Russian President Vladimir Putin affirms Moscow's readiness to work with Ukraine, the United States and Europe.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "100 سيارة في أبوظبي تسير اليوم بلا مشرف سلامة.",
+          "ar": "مدير مجمع الشفاء الطبي يقول إن نقص حضانات الأطفال في قطاع غزة كان أحد أسباب وفاة التوأمين السيامي.",
+          "src_ar": "الجزيرة",
+          "en": "The director of Al-Shifa Medical Complex says the shortage of children's incubators in the Gaza Strip was one of the causes of the death of the conjoined twins.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "إغلاق مطار لاغوارديا في نيويورك لعدة ساعات بعد اصطدام طائرة تابعة لشركة يونايتد إيرلاينز بمركبة على المدرج أثناء الهبوط، ما أدى إلى تعليق الرحلات، دون تقارير عن إصابات خطيرة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "100 cars in Abu Dhabi are operating today without a safety supervisor.",
+          "en": "New York's LaGuardia Airport closes for several hours after a United Airlines plane collided with a vehicle on the runway during landing, leading to the suspension of flights, with no reports of serious injuries.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "طائرة تقل أسرى حرب أوكرانيين تصل إلى مطار غوميل في بيلاروسيا، بالتزامن مع بدء اليوم الثاني من عملية التبادل مع روسيا.",
-          "src_ar": "الجزيرة",
-          "en": "A plane carrying Ukrainian prisoners of war arrives at Gomel airport in Belarus, coinciding with the start of the second day of the exchange process with Russia.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تستهدف تشغيل أول مشروعات البطاريات المستقلة لتخزين الكهرباء على الشبكة القومية في عام 2027، بقدرات تبلغ ألفي ميغاواط في وادي النطرون بالبحيرة وألف ميغاواط في بنبان بأسوان.",
+          "ar": "مصر سددت خلال الأسبوع الجاري فاتورة استيراد ثلاث شحنات غاز طبيعي مسال بقيمة 360 مليون دولار، ليصل إجمالي ما دفعته القاهرة مقابل شحنات الغاز المسال في ديسمبر إلى 600 مليون دولار.",
+          "src_ar": "الشرق بلومبرغ مصر والعربية مصر",
+          "en": "Egypt this week paid the import bill for three liquefied natural gas shipments worth $360 million, bringing the total Cairo has paid for LNG shipments in December to $600 million.",
+          "src_en": "Asharq Bloomberg Egypt and Al Arabiya Egypt"
+        },
+        {
+          "ar": "وزيرة التخطيط المصرية رانيا المشاط تقول إن الحكومة بصدد إطلاق صندوق لدعم الشركات الناشئة بقيمة تصل إلى 10 مليارات جنيه، وتستهدف توقيع اتفاقات إطارية مع أكثر من 50 جهة تمويل خلال يناير المقبل.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt targets operating the first standalone battery projects for storing electricity on the national grid in 2027, with capacities of 2,000 megawatts in Wadi El Natrun in Beheira and 1,000 megawatts in Benban in Aswan.",
+          "en": "Egyptian Planning Minister Rania Al-Mashat says the government is about to launch a fund to support startups worth up to 10 billion pounds, and targets signing framework agreements with more than 50 financing entities next January.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "شركة دومتي المصرية تتحول إلى الخسارة في الربع الثالث من عام 2026، ورئيسها التنفيذي يتوقع إدراج الشركة المنقسمة في البورصة مطلع الربع الثاني من 2027 ويبدي الاستعداد لاستئناف مفاوضات الاستحواذ مع آرلا فودز بعد انتهاء التقسيم.",
-          "src_ar": "العربية Business وسي إن بي سي عربية",
-          "en": "Egypt's Domty company turns to a loss in the third quarter of 2026, and its chief executive expects the demerged company to be listed on the stock exchange early in the second quarter of 2027 and expresses readiness to resume acquisition negotiations with Arla Foods after the demerger ends.",
-          "src_en": "Al Arabiya Business and CNBC Arabia"
-        },
-        {
-          "ar": "شركة أكوا السعودية توقع اتفاقية لشراء الطاقة لمدة 25 عاماً مع شركة الكهرباء الحكومية الإندونيسية، تخص مشروع محطة كيدونغومبو للطاقة الشمسية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi company ACWA signs a 25-year power purchase agreement with Indonesia's state electricity company, concerning the Kedungombo solar power plant project.",
-          "src_en": "CNBC Arabia"
+          "ar": "قطر للطاقة تسلم شحنة غاز مسال إلى إديسون الإيطالية في يناير.",
+          "src_ar": "العربية Business",
+          "en": "QatarEnergy will deliver an LNG shipment to Italy's Edison in January.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الفرنسي فيكتور ويمبانياما يسجل 39 نقطة، بينها 19 في الربع الأخير، ويقود سان أنطونيو سبيرز لقلب تأخره والفوز على كليفلاند كافاليرز.",
-          "src_ar": "رويترز العربية",
-          "en": "France's Victor Wembanyama scores 39 points, including 19 in the final quarter, and leads the San Antonio Spurs to overturn their deficit and beat the Cleveland Cavaliers.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "برشلونة يتحرك لإلغاء طرد كانسيلو.",
-          "src_ar": "يلا كورة",
-          "en": "Barcelona moves to have Cancelo's red card overturned.",
-          "src_en": "Yallakora"
+          "ar": "عضو مجلس الزمالك يقول إن أمين عمر حكم دولي كبير، ولكن له ميول واضحة بأنه أهلاوي.",
+          "src_ar": "في الجول",
+          "en": "A Zamalek board member says Amin Omar is a great international referee, but has clear inclinations as an Ahly supporter.",
+          "src_en": "FilGoal"
         }
       ]
     }
