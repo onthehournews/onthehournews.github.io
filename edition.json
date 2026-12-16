@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-17T03:00",
+  "id": "2026-12-17T04:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الهيئة العامة للأرصاد الجوية في مصر تحذر من أجواء ماطرة غزيرة ورعدية على 5 محافظات الليلة تمتد حتى الخميس، مع تعرض مناطق من السواحل الشمالية وشمال الوجه البحري لأمطار.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Meteorological Authority warns of heavy, thundery rainy weather over 5 governorates tonight extending into Thursday, with areas of the northern coast and northern Delta exposed to rain.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "وسائل إعلام تابعة لأنصار الله الحوثيين تقول إن هجوماً استهدف مفرق المخا بمديرية موزع في تعز.",
+          "ar": "وزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح يلتقي في الرباط نظيره المغربي ناصر بوريطة.",
           "src_ar": "الجزيرة",
-          "en": "Media outlets affiliated with the Houthi Ansar Allah say an attack targeted the Mokha junction in the Mawza district of Taiz.",
+          "en": "Kuwaiti Foreign Minister Sheikh Jarrah Jaber Al-Ahmad Al-Sabah meets his Moroccan counterpart Nasser Bourita in Rabat.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "محكمة الاستئناف التونسية تقرر الإفراج عن 4 من أعضاء هيئة أسطول الصمود ومنعهم من السفر.",
-          "src_ar": "الجزيرة",
-          "en": "Tunisia's Court of Appeal decides to release 4 members of the Sumud Flotilla committee and ban them from travel.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الاتحاد الأوروبي يرحب بفتح إسرائيل تحقيقاً في مقتل أربعة من قوات حفظ السلام في سوريا.",
+          "ar": "رئيسة المفوضية الأوروبية تقول إنها تأمل أن تمهّد هدنة عيد الميلاد في أوكرانيا الطريق إلى سلام دائم.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The European Union welcomes Israel opening an investigation into the killing of four peacekeepers in Syria.",
+          "en": "The European Commission president says she hopes a Christmas truce in Ukraine will pave the way to a lasting peace.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "الأمين العام للأمم المتحدة المنتهية ولايته أنطونيو غوتيريش يحمل في مؤتمره الوداعي القوى الكبرى مسؤولية إشعال الحروب في العالم.",
-          "src_ar": "رويترز العربية",
-          "en": "Outgoing UN Secretary-General Antonio Guterres, in his farewell press conference, holds the major powers responsible for igniting wars in the world.",
-          "src_en": "Reuters Arabic"
+          "ar": "الحكومة المكلفة من مجلس النواب في شرق ليبيا تقرر تمديد الإجازة الاستثنائية اليوم الخميس.",
+          "src_ar": "الجزيرة",
+          "en": "The government appointed by the House of Representatives in eastern Libya decides to extend the exceptional holiday today, Thursday.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "المبعوث الأميركي الخاص توماس براك يقول إن الولايات المتحدة تسعى إلى إحياء المحادثات بين سوريا وإسرائيل بعد تغيير الحكومة الإسرائيلية.",
-          "src_ar": "رويترز العربية",
-          "en": "US special envoy Thomas Barrack says the United States is seeking to revive talks between Syria and Israel after the change of the Israeli government.",
-          "src_en": "Reuters Arabic"
+          "ar": "رئيس حكومة الوحدة الوطنية في ليبيا يدعو المعلمين إلى استئناف الدراسة غداً ويعد بصرف مستحقاتهم.",
+          "src_ar": "الجزيرة",
+          "en": "The head of Libya's Government of National Unity calls on teachers to resume classes tomorrow and promises to pay their dues.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حماس تتهم مجلس السلام بتجاهل الانتهاكات الإسرائيلية والتركيز على نزع سلاح غزة.",
+          "src_ar": "الجزيرة",
+          "en": "Hamas accuses the Peace Council of ignoring Israeli violations and focusing on disarming Gaza.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "القوة البحرية العراقية تقول إن حوادث استهداف السفن عرضية ولا تؤثر في عمل الناقلات، وتؤكد استمرارها في حماية المياه الإقليمية والموانئ النفطية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Iraq's naval force says incidents targeting ships are accidental and do not affect tanker operations, and confirms it continues to protect territorial waters and oil ports.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "مشرعون أميركيون يقولون إن وزارة العدل الأميركية خالفت القانون بحجبها بعض ملفات إبستين.",
+          "src_ar": "رويترز",
+          "en": "US lawmakers say the US Justice Department breached the law by withholding some Epstein files.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,16 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "السبائك تتصدر مبيعات الذهب في دبي والطلب ينمو 30% خلال 2026، وأسعار بيع الفضة تظهر قريباً على شاشات الذهب في دبي.",
+          "ar": "77% من الودائع الجديدة تتركز في شريحة «فوق 20 مليون درهم».",
           "src_ar": "الإمارات اليوم",
-          "en": "Ingots top gold sales in Dubai and demand grows 30% during 2026, with silver selling prices set to appear soon on gold screens in Dubai.",
+          "en": "77% of new deposits are concentrated in the 'above 20 million dirhams' bracket.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "زعيم الأقلية الديمقراطية في مجلس النواب الأميركي حكيم جيفريز يكشف عن «وثيقة حقوق الذكاء الاصطناعي» ضمن تحرك الديمقراطيين لوضع قيود جديدة لحماية الوظائف وحقوق المواطنين.",
-          "src_ar": "CNBC عربية",
-          "en": "US House Democratic minority leader Hakeem Jeffries unveils an 'AI Bill of Rights' as Democrats move to impose new constraints to protect jobs and citizens' rights.",
-          "src_en": "CNBC Arabia"
+          "ar": "مسودة تظهر أن الاتحاد الأوروبي سيلغي حظر سيارات محركات الاحتراق الداخلي اعتباراً من عام 2035.",
+          "src_ar": "رويترز",
+          "en": "A draft shows the European Union will scrap its ban on internal combustion engine cars from 2035.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أتلتيكو مدريد يتأهل بخماسية في كأس ملك إسبانيا، مع صعود فالنسيا وريال سوسيداد.",
+          "ar": "موكوينا يبحث عن تعزيز دكة بدلاء بيراميدز في ميركاتو يناير.",
           "src_ar": "يلا كورة",
-          "en": "Atletico Madrid advance with a five-goal win in the Copa del Rey, with Valencia and Real Sociedad also going through.",
+          "en": "Mokwena is looking to strengthen Pyramids' bench in the January transfer window.",
           "src_en": "Yallakora"
         }
       ]
