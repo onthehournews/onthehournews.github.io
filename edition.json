@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-16T18:00",
+  "id": "2026-12-16T19:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "برعاية منصور بن زايد، مجلس التوازن للتمكين الدفاعي ينظم مؤتمر الدفاع الدولي IDC 2027 يوم 24 يناير 2027 في مركز الإمارات للمؤتمرات بديوان الرئاسة في أبوظبي.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Under the patronage of Mansour bin Zayed, the Tawazun Council for Defence Enablement will organise the International Defence Conference IDC 2027 on 24 January 2027 at the Emirates Conference Centre at the Presidential Court in Abu Dhabi.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "القوات العراقية تقول إن استهداف ناقلات النفط ضمن المياه الإقليمية العراقية تجاوز خطير على السيادة الوطنية.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Iraqi forces say the targeting of oil tankers within Iraqi territorial waters is a serious violation of national sovereignty.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "محتجون قبليون يقتحمون برلمان ولاية تشاتيسغار الهندية رفضاً لتقليص حصتهم من الوظائف الحكومية ومطالبة بحماية حقوقهم في الأراضي والغابات.",
+          "ar": "الرئيس الإيراني يقول إن بلاده شكّلت مجلس الحرب الاقتصادية لضمان صمود الاقتصاد في مواجهة الضغوط والحرب المفروضة عليها.",
           "src_ar": "الجزيرة",
-          "en": "Tribal protesters storm the parliament of India's Chhattisgarh state in protest at cuts to their share of government jobs and to demand protection of their land and forest rights.",
+          "en": "Iran's president says his country has formed an Economic War Council to ensure the economy withstands the pressures and the war imposed on it.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "سلطنة عُمان تحرز المركز الثاني عربياً في مؤشر الجاهزية الحكومية للذكاء الاصطناعي، والمركز 41 عالمياً ضمن 195 دولة.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman ranks second in the Arab world in the Government AI Readiness Index and 41st globally among 195 countries.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "طقس الإمارات غداً صحو إلى غائم جزئياً مع ارتفاع في درجات الحرارة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "UAE weather tomorrow will be fair to partly cloudy, with a rise in temperatures.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "الجيش الإسرائيلي يقول إن قذيفة مدفعية أصابت بالخطأ منشأة تابعة للأمم المتحدة في جبل الشيخ جنوبي سوريا، والقناة 14 الإسرائيلية تتحدث عن مقتل شخصين على الأقل وإصابة نحو 10 آخرين.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
+          "en": "The Israeli army says an artillery shell mistakenly hit a United Nations facility on Mount Hermon in southern Syria, while Israel's Channel 14 reports at least two people killed and about 10 injured.",
+          "src_en": "Al Jazeera and Sky News Arabia Breaking"
+        },
+        {
+          "ar": "الرئيس التركي رجب طيب أردوغان يقول إن الحكومة الإسرائيلية السابقة ارتكبت جرائم ضد الإنسانية في غزة، وإن تركيا ستراقب ما إذا كانت الحكومة الإسرائيلية الجديدة ستكف عن «الوحشية» هناك.",
+          "src_ar": "الجزيرة ورويترز العربية",
+          "en": "Turkish President Recep Tayyip Erdogan says Israel's previous government committed crimes against humanity in Gaza, and that Turkey will monitor whether Israel's new government stops the 'brutality' there.",
+          "src_en": "Al Jazeera and Reuters Arabic"
         }
       ]
     },
@@ -36,16 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "فولكس فاغن توافق على إنشاء أول مصنع لأودي في أميركا.",
+          "ar": "مسؤول يقول إن مصر تترقب استثمارات تتجاوز 75 مليار جنيه في قطاع الدواء خلال عام 2027.",
+          "src_ar": "العربية مصر",
+          "en": "An official says Egypt expects investments exceeding 75 billion pounds in the pharmaceutical sector during 2027.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "مجلس الوزراء المصري يوافق على تخصيص قطعتي أرض بالساحل الشمالي ومنطقة الهرم لشركتين لتطوير مشروعات عمرانية متكاملة، على أن تُسدد قيمة الأرض بالدولار الأميركي، الأولى بمساحة 4.15 مليون متر مربع لصالح شركة ريدكون والثانية بمنطقة أبو الهول السياحية بمساحة نحو 1.09 مليون متر مربع لصالح شركة ميدار.",
           "src_ar": "العربية Business",
-          "en": "Volkswagen agrees to build Audi's first plant in America.",
+          "en": "Egypt's cabinet approves allocating two plots of land on the North Coast and in the Pyramids area to two companies for integrated urban projects, with the land value to be paid in US dollars: the first, 4.15 million square metres, to Redcon, and the second, about 1.09 million square metres in the the Sphinx tourist area, to Midar.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "بريطانيا تفرض على نتفليكس وديزني+ قواعد للمحتوى التلفزيوني، إذ أصدرت هيئة تنظيم الاتصالات أوفكوم لأول مرة معايير جديدة للمحتوى.",
-          "src_ar": "رويترز العربية",
-          "en": "Britain imposes television content rules on Netflix and Disney+, as communications regulator Ofcom issues new content standards for the first time.",
-          "src_en": "Reuters Arabic"
+          "ar": "أسعار النفط تصعد بأكثر من 1% خلال تعاملات الأربعاء، مع ارتفاع خام برنت إلى نحو 62.4 دولار للبرميل وخام غرب تكساس الوسيط إلى 58.3 دولار.",
+          "src_ar": "CNBC عربية",
+          "en": "Oil prices rise by more than 1% during Wednesday trading, with Brent crude up to about $62.4 a barrel and West Texas Intermediate to $58.3.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -54,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يواجه الرجاء ضمن جدول مباريات الجولة الثالثة من الكونفدرالية.",
-          "src_ar": "يلا كورة",
-          "en": "Al Ahly face Raja in the third round of the Confederation Cup fixtures.",
-          "src_en": "Yallakora"
+          "ar": "الرئيس الجزائري عبد المجيد تبون يقول إن الجزائر لن تستضيف كأس أمم إفريقيا للرجال أو السيدات في عامي 2027 أو 2028.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Algerian President Abdelmadjid Tebboune says Algeria will not host the men's or women's Africa Cup of Nations in 2027 or 2028.",
+          "src_en": "beIN Sports"
         },
         {
-          "ar": "زيادة حصة أمريكا الجنوبية في الملحق المؤهل إلى كأس العالم 2030.",
-          "src_ar": "يلا كورة",
-          "en": "South America's allocation in the play-offs for the 2030 World Cup is increased.",
-          "src_en": "Yallakora"
+          "ar": "تقارير إسبانية تفيد بأن ليفربول يضع أندوني إيراولا على رأس قائمة المرشحين لخلافة آرني سلوت.",
+          "src_ar": "في الجول",
+          "en": "Spanish reports say Liverpool have placed Andoni Iraola at the top of their list of candidates to succeed Arne Slot.",
+          "src_en": "FilGoal"
         }
       ]
     }
