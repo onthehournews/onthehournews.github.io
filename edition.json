@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-17T00:00",
+  "id": "2026-12-17T01:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الخارجية الأميركية تقول إن سياسة الولايات المتحدة إزاء إيران تقوم على استهداف المصالح العسكرية للنظام.",
-          "src_ar": "الجزيرة",
-          "en": "The US State Department says US policy toward Iran is based on targeting the regime's military interests.",
-          "src_en": "Al Jazeera"
+          "ar": "وزير المالية المصري أحمد كجوك يقول إن مصر تطلق الخميس مبادرة «شمس الصناعة» كآلية تمويل مرنة لدعم المنشآت الصناعية.",
+          "src_ar": "الشرق Bloomberg مصر",
+          "en": "Egyptian Finance Minister Ahmed Kouchouk says Egypt will launch the 'Shams Al Sinaa' initiative on Thursday as a flexible financing mechanism to support industrial facilities.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "الفرق الفنية المشتركة بين الإمارات والكويت تبحث مستجدات المشاريع الأمنية والمرورية.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The joint technical teams of the UAE and Kuwait discuss developments in security and traffic projects.",
-          "src_en": "WAM"
+          "ar": "«الإمارات للدواء» تخفض أسعار 97 صنفاً دوائياً بنسب تصل إلى 67%.",
+          "src_ar": "الإمارات اليوم",
+          "en": "'Emirates Drug Establishment' cuts the prices of 97 pharmaceutical items by up to 67%.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "الأمم المتحدة تعلن مقتل 4 جنود نيباليين في غارة إسرائيلية بسوريا، والجيش الإسرائيلي يعلن اعتذاره عن استهداف القوات الأممية.",
+          "ar": "هيئة بحرية بريطانية تقول إن ناقلة تعرضت للاستهداف بمقذوف قرب ميناء البصرة، ولم يُعرف بعد مصير الطاقم.",
           "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The United Nations announces the killing of four Nepalese soldiers in an Israeli strike in Syria, and the Israeli army says it apologizes for targeting the UN forces.",
+          "en": "A British maritime authority says a tanker was targeted by a projectile near Basra port, and the crew's fate is not yet known.",
           "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "أردوغان يقول إن إسرائيل كثفت هجماتها على غزة في الأيام الأخيرة وقتلت 18 فلسطينياً في انتهاك لوقف النار.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Erdogan says Israel has intensified its attacks on Gaza in recent days and killed 18 Palestinians in violation of the ceasefire.",
-          "src_en": "Sky News Arabia"
+          "ar": "بولندا تسعى إلى توسيع شبكة ملاجئها باستثمارات تبلغ 4.1 مليارات دولار خلال خمس سنوات تحسباً لهجوم روسي محتمل.",
+          "src_ar": "الجزيرة",
+          "en": "Poland seeks to expand its shelter network with $4.1 billion in investments over five years in anticipation of a possible Russian attack.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "دول مجموعة السبع تدين العنف في كردفان بالسودان، بحسب بيان لوزراء الخارجية.",
-          "src_ar": "رويترز",
-          "en": "G7 nations condemn the violence in Sudan's Kordofan, foreign ministers say in a statement.",
-          "src_en": "Reuters"
+          "ar": "نائبة مدير برنامج الأغذية العالمي في اليمن تقول إن 80% من السكان في تعز يعانون من انعدام الأمن الغذائي.",
+          "src_ar": "الجزيرة",
+          "en": "The deputy director of the World Food Programme in Yemen says 80% of the population in Taiz suffer from food insecurity.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الأموال الساخنة تواصل الخروج من مصر.",
-          "src_ar": "العربية مصر",
-          "en": "Hot money continues to leave Egypt.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول إن الدولار سيظل العملة الاحتياطية العالمية خلال السنوات الـ25 المقبلة.",
+          "src_ar": "العربية Business",
+          "en": "US Treasury Secretary Scott Bessent says the dollar will remain the global reserve currency over the next 25 years.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "العقود الآجلة لخام برنت تسجل 67.10 دولار للبرميل عند التسوية.",
+          "ar": "«الخطوط الحديدية السعودية – سار» توقع عقداً مع شركة كاف الإسبانية لشراء 10 قطارات ركاب جديدة.",
           "src_ar": "CNBC عربية",
-          "en": "Brent crude futures settle at $67.10 a barrel.",
+          "en": "Saudi Arabia Railways (SAR) signs a contract with Spain's CAF to buy 10 new passenger trains.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "«بوينغ» ستبيع 10 طائرات من طراز 777-9 إلى شركة الخطوط الجوية الصينية في صفقة بقيمة 4.7 مليار دولار، بحسب مصدر.",
-          "src_ar": "رويترز",
-          "en": "Boeing will sell 10 777-9 jets to China Airlines in a deal worth $4.7 billion, a source says.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فيتينيا يتوج رسمياً بجائزة أفضل لاعب في كأس إنتركونتيننتال.",
+          "ar": "الأهلي يعلن نقل رئيسه محمود الخطيب من غرفة الإفاقة إلى العناية المركزة بعد عملية جراحية أجراها في ألمانيا.",
           "src_ar": "يلا كورة",
-          "en": "Vitinha is officially crowned best player of the Intercontinental Cup.",
+          "en": "Al Ahly announces that its president Mahmoud El Khatib has been moved from the recovery room to intensive care after surgery in Germany.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "باركولا يقود هجوم ليفربول أمام بورنموث في كأس الرابطة.",
-          "src_ar": "يلا كورة",
-          "en": "Barcola leads Liverpool's attack against Bournemouth in the League Cup.",
-          "src_en": "Yallakora"
+          "ar": "التعادل الإيجابي 2-2 يحسم لقاء المصري وغزل المحلة في الدوري المصري، بهدف تعادل قاتل لعلي سليمان في الدقيقة 90+5.",
+          "src_ar": "في الجول",
+          "en": "A 2-2 draw settles Al Masry's Egyptian league match against Ghazl El Mahalla, with a late equalizer by Ali Suleiman in the 90+5th minute.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "الشوط الأول ينتهي بتقدم ليفربول على بورنموث بثنائية.",
+          "src_ar": "في الجول",
+          "en": "The first half ends with Liverpool leading Bournemouth by two goals.",
+          "src_en": "FilGoal"
         }
       ]
     }
