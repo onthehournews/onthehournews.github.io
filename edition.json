@@ -1,44 +1,38 @@
 {
-  "id": "2026-12-16T11:00",
+  "id": "2026-12-16T12:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "المحكمة العليا في الكويت تقضي بسجن طبيب مصري 7 سنوات لإدانته بالتحرش بمريضة نائمة، ملغية حكماً مخففاً صدر عن محكمة الاستئناف.",
-          "src_ar": "غلف نيوز",
-          "en": "Kuwait's top court sentences an Egyptian doctor to 7 years in prison for sexually harassing a sleeping patient, reversing a lenient appellate ruling.",
-          "src_en": "Gulf News"
+          "ar": "هيئة الأرصاد الجوية في مصر تعلن حالة من عدم الاستقرار في الأحوال الجوية اليوم الأربعاء، يصاحبها سقوط أمطار ونشاط للرياح.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Meteorological Authority announces unstable weather on Wednesday, accompanied by rainfall and wind activity.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "محمد بن راشد يهنئ ملك البحرين وشعبها بالعيد الوطني، مؤكداً أن الإمارات والبحرين تجمعهما أخوة راسخة ومحبة صادقة وتاريخ ومصير مشترك.",
-          "src_ar": "وام ومكتب دبي الإعلامي",
-          "en": "Mohammed bin Rashid congratulates Bahrain's king and people on National Day, affirming that the UAE and Bahrain share deep brotherhood, sincere affection, and a common history and destiny.",
-          "src_en": "WAM and Dubai Media Office"
+          "ar": "التحالف الذي تقوده السعودية يعترض صاروخاً حوثياً كان متجهاً نحو الرياض.",
+          "src_ar": "رويترز العربية",
+          "en": "The Saudi-led coalition intercepts a Houthi missile that was heading toward Riyadh.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قرقاش: الأمن يُبنى بالحوار والدبلوماسية لا باستهداف أمن دول الخليج العربية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Gargash: security is built through dialogue and diplomacy, not by targeting the security of Arab Gulf states.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "فرحة في العاصمة الفنزويلية كراكاس بإطلاق سراح معتقلين سياسيين، بعد إعلان الرئيسة المؤقتة ديلسي رودريغيز عفواً رئاسياً يشمل أكثر من ألف شخص.",
+          "ar": "القوات الحكومية اليمنية تقول إن طائراتها الحربية شنت 58 غارة جوية على مواقع وتجمعات مليشيا الحوثي في تعز.",
           "src_ar": "الجزيرة",
-          "en": "Celebrations in the Venezuelan capital Caracas as political detainees are released, after interim President Delcy Rodriguez announced a presidential amnesty covering more than a thousand people.",
+          "en": "Yemeni government forces say their warplanes carried out 58 airstrikes on Houthi militia positions and gatherings in Taiz.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رئيس الوزراء العراقي علي الزيدي يعلن إلغاء ألوية بكتائب حزب الله ودمجها، وتوجيه عناصر الحشد إلى معسكرات بديلة مع تحديد 72 ساعة للالتحاق بها.",
+          "ar": "صحيفة وول ستريت جورنال تكشف سعي كندا والمكسيك والبرازيل لتقليل الاعتماد على واشنطن في قمة ميامي، وتخطيط قادتها لتعزيز الروابط الاقتصادية والأمنية لمقاومة الرسوم وهيمنة ترمب.",
           "src_ar": "الجزيرة",
-          "en": "Iraqi Prime Minister Ali al-Zaidi announces the dissolution and integration of Kataib Hezbollah brigades, directing Popular Mobilization Forces members to alternative camps within 72 hours.",
+          "en": "The Wall Street Journal reveals efforts by Canada, Mexico and Brazil to reduce dependence on Washington at the Miami summit, with their leaders planning to strengthen economic and security ties to resist tariffs and Trump's dominance.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,28 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "غولدمان ساكس: الاضطرابات في حركة الشحن عبر مضيق هرمز يُتوقع أن تسرّع وتيرة الاستثمارات العالمية في قطاع الطاقة، مع سعي الدول إلى تنويع مصادر الإمدادات وتوسيع البنية التحتية وتعزيز أمن الطاقة.",
-          "src_ar": "رويترز العربية وسي إن بي سي عربية",
-          "en": "Goldman Sachs: disruptions to shipping through the Strait of Hormuz are expected to accelerate global energy investment, as countries seek to diversify supply sources, expand infrastructure and strengthen energy security.",
-          "src_en": "Reuters Arabic and CNBC Arabia"
+          "ar": "مجموعة تيكوم تعلن عن استثمار إستراتيجي بحوالي مليار درهم إماراتي لتوسيع محفظة أصولها التجارية في مجمعاتها.",
+          "src_ar": "مكتب دبي الإعلامي وسي إن بي سي عربية",
+          "en": "TECOM Group announces a strategic investment of around one billion UAE dirhams to expand its commercial asset portfolio across its complexes.",
+          "src_en": "Dubai Media Office and CNBC Arabia"
         },
         {
-          "ar": "الشركة التايوانية تي إس إم سي تختار مقاطعة براتسوز في ولاية تكساس الأميركية لبناء مصنعها الجديد لأشباه الموصلات باستثمارات بقيمة 22.6 مليار دولار، على أن يخلق 2099 وظيفة جديدة في مرحلته الأولى.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Taiwan's TSMC chooses Brazoria County in the US state of Texas for its new semiconductor plant, with investments of 22.6 billion dollars expected to create 2,099 new jobs in its first phase.",
-          "src_en": "CNBC Arabia"
+          "ar": "مؤشر أسعار المستهلكين في بريطانيا يسجل أرقاماً مستقرة لكن أعلى من التوقعات، مع استقرار التضخم في نوفمبر عند 3.6% على أساس سنوي.",
+          "src_ar": "سي إن بي سي عربية والعربية Business",
+          "en": "Britain's consumer price index records steady figures but above expectations, with November inflation steady at 3.6% year on year.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
         },
         {
-          "ar": "السعودية تجمع 6.2 مليار ريال من طرح الصكوك الحكومية المحلية لشهر ديسمبر 2026.",
+          "ar": "القمح يتراجع في بورصة يورونكست بفعل انخفاضه في شيكاغو ومناقصة جزائرية.",
           "src_ar": "العربية Business",
-          "en": "Saudi Arabia raises 6.2 billion riyals from its December 2026 local government sukuk issuance.",
+          "en": "Wheat falls on the Euronext exchange, driven by its decline in Chicago and an Algerian tender.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "شركة نفط الكويت توقع 264 عقداً بتكلفة إجمالية بلغت 3 مليارات دينار خلال السنة المالية 2025/2026، محققة وفورات تجاوزت ملياري دينار، بينها 12 عقداً تسهم مباشرة في زيادة القدرة الإنتاجية للنفط والغاز.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Kuwait Oil Company signs 264 contracts worth a total of 3 billion dinars in fiscal year 2025/2026, achieving savings exceeding 2 billion dinars, including 12 contracts directly contributing to increased oil and gas production capacity.",
-          "src_en": "CNBC Arabia"
+          "ar": "مجموعة العشرين تدعو إلى ضمان حرية الملاحة في البحر الأسود والمضائق، واتفاق أميركي صيني على التعاون في قطاع أشباه الموصلات.",
+          "src_ar": "العربية Business",
+          "en": "The G20 calls for guaranteeing freedom of navigation in the Black Sea and the straits, and the United States and China agree to cooperate in the semiconductor sector.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +72,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يلا كورة يكشف حقيقة مفاوضات الأهلي مع هيثم حسن.",
+          "ar": "نقطة واحدة وخروج من الكأس.. ماذا حدث للقناة بعد احتفالات التعادل أمام الأهلي؟",
           "src_ar": "يلا كورة",
-          "en": "Yallakora reveals the truth about Al Ahly's negotiations with Haitham Hassan.",
+          "en": "One point and a cup exit: what happened to El Qanah after the celebrations of the draw against Al Ahly?",
           "src_en": "Yallakora"
         }
       ]
