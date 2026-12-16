@@ -1,39 +1,39 @@
 {
-  "id": "2026-12-16T22:00",
+  "id": "2026-12-16T23:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "المفوضية الأوروبية تدرج مصر رسمياً ضمن قائمة الدول غير الأعضاء في منظمة التعاون الاقتصادي والتنمية التي يمكن اعتبارها آمنة لأغراض اللجوء.",
-          "src_ar": "العربية مصر",
-          "en": "The European Commission officially lists Egypt among the non-OECD countries that can be considered safe for asylum purposes.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تايوان تقول إن الصين سجنت جندياً سابقاً لمحاولته الانضمام إلى حرب أوكرانيا.",
-          "src_ar": "رويترز",
-          "en": "Taiwan says China has jailed an ex-soldier for attempting to join the Ukraine war.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "حزب الله يرفض أي مشروع قرار في مجلس الأمن لإنهاء مهمة اليونيفيل في لبنان.",
+          "ar": "مراسل الجزيرة يفيد بوقوع انفجارات في العاصمة اليمنية صنعاء.",
           "src_ar": "الجزيرة",
-          "en": "Hezbollah rejects any UN Security Council draft resolution to end the UNIFIL mission in Lebanon.",
+          "en": "Al Jazeera's correspondent reports explosions in the Yemeni capital, Sanaa.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ارتفاع عدد قتلى قوات الأمم المتحدة جنوبي سوريا بقصف إسرائيلي إلى 4.",
-          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
-          "en": "The number of UN personnel killed in southern Syria in an Israeli strike rises to 4.",
-          "src_en": "Sky News Arabia Breaking and Al Jazeera"
+          "ar": "المحكمة العليا الأمريكية ستنظر في النزاع المتعلق بمنح الجنسية للمهاجرين بالولادة.",
+          "src_ar": "رويترز",
+          "en": "The US Supreme Court will hear the dispute over immigrant birthright citizenship.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "الاتحاد الأوروبي والهند يوقعان اتفاقية للتجارة الحرة.",
+          "src_ar": "رويترز",
+          "en": "The European Union and India sign a free trade agreement.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "وزير الأمن الداخلي الأمريكي يعلن إنهاء وضع الحماية المؤقتة الممنوح للسودانيين المقيمين في الولايات المتحدة.",
+          "src_ar": "الجزيرة",
+          "en": "The US Secretary of Homeland Security announces the end of temporary protected status granted to Sudanese residing in the United States.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,16 +42,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "هيئة الربط الكهربائي الخليجي تستثمر 4 مليارات دولار لتوسعة الشبكة خلال 10 سنوات.",
-          "src_ar": "العربية Business",
-          "en": "The Gulf Cooperation Council Interconnection Authority is investing $4 billion to expand the grid over 10 years.",
-          "src_en": "Al Arabiya Business"
+          "ar": "سعر عملة بتكوين المشفرة ينخفض بأكثر من 6% خلال تعاملات الأربعاء ليتداول عند نحو 42606 دولارات، وتراجع سهم «Coinbase Global» بنحو 5% وسهم «Strategy» بنسبة 7%.",
+          "src_ar": "CNBC عربية",
+          "en": "The cryptocurrency Bitcoin falls by more than 6% during Wednesday trading to around $42,606, while Coinbase Global shares drop by about 5% and Strategy shares fall by 7%.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "مؤشر ستاندرد آند بورز 500 يمحو 4 تريليونات دولار من قيمته السوقية خلال ديسمبر، واستحوذت «إنفيديا» وحدها على خُمس هذه الخسائر، بما يزيد على 800 مليار دولار.",
-          "src_ar": "العربية Business",
-          "en": "The S&P 500 wipes $4 trillion off its market value during December, with Nvidia alone accounting for a fifth of the losses, at more than $800 billion.",
-          "src_en": "Al Arabiya Business"
+          "ar": "«غوغل» ستدفع مليار دولار لتسوية تحقيق لجنة التجارة الفيدرالية الأمريكية بشأن مكافحة الاحتكار.",
+          "src_ar": "رويترز",
+          "en": "Google will pay $1 billion to settle the US Federal Trade Commission's antitrust probe, sources say.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "انخفاض أسعار البنزين يكبح مبيعات التجزئة الأمريكية، بينما يبقى إنفاق المستهلكين متماسكاً.",
+          "src_ar": "رويترز",
+          "en": "Lower gasoline prices curb US retail sales, while consumer spending remains resilient.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -60,22 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مدير الكرة في الأهلي وائل جمعة ينفي وجود أي عروض رسمية أو مفاوضات شفهية من التعاون السعودي للتعاقد مع إمام عاشور.",
-          "src_ar": "يلا كورة",
-          "en": "Al Ahly football director Wael Gomaa denies any official offers or verbal negotiations from Saudi side Al Taawoun to sign Emam Ashour.",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "مصدر مقرب من آدم كايد يكشف حقيقة شكوى اللاعب ضد الزمالك في فيفا.",
+          "ar": "مصطفى أوفا يسجل في الدقيقة 23 ليضع غزل المحلة في المقدمة أمام المصري بنتيجة 1-0 في الدوري المصري.",
           "src_ar": "في الجول",
-          "en": "A source close to Adam Kayed reveals the truth about the player's complaint against Zamalek at FIFA.",
+          "en": "Mostafa Ofa scores in the 23rd minute to put Ghazl El Mahalla ahead 1-0 against Al Masry in the Egyptian league.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "اتحاد أمريكا الجنوبية لكرة القدم «الكونميبول» يقول إن القارة قد تشارك بثمانية منتخبات في كأس العالم 2030.",
-          "src_ar": "رويترز العربية",
-          "en": "South America's football confederation CONMEBOL says the continent could take part with eight teams at the 2030 World Cup.",
-          "src_en": "Reuters Arabic"
+          "ar": "بقيادة رونالدو، النصر يفوز على الفيحاء ويتصدر الدوري السعودي مؤقتاً.",
+          "src_ar": "يلا كورة",
+          "en": "Led by Ronaldo, Al Nassr beat Al Fayha and temporarily top the Saudi league.",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "مدرب باريس سان جيرمان لويس إنريكي عقب التتويج بكأس إنتركونتيننتال: مواجهة بطل إفريقيا لم تكن سهلة.",
+          "src_ar": "في الجول",
+          "en": "Paris Saint-Germain coach Luis Enrique after winning the Intercontinental Cup: facing the African champions was not easy.",
+          "src_en": "FilGoal"
         }
       ]
     }
