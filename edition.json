@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-16T14:00",
+  "id": "2026-12-16T15:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر استقبلت خلال أول 11 شهراً من العام الحالي 19 مليون سائح، وهو ما يعادل عدد زوار البلاد خلال عام 2025 بأكمله.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt received 19 million tourists in the first 11 months of this year, equal to the country's total number of visitors in all of 2025.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "محمد بن راشد يعتمد تعديلات على تشريعات الموارد البشرية في الحكومة الاتحادية، وقوانين إماراتية جديدة تمنح إجازة زواج لمدة 10 أيام ومزايا أمومة موسعة وإجازة لتمكين الأسرة.",
+          "src_ar": "الإمارات اليوم وغلف نيوز",
+          "en": "Mohammed bin Rashid approves amendments to human-resources legislation in the federal government, and new UAE laws offer 10-day marriage leave, extended maternity benefits and family empowerment leave.",
+          "src_en": "Emirates Today and Gulf News"
         },
         {
-          "ar": "مسؤول إيراني يقول إن طهران قد تستهدف قريباً السفن الأمريكية التي تفرض الحصار.",
+          "ar": "ترامب يقول إن بوتين يريد التوصل إلى اتفاق، لكن زيلينسكي لا يريد ذلك لأنه يحصل على أموال طائلة من أوروبا.",
+          "src_ar": "الجزيرة",
+          "en": "Trump says Putin wants to reach a deal, but Zelensky does not want that because he receives huge amounts of money from Europe.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تقرير يفيد بمقتل 7 أشخاص وإصابة 20 آخرين في هجوم صاروخي روسي على كييف.",
+          "src_ar": "مركز الأخبار",
+          "en": "A report says 7 people were killed and 20 others injured in a Russian missile attack on Kyiv.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "حاكم منطقة بيرم الروسية يقول إن طائرات مسيّرة أوكرانية استهدفت منشأة صناعية خلال الليل، ما أسفر عن مقتل شخص وإصابة 7 آخرين.",
           "src_ar": "رويترز العربية",
-          "en": "An Iranian official says Tehran may soon target the US ships imposing the blockade.",
+          "en": "The governor of Russia's Perm region says Ukrainian drones targeted an industrial facility overnight, killing one person and injuring 7 others.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "حميد بن راشد يقول إن العلاقات الإماراتية البحرينية نموذج للأخوة والتلاحم بين الأشقاء.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Humaid bin Rashid says UAE-Bahrain relations are a model of brotherhood and cohesion between brothers.",
-          "src_en": "WAM"
+          "ar": "وزير العدل اللبناني يقول إن ما يقوم به حزب الله ضد الدولة، وإن الحزب يرفض أن يكون مساوياً أمام القانون.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Lebanon's justice minister says what Hezbollah is doing is against the state, and that the group refuses to be equal before the law.",
+          "src_en": "Sky News Arabia and Al Jazeera"
         },
         {
-          "ar": "الرئيس الروسي فلاديمير بوتين يؤكد استعداد موسكو للعمل مع أوكرانيا والولايات المتحدة وأوروبا.",
+          "ar": "بلدية غرونوبل الفرنسية تصوت على إنهاء التوأمة مع مدينة رحوفوت الإسرائيلية المستمرة منذ عام 1984، احتجاجاً على الصمت تجاه الجرائم الإسرائيلية في غزة.",
           "src_ar": "الجزيرة",
-          "en": "Russian President Vladimir Putin affirms Moscow's readiness to work with Ukraine, the United States and Europe.",
+          "en": "France's Grenoble municipality votes to end its twinning with the Israeli city of Rehovot, in place since 1984, in protest at silence over Israeli crimes in Gaza.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مدير مجمع الشفاء الطبي يقول إن نقص حضانات الأطفال في قطاع غزة كان أحد أسباب وفاة التوأمين السيامي.",
-          "src_ar": "الجزيرة",
-          "en": "The director of Al-Shifa Medical Complex says the shortage of children's incubators in the Gaza Strip was one of the causes of the death of the conjoined twins.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "إغلاق مطار لاغوارديا في نيويورك لعدة ساعات بعد اصطدام طائرة تابعة لشركة يونايتد إيرلاينز بمركبة على المدرج أثناء الهبوط، ما أدى إلى تعليق الرحلات، دون تقارير عن إصابات خطيرة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "New York's LaGuardia Airport closes for several hours after a United Airlines plane collided with a vehicle on the runway during landing, leading to the suspension of flights, with no reports of serious injuries.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -54,21 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر سددت خلال الأسبوع الجاري فاتورة استيراد ثلاث شحنات غاز طبيعي مسال بقيمة 360 مليون دولار، ليصل إجمالي ما دفعته القاهرة مقابل شحنات الغاز المسال في ديسمبر إلى 600 مليون دولار.",
-          "src_ar": "الشرق بلومبرغ مصر والعربية مصر",
-          "en": "Egypt this week paid the import bill for three liquefied natural gas shipments worth $360 million, bringing the total Cairo has paid for LNG shipments in December to $600 million.",
-          "src_en": "Asharq Bloomberg Egypt and Al Arabiya Egypt"
+          "ar": "واردات مصر من الغاز الطبيعي المسال تقفز 50% إلى 13.2 مليار دولار.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's liquefied natural gas imports jump 50% to $13.2 billion.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وزيرة التخطيط المصرية رانيا المشاط تقول إن الحكومة بصدد إطلاق صندوق لدعم الشركات الناشئة بقيمة تصل إلى 10 مليارات جنيه، وتستهدف توقيع اتفاقات إطارية مع أكثر من 50 جهة تمويل خلال يناير المقبل.",
+          "ar": "مصر تخفض مهلة البت في طلبات تسجيل المصانع الأجنبية المصدّرة إليها من 15 يوماً إلى 5 أيام عمل، مع إتاحة التسجيل الفوري عند استيفاء المستندات.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Planning Minister Rania Al-Mashat says the government is about to launch a fund to support startups worth up to 10 billion pounds, and targets signing framework agreements with more than 50 financing entities next January.",
+          "en": "Egypt reduces the deadline for deciding registration requests from foreign factories exporting to it from 15 days to 5 working days, with instant registration available when documents are complete.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قطر للطاقة تسلم شحنة غاز مسال إلى إديسون الإيطالية في يناير.",
+          "ar": "صندوق الاستثمارات العامة السعودي يختار 18 مدير صندوق عالمياً ومحلياً لإطلاق صناديق استثمارية عقارية تستهدف جمع أكثر من 38 مليار ريال عبر 10 صناديق.",
           "src_ar": "العربية Business",
-          "en": "QatarEnergy will deliver an LNG shipment to Italy's Edison in January.",
+          "en": "Saudi Arabia's Public Investment Fund chooses 18 global and local fund managers to launch real-estate investment funds targeting more than 38 billion riyals through 10 funds.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عضو مجلس الزمالك يقول إن أمين عمر حكم دولي كبير، ولكن له ميول واضحة بأنه أهلاوي.",
-          "src_ar": "في الجول",
-          "en": "A Zamalek board member says Amin Omar is a great international referee, but has clear inclinations as an Ahly supporter.",
-          "src_en": "FilGoal"
+          "ar": "قبل مواجهة صنداونز، يلاكورة تستعرض متى واجه باريس سان جيرمان الأهلي والزمالك.",
+          "src_ar": "يلاكورة",
+          "en": "Ahead of the Sundowns clash, Yallakora reviews when Paris Saint-Germain faced Al Ahly and Zamalek.",
+          "src_en": "Yallakora"
         }
       ]
     }
