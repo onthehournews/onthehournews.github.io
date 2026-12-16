@@ -1,38 +1,44 @@
 {
-  "id": "2026-12-16T12:00",
+  "id": "2026-12-16T13:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "هيئة الأرصاد الجوية في مصر تعلن حالة من عدم الاستقرار في الأحوال الجوية اليوم الأربعاء، يصاحبها سقوط أمطار ونشاط للرياح.",
+          "ar": "مصرع شخصين إثر اقتحام أتوبيس كهربائي صيدلية في الإسكندرية بعد فقدان السائق السيطرة عليه.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Meteorological Authority announces unstable weather on Wednesday, accompanied by rainfall and wind activity.",
+          "en": "Two people die after an electric bus crashes into a pharmacy in Alexandria after the driver loses control of it.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "التحالف الذي تقوده السعودية يعترض صاروخاً حوثياً كان متجهاً نحو الرياض.",
-          "src_ar": "رويترز العربية",
-          "en": "The Saudi-led coalition intercepts a Houthi missile that was heading toward Riyadh.",
-          "src_en": "Reuters Arabic"
+          "ar": "الحرس الثوري الإيراني يقول إنه استولى على قارب مسيّر أميركي ثالث في مضيق هرمز.",
+          "src_ar": "غلف نيوز",
+          "en": "Iran's Revolutionary Guard says it has seized a third US drone boat in the Strait of Hormuz.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "القوات الحكومية اليمنية تقول إن طائراتها الحربية شنت 58 غارة جوية على مواقع وتجمعات مليشيا الحوثي في تعز.",
+          "ar": "القوات الحكومية اليمنية تعلن التصدي لمسيّرات وعربات تابعة للحوثيين في الجوف ومأرب.",
           "src_ar": "الجزيرة",
-          "en": "Yemeni government forces say their warplanes carried out 58 airstrikes on Houthi militia positions and gatherings in Taiz.",
+          "en": "Yemeni government forces announce they have repelled Houthi drones and vehicles in Al Jawf and Marib.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "صحيفة وول ستريت جورنال تكشف سعي كندا والمكسيك والبرازيل لتقليل الاعتماد على واشنطن في قمة ميامي، وتخطيط قادتها لتعزيز الروابط الاقتصادية والأمنية لمقاومة الرسوم وهيمنة ترمب.",
+          "ar": "100 سيارة في أبوظبي تسير اليوم بلا مشرف سلامة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "100 cars in Abu Dhabi are operating today without a safety supervisor.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "طائرة تقل أسرى حرب أوكرانيين تصل إلى مطار غوميل في بيلاروسيا، بالتزامن مع بدء اليوم الثاني من عملية التبادل مع روسيا.",
           "src_ar": "الجزيرة",
-          "en": "The Wall Street Journal reveals efforts by Canada, Mexico and Brazil to reduce dependence on Washington at the Miami summit, with their leaders planning to strengthen economic and security ties to resist tariffs and Trump's dominance.",
+          "en": "A plane carrying Ukrainian prisoners of war arrives at Gomel airport in Belarus, coinciding with the start of the second day of the exchange process with Russia.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -42,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مجموعة تيكوم تعلن عن استثمار إستراتيجي بحوالي مليار درهم إماراتي لتوسيع محفظة أصولها التجارية في مجمعاتها.",
-          "src_ar": "مكتب دبي الإعلامي وسي إن بي سي عربية",
-          "en": "TECOM Group announces a strategic investment of around one billion UAE dirhams to expand its commercial asset portfolio across its complexes.",
-          "src_en": "Dubai Media Office and CNBC Arabia"
+          "ar": "مصر تستهدف تشغيل أول مشروعات البطاريات المستقلة لتخزين الكهرباء على الشبكة القومية في عام 2027، بقدرات تبلغ ألفي ميغاواط في وادي النطرون بالبحيرة وألف ميغاواط في بنبان بأسوان.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt targets operating the first standalone battery projects for storing electricity on the national grid in 2027, with capacities of 2,000 megawatts in Wadi El Natrun in Beheira and 1,000 megawatts in Benban in Aswan.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "مؤشر أسعار المستهلكين في بريطانيا يسجل أرقاماً مستقرة لكن أعلى من التوقعات، مع استقرار التضخم في نوفمبر عند 3.6% على أساس سنوي.",
-          "src_ar": "سي إن بي سي عربية والعربية Business",
-          "en": "Britain's consumer price index records steady figures but above expectations, with November inflation steady at 3.6% year on year.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
+          "ar": "شركة دومتي المصرية تتحول إلى الخسارة في الربع الثالث من عام 2026، ورئيسها التنفيذي يتوقع إدراج الشركة المنقسمة في البورصة مطلع الربع الثاني من 2027 ويبدي الاستعداد لاستئناف مفاوضات الاستحواذ مع آرلا فودز بعد انتهاء التقسيم.",
+          "src_ar": "العربية Business وسي إن بي سي عربية",
+          "en": "Egypt's Domty company turns to a loss in the third quarter of 2026, and its chief executive expects the demerged company to be listed on the stock exchange early in the second quarter of 2027 and expresses readiness to resume acquisition negotiations with Arla Foods after the demerger ends.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         },
         {
-          "ar": "القمح يتراجع في بورصة يورونكست بفعل انخفاضه في شيكاغو ومناقصة جزائرية.",
-          "src_ar": "العربية Business",
-          "en": "Wheat falls on the Euronext exchange, driven by its decline in Chicago and an Algerian tender.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "مجموعة العشرين تدعو إلى ضمان حرية الملاحة في البحر الأسود والمضائق، واتفاق أميركي صيني على التعاون في قطاع أشباه الموصلات.",
-          "src_ar": "العربية Business",
-          "en": "The G20 calls for guaranteeing freedom of navigation in the Black Sea and the straits, and the United States and China agree to cooperate in the semiconductor sector.",
-          "src_en": "Al Arabiya Business"
+          "ar": "شركة أكوا السعودية توقع اتفاقية لشراء الطاقة لمدة 25 عاماً مع شركة الكهرباء الحكومية الإندونيسية، تخص مشروع محطة كيدونغومبو للطاقة الشمسية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Saudi company ACWA signs a 25-year power purchase agreement with Indonesia's state electricity company, concerning the Kedungombo solar power plant project.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "نقطة واحدة وخروج من الكأس.. ماذا حدث للقناة بعد احتفالات التعادل أمام الأهلي؟",
+          "ar": "الفرنسي فيكتور ويمبانياما يسجل 39 نقطة، بينها 19 في الربع الأخير، ويقود سان أنطونيو سبيرز لقلب تأخره والفوز على كليفلاند كافاليرز.",
+          "src_ar": "رويترز العربية",
+          "en": "France's Victor Wembanyama scores 39 points, including 19 in the final quarter, and leads the San Antonio Spurs to overturn their deficit and beat the Cleveland Cavaliers.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "برشلونة يتحرك لإلغاء طرد كانسيلو.",
           "src_ar": "يلا كورة",
-          "en": "One point and a cup exit: what happened to El Qanah after the celebrations of the draw against Al Ahly?",
+          "en": "Barcelona moves to have Cancelo's red card overturned.",
           "src_en": "Yallakora"
         }
       ]
