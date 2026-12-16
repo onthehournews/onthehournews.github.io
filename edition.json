@@ -1,56 +1,56 @@
 {
-  "id": "2026-12-16T07:00",
+  "id": "2026-12-16T08:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شرطة عجمان تحذر السائقين وتدعوهم إلى القيادة بحذر وخفض السرعة على الطرق السريعة بسبب تدني مدى الرؤية نتيجة الضباب.",
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إن الحصار الأميركي خفّض صادرات إيران النفطية إلى «الصفر»، ويهدد بشن ضربات.",
           "src_ar": "غلف نيوز",
-          "en": "Ajman Police warn motorists to drive carefully and reduce speed on highways due to low visibility caused by fog.",
+          "en": "US President Donald Trump says the US blockade has cut Iran's oil exports to \"zero\" and threatens strikes.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "وسائل إعلام تابعة لأنصار الله الحوثيين تقول إن غارة استهدفت مدينة المخا غربي تعز في اليمن.",
+          "ar": "الرئيس اليمني رشاد العليمي يعلن رفع الحصار عن مدينة تعز وفتح الطرق المؤدية إليها.",
           "src_ar": "الجزيرة",
-          "en": "Media outlets affiliated with Yemen's Houthi Ansar Allah say a strike targeted the city of Mokha, west of Taiz in Yemen.",
+          "en": "Yemeni President Rashad al-Alimi announces lifting the siege on the city of Taiz and opening the roads leading to it.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأوكراني فولوديمير زيلينسكي يقول بعد خطاب الرئيس الأميركي دونالد ترمب إن واشنطن ستتحقق من الأنباء الروسية بشأن الهجوم على مقر إقامة الرئيس الروسي فلاديمير بوتين، لكنها تعرف أنه ادعاء كاذب.",
+          "ar": "طقس غير مستقر في الإمارات، مع توقعات بهطول أمطار وعواصف رعدية اعتباراً من يوم الجمعة.",
+          "src_ar": "غلف نيوز",
+          "en": "Unsettled weather in the UAE, with rainfall and thunderstorms expected from Friday.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "روبيو ولافروف يبحثان أوكرانيا والعلاقات الثنائية في اتصال هاتفي.",
+          "src_ar": "رويترز العربية",
+          "en": "Rubio and Lavrov discuss Ukraine and bilateral relations in a phone call.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "مسؤولة السياسة الخارجية بالاتحاد الأوروبي كايا كالاس تقول إن الاتحاد قلق إزاء التطورات في الضفة الغربية، ويرحب بتعهد الحكومة الإسرائيلية بالتراجع عن سياسات الاستيطان.",
           "src_ar": "الجزيرة",
-          "en": "Ukrainian President Volodymyr Zelensky says after US President Donald Trump's speech that Washington will verify the Russian reports about an attack on Russian President Vladimir Putin's residence, but knows it is a false claim.",
+          "en": "EU foreign policy chief Kaja Kallas says the EU is concerned about developments in the West Bank and welcomes the Israeli government's pledge to roll back settlement policies.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول: «سيطرنا على فنزويلا في 48 دقيقة»، ويضيف أن الرئيس الفنزويلي السابق نيكولاس مادورو سيمثل أمام المحكمة.",
+          "ar": "الهلال الأحمر الليبي يرفع درجة تأهب فرق الطوارئ شرقي البلاد تحسباً لتداعيات المنخفض الجوي الذي يضرب المنطقة.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump says, \"We took control of Venezuela in 48 minutes,\" adding that former Venezuelan President Nicolas Maduro will appear before court.",
+          "en": "The Libyan Red Crescent raises the alert level of emergency teams in the east of the country in anticipation of the effects of the low-pressure system hitting the region.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مراسل الجزيرة يقول إن 5 أشخاص قُتلوا في قصف مدفعي لقوات الدعم السريع على مدينة الدلنج بولاية جنوب كردفان في السودان.",
+          "ar": "تتزايد مخاوف السودانيين من اتساع نطاق الحرب مع استمرار القتال في عدة ولايات.",
           "src_ar": "الجزيرة",
-          "en": "Al Jazeera's correspondent says 5 people were killed in artillery shelling by the Rapid Support Forces on the city of Dilling in Sudan's South Kordofan state.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "حركة النهضة التونسية تنفي امتلاك أي جهاز سري، وتعدّ الأحكام الصادرة بحق قياداتها انتقاماً سياسياً على خلفية توليها الحكم بعد الثورة.",
-          "src_ar": "الجزيرة",
-          "en": "Tunisia's Ennahda movement denies having any secret apparatus and considers the sentences issued against its leaders political revenge over its rule after the revolution.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الرئيس البرازيلي لولا دا سيلفا يعلن ترشحه لولاية رابعة في الانتخابات الرئاسية المقبلة، ويؤكد أنه سيفوز ولا يخشى أي منافس.",
-          "src_ar": "الجزيرة",
-          "en": "Brazilian President Luiz Inacio Lula da Silva announces he will run for a fourth term in the next presidential election, saying he will win and fears no rival.",
+          "en": "Sudanese fears grow over the widening scope of the war as fighting continues in several states.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,9 +60,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الأسواق الإماراتية تفتتح تعاملات جلسة الأربعاء في المنطقة الخضراء، بدعم من أسهم البنوك والعقارات.",
+          "ar": "أزمة غاز خانقة في إيران، والحكومة تدعو المواطنين إلى ترشيد الاستهلاك في ظل انخفاض درجات الحرارة، فيما نقلت إيران الغاز من دول الجوار.",
           "src_ar": "CNBC عربية",
-          "en": "UAE markets open Wednesday's trading session in the green, supported by banking and real estate stocks.",
+          "en": "A stifling gas crisis in Iran, with the government calling on citizens to rationalize consumption amid falling temperatures, while Iran has imported gas from neighbouring countries.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,10 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قضية فساد الاتحاد الجزائري لكرة القدم تغطي الفترة بين عامي 2017 و2023 وتشمل 3 رؤساء سابقين للاتحاد.",
-          "src_ar": "الجزيرة",
-          "en": "The Algerian Football Federation corruption case covers the period between 2017 and 2023 and includes 3 former federation presidents.",
-          "src_en": "Al Jazeera"
+          "ar": "الرجاء المغربي، منافس الأهلي في الكونفدرالية الأفريقية، ينجو من إيقاف القيد في انتقالات الشتاء.",
+          "src_ar": "يلا كورة",
+          "en": "Morocco's Raja, Al Ahly's opponent in the CAF Confederation Cup, escapes a registration ban in the winter transfer window.",
+          "src_en": "Yallakora"
         }
       ]
     }
