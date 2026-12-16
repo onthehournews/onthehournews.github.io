@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-16T15:00",
+  "id": "2026-12-16T16:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "محمد بن راشد يعتمد تعديلات على تشريعات الموارد البشرية في الحكومة الاتحادية، وقوانين إماراتية جديدة تمنح إجازة زواج لمدة 10 أيام ومزايا أمومة موسعة وإجازة لتمكين الأسرة.",
-          "src_ar": "الإمارات اليوم وغلف نيوز",
-          "en": "Mohammed bin Rashid approves amendments to human-resources legislation in the federal government, and new UAE laws offer 10-day marriage leave, extended maternity benefits and family empowerment leave.",
-          "src_en": "Emirates Today and Gulf News"
+          "ar": "أمطار غزيرة تضرب سيدي براني غرب مطروح وسط فرحة الأهالي.",
+          "src_ar": "العربية مصر",
+          "en": "Heavy rain hits Sidi Barrani, west of Matrouh, to residents' delight.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ترامب يقول إن بوتين يريد التوصل إلى اتفاق، لكن زيلينسكي لا يريد ذلك لأنه يحصل على أموال طائلة من أوروبا.",
-          "src_ar": "الجزيرة",
-          "en": "Trump says Putin wants to reach a deal, but Zelensky does not want that because he receives huge amounts of money from Europe.",
-          "src_en": "Al Jazeera"
+          "ar": "مقتل شخصين في حادث حافلة كهربائية بالإسكندرية، والتحقيقات جارية.",
+          "src_ar": "غلف نيوز",
+          "en": "Two people were killed in an electric bus incident in Alexandria, and investigations are under way.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "تقرير يفيد بمقتل 7 أشخاص وإصابة 20 آخرين في هجوم صاروخي روسي على كييف.",
-          "src_ar": "مركز الأخبار",
-          "en": "A report says 7 people were killed and 20 others injured in a Russian missile attack on Kyiv.",
-          "src_en": "News Center"
+          "ar": "حمدان بن محمد يهنئ مملكة البحرين بمناسبة اليوم الوطني.",
+          "src_ar": "وام",
+          "en": "Hamdan bin Mohammed congratulates the Kingdom of Bahrain on its National Day.",
+          "src_en": "WAM"
         },
         {
-          "ar": "حاكم منطقة بيرم الروسية يقول إن طائرات مسيّرة أوكرانية استهدفت منشأة صناعية خلال الليل، ما أسفر عن مقتل شخص وإصابة 7 آخرين.",
-          "src_ar": "رويترز العربية",
-          "en": "The governor of Russia's Perm region says Ukrainian drones targeted an industrial facility overnight, killing one person and injuring 7 others.",
-          "src_en": "Reuters Arabic"
+          "ar": "سيف بن زايد يشهد العرس الجماعي ضمن «أفراح الإمارات» لـ184 عريساً من أبناء مدينة أبوظبي في قصر الحصن.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Saif bin Zayed attends the mass wedding held as part of 'Afraah Al Emarat' for 184 grooms from Abu Dhabi city at Qasr Al Hosn.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "وزير العدل اللبناني يقول إن ما يقوم به حزب الله ضد الدولة، وإن الحزب يرفض أن يكون مساوياً أمام القانون.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "Lebanon's justice minister says what Hezbollah is doing is against the state, and that the group refuses to be equal before the law.",
-          "src_en": "Sky News Arabia and Al Jazeera"
+          "ar": "روسيا وأوكرانيا تنفذان لليوم الثاني أكبر عملية لتبادل الأسرى منذ اندلاع الحرب بينهما، عبر بيلاروسيا.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Russia and Ukraine carry out, for a second day, the largest prisoner exchange since the war between them began, via Belarus.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "بلدية غرونوبل الفرنسية تصوت على إنهاء التوأمة مع مدينة رحوفوت الإسرائيلية المستمرة منذ عام 1984، احتجاجاً على الصمت تجاه الجرائم الإسرائيلية في غزة.",
-          "src_ar": "الجزيرة",
-          "en": "France's Grenoble municipality votes to end its twinning with the Israeli city of Rehovot, in place since 1984, in protest at silence over Israeli crimes in Gaza.",
-          "src_en": "Al Jazeera"
+          "ar": "مقتل فلسطيني وإصابة 3 آخرين جراء قصف طائرة مسيّرة شقة سكنية جنوبي مخيم النصيرات وسط قطاع غزة.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "A Palestinian was killed and 3 others injured when a drone struck a residential apartment south of Nuseirat camp in the central Gaza Strip.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -54,21 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "واردات مصر من الغاز الطبيعي المسال تقفز 50% إلى 13.2 مليار دولار.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's liquefied natural gas imports jump 50% to $13.2 billion.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "مصر تخفض مهلة البت في طلبات تسجيل المصانع الأجنبية المصدّرة إليها من 15 يوماً إلى 5 أيام عمل، مع إتاحة التسجيل الفوري عند استيفاء المستندات.",
+          "ar": "مصر تشتري 3 شحنات غاز طبيعي مسال في ديسمبر بنحو 360 مليون دولار.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt reduces the deadline for deciding registration requests from foreign factories exporting to it from 15 days to 5 working days, with instant registration available when documents are complete.",
+          "en": "Egypt buys 3 liquefied natural gas cargoes in December for about $360 million.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "صندوق الاستثمارات العامة السعودي يختار 18 مدير صندوق عالمياً ومحلياً لإطلاق صناديق استثمارية عقارية تستهدف جمع أكثر من 38 مليار ريال عبر 10 صناديق.",
+          "ar": "أسواق الإمارات تغلق على تباين، ومؤشر دبي يتراجع حول مستوى 6900 نقطة.",
+          "src_ar": "CNBC عربية",
+          "en": "UAE markets close mixed, with Dubai's index slipping around the 6,900 level.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "8 مخاطر تهدد الاقتصاد العالمي في 2027، من الذكاء الاصطناعي إلى الحروب.",
           "src_ar": "العربية Business",
-          "en": "Saudi Arabia's Public Investment Fund chooses 18 global and local fund managers to launch real-estate investment funds targeting more than 38 billion riyals through 10 funds.",
+          "en": "8 risks threaten the global economy in 2027, from artificial intelligence to wars.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قبل مواجهة صنداونز، يلاكورة تستعرض متى واجه باريس سان جيرمان الأهلي والزمالك.",
+          "ar": "بعثة يانج أفريكانز التنزاني، منافس الزمالك، تصل إلى القاهرة.",
           "src_ar": "يلاكورة",
-          "en": "Ahead of the Sundowns clash, Yallakora reviews when Paris Saint-Germain faced Al Ahly and Zamalek.",
+          "en": "The delegation of Tanzania's Young Africans, Zamalek's opponents, arrives in Cairo.",
           "src_en": "Yallakora"
         }
       ]
