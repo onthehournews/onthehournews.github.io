@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-16T16:00",
+  "id": "2026-12-16T17:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أمطار غزيرة تضرب سيدي براني غرب مطروح وسط فرحة الأهالي.",
+          "ar": "ارتفع عدد ضحايا حادث تصادم سيارة ربع نقل وميكروباص بطريق الصالحية الجديدة في محافظة الشرقية إلى 7.",
           "src_ar": "العربية مصر",
-          "en": "Heavy rain hits Sidi Barrani, west of Matrouh, to residents' delight.",
+          "en": "The toll from a collision between a pickup truck and a microbus on the New Salhia road in Sharqia governorate has risen to 7.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مقتل شخصين في حادث حافلة كهربائية بالإسكندرية، والتحقيقات جارية.",
-          "src_ar": "غلف نيوز",
-          "en": "Two people were killed in an electric bus incident in Alexandria, and investigations are under way.",
-          "src_en": "Gulf News"
+          "ar": "مستشار لترامب يقول إن الولايات المتحدة لن تسمح لإيران باستخدام الطاقة كسلاح ضد العالم.",
+          "src_ar": "العربية Business",
+          "en": "A Trump adviser says the United States will not allow Iran to use energy as a weapon against the world.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "حمدان بن محمد يهنئ مملكة البحرين بمناسبة اليوم الوطني.",
-          "src_ar": "وام",
-          "en": "Hamdan bin Mohammed congratulates the Kingdom of Bahrain on its National Day.",
-          "src_en": "WAM"
+          "ar": "حمدان بن محمد يصدر قراراً بتعيين الدكتور أحمد محمد يوسف محمد الهاشمي مديراً تنفيذياً لقطاع التنظيم.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Hamdan bin Mohammed issues a decision appointing Dr Ahmed Mohammed Yousuf Mohammed Al Hashemi as CEO of the Regulation sector.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "سيف بن زايد يشهد العرس الجماعي ضمن «أفراح الإمارات» لـ184 عريساً من أبناء مدينة أبوظبي في قصر الحصن.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Saif bin Zayed attends the mass wedding held as part of 'Afraah Al Emarat' for 184 grooms from Abu Dhabi city at Qasr Al Hosn.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "روسيا وأوكرانيا تنفذان لليوم الثاني أكبر عملية لتبادل الأسرى منذ اندلاع الحرب بينهما، عبر بيلاروسيا.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Russia and Ukraine carry out, for a second day, the largest prisoner exchange since the war between them began, via Belarus.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "مقتل فلسطيني وإصابة 3 آخرين جراء قصف طائرة مسيّرة شقة سكنية جنوبي مخيم النصيرات وسط قطاع غزة.",
+          "ar": "الإعلام الأمني العراقي يقول إن ناقلتين أجنبيتين تعرضتا لاستهداف بطائرة مسيّرة داخل المياه الإقليمية.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "A Palestinian was killed and 3 others injured when a drone struck a residential apartment south of Nuseirat camp in the central Gaza Strip.",
+          "en": "Iraqi security media say two foreign tankers were targeted by a drone inside territorial waters.",
           "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "حماس تستنكر تركيز مجلس السلام على نزع السلاح في غزة.",
+          "src_ar": "الجزيرة",
+          "en": "Hamas denounces the Board of Peace's focus on disarmament in Gaza.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تشتري 3 شحنات غاز طبيعي مسال في ديسمبر بنحو 360 مليون دولار.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt buys 3 liquefied natural gas cargoes in December for about $360 million.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تحويلات المصريين العاملين بالخارج ترتفع 20.2% في أكتوبر إلى 4.4 مليار دولار، وتبلغ 42.5 مليار دولار خلال الشهور العشرة الأولى من 2026.",
+          "src_ar": "الشرق بلومبرغ مصر وCNBC عربية والعربية Business",
+          "en": "Remittances from Egyptians working abroad rise 20.2% in October to $4.4 billion, reaching $42.5 billion in the first ten months of 2026.",
+          "src_en": "Asharq Bloomberg Egypt, CNBC Arabia and Al Arabiya Business"
         },
         {
-          "ar": "أسواق الإمارات تغلق على تباين، ومؤشر دبي يتراجع حول مستوى 6900 نقطة.",
+          "ar": "مصر تسند 26 قطاعاً جديداً للبحث عن الذهب والفوسفات والكاولين.",
+          "src_ar": "العربية Business",
+          "en": "Egypt awards 26 new blocks for gold, phosphate and kaolin exploration.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "مؤشرات البورصة المصرية تتراجع مع نهاية تعاملات الأربعاء، والمؤشر الثلاثيني ينخفض 1.3%.",
           "src_ar": "CNBC عربية",
-          "en": "UAE markets close mixed, with Dubai's index slipping around the 6,900 level.",
+          "en": "Egyptian stock market indices fall at Wednesday's close, with the EGX 30 down 1.3%.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "8 مخاطر تهدد الاقتصاد العالمي في 2027، من الذكاء الاصطناعي إلى الحروب.",
-          "src_ar": "العربية Business",
-          "en": "8 risks threaten the global economy in 2027, from artificial intelligence to wars.",
-          "src_en": "Al Arabiya Business"
+          "ar": "شيفرون توقع اتفاقاً مبدئياً مع شركة نفط البصرة العراقية للمضي في المفاوضات التجارية بشأن المرحلة الثانية من حقل غرب القرنة 2.",
+          "src_ar": "رويترز العربية وCNBC عربية",
+          "en": "Chevron signs an initial agreement with Iraq's Basra Oil Company to proceed with commercial negotiations on phase two of the West Qurna 2 field.",
+          "src_en": "Reuters Arabic and CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بعثة يانج أفريكانز التنزاني، منافس الزمالك، تصل إلى القاهرة.",
-          "src_ar": "يلاكورة",
-          "en": "The delegation of Tanzania's Young Africans, Zamalek's opponents, arrives in Cairo.",
-          "src_en": "Yallakora"
+          "ar": "منتخب الإمارات يواجه منتخب البوسنة والهرسك ودياً على استاد آل نهيان في 10 يناير.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE national team will face Bosnia and Herzegovina in a friendly at Al Nahyan Stadium on 10 January.",
+          "src_en": "Emirates Today"
         }
       ]
     }
