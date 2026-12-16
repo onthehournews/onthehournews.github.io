@@ -1,56 +1,44 @@
 {
-  "id": "2026-12-16T05:00",
+  "id": "2026-12-16T06:00",
   "date": {
     "ar": "الأربعاء 16 ديسمبر 2026",
     "en": "Wednesday 16 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "القوات الحكومية اليمنية تقول إن دفاعاتها الجوية تتعامل مع مسيّرات تابعة لمليشيات الحوثي في مأرب.",
+          "ar": "لقاء مرتقب بين الرئيس الأميركي دونالد ترمب ورئيس الوزراء الإسرائيلي غادي آيزنكوت وسط توافق بشأن إيران.",
           "src_ar": "الجزيرة",
-          "en": "Yemeni government forces say their air defences are dealing with drones belonging to the Houthi militias in Marib.",
+          "en": "A meeting is expected between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot amid agreement regarding Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "استقبال جنود أوكرانيين عقب الإفراج عنهم في صفقة تبادل مع روسيا تمت في بيلاروسيا وشملت 500 جندي من كل جانب.",
+          "ar": "الرئيس الأميركي دونالد ترمب يهدد باستهداف جبل الفأس في إيران إذا استأنفت طهران نشاطها النووي فيه، ويقول إنه سيضرب الموقع إذا اضطر لذلك.",
           "src_ar": "الجزيرة",
-          "en": "Ukrainian soldiers are received after their release in an exchange deal with Russia carried out in Belarus, involving 500 soldiers from each side.",
+          "en": "US President Donald Trump threatens to target Pickaxe Mountain in Iran if Tehran resumes its nuclear activity there, saying he will strike the site if he has to.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إنه يعتقد أن الرئيس الأوكراني فولوديمير زيلينسكي سيوقّع اتفاق السلام، وإنه لا يعلم إن كان سيعجبه.",
-          "src_ar": "CNBC عربية",
-          "en": "US President Donald Trump says he believes Ukrainian President Volodymyr Zelensky will sign the peace agreement, and that he does not know whether he will like it.",
-          "src_en": "CNBC Arabia"
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إن على الرئيس الأوكراني فولوديمير زيلينسكي أن يتنحى عن منصبه وألا يسعى لإعادة انتخابه إذا كان مستعداً حقاً للقيام بذلك.",
+          "src_ar": "رويترز العربية",
+          "en": "US President Donald Trump says Ukrainian President Volodymyr Zelensky should step down and not seek re-election if he is truly ready to do so.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "مواجهات بين أنصار حزب الله وعناصر من الجيش اللبناني في العاصمة بيروت.",
+          "ar": "وحدة المصادر المفتوحة في الجزيرة توثق استمرار تمركز القوات الليبية بمدينة مصراتة بعد اشتباكات عنيفة بمحيط مطار المدينة.",
           "src_ar": "الجزيرة",
-          "en": "Clashes take place between Hezbollah supporters and members of the Lebanese army in the capital, Beirut.",
+          "en": "Al Jazeera's open-source unit documents the continued deployment of Libyan forces in Misrata after violent clashes around the city's airport.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "كوبا تعلن عفواً رئاسياً عن أكثر من 700 سجين.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Cuba announces a presidential pardon for more than 700 prisoners.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "الشرطة الألمانية في برلين تقول إنها أوقفت 3 أشخاص للاشتباه في إشعال النار في سيارات تسلا، وإنها تبحث عن مشتبه بهم آخرين وتحقق في دوافع سياسية محتملة.",
+          "ar": "مواجهات عنيفة بين الشرطة الألمانية ومحتجين مناصرين للفلسطينيين خلال مظاهرة تضامنية في العاصمة برلين.",
           "src_ar": "الجزيرة",
-          "en": "German police in Berlin say they have detained 3 people on suspicion of setting fire to Tesla cars, are searching for other suspects, and are investigating possible political motives.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الشرطة الإسرائيلية تقول إنها اعتقلت 4 أشخاص يشتبه بانتمائهم إلى جماعة «شبيبة التلال» المتطرفة لضلوعهم في هجمات إرهابية.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli police say they have arrested 4 people suspected of belonging to the extremist \"Hilltop Youth\" group over their involvement in terrorist attacks.",
+          "en": "Violent clashes take place between German police and pro-Palestinian protesters during a solidarity demonstration in the capital, Berlin.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يرفض وضع لوائح عالمية شاملة للذكاء الاصطناعي خلال قمة العشرين، وسط دعوات صينية وأوروبية لتعزيز الرقابة الدولية، وفق رويترز.",
-          "src_ar": "CNBC عربية",
-          "en": "US President Donald Trump rejects comprehensive global regulations for artificial intelligence during the G20 summit, amid Chinese and European calls to strengthen international oversight, according to Reuters.",
-          "src_en": "CNBC Arabia"
+          "ar": "صحيفة وول ستريت جورنال تنقل عن مسؤولين أميركيين أن استمرار تمديد الهدنة التجارية مع الصين لم يعد مؤكداً، وأن الصين لم تفِ بوعودها في اتفاق التجارة الذي يواجه تحديات.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Wall Street Journal quotes US officials as saying that extending the trade truce with China is no longer certain, and that China has not fulfilled its promises in the trade agreement, which faces challenges.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "إنتاج القمح الروسي يتجه لتجاوز 91 مليون طن في عام 2026.",
-          "src_ar": "رويترز العربية",
-          "en": "Russian wheat production is heading to exceed 91 million tonnes in 2026.",
-          "src_en": "Reuters Arabic"
+          "ar": "متعاملون أوروبيون يقولون إن الديوان المهني للحبوب في الجزائر اشترى قمحاً للطحين في مناقصة دولية أُغلقت الثلاثاء 15 ديسمبر، بحسب رويترز.",
+          "src_ar": "CNBC عربية",
+          "en": "European traders say Algeria's state grains agency OAIC bought milling wheat in an international tender that closed on Tuesday 15 December, according to Reuters.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فليك يقول إنه فخور جداً بفريقه، وإن كانسيلو اعتذر له.",
+          "ar": "وليد دعبس يقول إن محمود الخطيب مر بالعديد من الضغوطات، ويتمنى له الشفاء والعودة إلى مصر سالماً.",
           "src_ar": "يلا كورة",
-          "en": "Flick says he is very proud of his team, and that Cancelo apologised to him.",
+          "en": "Walid Daabes says Mahmoud El Khatib has been through many pressures, and wishes him recovery and a safe return to Egypt.",
           "src_en": "Yallakora"
         }
       ]
