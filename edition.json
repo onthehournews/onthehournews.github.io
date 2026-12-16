@@ -1,44 +1,50 @@
 {
-  "id": "2026-12-17T01:00",
+  "id": "2026-12-17T02:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير المالية المصري أحمد كجوك يقول إن مصر تطلق الخميس مبادرة «شمس الصناعة» كآلية تمويل مرنة لدعم المنشآت الصناعية.",
-          "src_ar": "الشرق Bloomberg مصر",
-          "en": "Egyptian Finance Minister Ahmed Kouchouk says Egypt will launch the 'Shams Al Sinaa' initiative on Thursday as a flexible financing mechanism to support industrial facilities.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "«الإمارات للدواء» تخفض أسعار 97 صنفاً دوائياً بنسب تصل إلى 67%.",
-          "src_ar": "الإمارات اليوم",
-          "en": "'Emirates Drug Establishment' cuts the prices of 97 pharmaceutical items by up to 67%.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "هيئة بحرية بريطانية تقول إن ناقلة تعرضت للاستهداف بمقذوف قرب ميناء البصرة، ولم يُعرف بعد مصير الطاقم.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "A British maritime authority says a tanker was targeted by a projectile near Basra port, and the crew's fate is not yet known.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "بولندا تسعى إلى توسيع شبكة ملاجئها باستثمارات تبلغ 4.1 مليارات دولار خلال خمس سنوات تحسباً لهجوم روسي محتمل.",
+          "ar": "الملياردير المصري سميح ساويرس يتوقع استمرار صعود الذهب خلال الفترة المقبلة مع اقترابه من 5000 دولار.",
           "src_ar": "الجزيرة",
-          "en": "Poland seeks to expand its shelter network with $4.1 billion in investments over five years in anticipation of a possible Russian attack.",
+          "en": "Egyptian billionaire Samih Sawiris expects gold to keep rising in the coming period as it approaches $5,000.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نائبة مدير برنامج الأغذية العالمي في اليمن تقول إن 80% من السكان في تعز يعانون من انعدام الأمن الغذائي.",
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إن الرئيس الصيني يرغب في إنهاء الحرب مع إيران ولا يريد امتلاك طهران سلاحاً نووياً.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "US President Donald Trump says the Chinese president wants to end the war with Iran and does not want Tehran to possess a nuclear weapon.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "وزير الدفاع الإسرائيلي يقول إنه ناقش مع نظيره الأميركي هيغسيث جهود التصدي لتهديد إيران ومنعها من امتلاك قدرات نووية.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Israel's defence minister says he discussed with his US counterpart Hegseth efforts to counter Iran's threat and prevent it from acquiring nuclear capabilities.",
+          "src_en": "Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "وزير الخارجية الإيراني يقول إن طهران تدعم كل مبادرة لإنهاء الحرب ولن تقبل بأي تهديدات.",
           "src_ar": "الجزيرة",
-          "en": "The deputy director of the World Food Programme in Yemen says 80% of the population in Taiz suffer from food insecurity.",
+          "en": "Iran's foreign minister says Tehran supports every initiative to end the war and will not accept any threats.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "التحالف يقول إن محطة لتوليد الكهرباء في جازان تعرضت لاعتداء بمقذوف أطلقته المليشيا الحوثية.",
+          "src_ar": "الجزيرة",
+          "en": "The coalition says a power generation station in Jazan was attacked with a projectile launched by the Houthi militia.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "إسرائيل تصادق على 3028 وحدة استيطانية في الأسبوع الأول لحكومة آيزنكوت.",
+          "src_ar": "الجزيرة",
+          "en": "Israel approves 3,028 settlement units in the first week of the Eisenkot government.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول إن الدولار سيظل العملة الاحتياطية العالمية خلال السنوات الـ25 المقبلة.",
-          "src_ar": "العربية Business",
-          "en": "US Treasury Secretary Scott Bessent says the dollar will remain the global reserve currency over the next 25 years.",
-          "src_en": "Al Arabiya Business"
+          "ar": "مؤشرات وول ستريت تغلق تعاملات الأربعاء على ارتفاع، إذ صعد ناسداك 1.48% وستاندرد آند بورز 500 بنسبة 1.17% وداو جونز 0.43%.",
+          "src_ar": "العربية Business وCNBC عربية",
+          "en": "Wall Street indices close Wednesday higher, with the Nasdaq up 1.48%, the S&P 500 up 1.17% and the Dow Jones up 0.43%.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         },
         {
-          "ar": "«الخطوط الحديدية السعودية – سار» توقع عقداً مع شركة كاف الإسبانية لشراء 10 قطارات ركاب جديدة.",
-          "src_ar": "CNBC عربية",
-          "en": "Saudi Arabia Railways (SAR) signs a contract with Spain's CAF to buy 10 new passenger trains.",
-          "src_en": "CNBC Arabia"
+          "ar": "أسعار الذهب تنخفض بأكثر من 2% يوم الأربعاء إلى أدنى مستوى في أسبوعين بضغط من قوة الدولار.",
+          "src_ar": "رويترز العربية وCNBC عربية",
+          "en": "Gold prices fall by more than 2% on Wednesday to their lowest level in two weeks under pressure from a strong dollar.",
+          "src_en": "Reuters Arabic and CNBC Arabia"
         }
       ]
     },
@@ -66,21 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي يعلن نقل رئيسه محمود الخطيب من غرفة الإفاقة إلى العناية المركزة بعد عملية جراحية أجراها في ألمانيا.",
+          "ar": "ليفربول يتقدم على بورنموث 4-2 في كأس كاراباو.",
           "src_ar": "يلا كورة",
-          "en": "Al Ahly announces that its president Mahmoud El Khatib has been moved from the recovery room to intensive care after surgery in Germany.",
+          "en": "Liverpool leads Bournemouth 4-2 in the Carabao Cup.",
           "src_en": "Yallakora"
         },
         {
-          "ar": "التعادل الإيجابي 2-2 يحسم لقاء المصري وغزل المحلة في الدوري المصري، بهدف تعادل قاتل لعلي سليمان في الدقيقة 90+5.",
+          "ar": "عضو مجلس إدارة الاتحاد السوري موفق فتح الله يقول إن الاتحاد يدرس عدة اختيارات لتحديد بديل المدرب الإسباني خوسيه لانا بعد رحيله، على أن يُعلن خليفته خلال الأسابيع المقبلة.",
           "src_ar": "في الجول",
-          "en": "A 2-2 draw settles Al Masry's Egyptian league match against Ghazl El Mahalla, with a late equalizer by Ali Suleiman in the 90+5th minute.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "الشوط الأول ينتهي بتقدم ليفربول على بورنموث بثنائية.",
-          "src_ar": "في الجول",
-          "en": "The first half ends with Liverpool leading Bournemouth by two goals.",
+          "en": "Syrian Football Association board member Mowaffaq Fathallah says the association is studying several options to choose a replacement for Spanish coach Jose Lana after his departure, with his successor to be announced in the coming weeks.",
           "src_en": "FilGoal"
         }
       ]
