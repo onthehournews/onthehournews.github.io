@@ -132,6 +132,12 @@ footer { padding: 22px 4px 48px; color: var(--muted); font-size: 13px; font-weig
     <p id="follow-text"></p>
     <a href="https://whatsapp.com/channel/0029VbEa6AQFHWpxMUfSaT2M" id="follow-btn"></a>
   </div>
+  <div class="follow" id="install-bottom">
+    <p id="install-bottom-text"></p>
+    <button type="button" id="install-iphone-btn" style="font:inherit;font-size:15px;font-weight:600;padding:9px 22px;border-radius:999px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer"></button>
+    <button type="button" id="install-android-btn" style="font:inherit;font-size:15px;font-weight:600;padding:9px 22px;border-radius:999px;border:none;background:var(--accent);color:var(--on-accent);cursor:pointer"></button>
+    <p id="install-bottom-how" style="flex:1 1 100%"></p>
+  </div>
   <footer id="footer"></footer>
 </main>
 
@@ -163,6 +169,9 @@ const UI = {
     empty: "مفيش نشرة متاحة دلوقتي. جرّب تاني بعد شوية.",
     followText: "النشرة بتنزل كل ساعة على قناة واتساب. تابع القناة عشان توصلك أول بأول.",
     followBtn: "تابع القناة على واتساب",
+    installBottom: "نزّل أخبار كل ساعة كتطبيق على موبايلك من هنا:",
+    installIphoneBtn: "آيفون: دوس هنا",
+    installAndroidBtn: "أندرويد: دوس هنا",
     footer: "النشرة بتُجمع وتُحرر آليًا من مصادر إخبارية موثوقة، واسم المصدر مكتوب تحت كل خبر. القناة لسه في مرحلة تجريبية."
   },
   en: {
@@ -186,6 +195,9 @@ const UI = {
     empty: "No edition is available right now. Try again in a little while.",
     followText: "The digest is posted every hour, in Arabic, on the WhatsApp channel. Follow it to get each edition as it lands.",
     followBtn: "Follow on WhatsApp",
+    installBottom: "Install On The Hour News as an app on your phone from here:",
+    installIphoneBtn: "iPhone: tap here",
+    installAndroidBtn: "Android: tap here",
     footer: "This digest is compiled and edited automatically from trusted news sources, and the English text is a translation of the Arabic edition. The source is named under each item. The channel is still in beta."
   }
 };
@@ -241,6 +253,9 @@ function render() {
   $("l-cairo").textContent = t.cairo;
   $("follow-text").textContent = t.followText;
   $("follow-btn").textContent = t.followBtn;
+  $("install-bottom-text").textContent = t.installBottom;
+  $("install-iphone-btn").textContent = t.installIphoneBtn;
+  $("install-android-btn").textContent = t.installAndroidBtn;
   $("footer").textContent = t.footer;
   $("fresh").textContent = t.fresh;
   $("fresh").hidden = !freshShown;
@@ -334,6 +349,12 @@ function renderInstall() {
   $("install-btn").textContent = t.installBtn;
   $("install-btn").hidden = false;
 }
+
+$("install-iphone-btn").addEventListener("click", () => { $("install-bottom-how").textContent = UI[lang()].installIos; });
+$("install-android-btn").addEventListener("click", async () => {
+  if (deferredInstall) { deferredInstall.prompt(); try { await deferredInstall.userChoice; } catch (e) {} deferredInstall = null; renderInstall(); }
+  else $("install-bottom-how").textContent = UI[lang()].installAndroid;
+});
 $("install-btn").addEventListener("click", async () => {
   const t = UI[lang()];
   if (deferredInstall) { deferredInstall.prompt(); try { await deferredInstall.userChoice; } catch (e) {} deferredInstall = null; renderInstall(); }
