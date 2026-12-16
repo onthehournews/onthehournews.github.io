@@ -123,6 +123,7 @@ footer { padding: 22px 4px 48px; color: var(--muted); font-size: 13px; font-weig
 
 <main class="wrap">
   <div class="notify" id="notify" hidden><p id="notify-text"></p><button type="button" id="notify-btn"></button></div>
+  <div class="notify" id="install" hidden><p id="install-text"></p><button type="button" id="install-btn"></button></div>
   <div class="fresh" id="fresh" hidden role="status"></div>
   <div class="edition"><span id="edition-date"></span><span id="edition-count"></span></div>
   <div id="digest"></div>
@@ -153,6 +154,10 @@ const UI = {
     notifyOn: "الإشعارات شغالة. هيوصلك إشعار مع كل نشرة جديدة حتى لو التطبيق مقفول.",
     notifyIos: "عشان توصلك الإشعارات على آيفون: من زر المشاركة في سفاري اختار «Add to Home Screen»، وبعدين افتح التطبيق من الأيقونة وفعّل الإشعارات من جواه.",
     notifyBlocked: "الإشعارات مقفولة من إعدادات المتصفح للموقع ده. افتحها من علامة القفل جنب عنوان الموقع.",
+    installAsk: "نزّل أخبار كل ساعة كتطبيق على موبايلك عشان توصلك النشرة والإشعارات بسرعة.",
+    installBtn: "نزّل التطبيق",
+    installIos: "على آيفون: افتح الموقع في سفاري، دوس زر المشاركة ⬆️ تحت، اختار «Add to Home Screen» وبعدين «Add». هتلاقي أيقونة التطبيق على الشاشة الرئيسية، افتحه منها وفعّل الإشعارات.",
+    installAndroid: "على أندرويد: دوس «نزّل التطبيق» ولو ما ظهرش التثبيت، من قائمة ⋮ في كروم اختار «Install app» أو «Add to Home screen». بعدها افتح التطبيق من الأيقونة وفعّل الإشعارات.",
     fresh: "نشرة جديدة نزلت دلوقتي",
     notifTitle: "أخبار كل ساعة",
     empty: "مفيش نشرة متاحة دلوقتي. جرّب تاني بعد شوية.",
@@ -172,6 +177,10 @@ const UI = {
     notifyOn: "Notifications are on. You'll get one with every new edition, even when the app is closed.",
     notifyIos: "To get notifications on iPhone: in Safari's Share menu tap \"Add to Home Screen\", then open the app from its icon and turn on notifications inside it.",
     notifyBlocked: "Notifications are blocked for this site in your browser. Allow them from the lock icon next to the address.",
+    installAsk: "Install On The Hour News as an app on your phone for fast editions and notifications.",
+    installBtn: "Install app",
+    installIos: "On iPhone: open this site in Safari, tap the Share button, choose \"Add to Home Screen\", then \"Add\". Open the app from its home-screen icon and turn on notifications.",
+    installAndroid: "On Android: tap \"Install app\". If no install prompt appears, open Chrome's ⋮ menu and choose \"Install app\" or \"Add to Home screen\", then open the app from its icon and turn on notifications.",
     fresh: "A new edition just landed",
     notifTitle: "On The Hour News",
     empty: "No edition is available right now. Try again in a little while.",
@@ -315,6 +324,25 @@ async function load(first) {
   }
 }
 
+
+let deferredInstall = null;
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferredInstall = e; renderInstall(); });
+window.addEventListener("appinstalled", () => { deferredInstall = null; renderInstall(); });
+function isStandalone() { return window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true; }
+function renderInstall() {
+  const t = UI[lang()]; const box = $("install");
+  if (isStandalone()) { box.hidden = true; return; }
+  box.hidden = false;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  $("install-text").textContent = ios ? t.installIos : (deferredInstall ? t.installAsk : t.installAndroid);
+  $("install-btn").textContent = t.installBtn;
+  $("install-btn").hidden = ios && !deferredInstall;
+}
+$("install-btn").addEventListener("click", async () => {
+  const t = UI[lang()];
+  if (deferredInstall) { deferredInstall.prompt(); try { await deferredInstall.userChoice; } catch (e) {} deferredInstall = null; renderInstall(); }
+  else { $("install-text").textContent = /iphone|ipad|ipod/i.test(navigator.userAgent) ? t.installIos : t.installAndroid; }
+});
 $("notify-btn").addEventListener("click", async () => {
   try {
     if (window.othPushSubscribe) await window.othPushSubscribe();
@@ -329,6 +357,7 @@ document.addEventListener("visibilitychange", () => {
 });
 window.addEventListener("hashchange", render);
 render();
+renderInstall();
 load(true);
 setInterval(() => load(false), POLL_MS);
 </script>
