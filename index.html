@@ -207,10 +207,7 @@ function renderNotify() {
   const t = UI[lang()];
   const box = $("notify");
   if (window.othIosNeedsInstall && window.othIosNeedsInstall()) {
-    box.hidden = false;
-    box.classList.remove("on");
-    $("notify-text").textContent = t.notifyIos || t.notifyAsk;
-    $("notify-btn").hidden = true;
+    box.hidden = true; /* install box below covers iPhone guidance */
     return;
   }
   if (!("Notification" in window)) { box.hidden = true; return; }
