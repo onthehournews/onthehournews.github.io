@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-17T22:00",
+  "id": "2026-12-17T23:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "عبد الله بن زايد يستقبل وزير الخارجية الإسرائيلي، ويبحثان تعزيز العلاقات الثنائية ومجمل التطورات الإقليمية وخطة الرئيس الأميركي الشاملة بشأن قطاع غزة وأهمية ضمان نفاذ المساعدات الإنسانية وترسيخ السلام والاستقرار.",
-          "src_ar": "وام",
-          "en": "Abdullah bin Zayed receives Israel's foreign minister, and they discuss strengthening bilateral relations, regional developments, the US president's comprehensive plan for the Gaza Strip, and the importance of ensuring humanitarian aid access and consolidating peace and stability.",
-          "src_en": "WAM"
+          "ar": "مجلس السلام الذي يرأسه الرئيس الأميركي دونالد ترامب يوقع اتفاقاً مع مصر لتدريب قوة شرطة مدنية جديدة في غزة، في خطوة قال إنها تهدف إلى إعادة الأمن إلى القطاع.",
+          "src_ar": "رويترز العربية والجزيرة",
+          "en": "The Board of Peace chaired by US President Donald Trump signs an agreement with Egypt to train a new civil police force in Gaza, in a step it said aims to restore security to the Strip.",
+          "src_en": "Reuters Arabic and Al Jazeera"
         },
         {
-          "ar": "قادة الاتحاد الأوروبي يعتمدون الحزمة الثانية والعشرين من العقوبات ضد روسيا على خلفية حربها على أوكرانيا.",
+          "ar": "قطر تقدم منحة وقود جديدة لدعم الاحتياجات الإنسانية والقطاع الصحي في قطاع غزة.",
           "src_ar": "الجزيرة",
-          "en": "European Union leaders adopt the 22nd package of sanctions against Russia over its war on Ukraine.",
+          "en": "Qatar provides a new fuel grant to support humanitarian needs and the health sector in the Gaza Strip.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نحو 150 ألف نازح في إقليم النيل الأزرق بالسودان.",
+          "ar": "عروض «نيترو سيركس» تنطلق في مهرجان ليوا بعروض BMX ودراجات نارية.",
+          "src_ar": "غلف نيوز",
+          "en": "Nitro Circus debuts at the Liwa Festival with BMX and motocross performances.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "وزير الدفاع الروسي أندريه بيلوسوف يقول إن حلف الناتو يستعد بوتيرة متسارعة لحرب واسعة النطاق ضد روسيا.",
           "src_ar": "الجزيرة",
-          "en": "Around 150,000 people are displaced in Sudan's Blue Nile region.",
+          "en": "Russian Defence Minister Andrei Belousov says NATO is preparing at an accelerating pace for a large-scale war against Russia.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مجلس الشيوخ الأميركي يصوت لتجاوز فيتو الرئيس دونالد ترامب على تشريع يلزم إدارته بنشر مزيد من الملفات المتعلقة بجيفري إبستين، ليصبح التشريع قانوناً رغم الفيتو.",
+          "src_ar": "رويترز",
+          "en": "The US Senate votes to override President Donald Trump's veto of legislation that would force his administration to release more files related to Jeffrey Epstein, making the legislation law despite the veto.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,22 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البنك المركزي المصري يرفع للمرة الثانية توقعاته لمتوسط نمو الاقتصاد المصري خلال العام المالي الجاري إلى 5.1% في 2026-2027، من 4.9%، مدعوماً بقوة النشاط الاقتصادي.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's central bank raises its forecast for average Egyptian economic growth in the current fiscal year for a second time, to 5.1% in 2026-2027 from 4.9%, supported by strong economic activity.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "الصين والولايات المتحدة ستعملان على تمديد الهدنة التجارية، وفقاً لما قالته الوزارة الصينية.",
+          "src_ar": "رويترز",
+          "en": "China and the US will work to extend their trade truce, the Chinese ministry says.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "الشركة الفرنسية «باسكال» تستهدف أسواقاً بمليارات الدولارات عبر شراكتها مع «هيوماين» السعودية.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "French company Pasqal targets markets worth billions of dollars through its partnership with Saudi Arabia's Humain.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "طلبات إعانة البطالة الأسبوعية في أميركا تنخفض إلى أدنى مستوى لها منذ أكثر من 57 عاماً.",
-          "src_ar": "رويترز العربية",
-          "en": "Weekly US jobless claims fall to their lowest level in more than 57 years.",
-          "src_en": "Reuters Arabic"
+          "ar": "مؤشرات الأسهم الأميركية تواصل مكاسبها، وناسداك يرتفع 4%، وستاندرد آند بورز 500 يقفز 2.9%، وداو جونز يرتفع 2%.",
+          "src_ar": "العربية Business",
+          "en": "US stock indexes extend their gains, with the Nasdaq up 4%, the S&P 500 jumping 2.9% and the Dow Jones rising 2%.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -60,10 +66,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ماتيوس كونيا يقول إن أرسنال قد يكون أفضل فريق في الدوري، لكن ذلك لا يهم.",
-          "src_ar": "في الجول",
-          "en": "Matheus Cunha says Arsenal may be the best team in the league, but that does not matter.",
-          "src_en": "FilGoal"
+          "ar": "فريق الكرة الطائرة رجال بالنادي الأهلي يحقق فوزاً على سادا كروزيرو البرازيلي.",
+          "src_ar": "العربية مصر",
+          "en": "Al Ahly's men's volleyball team beats Brazil's Sada Cruzeiro.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
