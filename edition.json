@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-17T04:00",
+  "id": "2026-12-17T05:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح يلتقي في الرباط نظيره المغربي ناصر بوريطة.",
+          "ar": "مصر تؤكد أنه لا يمكن القبول بأي إجراءات أحادية على نهر النيل، وتصف تهديدات إثيوبيا بالسيطرة على المياه بأنها وهم.",
           "src_ar": "الجزيرة",
-          "en": "Kuwaiti Foreign Minister Sheikh Jarrah Jaber Al-Ahmad Al-Sabah meets his Moroccan counterpart Nasser Bourita in Rabat.",
+          "en": "Egypt says no unilateral measures on the River Nile can be accepted, calling Ethiopian threats to control the water an illusion.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رئيسة المفوضية الأوروبية تقول إنها تأمل أن تمهّد هدنة عيد الميلاد في أوكرانيا الطريق إلى سلام دائم.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The European Commission president says she hopes a Christmas truce in Ukraine will pave the way to a lasting peace.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "الحكومة المكلفة من مجلس النواب في شرق ليبيا تقرر تمديد الإجازة الاستثنائية اليوم الخميس.",
+          "ar": "ترمب يقول إنه أمر بفرض حصار شامل وكامل على جميع ناقلات النفط الخاضعة للعقوبات القادمة من فنزويلا والمتجهة إليها.",
           "src_ar": "الجزيرة",
-          "en": "The government appointed by the House of Representatives in eastern Libya decides to extend the exceptional holiday today, Thursday.",
+          "en": "Trump says he has ordered a total and complete blockade of all sanctioned oil tankers coming from and going to Venezuela.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رئيس حكومة الوحدة الوطنية في ليبيا يدعو المعلمين إلى استئناف الدراسة غداً ويعد بصرف مستحقاتهم.",
+          "ar": "الرئيس الروسي فلاديمير بوتين يعلن استعداد موسكو للسلام مع أوكرانيا ويؤكد أن شروط روسيا لم تتغير.",
           "src_ar": "الجزيرة",
-          "en": "The head of Libya's Government of National Unity calls on teachers to resume classes tomorrow and promises to pay their dues.",
+          "en": "Russian President Vladimir Putin declares Moscow's readiness for peace with Ukraine and confirms Russia's conditions have not changed.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حماس تتهم مجلس السلام بتجاهل الانتهاكات الإسرائيلية والتركيز على نزع سلاح غزة.",
+          "ar": "الصين تلوح بفرض عقوبات وملاحقات قضائية ضد الولايات المتحدة عقب إعلان واشنطن صفقة أسلحة ضخمة لتايوان.",
           "src_ar": "الجزيرة",
-          "en": "Hamas accuses the Peace Council of ignoring Israeli violations and focusing on disarming Gaza.",
+          "en": "China threatens sanctions and legal action against the United States after Washington announced a huge arms deal for Taiwan.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "القوة البحرية العراقية تقول إن حوادث استهداف السفن عرضية ولا تؤثر في عمل الناقلات، وتؤكد استمرارها في حماية المياه الإقليمية والموانئ النفطية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Iraq's naval force says incidents targeting ships are accidental and do not affect tanker operations, and confirms it continues to protect territorial waters and oil ports.",
-          "src_en": "Sky News Arabia"
+          "ar": "مجلس الشيوخ الأميركي يقر بالإجماع تشريعاً يحظر السيارات الصينية في الولايات المتحدة.",
+          "src_ar": "الجزيرة وCNBC عربية",
+          "en": "The US Senate unanimously passes legislation banning Chinese cars in the United States.",
+          "src_en": "Al Jazeera and CNBC Arabia"
         },
         {
-          "ar": "مشرعون أميركيون يقولون إن وزارة العدل الأميركية خالفت القانون بحجبها بعض ملفات إبستين.",
-          "src_ar": "رويترز",
-          "en": "US lawmakers say the US Justice Department breached the law by withholding some Epstein files.",
-          "src_en": "Reuters"
+          "ar": "قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل) تعلن مقتل أحد جنودها في جنوب لبنان وإصابة آخرين.",
+          "src_ar": "الجزيرة",
+          "en": "The United Nations Interim Force in Lebanon (UNIFIL) announces one of its soldiers was killed in southern Lebanon and others were wounded.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قوات الدعم السريع تستهدف مواقع للجيش السوداني في كردفان بمسيرات استراتيجية، والسلطات تحقق في الأمر.",
+          "src_ar": "الجزيرة",
+          "en": "The Rapid Support Forces target Sudanese army positions in Kordofan with strategic drones, and the authorities are investigating.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,16 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "77% من الودائع الجديدة تتركز في شريحة «فوق 20 مليون درهم».",
-          "src_ar": "الإمارات اليوم",
-          "en": "77% of new deposits are concentrated in the 'above 20 million dirhams' bracket.",
-          "src_en": "Emirates Today"
+          "ar": "أسعار النفط ترتفع بعد إعلان ترمب فرض حصار على ناقلات النفط الخاضعة للعقوبات المتجهة إلى فنزويلا والقادمة منها، وخام برنت يصعد 1.2% إلى 59.82 دولار للبرميل وخام غرب تكساس الوسيط 1.4% إلى 56.04 دولار.",
+          "src_ar": "CNBC عربية",
+          "en": "Oil prices rise after Trump announced a blockade of sanctioned oil tankers going to and coming from Venezuela, with Brent crude up 1.2% to $59.82 a barrel and US West Texas Intermediate up 1.4% to $56.04.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "مسودة تظهر أن الاتحاد الأوروبي سيلغي حظر سيارات محركات الاحتراق الداخلي اعتباراً من عام 2035.",
-          "src_ar": "رويترز",
-          "en": "A draft shows the European Union will scrap its ban on internal combustion engine cars from 2035.",
-          "src_en": "Reuters"
+          "ar": "مؤشر نيكي الياباني يواصل صعوده القياسي ويتجاوز مستوى 58 ألف نقطة لأول مرة في تاريخه، مسجلاً 58,790.78 نقطة بارتفاع 1.31%.",
+          "src_ar": "CNBC عربية",
+          "en": "Japan's Nikkei index continues its record rise, crossing the 58,000-point level for the first time in its history, recording 58,790.78 points, up 1.31%.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "موكوينا يبحث عن تعزيز دكة بدلاء بيراميدز في ميركاتو يناير.",
-          "src_ar": "يلا كورة",
-          "en": "Mokwena is looking to strengthen Pyramids' bench in the January transfer window.",
-          "src_en": "Yallakora"
+          "ar": "جمال ومبابي ورونالدو يحضرون «غلوب سوكر» في دبي، والتذكرة تبدأ من 5500 درهم.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Yamal, Mbappe and Ronaldo attend Globe Soccer in Dubai, with tickets starting from 5,500 dirhams.",
+          "src_en": "Emirates Today"
         }
       ]
     }
