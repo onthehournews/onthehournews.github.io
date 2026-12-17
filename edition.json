@@ -1,32 +1,38 @@
 {
-  "id": "2026-12-17T16:00",
+  "id": "2026-12-17T17:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تحذير لسكان أبوظبي من ممارسات غير آمنة في استخدام المبيدات، مع دعوة إلى اتباع الإرشادات حفاظاً على السلامة.",
-          "src_ar": "Gulf News",
-          "en": "Abu Dhabi residents are warned against unsafe pesticide practices and urged to follow safety guidelines.",
-          "src_en": "Gulf News"
+          "ar": "دبي المدينة الأنظف في العالم للعام السابع على التوالي وفق مؤشر قوة المدن العالمية الصادر عن مؤسسة موري ميموريال في اليابان.",
+          "src_ar": "وكالة أنباء الإمارات والإمارات اليوم",
+          "en": "Dubai is the world's cleanest city for the seventh year in a row, according to the Global Power City Index issued by Japan's Mori Memorial Foundation.",
+          "src_en": "WAM and Emirates Today"
         },
         {
-          "ar": "متحدث باسم وزارة الدفاع الليبيرية يقول إن بلاده تدرس إرسال جنود للمشاركة في قوة الاستقرار الدولية في غزة.",
+          "ar": "شركة هيلسينج الألمانية المتخصصة في عقود الدفاع تزود أوكرانيا بنحو 6 آلاف مسيرة بتمويل من برلين.",
           "src_ar": "رويترز العربية",
-          "en": "A Liberian defence ministry spokesman says Liberia is considering sending troops to take part in the international stabilisation force in Gaza.",
+          "en": "German defence contractor Helsing is supplying Ukraine with about 6,000 drones, funded by Berlin.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "وقفة احتجاجية في العاصمة التونسية بمناسبة الذكرى الـ16 للثورة تحت شعار «17 ديسمبر.. ذكرى متجددة».",
+          "ar": "قوات مكافحة الإرهاب العراقية تضبط 181 طائرة مسيرة ومعدات عسكرية أخرى في ثلاثة مستودعات كبيرة على مشارف بغداد.",
+          "src_ar": "رويترز العربية وسكاي نيوز عربية والجزيرة",
+          "en": "Iraqi counter-terrorism forces seize 181 drones and other military equipment in three large warehouses on the outskirts of Baghdad.",
+          "src_en": "Reuters Arabic, Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "اتحاد بلديات قطاع غزة يحذر من أن خطر المباني الآيلة للسقوط، التي يتجاوز عددها 4700، يهدد حياة آلاف السكان.",
           "src_ar": "الجزيرة",
-          "en": "A protest in the Tunisian capital marks the 16th anniversary of the revolution under the slogan '17 December.. a renewed memory'.",
+          "en": "The Union of Municipalities of the Gaza Strip warns that more than 4,700 buildings at risk of collapse threaten the lives of thousands of residents.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,21 +42,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تصدر كهرباء إلى الأردن بقيمة 56.3 مليون دولار خلال عام 2026.",
-          "src_ar": "العربية Business",
-          "en": "Egypt exports electricity to Jordan worth $56.3 million during 2026.",
-          "src_en": "Al Arabiya Business"
+          "ar": "عجز الميزان التجاري المصري يقفز 48.5% على أساس سنوي إلى 60.9 مليار دولار خلال أول 10 أشهر من عام 2026، مع ارتفاع الصادرات 8.7% إلى 47.2 مليار دولار والواردات 28.1% إلى 108.1 مليار دولار.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Egypt's trade deficit jumps 48.5% year on year to $60.9 billion in the first 10 months of 2026, as exports rise 8.7% to $47.2 billion and imports climb 28.1% to $108.1 billion.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "«إمبريال» ترفض ثالث عرض استحواذ بقيمة 37 مليار دولار.",
-          "src_ar": "العربية Business",
-          "en": "Imperial rejects a third takeover offer worth $37 billion.",
-          "src_en": "Al Arabiya Business"
+          "ar": "«أدنوك للغاز» تخطط لتوزيعات أرباح بقيمة 13.8 مليار درهم في عام 2026 واستثمارات بقيمة 28 مليار دولار حتى عام 2030.",
+          "src_ar": "Gulf News",
+          "en": "ADNOC Gas plans Dh13.8 billion in 2026 dividends and $28 billion in investment through 2030.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "لجنة بمجلس الشيوخ الأميركي تسعى لاستجواب 3 أعضاء في مجلس إدارة «إنفيديا».",
+          "ar": "بنك إنكلترا يبقي أسعار الفائدة عند 4% خلافاً للتوقعات.",
+          "src_ar": "CNBC Arabia والعربية Business",
+          "en": "The Bank of England keeps interest rates at 4%, contrary to expectations.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
+        },
+        {
+          "ar": "العقود الآجلة لسهم موديرنا ترتفع 25% بعد نجاح تجارب لقاح للسرطان.",
           "src_ar": "العربية Business",
-          "en": "A US Senate committee seeks to question three members of Nvidia's board of directors.",
+          "en": "Moderna stock futures rise 25% after successful cancer vaccine trials.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -60,22 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "رسمياً.. رفض طعن المغرب ضد محكم قضية نهائي أمم أفريقيا 2025.",
-          "src_ar": "يلاكورة",
-          "en": "Officially: Morocco's appeal against the arbitrator in the 2025 Africa Cup of Nations final case is rejected.",
-          "src_en": "Yallakora"
+          "ar": "أياكس ينافس بنفيكا على ضم المغربي إبراهيم رباج، بعد ارتباطه بضم حمزة عبد الكريم.",
+          "src_ar": "في الجول",
+          "en": "Ajax are competing with Benfica to sign Moroccan Ibrahim Rabaj, after being linked with signing Hamza Abdel Karim.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "أتلتيكو مدريد يستهدف التعاقد مع آيت نوري.",
-          "src_ar": "يلاكورة",
-          "en": "Atletico Madrid target signing Ait-Nouri.",
-          "src_en": "Yallakora"
-        },
-        {
-          "ar": "9 غائبين بينهم مبابي وكورتوا في قائمة ريال مدريد لمباراة أفيلا.",
-          "src_ar": "يلاكورة",
-          "en": "Nine absentees, including Mbappe and Courtois, in Real Madrid's squad for the Avila match.",
-          "src_en": "Yallakora"
+          "ar": "اتحاد كرة السلة يصدر بياناً بشأن أحداث مباراة السوبر المصري بين الأهلي والزمالك.",
+          "src_ar": "في الجول",
+          "en": "The Basketball Federation issues a statement on the events of the Egyptian Super match between Al Ahly and Zamalek.",
+          "src_en": "FilGoal"
         }
       ]
     }
