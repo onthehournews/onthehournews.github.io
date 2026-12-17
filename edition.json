@@ -1,32 +1,44 @@
 {
-  "id": "2026-12-18T02:00",
+  "id": "2026-12-18T03:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "صور أقمار صناعية ترصد تكدس الشاحنات في محافظة الضالع اليمنية بعد منع مرورها إلى مناطق سيطرة الحوثيين.",
+          "ar": "وزارتا التربية والتعليم والخارجية المصريتان تطلقان منصة «اتكلم عربي» الرقمية لتعليم اللغة العربية لأبناء المصريين في الخارج وتعزيز هويتهم الوطنية، بمحتوى تفاعلي لثلاث فئات عمرية وفيديوهات مترجمة إلى 8 لغات.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's education and foreign ministries launch the digital \"Etkallam Arabi\" platform to teach Arabic to Egyptians abroad and strengthen their national identity, with interactive content for three age groups and videos translated into 8 languages.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "مسؤول في البيت الأبيض يقول إن الرئيس الأميركي دونالد ترمب وآيزنكوت سيبحثان خلال لقائهما سبل تنفيذ خطة الرئيس للسلام في غزة.",
           "src_ar": "الجزيرة",
-          "en": "Satellite images show trucks piling up in Yemen's Dhale province after being prevented from passing to Houthi-controlled areas.",
+          "en": "A White House official says US President Donald Trump and Eisenkot will discuss ways to implement the president's Gaza peace plan during their meeting.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الولايات المتحدة تسجل أول خسارة صافية في الهجرة منذ أكثر من 70 عاماً، إذ تجاوز عدد المغادرين عدد الوافدين إليها.",
-          "src_ar": "رويترز العربية والإمارات اليوم",
-          "en": "The United States records its first net migration loss in more than 70 years, as departures exceed arrivals.",
-          "src_en": "Reuters Arabic and Emirates Today"
+          "ar": "الأمين العام للأمم المتحدة أنطونيو غوتيريش يعرب عن قلق عميق إزاء تدهور الوضع الأمني في السودان واحتمالية تصاعد النزاع على مستوى المنطقة.",
+          "src_ar": "الجزيرة",
+          "en": "UN Secretary-General Antonio Guterres expresses deep concern over the deteriorating security situation in Sudan and the possibility of the conflict escalating regionally.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "احتجاجات اليمين ضد حكومة آيزنكوت تثير مخاوف من استهداف العرب.",
+          "ar": "نقابة معلمي طرابلس في ليبيا تعلن التزامها بقرار تعليق الإضراب واستئناف الدراسة الأحد المقبل لإتاحة الفرصة أمام الطلبة لتدارك ما فاتهم.",
           "src_ar": "الجزيرة",
-          "en": "Right-wing protests against the Eisenkot government raise fears of Arabs being targeted.",
+          "en": "Tripoli's teachers' union in Libya announces it will abide by the decision to suspend the strike and resume classes next Sunday to allow students to make up what they missed.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "وسائل إعلام إسرائيلية تفيد بأن الشرطة اعتقلت ما لا يقل عن 21 متظاهراً ضد حكومة آيزنكوت في القدس ومواقع عدة في إسرائيل.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli media report that police arrested at least 21 protesters against the Eisenkot government in Jerusalem and several locations in Israel.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,22 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار الذهب تتراجع في السوق المصرية خلال تعاملات الخميس، وغرام عيار 21 يسجل نحو 5825 جنيهاً للشراء.",
-          "src_ar": "العربية مصر",
-          "en": "Gold prices fall in the Egyptian market during Thursday trading, with 21-carat gold recording about 5,825 pounds for buying.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "مؤشرات الأسهم الأميركية تغلق تعاملات الخميس على ارتفاع جماعي، ومؤشر S&P 500 يصعد 0.79% إلى 6774 نقطة ليغلق عند مستوى قياسي، فيما يقفز سهم إنفيديا بأكثر من 12% بعد قول الرئيس الأميركي دونالد ترمب إنه سيوافق على شحن رقائق H200 إلى الصين.",
-          "src_ar": "CNBC عربية ورويترز العربية",
-          "en": "US stock indexes close Thursday higher across the board, with the S&P 500 rising 0.79% to 6,774 points to close at a record level, while Nvidia shares jump more than 12% after US President Donald Trump says he will approve shipping H200 chips to China.",
-          "src_en": "CNBC Arabia and Reuters Arabic"
-        },
-        {
-          "ar": "سهم نايكي يتراجع 2.32% إلى 33.22 دولار في تداولات ما بعد إغلاق وول ستريت، بعد تراجع إيرادات الربع المالي الثاني 11% إلى 11.02 مليار دولار مقابل توقعات عند 11.10 مليار دولار.",
+          "ar": "الاحتياطي الفيدرالي الأميركي يثبت أسعار الفائدة للمرة الثالثة على التوالي، ورئيسه جيروم باول يؤكد أن التضخم لا يزال أعلى من المستهدف وأن خفض الفائدة يحتاج إلى مزيد من الأدلة على تراجع ضغوط الأسعار.",
           "src_ar": "CNBC عربية",
-          "en": "Nike shares fall 2.32% to $33.22 in after-hours Wall Street trading, after fiscal second-quarter revenue falls 11% to $11.02 billion against expectations of $11.10 billion.",
+          "en": "The US Federal Reserve holds interest rates for the third consecutive time, with Chair Jerome Powell confirming inflation remains above target and that a rate cut needs more evidence of easing price pressures.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "البائعون في سوق المنازل الأميركية يفوقون المشترين بنسبة 73% في أكبر فجوة مسجلة، والأسعار تتراجع لكن الشراء لم يصبح أسهل.",
+          "src_ar": "العربية Business",
+          "en": "Sellers in the US housing market outnumber buyers by 73% in the largest gap on record, and prices are falling but buying has not become easier.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -60,22 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إبراهيم عادل يكمل الهاتريك أمام كوبس الفنلندي في دوري المؤتمر الأوروبي.",
-          "src_ar": "FilGoal",
-          "en": "Ibrahim Adel completes his hat-trick against Finland's KuPS in the UEFA Conference League.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "الأهلي يواجه زافيرتشي البولندي السبت المقبل في نصف نهائي كأس العالم للأندية للكرة الطائرة.",
-          "src_ar": "FilGoal",
-          "en": "Al Ahly face Poland's Zawiercie next Saturday in the Volleyball Club World Championship semi-finals.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "إيفرتون يكمل عقد المتأهلين إلى نصف نهائي كأس الرابطة الإنجليزية بفوزه على مستضيفه فلييتوود تاون بركلات الترجيح.",
+          "ar": "خيتافي يحجز مقعده في ثمن نهائي دوري المؤتمر الأوروبي بالفوز على أندرلخت 2-0.",
           "src_ar": "beIN Sports",
-          "en": "Everton complete the English League Cup semi-final line-up by beating hosts Fleetwood Town on penalties.",
+          "en": "Getafe book their place in the UEFA Conference League round of 16 by beating Anderlecht 2-0.",
           "src_en": "beIN Sports"
+        },
+        {
+          "ar": "موناكو يبلغ ثمن نهائي دوري المؤتمر الأوروبي بالفوز الكبير على لينكولن ريد إمبس 6-0.",
+          "src_ar": "beIN Sports",
+          "en": "Monaco reach the UEFA Conference League round of 16 with a big 6-0 win over Lincoln Red Imps.",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "دوكاتي يعلن أن راؤول فرنانديز، متسابق تراكهاوس، سينضم إلى الفريق الإيطالي في بطولة العالم للدراجات النارية الموسم المقبل ليحل محل مارك ماركيز الذي أعلن اعتزاله الأسبوع الماضي.",
+          "src_ar": "رويترز العربية",
+          "en": "Ducati announce that Trackhouse rider Raul Fernandez will join the Italian team in the MotoGP World Championship next season, replacing Marc Marquez, who announced his retirement last week.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
