@@ -1,33 +1,57 @@
 {
-  "id": "2026-12-17T06:00",
+  "id": "2026-12-17T07:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وسائل إعلام تابعة لأنصار الله الحوثيين تقول إن هجوماً استهدف العاصمة اليمنية صنعاء.",
+          "ar": "الرئيس الإيراني مسعود بزشكيان يقول إن حكومته أنشأت مجلساً لإدارة الحرب الاقتصادية، مؤكداً أن الحصار الأميركي لن يؤدي إلى شل حركة البلاد، والخارجية الإيرانية تؤكد أن طهران ستتصدى لأي دولة تشارك في الحصار على موانئها.",
           "src_ar": "الجزيرة",
-          "en": "Media outlets affiliated with the Houthi Ansar Allah movement say an attack targeted the Yemeni capital, Sanaa.",
+          "en": "Iranian President Masoud Pezeshkian says his government has created a council to manage the economic war, affirming that the US blockade will not paralyse the country, and Iran's foreign ministry says Tehran will confront any country taking part in the blockade of its ports.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الاتحاد الأوروبي يبدي دعمه للرئيس الأوكراني فولوديمير زيلينسكي بدعوته في اللحظة الأخيرة للانضمام إلى قمة في بروكسل، في تحدٍّ للرئيس الأميركي دونالد ترامب الذي انتقد الزعيم الأوكراني خلال قمة مجموعة العشرين.",
+          "ar": "الدفاع الجوي لقوات التحالف يعترض صاروخين باليستيين أطلقهما الحوثيون باتجاه شرق السعودية.",
+          "src_ar": "الجزيرة",
+          "en": "The coalition forces' air defence intercepts two ballistic missiles launched by the Houthis towards eastern Saudi Arabia.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الحكومة الإسرائيلية تصدق على مخطط لبناء 3104 وحدات سكنية في الضفة الغربية، ووزير الدفاع الإسرائيلي يرحب بالدفع قدماً بهذه الخطط ويؤكد الالتزام بتعزيز الاستيطان.",
+          "src_ar": "الجزيرة",
+          "en": "The Israeli government approves a plan to build 3,104 housing units in the West Bank, and Israel's defence minister welcomes pushing ahead with these plans and affirms a commitment to strengthening settlement.",
+          "src_en": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "مضيق هرمز يعود إلى قلب أزمة الطاقة العالمية، وهجمات على ناقلات النفط تشعل مخاوف الإمدادات وتدفع أسعار الخام لمواصلة التعافي من أدنى مستوياتها في أربعة أشهر، بحسب رويترز.",
+          "src_ar": "CNBC عربية",
+          "en": "The Strait of Hormuz returns to the heart of the global energy crisis, with attacks on oil tankers fuelling supply fears and pushing crude prices to continue recovering from their lowest levels in four months, according to Reuters.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "سوريا أمام تحول اقتصادي منتظر، مع إعفاءات ضريبية تمتد إلى 15 عاماً وخطط لخفض ضرائب الشركات من 28% إلى أقل من 15%، في محاولة لإنعاش الاقتصاد وجذب الاستثمارات.",
+          "src_ar": "CNBC عربية",
+          "en": "Syria faces an expected economic shift, with tax exemptions extending to 15 years and plans to cut corporate taxes from 28% to below 15%, in an attempt to revive the economy and attract investment.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قادة الاتحاد الأوروبي يعينون الخبير المصرفي الإسباني المخضرم بابلو هيرنانديث دي كوس رئيساً جديداً للبنك المركزي الأوروبي، في خطوة تشير إلى استمرارية السياسة النقدية ذاتها في أقوى مؤسسة مالية في أوروبا.",
           "src_ar": "رويترز العربية",
-          "en": "The European Union shows its support for Ukrainian President Volodymyr Zelenskyy by inviting him at the last minute to join a summit in Brussels, in defiance of US President Donald Trump, who criticized the Ukrainian leader during the G20 summit.",
+          "en": "European Union leaders appoint veteran Spanish banking expert Pablo Hernandez de Cos as the new president of the European Central Bank, in a step signalling continuity of the same monetary policy at Europe's most powerful financial institution.",
           "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "مشروع قانون «صنع في أوروبا» يثير مخاوف من تضرر صناعة السيارات في المغرب وتونس.",
-          "src_ar": "الجزيرة",
-          "en": "The \"Made in Europe\" bill raises fears of harm to the car industry in Morocco and Tunisia.",
-          "src_en": "Al Jazeera"
         }
       ]
     }
