@@ -1,87 +1,33 @@
 {
-  "id": "2026-12-17T05:00",
+  "id": "2026-12-17T06:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر تؤكد أنه لا يمكن القبول بأي إجراءات أحادية على نهر النيل، وتصف تهديدات إثيوبيا بالسيطرة على المياه بأنها وهم.",
+          "ar": "وسائل إعلام تابعة لأنصار الله الحوثيين تقول إن هجوماً استهدف العاصمة اليمنية صنعاء.",
           "src_ar": "الجزيرة",
-          "en": "Egypt says no unilateral measures on the River Nile can be accepted, calling Ethiopian threats to control the water an illusion.",
+          "en": "Media outlets affiliated with the Houthi Ansar Allah movement say an attack targeted the Yemeni capital, Sanaa.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ترمب يقول إنه أمر بفرض حصار شامل وكامل على جميع ناقلات النفط الخاضعة للعقوبات القادمة من فنزويلا والمتجهة إليها.",
+          "ar": "الاتحاد الأوروبي يبدي دعمه للرئيس الأوكراني فولوديمير زيلينسكي بدعوته في اللحظة الأخيرة للانضمام إلى قمة في بروكسل، في تحدٍّ للرئيس الأميركي دونالد ترامب الذي انتقد الزعيم الأوكراني خلال قمة مجموعة العشرين.",
+          "src_ar": "رويترز العربية",
+          "en": "The European Union shows its support for Ukrainian President Volodymyr Zelenskyy by inviting him at the last minute to join a summit in Brussels, in defiance of US President Donald Trump, who criticized the Ukrainian leader during the G20 summit.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "مشروع قانون «صنع في أوروبا» يثير مخاوف من تضرر صناعة السيارات في المغرب وتونس.",
           "src_ar": "الجزيرة",
-          "en": "Trump says he has ordered a total and complete blockade of all sanctioned oil tankers coming from and going to Venezuela.",
+          "en": "The \"Made in Europe\" bill raises fears of harm to the car industry in Morocco and Tunisia.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الرئيس الروسي فلاديمير بوتين يعلن استعداد موسكو للسلام مع أوكرانيا ويؤكد أن شروط روسيا لم تتغير.",
-          "src_ar": "الجزيرة",
-          "en": "Russian President Vladimir Putin declares Moscow's readiness for peace with Ukraine and confirms Russia's conditions have not changed.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الصين تلوح بفرض عقوبات وملاحقات قضائية ضد الولايات المتحدة عقب إعلان واشنطن صفقة أسلحة ضخمة لتايوان.",
-          "src_ar": "الجزيرة",
-          "en": "China threatens sanctions and legal action against the United States after Washington announced a huge arms deal for Taiwan.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مجلس الشيوخ الأميركي يقر بالإجماع تشريعاً يحظر السيارات الصينية في الولايات المتحدة.",
-          "src_ar": "الجزيرة وCNBC عربية",
-          "en": "The US Senate unanimously passes legislation banning Chinese cars in the United States.",
-          "src_en": "Al Jazeera and CNBC Arabia"
-        },
-        {
-          "ar": "قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل) تعلن مقتل أحد جنودها في جنوب لبنان وإصابة آخرين.",
-          "src_ar": "الجزيرة",
-          "en": "The United Nations Interim Force in Lebanon (UNIFIL) announces one of its soldiers was killed in southern Lebanon and others were wounded.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قوات الدعم السريع تستهدف مواقع للجيش السوداني في كردفان بمسيرات استراتيجية، والسلطات تحقق في الأمر.",
-          "src_ar": "الجزيرة",
-          "en": "The Rapid Support Forces target Sudanese army positions in Kordofan with strategic drones, and the authorities are investigating.",
-          "src_en": "Al Jazeera"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "أسعار النفط ترتفع بعد إعلان ترمب فرض حصار على ناقلات النفط الخاضعة للعقوبات المتجهة إلى فنزويلا والقادمة منها، وخام برنت يصعد 1.2% إلى 59.82 دولار للبرميل وخام غرب تكساس الوسيط 1.4% إلى 56.04 دولار.",
-          "src_ar": "CNBC عربية",
-          "en": "Oil prices rise after Trump announced a blockade of sanctioned oil tankers going to and coming from Venezuela, with Brent crude up 1.2% to $59.82 a barrel and US West Texas Intermediate up 1.4% to $56.04.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "مؤشر نيكي الياباني يواصل صعوده القياسي ويتجاوز مستوى 58 ألف نقطة لأول مرة في تاريخه، مسجلاً 58,790.78 نقطة بارتفاع 1.31%.",
-          "src_ar": "CNBC عربية",
-          "en": "Japan's Nikkei index continues its record rise, crossing the 58,000-point level for the first time in its history, recording 58,790.78 points, up 1.31%.",
-          "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "جمال ومبابي ورونالدو يحضرون «غلوب سوكر» في دبي، والتذكرة تبدأ من 5500 درهم.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Yamal, Mbappe and Ronaldo attend Globe Soccer in Dubai, with tickets starting from 5,500 dirhams.",
-          "src_en": "Emirates Today"
         }
       ]
     }
