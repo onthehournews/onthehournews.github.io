@@ -1,27 +1,51 @@
 {
-  "id": "2026-12-17T19:00",
+  "id": "2026-12-17T20:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "البنك المركزي المصري يبقي أسعار الفائدة الرئيسية دون تغيير.",
-          "src_ar": "سكاي نيوز عربية والشرق بلومبرغ – مصر والعربية مصر ورويترز العربية وCNBC Arabia",
-          "en": "The Central Bank of Egypt keeps its key interest rates unchanged.",
-          "src_en": "Sky News Arabia, Asharq Bloomberg Egypt, Al Arabiya Egypt, Reuters Arabic and CNBC Arabia"
+          "ar": "مصر والأردن تمددان اتفاقية استخدام وحدات التغويز والتخزين العائمة لمدة عام إضافي.",
+          "src_ar": "CNBC Arabia",
+          "en": "Egypt and Jordan extend their agreement on the use of floating storage and regasification units for an additional year.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الخارجية السورية تقول إن الروايات الإسرائيلية عن «ارتكاب خطأ» جنوبي سوريا لا تقنع السوريين.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Syria's Foreign Ministry says Israeli accounts of \"making a mistake\" in southern Syria do not convince Syrians.",
-          "src_en": "Sky News Arabia"
+          "ar": "إيران تعلن احتجاز 18 سفينة تحمل وقوداً مهرباً في مضيق هرمز.",
+          "src_ar": "الجزيرة",
+          "en": "Iran announces the seizure of 18 ships carrying smuggled fuel in the Strait of Hormuz.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الإمارات تحظى بتقدير لتعزيزها التعاون الإقليمي في مكافحة الجرائم المالية.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE is recognised for advancing regional cooperation against financial crime.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "الكرملين يقول إن الهدنة المؤقتة مع أوكرانيا ستشمل البحر الأسود.",
+          "src_ar": "رويترز العربية نقلاً عن إنترفاكس",
+          "en": "The Kremlin says a temporary truce with Ukraine will include the Black Sea.",
+          "src_en": "Reuters Arabic, citing Interfax"
+        },
+        {
+          "ar": "مجلس الأمن الدولي يعتمد بالإجماع تمديد ولاية قوات الأندوف في سوريا 6 أشهر.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "The UN Security Council unanimously adopts a six-month extension of the UNDOF mandate in Syria.",
+          "src_en": "Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "آلاف الخيام تغرق في منخفض جوي جديد يضرب قطاع غزة.",
+          "src_ar": "الجزيرة",
+          "en": "Thousands of tents are flooded as a new weather system hits the Gaza Strip.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -30,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسهم إنفيديا ترتفع بنحو 8% على خلفية تصريحات وزير التجارة الأميركي هوارد لوتنيك.",
-          "src_ar": "العربية Business",
-          "en": "Nvidia shares rise by about 8% following remarks by US Commerce Secretary Howard Lutnick.",
-          "src_en": "Al Arabiya Business"
+          "ar": "المستثمرون الأجانب يسجلون صافي شراء بنحو 503 ملايين دولار في أذون الخزانة المصرية المحلية خلال الأسبوع الجاري.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Foreign investors record net purchases of about $503 million in local Egyptian treasury bills this week.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "شركة «إم آي إس» تفوز بمشروع بقيمة 58.7 مليون دولار من «سدايا».",
-          "src_ar": "العربية Business",
-          "en": "MIS wins a $58.7 million project from SDAIA.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أسعار الذهب في مصر ترتفع مجدداً والفجوة السعرية تقفز إلى 248 جنيهاً.",
+          "src_ar": "العربية مصر",
+          "en": "Gold prices in Egypt rise again, with the price gap jumping to 248 pounds.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "الاتحاد الأوروبي يغرم تيك توك 1.91 مليار يورو بسبب تصميمات تشجع على الإدمان.",
+          "src_ar": "رويترز العربية",
+          "en": "The European Union fines TikTok 1.91 billion euros over designs that encourage addiction.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -48,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "غياب أحمد ربيع عن مباراة يانج أفريكانز المقبلة.",
+          "ar": "الأهلي ينهي تعاقده مع لينوس جافريال مدرب فريق كرة السلة.",
           "src_ar": "في الجول",
-          "en": "Ahmed Rabie will miss the upcoming match against Young Africans.",
+          "en": "Al Ahly ends its contract with basketball team coach Linus Gavriel.",
           "src_en": "FilGoal"
         }
       ]
