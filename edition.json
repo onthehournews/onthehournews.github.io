@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-17T11:00",
+  "id": "2026-12-17T12:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "عقد مرتقب بين مصر و«سيمنز» بنحو 3 مليارات يورو لصيانة 3 محطات كهرباء.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "An expected contract between Egypt and Siemens worth about 3 billion euros for the maintenance of 3 power plants.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "مصدر حكومي يكشف ارتفاع واردات مصر من الغاز الطبيعي الإسرائيلي إلى نحو 1.23 مليار قدم مكعبة يومياً، بزيادة تبلغ نحو 150 مليون قدم مكعبة.",
+          "src_ar": "العربية مصر",
+          "en": "A government source reveals Egypt's imports of Israeli natural gas have risen to about 1.23 billion cubic feet per day, an increase of about 150 million cubic feet.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الخلاف الديمقراطي الجمهوري بشأن العمليات العسكرية ضد إيران يهدد بتعطيل موازنة البنتاغون.",
+          "ar": "حكومة الإمارات تصدر مرسوماً بقانون اتحادي بتعديل بعض أحكام المرسوم بقانون اتحادي بشأن تنظيم علاقات العمل.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "The UAE government issues a federal decree-law amending some provisions of the federal decree-law regulating labour relations.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "قادة الاتحاد الأوروبي يوافقون على أن تتخذ أوكرانيا خطوة إضافية في مسار عضويتها بالاتحاد.",
+          "src_ar": "رويترز",
+          "en": "EU leaders agree Ukraine can take a further step in its membership bid.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "هجمات متواصلة للمستوطنين في الضفة الغربية، منها محاولة اقتحام وحرق مسجد في طولكرم وإضرام النار في شاحنة وحرق مسكن فلسطيني جنوب الخليل.",
           "src_ar": "الجزيرة",
-          "en": "The Democratic-Republican dispute over military operations against Iran threatens to disrupt the Pentagon budget.",
+          "en": "Continued settler attacks in the West Bank, including an attempted storming and burning of a mosque in Tulkarm, setting a truck on fire and burning a Palestinian home south of Hebron.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "«إينوك» تصبح أول شركة وقود إماراتية تقبل «جيوان» للمدفوعات.",
-          "src_ar": "Gulf News",
-          "en": "ENOC becomes the first UAE fuel retailer to accept Jaywan for payments.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "المتحدث باسم بلدية غزة يقول إن أزمة الإيواء تتفاقم في عموم القطاع مع وصول المنخفض الجوي الجديد.",
+          "ar": "حماس تقول إن الاحتلال يواصل خروقاته لاتفاق وقف إطلاق النار، وتدعو الوسطاء إلى الضغط عليه لوقفها.",
           "src_ar": "الجزيرة",
-          "en": "Gaza municipality's spokesman says the shelter crisis is worsening across the Strip with the arrival of the new weather low.",
+          "en": "Hamas says the occupation continues its violations of the ceasefire agreement and calls on mediators to pressure it to stop them.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دفع مرتقب لقوات مدرعة باتجاه جرف الصخر بعد انتهاء المهلة الحكومية لكتائب حزب الله العراقية، وهجوم بمسيّرات مجهولة يستهدف سفينتين في البصرة.",
-          "src_ar": "الجزيرة",
-          "en": "An expected push by armoured forces towards Jurf al-Sakhar after the government deadline for Iraq's Kataib Hezbollah expired, and an attack by unknown drones targets two ships in Basra.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الاتحاد العام التونسي للشغل ومنظمات نقابية وحقوقية تدعو إلى مسيرات احتجاجية الخميس 17 ديسمبر للمطالبة بالحريات والعدالة الاجتماعية وتوفير فرص العمل، تزامناً مع الذكرى الـ16 لانطلاق الثورة التونسية.",
-          "src_ar": "الجزيرة",
-          "en": "Tunisia's General Labour Union and trade-union and rights organisations call for protest marches on Thursday 17 December demanding freedoms, social justice and job opportunities, coinciding with the 16th anniversary of the start of the Tunisian revolution.",
-          "src_en": "Al Jazeera"
+          "ar": "الزعيم الكوري الشمالي كيم جونغ أون يتفقد مصنعاً للذخيرة ويدعو إلى توسيع إنتاج الأسلحة.",
+          "src_ar": "رويترز العربية",
+          "en": "North Korean leader Kim Jong Un inspects a munitions factory and calls for expanding weapons production.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "محافظ صندوق الاستثمارات العامة السعودي ياسر الرميان يقول إن الصندوق استثمر نحو 49 مليار دولار منذ بداية 2026.",
+          "ar": "مشروع محمد بن راشد للطيران يوقع اتفاقية مع «ABL Corporation» لاستثمار 147 مليون درهم في تطوير مقر جديد لها في دبي الجنوب لدعم عملياتها العالمية في تأجير الطائرات وتمويل قطاع الطيران وإدارة الأصول.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "The Mohammed Bin Rashid Aerospace Hub signs an agreement with ABL Corporation to invest 147 million dirhams in developing its new headquarters in Dubai South to support its global operations in aircraft leasing, aviation finance and asset management.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "«فيتش» تخفض تصنيف ديون «أرامكو» من A+ إلى A مع نظرة مستقرة.",
           "src_ar": "العربية Business",
-          "en": "Saudi Public Investment Fund governor Yasir Al-Rumayyan says the fund has invested about 49 billion dollars since the start of 2026.",
+          "en": "Fitch downgrades Aramco's debt rating from A+ to A with a stable outlook.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "«إعمار» تستوفي شروط الاستحواذ على «إعمار للتطوير»، على أن يتم إتمام الاستحواذ في 22 ديسمبر.",
-          "src_ar": "العربية Business",
-          "en": "Emaar meets the conditions for acquiring Emaar Development, with the acquisition to be completed on 22 December.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "بلومبرغ: نشاط تحميل النفط السعودي يسجل أعلى مستوى في 3 أسابيع.",
-          "src_ar": "العربية Business",
-          "en": "Bloomberg: Saudi oil loading activity records its highest level in 3 weeks.",
-          "src_en": "Al Arabiya Business"
+          "ar": "وكالة الطاقة الدولية تتوقع طلباً قياسياً على الفحم في 2026 بنحو 8.9 مليار طن، بزيادة 0.3% مقارنة بعام 2025.",
+          "src_ar": "CNBC عربية والعربية Business",
+          "en": "The International Energy Agency expects record coal demand in 2026 of about 8.9 billion tonnes, up 0.3% compared with 2025.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الرئيس الجزائري عبد المجيد تبون يقول إن الجزائر لن تنظم كأس إفريقيا لنسختي 2027 و2028.",
-          "src_ar": "CNBC عربية",
-          "en": "Algerian President Abdelmadjid Tebboune says Algeria will not organise the Africa Cup of Nations in the 2027 and 2028 editions.",
-          "src_en": "CNBC Arabia"
+          "ar": "لوكا دونتشيتش يحقق رقماً قياسياً في تاريخ لوس أنجلوس ليكرز بتسجيله 31 نقطة في الربع الأول، ليقود فريقه للفوز على يوتا جاز.",
+          "src_ar": "رويترز العربية",
+          "en": "Luka Doncic sets a Los Angeles Lakers record by scoring 31 points in the first quarter, leading his team to victory over the Utah Jazz.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
