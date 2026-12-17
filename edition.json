@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-17T12:00",
+  "id": "2026-12-17T13:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصدر حكومي يكشف ارتفاع واردات مصر من الغاز الطبيعي الإسرائيلي إلى نحو 1.23 مليار قدم مكعبة يومياً، بزيادة تبلغ نحو 150 مليون قدم مكعبة.",
-          "src_ar": "العربية مصر",
-          "en": "A government source reveals Egypt's imports of Israeli natural gas have risen to about 1.23 billion cubic feet per day, an increase of about 150 million cubic feet.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "مصر والإمارات وقطر تدين القصف الإسرائيلي على موقع لقوات الأمم المتحدة لمراقبة فض الاشتباك «أوندوف» جنوب سوريا.",
+          "src_ar": "العربية مصر ووكالة أنباء الإمارات وسكاي نيوز عربية والجزيرة",
+          "en": "Egypt, the UAE and Qatar condemn the Israeli shelling of a site of the United Nations Disengagement Observer Force (UNDOF) in southern Syria.",
+          "src_en": "Al Arabiya Egypt, WAM, Sky News Arabia and Al Jazeera"
         },
         {
-          "ar": "حكومة الإمارات تصدر مرسوماً بقانون اتحادي بتعديل بعض أحكام المرسوم بقانون اتحادي بشأن تنظيم علاقات العمل.",
+          "ar": "خفض أسعار 97 دواءً في الإمارات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Prices of 97 medicines are cut in the UAE.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قمة المليار متابع تعلن قائمة الأفلام العشرة المؤهلة للمنافسة على جائزة الأفلام المولدة بالذكاء الاصطناعي.",
           "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE government issues a federal decree-law amending some provisions of the federal decree-law regulating labour relations.",
+          "en": "The 1 Billion Followers Summit announces the list of 10 films qualified to compete for the AI-generated films award.",
           "src_en": "WAM"
         },
         {
-          "ar": "قادة الاتحاد الأوروبي يوافقون على أن تتخذ أوكرانيا خطوة إضافية في مسار عضويتها بالاتحاد.",
-          "src_ar": "رويترز",
-          "en": "EU leaders agree Ukraine can take a further step in its membership bid.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "هجمات متواصلة للمستوطنين في الضفة الغربية، منها محاولة اقتحام وحرق مسجد في طولكرم وإضرام النار في شاحنة وحرق مسكن فلسطيني جنوب الخليل.",
+          "ar": "المتحدث باسم الدفاع المدني في غزة يقول إن فرقه تلقت منذ ساعات الليل مئات نداءات الاستغاثة عن غرق مراكز إيواء.",
           "src_ar": "الجزيرة",
-          "en": "Continued settler attacks in the West Bank, including an attempted storming and burning of a mosque in Tulkarm, setting a truck on fire and burning a Palestinian home south of Hebron.",
+          "en": "The spokesman for Gaza's Civil Defence says its teams have received hundreds of distress calls since the night hours about flooded shelter centres.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حماس تقول إن الاحتلال يواصل خروقاته لاتفاق وقف إطلاق النار، وتدعو الوسطاء إلى الضغط عليه لوقفها.",
+          "ar": "الشيخة حسينة تعتزم العودة إلى بنغلاديش قبل نهاية العام وإحياء حزبها.",
           "src_ar": "الجزيرة",
-          "en": "Hamas says the occupation continues its violations of the ceasefire agreement and calls on mediators to pressure it to stop them.",
+          "en": "Sheikh Hasina plans to return to Bangladesh before the end of the year and revive her party.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الزعيم الكوري الشمالي كيم جونغ أون يتفقد مصنعاً للذخيرة ويدعو إلى توسيع إنتاج الأسلحة.",
-          "src_ar": "رويترز العربية",
-          "en": "North Korean leader Kim Jong Un inspects a munitions factory and calls for expanding weapons production.",
-          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -54,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مشروع محمد بن راشد للطيران يوقع اتفاقية مع «ABL Corporation» لاستثمار 147 مليون درهم في تطوير مقر جديد لها في دبي الجنوب لدعم عملياتها العالمية في تأجير الطائرات وتمويل قطاع الطيران وإدارة الأصول.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The Mohammed Bin Rashid Aerospace Hub signs an agreement with ABL Corporation to invest 147 million dirhams in developing its new headquarters in Dubai South to support its global operations in aircraft leasing, aviation finance and asset management.",
-          "src_en": "WAM"
+          "ar": "العراق يعفي علي الشطري من منصب المدير العام لشركة تسويق النفط «سومو» ويكلف عمار الحبوبي بإدارتها.",
+          "src_ar": "رويترز العربية وCNBC عربية والعربية Business وسكاي نيوز عربية",
+          "en": "Iraq removes Ali al-Shatri as director-general of the oil marketing company SOMO and assigns Ammar al-Haboubi to run it.",
+          "src_en": "Reuters Arabic, CNBC Arabia, Al Arabiya Business and Sky News Arabia"
         },
         {
-          "ar": "«فيتش» تخفض تصنيف ديون «أرامكو» من A+ إلى A مع نظرة مستقرة.",
-          "src_ar": "العربية Business",
-          "en": "Fitch downgrades Aramco's debt rating from A+ to A with a stable outlook.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "وكالة الطاقة الدولية تتوقع طلباً قياسياً على الفحم في 2026 بنحو 8.9 مليار طن، بزيادة 0.3% مقارنة بعام 2025.",
+          "ar": "مؤشرات البورصة المصرية ترتفع في المنطقة الخضراء ومؤشر EGX30 يتجاوز 49,100 نقطة، مع بدء البيع على المكشوف على 80 ورقة مالية.",
           "src_ar": "CNBC عربية والعربية Business",
-          "en": "The International Energy Agency expects record coal demand in 2026 of about 8.9 billion tonnes, up 0.3% compared with 2025.",
+          "en": "Egyptian stock indices rise in green territory with the EGX30 above 49,100 points, as short selling begins on 80 securities.",
           "src_en": "CNBC Arabia and Al Arabiya Business"
+        },
+        {
+          "ar": "مؤشر نيكاي الياباني يرتفع 3% ومؤشر توبكس 1.8%، في أكبر مكسب يومي منذ ثلاثة أسابيع.",
+          "src_ar": "CNBC عربية",
+          "en": "Japan's Nikkei index rises 3% and the Topix 1.8%, in the biggest daily gain in three weeks.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لوكا دونتشيتش يحقق رقماً قياسياً في تاريخ لوس أنجلوس ليكرز بتسجيله 31 نقطة في الربع الأول، ليقود فريقه للفوز على يوتا جاز.",
-          "src_ar": "رويترز العربية",
-          "en": "Luka Doncic sets a Los Angeles Lakers record by scoring 31 points in the first quarter, leading his team to victory over the Utah Jazz.",
-          "src_en": "Reuters Arabic"
+          "ar": "الرئيس المصري عبد الفتاح السيسي يطمئن على صحة محمود الخطيب.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian President Abdel Fattah el-Sisi checks on the health of Mahmoud El-Khatib.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "محمد صلاح بطل أغنية جديدة في تركيا.",
+          "src_ar": "يلاكورة",
+          "en": "Mohamed Salah is the star of a new song in Turkey.",
+          "src_en": "Yallakora"
         }
       ]
     }
