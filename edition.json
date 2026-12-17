@@ -1,44 +1,26 @@
 {
-  "id": "2026-12-17T18:00",
+  "id": "2026-12-17T19:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر والأردن توقعان عقد تجديد تبادل الطاقة الكهربائية لعام 2027، بعد نقل مصر نحو 531 ألف ميجاوات ساعة إلى الأردن حتى نوفمبر بقيمة إجمالية 56.3 مليون دولار.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt and Jordan sign a contract renewing electricity exchange for 2027, after Egypt transferred about 531,000 megawatt-hours to Jordan through November worth a total of $56.3 million.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "البنك المركزي المصري يبقي أسعار الفائدة الرئيسية دون تغيير.",
+          "src_ar": "سكاي نيوز عربية والشرق بلومبرغ – مصر والعربية مصر ورويترز العربية وCNBC Arabia",
+          "en": "The Central Bank of Egypt keeps its key interest rates unchanged.",
+          "src_en": "Sky News Arabia, Asharq Bloomberg Egypt, Al Arabiya Egypt, Reuters Arabic and CNBC Arabia"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول لرويترز إن الرئيس الصيني شي جينبينغ يريد نهاية حرب إيران ولا يريد لطهران امتلاك سلاح نووي.",
-          "src_ar": "العربية Business",
-          "en": "US President Donald Trump tells Reuters that Chinese President Xi Jinping wants an end to the Iran war and does not want Tehran to possess a nuclear weapon.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "وكالة إنترفاكس تقول إن الهدنة المؤقتة بين روسيا وأوكرانيا ستشمل البحر الأسود بشرط عدم تنفيذ كييف ضربات فيه.",
+          "ar": "الخارجية السورية تقول إن الروايات الإسرائيلية عن «ارتكاب خطأ» جنوبي سوريا لا تقنع السوريين.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Interfax says the temporary truce between Russia and Ukraine will include the Black Sea provided Kyiv carries out no strikes there.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "منصة تيك توك تعلن حذف 16.18 مليون فيديو مخالف لإرشادات المجتمع في 8 دول بمنطقة الشرق الأوسط وشمال أفريقيا.",
-          "src_ar": "العربية مصر",
-          "en": "TikTok announces it removed 16.18 million videos violating its community guidelines in 8 countries in the Middle East and North Africa.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "مصدر أمني عراقي يقول إن رئيس الحكومة علي الزيدي سيزور جرف الصخر غداً.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "An Iraqi security source says Prime Minister Ali al-Zaidi will visit Jurf al-Sakhar tomorrow.",
+          "en": "Syria's Foreign Ministry says Israeli accounts of \"making a mistake\" in southern Syria do not convince Syrians.",
           "src_en": "Sky News Arabia"
         }
       ]
@@ -48,16 +30,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البنك المركزي الأوروبي يرفع أسعار الفائدة 25 نقطة أساس إلى 2.75%.",
-          "src_ar": "CNBC Arabia والعربية Business",
-          "en": "The European Central Bank raises interest rates by 25 basis points to 2.75%.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
+          "ar": "أسهم إنفيديا ترتفع بنحو 8% على خلفية تصريحات وزير التجارة الأميركي هوارد لوتنيك.",
+          "src_ar": "العربية Business",
+          "en": "Nvidia shares rise by about 8% following remarks by US Commerce Secretary Howard Lutnick.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "مخاوف الحوسبة الكمية تمنح إيثريوم تفوقاً نادراً على بتكوين.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Quantum computing fears give Ethereum a rare edge over Bitcoin.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "شركة «إم آي إس» تفوز بمشروع بقيمة 58.7 مليون دولار من «سدايا».",
+          "src_ar": "العربية Business",
+          "en": "MIS wins a $58.7 million project from SDAIA.",
+          "src_en": "Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "غياب أحمد ربيع عن مباراة يانج أفريكانز المقبلة.",
+          "src_ar": "في الجول",
+          "en": "Ahmed Rabie will miss the upcoming match against Young Africans.",
+          "src_en": "FilGoal"
         }
       ]
     }
