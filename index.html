@@ -95,6 +95,7 @@ footer { padding: 22px 4px 48px; color: var(--muted); font-size: 13px; font-weig
 .items.sec-0 { background: #f5f3ff; border-color: #ddd6fe; } .items.sec-1 { background: #f0fdf4; border-color: #bbf7d0; } .items.sec-2 { background: #fff7ed; border-color: #fed7aa; }
 .items.sec-0 .src { background: #ede9fe; color: #6d28d9; } .items.sec-1 .src { background: #dcfce7; color: #15803d; } .items.sec-2 .src { background: #ffedd5; color: #c2410c; }
 .items.sec-0 li + li { border-top-color: #ddd6fe; } .items.sec-1 li + li { border-top-color: #bbf7d0; } .items.sec-2 li + li { border-top-color: #fed7aa; }
+.tabs{position:sticky;top:0;z-index:10;display:flex;gap:8px;padding:10px 0;background:inherit}.tabs button{flex:1;padding:12px;border-radius:999px;border:1px solid #ccc;font-weight:700;background:#fff;cursor:pointer}.tabs button.on{background:#14285c;color:#fff}.tabsec{display:none}.tabsec.on{display:block}
 </style>
 </head>
 <body>
@@ -276,11 +277,15 @@ function render() {
   $("edition-date").textContent = EDITION.date[l];
   const total = EDITION.sections.reduce((n, s) => n + s.items.length, 0);
   $("edition-count").textContent = t.count(total);
+  const tabs=el("div","tabs"); root.appendChild(tabs); const secs=[];
   EDITION.sections.forEach((s, i) => {
     if (!s.items.length) return;
     const fallback = l === "en" ? ["General", "Economy", "Sport"] : ["أخبار عامة", "اقتصاد", "رياضة"];
     const title = (s.title && s.title[l]) || s[l] || fallback[i] || "";
-    if (title) root.appendChild(el("h2", "section-title sec-" + i, title));
+    const sec=el("div","tabsec"+(secs.length===0?" on":"")); secs.push(sec); root.appendChild(sec);
+    const b=el("button",secs.length===1?"on":"",title); tabs.appendChild(b);
+    b.onclick=()=>{secs.forEach(x=>x.classList.remove("on"));[...tabs.children].forEach(x=>x.classList.remove("on"));sec.classList.add("on");b.classList.add("on");};
+    if (title) sec.appendChild(el("h2", "section-title sec-" + i, title));
     const ul = el("ul", "items sec-" + i);
     s.items.forEach(it => {
       const li = el("li");
@@ -299,7 +304,7 @@ function render() {
       li.appendChild(el("span", "src", l === "en" ? it.src_en : it.src_ar));
       ul.appendChild(li);
     });
-    root.appendChild(ul);
+    sec.appendChild(ul);
   });
 }
 
