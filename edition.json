@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-17T08:00",
+  "id": "2026-12-17T09:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مسؤول إيراني يقول إن طهران لن تقبل شروط واشنطن ولن تسمح بفرض قيود على برنامجها الصاروخي أو التخلي عن حقها في تخصيب اليورانيوم، مؤكداً استعداد إيران للحوار مع الولايات المتحدة على أساس الاحترام المتبادل، فيما أعلنت وكالة الطاقة الذرية الإيرانية أن مفتشي الوكالة الدولية زاروا منشآتها النووية بعد الحرب.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "An Iranian official says Tehran will not accept Washington's conditions and will not allow restrictions on its missile programme or give up its right to enrich uranium, affirming Iran's readiness for dialogue with the United States on the basis of mutual respect, while Iran's atomic energy agency says IAEA inspectors visited its nuclear facilities after the war.",
-          "src_en": "Al Jazeera Breaking"
-        },
-        {
-          "ar": "بحرية الحرس الثوري الإيراني تعلن احتجاز ناقلة نفط أجنبية في الخليج.",
+          "ar": "فرق الإطفاء تنتشر في تل أبيب عقب سقوط صاروخ إيراني على مبنى، في ظل الحرب المستمرة على إيران.",
           "src_ar": "الجزيرة",
-          "en": "Iran's Revolutionary Guard navy announces the seizure of a foreign oil tanker in the Gulf.",
+          "en": "Fire crews deploy in Tel Aviv after an Iranian missile fell on a building, amid the ongoing war on Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "صحيفة هآرتس تنقل عن مصادر أن رئيس الوزراء الإسرائيلي بنيامين نتنياهو يعتزم إبلاغ الرئيس الأميركي دونالد ترامب بأن إسرائيل قد تتحرك وحدها ضد إيران إذا لزم الأمر.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "Haaretz reports, citing sources, that Israeli Prime Minister Benjamin Netanyahu intends to tell US President Donald Trump that Israel may act alone against Iran if necessary.",
-          "src_en": "Al Jazeera Breaking"
-        },
-        {
-          "ar": "تحذير من الطقس في الإمارات مع توقعات بضباب وأمطار وبحر مضطرب في أنحاء الدولة.",
+          "ar": "طبيب في دبي يحذر من إجراءات التجميل المحفوفة بالمخاطر في الخارج، في سياق السياحة العلاجية.",
           "src_ar": "Gulf News",
-          "en": "A weather alert in the UAE, with fog, rain and rough seas expected across the country.",
+          "en": "A Dubai doctor warns against risky beauty procedures abroad, in the context of medical tourism.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قادة الاتحاد الأوروبي يتفقون على تقديم قرض بقيمة 90 مليار يورو لأوكرانيا على مدى العامين المقبلين، يمول باقتراض مشترك مدعوم بميزانية الاتحاد بدلاً من استخدام الأصول الروسية المجمدة، بحسب دبلوماسيين.",
-          "src_ar": "رويترز العربية",
-          "en": "European Union leaders agree to provide Ukraine with a 90 billion euro loan over the next two years, financed by joint borrowing backed by the EU budget instead of using frozen Russian assets, according to diplomats.",
-          "src_en": "Reuters Arabic"
+          "ar": "اندلاع حريق في مصفاة ريازان الروسية جراء هجوم بطائرة مسيرة.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "A fire breaks out at Russia's Ryazan refinery as a result of a drone attack.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "قادة الاتحاد الأوروبي يوافقون على السماح لأوكرانيا بالتقدم في محادثات الانضمام إلى التكتل وفتح أول مجموعة من فصول التفاوض، رغم معارضة المجر، بحسب دبلوماسيين.",
-          "src_ar": "رويترز العربية",
-          "en": "European Union leaders agree to allow Ukraine to advance in accession talks with the bloc and open the first cluster of negotiating chapters, despite Hungary's opposition, according to diplomats.",
-          "src_en": "Reuters Arabic"
+          "ar": "نقل جندي مصاب من قوات حفظ السلام إلى مستشفى في مدينة صفد، عقب قصف مدفعي إسرائيلي على منشأة أممية.",
+          "src_ar": "الجزيرة",
+          "en": "An injured peacekeeping soldier is transferred to a hospital in Safed after Israeli artillery shelling of a UN facility.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الجيش الإسرائيلي يقول إنه يدرس إمكانية شن عملية عسكرية في قطاع غزة لاستعادة جثمان آخر محتجز، وإذاعة الجيش تفيد بأن الجيش يستعد لاحتمال توسيع العملية العسكرية في القطاع.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "The Israeli army says it is studying the possibility of launching a military operation in the Gaza Strip to recover the body of the last hostage, and army radio reports the army is preparing for a possible expansion of the military operation in the Strip.",
-          "src_en": "Al Jazeera Breaking"
+          "ar": "وزير العدل اللبناني يقول إن الحكومة ملتزمة بملاحقة أي شخص شارك في تنفيذ عمليات إطلاق صواريخ من لبنان.",
+          "src_ar": "الجزيرة",
+          "en": "Lebanon's justice minister says the government is committed to pursuing anyone who took part in carrying out rocket launches from Lebanon.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "مجلس النواب الأمريكي يرفض للمرة الثالثة مشروع قانون للإنفاق الدفاعي بقيمة 1.15 تريليون دولار.",
+          "src_ar": "الجزيرة",
+          "en": "The US House of Representatives rejects for the third time a defence spending bill worth $1.15 trillion.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,16 +54,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بنك الشعب الصيني يعلن خفض سعر الفائدة على تسهيلات الإقراض متوسطة الأجل لأجل عام واحد بمقدار 10 نقاط أساس إلى 1.40% اعتباراً من 25 ديسمبر.",
-          "src_ar": "رويترز العربية",
-          "en": "The People's Bank of China announces a cut in the interest rate on one-year medium-term lending facilities by 10 basis points to 1.40%, effective 25 December.",
-          "src_en": "Reuters Arabic"
+          "ar": "ارتفاع أسعار النفط مع تفاقم مخاوف الإمدادات.",
+          "src_ar": "العربية Business",
+          "en": "Oil prices rise as supply concerns worsen.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الرئيس الصربي ألكسندر فوتشيتش يقول إن صربيا قد تطلب من الولايات المتحدة تأجيل فرض عقوبات على شركة النفط الوطنية «إن.آي.إس» لمدة ستة أشهر أخرى، بعد رفض واشنطن طلباً سابقاً.",
-          "src_ar": "رويترز العربية",
-          "en": "Serbian President Aleksandar Vucic says Serbia may ask the United States to delay imposing sanctions on the national oil company NIS for another six months, after Washington rejected an earlier request.",
-          "src_en": "Reuters Arabic"
+          "ar": "مبيعات وقود السفن بميناء الفجيرة في الإمارات ترتفع للشهر الثالث على التوالي في نوفمبر.",
+          "src_ar": "CNBC عربية",
+          "en": "Ship fuel sales at the UAE's Fujairah port rise for the third consecutive month in November.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "الذهب يستقر مع تزايد التوقعات بخفض الفائدة الأمريكية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Gold holds steady amid growing expectations of a US interest rate cut.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "بعد بيان بكين، واشنطن تنفي تغير سياستها بشأن الرقائق وتايوان.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "After Beijing's statement, Washington denies any change in its policy on chips and Taiwan.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     }
