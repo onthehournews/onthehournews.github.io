@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-17T10:00",
+  "id": "2026-12-17T11:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "هيئة بحرية بريطانية تقول إنها تلقت بلاغاً عن حادثة داخل مضيق هرمز في 16 ديسمبر، إذ أفاد ربان ناقلة باصطدام مقذوف مجهول بها أثناء خروجها من المضيق، وجميع أفراد الطاقم بخير.",
-          "src_ar": "CNBC عربية ومركز الأخبار",
-          "en": "A British maritime authority says it received a report of an incident in the Strait of Hormuz on 16 December, with a tanker captain reporting that an unknown projectile hit the vessel as it was leaving the strait, and all crew members are safe.",
-          "src_en": "CNBC Arabia and News Center"
+          "ar": "عقد مرتقب بين مصر و«سيمنز» بنحو 3 مليارات يورو لصيانة 3 محطات كهرباء.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "An expected contract between Egypt and Siemens worth about 3 billion euros for the maintenance of 3 power plants.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "كندا تحقق في دور مزعوم لإيران في هجمات في تورونتو، شملت إطلاق نار من سيارة على معابد يهودية والقنصلية الأمريكية، مع زيادة الشرطة دورياتها وإجراءاتها الأمنية.",
-          "src_ar": "Gulf News",
-          "en": "Canada investigates Iran's alleged role in attacks in Toronto, including drive-by shootings at synagogues and the US Consulate, as police increase patrols and security measures.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "وزير خارجية فنزويلا يطالب مجلس الأمن بإدانة ما وصفه بالقرصنة الأمريكية وحماية حرية الملاحة والتجارة.",
+          "ar": "الخلاف الديمقراطي الجمهوري بشأن العمليات العسكرية ضد إيران يهدد بتعطيل موازنة البنتاغون.",
           "src_ar": "الجزيرة",
-          "en": "Venezuela's foreign minister calls on the Security Council to condemn what he described as American piracy and to protect freedom of navigation and trade.",
+          "en": "The Democratic-Republican dispute over military operations against Iran threatens to disrupt the Pentagon budget.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأمريكي دونالد ترمب يستخدم الفيتو ضد مشروع قانون يلزم بنشر مزيد من ملفات إبستين.",
+          "ar": "«إينوك» تصبح أول شركة وقود إماراتية تقبل «جيوان» للمدفوعات.",
           "src_ar": "Gulf News",
-          "en": "US President Donald Trump vetoes a bill requiring the release of more Epstein files.",
+          "en": "ENOC becomes the first UAE fuel retailer to accept Jaywan for payments.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "شرطة دبي تنقذ طاقماً عالقاً بعد اصطدام يخت بصخور قبالة جميرا، وتحث على السلامة في البحر.",
-          "src_ar": "Gulf News",
-          "en": "Dubai Police rescue a stranded crew after a yacht crashed into rocks off Jumeirah, urging sea safety.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قائد الجيش الأوكراني أولكساندر سيرسكي يقول إن قواته انسحبت من سيفرسك في دونيتسك لتجنب الخسائر والحفاظ على حياة الجنود.",
+          "ar": "المتحدث باسم بلدية غزة يقول إن أزمة الإيواء تتفاقم في عموم القطاع مع وصول المنخفض الجوي الجديد.",
           "src_ar": "الجزيرة",
-          "en": "Ukrainian army commander Oleksandr Syrskyi says his forces withdrew from Siversk in Donetsk to avoid losses and preserve soldiers' lives.",
+          "en": "Gaza municipality's spokesman says the shelter crisis is worsening across the Strip with the arrival of the new weather low.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "منظمة الصحة العالمية تقول إن ما لا يقل عن 41 شخصاً لقوا حتفهم جراء غرق قارب يقل مهاجرين قبالة سواحل تونس في وقت سابق من هذا الأسبوع، بينهم سبعة أطفال.",
-          "src_ar": "رويترز العربية",
-          "en": "The World Health Organization says at least 41 people died when a boat carrying migrants sank off Tunisia's coast earlier this week, including seven children.",
-          "src_en": "Reuters Arabic"
+          "ar": "دفع مرتقب لقوات مدرعة باتجاه جرف الصخر بعد انتهاء المهلة الحكومية لكتائب حزب الله العراقية، وهجوم بمسيّرات مجهولة يستهدف سفينتين في البصرة.",
+          "src_ar": "الجزيرة",
+          "en": "An expected push by armoured forces towards Jurf al-Sakhar after the government deadline for Iraq's Kataib Hezbollah expired, and an attack by unknown drones targets two ships in Basra.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الاتحاد العام التونسي للشغل ومنظمات نقابية وحقوقية تدعو إلى مسيرات احتجاجية الخميس 17 ديسمبر للمطالبة بالحريات والعدالة الاجتماعية وتوفير فرص العمل، تزامناً مع الذكرى الـ16 لانطلاق الثورة التونسية.",
+          "src_ar": "الجزيرة",
+          "en": "Tunisia's General Labour Union and trade-union and rights organisations call for protest marches on Thursday 17 December demanding freedoms, social justice and job opportunities, coinciding with the 16th anniversary of the start of the Tunisian revolution.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,22 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "واردات مصر من الغاز الإسرائيلي ترتفع 14% في ديسمبر إلى 1.23 مليار قدم مكعبة يومياً.",
+          "ar": "محافظ صندوق الاستثمارات العامة السعودي ياسر الرميان يقول إن الصندوق استثمر نحو 49 مليار دولار منذ بداية 2026.",
           "src_ar": "العربية Business",
-          "en": "Egypt's imports of Israeli gas rise 14% in December to 1.23 billion cubic feet per day.",
+          "en": "Saudi Public Investment Fund governor Yasir Al-Rumayyan says the fund has invested about 49 billion dollars since the start of 2026.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "استقرار معدل التضخم الأساسي في السعودية خلال نوفمبر.",
+          "ar": "«إعمار» تستوفي شروط الاستحواذ على «إعمار للتطوير»، على أن يتم إتمام الاستحواذ في 22 ديسمبر.",
           "src_ar": "العربية Business",
-          "en": "Saudi Arabia's core inflation rate holds steady in November.",
+          "en": "Emaar meets the conditions for acquiring Emaar Development, with the acquisition to be completed on 22 December.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "صادرات اليابان إلى أمريكا تنخفض 8.8% في نوفمبر، وترمب يقرر مضاعفة رسوم الصلب والألومنيوم.",
+          "ar": "بلومبرغ: نشاط تحميل النفط السعودي يسجل أعلى مستوى في 3 أسابيع.",
           "src_ar": "العربية Business",
-          "en": "Japan's exports to America fall 8.8% in November, and Trump decides to double steel and aluminium tariffs.",
+          "en": "Bloomberg: Saudi oil loading activity records its highest level in 3 weeks.",
           "src_en": "Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "الرئيس الجزائري عبد المجيد تبون يقول إن الجزائر لن تنظم كأس إفريقيا لنسختي 2027 و2028.",
+          "src_ar": "CNBC عربية",
+          "en": "Algerian President Abdelmadjid Tebboune says Algeria will not organise the Africa Cup of Nations in the 2027 and 2028 editions.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
