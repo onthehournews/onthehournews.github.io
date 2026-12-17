@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-17T17:00",
+  "id": "2026-12-17T18:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "دبي المدينة الأنظف في العالم للعام السابع على التوالي وفق مؤشر قوة المدن العالمية الصادر عن مؤسسة موري ميموريال في اليابان.",
-          "src_ar": "وكالة أنباء الإمارات والإمارات اليوم",
-          "en": "Dubai is the world's cleanest city for the seventh year in a row, according to the Global Power City Index issued by Japan's Mori Memorial Foundation.",
-          "src_en": "WAM and Emirates Today"
+          "ar": "مصر والأردن توقعان عقد تجديد تبادل الطاقة الكهربائية لعام 2027، بعد نقل مصر نحو 531 ألف ميجاوات ساعة إلى الأردن حتى نوفمبر بقيمة إجمالية 56.3 مليون دولار.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt and Jordan sign a contract renewing electricity exchange for 2027, after Egypt transferred about 531,000 megawatt-hours to Jordan through November worth a total of $56.3 million.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "شركة هيلسينج الألمانية المتخصصة في عقود الدفاع تزود أوكرانيا بنحو 6 آلاف مسيرة بتمويل من برلين.",
-          "src_ar": "رويترز العربية",
-          "en": "German defence contractor Helsing is supplying Ukraine with about 6,000 drones, funded by Berlin.",
-          "src_en": "Reuters Arabic"
+          "ar": "الرئيس الأميركي دونالد ترمب يقول لرويترز إن الرئيس الصيني شي جينبينغ يريد نهاية حرب إيران ولا يريد لطهران امتلاك سلاح نووي.",
+          "src_ar": "العربية Business",
+          "en": "US President Donald Trump tells Reuters that Chinese President Xi Jinping wants an end to the Iran war and does not want Tehran to possess a nuclear weapon.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "قوات مكافحة الإرهاب العراقية تضبط 181 طائرة مسيرة ومعدات عسكرية أخرى في ثلاثة مستودعات كبيرة على مشارف بغداد.",
-          "src_ar": "رويترز العربية وسكاي نيوز عربية والجزيرة",
-          "en": "Iraqi counter-terrorism forces seize 181 drones and other military equipment in three large warehouses on the outskirts of Baghdad.",
-          "src_en": "Reuters Arabic, Sky News Arabia and Al Jazeera"
+          "ar": "وكالة إنترفاكس تقول إن الهدنة المؤقتة بين روسيا وأوكرانيا ستشمل البحر الأسود بشرط عدم تنفيذ كييف ضربات فيه.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Interfax says the temporary truce between Russia and Ukraine will include the Black Sea provided Kyiv carries out no strikes there.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "اتحاد بلديات قطاع غزة يحذر من أن خطر المباني الآيلة للسقوط، التي يتجاوز عددها 4700، يهدد حياة آلاف السكان.",
-          "src_ar": "الجزيرة",
-          "en": "The Union of Municipalities of the Gaza Strip warns that more than 4,700 buildings at risk of collapse threaten the lives of thousands of residents.",
-          "src_en": "Al Jazeera"
+          "ar": "منصة تيك توك تعلن حذف 16.18 مليون فيديو مخالف لإرشادات المجتمع في 8 دول بمنطقة الشرق الأوسط وشمال أفريقيا.",
+          "src_ar": "العربية مصر",
+          "en": "TikTok announces it removed 16.18 million videos violating its community guidelines in 8 countries in the Middle East and North Africa.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "مصدر أمني عراقي يقول إن رئيس الحكومة علي الزيدي سيزور جرف الصخر غداً.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "An Iraqi security source says Prime Minister Ali al-Zaidi will visit Jurf al-Sakhar tomorrow.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -42,46 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "عجز الميزان التجاري المصري يقفز 48.5% على أساس سنوي إلى 60.9 مليار دولار خلال أول 10 أشهر من عام 2026، مع ارتفاع الصادرات 8.7% إلى 47.2 مليار دولار والواردات 28.1% إلى 108.1 مليار دولار.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt's trade deficit jumps 48.5% year on year to $60.9 billion in the first 10 months of 2026, as exports rise 8.7% to $47.2 billion and imports climb 28.1% to $108.1 billion.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "«أدنوك للغاز» تخطط لتوزيعات أرباح بقيمة 13.8 مليار درهم في عام 2026 واستثمارات بقيمة 28 مليار دولار حتى عام 2030.",
-          "src_ar": "Gulf News",
-          "en": "ADNOC Gas plans Dh13.8 billion in 2026 dividends and $28 billion in investment through 2030.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "بنك إنكلترا يبقي أسعار الفائدة عند 4% خلافاً للتوقعات.",
+          "ar": "البنك المركزي الأوروبي يرفع أسعار الفائدة 25 نقطة أساس إلى 2.75%.",
           "src_ar": "CNBC Arabia والعربية Business",
-          "en": "The Bank of England keeps interest rates at 4%, contrary to expectations.",
+          "en": "The European Central Bank raises interest rates by 25 basis points to 2.75%.",
           "src_en": "CNBC Arabia and Al Arabiya Business"
         },
         {
-          "ar": "العقود الآجلة لسهم موديرنا ترتفع 25% بعد نجاح تجارب لقاح للسرطان.",
-          "src_ar": "العربية Business",
-          "en": "Moderna stock futures rise 25% after successful cancer vaccine trials.",
-          "src_en": "Al Arabiya Business"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "أياكس ينافس بنفيكا على ضم المغربي إبراهيم رباج، بعد ارتباطه بضم حمزة عبد الكريم.",
-          "src_ar": "في الجول",
-          "en": "Ajax are competing with Benfica to sign Moroccan Ibrahim Rabaj, after being linked with signing Hamza Abdel Karim.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "اتحاد كرة السلة يصدر بياناً بشأن أحداث مباراة السوبر المصري بين الأهلي والزمالك.",
-          "src_ar": "في الجول",
-          "en": "The Basketball Federation issues a statement on the events of the Egyptian Super match between Al Ahly and Zamalek.",
-          "src_en": "FilGoal"
+          "ar": "مخاوف الحوسبة الكمية تمنح إيثريوم تفوقاً نادراً على بتكوين.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Quantum computing fears give Ethereum a rare edge over Bitcoin.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     }
