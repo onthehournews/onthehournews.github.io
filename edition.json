@@ -1,51 +1,27 @@
 {
-  "id": "2026-12-18T00:00",
+  "id": "2026-12-18T01:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "السلطات المصرية تضبط تشكيلاً عصابياً تخصص في سرقة أجزاء من كوبري، شملت أجزاء معدنية من الهيكل، وتحيل المتهمين إلى النيابة بتهمة سرقة الممتلكات العامة وتعريض سلامة المواطنين للخطر.",
+          "ar": "مروحة توت عنخ آمون، سر عمره 3300 عام، تُعرض في المتحف المصري الكبير.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian authorities arrest a gang specialized in stealing parts of a bridge, including metal parts of its structure, and refer the suspects to prosecutors on charges of stealing public property and endangering citizens' safety.",
+          "en": "Tutankhamun's fan, a 3,300-year-old secret, is on display at the Grand Egyptian Museum.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن بلاده مستعدة لإنهاء الحرب إذا قبلت واشنطن شروطها، مؤكداً أنه لن يتم التوصل إلى اتفاق إلا على أساس احترام حقوق إيران.",
-          "src_ar": "الجزيرة وCNBC عربية",
-          "en": "Iranian Foreign Minister Abbas Araghchi says his country is ready to end the war if Washington accepts its conditions, stressing that no agreement will be reached except on the basis of respecting Iran's rights.",
-          "src_en": "Al Jazeera and CNBC Arabia"
-        },
-        {
-          "ar": "تسليط الضوء على اتفاقات أبراهام في اجتماع وزاري بين الإمارات وإسرائيل.",
-          "src_ar": "غلف نيوز",
-          "en": "The Abraham Accords are highlighted in a UAE-Israel ministerial meeting.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "الرئيس الروسي فلاديمير بوتين يقول إن روسيا مستعدة للتفاوض بشأن أوكرانيا على أساس الواقع على الأرض.",
-          "src_ar": "الجزيرة",
-          "en": "Russian President Vladimir Putin says Russia is ready to negotiate over Ukraine on the basis of the reality on the ground.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "بريطانيا تعلن إجراءات جديدة لتشديد قوانين مكافحة الإرهاب.",
+          "ar": "المتحدث باسم وزارة الخارجية الفرنسية باسكال كونفافرو يقول إن فرنسا ستطرح يوم الخميس على مجلس الأمن الدولي المسودة النهائية لقرار منقح يتعلق بالمراحل الأخيرة من انسحاب قوات حفظ السلام من لبنان.",
           "src_ar": "رويترز العربية",
-          "en": "Britain announces new measures to tighten its counter-terrorism laws.",
+          "en": "French Foreign Ministry spokesman Pascal Confavreux says France will present to the UN Security Council on Thursday the final draft of a revised resolution on the final phases of the peacekeeping forces' withdrawal from Lebanon.",
           "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "المتحدث باسم بلدية غزة يقول إن الألواح الشمسية تشكل مصدراً أساسياً للطاقة لدى سكان غزة، في ظل انقطاع التيار الكهربائي.",
-          "src_ar": "الجزيرة",
-          "en": "The Gaza municipality spokesman says solar panels are a main source of energy for Gaza residents amid the power outage.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +30,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "البنك المركزي المصري يبقي أسعار الفائدة دون تغيير.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The Central Bank of Egypt keeps interest rates unchanged.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "أسعار النفط ترتفع بدعم مخاوف بشأن الإمدادات.",
+          "ar": "موجودات مصرف قطر المركزي ترتفع بنهاية نوفمبر 2026 بنسبة 1.8% على أساس شهري، لتصل إلى نحو 310.6 مليار.",
           "src_ar": "CNBC عربية",
-          "en": "Oil prices rise, supported by supply concerns.",
+          "en": "Qatar Central Bank assets rise by 1.8% month-on-month at the end of November 2026, reaching about 310.6 billion.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الذهب والفضة يصلان إلى مستويات قياسية جديدة.",
-          "src_ar": "الشرق بلومبرغ",
-          "en": "Gold and silver reach new record highs.",
-          "src_en": "Asharq Bloomberg"
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إنه يشعر بخيبة أمل حتى الآن تجاه رئيس مجلس الاحتياطي الفدرالي، مضيفاً أن خفض أسعار الفائدة قد يساعد الحكومة على سداد ديونها سريعاً.",
+          "src_ar": "العربية Business",
+          "en": "US President Donald Trump says he is disappointed so far with the Federal Reserve chair, adding that cutting interest rates could help the government repay its debts quickly.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +48,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إسبي وإندريك أساسيان في تشكيل ريال مدريد.",
+          "ar": "إبراهيم عادل يهز شباك كوبس الفنلندي بهدفين في 8 دقائق فقط، في دوري المؤتمر الأوروبي.",
           "src_ar": "FilGoal",
-          "en": "Espe and Endrick start in Real Madrid's lineup.",
+          "en": "Ibrahim Adel scores two goals in just eight minutes against Finland's KuPS in the UEFA Conference League.",
           "src_en": "FilGoal"
         }
       ]
