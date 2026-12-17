@@ -1,51 +1,33 @@
 {
-  "id": "2026-12-17T21:00",
+  "id": "2026-12-17T22:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مسؤول أميركي يقول إن الرئيس ترامب أقال نائبة السفيرة الأميركية لدى الأمم المتحدة تامي بروس.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "A US official says President Trump has fired the deputy US ambassador to the United Nations, Tammy Bruce.",
-          "src_en": "Sky News Arabia"
+          "ar": "عبد الله بن زايد يستقبل وزير الخارجية الإسرائيلي، ويبحثان تعزيز العلاقات الثنائية ومجمل التطورات الإقليمية وخطة الرئيس الأميركي الشاملة بشأن قطاع غزة وأهمية ضمان نفاذ المساعدات الإنسانية وترسيخ السلام والاستقرار.",
+          "src_ar": "وام",
+          "en": "Abdullah bin Zayed receives Israel's foreign minister, and they discuss strengthening bilateral relations, regional developments, the US president's comprehensive plan for the Gaza Strip, and the importance of ensuring humanitarian aid access and consolidating peace and stability.",
+          "src_en": "WAM"
         },
         {
-          "ar": "السعودية تعلن اعتراض وتدمير مسيّرتين أطلقهما الحوثيون باتجاه منطقة الرياض.",
-          "src_ar": "سكاي نيوز عربية وغلف نيوز",
-          "en": "Saudi Arabia announces the interception and destruction of two drones launched by the Houthis towards the Riyadh region.",
-          "src_en": "Sky News Arabia and Gulf News"
-        },
-        {
-          "ar": "وزير الدفاع الروسي يقول إن على قوات بلاده منع حصار كالينينغراد وإحباط مخططات الناتو لغزوها.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Russia's defence minister says his country's forces must prevent a blockade of Kaliningrad and thwart NATO plans to invade it.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "وزير الدفاع الإسرائيلي يعقد أول اجتماع لبحث مواجهة «الإرهاب اليهودي» في الضفة الغربية، والأجهزة الأمنية تحذر من استحالة السيطرة على عنف المستوطنين دون تفعيل الاعتقال الإداري.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Israel's defence minister holds a first meeting to discuss confronting \"Jewish terrorism\" in the West Bank, as security agencies warn settler violence cannot be controlled without reactivating administrative detention.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "لجنة طوارئ الشتاء في غزة تطالب بالإدخال الفوري لمضخات تصريف المياه والمعدات والآليات الثقيلة اللازمة.",
+          "ar": "قادة الاتحاد الأوروبي يعتمدون الحزمة الثانية والعشرين من العقوبات ضد روسيا على خلفية حربها على أوكرانيا.",
           "src_ar": "الجزيرة",
-          "en": "Gaza's winter emergency committee demands the immediate entry of water drainage pumps and the necessary heavy equipment and machinery.",
+          "en": "European Union leaders adopt the 22nd package of sanctions against Russia over its war on Ukraine.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وسائل إعلام عراقية تنقل عن رئيس الإعلام الأمني اكتمال انسحاب مقاتلي كتائب حزب الله من جرف الصخر.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Iraqi media cite the head of security media as saying Kataib Hezbollah fighters have completed their withdrawal from Jurf al-Sakhr.",
-          "src_en": "Sky News Arabia"
+          "ar": "نحو 150 ألف نازح في إقليم النيل الأزرق بالسودان.",
+          "src_ar": "الجزيرة",
+          "en": "Around 150,000 people are displaced in Sudan's Blue Nile region.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تعاملات العرب والأجانب في السوق الثانوي للدين الحكومي المصري تسجل صافي شراء بقيمة 191.5 مليون دولار اليوم.",
-          "src_ar": "العربية مصر",
-          "en": "Arab and foreign trading in the secondary market for Egyptian government debt records net purchases of $191.5 million today.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "البنك المركزي المصري يرفع للمرة الثانية توقعاته لمتوسط نمو الاقتصاد المصري خلال العام المالي الجاري إلى 5.1% في 2026-2027، من 4.9%، مدعوماً بقوة النشاط الاقتصادي.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt's central bank raises its forecast for average Egyptian economic growth in the current fiscal year for a second time, to 5.1% in 2026-2027 from 4.9%, supported by strong economic activity.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "مسؤول في الاحتياطي الفيدرالي الأميركي يحذر من تهديد خطير للتضخم بسبب الذكاء الاصطناعي.",
-          "src_ar": "العربية Business",
-          "en": "A US Federal Reserve official warns of a serious threat to inflation from artificial intelligence.",
-          "src_en": "Al Arabiya Business"
+          "ar": "الشركة الفرنسية «باسكال» تستهدف أسواقاً بمليارات الدولارات عبر شراكتها مع «هيوماين» السعودية.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "French company Pasqal targets markets worth billions of dollars through its partnership with Saudi Arabia's Humain.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "لاغارد تقول إن سوق العمل يبقى صلباً بشكل عام مع بعض إشارات الضعف.",
-          "src_ar": "CNBC Arabia",
-          "en": "Lagarde says the labour market remains generally solid, with some signs of weakness.",
-          "src_en": "CNBC Arabia"
+          "ar": "طلبات إعانة البطالة الأسبوعية في أميركا تنخفض إلى أدنى مستوى لها منذ أكثر من 57 عاماً.",
+          "src_ar": "رويترز العربية",
+          "en": "Weekly US jobless claims fall to their lowest level in more than 57 years.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -78,9 +60,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عبد الله السعيد يشارك في تدريبات الزمالك الجماعية بعد تعافيه من الإصابة.",
+          "ar": "ماتيوس كونيا يقول إن أرسنال قد يكون أفضل فريق في الدوري، لكن ذلك لا يهم.",
           "src_ar": "في الجول",
-          "en": "Abdullah El Said takes part in Zamalek's group training after recovering from injury.",
+          "en": "Matheus Cunha says Arsenal may be the best team in the league, but that does not matter.",
           "src_en": "FilGoal"
         }
       ]
