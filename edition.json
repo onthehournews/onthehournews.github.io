@@ -1,44 +1,32 @@
 {
-  "id": "2026-12-17T13:00",
+  "id": "2026-12-17T14:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر والإمارات وقطر تدين القصف الإسرائيلي على موقع لقوات الأمم المتحدة لمراقبة فض الاشتباك «أوندوف» جنوب سوريا.",
-          "src_ar": "العربية مصر ووكالة أنباء الإمارات وسكاي نيوز عربية والجزيرة",
-          "en": "Egypt, the UAE and Qatar condemn the Israeli shelling of a site of the United Nations Disengagement Observer Force (UNDOF) in southern Syria.",
-          "src_en": "Al Arabiya Egypt, WAM, Sky News Arabia and Al Jazeera"
+          "ar": "حمدان بن محمد يصدر قراراً بتشكيل مجلس إدارة صندوق دبي للاستثمارات برئاسة مكتوم بن محمد.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Hamdan bin Mohammed issues a decree forming the board of the Dubai Investment Fund, chaired by Maktoum bin Mohammed.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "خفض أسعار 97 دواءً في الإمارات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Prices of 97 medicines are cut in the UAE.",
-          "src_en": "Emirates Today"
+          "ar": "الرئيس الأوكراني فولوديمير زيلينسكي يقول إنه يتمنى أن يحل السلام في عام 2027.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Ukrainian President Volodymyr Zelensky says he hopes peace will come in 2027.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قمة المليار متابع تعلن قائمة الأفلام العشرة المؤهلة للمنافسة على جائزة الأفلام المولدة بالذكاء الاصطناعي.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The 1 Billion Followers Summit announces the list of 10 films qualified to compete for the AI-generated films award.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "المتحدث باسم الدفاع المدني في غزة يقول إن فرقه تلقت منذ ساعات الليل مئات نداءات الاستغاثة عن غرق مراكز إيواء.",
+          "ar": "المكتب الإعلامي الحكومي في غزة يقول إن أكثر من 18 فلسطينياً توفوا إثر تداعيات المنخفضات الجوية والبرد وانهيار مبانٍ متضررة.",
           "src_ar": "الجزيرة",
-          "en": "The spokesman for Gaza's Civil Defence says its teams have received hundreds of distress calls since the night hours about flooded shelter centres.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الشيخة حسينة تعتزم العودة إلى بنغلاديش قبل نهاية العام وإحياء حزبها.",
-          "src_ar": "الجزيرة",
-          "en": "Sheikh Hasina plans to return to Bangladesh before the end of the year and revive her party.",
+          "en": "Gaza's Government Media Office says more than 18 Palestinians have died as a result of weather depressions, cold and the collapse of damaged buildings.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,21 +36,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العراق يعفي علي الشطري من منصب المدير العام لشركة تسويق النفط «سومو» ويكلف عمار الحبوبي بإدارتها.",
-          "src_ar": "رويترز العربية وCNBC عربية والعربية Business وسكاي نيوز عربية",
-          "en": "Iraq removes Ali al-Shatri as director-general of the oil marketing company SOMO and assigns Ammar al-Haboubi to run it.",
-          "src_en": "Reuters Arabic, CNBC Arabia, Al Arabiya Business and Sky News Arabia"
+          "ar": "رئيس هيئة قناة السويس يقول إن التقديرات تشير إلى تحقيق القناة عائدات بقيمة 6.4 مليار دولار بنهاية عام 2026، مع مؤشرات إيجابية على بدء تعافي حركة الملاحة.",
+          "src_ar": "العربية Business",
+          "en": "The head of the Suez Canal Authority says estimates point to the canal achieving revenues of $6.4 billion by the end of 2026, with positive indicators of a recovery in navigation.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "مؤشرات البورصة المصرية ترتفع في المنطقة الخضراء ومؤشر EGX30 يتجاوز 49,100 نقطة، مع بدء البيع على المكشوف على 80 ورقة مالية.",
-          "src_ar": "CNBC عربية والعربية Business",
-          "en": "Egyptian stock indices rise in green territory with the EGX30 above 49,100 points, as short selling begins on 80 securities.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
-        },
-        {
-          "ar": "مؤشر نيكاي الياباني يرتفع 3% ومؤشر توبكس 1.8%، في أكبر مكسب يومي منذ ثلاثة أسابيع.",
+          "ar": "الصين تتجه لخفض انبعاثات الكربون لأول مرة منذ عقد، مع تراجع متوقع بنسبة 0.9% إلى 12.3 مليار طن خلال عام 2026، في أول انخفاض سنوي منذ عام 2016.",
           "src_ar": "CNBC عربية",
-          "en": "Japan's Nikkei index rises 3% and the Topix 1.8%, in the biggest daily gain in three weeks.",
+          "en": "China is set to cut carbon emissions for the first time in a decade, with an expected decline of 0.9% to 12.3 billion tonnes during 2026, the first annual fall since 2016.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,16 +54,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الرئيس المصري عبد الفتاح السيسي يطمئن على صحة محمود الخطيب.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian President Abdel Fattah el-Sisi checks on the health of Mahmoud El-Khatib.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "محمد صلاح بطل أغنية جديدة في تركيا.",
-          "src_ar": "يلاكورة",
-          "en": "Mohamed Salah is the star of a new song in Turkey.",
-          "src_en": "Yallakora"
+          "ar": "الدوري الأميركي لكرة السلة للمحترفين يعلن اتفاقية تعاون لعدة سنوات مع شركة قطر للاستثمارات الرياضية لتطوير كرة السلة.",
+          "src_ar": "beIN Sports",
+          "en": "The NBA announces a multi-year cooperation agreement with Qatar Sports Investments to develop basketball.",
+          "src_en": "beIN Sports"
         }
       ]
     }
