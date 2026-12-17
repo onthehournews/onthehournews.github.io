@@ -1,33 +1,57 @@
 {
-  "id": "2026-12-17T07:00",
+  "id": "2026-12-17T08:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الإيراني مسعود بزشكيان يقول إن حكومته أنشأت مجلساً لإدارة الحرب الاقتصادية، مؤكداً أن الحصار الأميركي لن يؤدي إلى شل حركة البلاد، والخارجية الإيرانية تؤكد أن طهران ستتصدى لأي دولة تشارك في الحصار على موانئها.",
+          "ar": "مسؤول إيراني يقول إن طهران لن تقبل شروط واشنطن ولن تسمح بفرض قيود على برنامجها الصاروخي أو التخلي عن حقها في تخصيب اليورانيوم، مؤكداً استعداد إيران للحوار مع الولايات المتحدة على أساس الاحترام المتبادل، فيما أعلنت وكالة الطاقة الذرية الإيرانية أن مفتشي الوكالة الدولية زاروا منشآتها النووية بعد الحرب.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "An Iranian official says Tehran will not accept Washington's conditions and will not allow restrictions on its missile programme or give up its right to enrich uranium, affirming Iran's readiness for dialogue with the United States on the basis of mutual respect, while Iran's atomic energy agency says IAEA inspectors visited its nuclear facilities after the war.",
+          "src_en": "Al Jazeera Breaking"
+        },
+        {
+          "ar": "بحرية الحرس الثوري الإيراني تعلن احتجاز ناقلة نفط أجنبية في الخليج.",
           "src_ar": "الجزيرة",
-          "en": "Iranian President Masoud Pezeshkian says his government has created a council to manage the economic war, affirming that the US blockade will not paralyse the country, and Iran's foreign ministry says Tehran will confront any country taking part in the blockade of its ports.",
+          "en": "Iran's Revolutionary Guard navy announces the seizure of a foreign oil tanker in the Gulf.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الدفاع الجوي لقوات التحالف يعترض صاروخين باليستيين أطلقهما الحوثيون باتجاه شرق السعودية.",
-          "src_ar": "الجزيرة",
-          "en": "The coalition forces' air defence intercepts two ballistic missiles launched by the Houthis towards eastern Saudi Arabia.",
-          "src_en": "Al Jazeera"
+          "ar": "صحيفة هآرتس تنقل عن مصادر أن رئيس الوزراء الإسرائيلي بنيامين نتنياهو يعتزم إبلاغ الرئيس الأميركي دونالد ترامب بأن إسرائيل قد تتحرك وحدها ضد إيران إذا لزم الأمر.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Haaretz reports, citing sources, that Israeli Prime Minister Benjamin Netanyahu intends to tell US President Donald Trump that Israel may act alone against Iran if necessary.",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "الحكومة الإسرائيلية تصدق على مخطط لبناء 3104 وحدات سكنية في الضفة الغربية، ووزير الدفاع الإسرائيلي يرحب بالدفع قدماً بهذه الخطط ويؤكد الالتزام بتعزيز الاستيطان.",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli government approves a plan to build 3,104 housing units in the West Bank, and Israel's defence minister welcomes pushing ahead with these plans and affirms a commitment to strengthening settlement.",
-          "src_en": "Al Jazeera"
+          "ar": "تحذير من الطقس في الإمارات مع توقعات بضباب وأمطار وبحر مضطرب في أنحاء الدولة.",
+          "src_ar": "Gulf News",
+          "en": "A weather alert in the UAE, with fog, rain and rough seas expected across the country.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قادة الاتحاد الأوروبي يتفقون على تقديم قرض بقيمة 90 مليار يورو لأوكرانيا على مدى العامين المقبلين، يمول باقتراض مشترك مدعوم بميزانية الاتحاد بدلاً من استخدام الأصول الروسية المجمدة، بحسب دبلوماسيين.",
+          "src_ar": "رويترز العربية",
+          "en": "European Union leaders agree to provide Ukraine with a 90 billion euro loan over the next two years, financed by joint borrowing backed by the EU budget instead of using frozen Russian assets, according to diplomats.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قادة الاتحاد الأوروبي يوافقون على السماح لأوكرانيا بالتقدم في محادثات الانضمام إلى التكتل وفتح أول مجموعة من فصول التفاوض، رغم معارضة المجر، بحسب دبلوماسيين.",
+          "src_ar": "رويترز العربية",
+          "en": "European Union leaders agree to allow Ukraine to advance in accession talks with the bloc and open the first cluster of negotiating chapters, despite Hungary's opposition, according to diplomats.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "الجيش الإسرائيلي يقول إنه يدرس إمكانية شن عملية عسكرية في قطاع غزة لاستعادة جثمان آخر محتجز، وإذاعة الجيش تفيد بأن الجيش يستعد لاحتمال توسيع العملية العسكرية في القطاع.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "The Israeli army says it is studying the possibility of launching a military operation in the Gaza Strip to recover the body of the last hostage, and army radio reports the army is preparing for a possible expansion of the military operation in the Strip.",
+          "src_en": "Al Jazeera Breaking"
         }
       ]
     },
@@ -36,21 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مضيق هرمز يعود إلى قلب أزمة الطاقة العالمية، وهجمات على ناقلات النفط تشعل مخاوف الإمدادات وتدفع أسعار الخام لمواصلة التعافي من أدنى مستوياتها في أربعة أشهر، بحسب رويترز.",
-          "src_ar": "CNBC عربية",
-          "en": "The Strait of Hormuz returns to the heart of the global energy crisis, with attacks on oil tankers fuelling supply fears and pushing crude prices to continue recovering from their lowest levels in four months, according to Reuters.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "سوريا أمام تحول اقتصادي منتظر، مع إعفاءات ضريبية تمتد إلى 15 عاماً وخطط لخفض ضرائب الشركات من 28% إلى أقل من 15%، في محاولة لإنعاش الاقتصاد وجذب الاستثمارات.",
-          "src_ar": "CNBC عربية",
-          "en": "Syria faces an expected economic shift, with tax exemptions extending to 15 years and plans to cut corporate taxes from 28% to below 15%, in an attempt to revive the economy and attract investment.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قادة الاتحاد الأوروبي يعينون الخبير المصرفي الإسباني المخضرم بابلو هيرنانديث دي كوس رئيساً جديداً للبنك المركزي الأوروبي، في خطوة تشير إلى استمرارية السياسة النقدية ذاتها في أقوى مؤسسة مالية في أوروبا.",
+          "ar": "بنك الشعب الصيني يعلن خفض سعر الفائدة على تسهيلات الإقراض متوسطة الأجل لأجل عام واحد بمقدار 10 نقاط أساس إلى 1.40% اعتباراً من 25 ديسمبر.",
           "src_ar": "رويترز العربية",
-          "en": "European Union leaders appoint veteran Spanish banking expert Pablo Hernandez de Cos as the new president of the European Central Bank, in a step signalling continuity of the same monetary policy at Europe's most powerful financial institution.",
+          "en": "The People's Bank of China announces a cut in the interest rate on one-year medium-term lending facilities by 10 basis points to 1.40%, effective 25 December.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "الرئيس الصربي ألكسندر فوتشيتش يقول إن صربيا قد تطلب من الولايات المتحدة تأجيل فرض عقوبات على شركة النفط الوطنية «إن.آي.إس» لمدة ستة أشهر أخرى، بعد رفض واشنطن طلباً سابقاً.",
+          "src_ar": "رويترز العربية",
+          "en": "Serbian President Aleksandar Vucic says Serbia may ask the United States to delay imposing sanctions on the national oil company NIS for another six months, after Washington rejected an earlier request.",
           "src_en": "Reuters Arabic"
         }
       ]
