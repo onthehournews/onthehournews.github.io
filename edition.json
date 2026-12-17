@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-17T09:00",
+  "id": "2026-12-17T10:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "فرق الإطفاء تنتشر في تل أبيب عقب سقوط صاروخ إيراني على مبنى، في ظل الحرب المستمرة على إيران.",
-          "src_ar": "الجزيرة",
-          "en": "Fire crews deploy in Tel Aviv after an Iranian missile fell on a building, amid the ongoing war on Iran.",
-          "src_en": "Al Jazeera"
+          "ar": "هيئة بحرية بريطانية تقول إنها تلقت بلاغاً عن حادثة داخل مضيق هرمز في 16 ديسمبر، إذ أفاد ربان ناقلة باصطدام مقذوف مجهول بها أثناء خروجها من المضيق، وجميع أفراد الطاقم بخير.",
+          "src_ar": "CNBC عربية ومركز الأخبار",
+          "en": "A British maritime authority says it received a report of an incident in the Strait of Hormuz on 16 December, with a tanker captain reporting that an unknown projectile hit the vessel as it was leaving the strait, and all crew members are safe.",
+          "src_en": "CNBC Arabia and News Center"
         },
         {
-          "ar": "طبيب في دبي يحذر من إجراءات التجميل المحفوفة بالمخاطر في الخارج، في سياق السياحة العلاجية.",
+          "ar": "كندا تحقق في دور مزعوم لإيران في هجمات في تورونتو، شملت إطلاق نار من سيارة على معابد يهودية والقنصلية الأمريكية، مع زيادة الشرطة دورياتها وإجراءاتها الأمنية.",
           "src_ar": "Gulf News",
-          "en": "A Dubai doctor warns against risky beauty procedures abroad, in the context of medical tourism.",
+          "en": "Canada investigates Iran's alleged role in attacks in Toronto, including drive-by shootings at synagogues and the US Consulate, as police increase patrols and security measures.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "اندلاع حريق في مصفاة ريازان الروسية جراء هجوم بطائرة مسيرة.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "A fire breaks out at Russia's Ryazan refinery as a result of a drone attack.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "نقل جندي مصاب من قوات حفظ السلام إلى مستشفى في مدينة صفد، عقب قصف مدفعي إسرائيلي على منشأة أممية.",
+          "ar": "وزير خارجية فنزويلا يطالب مجلس الأمن بإدانة ما وصفه بالقرصنة الأمريكية وحماية حرية الملاحة والتجارة.",
           "src_ar": "الجزيرة",
-          "en": "An injured peacekeeping soldier is transferred to a hospital in Safed after Israeli artillery shelling of a UN facility.",
+          "en": "Venezuela's foreign minister calls on the Security Council to condemn what he described as American piracy and to protect freedom of navigation and trade.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وزير العدل اللبناني يقول إن الحكومة ملتزمة بملاحقة أي شخص شارك في تنفيذ عمليات إطلاق صواريخ من لبنان.",
+          "ar": "الرئيس الأمريكي دونالد ترمب يستخدم الفيتو ضد مشروع قانون يلزم بنشر مزيد من ملفات إبستين.",
+          "src_ar": "Gulf News",
+          "en": "US President Donald Trump vetoes a bill requiring the release of more Epstein files.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "شرطة دبي تنقذ طاقماً عالقاً بعد اصطدام يخت بصخور قبالة جميرا، وتحث على السلامة في البحر.",
+          "src_ar": "Gulf News",
+          "en": "Dubai Police rescue a stranded crew after a yacht crashed into rocks off Jumeirah, urging sea safety.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قائد الجيش الأوكراني أولكساندر سيرسكي يقول إن قواته انسحبت من سيفرسك في دونيتسك لتجنب الخسائر والحفاظ على حياة الجنود.",
           "src_ar": "الجزيرة",
-          "en": "Lebanon's justice minister says the government is committed to pursuing anyone who took part in carrying out rocket launches from Lebanon.",
+          "en": "Ukrainian army commander Oleksandr Syrskyi says his forces withdrew from Siversk in Donetsk to avoid losses and preserve soldiers' lives.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مجلس النواب الأمريكي يرفض للمرة الثالثة مشروع قانون للإنفاق الدفاعي بقيمة 1.15 تريليون دولار.",
-          "src_ar": "الجزيرة",
-          "en": "The US House of Representatives rejects for the third time a defence spending bill worth $1.15 trillion.",
-          "src_en": "Al Jazeera"
+          "ar": "منظمة الصحة العالمية تقول إن ما لا يقل عن 41 شخصاً لقوا حتفهم جراء غرق قارب يقل مهاجرين قبالة سواحل تونس في وقت سابق من هذا الأسبوع، بينهم سبعة أطفال.",
+          "src_ar": "رويترز العربية",
+          "en": "The World Health Organization says at least 41 people died when a boat carrying migrants sank off Tunisia's coast earlier this week, including seven children.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -54,28 +60,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفاع أسعار النفط مع تفاقم مخاوف الإمدادات.",
+          "ar": "واردات مصر من الغاز الإسرائيلي ترتفع 14% في ديسمبر إلى 1.23 مليار قدم مكعبة يومياً.",
           "src_ar": "العربية Business",
-          "en": "Oil prices rise as supply concerns worsen.",
+          "en": "Egypt's imports of Israeli gas rise 14% in December to 1.23 billion cubic feet per day.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "مبيعات وقود السفن بميناء الفجيرة في الإمارات ترتفع للشهر الثالث على التوالي في نوفمبر.",
-          "src_ar": "CNBC عربية",
-          "en": "Ship fuel sales at the UAE's Fujairah port rise for the third consecutive month in November.",
-          "src_en": "CNBC Arabia"
+          "ar": "استقرار معدل التضخم الأساسي في السعودية خلال نوفمبر.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Arabia's core inflation rate holds steady in November.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الذهب يستقر مع تزايد التوقعات بخفض الفائدة الأمريكية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Gold holds steady amid growing expectations of a US interest rate cut.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "بعد بيان بكين، واشنطن تنفي تغير سياستها بشأن الرقائق وتايوان.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "After Beijing's statement, Washington denies any change in its policy on chips and Taiwan.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "صادرات اليابان إلى أمريكا تنخفض 8.8% في نوفمبر، وترمب يقرر مضاعفة رسوم الصلب والألومنيوم.",
+          "src_ar": "العربية Business",
+          "en": "Japan's exports to America fall 8.8% in November, and Trump decides to double steel and aluminium tariffs.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     }
