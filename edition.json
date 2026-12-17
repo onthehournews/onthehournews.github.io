@@ -1,27 +1,33 @@
 {
-  "id": "2026-12-18T01:00",
+  "id": "2026-12-18T02:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مروحة توت عنخ آمون، سر عمره 3300 عام، تُعرض في المتحف المصري الكبير.",
-          "src_ar": "العربية مصر",
-          "en": "Tutankhamun's fan, a 3,300-year-old secret, is on display at the Grand Egyptian Museum.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "صور أقمار صناعية ترصد تكدس الشاحنات في محافظة الضالع اليمنية بعد منع مرورها إلى مناطق سيطرة الحوثيين.",
+          "src_ar": "الجزيرة",
+          "en": "Satellite images show trucks piling up in Yemen's Dhale province after being prevented from passing to Houthi-controlled areas.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "المتحدث باسم وزارة الخارجية الفرنسية باسكال كونفافرو يقول إن فرنسا ستطرح يوم الخميس على مجلس الأمن الدولي المسودة النهائية لقرار منقح يتعلق بالمراحل الأخيرة من انسحاب قوات حفظ السلام من لبنان.",
-          "src_ar": "رويترز العربية",
-          "en": "French Foreign Ministry spokesman Pascal Confavreux says France will present to the UN Security Council on Thursday the final draft of a revised resolution on the final phases of the peacekeeping forces' withdrawal from Lebanon.",
-          "src_en": "Reuters Arabic"
+          "ar": "الولايات المتحدة تسجل أول خسارة صافية في الهجرة منذ أكثر من 70 عاماً، إذ تجاوز عدد المغادرين عدد الوافدين إليها.",
+          "src_ar": "رويترز العربية والإمارات اليوم",
+          "en": "The United States records its first net migration loss in more than 70 years, as departures exceed arrivals.",
+          "src_en": "Reuters Arabic and Emirates Today"
+        },
+        {
+          "ar": "احتجاجات اليمين ضد حكومة آيزنكوت تثير مخاوف من استهداف العرب.",
+          "src_ar": "الجزيرة",
+          "en": "Right-wing protests against the Eisenkot government raise fears of Arabs being targeted.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -30,16 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "موجودات مصرف قطر المركزي ترتفع بنهاية نوفمبر 2026 بنسبة 1.8% على أساس شهري، لتصل إلى نحو 310.6 مليار.",
-          "src_ar": "CNBC عربية",
-          "en": "Qatar Central Bank assets rise by 1.8% month-on-month at the end of November 2026, reaching about 310.6 billion.",
-          "src_en": "CNBC Arabia"
+          "ar": "أسعار الذهب تتراجع في السوق المصرية خلال تعاملات الخميس، وغرام عيار 21 يسجل نحو 5825 جنيهاً للشراء.",
+          "src_ar": "العربية مصر",
+          "en": "Gold prices fall in the Egyptian market during Thursday trading, with 21-carat gold recording about 5,825 pounds for buying.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إنه يشعر بخيبة أمل حتى الآن تجاه رئيس مجلس الاحتياطي الفدرالي، مضيفاً أن خفض أسعار الفائدة قد يساعد الحكومة على سداد ديونها سريعاً.",
-          "src_ar": "العربية Business",
-          "en": "US President Donald Trump says he is disappointed so far with the Federal Reserve chair, adding that cutting interest rates could help the government repay its debts quickly.",
-          "src_en": "Al Arabiya Business"
+          "ar": "مؤشرات الأسهم الأميركية تغلق تعاملات الخميس على ارتفاع جماعي، ومؤشر S&P 500 يصعد 0.79% إلى 6774 نقطة ليغلق عند مستوى قياسي، فيما يقفز سهم إنفيديا بأكثر من 12% بعد قول الرئيس الأميركي دونالد ترمب إنه سيوافق على شحن رقائق H200 إلى الصين.",
+          "src_ar": "CNBC عربية ورويترز العربية",
+          "en": "US stock indexes close Thursday higher across the board, with the S&P 500 rising 0.79% to 6,774 points to close at a record level, while Nvidia shares jump more than 12% after US President Donald Trump says he will approve shipping H200 chips to China.",
+          "src_en": "CNBC Arabia and Reuters Arabic"
+        },
+        {
+          "ar": "سهم نايكي يتراجع 2.32% إلى 33.22 دولار في تداولات ما بعد إغلاق وول ستريت، بعد تراجع إيرادات الربع المالي الثاني 11% إلى 11.02 مليار دولار مقابل توقعات عند 11.10 مليار دولار.",
+          "src_ar": "CNBC عربية",
+          "en": "Nike shares fall 2.32% to $33.22 in after-hours Wall Street trading, after fiscal second-quarter revenue falls 11% to $11.02 billion against expectations of $11.10 billion.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -48,10 +60,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "إبراهيم عادل يهز شباك كوبس الفنلندي بهدفين في 8 دقائق فقط، في دوري المؤتمر الأوروبي.",
+          "ar": "إبراهيم عادل يكمل الهاتريك أمام كوبس الفنلندي في دوري المؤتمر الأوروبي.",
           "src_ar": "FilGoal",
-          "en": "Ibrahim Adel scores two goals in just eight minutes against Finland's KuPS in the UEFA Conference League.",
+          "en": "Ibrahim Adel completes his hat-trick against Finland's KuPS in the UEFA Conference League.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "الأهلي يواجه زافيرتشي البولندي السبت المقبل في نصف نهائي كأس العالم للأندية للكرة الطائرة.",
+          "src_ar": "FilGoal",
+          "en": "Al Ahly face Poland's Zawiercie next Saturday in the Volleyball Club World Championship semi-finals.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "إيفرتون يكمل عقد المتأهلين إلى نصف نهائي كأس الرابطة الإنجليزية بفوزه على مستضيفه فلييتوود تاون بركلات الترجيح.",
+          "src_ar": "beIN Sports",
+          "en": "Everton complete the English League Cup semi-final line-up by beating hosts Fleetwood Town on penalties.",
+          "src_en": "beIN Sports"
         }
       ]
     }
