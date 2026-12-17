@@ -1,32 +1,44 @@
 {
-  "id": "2026-12-17T14:00",
+  "id": "2026-12-17T15:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حمدان بن محمد يصدر قراراً بتشكيل مجلس إدارة صندوق دبي للاستثمارات برئاسة مكتوم بن محمد.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Hamdan bin Mohammed issues a decree forming the board of the Dubai Investment Fund, chaired by Maktoum bin Mohammed.",
-          "src_en": "Dubai Media Office"
+          "ar": "ليبرمان وهيغسيث يبحثان منع إيران من امتلاك قدرات نووية، وقاليباف يدعو إلى ردع مستدام عسكرياً واقتصادياً.",
+          "src_ar": "الجزيرة",
+          "en": "Lieberman and Hegseth discuss preventing Iran from acquiring nuclear capabilities, while Qalibaf calls for sustainable military and economic deterrence.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأوكراني فولوديمير زيلينسكي يقول إنه يتمنى أن يحل السلام في عام 2027.",
+          "ar": "حمدان بن محمد يطلق تقرير جودة الحياة في دبي 2025، بنتائج تستند إلى بيانات أكثر من 10 آلاف مواطن ومقيم، وتجربة مقيمين بنسبة 91.7% وسعادة سكان بنسبة 90%.",
+          "src_ar": "الإمارات اليوم وGulf News",
+          "en": "Hamdan bin Mohammed launches Dubai's Quality of Life Report 2025, based on data from more than 10,000 citizens and residents, with resident experience at 91.7% and resident happiness at 90%.",
+          "src_en": "Emirates Today and Gulf News"
+        },
+        {
+          "ar": "فرنسا تمنح بدور القاسمي وسام الاستحقاق الوطني برتبة فارس، تقديراً لإسهاماتها في تعزيز جسور التعاون الثقافي بين الإمارات وفرنسا.",
+          "src_ar": "وام والإمارات اليوم",
+          "en": "France awards Bodour Al Qasimi the National Order of Merit at the rank of Knight, in recognition of her contributions to strengthening cultural cooperation between the UAE and France.",
+          "src_en": "WAM and Emirates Today"
+        },
+        {
+          "ar": "الاتحاد الأوروبي يقر الحزمة الـ22 من العقوبات ضد روسيا.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Ukrainian President Volodymyr Zelensky says he hopes peace will come in 2027.",
+          "en": "The European Union approves the 22nd package of sanctions against Russia.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "المكتب الإعلامي الحكومي في غزة يقول إن أكثر من 18 فلسطينياً توفوا إثر تداعيات المنخفضات الجوية والبرد وانهيار مبانٍ متضررة.",
+          "ar": "رئيس بلدية خان يونس يقول إن المدينة تواجه مأساة حقيقية مع غرق آلاف الخيام جراء سقوط أمطار غير مسبوقة.",
           "src_ar": "الجزيرة",
-          "en": "Gaza's Government Media Office says more than 18 Palestinians have died as a result of weather depressions, cold and the collapse of damaged buildings.",
+          "en": "The mayor of Khan Younis says the city faces a real tragedy as thousands of tents flood due to unprecedented rainfall.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,16 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رئيس هيئة قناة السويس يقول إن التقديرات تشير إلى تحقيق القناة عائدات بقيمة 6.4 مليار دولار بنهاية عام 2026، مع مؤشرات إيجابية على بدء تعافي حركة الملاحة.",
+          "ar": "مصر تتوقع خفض فاتورة الكهرباء للمصانع بنحو 30% بعد التحول إلى الطاقة الشمسية ضمن مبادرة «شمس المصانع»، مع توفير متوقع بنحو 276 مليون دولار.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Egypt expects to cut factories' electricity bills by about 30% after switching to solar energy under the 'Factory Sun' initiative, with expected savings of about $276 million.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "خام برنت يتجاوز 71 دولاراً للبرميل لأول مرة منذ 20 نوفمبر.",
           "src_ar": "العربية Business",
-          "en": "The head of the Suez Canal Authority says estimates point to the canal achieving revenues of $6.4 billion by the end of 2026, with positive indicators of a recovery in navigation.",
+          "en": "Brent crude exceeds $71 a barrel for the first time since 20 November.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "الصين تتجه لخفض انبعاثات الكربون لأول مرة منذ عقد، مع تراجع متوقع بنسبة 0.9% إلى 12.3 مليار طن خلال عام 2026، في أول انخفاض سنوي منذ عام 2016.",
-          "src_ar": "CNBC عربية",
-          "en": "China is set to cut carbon emissions for the first time in a decade, with an expected decline of 0.9% to 12.3 billion tonnes during 2026, the first annual fall since 2016.",
-          "src_en": "CNBC Arabia"
+          "ar": "إعمار تقترب من الاستحواذ على إعمار للتطوير بعد استيفاء جميع الشروط الجوهرية.",
+          "src_ar": "العربية Business",
+          "en": "Emaar is close to acquiring Emaar Development after fulfilling all substantive conditions.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -54,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الدوري الأميركي لكرة السلة للمحترفين يعلن اتفاقية تعاون لعدة سنوات مع شركة قطر للاستثمارات الرياضية لتطوير كرة السلة.",
-          "src_ar": "beIN Sports",
-          "en": "The NBA announces a multi-year cooperation agreement with Qatar Sports Investments to develop basketball.",
-          "src_en": "beIN Sports"
+          "ar": "موسيماني عن استبعاد لاعبي بيراميدز من المنتخب: حسام حسن مدرب لا يجامل.",
+          "src_ar": "في الجول",
+          "en": "Mosimane on the exclusion of Pyramids players from the national team: Hossam Hassan is a coach who does not play favourites.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "كريستيانو رونالدو يواجه اتهاماً بالتنمر بعد تصرفه مع أحد العاملين في الملعب.",
+          "src_ar": "يلاكورة",
+          "en": "Cristiano Ronaldo faces a bullying accusation after his behaviour towards a stadium worker.",
+          "src_en": "Yallakora"
         }
       ]
     }
