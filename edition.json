@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-17T20:00",
+  "id": "2026-12-17T21:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر والأردن تمددان اتفاقية استخدام وحدات التغويز والتخزين العائمة لمدة عام إضافي.",
-          "src_ar": "CNBC Arabia",
-          "en": "Egypt and Jordan extend their agreement on the use of floating storage and regasification units for an additional year.",
-          "src_en": "CNBC Arabia"
+          "ar": "مسؤول أميركي يقول إن الرئيس ترامب أقال نائبة السفيرة الأميركية لدى الأمم المتحدة تامي بروس.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "A US official says President Trump has fired the deputy US ambassador to the United Nations, Tammy Bruce.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "إيران تعلن احتجاز 18 سفينة تحمل وقوداً مهرباً في مضيق هرمز.",
+          "ar": "السعودية تعلن اعتراض وتدمير مسيّرتين أطلقهما الحوثيون باتجاه منطقة الرياض.",
+          "src_ar": "سكاي نيوز عربية وغلف نيوز",
+          "en": "Saudi Arabia announces the interception and destruction of two drones launched by the Houthis towards the Riyadh region.",
+          "src_en": "Sky News Arabia and Gulf News"
+        },
+        {
+          "ar": "وزير الدفاع الروسي يقول إن على قوات بلاده منع حصار كالينينغراد وإحباط مخططات الناتو لغزوها.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Russia's defence minister says his country's forces must prevent a blockade of Kaliningrad and thwart NATO plans to invade it.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "وزير الدفاع الإسرائيلي يعقد أول اجتماع لبحث مواجهة «الإرهاب اليهودي» في الضفة الغربية، والأجهزة الأمنية تحذر من استحالة السيطرة على عنف المستوطنين دون تفعيل الاعتقال الإداري.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Israel's defence minister holds a first meeting to discuss confronting \"Jewish terrorism\" in the West Bank, as security agencies warn settler violence cannot be controlled without reactivating administrative detention.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "لجنة طوارئ الشتاء في غزة تطالب بالإدخال الفوري لمضخات تصريف المياه والمعدات والآليات الثقيلة اللازمة.",
           "src_ar": "الجزيرة",
-          "en": "Iran announces the seizure of 18 ships carrying smuggled fuel in the Strait of Hormuz.",
+          "en": "Gaza's winter emergency committee demands the immediate entry of water drainage pumps and the necessary heavy equipment and machinery.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الإمارات تحظى بتقدير لتعزيزها التعاون الإقليمي في مكافحة الجرائم المالية.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE is recognised for advancing regional cooperation against financial crime.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "الكرملين يقول إن الهدنة المؤقتة مع أوكرانيا ستشمل البحر الأسود.",
-          "src_ar": "رويترز العربية نقلاً عن إنترفاكس",
-          "en": "The Kremlin says a temporary truce with Ukraine will include the Black Sea.",
-          "src_en": "Reuters Arabic, citing Interfax"
-        },
-        {
-          "ar": "مجلس الأمن الدولي يعتمد بالإجماع تمديد ولاية قوات الأندوف في سوريا 6 أشهر.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "The UN Security Council unanimously adopts a six-month extension of the UNDOF mandate in Syria.",
-          "src_en": "Sky News Arabia and Al Jazeera"
-        },
-        {
-          "ar": "آلاف الخيام تغرق في منخفض جوي جديد يضرب قطاع غزة.",
-          "src_ar": "الجزيرة",
-          "en": "Thousands of tents are flooded as a new weather system hits the Gaza Strip.",
-          "src_en": "Al Jazeera"
+          "ar": "وسائل إعلام عراقية تنقل عن رئيس الإعلام الأمني اكتمال انسحاب مقاتلي كتائب حزب الله من جرف الصخر.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Iraqi media cite the head of security media as saying Kataib Hezbollah fighters have completed their withdrawal from Jurf al-Sakhr.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "المستثمرون الأجانب يسجلون صافي شراء بنحو 503 ملايين دولار في أذون الخزانة المصرية المحلية خلال الأسبوع الجاري.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Foreign investors record net purchases of about $503 million in local Egyptian treasury bills this week.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "أسعار الذهب في مصر ترتفع مجدداً والفجوة السعرية تقفز إلى 248 جنيهاً.",
+          "ar": "تعاملات العرب والأجانب في السوق الثانوي للدين الحكومي المصري تسجل صافي شراء بقيمة 191.5 مليون دولار اليوم.",
           "src_ar": "العربية مصر",
-          "en": "Gold prices in Egypt rise again, with the price gap jumping to 248 pounds.",
+          "en": "Arab and foreign trading in the secondary market for Egyptian government debt records net purchases of $191.5 million today.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "الاتحاد الأوروبي يغرم تيك توك 1.91 مليار يورو بسبب تصميمات تشجع على الإدمان.",
-          "src_ar": "رويترز العربية",
-          "en": "The European Union fines TikTok 1.91 billion euros over designs that encourage addiction.",
-          "src_en": "Reuters Arabic"
+          "ar": "مسؤول في الاحتياطي الفيدرالي الأميركي يحذر من تهديد خطير للتضخم بسبب الذكاء الاصطناعي.",
+          "src_ar": "العربية Business",
+          "en": "A US Federal Reserve official warns of a serious threat to inflation from artificial intelligence.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "لاغارد تقول إن سوق العمل يبقى صلباً بشكل عام مع بعض إشارات الضعف.",
+          "src_ar": "CNBC Arabia",
+          "en": "Lagarde says the labour market remains generally solid, with some signs of weakness.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "الأهلي ينهي تعاقده مع لينوس جافريال مدرب فريق كرة السلة.",
+          "ar": "عبد الله السعيد يشارك في تدريبات الزمالك الجماعية بعد تعافيه من الإصابة.",
           "src_ar": "في الجول",
-          "en": "Al Ahly ends its contract with basketball team coach Linus Gavriel.",
+          "en": "Abdullah El Said takes part in Zamalek's group training after recovering from injury.",
           "src_en": "FilGoal"
         }
       ]
