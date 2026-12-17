@@ -350,7 +350,7 @@ function renderInstall() {
   const t = UI[lang()]; const box = $("install");
   if (isStandalone()) { box.hidden = true; return; }
   box.hidden = false;
-  $("install-text").textContent = t.installAsk + " " + t.installIos + " " + t.installAndroid;
+  $("install-text").textContent=""; $("install-text").hidden=true;
   $("install-btn").textContent = t.installBtn;
   $("install-btn").hidden = false;
 }
@@ -363,7 +363,7 @@ $("install-android-btn").addEventListener("click", async () => {
 $("install-btn").addEventListener("click", async () => {
   const t = UI[lang()];
   if (deferredInstall) { deferredInstall.prompt(); try { await deferredInstall.userChoice; } catch (e) {} deferredInstall = null; renderInstall(); }
-  else { $("install-text").textContent = t.installAsk + " " + t.installIos + " " + t.installAndroid; }
+  else { $("install-text").textContent=""; $("install-text").hidden=true; }
 });
 $("notify-btn").addEventListener("click", async () => {
   try {
