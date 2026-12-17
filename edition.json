@@ -1,44 +1,32 @@
 {
-  "id": "2026-12-17T15:00",
+  "id": "2026-12-17T16:00",
   "date": {
     "ar": "الخميس 17 ديسمبر 2026",
     "en": "Thursday 17 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ليبرمان وهيغسيث يبحثان منع إيران من امتلاك قدرات نووية، وقاليباف يدعو إلى ردع مستدام عسكرياً واقتصادياً.",
+          "ar": "تحذير لسكان أبوظبي من ممارسات غير آمنة في استخدام المبيدات، مع دعوة إلى اتباع الإرشادات حفاظاً على السلامة.",
+          "src_ar": "Gulf News",
+          "en": "Abu Dhabi residents are warned against unsafe pesticide practices and urged to follow safety guidelines.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "متحدث باسم وزارة الدفاع الليبيرية يقول إن بلاده تدرس إرسال جنود للمشاركة في قوة الاستقرار الدولية في غزة.",
+          "src_ar": "رويترز العربية",
+          "en": "A Liberian defence ministry spokesman says Liberia is considering sending troops to take part in the international stabilisation force in Gaza.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "وقفة احتجاجية في العاصمة التونسية بمناسبة الذكرى الـ16 للثورة تحت شعار «17 ديسمبر.. ذكرى متجددة».",
           "src_ar": "الجزيرة",
-          "en": "Lieberman and Hegseth discuss preventing Iran from acquiring nuclear capabilities, while Qalibaf calls for sustainable military and economic deterrence.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "حمدان بن محمد يطلق تقرير جودة الحياة في دبي 2025، بنتائج تستند إلى بيانات أكثر من 10 آلاف مواطن ومقيم، وتجربة مقيمين بنسبة 91.7% وسعادة سكان بنسبة 90%.",
-          "src_ar": "الإمارات اليوم وGulf News",
-          "en": "Hamdan bin Mohammed launches Dubai's Quality of Life Report 2025, based on data from more than 10,000 citizens and residents, with resident experience at 91.7% and resident happiness at 90%.",
-          "src_en": "Emirates Today and Gulf News"
-        },
-        {
-          "ar": "فرنسا تمنح بدور القاسمي وسام الاستحقاق الوطني برتبة فارس، تقديراً لإسهاماتها في تعزيز جسور التعاون الثقافي بين الإمارات وفرنسا.",
-          "src_ar": "وام والإمارات اليوم",
-          "en": "France awards Bodour Al Qasimi the National Order of Merit at the rank of Knight, in recognition of her contributions to strengthening cultural cooperation between the UAE and France.",
-          "src_en": "WAM and Emirates Today"
-        },
-        {
-          "ar": "الاتحاد الأوروبي يقر الحزمة الـ22 من العقوبات ضد روسيا.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The European Union approves the 22nd package of sanctions against Russia.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "رئيس بلدية خان يونس يقول إن المدينة تواجه مأساة حقيقية مع غرق آلاف الخيام جراء سقوط أمطار غير مسبوقة.",
-          "src_ar": "الجزيرة",
-          "en": "The mayor of Khan Younis says the city faces a real tragedy as thousands of tents flood due to unprecedented rainfall.",
+          "en": "A protest in the Tunisian capital marks the 16th anniversary of the revolution under the slogan '17 December.. a renewed memory'.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,21 +36,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مصر تتوقع خفض فاتورة الكهرباء للمصانع بنحو 30% بعد التحول إلى الطاقة الشمسية ضمن مبادرة «شمس المصانع»، مع توفير متوقع بنحو 276 مليون دولار.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt expects to cut factories' electricity bills by about 30% after switching to solar energy under the 'Factory Sun' initiative, with expected savings of about $276 million.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "خام برنت يتجاوز 71 دولاراً للبرميل لأول مرة منذ 20 نوفمبر.",
+          "ar": "مصر تصدر كهرباء إلى الأردن بقيمة 56.3 مليون دولار خلال عام 2026.",
           "src_ar": "العربية Business",
-          "en": "Brent crude exceeds $71 a barrel for the first time since 20 November.",
+          "en": "Egypt exports electricity to Jordan worth $56.3 million during 2026.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "إعمار تقترب من الاستحواذ على إعمار للتطوير بعد استيفاء جميع الشروط الجوهرية.",
+          "ar": "«إمبريال» ترفض ثالث عرض استحواذ بقيمة 37 مليار دولار.",
           "src_ar": "العربية Business",
-          "en": "Emaar is close to acquiring Emaar Development after fulfilling all substantive conditions.",
+          "en": "Imperial rejects a third takeover offer worth $37 billion.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "لجنة بمجلس الشيوخ الأميركي تسعى لاستجواب 3 أعضاء في مجلس إدارة «إنفيديا».",
+          "src_ar": "العربية Business",
+          "en": "A US Senate committee seeks to question three members of Nvidia's board of directors.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -72,9 +60,21 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "كريستيانو رونالدو يواجه اتهاماً بالتنمر بعد تصرفه مع أحد العاملين في الملعب.",
+          "ar": "رسمياً.. رفض طعن المغرب ضد محكم قضية نهائي أمم أفريقيا 2025.",
           "src_ar": "يلاكورة",
-          "en": "Cristiano Ronaldo faces a bullying accusation after his behaviour towards a stadium worker.",
+          "en": "Officially: Morocco's appeal against the arbitrator in the 2025 Africa Cup of Nations final case is rejected.",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "أتلتيكو مدريد يستهدف التعاقد مع آيت نوري.",
+          "src_ar": "يلاكورة",
+          "en": "Atletico Madrid target signing Ait-Nouri.",
+          "src_en": "Yallakora"
+        },
+        {
+          "ar": "9 غائبين بينهم مبابي وكورتوا في قائمة ريال مدريد لمباراة أفيلا.",
+          "src_ar": "يلاكورة",
+          "en": "Nine absentees, including Mbappe and Courtois, in Real Madrid's squad for the Avila match.",
           "src_en": "Yallakora"
         }
       ]
