@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-17T23:00",
+  "id": "2026-12-18T00:00",
   "date": {
-    "ar": "الخميس 17 ديسمبر 2026",
-    "en": "Thursday 17 December 2026"
+    "ar": "الجمعة 18 ديسمبر 2026",
+    "en": "Friday 18 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مجلس السلام الذي يرأسه الرئيس الأميركي دونالد ترامب يوقع اتفاقاً مع مصر لتدريب قوة شرطة مدنية جديدة في غزة، في خطوة قال إنها تهدف إلى إعادة الأمن إلى القطاع.",
-          "src_ar": "رويترز العربية والجزيرة",
-          "en": "The Board of Peace chaired by US President Donald Trump signs an agreement with Egypt to train a new civil police force in Gaza, in a step it said aims to restore security to the Strip.",
-          "src_en": "Reuters Arabic and Al Jazeera"
+          "ar": "السلطات المصرية تضبط تشكيلاً عصابياً تخصص في سرقة أجزاء من كوبري، شملت أجزاء معدنية من الهيكل، وتحيل المتهمين إلى النيابة بتهمة سرقة الممتلكات العامة وتعريض سلامة المواطنين للخطر.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian authorities arrest a gang specialized in stealing parts of a bridge, including metal parts of its structure, and refer the suspects to prosecutors on charges of stealing public property and endangering citizens' safety.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قطر تقدم منحة وقود جديدة لدعم الاحتياجات الإنسانية والقطاع الصحي في قطاع غزة.",
-          "src_ar": "الجزيرة",
-          "en": "Qatar provides a new fuel grant to support humanitarian needs and the health sector in the Gaza Strip.",
-          "src_en": "Al Jazeera"
+          "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن بلاده مستعدة لإنهاء الحرب إذا قبلت واشنطن شروطها، مؤكداً أنه لن يتم التوصل إلى اتفاق إلا على أساس احترام حقوق إيران.",
+          "src_ar": "الجزيرة وCNBC عربية",
+          "en": "Iranian Foreign Minister Abbas Araghchi says his country is ready to end the war if Washington accepts its conditions, stressing that no agreement will be reached except on the basis of respecting Iran's rights.",
+          "src_en": "Al Jazeera and CNBC Arabia"
         },
         {
-          "ar": "عروض «نيترو سيركس» تنطلق في مهرجان ليوا بعروض BMX ودراجات نارية.",
+          "ar": "تسليط الضوء على اتفاقات أبراهام في اجتماع وزاري بين الإمارات وإسرائيل.",
           "src_ar": "غلف نيوز",
-          "en": "Nitro Circus debuts at the Liwa Festival with BMX and motocross performances.",
+          "en": "The Abraham Accords are highlighted in a UAE-Israel ministerial meeting.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "وزير الدفاع الروسي أندريه بيلوسوف يقول إن حلف الناتو يستعد بوتيرة متسارعة لحرب واسعة النطاق ضد روسيا.",
+          "ar": "الرئيس الروسي فلاديمير بوتين يقول إن روسيا مستعدة للتفاوض بشأن أوكرانيا على أساس الواقع على الأرض.",
           "src_ar": "الجزيرة",
-          "en": "Russian Defence Minister Andrei Belousov says NATO is preparing at an accelerating pace for a large-scale war against Russia.",
+          "en": "Russian President Vladimir Putin says Russia is ready to negotiate over Ukraine on the basis of the reality on the ground.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مجلس الشيوخ الأميركي يصوت لتجاوز فيتو الرئيس دونالد ترامب على تشريع يلزم إدارته بنشر مزيد من الملفات المتعلقة بجيفري إبستين، ليصبح التشريع قانوناً رغم الفيتو.",
-          "src_ar": "رويترز",
-          "en": "The US Senate votes to override President Donald Trump's veto of legislation that would force his administration to release more files related to Jeffrey Epstein, making the legislation law despite the veto.",
-          "src_en": "Reuters"
+          "ar": "بريطانيا تعلن إجراءات جديدة لتشديد قوانين مكافحة الإرهاب.",
+          "src_ar": "رويترز العربية",
+          "en": "Britain announces new measures to tighten its counter-terrorism laws.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "المتحدث باسم بلدية غزة يقول إن الألواح الشمسية تشكل مصدراً أساسياً للطاقة لدى سكان غزة، في ظل انقطاع التيار الكهربائي.",
+          "src_ar": "الجزيرة",
+          "en": "The Gaza municipality spokesman says solar panels are a main source of energy for Gaza residents amid the power outage.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الصين والولايات المتحدة ستعملان على تمديد الهدنة التجارية، وفقاً لما قالته الوزارة الصينية.",
-          "src_ar": "رويترز",
-          "en": "China and the US will work to extend their trade truce, the Chinese ministry says.",
-          "src_en": "Reuters"
+          "ar": "البنك المركزي المصري يبقي أسعار الفائدة دون تغيير.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "The Central Bank of Egypt keeps interest rates unchanged.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "مؤشرات الأسهم الأميركية تواصل مكاسبها، وناسداك يرتفع 4%، وستاندرد آند بورز 500 يقفز 2.9%، وداو جونز يرتفع 2%.",
-          "src_ar": "العربية Business",
-          "en": "US stock indexes extend their gains, with the Nasdaq up 4%, the S&P 500 jumping 2.9% and the Dow Jones rising 2%.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أسعار النفط ترتفع بدعم مخاوف بشأن الإمدادات.",
+          "src_ar": "CNBC عربية",
+          "en": "Oil prices rise, supported by supply concerns.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "الذهب والفضة يصلان إلى مستويات قياسية جديدة.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "Gold and silver reach new record highs.",
+          "src_en": "Asharq Bloomberg"
         }
       ]
     },
@@ -66,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فريق الكرة الطائرة رجال بالنادي الأهلي يحقق فوزاً على سادا كروزيرو البرازيلي.",
-          "src_ar": "العربية مصر",
-          "en": "Al Ahly's men's volleyball team beats Brazil's Sada Cruzeiro.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "إسبي وإندريك أساسيان في تشكيل ريال مدريد.",
+          "src_ar": "FilGoal",
+          "en": "Espe and Endrick start in Real Madrid's lineup.",
+          "src_en": "FilGoal"
         }
       ]
     }
