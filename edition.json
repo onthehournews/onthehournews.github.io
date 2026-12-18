@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-19T02:00",
+  "id": "2026-12-19T03:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إن بلاده تريد إنهاء المهمة في إيران ولن تواجه أي صعوبة في ذلك، مشيراً إلى محادثات مع الكونغرس بشأن مشروع قانون الدفاع والحاجة إلى قانون يسمح بإنهاء المهمة، ووصف الحصار البحري المفروض على إيران بأنه الأعظم في التاريخ.",
+          "ar": "حذّرت الهيئة العامة للأرصاد الجوية في مصر من شبورة مائية قد تكون كثيفة أحياناً من الثالثة فجراً حتى التاسعة صباحاً على مناطق من شمال البلاد والوجه البحري والقاهرة الكبرى ومدن القناة ووسط سيناء وشمال الصعيد، ما قد يخفض مستوى الرؤية الأفقية على الطرق السريعة والزراعية والقريبة من المسطحات المائية.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Meteorological Authority warned of water fog, at times dense, from 3 a.m. to 9 a.m. over areas of the north of the country, the Delta, Greater Cairo, the Canal cities, central Sinai and northern Upper Egypt, which could reduce horizontal visibility on highways, agricultural roads and roads near water bodies.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "انتقدت وزارة الخارجية الإيرانية تصريحات مسؤولة الشؤون الخارجية بالاتحاد الأوروبي كايا كالاس بشأن تصدير طهران للفوضى، وقالت إن الحرب الأميركية الإسرائيلية على إيران هي سبب التوتر في المنطقة.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said his country wants to finish the mission in Iran and will face no difficulty doing so, pointing to talks with Congress on the defence bill and the need for a law allowing the mission to be finished, and described the naval blockade imposed on Iran as the greatest in history.",
+          "en": "Iran's foreign ministry criticised remarks by EU foreign policy chief Kaja Kallas about Tehran exporting chaos, saying the US-Israeli war on Iran is the cause of tension in the region.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال وزير الخارجية الأميركي إن الولايات المتحدة فرضت عقوبات على 5 أفراد و11 كياناً في كوبا.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "The US secretary of state said the United States imposed sanctions on 5 individuals and 11 entities in Cuba.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "تسرّع شركة مايكروسوفت إصلاح تشفيرها لمرحلة ما بعد الحوسبة الكمية بعد تحذير وكالة الأمن القومي الأميركية من تهديدات الذكاء الاصطناعي.",
+          "ar": "قال الرئيس الأميركي دونالد ترمب إنه سيتم تحديد موعد اجتماع له مع زعيم كوريا الشمالية كيم جونغ أون في وقت ما من العام المقبل.",
           "src_ar": "رويترز",
-          "en": "Microsoft is speeding up its post-quantum encryption overhaul after an NSA warning on AI threats.",
+          "en": "US President Donald Trump said a date will be set for a meeting with North Korean leader Kim Jong Un sometime next year.",
           "src_en": "Reuters"
         },
         {
-          "ar": "رُفع تهديد حدوث تسونامي بعد زلزال بقوة 7.1 درجات ضرب قرب هوكايدو في اليابان.",
-          "src_ar": "رويترز",
-          "en": "The tsunami threat was lifted after a magnitude 7.1 earthquake struck near Hokkaido, Japan.",
-          "src_en": "Reuters"
+          "ar": "أُجّلت في تونس محاكمة الصحفي زياد الهاني في ملف قرطاج، فيما وثّقت نقابة الصحفيين 8 اعتداءات خلال نوفمبر وطالبت بتعزيز الحماية القانونية.",
+          "src_ar": "الجزيرة",
+          "en": "In Tunisia, the trial of journalist Ziad El Hani in the Carthage case was postponed, while the journalists' syndicate documented 8 attacks during November and called for stronger legal protection.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "كُشفت بيانات عملاء في منصتين تابعتين لبرامج الرعاية الصحية الأميركية في إلينوي ونيفادا بعد هجوم إلكتروني، بحسب أسوشيتد برس.",
+          "src_ar": "الجزيرة",
+          "en": "Customer data was exposed at two platforms linked to US healthcare programmes in Illinois and Nevada after a cyberattack, according to the Associated Press.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجلت تعاملات العرب والأجانب في السوق الثانوي للدين الحكومي المصري صافي شراء بقيمة 415.7 مليون دولار خلال الأسبوع الماضي، إذ سجل الأجانب صافي شراء بقيمة 503.3 مليون دولار، مقابل صافي بيع للعرب بنحو 87.6 مليون دولار.",
-          "src_ar": "العربية مصر",
-          "en": "Arab and foreign transactions in Egypt's secondary government debt market recorded net purchases of $415.7 million last week, with foreigners recording net purchases of $503.3 million against Arab net sales of about $87.6 million.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "ارتفعت مؤشرات وول ستريت بنهاية تعاملات الجمعة بدعم من أسهم التكنولوجيا لتسجل مكاسب أسبوعية، إذ صعد ناسداك بنسبة 1.92% وإس أند بي 500 بنسبة 1.46% وداو جونز بأكثر من 600 نقطة وبنسبة 1.23%.",
-          "src_ar": "العربية Business",
-          "en": "Wall Street indices rose at the close of Friday trading, supported by technology shares, to record weekly gains, with the Nasdaq up 1.92%, the S&P 500 up 1.46% and the Dow Jones up more than 600 points, or 1.23%.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "حققت صناعة الوقود الحيوي الأميركية فوزاً كبيراً بعد إقرار مجلس الشيوخ مشروع قانون المزارع متضمناً بيع وقود E15 على مدار العام.",
-          "src_ar": "رويترز",
-          "en": "The US biofuels industry scored a major win as the Senate passed the farm bill with year-round E15.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "جدّد الرئيس الأميركي دونالد ترمب رغبته في عزل ليزا كوك، عضو مجلس الاحتياطي الفدرالي، رغم المعركة القضائية التي أعقبت محاولته السابقة إقالتها.",
+          "ar": "أغلق سهم أنثروبيك مرتفعاً بنسبة 12% يوم الجمعة بعد موجة صعود استمرت ست جلسات، لترتفع القيمة السوقية للشركة فوق تريليوني دولار للمرة الأولى، متجاوزة ميتا وبرودكوم ومقتربة من ألفابت، بحسب بيانات بلومبرغ.",
           "src_ar": "CNBC عربية",
-          "en": "US President Donald Trump renewed his desire to remove Federal Reserve Board member Lisa Cook, despite the legal battle that followed his previous attempt to fire her.",
+          "en": "Anthropic shares closed up 12% on Friday after a six-session rally, lifting the company's market value above $2 trillion for the first time, surpassing Meta and Broadcom and approaching Alphabet, according to Bloomberg data.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "كشفت مجموعة «إم تي إن» الجنوب إفريقية حصول شريكتها الإيرانية على تكنولوجيا خاضعة للرقابة الأميركية دون الحصول على إذن واشنطن.",
+          "src_ar": "CNBC عربية",
+          "en": "South Africa's MTN Group disclosed that its Iranian partner obtained US-controlled technology without Washington's permission.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أدرجت الإدارة الأميركية يوم الجمعة وحدة إندونيسية تابعة لشركة ميجاسبيد السنغافورية للخدمات السحابية في قائمة تجارية سوداء تضم عشرات الشركات، في إطار إجراءات صارمة ضد تهريب رقائق الذكاء الاصطناعي إلى الصين وسط فضيحة تحيط بشركة إنفيديا.",
+          "src_ar": "رويترز",
+          "en": "The US administration on Friday added an Indonesian unit of Singapore cloud services company Megaspeed to a trade blacklist of dozens of companies, as part of a crackdown on AI chip smuggling to China amid a scandal surrounding Nvidia.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال محامي محمد أشرف «روقا» إن لجنة الاستئناف باتحاد الكرة أصدرت قراراً لصالح اللاعب ضد نادي الزمالك بمبلغ 3 ملايين و267 ألفاً و772 جنيهاً.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Ashraf 'Roqa's lawyer said the Football Association's appeals committee issued a ruling in the player's favour against Zamalek for 3,267,772 Egyptian pounds.",
-          "src_en": "FilGoal"
+          "ar": "دخل بايرن ميونيخ فترة العطلة الاحتفالية بعد فوزه 2-صفر على ضيفه فيردر بريمن في دوري الدرجة الأولى الألماني لكرة القدم يوم الجمعة، بفضل هدفي لويس دياز ودايو أوباميكانو.",
+          "src_ar": "رويترز",
+          "en": "Bayern Munich went into the festive break after beating visitors Werder Bremen 2-0 in the German Bundesliga on Friday, thanks to goals from Luis Diaz and Dayot Upamecano.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "أحبط حازم المستوري عودة بيترو أتلتيكو بتسجيله الهدف الرابع للترجي برأسية متقنة في الدقيقة 88 في دوري أبطال إفريقيا.",
-          "src_ar": "في الجول",
-          "en": "Hazem Mastouri frustrated Petro Atletico's comeback by scoring Esperance's fourth goal with a fine header in the 88th minute in the CAF Champions League.",
-          "src_en": "FilGoal"
+          "ar": "سجّل ناتان نغومو أول أهدافه بقميص نيس في الوقت بدل الضائع من مواجهة تولوز في كأس فرنسا، بعد مراوغته حارس المرمى، وذلك بعد معاناة طويلة مع الإصابة، وجاء الهدف في شباك تولوز النادي الذي نشأ فيه وبدأ معه مسيرته الاحترافية.",
+          "src_ar": "beIN Sports",
+          "en": "Nathan Ngomou scored his first goal in a Nice shirt in stoppage time against Toulouse in the French Cup, rounding the goalkeeper after a long struggle with injury, with the goal coming against Toulouse, the club where he grew up and began his professional career.",
+          "src_en": "beIN Sports"
         }
       ]
     }
