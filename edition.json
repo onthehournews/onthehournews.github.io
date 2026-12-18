@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-18T23:00",
+  "id": "2026-12-19T00:00",
   "date": {
-    "ar": "الجمعة 18 ديسمبر 2026",
-    "en": "Friday 18 December 2026"
+    "ar": "السبت 19 ديسمبر 2026",
+    "en": "Saturday 19 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "استقبل ميناء يخوت الإسماعيلية السفينة السياحية العملاقة «أستوريا غراندي» للمرة الثانية.",
+          "ar": "أعلن «مجلس السلام» و«اللجنة الوطنية لإدارة غزة» توقيع اتفاق مع مصر لتدريب قوة شرطة مدنية جديدة في غزة، تنفيذاً لخطة السلام الأمريكية التي أقرها مجلس الأمن عام 2025.",
+          "src_ar": "الجزيرة",
+          "en": "The \"Board of Peace\" and the \"National Committee for the Administration of Gaza\" announced signing an agreement with Egypt to train a new civil police force in Gaza, implementing the US peace plan approved by the Security Council in 2025.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "دعا وزراء خارجية السعودية ومصر وباكستان وتركيا وفرنسا وألمانيا وإيطاليا وبريطانيا إلى تكثيف الجهود الدبلوماسية لمنع مزيد من التصعيد في منطقة الخليج، مؤكدين ضرورة ضمان حرية الملاحة وأمنها في مضيقي هرمز وباب المندب.",
           "src_ar": "العربية مصر",
-          "en": "The Ismailia yacht marina received the giant cruise ship Astoria Grande for the second time.",
+          "en": "The foreign ministers of Saudi Arabia, Egypt, Pakistan, Turkey, France, Germany, Italy and Britain called for intensifying diplomatic efforts to prevent further escalation in the Gulf region, stressing the need to ensure freedom and security of navigation in the Strait of Hormuz and Bab el-Mandeb.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "افتتح وزير الخارجية المصري منتدى القاهرة للحوار بمشاركة دولية واسعة.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's foreign minister opened the Cairo Dialogue Forum with wide international participation.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال التحالف إن محطة كهربائية في منطقة جازان تعرضت لاعتداء من قبل المليشيا الحوثية.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
-          "en": "The Coalition said a power station in the Jazan region came under attack by the Houthi militia.",
-          "src_en": "Al Jazeera and Sky News Arabia Breaking"
-        },
-        {
-          "ar": "حذرت شرطة رأس الخيمة من غرامة قدرها ألف درهم و16 نقطة سوداء وحجز المركبة عند عدم التوقف بعد الحوادث البسيطة، مشيرة إلى أن حالات الإصابات تحمل عقوبات أشد.",
+          "ar": "أبلغ لبنان الأمم المتحدة برغبته في نشر جيشه في الأراضي الجنوبية التي تحتلها إسرائيل.",
           "src_ar": "غلف نيوز",
-          "en": "RAK Police warned of Dh1,000 fines, 16 black points and vehicle impoundment for failing to stop after minor accidents, noting that injury-related cases carry harsher penalties.",
+          "en": "Lebanon told the United Nations it wants to deploy its army in the Israeli-occupied southern territories.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "تدرس تركيا إمكانية إعادة منظومة الدفاع الجوي الروسية «إس-400» إلى روسيا، بحسب ما نقلته بلومبرغ نيوز عن مصادر مطلعة.",
-          "src_ar": "رويترز العربية",
-          "en": "Turkey is considering returning the Russian S-400 air defence system to Russia, Bloomberg News reported citing informed sources.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال مستشار السياسة الإنسانية في منظمة أوكسفام جيمس هوبلر إن سكان غزة يواجهون الشتاء بلا أغطية أو وقود كافٍ لتشغيل مولدات المستشفيات، داعياً إسرائيل إلى رفع القيود عن المساعدات.",
+          "src_ar": "الجزيرة",
+          "en": "Oxfam humanitarian policy adviser James Hopler said Gaza residents face winter without blankets or enough fuel to run hospital generators, calling on Israel to lift restrictions on aid.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت شرطة لندن اعتقال رجلين بعد ورود تهديدات باستهداف مساجد في بريطانيا.",
+          "ar": "قالت كوريا الشمالية إن اليابان تستعد للحرب، واصفة إياها بأنها «دولة حرب».",
+          "src_ar": "رويترز",
+          "en": "North Korea said Japan is preparing for war, calling it a \"war state\".",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أعلن جهاز مكافحة الإرهاب العراقي ضبط 181 مسيّرة ومعدات قتالية متنوعة إثر عملية أمنية في أطراف العاصمة بغداد.",
           "src_ar": "الجزيرة",
-          "en": "London police announced the arrest of two men after threats targeting mosques in Britain were received.",
+          "en": "Iraq's Counter-Terrorism Service announced seizing 181 drones and various combat equipment following a security operation on the outskirts of the capital, Baghdad.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,15 +54,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رفعت 33 دولة أسعار الفائدة مرة واحدة على الأقل خلال عام 2026، في مقابل خفضها في 11 دولة فقط، بحسب بيانات بنك التسويات الدولية.",
-          "src_ar": "CNBC عربية",
-          "en": "Thirty-three countries raised interest rates at least once during 2026, compared with cuts in only 11 countries, according to Bank for International Settlements data.",
-          "src_en": "CNBC Arabia"
+          "ar": "وافق مجلس إدارة مجموعة البنك الأفريقي للتنمية على تقديم قرض ميسر لمصر بقيمة 500 مليون دولار، لتمويل المرحلة الأولى من برنامج دعم تنمية القطاع الخاص والمرونة الاقتصادية الذي يمتد لعامين.",
+          "src_ar": "العربية مصر",
+          "en": "The board of the African Development Bank Group approved a $500 million concessional loan to Egypt to finance the first phase of a two-year programme supporting private-sector development and economic resilience.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "كشف مصرف ليبيا المركزي عن توفيره سيولة نقدية بقيمة 4 مليارات دينار لمصارف ليبيا.",
+          "ar": "ارتفعت أسهم ألفابت بنحو 1% خلال التعاملات بعد أن أطلقت غوغل «جيميني هيليوم»، وهو نموذج ذكاء اصطناعي تقول إنه قادر على خفض تكلفة بعض مهام البرمجة بنسبة تتراوح بين 20% و30%.",
           "src_ar": "CNBC عربية",
-          "en": "The Central Bank of Libya revealed it had provided cash liquidity worth 4 billion dinars to Libya's banks.",
+          "en": "Alphabet shares rose about 1% during trading after Google launched \"Gemini Helium\", an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30%.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "توج السد بدرع السوبر القطري الإماراتي بفوزه بركلات الترجيح على العين 4-2، بعد نهاية المباراة بالتعادل 1-1.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Al Sadd won the Qatar-UAE Super Shield, beating Al Ain 4-2 on penalties after the match ended 1-1.",
-          "src_en": "Emirates Today"
+          "ar": "سحق لاتسيو فروزينوني 6-2 في غياب عمر فايد، ليواصل سلسلة اللاهزيمة للمباراة الـ16 على التوالي ويصل إلى النقطة 42 في صدارة الدوري الإيطالي.",
+          "src_ar": "في الجول",
+          "en": "Lazio thrashed Frosinone 6-2 in Omar Fayed's absence, extending their unbeaten run to 16 straight matches and reaching 42 points at the top of the Italian league.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "أعلن الزمالك تعيين محمد عبد المنصف مدرباً جديداً لحراس مرمى الفريق الأول، خلفاً لعماد المندوه.",
+          "ar": "أعلن رئيس الاتحاد السوداني لكرة القدم تقديم طلب رسمي إلى «فيفا» لمنح السودان فرصة التأهل الاستثنائي إلى كأس العالم 2030.",
           "src_ar": "في الجول",
-          "en": "Zamalek announced the appointment of Mohamed Abdel Monsef as the first team's new goalkeeping coach, succeeding Emad El-Mandouh.",
+          "en": "The president of the Sudanese Football Association announced submitting a formal request to FIFA to grant Sudan an exceptional chance to qualify for the 2030 World Cup.",
           "src_en": "FilGoal"
         }
       ]
