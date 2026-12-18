@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-18T05:00",
+  "id": "2026-12-18T06:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزير الخارجية البريطاني إد ميليباند يتوجه إلى برلين اليوم الجمعة لإجراء محادثات مع نظرائه بشأن إيران.",
-          "src_ar": "رويترز العربية والجزيرة وCNBC عربية",
-          "en": "British Foreign Secretary Ed Miliband heads to Berlin today, Friday, for talks with his counterparts on Iran.",
-          "src_en": "Reuters Arabic, Al Jazeera and CNBC Arabia"
+          "ar": "مصر وفلسطين توقعان مذكرة تفاهم لتدريب عناصر الشرطة الفلسطينية في الأكاديمية المصرية، في خطوة تستهدف إعداد قوة أمنية فلسطينية مهنية ضمن الترتيبات المرتبطة بتنفيذ خطة ترمب.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt and Palestine sign a memorandum of understanding to train Palestinian police personnel at the Egyptian academy, in a step aimed at preparing a professional Palestinian security force under arrangements linked to implementing Trump's plan.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "محكمة اتحادية أميركية تقضي بالاكتفاء بالفترة التي قضاها المهندس الإيراني المولد مهدي صادقي في السجن، في قضية تصدير تكنولوجيا إلى إيران.",
-          "src_ar": "رويترز العربية",
-          "en": "A US federal court rules that Iranian-born engineer Mahdi Sadeghi will serve no further prison time in a case involving exporting technology to Iran.",
-          "src_en": "Reuters Arabic"
+          "ar": "متابعة ميدانية لتفاصيل حادث التسرب من خط الغاز الرئيسي المغذي لمحطات الكهرباء والماء في قطر.",
+          "src_ar": "الجزيرة",
+          "en": "Field follow-up on the details of the leak incident from the main gas pipeline feeding power and water stations in Qatar.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ملاك العقارات والمشغلون المصرح لهم فقط يمكنهم توفير السكن المشترك.",
+          "ar": "دبي تخفض حد السرعة على طريق رئيسي من 100 إلى 80 كيلومتراً في الساعة، وفق هيئة الطرق والمواصلات.",
           "src_ar": "Gulf News",
-          "en": "Only property owners and authorised operators can provide shared accommodation.",
+          "en": "Dubai cuts the speed limit on a key road from 100km/h to 80km/h, according to the RTA.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "وول ستريت جورنال تنقل عن مصادر أن مسؤولين تنفيذيين في البنوك الأميركية قلقون من موجات الهجمات السيبرانية.",
+          "ar": "المتحدث باسم لجنة طوارئ الشتاء في غزة يقول إن أكثر من 1.5 مليون فلسطيني يعانون كارثة إنسانية.",
           "src_ar": "الجزيرة",
-          "en": "The Wall Street Journal reports, citing sources, that executives at US banks are concerned about waves of cyberattacks.",
+          "en": "The spokesman for Gaza's winter emergency committee says more than 1.5 million Palestinians are suffering a humanitarian catastrophe.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الناطق باسم الحكومة المغربية سمير بلفقيه يؤكد التزام الحكومة باتخاذ إجراءات تطبيق الإعفاءات الضريبية.",
-          "src_ar": "الجزيرة",
-          "en": "Moroccan government spokesman Samir Belfkih affirms the government's commitment to measures implementing tax exemptions.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الجيش المالي يقول إنه حيّد 1500 مسلح خلال ستة أسابيع.",
-          "src_ar": "الجزيرة",
-          "en": "The Malian army says it neutralised 1,500 militants over six weeks.",
-          "src_en": "Al Jazeera"
+          "ar": "إدارة ترمب تعتزم الإفراج عن بعض ملفات إبستين يوم الجمعة.",
+          "src_ar": "رويترز",
+          "en": "The Trump administration is expected to release some Epstein files on Friday.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,28 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "صندوق النقد الدولي يكمل مراجعتين لبرنامج الأردن الاقتصادي، بما يتيح له 288 مليون دولار.",
-          "src_ar": "رويترز العربية وCNBC عربية",
-          "en": "The International Monetary Fund completes two reviews of Jordan's economic programme, making $288 million available to it.",
-          "src_en": "Reuters Arabic and CNBC Arabia"
+          "ar": "الناتج المحلي الإجمالي الإيراني ينكمش بنسبة 10.8% خلال الفترة من مارس حتى نهاية سبتمبر شاملاً النفط، مقابل 4% باستثناء النفط، وفق ما نقله التلفزيون الرسمي الإيراني عن مركز الإحصاء.",
+          "src_ar": "CNBC عربية",
+          "en": "Iran's gross domestic product contracted by 10.8% from March to the end of September including oil, compared with 4% excluding oil, according to official Iranian television citing the statistics centre.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تقارب نفطي مفاجئ بين واشنطن وبكين، مع محادثات أولية لتصدير الخام الأميركي إلى المصافي الصينية.",
+          "ar": "أسعار النحاس تتجاوز 12 ألف دولار للطن في أكبر مكسب يومي هذا الشهر، وعقد كومكس الأكثر نشاطاً لتسليم مارس عند 12,086 دولاراً للطن مرتفعاً 2.9%، والنحاس لأجل ثلاثة أشهر في بورصة لندن عند 12,010 دولارات للطن مرتفعاً 3.2%.",
           "src_ar": "CNBC عربية",
-          "en": "A surprise oil rapprochement between Washington and Beijing, with preliminary talks on exporting US crude to Chinese refineries.",
+          "en": "Copper prices exceed $12,000 a tonne in the biggest daily gain this month, with the most active Comex contract for March delivery at $12,086 a tonne, up 2.9%, and three-month copper on the London Metal Exchange at $12,010 a tonne, up 3.2%.",
           "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+        },
         {
-          "ar": "95 جواداً تتسابق على ألقاب تسعة أشواط في أمسية «الجمعة الاحتفالية»، أولى المحطات الكبرى في روزنامة كرنفال سباقات دبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Ninety-five horses compete for the titles of nine races at the 'Festive Friday' evening, the first major fixture in the Dubai Racing Carnival calendar.",
-          "src_en": "Emirates Today"
+          "ar": "أسهم البنوك الأميركية تتعرض لأسوأ موجة تراجع منذ عقود مع تزايد المخاطر.",
+          "src_ar": "رويترز",
+          "en": "US bank stocks endure their worst rout in decades as pitfalls multiply.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أسهم إنفيديا تقفز مع دفاع لوتنيك عن ضوابط رقائق الصين.",
+          "src_ar": "رويترز",
+          "en": "Nvidia shares jump as Lutnick defends China chip controls.",
+          "src_en": "Reuters"
         }
       ]
     }
