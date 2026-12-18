@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-18T08:00",
+  "id": "2026-12-18T09:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "المركز الوطني للأرصاد يحذر من أمطار وعواصف رعدية وبَرَد تضرب عدة مناطق في الإمارات خلال عطلة نهاية الأسبوع.",
-          "src_ar": "Gulf News",
-          "en": "The National Center of Meteorology warns that rain, thunderstorms and hail will hit several areas in the UAE this weekend.",
-          "src_en": "Gulf News"
+          "ar": "وزارة الخزانة الأميركية تفرض عقوبات جديدة على شبكات مالية مرتبطة بإيران.",
+          "src_ar": "الجزيرة",
+          "en": "The US Treasury imposes new sanctions on financial networks linked to Iran.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقل رجل يزن 200 كيلوغرام جواً من رأس الخيمة إلى دبي لتلقي علاج عاجل.",
-          "src_ar": "Gulf News",
-          "en": "A 200kg man is flown from Ras Al Khaimah to Dubai for urgent treatment.",
-          "src_en": "Gulf News"
+          "ar": "المشرف العام على منظمة الحج الإيرانية يقول إن عدداً من الحجاج الإيرانيين تعرضوا للإهانة والضرب والاعتقال في السعودية.",
+          "src_ar": "الجزيرة",
+          "en": "The head of Iran's Hajj organisation says a number of Iranian pilgrims were insulted, beaten and arrested in Saudi Arabia.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "شراكة وهمية في محل خياطة تكلف امرأة 47.9 ألف درهم.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A fake partnership in a tailor shop costs a woman AED 47,900.",
-          "src_en": "Emirates Today"
+          "ar": "رئيس الوزراء الإسرائيلي بنيامين نتنياهو يقول إنه لا يتصور أن تصل إسرائيل إلى مرحلة تتوقف فيها عن القيام بعمليات عسكرية، وإنها ستظل بحاجة إلى ذلك في السنوات المقبلة.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli Prime Minister Benjamin Netanyahu says he does not envisage Israel reaching a stage where it stops carrying out military operations, and that it will still need to do so in the coming years.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "الرئيس الأوكراني فولوديمير زيلينسكي يقول إن رئيس وزراء إسرائيل يعرف كيف يتعامل مع الرئيس الروسي فلاديمير بوتين.",
-          "src_ar": "رويترز العربية",
-          "en": "Ukrainian President Volodymyr Zelenskyy says Israel's prime minister knows how to deal with Russian President Vladimir Putin.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "قاضٍ أميركي يوقف إدارة الرئيس دونالد ترمب عن تسريع طعون الهجرة.",
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إنه سيستخدم حق النقض ضد تمديد صلاحيات المراقبة، ويطالب بإقرار قانون «SAVE America».",
           "src_ar": "رويترز",
-          "en": "A US judge blocks the Trump administration from accelerating immigration appeals.",
+          "en": "US President Donald Trump says he will veto an extension of surveillance powers and demands passage of the SAVE America Act.",
           "src_en": "Reuters"
         },
         {
-          "ar": "مقتل 4 جنود وإصابة ضابط في اشتباك مع مسلحين شمالي نيجيريا.",
+          "ar": "امرأة تقاضي شركة «سبيس إكس» التابعة لإيلون ماسك بسبب نصائح قدمها روبوت الدردشة «غروك» وأدت إلى انتحار ابنها.",
+          "src_ar": "رويترز",
+          "en": "A woman sues Elon Musk's SpaceX over advice from the Grok chatbot that led to her son's suicide.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أنصار رئيسة تنزانيا سامية حسن يطالبون بتغيير الدستور لتمديد مدة الرئاسة إلى 7 سنوات.",
           "src_ar": "الجزيرة",
-          "en": "Four soldiers are killed and an officer is wounded in a clash with militants in northern Nigeria.",
+          "en": "Supporters of Tanzanian President Samia Hassan demand a constitutional change to extend the presidential term to seven years.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بنك اليابان يرفع سعر الفائدة الرئيسي إلى أعلى مستوى له منذ 31 عاماً.",
+          "ar": "أسعار النفط تتراجع على نحو طفيف في تعاملات الجمعة، لكنها تتجه للارتفاع بنحو 5% خلال الأسبوع، مع تداول خام برنت دون 112 دولاراً للبرميل وخام غرب تكساس الوسيط عند 106 دولارات.",
           "src_ar": "CNBC عربية",
-          "en": "The Bank of Japan raises its main interest rate to its highest level in 31 years.",
+          "en": "Oil prices fall slightly in Friday trading but are heading for a rise of about 5% over the week, with Brent trading below $112 a barrel and US West Texas Intermediate at $106.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الحكومة الأميركية تتحرك لحظر واردات السيارات والشاحنات الخفيفة المصنوعة في الصين لطراز عام 2027، وفق بريد إلكتروني اطلعت عليه رويترز.",
-          "src_ar": "رويترز",
-          "en": "The US government is moving to ban imports of Chinese-made cars and light trucks for the 2027 model year, according to an email seen by Reuters.",
-          "src_en": "Reuters"
+          "ar": "مبيعات العقارات في دبي تقفز 35% خلال أسبوع.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Real-estate sales in Dubai jump 35% in a week.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "الهيئة الاتحادية للضرائب تطرح مزايا «نظام المدفوعات الآلية» لأداء الضريبة عن طريق المنصة الرقمية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The Federal Tax Authority presents the benefits of its 'automated payments system' for paying tax through the digital platform.",
-          "src_en": "Emirates Today"
+          "ar": "أسهم الإمارات تتباين في ختام تعاملات الجمعة، ومؤشر دبي يرتفع بنحو 0.3%.",
+          "src_ar": "CNBC عربية",
+          "en": "UAE shares are mixed at the close of Friday trading, with Dubai's index rising by about 0.3%.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لاعب الشطرنج غوكيش يحذف منشوراً غامضاً، وغيابه عن بطولة العالم للشطرنج السريع والخاطف يثير تكهنات بشأن مستقبله.",
-          "src_ar": "Gulf News",
-          "en": "Chess player Gukesh deletes a cryptic post, as his absence from the FIDE World Rapid and Blitz Championship ignites speculation about his future.",
-          "src_en": "Gulf News"
+          "ar": "الاتحاد الدولي لكرة القدم «فيفا» ومجلس الاتحاد الدولي لكرة القدم «إيفاب» يدرسان إجراءات لمواجهة الحرارة في كأس العالم 2026.",
+          "src_ar": "رويترز",
+          "en": "FIFA and the International Football Association Board (IFAB) are exploring measures to combat heat at the 2026 World Cup.",
+          "src_en": "Reuters"
         }
       ]
     }
