@@ -1,38 +1,50 @@
 {
-  "id": "2026-12-18T12:00",
+  "id": "2026-12-18T13:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حمدان بن محمد يصدر قراراً بتشكيل مجلس إدارة مؤسسة الأوقاف وإدارة أموال القصّر في دبي، برئاسة عيسى عبد الله أحمد الغرير.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Hamdan bin Mohammed issues a resolution forming the Board of Directors of the Endowment and Minors' Trust Foundation in Dubai (Awqaf Dubai), chaired by Essa Abdullah Ahmed Al Ghurair.",
-          "src_en": "Dubai Media Office"
+          "ar": "وجّه وزير الموارد المائية والري المصري هاني سويلم باتخاذ إجراءات عاجلة لمراجعة منظومة استخدام المياه الجوفية بمنطقة غرب الموهوب بمركز الداخلة في الوادي الجديد، وتطبيق القانون على المخالفين، عقب النتائج الأولية لمعاينة لجنة فنية مشتركة ظاهرة الهبوط الأرضي.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Minister of Water Resources and Irrigation Hani Sweilam directed urgent measures to review the groundwater use system in the West Al-Mawhoub area of Dakhla, New Valley, and to enforce the law against violators, following the preliminary findings of a joint technical committee's inspection of land subsidence.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "3.8 مليارات درهم للدعم الاجتماعي، و5 توصيات للاستقرار الأسري.",
-          "src_ar": "الإمارات اليوم",
-          "en": "AED 3.8 billion for social support, and five recommendations for family stability.",
-          "src_en": "Emirates Today"
+          "ar": "فكك الجهاز الوطني لمكافحة المخدرات في الإمارات، بإشراف النيابة العامة الاتحادية، شبكة إجرامية دولية للاتجار بالمخدرات وغسل الأموال تضم 39 متهماً.",
+          "src_ar": "وكالة أنباء الإمارات والإمارات اليوم",
+          "en": "The UAE's National Anti-Narcotics Agency, under the supervision of the Federal Public Prosecution, dismantled an international criminal network involved in drug trafficking and money laundering comprising 39 accused.",
+          "src_en": "WAM and Emirates Today"
         },
         {
-          "ar": "وزارة الدفاع الإسرائيلية تعلن اختبار نظام دفع صاروخي في قاعدة عسكرية وسط البلاد.",
-          "src_ar": "الجزيرة",
-          "en": "Israel's Ministry of Defense announces a test of a rocket propulsion system at a military base in the centre of the country.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلنت وزارة الصحة في غزة وفاة الرضيعة رجاء أبو حطب، البالغة من العمر 33 يوماً، جراء البرد الشديد بعد 6 أيام في العناية المركزة، ليرتفع عدد وفيات الأطفال بسبب البرد في القطاع منذ بداية الشتاء الحالي إلى 3 أطفال.",
+          "src_ar": "الجزيرة ومركز الأخبار",
+          "en": "Gaza's Health Ministry announced the death of 33-day-old infant Raja Abu Hatab from severe cold after six days in intensive care, raising the number of child deaths from cold in the Strip since the start of the current winter to three.",
+          "src_en": "Al Jazeera and News Center"
         },
         {
-          "ar": "قوات الأمن العراقية تدخل منطقة جرف الصخر في العراق.",
+          "ar": "ارتفع عدد قتلى انفجار منجم فحم في الهند إلى 42 شخصاً، مع تضاؤل الآمال في العثور على عمال محاصرين أحياء.",
+          "src_ar": "رويترز ومركز الأخبار",
+          "en": "The death toll from a coal mine blast in India rose to 42, with hopes fading of finding trapped workers alive.",
+          "src_en": "Reuters and News Center"
+        },
+        {
+          "ar": "غرق 14 مهاجراً إثر تحطم قارب قبالة جزيرة لامبيدوزا الإيطالية.",
+          "src_ar": "سكاي نيوز عربية نقلاً عن وكالة فرانس برس",
+          "en": "Fourteen migrants drowned after a boat wrecked off the Italian island of Lampedusa.",
+          "src_en": "Sky News Arabia citing AFP"
+        },
+        {
+          "ar": "بدأت قوات الأمن العراقية إزالة رايات حزب الله العراقي من منطقة جرف الصخر، بعد خروج عناصر الكتائب من المنطقة.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Iraqi security forces enter the Jurf al-Sakhr area in Iraq.",
+          "en": "Iraqi security forces began removing Iraqi Hezbollah flags from the Jurf al-Sakhr area after Kataib members left the area.",
           "src_en": "Sky News Arabia"
         }
       ]
@@ -42,10 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بيانات رسمية تظهر ارتفاع معدل التضخم السنوي في إيران إلى 39.2% في نوفمبر، وتراجع النمو الاقتصادي مع انكماش القطاع غير النفطي، وسط تداعيات الحرب مع إسرائيل في يونيو والعقوبات الأميركية.",
-          "src_ar": "العربية أعمال",
-          "en": "Official data show Iran's annual inflation rate rose to 39.2% in November, while economic growth declined as the non-oil sector contracted, amid the fallout from the June war with Israel and US sanctions.",
-          "src_en": "Al Arabiya Business"
+          "ar": "تراجع المؤشر الرئيسي للبورصة المصرية 1.3% خلال تعاملات الأسبوع ليغلق عند 50,029 نقطة، وهبط المؤشر السبعيني 6.3% إلى 15,981 نقطة، والمؤشر المئوي 5.6% إلى 21,518 نقطة.",
+          "src_ar": "العربية مصر",
+          "en": "The Egyptian stock exchange's main index fell 1.3% during the week's trading to close at 50,029 points, while the EGX70 fell 6.3% to 15,981 points and the EGX100 fell 5.6% to 21,518 points.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "تستهدف شركة هواوي الصينية شحن أكثر من مليوني شريحة ذكاء اصطناعي في عام 2027، في إطار سعيها لانتزاع حصة سوقية من منافستها الأميركية إنفيديا.",
+          "src_ar": "العربية أعمال نقلاً عن رويترز وCNBC عربية",
+          "en": "Chinese company Huawei aims to ship more than two million AI chips in 2027 as it seeks to take market share from its US rival Nvidia.",
+          "src_en": "Al Arabiya Business citing Reuters and CNBC Arabia"
+        },
+        {
+          "ar": "ارتفع الين الياباني متعافياً من أدنى مستوى في أربعة أشهر بعد رفع بنك اليابان المركزي أسعار الفائدة إلى أعلى مستوى منذ عام 1995، وصعد إلى 160.75 ين للدولار.",
+          "src_ar": "العربية أعمال ورويترز",
+          "en": "The Japanese yen rose, recovering from a four-month low after the Bank of Japan raised interest rates to their highest level since 1995, climbing to 160.75 yen per dollar.",
+          "src_en": "Al Arabiya Business and Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "نصف نهائي كأس الرابطة الإنجليزية: إيفرتون في مواجهة مانشستر سيتي، وليفربول في مواجهة كريستال بالاس.",
+          "src_ar": "في الجول",
+          "en": "English League Cup semi-finals: Everton face Manchester City, and Liverpool face Crystal Palace.",
+          "src_en": "FilGoal"
         }
       ]
     }
