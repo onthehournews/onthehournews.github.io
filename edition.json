@@ -1,44 +1,50 @@
 {
-  "id": "2026-12-18T06:00",
+  "id": "2026-12-18T07:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مصر وفلسطين توقعان مذكرة تفاهم لتدريب عناصر الشرطة الفلسطينية في الأكاديمية المصرية، في خطوة تستهدف إعداد قوة أمنية فلسطينية مهنية ضمن الترتيبات المرتبطة بتنفيذ خطة ترمب.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt and Palestine sign a memorandum of understanding to train Palestinian police personnel at the Egyptian academy, in a step aimed at preparing a professional Palestinian security force under arrangements linked to implementing Trump's plan.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "متابعة ميدانية لتفاصيل حادث التسرب من خط الغاز الرئيسي المغذي لمحطات الكهرباء والماء في قطر.",
+          "ar": "الرئيس الأميركي دونالد ترمب يقول إن بلاده ترغب في إعادة فتح مضيق هرمز وتعمل على ذلك، ويعتقد أن المضيق سيُفتح خلال فترة قصيرة جداً.",
           "src_ar": "الجزيرة",
-          "en": "Field follow-up on the details of the leak incident from the main gas pipeline feeding power and water stations in Qatar.",
+          "en": "US President Donald Trump says his country wants to reopen the Strait of Hormuz and is working on it, and believes the strait will be opened within a very short period.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دبي تخفض حد السرعة على طريق رئيسي من 100 إلى 80 كيلومتراً في الساعة، وفق هيئة الطرق والمواصلات.",
+          "ar": "مسؤول إيراني يقول إن طهران ستواصل السعي إلى حل دبلوماسي مع واشنطن.",
+          "src_ar": "رويترز العربية",
+          "en": "An Iranian official says Tehran will continue to pursue a diplomatic solution with Washington.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن إسرائيل لا تتوقف عن توسيع نطاق عدوانها ضد إيران وتهدد باستخدام سلاح غير تقليدي، معتبراً أن هذا التهديد يشكل جريمة حرب.",
+          "src_ar": "الجزيرة",
+          "en": "Iranian Foreign Minister Abbas Araghchi says Israel keeps expanding the scope of its aggression against Iran and threatens to use an unconventional weapon, considering that threat a war crime.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "هيئة الطرق والمواصلات في دبي تعلن إغلاقات رئيسية للطرق وتحويلات مرورية وأياماً لمواقف مجانية بمناسبة ليلة رأس السنة.",
           "src_ar": "Gulf News",
-          "en": "Dubai cuts the speed limit on a key road from 100km/h to 80km/h, according to the RTA.",
+          "en": "Dubai's Roads and Transport Authority announces major road closures, traffic diversions and free parking days for New Year's Eve.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "المتحدث باسم لجنة طوارئ الشتاء في غزة يقول إن أكثر من 1.5 مليون فلسطيني يعانون كارثة إنسانية.",
-          "src_ar": "الجزيرة",
-          "en": "The spokesman for Gaza's winter emergency committee says more than 1.5 million Palestinians are suffering a humanitarian catastrophe.",
-          "src_en": "Al Jazeera"
+          "ar": "مجلس الشيوخ الأميركي يقر مشروع قانون لتمويل الحكومة بقيمة 1.15 تريليون دولار، بما يجنّب إغلاقاً حكومياً.",
+          "src_ar": "رويترز",
+          "en": "The US Senate passes a $1.15 trillion government funding bill, averting a government shutdown.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "إدارة ترمب تعتزم الإفراج عن بعض ملفات إبستين يوم الجمعة.",
+          "ar": "مبعوث الرئيس ترمب الخاص ستيف ويتكوف يماطل في تصنيفات الاحتجاز التعسفي لأميركيين في روسيا، وهي خطوة أساسية لدفع الحكومة الأميركية إلى السعي لإطلاق سراحهم، بحسب مصادر.",
           "src_ar": "رويترز",
-          "en": "The Trump administration is expected to release some Epstein files on Friday.",
+          "en": "President Trump's special envoy Steve Witkoff has been stalling wrongful detention designations for Americans in Russia, a key step in getting the US government to fight for their release, according to sources.",
           "src_en": "Reuters"
         }
       ]
@@ -48,28 +54,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الناتج المحلي الإجمالي الإيراني ينكمش بنسبة 10.8% خلال الفترة من مارس حتى نهاية سبتمبر شاملاً النفط، مقابل 4% باستثناء النفط، وفق ما نقله التلفزيون الرسمي الإيراني عن مركز الإحصاء.",
+          "ar": "أسعار الذهب تنخفض اليوم الجمعة وسط ارتفاع الدولار، إذ تراجع الذهب في المعاملات الفورية بنسبة 0.2% إلى 3686.95 دولار للأونصة في بداية التعاملات الآسيوية، فيما هبطت الفضة بنسبة 0.5% إلى 43.18 دولار للأونصة.",
           "src_ar": "CNBC عربية",
-          "en": "Iran's gross domestic product contracted by 10.8% from March to the end of September including oil, compared with 4% excluding oil, according to official Iranian television citing the statistics centre.",
+          "en": "Gold prices fall on Friday amid a stronger dollar, with spot gold down 0.2% to $3,686.95 an ounce at the start of Asian trading, while silver drops 0.5% to $43.18 an ounce.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أسعار النحاس تتجاوز 12 ألف دولار للطن في أكبر مكسب يومي هذا الشهر، وعقد كومكس الأكثر نشاطاً لتسليم مارس عند 12,086 دولاراً للطن مرتفعاً 2.9%، والنحاس لأجل ثلاثة أشهر في بورصة لندن عند 12,010 دولارات للطن مرتفعاً 3.2%.",
+          "ar": "الاقتصاد الكندي يفقد 71,500 وظيفة في ديسمبر، ومعدل البطالة يرتفع إلى 9.3%.",
+          "src_ar": "رويترز",
+          "en": "Canada's economy loses 71,500 jobs in December, and the unemployment rate rises to 9.3%.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "شركة FedEx ترفع توقعاتها للعام المالي بأكمله بعد أن تجاوزت نتائجها في الربع الثاني التوقعات، رغم ارتفاع التكاليف المرتبطة بصيانة أسطول طائرات MD-11 وتعطل الشحنات.",
           "src_ar": "CNBC عربية",
-          "en": "Copper prices exceed $12,000 a tonne in the biggest daily gain this month, with the most active Comex contract for March delivery at $12,086 a tonne, up 2.9%, and three-month copper on the London Metal Exchange at $12,010 a tonne, up 3.2%.",
+          "en": "FedEx raises its full fiscal-year forecast after its second-quarter results beat expectations, despite higher costs linked to MD-11 fleet maintenance and shipment disruption.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أسهم البنوك الأميركية تتعرض لأسوأ موجة تراجع منذ عقود مع تزايد المخاطر.",
-          "src_ar": "رويترز",
-          "en": "US bank stocks endure their worst rout in decades as pitfalls multiply.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أسهم إنفيديا تقفز مع دفاع لوتنيك عن ضوابط رقائق الصين.",
-          "src_ar": "رويترز",
-          "en": "Nvidia shares jump as Lutnick defends China chip controls.",
-          "src_en": "Reuters"
+          "ar": "ست محطات كهرباء متنقلة لتسريع تشغيل مراكز بيانات «هيوماين» في السعودية.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Six mobile power stations to speed up the operation of Humain data centres in Saudi Arabia.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     }
