@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-18T09:00",
+  "id": "2026-12-18T10:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزارة الخزانة الأميركية تفرض عقوبات جديدة على شبكات مالية مرتبطة بإيران.",
-          "src_ar": "الجزيرة",
-          "en": "The US Treasury imposes new sanctions on financial networks linked to Iran.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "المشرف العام على منظمة الحج الإيرانية يقول إن عدداً من الحجاج الإيرانيين تعرضوا للإهانة والضرب والاعتقال في السعودية.",
-          "src_ar": "الجزيرة",
-          "en": "The head of Iran's Hajj organisation says a number of Iranian pilgrims were insulted, beaten and arrested in Saudi Arabia.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رئيس الوزراء الإسرائيلي بنيامين نتنياهو يقول إنه لا يتصور أن تصل إسرائيل إلى مرحلة تتوقف فيها عن القيام بعمليات عسكرية، وإنها ستظل بحاجة إلى ذلك في السنوات المقبلة.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli Prime Minister Benjamin Netanyahu says he does not envisage Israel reaching a stage where it stops carrying out military operations, and that it will still need to do so in the coming years.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إنه سيستخدم حق النقض ضد تمديد صلاحيات المراقبة، ويطالب بإقرار قانون «SAVE America».",
+          "ar": "ميليباند البريطاني يزور برلين لإجراء محادثات بشأن إيران.",
           "src_ar": "رويترز",
-          "en": "US President Donald Trump says he will veto an extension of surveillance powers and demands passage of the SAVE America Act.",
+          "en": "Britain's Miliband visits Berlin for talks on Iran.",
           "src_en": "Reuters"
         },
         {
-          "ar": "امرأة تقاضي شركة «سبيس إكس» التابعة لإيلون ماسك بسبب نصائح قدمها روبوت الدردشة «غروك» وأدت إلى انتحار ابنها.",
-          "src_ar": "رويترز",
-          "en": "A woman sues Elon Musk's SpaceX over advice from the Grok chatbot that led to her son's suicide.",
-          "src_en": "Reuters"
+          "ar": "حاملو الإقامة الذهبية في دبي يمكنهم الآن الحصول على تصريح الدخول الإماراتي الجديد لمدة 5 سنوات لأقاربهم.",
+          "src_ar": "غلف نيوز",
+          "en": "Golden visa holders in Dubai can now obtain the UAE's new five-year entry permit for their relatives.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "أنصار رئيسة تنزانيا سامية حسن يطالبون بتغيير الدستور لتمديد مدة الرئاسة إلى 7 سنوات.",
+          "ar": "الرئيس التركي رجب طيب أردوغان يقول إن إسرائيل تسعى للاستيلاء على أراضٍ في سوريا ولبنان وضمها إلى أراضيها.",
+          "src_ar": "CNBC عربية",
+          "en": "Turkish President Recep Tayyip Erdogan says Israel seeks to seize land in Syria and Lebanon and annex it to its territory.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "المنظمة الدولية للهجرة تقول إن حركة النزوح ارتفعت بشكل كبير جراء تصاعد الصراع على الساحل الغربي لليمن.",
           "src_ar": "الجزيرة",
-          "en": "Supporters of Tanzanian President Samia Hassan demand a constitutional change to extend the presidential term to seven years.",
+          "en": "The International Organization for Migration says displacement has risen sharply due to the escalating conflict on Yemen's west coast.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قاضٍ أميركي يرفض الطعن في رسم الرئيس دونالد ترمب البالغ 100 ألف دولار على تأشيرات H-1B الجديدة.",
+          "src_ar": "رويترز",
+          "en": "A US judge tosses a challenge to President Donald Trump's $100,000 fee for new H-1B visas.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,34 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار النفط تتراجع على نحو طفيف في تعاملات الجمعة، لكنها تتجه للارتفاع بنحو 5% خلال الأسبوع، مع تداول خام برنت دون 112 دولاراً للبرميل وخام غرب تكساس الوسيط عند 106 دولارات.",
-          "src_ar": "CNBC عربية",
-          "en": "Oil prices fall slightly in Friday trading but are heading for a rise of about 5% over the week, with Brent trading below $112 a barrel and US West Texas Intermediate at $106.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "مبيعات العقارات في دبي تقفز 35% خلال أسبوع.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Real-estate sales in Dubai jump 35% in a week.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "أسهم الإمارات تتباين في ختام تعاملات الجمعة، ومؤشر دبي يرتفع بنحو 0.3%.",
-          "src_ar": "CNBC عربية",
-          "en": "UAE shares are mixed at the close of Friday trading, with Dubai's index rising by about 0.3%.",
-          "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "الاتحاد الدولي لكرة القدم «فيفا» ومجلس الاتحاد الدولي لكرة القدم «إيفاب» يدرسان إجراءات لمواجهة الحرارة في كأس العالم 2026.",
+          "ar": "الأسهم الآسيوية ترتفع بعد صعود أسهم التكنولوجيا الأميركية، والين يستقر مع رفع بنك اليابان المركزي أسعار الفائدة.",
           "src_ar": "رويترز",
-          "en": "FIFA and the International Football Association Board (IFAB) are exploring measures to combat heat at the 2026 World Cup.",
+          "en": "Asian stocks rise after a US tech rally, and the yen is steady as the Bank of Japan hikes rates.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "غولدمان ساكس يتوقع أن تظل تكاليف الشحن مرتفعة لحين انتهاء الحرب في المنطقة، مرجعاً ذلك إلى عمليات التحميل من ناقلة لأخرى والحصار المفروض على أسطول ناقلات النفط.",
+          "src_ar": "CNBC عربية",
+          "en": "Goldman Sachs expects shipping costs to stay high until the war in the region ends, attributing this to ship-to-ship transfers and the blockade imposed on the oil tanker fleet.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أبرز 3 شركات مصرية في قوائم الأعلى قيمة عالمياً، وأوراسكوم كونستراكشون في الصدارة.",
+          "src_ar": "الشرق - مصر",
+          "en": "The top three Egyptian companies in the global highest-value rankings, with Orascom Construction in the lead.",
+          "src_en": "Asharq News Egypt"
+        },
+        {
+          "ar": "عملاق تجزئة إماراتي يطلق علامة جديدة ويستثمر 100 مليون درهم في وجهة رئيسية على الواجهة البحرية.",
+          "src_ar": "غلف نيوز",
+          "en": "A UAE retail giant launches a new brand and invests Dh100 million in a flagship waterfront destination.",
+          "src_en": "Gulf News"
         }
       ]
     }
