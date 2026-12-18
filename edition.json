@@ -1,56 +1,44 @@
 {
-  "id": "2026-12-18T15:00",
+  "id": "2026-12-18T16:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "لقي ثلاثة أشقاء مصرعهم في انهيار منزل أثناء نوم ساكنيه في صعيد مصر.",
-          "src_ar": "العربية مصر",
-          "en": "Three siblings were killed when a house collapsed while its occupants were asleep in Upper Egypt.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال رئيس الوزراء الإسرائيلي بنيامين نتنياهو إن إسرائيل لن تسمح لإيران بإعادة بناء برنامجها النووي.",
+          "ar": "يصوّت مجلس النواب الأميركي على قرار ينهي الحرب على إيران.",
           "src_ar": "الجزيرة",
-          "en": "Israeli Prime Minister Benjamin Netanyahu said Israel will not allow Iran to rebuild its nuclear programme.",
+          "en": "The US House of Representatives is voting on a resolution to end the war on Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ذكرت القناة 12 الإسرائيلية أن نتنياهو سيغادر إلى واشنطن يوم 27 ديسمبر الحالي للقاء الرئيس الأميركي دونالد ترمب.",
-          "src_ar": "سكاي نيوز عربية والجزيرة عاجل نقلاً عن القناة 12 الإسرائيلية",
-          "en": "Israel's Channel 12 reported that Netanyahu will travel to Washington on 27 December to meet US President Donald Trump.",
-          "src_en": "Sky News Arabia Breaking and Al Jazeera Breaking citing Israel's Channel 12"
-        },
-        {
-          "ar": "أصدر الشيخ حمدان بن محمد قراراً بتشكيل مجلس إدارة مؤسسة الأوقاف وإدارة أموال القُصّر في دبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Sheikh Hamdan bin Mohammed issued a decision forming the board of directors of Dubai's Awqaf and Minors Affairs Foundation.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قالت الخارجية الفلسطينية إن استمرار سياسة الاعتقالات التعسفية وهدم المنازل في الضفة الغربية سيؤجج الأوضاع ويقوض فرص الاستقرار.",
+          "ar": "سقط قتلى في انهيار أرضي في مقاطعة أسينسيون جنوب شرق العاصمة البيروفية ليما، وسط استمرار جهود فرق الإنقاذ.",
           "src_ar": "الجزيرة",
-          "en": "The Palestinian Foreign Ministry said the continued policy of arbitrary arrests and home demolitions in the West Bank will inflame the situation and undermine prospects for stability.",
+          "en": "People were killed in a landslide in Ascension province, southeast of the Peruvian capital Lima, as rescue teams continued their efforts.",
           "src_en": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "لمّح البنك المركزي المصري إلى أن رفع الفائدة في أكتوبر يكفي لكبح التضخم.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt's central bank hinted that the October interest-rate hike is enough to curb inflation.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قالت حركة حماس إن رفض إسرائيل إدخال الخيام والبيوت المتنقلة إلى غزة يفاقم معاناة أكثر من 1.4 مليون نازح.",
+          "ar": "تجاوزت سرقات العملات الرقمية 10 مليارات دولار إثر اختراق منصة «باينانس».",
           "src_ar": "الجزيرة",
-          "en": "Hamas said Israel's refusal to allow tents and mobile homes into Gaza is worsening the suffering of more than 1.4 million displaced people.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "شهدت المملكة المتحدة استنفاراً أمنياً عقب تهديدات إلكترونية باستهداف 40 مسجداً ومقراً ومدرسة دينية.",
-          "src_ar": "الجزيرة",
-          "en": "The United Kingdom saw a security alert following online threats targeting 40 mosques, headquarters and religious schools.",
+          "en": "Cryptocurrency thefts have exceeded $10 billion following the hacking of the Binance platform.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,10 +48,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن منظمون أن دورة الألعاب الأولمبية في لوس أنجلوس 2028 ستنطلق بمباراة ضمن دور المجموعات لمسابقة كرة القدم للرجال.",
-          "src_ar": "رويترز العربية",
-          "en": "Organisers announced that the Los Angeles 2028 Olympic Games will open with a men's football group-stage match.",
-          "src_en": "Reuters Arabic"
+          "ar": "ضمّ نادي نيس محمد عبد المنعم إلى قائمته لمواجهة تولوز في كأس فرنسا.",
+          "src_ar": "في الجول",
+          "en": "Nice have included Mohamed Abdelmonem in their squad to face Toulouse in the French Cup.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "طلب النادي المصري ضم موري توريه من غزل المحلة.",
+          "src_ar": "في الجول",
+          "en": "Al Masry have asked to sign Mori Toure from Ghazl El Mahalla.",
+          "src_en": "FilGoal"
         }
       ]
     }
