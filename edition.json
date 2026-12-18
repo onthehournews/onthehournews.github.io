@@ -1,45 +1,39 @@
 {
-  "id": "2026-12-18T10:00",
+  "id": "2026-12-18T11:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ميليباند البريطاني يزور برلين لإجراء محادثات بشأن إيران.",
-          "src_ar": "رويترز",
-          "en": "Britain's Miliband visits Berlin for talks on Iran.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "حاملو الإقامة الذهبية في دبي يمكنهم الآن الحصول على تصريح الدخول الإماراتي الجديد لمدة 5 سنوات لأقاربهم.",
-          "src_ar": "غلف نيوز",
-          "en": "Golden visa holders in Dubai can now obtain the UAE's new five-year entry permit for their relatives.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "الرئيس التركي رجب طيب أردوغان يقول إن إسرائيل تسعى للاستيلاء على أراضٍ في سوريا ولبنان وضمها إلى أراضيها.",
-          "src_ar": "CNBC عربية",
-          "en": "Turkish President Recep Tayyip Erdogan says Israel seeks to seize land in Syria and Lebanon and annex it to its territory.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "المنظمة الدولية للهجرة تقول إن حركة النزوح ارتفعت بشكل كبير جراء تصاعد الصراع على الساحل الغربي لليمن.",
+          "ar": "اتفاقية مع مصر لتدريب شرطة غزة، ومكتب الإعلام الحكومي يعلن تضرر أكثر من 160 ألف خيمة جراء المنخفضات الجوية.",
           "src_ar": "الجزيرة",
-          "en": "The International Organization for Migration says displacement has risen sharply due to the escalating conflict on Yemen's west coast.",
+          "en": "An agreement with Egypt to train Gaza police, and the government media office announces that more than 160,000 tents have been damaged by weather depressions.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قاضٍ أميركي يرفض الطعن في رسم الرئيس دونالد ترمب البالغ 100 ألف دولار على تأشيرات H-1B الجديدة.",
-          "src_ar": "رويترز",
-          "en": "A US judge tosses a challenge to President Donald Trump's $100,000 fee for new H-1B visas.",
-          "src_en": "Reuters"
+          "ar": "رئيس الوزراء القطري يقول إن قطر واصلت وساطتها بين واشنطن وطهران بعد الحرب الأميركية الإسرائيلية على إيران في يونيو الماضي.",
+          "src_ar": "الجزيرة",
+          "en": "Qatar's prime minister says Qatar continued its mediation between Washington and Tehran after the US-Israeli war on Iran last June.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "محمد بن راشد يهنئ أمير قطر وشعبها باليوم الوطني، داعياً الله أن يديم على قطر أمنها واستقرارها وازدهارها.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Mohammed bin Rashid congratulates the Emir of Qatar and its people on National Day, praying that God preserve Qatar's security, stability and prosperity.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "الفيضانات تغمر أجزاء من بلدة ناناوا في باراغواي وتتسبب في خسائر في الممتلكات وسط تحذيرات من استمرارها.",
+          "src_ar": "الجزيرة",
+          "en": "Floods inundate parts of the town of Nanawa in Paraguay and cause property losses amid warnings they will continue.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,28 +42,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الأسهم الآسيوية ترتفع بعد صعود أسهم التكنولوجيا الأميركية، والين يستقر مع رفع بنك اليابان المركزي أسعار الفائدة.",
-          "src_ar": "رويترز",
-          "en": "Asian stocks rise after a US tech rally, and the yen is steady as the Bank of Japan hikes rates.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "غولدمان ساكس يتوقع أن تظل تكاليف الشحن مرتفعة لحين انتهاء الحرب في المنطقة، مرجعاً ذلك إلى عمليات التحميل من ناقلة لأخرى والحصار المفروض على أسطول ناقلات النفط.",
+          "ar": "تبخر 64 مليار دولار من أسهم الدفاع الأميركية في 3 جلسات، وأسهم لوكهيد مارتن تتراجع إلى أقل مستوى في 3 أسابيع، وإخفاق تمرير مشروع قانون سياسة الدفاع بقيمة 1.15 تريليون دولار في مجلس النواب الأميركي.",
           "src_ar": "CNBC عربية",
-          "en": "Goldman Sachs expects shipping costs to stay high until the war in the region ends, attributing this to ship-to-ship transfers and the blockade imposed on the oil tanker fleet.",
+          "en": "$64 billion evaporates from US defence stocks in three sessions, Lockheed Martin shares fall to their lowest level in three weeks, and a $1.15 trillion defence policy bill fails to pass in the US House of Representatives.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أبرز 3 شركات مصرية في قوائم الأعلى قيمة عالمياً، وأوراسكوم كونستراكشون في الصدارة.",
-          "src_ar": "الشرق - مصر",
-          "en": "The top three Egyptian companies in the global highest-value rankings, with Orascom Construction in the lead.",
-          "src_en": "Asharq News Egypt"
+          "ar": "شركة «كاتل» الصينية تقاضي شركة أميركية تتهمها بقرصنة أسرار تجارية.",
+          "src_ar": "CNBC عربية",
+          "en": "Chinese company CATL sues a US company it accuses of pirating trade secrets.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "عملاق تجزئة إماراتي يطلق علامة جديدة ويستثمر 100 مليون درهم في وجهة رئيسية على الواجهة البحرية.",
-          "src_ar": "غلف نيوز",
-          "en": "A UAE retail giant launches a new brand and invests Dh100 million in a flagship waterfront destination.",
-          "src_en": "Gulf News"
+          "ar": "إيلون ماسك يقول إن «سبيس إكس» وهو سيتبرعان بأسهم إضافية شهرياً.",
+          "src_ar": "رويترز",
+          "en": "Elon Musk says SpaceX and he will donate incremental shares monthly.",
+          "src_en": "Reuters"
         }
       ]
     }
