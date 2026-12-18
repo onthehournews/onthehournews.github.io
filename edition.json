@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-18T07:00",
+  "id": "2026-12-18T08:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الرئيس الأميركي دونالد ترمب يقول إن بلاده ترغب في إعادة فتح مضيق هرمز وتعمل على ذلك، ويعتقد أن المضيق سيُفتح خلال فترة قصيرة جداً.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump says his country wants to reopen the Strait of Hormuz and is working on it, and believes the strait will be opened within a very short period.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "مسؤول إيراني يقول إن طهران ستواصل السعي إلى حل دبلوماسي مع واشنطن.",
-          "src_ar": "رويترز العربية",
-          "en": "An Iranian official says Tehran will continue to pursue a diplomatic solution with Washington.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن إسرائيل لا تتوقف عن توسيع نطاق عدوانها ضد إيران وتهدد باستخدام سلاح غير تقليدي، معتبراً أن هذا التهديد يشكل جريمة حرب.",
-          "src_ar": "الجزيرة",
-          "en": "Iranian Foreign Minister Abbas Araghchi says Israel keeps expanding the scope of its aggression against Iran and threatens to use an unconventional weapon, considering that threat a war crime.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "هيئة الطرق والمواصلات في دبي تعلن إغلاقات رئيسية للطرق وتحويلات مرورية وأياماً لمواقف مجانية بمناسبة ليلة رأس السنة.",
+          "ar": "المركز الوطني للأرصاد يحذر من أمطار وعواصف رعدية وبَرَد تضرب عدة مناطق في الإمارات خلال عطلة نهاية الأسبوع.",
           "src_ar": "Gulf News",
-          "en": "Dubai's Roads and Transport Authority announces major road closures, traffic diversions and free parking days for New Year's Eve.",
+          "en": "The National Center of Meteorology warns that rain, thunderstorms and hail will hit several areas in the UAE this weekend.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "مجلس الشيوخ الأميركي يقر مشروع قانون لتمويل الحكومة بقيمة 1.15 تريليون دولار، بما يجنّب إغلاقاً حكومياً.",
+          "ar": "نقل رجل يزن 200 كيلوغرام جواً من رأس الخيمة إلى دبي لتلقي علاج عاجل.",
+          "src_ar": "Gulf News",
+          "en": "A 200kg man is flown from Ras Al Khaimah to Dubai for urgent treatment.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "شراكة وهمية في محل خياطة تكلف امرأة 47.9 ألف درهم.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A fake partnership in a tailor shop costs a woman AED 47,900.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "الرئيس الأوكراني فولوديمير زيلينسكي يقول إن رئيس وزراء إسرائيل يعرف كيف يتعامل مع الرئيس الروسي فلاديمير بوتين.",
+          "src_ar": "رويترز العربية",
+          "en": "Ukrainian President Volodymyr Zelenskyy says Israel's prime minister knows how to deal with Russian President Vladimir Putin.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قاضٍ أميركي يوقف إدارة الرئيس دونالد ترمب عن تسريع طعون الهجرة.",
           "src_ar": "رويترز",
-          "en": "The US Senate passes a $1.15 trillion government funding bill, averting a government shutdown.",
+          "en": "A US judge blocks the Trump administration from accelerating immigration appeals.",
           "src_en": "Reuters"
         },
         {
-          "ar": "مبعوث الرئيس ترمب الخاص ستيف ويتكوف يماطل في تصنيفات الاحتجاز التعسفي لأميركيين في روسيا، وهي خطوة أساسية لدفع الحكومة الأميركية إلى السعي لإطلاق سراحهم، بحسب مصادر.",
-          "src_ar": "رويترز",
-          "en": "President Trump's special envoy Steve Witkoff has been stalling wrongful detention designations for Americans in Russia, a key step in getting the US government to fight for their release, according to sources.",
-          "src_en": "Reuters"
+          "ar": "مقتل 4 جنود وإصابة ضابط في اشتباك مع مسلحين شمالي نيجيريا.",
+          "src_ar": "الجزيرة",
+          "en": "Four soldiers are killed and an officer is wounded in a clash with militants in northern Nigeria.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,28 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أسعار الذهب تنخفض اليوم الجمعة وسط ارتفاع الدولار، إذ تراجع الذهب في المعاملات الفورية بنسبة 0.2% إلى 3686.95 دولار للأونصة في بداية التعاملات الآسيوية، فيما هبطت الفضة بنسبة 0.5% إلى 43.18 دولار للأونصة.",
+          "ar": "بنك اليابان يرفع سعر الفائدة الرئيسي إلى أعلى مستوى له منذ 31 عاماً.",
           "src_ar": "CNBC عربية",
-          "en": "Gold prices fall on Friday amid a stronger dollar, with spot gold down 0.2% to $3,686.95 an ounce at the start of Asian trading, while silver drops 0.5% to $43.18 an ounce.",
+          "en": "The Bank of Japan raises its main interest rate to its highest level in 31 years.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "الاقتصاد الكندي يفقد 71,500 وظيفة في ديسمبر، ومعدل البطالة يرتفع إلى 9.3%.",
+          "ar": "الحكومة الأميركية تتحرك لحظر واردات السيارات والشاحنات الخفيفة المصنوعة في الصين لطراز عام 2027، وفق بريد إلكتروني اطلعت عليه رويترز.",
           "src_ar": "رويترز",
-          "en": "Canada's economy loses 71,500 jobs in December, and the unemployment rate rises to 9.3%.",
+          "en": "The US government is moving to ban imports of Chinese-made cars and light trucks for the 2027 model year, according to an email seen by Reuters.",
           "src_en": "Reuters"
         },
         {
-          "ar": "شركة FedEx ترفع توقعاتها للعام المالي بأكمله بعد أن تجاوزت نتائجها في الربع الثاني التوقعات، رغم ارتفاع التكاليف المرتبطة بصيانة أسطول طائرات MD-11 وتعطل الشحنات.",
-          "src_ar": "CNBC عربية",
-          "en": "FedEx raises its full fiscal-year forecast after its second-quarter results beat expectations, despite higher costs linked to MD-11 fleet maintenance and shipment disruption.",
-          "src_en": "CNBC Arabia"
-        },
+          "ar": "الهيئة الاتحادية للضرائب تطرح مزايا «نظام المدفوعات الآلية» لأداء الضريبة عن طريق المنصة الرقمية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The Federal Tax Authority presents the benefits of its 'automated payments system' for paying tax through the digital platform.",
+          "src_en": "Emirates Today"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
         {
-          "ar": "ست محطات كهرباء متنقلة لتسريع تشغيل مراكز بيانات «هيوماين» في السعودية.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Six mobile power stations to speed up the operation of Humain data centres in Saudi Arabia.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "لاعب الشطرنج غوكيش يحذف منشوراً غامضاً، وغيابه عن بطولة العالم للشطرنج السريع والخاطف يثير تكهنات بشأن مستقبله.",
+          "src_ar": "Gulf News",
+          "en": "Chess player Gukesh deletes a cryptic post, as his absence from the FIDE World Rapid and Blitz Championship ignites speculation about his future.",
+          "src_en": "Gulf News"
         }
       ]
     }
