@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-18T19:00",
+  "id": "2026-12-18T20:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اجتمع وزراء خارجية مصر والسعودية والأردن وقطر في برلين.",
+          "ar": "قال وزير الخارجية المصري بدر عبد العاطي إن الولايات المتحدة وإيران أبدتا انفتاحاً على إجراء محادثات رغم خلافاتهما، وذلك على هامش اجتماع في برلين.",
+          "src_ar": "رويترز العربية",
+          "en": "Egyptian Foreign Minister Badr Abdelatty said the United States and Iran had shown openness to holding talks despite their differences, on the sidelines of a meeting in Berlin.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "تنظم وزارة السياحة المصرية فعالية تعريفية عن الملكة نفرتيتي في متحف برلين للترويج للمنتج الثقافي المصري.",
           "src_ar": "العربية مصر",
-          "en": "The foreign ministers of Egypt, Saudi Arabia, Jordan and Qatar met in Berlin.",
+          "en": "Egypt's Ministry of Tourism is organising an introductory event about Queen Nefertiti at a Berlin museum to promote Egypt's cultural offering.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "منح الملك تشارلز أوسمة لقوات جوية عُمانية تقديراً لخدماتها.",
-          "src_ar": "مركز الأخبار",
-          "en": "King Charles awarded medals to Omani air forces in recognition of their services.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "أعلنت هيئة الطرق والمواصلات في دبي أن المواقف ستكون مجانية في يوم رأس السنة الجديدة.",
+          "ar": "تشهد دبي والشارقة تحويلات مرورية في عطلة نهاية الأسبوع بسبب أعمال طرق ومشروعات قطار الاتحاد، مع دعوة السائقين إلى استخدام طرق بديلة.",
           "src_ar": "غلف نيوز",
-          "en": "Dubai's Roads and Transport Authority announced free parking on New Year's Day.",
+          "en": "Dubai and Sharjah will see traffic diversions this weekend due to roadworks and Etihad Rail projects, with drivers urged to use alternative routes.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قال الرئيس الأوكراني زيلينسكي إن محادثات أبوظبي كانت بنّاءة، وإنه لا سلام دون ضمانات أمنية أميركية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Ukrainian President Zelensky said the Abu Dhabi talks were constructive and that there can be no peace without US security guarantees.",
-          "src_en": "Sky News Arabia"
+          "ar": "ألقت شرطة رأس الخيمة القبض على رجل يبلغ من العمر 30 عاماً متهم باقتحام منازل في منطقة الظيت وسرقة أموال ومجوهرات.",
+          "src_ar": "غلف نيوز",
+          "en": "Ras Al Khaimah Police arrested a 30-year-old man accused of breaking into homes in the Al Dhait area and stealing cash and jewellery.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "ضرب زلزال بقوة 7.2 درجات جنوب شرقي اليابان، وصدر تحذير من تسونامي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A 7.2-magnitude earthquake struck southeastern Japan, and a tsunami warning was issued.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "غمرت أمطار غزيرة شوارع في غزة، ما فاقم معاناة النازحين.",
+          "ar": "قال الرئيس الروسي فلاديمير بوتين إن روسيا ستواصل تطوير أسلحتها النووية وغيرها من الأسلحة الاستراتيجية لتعزيز قدراتها الردعية.",
           "src_ar": "الجزيرة",
-          "en": "Heavy rain flooded streets in Gaza, worsening the suffering of displaced people.",
+          "en": "Russian President Vladimir Putin said Russia would continue developing its nuclear and other strategic weapons to strengthen its deterrent capabilities.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "لقي 15 مهاجراً على الأقل، بينهم 7 أطفال، مصرعهم وأُنقذ 32 آخرون إثر غرق قارب قبالة جزيرة لامبيدوزا الإيطالية.",
+          "src_ar": "الجزيرة",
+          "en": "At least 15 migrants, including 7 children, died and 32 others were rescued after a boat sank off the Italian island of Lampedusa.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تستهدف مصر خفض نسبة الدين إلى الناتج المحلي إلى 75% خلال ثلاث سنوات، وقال وزير المالية إن الدين الخارجي انخفض بنحو أربعة مليارات دولار.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt aims to cut its debt-to-GDP ratio to 75% within three years, and the finance minister said external debt had fallen by about $4 billion.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وافق البنك الأفريقي للتنمية على إقراض مصر 500 مليون دولار لدعم الموازنة العامة للدولة، ضمن برنامج يمتد خلال العامين الماليين 2026/2027 و2027/2028.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "The African Development Bank approved a $500 million loan to Egypt to support the state budget, under a programme spanning the 2026/2027 and 2027/2028 fiscal years.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "هبطت الفضة بنسبة 3% إلى 42.11 دولار للأوقية.",
-          "src_ar": "العربية Business وسي إن بي سي عربية",
-          "en": "Silver fell 3% to $42.11 an ounce.",
-          "src_en": "Al Arabiya Business and CNBC Arabia"
+          "ar": "تراجع مؤشر ثقة المستهلك الأميركي إلى 56.4 نقطة في ديسمبر، مقابل 56.6 نقطة في قراءة نوفمبر.",
+          "src_ar": "العربية Business",
+          "en": "The US consumer confidence index fell to 56.4 points in December, compared with 56.6 points in November.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فرض الاتحاد السويدي حظراً على اللاعبين دون 13 عاماً من ضرب الكرة بالرأس في التدريبات والمباريات، بهدف حماية صحة الأطفال وتقليل مخاطر الإصابات.",
-          "src_ar": "في الجول",
-          "en": "The Swedish FA banned players under 13 from heading the ball in training and matches, to protect children's health and reduce injury risks.",
-          "src_en": "FilGoal"
+          "ar": "فرض الاتحاد الأوروبي لكرة القدم (يويفا) عقوبة إيقاف أولمبيك مرسيليا عن البطولات الأوروبية مع وقف التنفيذ، وحرمانه من مشجعيه، بعد شغب لقاء ليفسكي.",
+          "src_ar": "رويترز العربية وبي إن سبورتس",
+          "en": "UEFA imposed a suspended ban on Olympique Marseille from European competitions and barred its supporters, after crowd trouble at the Levski match.",
+          "src_en": "Reuters Arabic and beIN Sports"
         },
         {
-          "ar": "انسحب بيريتيني من بطولة أستراليا المفتوحة بسبب الإصابة.",
-          "src_ar": "رويترز العربية",
-          "en": "Berrettini withdrew from the Australian Open due to injury.",
-          "src_en": "Reuters Arabic"
+          "ar": "يقود زيكو هجوم بيراميدز أمام الهلال السوداني، مع لاشين والكرتي في خط الوسط.",
+          "src_ar": "في الجول",
+          "en": "Ziko leads Pyramids' attack against Sudan's Al Hilal, with Lashin and El Karti in midfield.",
+          "src_en": "FilGoal"
         }
       ]
     }
