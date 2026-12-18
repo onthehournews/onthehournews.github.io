@@ -1,44 +1,50 @@
 {
-  "id": "2026-12-18T04:00",
+  "id": "2026-12-18T05:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "الخبير الاقتصادي هاني جنينة يقول إن الدولة المصرية لا تربح من بيع البنزين للمواطنين.",
-          "src_ar": "العربية مصر",
-          "en": "Economist Hani Geneina says the Egyptian state does not profit from selling petrol to citizens.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وزير الخارجية البريطاني إد ميليباند يتوجه إلى برلين اليوم الجمعة لإجراء محادثات مع نظرائه بشأن إيران.",
+          "src_ar": "رويترز العربية والجزيرة وCNBC عربية",
+          "en": "British Foreign Secretary Ed Miliband heads to Berlin today, Friday, for talks with his counterparts on Iran.",
+          "src_en": "Reuters Arabic, Al Jazeera and CNBC Arabia"
         },
         {
-          "ar": "سي إن إن تنقل عن مصدر أن الإدارة الأميركية تدرس خيارات عسكرية تجاه كوبا تشمل حصاراً بحرياً وضربات جوية، وأن مسؤولين أميركيين بحثوا نقل القيادة الكوبية إلى بلد مثل تركيا لكن الجانب الكوبي لم يوافق.",
-          "src_ar": "الجزيرة",
-          "en": "CNN reports, citing a source, that the US administration is studying military options toward Cuba including a naval blockade and airstrikes, and that US officials discussed transferring Cuba's leadership to a country such as Turkey but the Cuban side did not agree.",
-          "src_en": "Al Jazeera"
+          "ar": "محكمة اتحادية أميركية تقضي بالاكتفاء بالفترة التي قضاها المهندس الإيراني المولد مهدي صادقي في السجن، في قضية تصدير تكنولوجيا إلى إيران.",
+          "src_ar": "رويترز العربية",
+          "en": "A US federal court rules that Iranian-born engineer Mahdi Sadeghi will serve no further prison time in a case involving exporting technology to Iran.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "الإمارات تعلن عطلتي عيد الفطر وعيد الأضحى لعام 2027.",
+          "ar": "ملاك العقارات والمشغلون المصرح لهم فقط يمكنهم توفير السكن المشترك.",
           "src_ar": "Gulf News",
-          "en": "The UAE announces the Eid Al Fitr and Eid Al Adha holidays for 2027.",
+          "en": "Only property owners and authorised operators can provide shared accommodation.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "وزير الخارجية الجزائري أحمد عطاف ونظيره البلجيكي ماكسيم بريفو يبحثان في بروكسل تعزيز التعاون بين البلدين.",
+          "ar": "وول ستريت جورنال تنقل عن مصادر أن مسؤولين تنفيذيين في البنوك الأميركية قلقون من موجات الهجمات السيبرانية.",
           "src_ar": "الجزيرة",
-          "en": "Algerian Foreign Minister Ahmed Attaf and his Belgian counterpart Maxime Prevot discuss in Brussels strengthening cooperation between the two countries.",
+          "en": "The Wall Street Journal reports, citing sources, that executives at US banks are concerned about waves of cyberattacks.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "موظفو القطاع الصحي في المغرب يصعدون احتجاجاتهم ضد الحكومة رفضاً لما يصفونه بمخطط خصخصة القطاع.",
+          "ar": "الناطق باسم الحكومة المغربية سمير بلفقيه يؤكد التزام الحكومة باتخاذ إجراءات تطبيق الإعفاءات الضريبية.",
           "src_ar": "الجزيرة",
-          "en": "Health sector workers in Morocco escalate their protests against the government in rejection of what they describe as a plan to privatise the sector.",
+          "en": "Moroccan government spokesman Samir Belfkih affirms the government's commitment to measures implementing tax exemptions.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "الجيش المالي يقول إنه حيّد 1500 مسلح خلال ستة أسابيع.",
+          "src_ar": "الجزيرة",
+          "en": "The Malian army says it neutralised 1,500 militants over six weeks.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,16 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "العملات المشفرة ترتفع في تعاملات الخميس بدعم من صعود الأسهم الأميركية، وبتكوين تقفز بنحو 3.6% إلى 45,682 دولاراً وإيثريوم ترتفع بأكثر من 9.1% إلى 1,476 دولاراً.",
-          "src_ar": "CNBC عربية",
-          "en": "Cryptocurrencies rise in Thursday trading, supported by gains in US stocks, with Bitcoin jumping about 3.6% to $45,682 and Ether rising more than 9.1% to $1,476.",
-          "src_en": "CNBC Arabia"
+          "ar": "صندوق النقد الدولي يكمل مراجعتين لبرنامج الأردن الاقتصادي، بما يتيح له 288 مليون دولار.",
+          "src_ar": "رويترز العربية وCNBC عربية",
+          "en": "The International Monetary Fund completes two reviews of Jordan's economic programme, making $288 million available to it.",
+          "src_en": "Reuters Arabic and CNBC Arabia"
         },
         {
-          "ar": "مصلحة الضرائب الاتحادية في الإمارات تؤكد أن ضريبة الشركات تطبق على أعمال الكيانات المؤهلة دون استثناء.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE Federal Tax Authority confirms that corporate tax applies to the business of qualifying entities without exception.",
-          "src_en": "Emirates Today"
+          "ar": "تقارب نفطي مفاجئ بين واشنطن وبكين، مع محادثات أولية لتصدير الخام الأميركي إلى المصافي الصينية.",
+          "src_ar": "CNBC عربية",
+          "en": "A surprise oil rapprochement between Washington and Beijing, with preliminary talks on exporting US crude to Chinese refineries.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -66,16 +72,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "كاواي ليونارد، لاعب تورونتو رابتورز، يخضع لعملية جراحية في الركبة.",
-          "src_ar": "رويترز العربية",
-          "en": "Toronto Raptors player Kawhi Leonard undergoes knee surgery.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "نيس يتأهل إلى الدور ربع النهائي من كأس فرنسا.",
-          "src_ar": "beIN Sports",
-          "en": "Nice qualify for the quarter-finals of the French Cup.",
-          "src_en": "beIN Sports"
+          "ar": "95 جواداً تتسابق على ألقاب تسعة أشواط في أمسية «الجمعة الاحتفالية»، أولى المحطات الكبرى في روزنامة كرنفال سباقات دبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Ninety-five horses compete for the titles of nine races at the 'Festive Friday' evening, the first major fixture in the Dubai Racing Carnival calendar.",
+          "src_en": "Emirates Today"
         }
       ]
     }
