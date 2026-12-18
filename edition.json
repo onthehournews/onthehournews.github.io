@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-18T17:00",
+  "id": "2026-12-18T18:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير النقل الأميركي إن 9 سفن تعرضت لهجمات منذ بدء العمليات العسكرية ضد إيران في فبراير الماضي.",
-          "src_ar": "الجزيرة",
-          "en": "The US transport minister said 9 ships have been attacked since military operations against Iran began last February.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تلقى وزير الخارجية العُماني اتصالاً هاتفياً من نائب رئيس دولة فلسطين.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman's foreign minister received a phone call from the Vice President of the State of Palestine.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "يستعد لبنان لأعياد نهاية العام على وقع التوتر مع حزب الله وإسرائيل.",
+          "ar": "قالت اليابان إنها ستُعدّ الجيش والصناعة والمجتمع لخوض صراع طويل الأمد، مستفيدة من دروس الحرب الروسية على أوكرانيا.",
           "src_ar": "رويترز العربية",
-          "en": "Lebanon is preparing for the year-end holidays amid tension with Hezbollah and Israel.",
+          "en": "Japan said it will prepare its military, industry and society for a long-term conflict, drawing on lessons from Russia's war on Ukraine.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "أثنى مقتدى الصدر على زيارة رئيس الوزراء العراقي علي الزيدي إلى جرف الصخر، ودعاه إلى مواصلة مسيرة الإصلاح ومكافحة الفساد.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Muqtada al-Sadr praised Iraqi Prime Minister Ali al-Zaidi's visit to Jurf al-Sakhar and urged him to continue the path of reform and fighting corruption.",
-          "src_en": "Sky News Arabia"
+          "ar": "ذكرت هيئة المسح الجيولوجي الأميركية أن زلزالاً بلغت قوته 7.1 درجة ضرب منطقة شيكوتان في روسيا.",
+          "src_ar": "رويترز العربية وسكاي نيوز عربية",
+          "en": "The US Geological Survey said a 7.1-magnitude earthquake struck the Shikotan area in Russia.",
+          "src_en": "Reuters Arabic and Sky News Arabia"
+        },
+        {
+          "ar": "قال رئيس الوزراء العراقي علي الزيدي إنه لا مكان للفصائل بعد اليوم.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Iraqi Prime Minister Ali al-Zaidi said there is no place for the factions after today.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "فقد الين مكاسبه بعدما تعافى في وقت سابق من أدنى مستوى في أربعة أشهر عقب رفع بنك اليابان المركزي معدل الفائدة، واستقر تقريباً عند 161.48 ين للدولار.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The yen lost its gains after earlier recovering from a four-month low following the Bank of Japan's interest-rate hike, settling at around 161.48 yen to the dollar.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -42,9 +48,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال المدرب ماوريسيو بوتشيتينو إن ظهور ماركوس راشفورد في ملهى ليلي لم يخالف أي قواعد، لأن يوم الاثنين كان إجازة للفريق.",
+          "ar": "قال المدرب فليك إنه سعيد بلاعبيه الحاليين بشأن التعاقد مع مدافع في يناير، وإنه سيكون سعيداً للغاية إذا لم يتغير شيء.",
           "src_ar": "في الجول",
-          "en": "Coach Mauricio Pochettino said Marcus Rashford's appearance at a nightclub broke no rules, as Monday was a day off for the team.",
+          "en": "Coach Flick said he is happy with his current players regarding signing a defender in January, and would be very happy if nothing changes.",
           "src_en": "FilGoal"
         }
       ]
