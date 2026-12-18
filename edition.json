@@ -1,39 +1,39 @@
 {
-  "id": "2026-12-18T11:00",
+  "id": "2026-12-18T12:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اتفاقية مع مصر لتدريب شرطة غزة، ومكتب الإعلام الحكومي يعلن تضرر أكثر من 160 ألف خيمة جراء المنخفضات الجوية.",
+          "ar": "حمدان بن محمد يصدر قراراً بتشكيل مجلس إدارة مؤسسة الأوقاف وإدارة أموال القصّر في دبي، برئاسة عيسى عبد الله أحمد الغرير.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Hamdan bin Mohammed issues a resolution forming the Board of Directors of the Endowment and Minors' Trust Foundation in Dubai (Awqaf Dubai), chaired by Essa Abdullah Ahmed Al Ghurair.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "3.8 مليارات درهم للدعم الاجتماعي، و5 توصيات للاستقرار الأسري.",
+          "src_ar": "الإمارات اليوم",
+          "en": "AED 3.8 billion for social support, and five recommendations for family stability.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "وزارة الدفاع الإسرائيلية تعلن اختبار نظام دفع صاروخي في قاعدة عسكرية وسط البلاد.",
           "src_ar": "الجزيرة",
-          "en": "An agreement with Egypt to train Gaza police, and the government media office announces that more than 160,000 tents have been damaged by weather depressions.",
+          "en": "Israel's Ministry of Defense announces a test of a rocket propulsion system at a military base in the centre of the country.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رئيس الوزراء القطري يقول إن قطر واصلت وساطتها بين واشنطن وطهران بعد الحرب الأميركية الإسرائيلية على إيران في يونيو الماضي.",
-          "src_ar": "الجزيرة",
-          "en": "Qatar's prime minister says Qatar continued its mediation between Washington and Tehran after the US-Israeli war on Iran last June.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "محمد بن راشد يهنئ أمير قطر وشعبها باليوم الوطني، داعياً الله أن يديم على قطر أمنها واستقرارها وازدهارها.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Mohammed bin Rashid congratulates the Emir of Qatar and its people on National Day, praying that God preserve Qatar's security, stability and prosperity.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "الفيضانات تغمر أجزاء من بلدة ناناوا في باراغواي وتتسبب في خسائر في الممتلكات وسط تحذيرات من استمرارها.",
-          "src_ar": "الجزيرة",
-          "en": "Floods inundate parts of the town of Nanawa in Paraguay and cause property losses amid warnings they will continue.",
-          "src_en": "Al Jazeera"
+          "ar": "قوات الأمن العراقية تدخل منطقة جرف الصخر في العراق.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Iraqi security forces enter the Jurf al-Sakhr area in Iraq.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -42,22 +42,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تبخر 64 مليار دولار من أسهم الدفاع الأميركية في 3 جلسات، وأسهم لوكهيد مارتن تتراجع إلى أقل مستوى في 3 أسابيع، وإخفاق تمرير مشروع قانون سياسة الدفاع بقيمة 1.15 تريليون دولار في مجلس النواب الأميركي.",
-          "src_ar": "CNBC عربية",
-          "en": "$64 billion evaporates from US defence stocks in three sessions, Lockheed Martin shares fall to their lowest level in three weeks, and a $1.15 trillion defence policy bill fails to pass in the US House of Representatives.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "شركة «كاتل» الصينية تقاضي شركة أميركية تتهمها بقرصنة أسرار تجارية.",
-          "src_ar": "CNBC عربية",
-          "en": "Chinese company CATL sues a US company it accuses of pirating trade secrets.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "إيلون ماسك يقول إن «سبيس إكس» وهو سيتبرعان بأسهم إضافية شهرياً.",
-          "src_ar": "رويترز",
-          "en": "Elon Musk says SpaceX and he will donate incremental shares monthly.",
-          "src_en": "Reuters"
+          "ar": "بيانات رسمية تظهر ارتفاع معدل التضخم السنوي في إيران إلى 39.2% في نوفمبر، وتراجع النمو الاقتصادي مع انكماش القطاع غير النفطي، وسط تداعيات الحرب مع إسرائيل في يونيو والعقوبات الأميركية.",
+          "src_ar": "العربية أعمال",
+          "en": "Official data show Iran's annual inflation rate rose to 39.2% in November, while economic growth declined as the non-oil sector contracted, amid the fallout from the June war with Israel and US sanctions.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     }
