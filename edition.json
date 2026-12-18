@@ -1,45 +1,39 @@
 {
-  "id": "2026-12-18T16:00",
+  "id": "2026-12-18T17:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "يصوّت مجلس النواب الأميركي على قرار ينهي الحرب على إيران.",
+          "ar": "قال وزير النقل الأميركي إن 9 سفن تعرضت لهجمات منذ بدء العمليات العسكرية ضد إيران في فبراير الماضي.",
           "src_ar": "الجزيرة",
-          "en": "The US House of Representatives is voting on a resolution to end the war on Iran.",
+          "en": "The US transport minister said 9 ships have been attacked since military operations against Iran began last February.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "سقط قتلى في انهيار أرضي في مقاطعة أسينسيون جنوب شرق العاصمة البيروفية ليما، وسط استمرار جهود فرق الإنقاذ.",
-          "src_ar": "الجزيرة",
-          "en": "People were killed in a landslide in Ascension province, southeast of the Peruvian capital Lima, as rescue teams continued their efforts.",
-          "src_en": "Al Jazeera"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "لمّح البنك المركزي المصري إلى أن رفع الفائدة في أكتوبر يكفي لكبح التضخم.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's central bank hinted that the October interest-rate hike is enough to curb inflation.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تلقى وزير الخارجية العُماني اتصالاً هاتفياً من نائب رئيس دولة فلسطين.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman's foreign minister received a phone call from the Vice President of the State of Palestine.",
+          "src_en": "News Center"
         },
         {
-          "ar": "تجاوزت سرقات العملات الرقمية 10 مليارات دولار إثر اختراق منصة «باينانس».",
-          "src_ar": "الجزيرة",
-          "en": "Cryptocurrency thefts have exceeded $10 billion following the hacking of the Binance platform.",
-          "src_en": "Al Jazeera"
+          "ar": "يستعد لبنان لأعياد نهاية العام على وقع التوتر مع حزب الله وإسرائيل.",
+          "src_ar": "رويترز العربية",
+          "en": "Lebanon is preparing for the year-end holidays amid tension with Hezbollah and Israel.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أثنى مقتدى الصدر على زيارة رئيس الوزراء العراقي علي الزيدي إلى جرف الصخر، ودعاه إلى مواصلة مسيرة الإصلاح ومكافحة الفساد.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Muqtada al-Sadr praised Iraqi Prime Minister Ali al-Zaidi's visit to Jurf al-Sakhar and urged him to continue the path of reform and fighting corruption.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -48,15 +42,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ضمّ نادي نيس محمد عبد المنعم إلى قائمته لمواجهة تولوز في كأس فرنسا.",
+          "ar": "قال المدرب ماوريسيو بوتشيتينو إن ظهور ماركوس راشفورد في ملهى ليلي لم يخالف أي قواعد، لأن يوم الاثنين كان إجازة للفريق.",
           "src_ar": "في الجول",
-          "en": "Nice have included Mohamed Abdelmonem in their squad to face Toulouse in the French Cup.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "طلب النادي المصري ضم موري توريه من غزل المحلة.",
-          "src_ar": "في الجول",
-          "en": "Al Masry have asked to sign Mori Toure from Ghazl El Mahalla.",
+          "en": "Coach Mauricio Pochettino said Marcus Rashford's appearance at a nightclub broke no rules, as Monday was a day off for the team.",
           "src_en": "FilGoal"
         }
       ]
