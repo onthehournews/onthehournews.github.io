@@ -1,33 +1,51 @@
 {
-  "id": "2026-12-18T18:00",
+  "id": "2026-12-18T19:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قالت اليابان إنها ستُعدّ الجيش والصناعة والمجتمع لخوض صراع طويل الأمد، مستفيدة من دروس الحرب الروسية على أوكرانيا.",
-          "src_ar": "رويترز العربية",
-          "en": "Japan said it will prepare its military, industry and society for a long-term conflict, drawing on lessons from Russia's war on Ukraine.",
-          "src_en": "Reuters Arabic"
+          "ar": "اجتمع وزراء خارجية مصر والسعودية والأردن وقطر في برلين.",
+          "src_ar": "العربية مصر",
+          "en": "The foreign ministers of Egypt, Saudi Arabia, Jordan and Qatar met in Berlin.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ذكرت هيئة المسح الجيولوجي الأميركية أن زلزالاً بلغت قوته 7.1 درجة ضرب منطقة شيكوتان في روسيا.",
-          "src_ar": "رويترز العربية وسكاي نيوز عربية",
-          "en": "The US Geological Survey said a 7.1-magnitude earthquake struck the Shikotan area in Russia.",
-          "src_en": "Reuters Arabic and Sky News Arabia"
+          "ar": "منح الملك تشارلز أوسمة لقوات جوية عُمانية تقديراً لخدماتها.",
+          "src_ar": "مركز الأخبار",
+          "en": "King Charles awarded medals to Omani air forces in recognition of their services.",
+          "src_en": "News Center"
         },
         {
-          "ar": "قال رئيس الوزراء العراقي علي الزيدي إنه لا مكان للفصائل بعد اليوم.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Iraqi Prime Minister Ali al-Zaidi said there is no place for the factions after today.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "أعلنت هيئة الطرق والمواصلات في دبي أن المواقف ستكون مجانية في يوم رأس السنة الجديدة.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai's Roads and Transport Authority announced free parking on New Year's Day.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قال الرئيس الأوكراني زيلينسكي إن محادثات أبوظبي كانت بنّاءة، وإنه لا سلام دون ضمانات أمنية أميركية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Ukrainian President Zelensky said the Abu Dhabi talks were constructive and that there can be no peace without US security guarantees.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "ضرب زلزال بقوة 7.2 درجات جنوب شرقي اليابان، وصدر تحذير من تسونامي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A 7.2-magnitude earthquake struck southeastern Japan, and a tsunami warning was issued.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "غمرت أمطار غزيرة شوارع في غزة، ما فاقم معاناة النازحين.",
+          "src_ar": "الجزيرة",
+          "en": "Heavy rain flooded streets in Gaza, worsening the suffering of displaced people.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,10 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "فقد الين مكاسبه بعدما تعافى في وقت سابق من أدنى مستوى في أربعة أشهر عقب رفع بنك اليابان المركزي معدل الفائدة، واستقر تقريباً عند 161.48 ين للدولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The yen lost its gains after earlier recovering from a four-month low following the Bank of Japan's interest-rate hike, settling at around 161.48 yen to the dollar.",
-          "src_en": "CNBC Arabia"
+          "ar": "تستهدف مصر خفض نسبة الدين إلى الناتج المحلي إلى 75% خلال ثلاث سنوات، وقال وزير المالية إن الدين الخارجي انخفض بنحو أربعة مليارات دولار.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt aims to cut its debt-to-GDP ratio to 75% within three years, and the finance minister said external debt had fallen by about $4 billion.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "هبطت الفضة بنسبة 3% إلى 42.11 دولار للأوقية.",
+          "src_ar": "العربية Business وسي إن بي سي عربية",
+          "en": "Silver fell 3% to $42.11 an ounce.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         }
       ]
     },
@@ -48,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال المدرب فليك إنه سعيد بلاعبيه الحاليين بشأن التعاقد مع مدافع في يناير، وإنه سيكون سعيداً للغاية إذا لم يتغير شيء.",
+          "ar": "فرض الاتحاد السويدي حظراً على اللاعبين دون 13 عاماً من ضرب الكرة بالرأس في التدريبات والمباريات، بهدف حماية صحة الأطفال وتقليل مخاطر الإصابات.",
           "src_ar": "في الجول",
-          "en": "Coach Flick said he is happy with his current players regarding signing a defender in January, and would be very happy if nothing changes.",
+          "en": "The Swedish FA banned players under 13 from heading the ball in training and matches, to protect children's health and reduce injury risks.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "انسحب بيريتيني من بطولة أستراليا المفتوحة بسبب الإصابة.",
+          "src_ar": "رويترز العربية",
+          "en": "Berrettini withdrew from the Australian Open due to injury.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
