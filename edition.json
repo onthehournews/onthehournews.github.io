@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-19T01:00",
+  "id": "2026-12-19T02:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت شركة مصر للطيران استئناف رحلاتها اليومية إلى العاصمة السعودية الرياض اعتباراً من الاثنين المقبل، عبر الرحلتين MS651 وMS652، بعد أن أعلنت في وقت سابق من الأسبوع الماضي استئناف رحلاتها اليومية إلى الدمام.",
-          "src_ar": "العربية مصر",
-          "en": "EgyptAir announced it will resume daily flights to the Saudi capital Riyadh from next Monday, on flights MS651 and MS652, after announcing earlier last week the resumption of daily flights to Dammam.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال وزير الخارجية الألماني إن قيام أمريكا بتغيير النظام في إيران لن ينجح، وإن النهج الذي تتبناه واشنطن محفوف بالمخاطر.",
+          "ar": "قال الرئيس الأميركي دونالد ترمب إن بلاده تريد إنهاء المهمة في إيران ولن تواجه أي صعوبة في ذلك، مشيراً إلى محادثات مع الكونغرس بشأن مشروع قانون الدفاع والحاجة إلى قانون يسمح بإنهاء المهمة، ووصف الحصار البحري المفروض على إيران بأنه الأعظم في التاريخ.",
           "src_ar": "الجزيرة",
-          "en": "The German foreign minister said a US attempt to change the regime in Iran will not succeed and that Washington's approach is fraught with risk.",
+          "en": "US President Donald Trump said his country wants to finish the mission in Iran and will face no difficulty doing so, pointing to talks with Congress on the defence bill and the need for a law allowing the mission to be finished, and described the naval blockade imposed on Iran as the greatest in history.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وجّه رئيس دولة الإمارات بتقديم مساعدات إغاثية عاجلة بقيمة 37 مليون درهم للشعب الفلسطيني في غزة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE President directed the provision of urgent relief aid worth AED 37 million for the Palestinian people in Gaza.",
-          "src_en": "Emirates Today"
+          "ar": "قال وزير الخارجية الأميركي إن الولايات المتحدة فرضت عقوبات على 5 أفراد و11 كياناً في كوبا.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "The US secretary of state said the United States imposed sanctions on 5 individuals and 11 entities in Cuba.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "أكدت المتحدثة باسم البيت الأبيض التزام الرئيس دونالد ترمب بتنفيذ خطة غزة، بما يشمل نزع سلاح حركة حماس.",
-          "src_ar": "الجزيرة",
-          "en": "The White House spokeswoman affirmed President Donald Trump's commitment to implementing the Gaza plan, including disarming Hamas.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال مسؤولون محليون إن الكهرباء انقطعت يوم الجمعة في شبه جزيرة القرم التي ضمتها روسيا والمناطق الخاضعة لسيطرتها في خيرسون وزابوريجيا بجنوب أوكرانيا، بسبب حادث وقع خارج تلك المناطق.",
+          "ar": "تسرّع شركة مايكروسوفت إصلاح تشفيرها لمرحلة ما بعد الحوسبة الكمية بعد تحذير وكالة الأمن القومي الأميركية من تهديدات الذكاء الاصطناعي.",
           "src_ar": "رويترز",
-          "en": "Local officials said power was cut on Friday in the Russian-annexed Crimea peninsula and Russian-controlled areas of Kherson and Zaporizhzhia in southern Ukraine due to an incident outside those areas.",
+          "en": "Microsoft is speeding up its post-quantum encryption overhaul after an NSA warning on AI threats.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قال الرئيس السوري أحمد الشرع خلال اجتماع للحكومة إنها عملت خلال السنتين الماضيتين بحلول إسعافية لم تعد مقبولة في السنوات المقبلة، مشدداً على التركيز على أحوال المواطنين وتخفيف نسب الفقر ومعالجة آثار الحرب.",
-          "src_ar": "CNBC عربية",
-          "en": "Syrian President Ahmed al-Sharaa told a government meeting it had worked over the past two years with emergency solutions that are no longer acceptable in the coming years, stressing focus on citizens' conditions, reducing poverty and addressing the effects of war.",
-          "src_en": "CNBC Arabia"
+          "ar": "رُفع تهديد حدوث تسونامي بعد زلزال بقوة 7.1 درجات ضرب قرب هوكايدو في اليابان.",
+          "src_ar": "رويترز",
+          "en": "The tsunami threat was lifted after a magnitude 7.1 earthquake struck near Hokkaido, Japan.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,16 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وقّع المغرب وصندوق النقد العربي اتفاقية قرض بقيمة 567 مليون دولار لدعم ميزان المدفوعات ومواكبة تنفيذ الإصلاحات الاقتصادية المتفق عليها في إطار برنامج التمويل.",
-          "src_ar": "CNBC عربية",
-          "en": "Morocco and the Arab Monetary Fund signed a $567 million loan agreement to support the balance of payments and accompany implementation of the economic reforms agreed under the financing programme.",
-          "src_en": "CNBC Arabia"
+          "ar": "سجلت تعاملات العرب والأجانب في السوق الثانوي للدين الحكومي المصري صافي شراء بقيمة 415.7 مليون دولار خلال الأسبوع الماضي، إذ سجل الأجانب صافي شراء بقيمة 503.3 مليون دولار، مقابل صافي بيع للعرب بنحو 87.6 مليون دولار.",
+          "src_ar": "العربية مصر",
+          "en": "Arab and foreign transactions in Egypt's secondary government debt market recorded net purchases of $415.7 million last week, with foreigners recording net purchases of $503.3 million against Arab net sales of about $87.6 million.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "صمدت حكومة رئيس الوزراء الفرنسي سيباستيان لوكورنو أمام 14 اقتراحاً بحجب الثقة، منها أربعة يوم الجمعة، لتتجاوز العقبة الأخيرة أمام إقرار ميزانية 2027.",
+          "ar": "ارتفعت مؤشرات وول ستريت بنهاية تعاملات الجمعة بدعم من أسهم التكنولوجيا لتسجل مكاسب أسبوعية، إذ صعد ناسداك بنسبة 1.92% وإس أند بي 500 بنسبة 1.46% وداو جونز بأكثر من 600 نقطة وبنسبة 1.23%.",
           "src_ar": "العربية Business",
-          "en": "French Prime Minister Sébastien Lecornu's government survived 14 no-confidence motions, including four on Friday, clearing the final hurdle to passing the 2027 budget.",
+          "en": "Wall Street indices rose at the close of Friday trading, supported by technology shares, to record weekly gains, with the Nasdaq up 1.92%, the S&P 500 up 1.46% and the Dow Jones up more than 600 points, or 1.23%.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "حققت صناعة الوقود الحيوي الأميركية فوزاً كبيراً بعد إقرار مجلس الشيوخ مشروع قانون المزارع متضمناً بيع وقود E15 على مدار العام.",
+          "src_ar": "رويترز",
+          "en": "The US biofuels industry scored a major win as the Senate passed the farm bill with year-round E15.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "جدّد الرئيس الأميركي دونالد ترمب رغبته في عزل ليزا كوك، عضو مجلس الاحتياطي الفدرالي، رغم المعركة القضائية التي أعقبت محاولته السابقة إقالتها.",
+          "src_ar": "CNBC عربية",
+          "en": "US President Donald Trump renewed his desire to remove Federal Reserve Board member Lisa Cook, despite the legal battle that followed his previous attempt to fire her.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تأهل فريق سيدات كرة السلة بالنادي الأهلي إلى نصف نهائي بطولة إفريقيا لسيدات كرة السلة المقامة على صالة الأمير عبد الله الفيصل بمقر النادي في الجزيرة، بعد فوزه الكبير على بريميرو أجوستو الأنجولي بنتيجة 92-53.",
+          "ar": "قال محامي محمد أشرف «روقا» إن لجنة الاستئناف باتحاد الكرة أصدرت قراراً لصالح اللاعب ضد نادي الزمالك بمبلغ 3 ملايين و267 ألفاً و772 جنيهاً.",
           "src_ar": "في الجول",
-          "en": "Al Ahly's women's basketball team reached the semi-finals of the Africa Women's Basketball Championship, held at Prince Abdullah Al-Faisal Hall at the club's Gezira headquarters, after a big 92-53 win over Angola's Primeiro de Agosto.",
+          "en": "Mohamed Ashraf 'Roqa's lawyer said the Football Association's appeals committee issued a ruling in the player's favour against Zamalek for 3,267,772 Egyptian pounds.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "تُوّج البطل المصري عبد الرحمن طلبة، لاعب منتخب سلاح الشيش، بالميدالية الذهبية في منافسات بطولة كأس العالم لسلاح الشيش تحت 20 سنة التي أُقيمت في جورجيا.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian foil fencer Abdelrahman Tolba won the gold medal at the Under-20 Foil World Cup held in Georgia.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أحبط حازم المستوري عودة بيترو أتلتيكو بتسجيله الهدف الرابع للترجي برأسية متقنة في الدقيقة 88 في دوري أبطال إفريقيا.",
+          "src_ar": "في الجول",
+          "en": "Hazem Mastouri frustrated Petro Atletico's comeback by scoring Esperance's fourth goal with a fine header in the 88th minute in the CAF Champions League.",
+          "src_en": "FilGoal"
         }
       ]
     }
