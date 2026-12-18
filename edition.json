@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-18T03:00",
+  "id": "2026-12-18T04:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وزارتا التربية والتعليم والخارجية المصريتان تطلقان منصة «اتكلم عربي» الرقمية لتعليم اللغة العربية لأبناء المصريين في الخارج وتعزيز هويتهم الوطنية، بمحتوى تفاعلي لثلاث فئات عمرية وفيديوهات مترجمة إلى 8 لغات.",
+          "ar": "الخبير الاقتصادي هاني جنينة يقول إن الدولة المصرية لا تربح من بيع البنزين للمواطنين.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's education and foreign ministries launch the digital \"Etkallam Arabi\" platform to teach Arabic to Egyptians abroad and strengthen their national identity, with interactive content for three age groups and videos translated into 8 languages.",
+          "en": "Economist Hani Geneina says the Egyptian state does not profit from selling petrol to citizens.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مسؤول في البيت الأبيض يقول إن الرئيس الأميركي دونالد ترمب وآيزنكوت سيبحثان خلال لقائهما سبل تنفيذ خطة الرئيس للسلام في غزة.",
+          "ar": "سي إن إن تنقل عن مصدر أن الإدارة الأميركية تدرس خيارات عسكرية تجاه كوبا تشمل حصاراً بحرياً وضربات جوية، وأن مسؤولين أميركيين بحثوا نقل القيادة الكوبية إلى بلد مثل تركيا لكن الجانب الكوبي لم يوافق.",
           "src_ar": "الجزيرة",
-          "en": "A White House official says US President Donald Trump and Eisenkot will discuss ways to implement the president's Gaza peace plan during their meeting.",
+          "en": "CNN reports, citing a source, that the US administration is studying military options toward Cuba including a naval blockade and airstrikes, and that US officials discussed transferring Cuba's leadership to a country such as Turkey but the Cuban side did not agree.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "الأمين العام للأمم المتحدة أنطونيو غوتيريش يعرب عن قلق عميق إزاء تدهور الوضع الأمني في السودان واحتمالية تصاعد النزاع على مستوى المنطقة.",
+          "ar": "الإمارات تعلن عطلتي عيد الفطر وعيد الأضحى لعام 2027.",
+          "src_ar": "Gulf News",
+          "en": "The UAE announces the Eid Al Fitr and Eid Al Adha holidays for 2027.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "وزير الخارجية الجزائري أحمد عطاف ونظيره البلجيكي ماكسيم بريفو يبحثان في بروكسل تعزيز التعاون بين البلدين.",
           "src_ar": "الجزيرة",
-          "en": "UN Secretary-General Antonio Guterres expresses deep concern over the deteriorating security situation in Sudan and the possibility of the conflict escalating regionally.",
+          "en": "Algerian Foreign Minister Ahmed Attaf and his Belgian counterpart Maxime Prevot discuss in Brussels strengthening cooperation between the two countries.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقابة معلمي طرابلس في ليبيا تعلن التزامها بقرار تعليق الإضراب واستئناف الدراسة الأحد المقبل لإتاحة الفرصة أمام الطلبة لتدارك ما فاتهم.",
+          "ar": "موظفو القطاع الصحي في المغرب يصعدون احتجاجاتهم ضد الحكومة رفضاً لما يصفونه بمخطط خصخصة القطاع.",
           "src_ar": "الجزيرة",
-          "en": "Tripoli's teachers' union in Libya announces it will abide by the decision to suspend the strike and resume classes next Sunday to allow students to make up what they missed.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وسائل إعلام إسرائيلية تفيد بأن الشرطة اعتقلت ما لا يقل عن 21 متظاهراً ضد حكومة آيزنكوت في القدس ومواقع عدة في إسرائيل.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli media report that police arrested at least 21 protesters against the Eisenkot government in Jerusalem and several locations in Israel.",
+          "en": "Health sector workers in Morocco escalate their protests against the government in rejection of what they describe as a plan to privatise the sector.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "الاحتياطي الفيدرالي الأميركي يثبت أسعار الفائدة للمرة الثالثة على التوالي، ورئيسه جيروم باول يؤكد أن التضخم لا يزال أعلى من المستهدف وأن خفض الفائدة يحتاج إلى مزيد من الأدلة على تراجع ضغوط الأسعار.",
+          "ar": "العملات المشفرة ترتفع في تعاملات الخميس بدعم من صعود الأسهم الأميركية، وبتكوين تقفز بنحو 3.6% إلى 45,682 دولاراً وإيثريوم ترتفع بأكثر من 9.1% إلى 1,476 دولاراً.",
           "src_ar": "CNBC عربية",
-          "en": "The US Federal Reserve holds interest rates for the third consecutive time, with Chair Jerome Powell confirming inflation remains above target and that a rate cut needs more evidence of easing price pressures.",
+          "en": "Cryptocurrencies rise in Thursday trading, supported by gains in US stocks, with Bitcoin jumping about 3.6% to $45,682 and Ether rising more than 9.1% to $1,476.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "البائعون في سوق المنازل الأميركية يفوقون المشترين بنسبة 73% في أكبر فجوة مسجلة، والأسعار تتراجع لكن الشراء لم يصبح أسهل.",
-          "src_ar": "العربية Business",
-          "en": "Sellers in the US housing market outnumber buyers by 73% in the largest gap on record, and prices are falling but buying has not become easier.",
-          "src_en": "Al Arabiya Business"
+          "ar": "مصلحة الضرائب الاتحادية في الإمارات تؤكد أن ضريبة الشركات تطبق على أعمال الكيانات المؤهلة دون استثناء.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE Federal Tax Authority confirms that corporate tax applies to the business of qualifying entities without exception.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -66,22 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "خيتافي يحجز مقعده في ثمن نهائي دوري المؤتمر الأوروبي بالفوز على أندرلخت 2-0.",
-          "src_ar": "beIN Sports",
-          "en": "Getafe book their place in the UEFA Conference League round of 16 by beating Anderlecht 2-0.",
-          "src_en": "beIN Sports"
-        },
-        {
-          "ar": "موناكو يبلغ ثمن نهائي دوري المؤتمر الأوروبي بالفوز الكبير على لينكولن ريد إمبس 6-0.",
-          "src_ar": "beIN Sports",
-          "en": "Monaco reach the UEFA Conference League round of 16 with a big 6-0 win over Lincoln Red Imps.",
-          "src_en": "beIN Sports"
-        },
-        {
-          "ar": "دوكاتي يعلن أن راؤول فرنانديز، متسابق تراكهاوس، سينضم إلى الفريق الإيطالي في بطولة العالم للدراجات النارية الموسم المقبل ليحل محل مارك ماركيز الذي أعلن اعتزاله الأسبوع الماضي.",
+          "ar": "كاواي ليونارد، لاعب تورونتو رابتورز، يخضع لعملية جراحية في الركبة.",
           "src_ar": "رويترز العربية",
-          "en": "Ducati announce that Trackhouse rider Raul Fernandez will join the Italian team in the MotoGP World Championship next season, replacing Marc Marquez, who announced his retirement last week.",
+          "en": "Toronto Raptors player Kawhi Leonard undergoes knee surgery.",
           "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "نيس يتأهل إلى الدور ربع النهائي من كأس فرنسا.",
+          "src_ar": "beIN Sports",
+          "en": "Nice qualify for the quarter-finals of the French Cup.",
+          "src_en": "beIN Sports"
         }
       ]
     }
