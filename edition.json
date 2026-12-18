@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-18T21:00",
+  "id": "2026-12-18T22:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلن رئيس هيئة قناة السويس أسامة ربيع استقبال مارينا يخوت القناة بالإسماعيلية السفينة السياحية «ASTORIA GRANDE» للمرة الثانية، وعلى متنها 471 سائحاً أغلبهم من روسيا، بعد عبورها القناة قادمة من تركيا.",
-          "src_ar": "العربية مصر",
-          "en": "Suez Canal Authority chief Osama Rabie announced that the canal's yacht marina in Ismailia received the cruise ship ASTORIA GRANDE for the second time, carrying 471 tourists, most of them from Russia, after it transited the canal coming from Turkey.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قالت وزارة الخزانة الأميركية إن واشنطن فرضت عقوبات جديدة مرتبطة بإيران.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The US Treasury Department said Washington had imposed new Iran-related sanctions.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "أصدر الدفاع المدني في أبوظبي إرشادات سلامة للحد من مخاطر الحرائق خلال فصل الشتاء.",
-          "src_ar": "غلف نيوز",
-          "en": "Abu Dhabi Civil Defence issued safety guidelines to reduce fire risks during winter.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قال وزير الدفاع الدنمركي يبي بروس إن بلاده وفرنسا تسعيان إلى إقامة منشآت لإنتاج وصيانة صواريخ الدفاع الجوي الفرنسية في الدنمرك، لتعزيز دفاعات البلدين الأوروبيين العضوين في حلف الناتو في مواجهة الحرب الروسية على أوكرانيا.",
-          "src_ar": "رويترز العربية",
-          "en": "Danish Defence Minister Jeppe Bruus said his country and France were seeking to set up facilities in Denmark to produce and maintain French air-defence missiles, to strengthen the defences of the two European NATO members in the face of Russia's war on Ukraine.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "قال مسؤولون من 6 منظمات إغاثية وأممية إن تغيير حكومة إسرائيل لم يؤد حتى الآن إلى تخفيف قيود دخول المساعدات إلى غزة.",
-          "src_ar": "الجزيرة نقلاً عن رويترز",
-          "en": "Officials from six aid and UN organisations said a change of government in Israel had not so far led to an easing of restrictions on aid entering Gaza.",
-          "src_en": "Al Jazeera citing Reuters"
-        },
-        {
-          "ar": "تواصلت جهود إخماد حريق على متن ناقلة نفط قبالة سواحل رومانيا في البحر الأسود، وسط عمليات بحث عن قبطانها التركي المفقود.",
+          "ar": "أعلنت الرباعية الأوروبية في بيان عقب اجتماعها في برلين دعمها الدبلوماسية لمنع التصعيد بين إيران والولايات المتحدة وإسرائيل، ودعت إلى ضمان حرية الملاحة في مضيق هرمز وباب المندب وحماية السفن التجارية.",
           "src_ar": "الجزيرة",
-          "en": "Efforts continued to put out a fire aboard an oil tanker off Romania's Black Sea coast, amid a search for its missing Turkish captain.",
+          "en": "The European quartet said in a statement after its Berlin meeting that it supported diplomacy to prevent escalation between Iran, the United States and Israel, and called for ensuring freedom of navigation in the Strait of Hormuz and Bab el-Mandeb and protecting commercial ships.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "اعتمد مجلس الأمن الدولي قراراً ينظم انسحاب قوات اليونيفيل من لبنان بأكثرية 13 دولة وامتناع دولتين عن التصويت، على أن تنتهي ولاية البعثة في 31 ديسمبر 2026 ويبدأ خفض عديدها وانسحابها بشكل منظم.",
+          "src_ar": "الجزيرة ورويترز العربية",
+          "en": "The UN Security Council adopted a resolution regulating the withdrawal of UNIFIL forces from Lebanon by a majority of 13 countries with two abstentions, with the mission's mandate ending on 31 December 2026 and an orderly drawdown and withdrawal to begin.",
+          "src_en": "Al Jazeera and Reuters Arabic"
+        },
+        {
+          "ar": "قال نواف سلام إن لبنان ملتزم بحصر السلاح وقرار الحرب والسلم بيد الدولة وحدها.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Nawaf Salam said Lebanon was committed to restricting weapons and the decision of war and peace to the state alone.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "تعهد آيزنكوت بالتزام لا يتزعزع بهزيمة حركة حماس، فيما تبقى القوات الإسرائيلية في غزة لفترة ممتدة وسط استمرار الصراع.",
+          "src_ar": "غلف نيوز",
+          "en": "Eisenkot pledged an unwavering commitment to defeating Hamas, as Israeli troops remain in Gaza for an extended period amid the ongoing conflict.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -54,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال مساعد رئيس الوزراء المصري هاشم السيد إن طرح بنك القاهرة لم يؤثر على سيولة السوق خلافاً للمخاوف التي أثيرت قبل الطرح، وإن البيع على المكشوف سيحدث تحولاً كبيراً في أداء البورصة المصرية.",
+          "ar": "قال رئيس الهيئة العامة للرقابة المالية في مصر إسلام عزام إنه يتوقع صدور تعديلات اللائحة التنفيذية لقانون سوق المال خلال يناير المقبل، بما يسمح باستخدام الأوراق المالية ضماناً لعمليات البيع على المكشوف بدلاً من اقتصار الضمانات حالياً على النقد، مشيراً إلى استهداف تفعيل نشاط موفر السيولة.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian prime minister's assistant Hashem El Sayed said the Banque du Caire offering had not affected market liquidity, contrary to concerns raised before the offering, and that short selling would bring a major shift in the Egyptian stock exchange's performance.",
+          "en": "The head of Egypt's Financial Regulatory Authority, Islam Azzam, said he expected amendments to the executive regulations of the Capital Market Law to be issued next January, allowing securities to be used as collateral for short-selling operations instead of collateral being limited currently to cash, noting that activating market-maker activity was targeted.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قالت رئيسة وزراء اليابان إن بلادها خصصت أكثر من 123 مليار دولار للاستراتيجية الأمنية الجديدة.",
+          "ar": "توقعت وكالة فيتش انتعاش النمو غير النفطي في دول مجلس التعاون الخليجي خلال عام 2027، معتبرة أن خفض التصعيد في الشرق الأوسط سيدعم النمو الاقتصادي في ذلك العام.",
           "src_ar": "العربية Business",
-          "en": "Japan's prime minister said her country had allocated more than $123 billion for its new security strategy.",
+          "en": "Fitch expected non-oil growth in the Gulf Cooperation Council countries to recover during 2027, considering that de-escalation in the Middle East would support economic growth that year.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ارتفعت مؤشرات وول ستريت خلال تعاملات الجمعة بدعم من أسهم التكنولوجيا، إذ صعد مؤشر ناسداك 1.2% و«إس أند بي 500» 1.1% و«داو جونز» 0.5%.",
-          "src_ar": "العربية Business",
-          "en": "Wall Street indices rose in Friday trading supported by technology stocks, with the Nasdaq up 1.2%, the S&P 500 up 1.1% and the Dow Jones up 0.5%.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أغلقت المؤشرات الأوروبية على ارتفاعات جماعية في ختام التعاملات مع استيعاب المستثمرين قرار البنك المركزي الأوروبي رفع الفائدة، إذ صعد مؤشر «ستوكس 600» بنحو 1.23% و«داكس» الألماني بنحو 1.21% و«فوتسي» البريطاني بنحو 0.84%.",
+          "src_ar": "CNBC عربية",
+          "en": "European indices closed broadly higher at the end of trading as investors absorbed the European Central Bank's decision to raise interest rates, with the STOXX 600 up about 1.23%, Germany's DAX up about 1.21% and Britain's FTSE up about 0.84%.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "حصلت منصة «وايت بيت» على ترخيص سلطة تنظيم الأصول الافتراضية في دبي، وتستهدف إطلاق منصة عملات مشفرة منظمة محلياً بحلول عام 2027 وتوسيع عملياتها العالمية في الإمارات.",
+          "src_ar": "غلف نيوز",
+          "en": "WhiteBIT secured a Virtual Assets Regulatory Authority licence in Dubai, aiming to launch a locally regulated crypto platform by 2027 and expand its global operations in the UAE.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حسم التعادل 1-1 الشوط الأول من مباراة بيراميدز والهلال السوداني، إذ تقدم أحمد سامي لبيراميدز وعادل أحمد المختار للهلال في الدقيقة 31.",
+          "ar": "تعادل بيراميدز مع الهلال السوداني في الجولة الثالثة من دوري أبطال إفريقيا، ليقع في فخ التعادل للمرة الأولى هذا الموسم بعد 21 انتصاراً متتالياً في مختلف البطولات.",
           "src_ar": "في الجول",
-          "en": "Pyramids and Sudan's Al Hilal were level 1-1 at half-time, after Ahmed Samy put Pyramids ahead and Ahmed El Mokhtar equalised for Al Hilal in the 31st minute.",
+          "en": "Pyramids drew with Sudan's Al Hilal in the third round of the CAF Champions League, dropping points for the first time this season after 21 consecutive wins in various competitions.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "سيقضي كانسيلو عقوبته بالكامل في كأس ملك إسبانيا، وسيغيب عن مباراة سبورتينغ خيخون في دور الـ16 وعن دور الـ8 حال التأهل.",
+          "src_ar": "في الجول",
+          "en": "Cancelo will serve his suspension in full in the Copa del Rey, and will miss the Sporting Gijon match in the round of 16 and the quarter-finals if his team qualifies.",
           "src_en": "FilGoal"
         }
       ]
