@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-18T14:00",
+  "id": "2026-12-18T15:00",
   "date": {
     "ar": "الجمعة 18 ديسمبر 2026",
     "en": "Friday 18 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الشباب والرياضة المصري أشرف صبحي إن مصر على أعتاب تنظيم الأولمبياد، وذلك بعد اختيار القاهرة عاصمة عالمية للرياضة.",
+          "ar": "لقي ثلاثة أشقاء مصرعهم في انهيار منزل أثناء نوم ساكنيه في صعيد مصر.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Minister of Youth and Sports Ashraf Sobhy said Egypt is on the verge of hosting the Olympics, after Cairo was chosen as a world capital of sport.",
+          "en": "Three siblings were killed when a house collapsed while its occupants were asleep in Upper Egypt.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت لجنة طوارئ الشتاء في غزة للجزيرة إن 206 مراكز نزوح ومخيمات غرقت بشكل كامل إثر المنخفض الجوي الأخير.",
+          "ar": "قال رئيس الوزراء الإسرائيلي بنيامين نتنياهو إن إسرائيل لن تسمح لإيران بإعادة بناء برنامجها النووي.",
           "src_ar": "الجزيرة",
-          "en": "Gaza's winter emergency committee told Al Jazeera that 206 displacement centres and camps were completely flooded as a result of the recent weather depression.",
+          "en": "Israeli Prime Minister Benjamin Netanyahu said Israel will not allow Iran to rebuild its nuclear programme.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "خرجت مظاهرات في الضفة الغربية احتجاجاً على اعتداءات المستوطنين الإسرائيليين.",
+          "ar": "ذكرت القناة 12 الإسرائيلية أن نتنياهو سيغادر إلى واشنطن يوم 27 ديسمبر الحالي للقاء الرئيس الأميركي دونالد ترمب.",
+          "src_ar": "سكاي نيوز عربية والجزيرة عاجل نقلاً عن القناة 12 الإسرائيلية",
+          "en": "Israel's Channel 12 reported that Netanyahu will travel to Washington on 27 December to meet US President Donald Trump.",
+          "src_en": "Sky News Arabia Breaking and Al Jazeera Breaking citing Israel's Channel 12"
+        },
+        {
+          "ar": "أصدر الشيخ حمدان بن محمد قراراً بتشكيل مجلس إدارة مؤسسة الأوقاف وإدارة أموال القُصّر في دبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Sheikh Hamdan bin Mohammed issued a decision forming the board of directors of Dubai's Awqaf and Minors Affairs Foundation.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قالت الخارجية الفلسطينية إن استمرار سياسة الاعتقالات التعسفية وهدم المنازل في الضفة الغربية سيؤجج الأوضاع ويقوض فرص الاستقرار.",
           "src_ar": "الجزيرة",
-          "en": "Demonstrations took place in the West Bank in protest against attacks by Israeli settlers.",
+          "en": "The Palestinian Foreign Ministry said the continued policy of arbitrary arrests and home demolitions in the West Bank will inflame the situation and undermine prospects for stability.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت الشرطة البريطانية اعتقال ثلاثة رجال يشتبه في صلتهم بمقتل شاب خارج مسجد في برمنغهام.",
-          "src_ar": "العربية",
-          "en": "British police announced the arrest of three men suspected of involvement in the killing of a young man outside a mosque in Birmingham.",
-          "src_en": "Al Arabiya"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "يتجه الذهب نحو تسجيل ثاني خسارة أسبوعية له.",
-          "src_ar": "العربية مصر",
-          "en": "Gold is heading for its second weekly loss.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قالت حركة حماس إن رفض إسرائيل إدخال الخيام والبيوت المتنقلة إلى غزة يفاقم معاناة أكثر من 1.4 مليون نازح.",
+          "src_ar": "الجزيرة",
+          "en": "Hamas said Israel's refusal to allow tents and mobile homes into Gaza is worsening the suffering of more than 1.4 million displaced people.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ارتفعت المؤشرات الأوروبية يوم الجمعة بعد قرار البنك المركزي الأوروبي.",
-          "src_ar": "CNBC عربية",
-          "en": "European indices rose on Friday after the European Central Bank's decision.",
-          "src_en": "CNBC Arabia"
+          "ar": "شهدت المملكة المتحدة استنفاراً أمنياً عقب تهديدات إلكترونية باستهداف 40 مسجداً ومقراً ومدرسة دينية.",
+          "src_ar": "الجزيرة",
+          "en": "The United Kingdom saw a security alert following online threats targeting 40 mosques, headquarters and religious schools.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,10 +60,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أدان نادي الرجاء البيضاوي إهانة بدر بانون لدى وصوله إلى مصر.",
-          "src_ar": "في الجول",
-          "en": "Raja Casablanca condemned the insulting of Badr Banoun on his arrival in Egypt.",
-          "src_en": "FilGoal"
+          "ar": "أعلن منظمون أن دورة الألعاب الأولمبية في لوس أنجلوس 2028 ستنطلق بمباراة ضمن دور المجموعات لمسابقة كرة القدم للرجال.",
+          "src_ar": "رويترز العربية",
+          "en": "Organisers announced that the Los Angeles 2028 Olympic Games will open with a men's football group-stage match.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
