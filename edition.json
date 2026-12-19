@@ -1,27 +1,39 @@
 {
-  "id": "2026-12-20T02:00",
+  "id": "2026-12-20T03:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حقق الجراح المصري محمد عبد الوهاب إنجازاً دولياً بتتويجه بجائزة «رجل العام 2026» بعد إسهاماته العلمية والبحثية، وقال إنه أجرى أكثر من 1270 عملية زراعة كبد وأهدى التقدير للمصريين.",
+          "ar": "اشتكى سكان عقار أمبروزو في الإسكندرية من عدم توفير بديل لهم، وقدموا مقترحات لإعادة بناء المبنى بصورة قانونية بعد إزالته.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian surgeon Mohamed Abdel Wahab won the \"Man of the Year 2026\" award for his scientific and research contributions, saying he had performed more than 1,270 liver transplants and dedicated the honour to Egyptians.",
+          "en": "Residents of the Ambrozo building in Alexandria complained that no alternative housing had been provided for them and proposed rebuilding the building legally after its removal.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "اعتُقل 11 من المشاركين في احتجاجات شارع أيالون في تل أبيب.",
-          "src_ar": "الجزيرة وهيئة البث الإسرائيلية",
-          "en": "Eleven participants in protests on Ayalon Street in Tel Aviv were arrested.",
-          "src_en": "Al Jazeera and the Israeli Broadcasting Authority"
+          "ar": "قال البيت الأبيض إن إدارة الرئيس الأميركي دونالد ترمب تمهد لبدء إجراءات لترحيل أكثر من 4400 صومالي يتواجدون في الولايات المتحدة بصفة لاجئين، مبررة القرار المرتقب بمخاوف أمنية وقضايا احتيال ببرامج المساعدات الحكومية.",
+          "src_ar": "الجزيرة",
+          "en": "The White House said the administration of US President Donald Trump is preparing to begin procedures to deport more than 4,400 Somalis in the United States as refugees, justifying the expected decision by security concerns and fraud cases in government aid programmes.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال وزير البيئة التركي إن فرق وزارته في حالة تأهب بعد زلزال بقوة 5.7 درجة ضرب منطقة مرادية بولاية وان شرقي البلاد، فيما قال وزير الداخلية إن فرق إدارة الكوارث والمؤسسات المعنية بدأت عمليات المسح الميداني في منطقة الزلزال.",
+          "src_ar": "الجزيرة",
+          "en": "Turkey's environment minister said his ministry's teams were on alert after a 5.7-magnitude earthquake struck the Muradiye area in Van province in the east of the country, while the interior minister said disaster-management teams and the relevant institutions had begun field surveys in the earthquake area.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تقترب موجة ضخمة من المتفرجين في نازاري بالبرتغال، وسط توقعات بأن يصل ارتفاع الأمواج إلى 25 متراً.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "A huge wave is approaching spectators in Nazare, Portugal, amid forecasts that waves could reach 25 metres in height.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -30,22 +42,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "حققت الأسهم الأميركية عودة قوية الأسبوع الماضي مع إقبال المستثمرين على شراء أسهم التكنولوجيا المتراجعة، ليرتفع مؤشر ناسداك بنسبة 5.5% ومؤشر ستاندرد آند بورز 500 بنسبة 3.3%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US stocks staged a strong comeback last week as investors bought beaten-down technology shares, with the Nasdaq rising 5.5% and the S&P 500 gaining 3.3%.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "يبسّط تطبيق «تم» في أبوظبي شراء السيارات المستعملة والتأمين عليها ونقل ملكيتها بسجلات موثقة حكومياً ومعاملات سلسة.",
-          "src_ar": "غلف نيوز",
-          "en": "Abu Dhabi's TAMM app simplifies buying, insuring and transferring ownership of used cars with government-verified records and seamless transactions.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أطلقت أبوظبي نظاماً مدعوماً بالذكاء الاصطناعي لرصد سبعة مخاطر رئيسية في مواقع البناء، بما يعزز السلامة والتطوير الحضري بحلول عام 2027.",
-          "src_ar": "غلف نيوز",
-          "en": "Abu Dhabi launched an AI-powered system to detect seven key construction site risks, enhancing safety and urban development by 2027.",
-          "src_en": "Gulf News"
+          "ar": "تتحول سفينة تركية إلى محطة كهرباء لتغذية مدينة بورتسودان.",
+          "src_ar": "الجزيرة",
+          "en": "A Turkish ship is being turned into a power station to supply the city of Port Sudan.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,33 +54,33 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تعقد جلسة مرتقبة بين الأهلي ومحمد هاني لحسم ملف تجديد تعاقده مع الفريق.",
-          "src_ar": "في الجول",
-          "en": "A session is expected between Al Ahly and Mohamed Hany to settle the renewal of his contract with the team.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "أضاف كانسيلو الهدف الثالث لبرشلونة في الدقيقة 51 ليتقدم على ريال سوسيداد بثلاثة أهداف دون رد.",
-          "src_ar": "في الجول",
-          "en": "Cancelo added Barcelona's third goal in the 51st minute to put them 3-0 ahead of Real Sociedad.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "حسم يوفنتوس القمة بفوزه على مستضيفه روما بثلاثة أهداف دون رد في الدوري الإيطالي.",
+          "ar": "خطف المصري أحمد الشامي وملاحه ليونارد كريمر لقب رالي باها عمان الدولي 2026.",
           "src_ar": "بي إن سبورتس",
-          "en": "Juventus settled the summit clash by beating hosts Roma 3-0 in Serie A.",
+          "en": "Egypt's Ahmed El Shamy and his co-driver Leonard Kramer snatched the title of the Oman International Baja Rally 2026.",
           "src_en": "beIN Sports"
         },
         {
-          "ar": "حسم باريس سان جيرمان مواجهته أمام إم سي جوبا في كأس فرنسا بفوز عريض بسبعة أهداف دون رد.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Paris Saint-Germain settled their Coupe de France tie against MC Juba with a resounding 7-0 win.",
-          "src_en": "beIN Sports"
+          "ar": "فاز المغرب الفاسي المغربي على حوريا كوناكري الغيني بأربعة أهداف دون رد في دوري أبطال إفريقيا ضمن مجموعة بيراميدز، ليبقى بيراميدز في الصدارة بسبع نقاط، يليه المغرب الفاسي بأربع نقاط، ثم الهلال السوداني بثلاث نقاط، وحوريا كوناكري بنقطة واحدة.",
+          "src_ar": "في الجول",
+          "en": "Morocco's MAS Fes beat Guinea's Horoya Conakry 4-0 in the CAF Champions League in Pyramids' group, leaving Pyramids top with seven points, followed by MAS Fes with four, Sudan's Al Hilal with three and Horoya Conakry with one.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "خطف النهضة فوزاً ثميناً على حساب ضيفه الخلود بهدف دون رد في الدوري السعودي.",
+          "ar": "اكتسح أهلي طرابلس، بقيادة حسام البدري وماييلي، ديربان سيتي الجنوب إفريقي بخمسة أهداف دون رد في الكونفدرالية، ليرفع رصيده إلى تسع نقاط في صدارة المجموعة الثانية بعد تحقيق العلامة الكاملة في أول ثلاث مباريات.",
+          "src_ar": "في الجول",
+          "en": "Ahli Tripoli, led by Hossam El Badry and Mayele, thrashed South Africa's Durban City 5-0 in the Confederation Cup to raise their tally to nine points at the top of Group Two after a perfect record in their first three matches.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "سجل مهاجم ليفربول كودي خاكبو هدفين ليقود فريقه للفوز على أرضه بهدفين لهدف على توتنهام هوتسبير، ويصعد بفريق المدرب أندوني إيراولا إلى المركز الثالث مؤقتاً في الدوري الإنجليزي الممتاز.",
+          "src_ar": "رويترز العربية",
+          "en": "Liverpool forward Cody Gakpo scored twice to lead his team to a 2-1 home win over Tottenham Hotspur and lift coach Andoni Iraola's side temporarily to third place in the Premier League.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "انتهى ديربي العاصمة اللبنانية بين النجمة والأنصار بفوز النجمة بخمسة أهداف لهدفين في مباراة مؤجلة من المرحلة الرابعة من بطولة الدوري المحلي.",
           "src_ar": "بي إن سبورتس",
-          "en": "Al Nahda snatched a valuable 1-0 win over visitors Al Kholood in the Saudi league.",
+          "en": "The Lebanese capital derby between Nejmeh and Ansar ended with Nejmeh winning 5-2 in a postponed match from round four of the domestic league.",
           "src_en": "beIN Sports"
         }
       ]
