@@ -1,44 +1,38 @@
 {
-  "id": "2026-12-19T16:00",
+  "id": "2026-12-19T17:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الإيراني إن العدو فشل في خلق اضطرابات اجتماعية وزعزعة أمن البلاد، ويسعى إلى دفع إيران للاستسلام عبر الضغط الاقتصادي بعد فشل الوسائل العسكرية.",
+          "ar": "شهد طريق الواحات في مصر مطاردة بين سائق سيارة ربع نقل ومواطنين بعد اصطدامه بعدة سيارات، وسط مطالبات بضبطه.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Wahat Road saw a chase between a pickup truck driver and citizens after he collided with several cars, amid calls for his arrest.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "أدانت الإمارات بشدة استهداف جماعة الحوثي محطة توزيع الأحمال الكهربائية في منطقة جازان السعودية.",
+          "src_ar": "وام وسكاي نيوز عربية",
+          "en": "The UAE strongly condemned the Houthi group's targeting of the electricity load-distribution station in Saudi Arabia's Jazan region.",
+          "src_en": "WAM and Sky News Arabia"
+        },
+        {
+          "ar": "قُتل 7 جنود روس نتيجة حريق في مستشفى عسكري، بحسب وسائل إعلام رسمية روسية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Seven Russian soldiers were killed in a fire at a military hospital, according to Russian state media.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "كشفت صحيفة يديعوت أحرونوت عن خطة يدرسها مجلس السلام في غزة لتفكيك الأونروا عبر عقوبات أمريكية وإيجاد بديل، وسط تحذيرات من تداعياتها على قضية اللاجئين.",
           "src_ar": "الجزيرة",
-          "en": "Iran's president said the enemy had failed to create social unrest and destabilize the country's security, and was seeking to force Iran to surrender through economic pressure after military means failed.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال قرقاش إن الإمارات تسعى إلى دعم التطلعات المشروعة للشعب الفلسطيني.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Gargash said the UAE seeks to support the legitimate aspirations of the Palestinian people.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال روبيو إن الولايات المتحدة وضعت الأساس لحل حرب أوكرانيا.",
-          "src_ar": "رويترز",
-          "en": "Rubio said the United States has laid the groundwork to resolve the Ukraine war.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أغلق الاحتلال حواجز وبوابات عسكرية شمالي الضفة الغربية شملت نابلس وسلفيت وطوباس.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli forces closed military checkpoints and gates in the northern West Bank, including Nablus, Salfit and Tubas.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أفادت شبكة أطباء السودان بنزوح أكثر من 5 آلاف شخص من محلية الكرمك في ولاية النيل الأزرق إلى معسكرات الدمازين والروصيرص جنوب شرقي السودان، بينهم 210 نساء حوامل و1240 من كبار السن.",
-          "src_ar": "الجزيرة",
-          "en": "The Sudan Doctors Network reported that more than 5,000 people were displaced from Al-Kurmuk locality in Blue Nile State to camps in Damazin and Roseires in southeastern Sudan, including 210 pregnant women and 1,240 elderly people.",
+          "en": "Yedioth Ahronoth revealed a plan being studied by the Gaza Board of Peace to dismantle UNRWA through US sanctions and finding an alternative, amid warnings over its repercussions for the refugee issue.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفعت إيرادات الاتحاد المصري لكرة القدم 185% إلى نحو 1.9 مليار جنيه خلال السنة المالية المنتهية في 30 يونيو 2026، مدفوعة بالعوائد المرتبطة بالمنتخب الأول وكأس العالم.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Football Association revenues rose 185% to about EGP 1.9 billion in the fiscal year ended 30 June 2026, driven by returns linked to the national team and the World Cup.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تسعى مصر للحصول على 1.6 مليار دولار من 4 مؤسسات دولية.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt is seeking $1.6 billion from four international institutions.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "نمت رؤوس أموال صناديق الاستثمار في سلطنة عُمان 44.4% إلى 1.51 مليار ريال.",
+          "ar": "تنشئ مصر أول مصنع في أفريقيا لبطاريات الليثيوم أيون باستثمارات 50 مليون دولار في منطقة السخنة الصناعية، بطاقة إنتاجية سنوية تبلغ 1 غيغاواط ساعة، على أن يبدأ إنتاج أنظمة تخزين الطاقة في مارس 2027.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Investment fund capital in Oman grew 44.4% to OMR 1.51 billion.",
+          "en": "Egypt is establishing Africa's first lithium-ion battery factory with $50 million in investment in the Sokhna industrial zone, with annual production capacity of 1 gigawatt-hour, with energy storage system production set to begin in March 2027.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ستشتري شركة أوروبيندو فارما الهندية عمليات شركة لانيت في الولايات المتحدة مقابل 250 مليون دولار.",
-          "src_ar": "رويترز",
-          "en": "India's Aurobindo Pharma will buy Lannett's US operations for $250 million.",
-          "src_en": "Reuters"
+          "ar": "قال وزير المالية المصري أحمد كجوك إنه تم تسجيل 5 ملايين وحدة عقارية طواعية إلكترونيًا عبر تطبيق الضرائب العقارية.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian Finance Minister Ahmed Kouchouk said 5 million real estate units had been voluntarily registered electronically through the real estate tax app.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "تراجعت احتياطيات مصرف لبنان بنحو 700 مليون دولار، في وقت تشير فيه التوقعات إلى انكماش الاقتصاد اللبناني بنسبة 8%.",
+          "src_ar": "الجزيرة",
+          "en": "Banque du Liban reserves fell by about $700 million, at a time when forecasts point to Lebanon's economy contracting by 8%.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قاد رونالدو النصر للفوز على الكويت الكويتي في دوري أبطال آسيا.",
-          "src_ar": "في الجول",
-          "en": "Ronaldo led Al-Nassr to victory over Kuwait SC in the AFC Champions League.",
-          "src_en": "FilGoal"
+          "ar": "قال الألماني يوزيف تسنباور، مدرب الهلال السوداني، إن بيراميدز المصري أفضل فريق في أفريقيا حاليًا، ومن الصعب للغاية اللعب أمامه لأنه يجيد الأداء بنفس القوة على أرضه وخارجها.",
+          "src_ar": "رويترز العربية",
+          "en": "German coach Josef Zinnbauer of Sudan's Al-Hilal said Egypt's Pyramids are currently the best team in Africa and extremely difficult to play against because they perform with the same strength at home and away.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "انطلقت فعاليات النسخة التاسعة من سباق كأس مجلس التعاون الخليجي للموسم 2026-2027 على مضمار الشارقة لونجين.",
+          "ar": "قال رئيس اتحاد الفروسية إن بطولة العالم للقدرة والتحمل «أبوظبي 2026» تسجل أرقام مشاركة غير مسبوقة.",
           "src_ar": "وام",
-          "en": "The ninth edition of the GCC Cup race for the 2026-2027 season got under way at Sharjah Longines Racecourse.",
+          "en": "The president of the Equestrian Federation said the Abu Dhabi 2026 World Endurance Championship is recording unprecedented participation numbers.",
           "src_en": "WAM"
         }
       ]
