@@ -1,63 +1,39 @@
 {
-  "id": "2026-12-19T08:00",
+  "id": "2026-12-19T09:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت وزارتا الخارجية والخزانة الأمريكيتان فرض حزمة عقوبات جديدة تستهدف قطاع النفط الإيراني، وتشمل 12 شركة و4 أفراد وناقلة غاز مسال.",
-          "src_ar": "الجزيرة وغلف نيوز",
-          "en": "The US State and Treasury departments announced a new package of sanctions targeting Iran's oil sector, covering 12 companies, 4 individuals and an LNG tanker.",
-          "src_en": "Al Jazeera and Gulf News"
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن كوريا الجنوبية تحرز «تقدماً كبيراً» في تنفيذ الاتفاق التجاري.",
+          "src_ar": "رويترز",
+          "en": "US President Donald Trump said South Korea is making “big progress” on implementing the trade deal.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "توقّع المركز الوطني للأرصاد انخفاض درجات الحرارة ورياحاً تصل سرعتها إلى 60 كيلومتراً في الساعة وغباراً مثاراً وبحراً مضطرباً وفرصاً لهطول الأمطار على أجزاء من الإمارات حتى 23 ديسمبر.",
+          "ar": "تظاهر محتجون في مدينة تيخوانا المكسيكية تنديداً بسياسات الهجرة الأمريكية واحتجاجاً على اعتقال المهاجرين غير النظاميين الذي تنفذه إدارة ترمب.",
+          "src_ar": "الجزيرة",
+          "en": "Protesters demonstrated in the Mexican city of Tijuana denouncing US immigration policies and protesting the Trump administration's arrests of irregular migrants.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حُكم على لويجي مانجيوني بالسجن 35 عاماً بتهمة ملاحقة الرئيس التنفيذي لشركة يونايتد هيلث كير برايان طومسون الذي قُتل، بعد إقراره بالذنب في تهم الملاحقة دون تهم القتل.",
           "src_ar": "غلف نيوز",
-          "en": "The National Center of Meteorology forecasts cooler temperatures, winds of up to 60 km/h, blowing dust, rough seas and chances of rain across parts of the UAE until December 23.",
+          "en": "Luigi Mangione was sentenced to 35 years in prison for stalking slain UnitedHealthcare CEO Brian Thompson, after pleading guilty to stalking charges but not to murder charges.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "خفّض خطأ المتوفى في حادث دهس قيمة الدية من 200 ألف درهم إلى 80 ألف درهم.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The deceased's fault in a run-over accident reduced the blood money (diya) from 200,000 dirhams to 80,000 dirhams.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "تحرّكت إدارة الرئيس الأمريكي دونالد ترمب لبيع أسلحة لإسرائيل بنحو 7 مليارات دولار رغم اعتراضات في الكونغرس، وتشمل الصفقات المقترحة عشرات آلاف القنابل الثقيلة وصواريخ اعتراضية بقيمة مليار دولار، وفق وثائق نقلتها نيويورك تايمز.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
-          "en": "The Trump administration moved to sell Israel weapons worth about $7 billion despite objections in Congress, with the proposed deals including tens of thousands of heavy bombs and interceptor missiles worth $1 billion, according to documents cited by the New York Times.",
-          "src_en": "Al Jazeera and Sky News Arabia Breaking"
-        },
-        {
-          "ar": "رفضت السيناتور جين شاهين وعضو مجلس النواب غريغوري ميكس الموافقة على بيع قنابل ثقيلة لإسرائيل، وقالت شاهين لنيويورك تايمز إن تجاوز اعتراضاتهما مع اقتراب نهاية دورة الكونغرس الحالية يتناقض تماماً مع مبدأ الشفافية.",
+          "ar": "قال وزير الداخلية التركي علي يرلي قايا إن أكثر من 784 ألف لاجئ سوري عادوا طوعاً من تركيا إلى بلادهم منذ ديسمبر 2024، وإن إجمالي العائدين طوعاً منذ عام 2016 بلغ مليوناً و520 ألف شخص.",
           "src_ar": "الجزيرة",
-          "en": "Senator Jeanne Shaheen and Representative Gregory Meeks refused to approve the sale of heavy bombs to Israel, with Shaheen telling the New York Times that overriding their objections as the current Congress nears its end completely contradicts the principle of transparency.",
+          "en": "Turkish Interior Minister Ali Yerlikaya said more than 784,000 Syrian refugees have voluntarily returned from Turkey to their country since December 2024, and that the total number of voluntary returnees since 2016 has reached 1.52 million.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت وزارة الخارجية الأمريكية لنيويورك تايمز إنها أبلغت الكونغرس بـ13 صفقة أسلحة لأربع دول بقيمة 7.8 مليارات دولار بعد التشاور معه.",
-          "src_ar": "الجزيرة",
-          "en": "The US State Department told the New York Times it had notified Congress of 13 arms deals for four countries worth $7.8 billion after consulting it.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أدان أعضاء مجلس الأمن الدولي القصف الإسرائيلي الأخير لموقع للأمم المتحدة في جبل الشيخ، ودعوا إلى تحقيق أممي، معربين عن قلق بالغ إزاء كل ما قد يقوّض التقدم نحو تسوية سلمية بين سوريا وإسرائيل.",
-          "src_ar": "الجزيرة",
-          "en": "UN Security Council members condemned the recent Israeli shelling of a UN site in Jabal al-Sheikh and called for a UN investigation, expressing grave concern over anything that could undermine progress toward a peaceful settlement between Syria and Israel.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تقاتل نقابة المحامين الأمريكية للاحتفاظ بدورها كجهة اعتماد لكليات الحقوق أثناء الاستئناف.",
-          "src_ar": "رويترز",
-          "en": "The American Bar Association is fighting to retain its law school accreditor role during an appeal.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -66,16 +42,46 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "يشهد قطاع أشباه الموصلات تباطؤاً مع اقتراب نهاية العام، لكن بنك أوف أميركا يتوقع اقتراب الصناعة من أدنى مستوياتها، فيما قد يتباطأ الإنفاق الرأسمالي على الذكاء الاصطناعي مطلع 2027، وينصح المحلل فيفيك آريا المستثمرين بالاستعداد لتباطؤ النمو لا لانخفاضه.",
-          "src_ar": "CNBC عربية",
-          "en": "The semiconductor sector is slowing as the year ends, but Bank of America expects the industry is nearing its trough, while AI capital spending may slow in early 2027, with analyst Vivek Arya advising investors to prepare for slower growth rather than a decline.",
-          "src_en": "CNBC Arabia"
+          "ar": "قد تُحدث لوائح السكن المشترك الجديدة في دبي تحولاً في الإيجارات بحلول عام 2027، مع متطلبات قانونية ومعايير للمعيشة.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai's new shared housing regulations could transform renting by 2027, with legal requirements and living standards.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "تتجه أوروبا نحو التعاون مع الصين لإدارة مخاطر الذكاء الاصطناعي عالمياً، وسط اختلاف الأولويات مع واشنطن التي تركز على التفوق التكنولوجي، فيما توقّع الرئيس الفنلندي وقوع كارثة مرتبطة بالذكاء الاصطناعي خلال الأشهر الستة المقبلة دون أن يعرف طبيعتها.",
-          "src_ar": "العربية Business",
-          "en": "Europe is moving toward cooperation with China to manage global AI risks, amid differing priorities with Washington, which focuses on technological supremacy, while Finland's president predicted an AI-related disaster within the next six months without knowing its nature.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أدرجت الولايات المتحدة شركات في 12 دولة على القائمة السوداء بسبب الرقائق، في أحدث خطوة ضمن حملتها للحد من وصول الصين إلى الرقائق المتقدمة عبر ثغرات التجارة والتهريب.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "The United States blacklisted companies in 12 countries over chips, in the latest step in its campaign to limit China's access to advanced chips through trade loopholes and smuggling.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "تراجعت أسهم إمبريال براندز بعد تقرير عن عرض استحواذ بقيمة 52 جنيهاً إسترلينياً للسهم.",
+          "src_ar": "رويترز",
+          "en": "Imperial Brands shares slid after a report of a £52-a-share takeover offer.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال باحثون في أوبن إيه آي إنهم لا يستطيعون معرفة كيفية اتخاذ الذكاء الاصطناعي للشركة قراراته، وفق تقرير.",
+          "src_ar": "رويترز",
+          "en": "OpenAI researchers say they cannot know how the company's AI makes its decisions, according to a report.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "ستكون استردادات الرسوم الجمركية الأمريكية موضع ترحيب كبير لدى المستوردين الأصغر حجماً.",
+          "src_ar": "رويترز",
+          "en": "US tariff refunds would be most welcome for smaller importers.",
+          "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "قال سالم ملهوف إن مشاركة حمدان بن محمد مصدر بهجة لجميع فرسان مونديال أبوظبي للقدرة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Salem Malhouf said Hamdan bin Mohammed's participation is a source of joy for all riders at the Abu Dhabi Endurance World Championship.",
+          "src_en": "Emirates Today"
         }
       ]
     }
