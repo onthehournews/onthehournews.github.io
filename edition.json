@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-19T19:00",
+  "id": "2026-12-19T20:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حظرت إيران حركة جميع السفن في مضيق هرمز حتى صباح الغد بسبب الرياح القوية وارتفاع الأمواج، وفق وسائل إعلام رسمية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Iran banned the movement of all ships in the Strait of Hormuz until tomorrow morning due to strong winds and high waves, according to official media.",
-          "src_en": "CNBC Arabia"
+          "ar": "قرر وزير النقل كامل الوزير زيارة أسرة المزارع حسن محمد حسن وتقديم واجب العزاء لها خلال زيارته المرتقبة لمحافظة قنا، بعد وفاة المزارع متأثراً بإصابته إثر تصديه لمحاولة سرقة قضبان خط سكة حديد «الديكوفيل» المخصص لنقل محصول قصب السكر بمركز أبوتشت.",
+          "src_ar": "العربية مصر",
+          "en": "Transport Minister Kamel El-Wazir decided to visit the family of farmer Hassan Mohamed Hassan and offer condolences during his upcoming visit to Qena Governorate, after the farmer died from injuries sustained while confronting an attempt to steal rails from the Decauville railway line used to transport the sugarcane crop in Abu Tesht.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه استخدم حق النقض ضد قانون الشفافية الخاص بملفات إبستين «لحماية الدستور»، رافضاً اعتبار تجاوز الكونغرس المحتمل لنقضه انتقاصاً من نفوذه على الجمهوريين.",
-          "src_ar": "رويترز",
-          "en": "President Donald Trump said he vetoed the Epstein Files Transparency Act to \"protect the Constitution,\" dismissing suggestions that a congressional override of his veto was a rebuke of his influence over Republicans.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أسفرت اشتباكات في بنغلاديش بين أنصار رئيسة الوزراء السابقة الشيخة حسينة والشرطة عن مقتل 4 أشخاص وإصابة العشرات، وسط اضطرابات في غوبالغانج والمناطق المجاورة.",
-          "src_ar": "غلف نيوز",
-          "en": "Clashes in Bangladesh between supporters of former Prime Minister Sheikh Hasina and police left four people dead and dozens injured, amid unrest in Gopalganj and nearby areas.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "عادت حركة «السترات الصفراء» إلى الشارع الفرنسي احتجاجاً على غلاء المعيشة والضرائب وسياسات التقشف، وسط استنفار أمني واسع.",
+          "ar": "قالت مفوضة السياسة الخارجية بالاتحاد الأوروبي كايا كالاس إن هجمات روسيا على سفن تجارية بمياه رومانيا دليل على أنها لا تريد وقف الحرب، ودعا الاتحاد الأوروبي إلى وقف إطلاق النار في البحر الأسود للسماح بمرور آمن لصادرات الحبوب.",
           "src_ar": "الجزيرة",
-          "en": "The Yellow Vests movement returned to the streets of France in protest against the cost of living, taxes and austerity policies, amid a wide security mobilisation.",
+          "en": "EU foreign policy chief Kaja Kallas said Russia's attacks on commercial ships in Romanian waters were proof it does not want to stop the war, and the European Union called for a ceasefire in the Black Sea to allow safe passage for grain exports.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أصيب 3 أشخاص بحروق وتضررت أكثر من 40 سيارة جراء انفجار وحريق في محطة لتعبئة الغاز بمدينة لاغوس النيجيرية.",
-          "src_ar": "الجزيرة",
-          "en": "Three people suffered burns and more than 40 cars were damaged in an explosion and fire at a gas filling station in the Nigerian city of Lagos.",
-          "src_en": "Al Jazeera"
+          "ar": "تبحث شرطة لندن عن 8 فتية تونسيين اختفوا خلال رحلة مدرسية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "London police are searching for eight Tunisian boys who disappeared during a school trip.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عاماً في سجن اتحادي بتهمة ملاحقة وقتل مسؤول تنفيذي في شركة تأمين صحي بالرصاص على رصيف في مانهاتن.",
-          "src_ar": "رويترز",
-          "en": "Luigi Mangione was sentenced to over 35 years in federal prison for stalking and fatally shooting a health-insurance executive on a Manhattan sidewalk.",
-          "src_en": "Reuters"
+          "ar": "قال مسؤولون إن فرق الإنقاذ انتشلت ثلاث جثث أخرى قبالة جزيرة لامبيدوزا بجنوب إيطاليا، بعد يوم من اصطدام قارب مطاطي يقل مهاجرين من ليبيا بالصخور.",
+          "src_ar": "رويترز العربية",
+          "en": "Officials said rescue teams recovered three more bodies off the island of Lampedusa in southern Italy, a day after a rubber boat carrying migrants from Libya hit rocks.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "تسبب انهيار كتل جليدية في مدينة ألماتي بكازاخستان في انسداد مجرى النهر وغمر مقابر.",
+          "src_ar": "الجزيرة",
+          "en": "The collapse of ice blocks in the Kazakh city of Almaty blocked the river's course and flooded cemeteries.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استحوذت مجموعة «أوازيس جروب جاردن بيتش» المصرية على مشروع «جيزة نايل تاورز» الفندقي بمحافظة الجيزة باستثمارات 7 مليارات جنيه (130 مليون دولار)، ويضم المشروع نحو 350 غرفة فندقية، وتعتزم المجموعة تنفيذ أعمال تجديد وتأهيل لرفع كفاءته التشغيلية.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's Oasis Group Garden Beach acquired the Giza Nile Towers hotel project in Giza Governorate with investments of 7 billion Egyptian pounds ($130 million); the project includes about 350 hotel rooms, and the group plans renovation and rehabilitation work to raise its operational efficiency.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تجاوزت قيمة مشروعات مراكز البيانات في الخليج 93 مليار دولار، موزعة على أكثر من 174 مشروعاً، بحسب مؤسسة «ميد»، وتصدرت الإمارات القدرات التشغيلية بنحو 476 ميغاواط تمثل 45% من الإجمالي الخليجي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The value of data centre projects in the Gulf exceeded $93 billion, spread across more than 174 projects, according to MEED, with the UAE leading operational capacity at about 476 megawatts, representing 45% of the Gulf total.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تواجه اليابان معضلة اقتصادية مع رفع الفائدة إلى 1.5%، وهو أعلى مستوى في 31 عاماً.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Japan faces an economic dilemma as interest rates rise to 1.5%, the highest level in 31 years.",
-          "src_en": "CNBC Arabia"
+          "ar": "يشهد القطاع الصحي بسلطنة عُمان توطين 4 مشروعات وطرح 6 فرص استثمارية بقيمة إجمالية تبلغ 119.9 مليون ريال عُماني.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman's health sector is seeing the localisation of four projects and the offering of six investment opportunities with a total value of 119.9 million Omani rials.",
+          "src_en": "News Center"
         }
       ]
     },
@@ -72,15 +66,21 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "لن تقام مباراة النادي الإفريقي ومولودية الجزائر ضمن منافسات دوري أبطال إفريقيا في موعدها المحدد، إذ قرر مراقب المباراة عدم إقامتها في موعدها بسبب رفض جماهير مولودية الجزائر مغادرة ملعب رادس.",
-          "src_ar": "بي إن سبورتس",
-          "en": "The CAF Champions League match between Club Africain and MC Alger will not be played at its scheduled time, as the match commissioner decided not to hold it on schedule because MC Alger fans refused to leave Rades Stadium.",
-          "src_en": "beIN Sports"
+          "ar": "أعلن اتحاد الكرة حصوله على حكم من فيفا برفض شكوى ميكالي وعدم أحقيته في الحصول على كامل عقده.",
+          "src_ar": "في الجول",
+          "en": "The Football Association announced it had obtained a FIFA ruling rejecting Micale's complaint and his entitlement to his full contract.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "تأخر الأهلي في الشوط الأول أمام ألورون ڤارتا زاڤييرتشه بنتيجة 12-25 في نصف نهائي كأس العالم للأندية للكرة الطائرة.",
+          "ar": "تُوّج حمدان بن محمد بطلاً للعالم للقدرة للمرة الثانية.",
+          "src_ar": "وام",
+          "en": "Hamdan bin Mohammed was crowned world endurance champion for the second time.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "سجل هالاند هدف تقدم مانشستر سيتي 1-0 على هال سيتي في الدقيقة 42 برأسية عبرت خط المرمى.",
           "src_ar": "في الجول",
-          "en": "Al Ahly trailed Aluron Warta Zawiercie 12-25 in the first set of the Club World Championship volleyball semi-final.",
+          "en": "Haaland scored to put Manchester City 1-0 ahead against Hull City in the 42nd minute with a header that crossed the goal line.",
           "src_en": "FilGoal"
         }
       ]
