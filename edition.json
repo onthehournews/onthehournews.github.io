@@ -1,39 +1,57 @@
 {
-  "id": "2026-12-20T03:00",
+  "id": "2026-12-20T04:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اشتكى سكان عقار أمبروزو في الإسكندرية من عدم توفير بديل لهم، وقدموا مقترحات لإعادة بناء المبنى بصورة قانونية بعد إزالته.",
+          "ar": "عثر أهالي على حفرة بها رفات بشرية بجوار المقابر في أبو قرقاص بالمنيا، فيما قال رئيس المدينة إن الأمن يحقق مع الحفارين لكشف الملابسات.",
           "src_ar": "العربية مصر",
-          "en": "Residents of the Ambrozo building in Alexandria complained that no alternative housing had been provided for them and proposed rebuilding the building legally after its removal.",
+          "en": "Residents found a pit containing human remains next to the cemeteries in Abu Qurqas in Minya, while the city head said security forces were questioning the gravediggers to uncover the circumstances.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال البيت الأبيض إن إدارة الرئيس الأميركي دونالد ترمب تمهد لبدء إجراءات لترحيل أكثر من 4400 صومالي يتواجدون في الولايات المتحدة بصفة لاجئين، مبررة القرار المرتقب بمخاوف أمنية وقضايا احتيال ببرامج المساعدات الحكومية.",
+          "ar": "قال زعيم الديمقراطيين في مجلس النواب الأمريكي حكيم جيفريز إن إدارة الرئيس دونالد ترمب قررت نقل قنابل تزن ألفي رطل إلى إسرائيل، معتبراً أنه ينبغي عدم المضي قدماً في هذه الصفقة.",
           "src_ar": "الجزيرة",
-          "en": "The White House said the administration of US President Donald Trump is preparing to begin procedures to deport more than 4,400 Somalis in the United States as refugees, justifying the expected decision by security concerns and fraud cases in government aid programmes.",
+          "en": "US House Democratic leader Hakeem Jeffries said President Donald Trump's administration had decided to transfer 2,000-pound bombs to Israel, arguing that the deal should not go ahead.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال وزير البيئة التركي إن فرق وزارته في حالة تأهب بعد زلزال بقوة 5.7 درجة ضرب منطقة مرادية بولاية وان شرقي البلاد، فيما قال وزير الداخلية إن فرق إدارة الكوارث والمؤسسات المعنية بدأت عمليات المسح الميداني في منطقة الزلزال.",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه يريد أن تعمل المجموعة التي تحقق في تدخل صيني مزعوم لفترة أطول.",
+          "src_ar": "رويترز",
+          "en": "US President Donald Trump said he wants the group probing alleged China interference to work longer.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أثارت عبارة «فليساعدني الله» جدلاً بعد توجيهات من وزير الحرب الأمريكي بإلزام المسؤولين بتلاوتها ضمن القسم العسكري.",
           "src_ar": "الجزيرة",
-          "en": "Turkey's environment minister said his ministry's teams were on alert after a 5.7-magnitude earthquake struck the Muradiye area in Van province in the east of the country, while the interior minister said disaster-management teams and the relevant institutions had begun field surveys in the earthquake area.",
+          "en": "The phrase \"so help me God\" sparked controversy after directives from the US secretary of war requiring officials to recite it as part of the military oath.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تقترب موجة ضخمة من المتفرجين في نازاري بالبرتغال، وسط توقعات بأن يصل ارتفاع الأمواج إلى 25 متراً.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "A huge wave is approaching spectators in Nazare, Portugal, amid forecasts that waves could reach 25 metres in height.",
-          "src_en": "CNBC Arabia"
+          "ar": "تلتقي مناظر ليوا الطبيعية بعالم «أراكيس» في عرض متحفي رائد.",
+          "src_ar": "غلف نيوز",
+          "en": "Liwa's landscapes meet Arrakis in a groundbreaking museum showcase.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أفاد تقرير نشرته صحيفة نيويورك تايمز بأن أجهزة المخابرات الأمريكية خلصت إلى أن مديرية المخابرات العسكرية الروسية ضالعة في الانفجارات التي وقعت في مصنع للمتفجرات في صربيا.",
+          "src_ar": "رويترز العربية",
+          "en": "A New York Times report said US intelligence agencies concluded that Russia's military intelligence directorate was involved in the explosions at an explosives factory in Serbia.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قال الإسعاف الإسرائيلي إن أكثر من 30 شخصاً أصيبوا في مظاهرات شارع أيالون بتل أبيب بينهم عناصر شرطة، فيما أعلنت الشرطة إصابة 29 من عناصرها واعتقال أكثر من 20 من المحتجين ضد حكومة آيزنكوت.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Israel's ambulance service said more than 30 people were injured in the Ayalon Street demonstrations in Tel Aviv, including police officers, while police said 29 of their personnel were injured and more than 20 protesters against the Eisenkot government were arrested.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         }
       ]
     },
@@ -42,10 +60,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تتحول سفينة تركية إلى محطة كهرباء لتغذية مدينة بورتسودان.",
-          "src_ar": "الجزيرة",
-          "en": "A Turkish ship is being turned into a power station to supply the city of Port Sudan.",
-          "src_en": "Al Jazeera"
+          "ar": "هبطت طائرة إيرباص A380 التابعة لطيران الإمارات في مطار مدريد باراخاس وسط هبات رياح قوية وصلت سرعتها إلى 72 كيلومتراً في الساعة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "An Emirates Airbus A380 landed at Madrid-Barajas Airport amid strong wind gusts reaching 72 kilometres per hour.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -54,34 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "خطف المصري أحمد الشامي وملاحه ليونارد كريمر لقب رالي باها عمان الدولي 2026.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Egypt's Ahmed El Shamy and his co-driver Leonard Kramer snatched the title of the Oman International Baja Rally 2026.",
-          "src_en": "beIN Sports"
+          "ar": "تلقى روما هزيمة بثلاثة أهداف دون رد أمام يوفنتوس.",
+          "src_ar": "رويترز",
+          "en": "Roma were handed a 3-0 defeat by Juventus.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "فاز المغرب الفاسي المغربي على حوريا كوناكري الغيني بأربعة أهداف دون رد في دوري أبطال إفريقيا ضمن مجموعة بيراميدز، ليبقى بيراميدز في الصدارة بسبع نقاط، يليه المغرب الفاسي بأربع نقاط، ثم الهلال السوداني بثلاث نقاط، وحوريا كوناكري بنقطة واحدة.",
-          "src_ar": "في الجول",
-          "en": "Morocco's MAS Fes beat Guinea's Horoya Conakry 4-0 in the CAF Champions League in Pyramids' group, leaving Pyramids top with seven points, followed by MAS Fes with four, Sudan's Al Hilal with three and Horoya Conakry with one.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "اكتسح أهلي طرابلس، بقيادة حسام البدري وماييلي، ديربان سيتي الجنوب إفريقي بخمسة أهداف دون رد في الكونفدرالية، ليرفع رصيده إلى تسع نقاط في صدارة المجموعة الثانية بعد تحقيق العلامة الكاملة في أول ثلاث مباريات.",
-          "src_ar": "في الجول",
-          "en": "Ahli Tripoli, led by Hossam El Badry and Mayele, thrashed South Africa's Durban City 5-0 in the Confederation Cup to raise their tally to nine points at the top of Group Two after a perfect record in their first three matches.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "سجل مهاجم ليفربول كودي خاكبو هدفين ليقود فريقه للفوز على أرضه بهدفين لهدف على توتنهام هوتسبير، ويصعد بفريق المدرب أندوني إيراولا إلى المركز الثالث مؤقتاً في الدوري الإنجليزي الممتاز.",
+          "ar": "تعادل ميلان للمرة الثانية توالياً في الدوري الإيطالي، إذ سجل نيكو باز هدفاً لكومو بعد أن تقدم كريستيان بوليسيك لميلان، لتنتهي المباراة بالتعادل بهدف لكل فريق على ملعب سان سيرو.",
           "src_ar": "رويترز العربية",
-          "en": "Liverpool forward Cody Gakpo scored twice to lead his team to a 2-1 home win over Tottenham Hotspur and lift coach Andoni Iraola's side temporarily to third place in the Premier League.",
+          "en": "Milan drew for the second straight time in Italy's top flight, as Nico Paz scored for Como after Christian Pulisic had put Milan ahead, with the match ending 1-1 at San Siro.",
           "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "انتهى ديربي العاصمة اللبنانية بين النجمة والأنصار بفوز النجمة بخمسة أهداف لهدفين في مباراة مؤجلة من المرحلة الرابعة من بطولة الدوري المحلي.",
-          "src_ar": "بي إن سبورتس",
-          "en": "The Lebanese capital derby between Nejmeh and Ansar ended with Nejmeh winning 5-2 in a postponed match from round four of the domestic league.",
-          "src_en": "beIN Sports"
         }
       ]
     }
