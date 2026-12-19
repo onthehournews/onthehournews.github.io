@@ -1,38 +1,50 @@
 {
-  "id": "2026-12-19T09:00",
+  "id": "2026-12-19T10:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن كوريا الجنوبية تحرز «تقدماً كبيراً» في تنفيذ الاتفاق التجاري.",
+          "ar": "تتحول بحيرة البرج إلى مسرح متحرّك في احتفالات «رأس السنة 2027».",
+          "src_ar": "الإمارات اليوم",
+          "en": "The Burj Lake is turning into a moving stage for the “New Year 2027” celebrations.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "ألغى جراح عملية لمريض تناول رشفة ماء، فقام بتحطيم سيارته.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A surgeon cancelled an operation for a patient who had taken a sip of water, and his car was smashed.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "ألغى قاضٍ أمريكي سياسة الرئيس دونالد ترمب القاضية باحتجاز مهاجرين في قاعدة غوانتانامو.",
           "src_ar": "رويترز",
-          "en": "US President Donald Trump said South Korea is making “big progress” on implementing the trade deal.",
+          "en": "A US judge struck down President Donald Trump's policy of holding migrants at Guantanamo Bay.",
           "src_en": "Reuters"
         },
         {
-          "ar": "تظاهر محتجون في مدينة تيخوانا المكسيكية تنديداً بسياسات الهجرة الأمريكية واحتجاجاً على اعتقال المهاجرين غير النظاميين الذي تنفذه إدارة ترمب.",
+          "ar": "توفيت الرضيعة رجاء أبو حطب (33 يوماً) بعد ستة أيام في العناية المركزة، متأثرة بتداعيات البرد القارس في قطاع غزة.",
           "src_ar": "الجزيرة",
-          "en": "Protesters demonstrated in the Mexican city of Tijuana denouncing US immigration policies and protesting the Trump administration's arrests of irregular migrants.",
+          "en": "Baby Rajaa Abu Hatab (33 days old) died after six days in intensive care, affected by the consequences of the bitter cold in the Gaza Strip.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حُكم على لويجي مانجيوني بالسجن 35 عاماً بتهمة ملاحقة الرئيس التنفيذي لشركة يونايتد هيلث كير برايان طومسون الذي قُتل، بعد إقراره بالذنب في تهم الملاحقة دون تهم القتل.",
-          "src_ar": "غلف نيوز",
-          "en": "Luigi Mangione was sentenced to 35 years in prison for stalking slain UnitedHealthcare CEO Brian Thompson, after pleading guilty to stalking charges but not to murder charges.",
-          "src_en": "Gulf News"
+          "ar": "يُتوقع أن يعيّن الرئيس البرازيلي لولا أودو فاليرو وزيراً لخارجية البرازيل، بحسب مصادر.",
+          "src_ar": "رويترز",
+          "en": "Brazilian President Lula is expected to name Audo Faleiro as Brazil's foreign minister, sources say.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قال وزير الداخلية التركي علي يرلي قايا إن أكثر من 784 ألف لاجئ سوري عادوا طوعاً من تركيا إلى بلادهم منذ ديسمبر 2024، وإن إجمالي العائدين طوعاً منذ عام 2016 بلغ مليوناً و520 ألف شخص.",
+          "ar": "تحاصر الشرطة مشتبهاً به في جريمة قتل أثناء تخييمه بمنطقة شجرية بولاية واشنطن الأمريكية.",
           "src_ar": "الجزيرة",
-          "en": "Turkish Interior Minister Ali Yerlikaya said more than 784,000 Syrian refugees have voluntarily returned from Turkey to their country since December 2024, and that the total number of voluntary returnees since 2016 has reached 1.52 million.",
+          "en": "Police are surrounding a murder suspect camping in a wooded area in the US state of Washington.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -42,34 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قد تُحدث لوائح السكن المشترك الجديدة في دبي تحولاً في الإيجارات بحلول عام 2027، مع متطلبات قانونية ومعايير للمعيشة.",
+          "ar": "استردت استثمار القابضة القطرية صكوكاً بقيمة 381.6 مليون ريال وسط تصاعد الالتزامات التمويلية.",
+          "src_ar": "CNBC عربية",
+          "en": "Qatar's Istithmar Holding redeemed sukuk worth 381.6 million riyals amid rising financing obligations.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "يتجه ميناء الحاويات في لوس أنجلوس إلى تحطيم رقم قياسي في حجم المناولة بعد الهدنة التجارية بين الولايات المتحدة والصين.",
+          "src_ar": "رويترز",
+          "en": "The Los Angeles container port is set to break a volume record after the US-China trade truce.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "وضعت الهند هدفاً طموحاً بأن تصبح ضمن أكبر خمس دول عالمياً في تصميم أشباه الموصلات خلال عقد، في إطار مبادرة «سيميكون 2.0».",
           "src_ar": "غلف نيوز",
-          "en": "Dubai's new shared housing regulations could transform renting by 2027, with legal requirements and living standards.",
+          "en": "India has set an ambitious goal to rank among the top five global semiconductor design countries within a decade under the Semicon 2.0 initiative.",
           "src_en": "Gulf News"
-        },
-        {
-          "ar": "أدرجت الولايات المتحدة شركات في 12 دولة على القائمة السوداء بسبب الرقائق، في أحدث خطوة ضمن حملتها للحد من وصول الصين إلى الرقائق المتقدمة عبر ثغرات التجارة والتهريب.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The United States blacklisted companies in 12 countries over chips, in the latest step in its campaign to limit China's access to advanced chips through trade loopholes and smuggling.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "تراجعت أسهم إمبريال براندز بعد تقرير عن عرض استحواذ بقيمة 52 جنيهاً إسترلينياً للسهم.",
-          "src_ar": "رويترز",
-          "en": "Imperial Brands shares slid after a report of a £52-a-share takeover offer.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قال باحثون في أوبن إيه آي إنهم لا يستطيعون معرفة كيفية اتخاذ الذكاء الاصطناعي للشركة قراراته، وفق تقرير.",
-          "src_ar": "رويترز",
-          "en": "OpenAI researchers say they cannot know how the company's AI makes its decisions, according to a report.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "ستكون استردادات الرسوم الجمركية الأمريكية موضع ترحيب كبير لدى المستوردين الأصغر حجماً.",
-          "src_ar": "رويترز",
-          "en": "US tariff refunds would be most welcome for smaller importers.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال سالم ملهوف إن مشاركة حمدان بن محمد مصدر بهجة لجميع فرسان مونديال أبوظبي للقدرة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Salem Malhouf said Hamdan bin Mohammed's participation is a source of joy for all riders at the Abu Dhabi Endurance World Championship.",
-          "src_en": "Emirates Today"
+          "ar": "يصدر القضاة حكمهم في محاكمة ستة من العاملين في المجال الطبي متهمين بالإهمال في وفاة دييغو مارادونا، في لحظة محورية في تاريخ الأرجنتين.",
+          "src_ar": "غلف نيوز",
+          "en": "Judges are to deliver their verdict in the trial of six medical professionals accused of negligence in Diego Maradona's death, in a pivotal moment in Argentina's history.",
+          "src_en": "Gulf News"
         }
       ]
     }
