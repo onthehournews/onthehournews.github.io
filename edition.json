@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-19T15:00",
+  "id": "2026-12-19T16:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "لقي 3 أشخاص مصرعهم وأصيب 4 آخرون في تصادم سيارة ربع نقل مع شاحنة نقل ثقيل قرب مطار شرق العوينات بمحافظة الوادي الجديد، ونُقل المصابون إلى مستشفى الداخلة العام.",
-          "src_ar": "العربية مصر",
-          "en": "Three people were killed and four others injured in a collision between a pickup truck and a heavy truck near East Oweinat Airport in New Valley Governorate, and the injured were taken to Dakhla General Hospital.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أطلق مركز جامع الشيخ زايد الكبير منصتين رقميتين لخدمة القرآن الكريم عالمياً.",
-          "src_ar": "وام",
-          "en": "The Sheikh Zayed Grand Mosque Centre launched two digital platforms to serve the Holy Quran globally.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أعلن الرئيس الأوكراني فولوديمير زيلنسكي أن اليابان قررت تقديم دعم مالي إضافي لأوكرانيا بقيمة 3.5 مليارات دولار، مشيراً إلى أن تداعيات الحرب الروسية تتجاوز أوروبا وتؤثر مباشرة على الأمن في منطقة المحيط الهادئ.",
+          "ar": "قال الرئيس الإيراني إن العدو فشل في خلق اضطرابات اجتماعية وزعزعة أمن البلاد، ويسعى إلى دفع إيران للاستسلام عبر الضغط الاقتصادي بعد فشل الوسائل العسكرية.",
           "src_ar": "الجزيرة",
-          "en": "Ukrainian President Volodymyr Zelenskyy announced that Japan had decided to provide Ukraine with additional financial support worth $3.5 billion, noting that the repercussions of the Russian war extend beyond Europe and directly affect security in the Pacific region.",
+          "en": "Iran's president said the enemy had failed to create social unrest and destabilize the country's security, and was seeking to force Iran to surrender through economic pressure after military means failed.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دعت الخارجية السورية إلى الإسراع في إجراء تحقيق في الاعتداء على قوة الأندوف ومحاسبة المسؤولين عنه، مؤكدة أهمية الالتزام الكامل باتفاق فض الاشتباك لعام 1974 كما تضمنه بيان مجلس الأمن.",
+          "ar": "قال قرقاش إن الإمارات تسعى إلى دعم التطلعات المشروعة للشعب الفلسطيني.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Gargash said the UAE seeks to support the legitimate aspirations of the Palestinian people.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال روبيو إن الولايات المتحدة وضعت الأساس لحل حرب أوكرانيا.",
+          "src_ar": "رويترز",
+          "en": "Rubio said the United States has laid the groundwork to resolve the Ukraine war.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أغلق الاحتلال حواجز وبوابات عسكرية شمالي الضفة الغربية شملت نابلس وسلفيت وطوباس.",
           "src_ar": "الجزيرة",
-          "en": "Syria's Foreign Ministry called for a speedy investigation into the attack on the UNDOF force and accountability for those responsible, stressing the importance of full commitment to the 1974 disengagement agreement as included in the Security Council statement.",
+          "en": "Israeli forces closed military checkpoints and gates in the northern West Bank, including Nablus, Salfit and Tubas.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قُتل 12 شخصاً ولحقت أضرار بالمنازل والشوارع جراء فيضانات ناتجة عن أمطار غزيرة ضربت مقاطعة مانابي في الإكوادور.",
+          "ar": "أفادت شبكة أطباء السودان بنزوح أكثر من 5 آلاف شخص من محلية الكرمك في ولاية النيل الأزرق إلى معسكرات الدمازين والروصيرص جنوب شرقي السودان، بينهم 210 نساء حوامل و1240 من كبار السن.",
           "src_ar": "الجزيرة",
-          "en": "Twelve people were killed and homes and streets were damaged by floods resulting from heavy rain that hit Manabi province in Ecuador.",
+          "en": "The Sudan Doctors Network reported that more than 5,000 people were displaced from Al-Kurmuk locality in Blue Nile State to camps in Damazin and Roseires in southeastern Sudan, including 210 pregnant women and 1,240 elderly people.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "افتتحت طيران الإمارات صالة بقيمة 20 مليون درهم في مطار الدار البيضاء، تتسع لـ146 مسافراً وتقدم مأكولات مغربية ودُشاً وشحناً لاسلكياً.",
-          "src_ar": "غلف نيوز",
-          "en": "Emirates opened a Dh20 million lounge at Casablanca airport, accommodating 146 passengers and offering Moroccan cuisine, showers and wireless charging.",
-          "src_en": "Gulf News"
+          "ar": "ارتفعت إيرادات الاتحاد المصري لكرة القدم 185% إلى نحو 1.9 مليار جنيه خلال السنة المالية المنتهية في 30 يونيو 2026، مدفوعة بالعوائد المرتبطة بالمنتخب الأول وكأس العالم.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian Football Association revenues rose 185% to about EGP 1.9 billion in the fiscal year ended 30 June 2026, driven by returns linked to the national team and the World Cup.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "بلغ معدل التضخم في سلطنة عُمان خلال نوفمبر 2026 نحو 2.5% مقارنة بالشهر المماثل من عام 2025، فيما بلغ متوسطه من يناير إلى نوفمبر نحو 2.9%، وفق بيانات المركز الوطني للإحصاء والمعلومات.",
+          "ar": "نمت رؤوس أموال صناديق الاستثمار في سلطنة عُمان 44.4% إلى 1.51 مليار ريال.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Oman's inflation rate reached about 2.5% in November 2026 compared with the same month in 2025, while its average from January to November was about 2.9%, according to National Centre for Statistics and Information data.",
+          "en": "Investment fund capital in Oman grew 44.4% to OMR 1.51 billion.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "يفوق البائعون المشترين في سوق المنازل الأميركية بنسبة 73%، في أكبر فجوة مسجلة، فيما تتراجع الأسعار لكن الشراء لم يصبح أسهل.",
-          "src_ar": "العربية بيزنس",
-          "en": "Sellers outnumber buyers in the US housing market by 73%, the largest gap on record, while prices are falling but buying has not become easier.",
-          "src_en": "Al Arabiya Business"
+          "ar": "ستشتري شركة أوروبيندو فارما الهندية عمليات شركة لانيت في الولايات المتحدة مقابل 250 مليون دولار.",
+          "src_ar": "رويترز",
+          "en": "India's Aurobindo Pharma will buy Lannett's US operations for $250 million.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال مورينيو إن صورته مع إندريك جاءت بشكل عفوي، مشيداً بأن احترافيته واحترامه لزملائه يتقدمان على حزنه.",
+          "ar": "قاد رونالدو النصر للفوز على الكويت الكويتي في دوري أبطال آسيا.",
           "src_ar": "في الجول",
-          "en": "Mourinho said his photo with Endrick came about spontaneously, praising how his professionalism and respect for his teammates come before his sadness.",
+          "en": "Ronaldo led Al-Nassr to victory over Kuwait SC in the AFC Champions League.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "قال حمدان بن محمد إن المضمار هو بيته وإنه أراد العودة لخوض منافسة على مستوى عالمي، مشيراً إلى أن المنافسة صعبة على الجميع وأنه يحاول بذل قصارى جهده.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Hamdan bin Mohammed said the track is his home and that he wanted to return to compete at a world level, noting that the competition is difficult for everyone and that he is trying to do his best.",
-          "src_en": "Emirates Today"
+          "ar": "انطلقت فعاليات النسخة التاسعة من سباق كأس مجلس التعاون الخليجي للموسم 2026-2027 على مضمار الشارقة لونجين.",
+          "src_ar": "وام",
+          "en": "The ninth edition of the GCC Cup race for the 2026-2027 season got under way at Sharjah Longines Racecourse.",
+          "src_en": "WAM"
         }
       ]
     }
