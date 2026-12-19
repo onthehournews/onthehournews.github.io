@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-19T05:00",
+  "id": "2026-12-19T06:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حذّرت الولايات المتحدة مالي وبوركينا فاسو والنيجر من عقوبات وعزلة أمريكية عقب اتفاقها مع إيران على شراكة أمنية، بحسب فوكس نيوز.",
-          "src_ar": "الجزيرة",
-          "en": "The United States warned Mali, Burkina Faso and Niger of US sanctions and isolation after their agreement with Iran on a security partnership, according to Fox News.",
-          "src_en": "Al Jazeera"
+          "ar": "تسلّمت القوات العراقية السيطرة على قواعد كتائب حزب الله، في وقت يدفع فيه رئيس الوزراء علي الزيدي نحو دمج الجماعات المسلحة في الحشد الشعبي.",
+          "src_ar": "غلف نيوز",
+          "en": "Iraqi forces assumed control of Kataeb Hezbollah's bases as Prime Minister Ali al-Zaidi pushes for the integration of armed groups into the Popular Mobilization Forces.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن بلاده تعمل على اتفاق تبقى بموجبه قواتها العسكرية في كوريا الجنوبية ويكون الجميع سعداء، لكنه اعتبر أنه ليس من العدل أن يكون لديها 45 ألف جندي هناك ولا تحصل على شيء في المقابل.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said his country is working on an agreement under which its military forces would remain in South Korea and everyone would be happy, but said it is not fair to have 45,000 troops there and get nothing in return.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت وزارة الخارجية الأمريكية إن الوزير ماركو روبيو قرر أن الصوماليين الذين لم يحصلوا على إقامة دائمة يهددون السياسة الخارجية الأمريكية.",
-          "src_ar": "الجزيرة",
-          "en": "The US State Department said Secretary Marco Rubio has determined that Somalis who have not obtained permanent residence threaten US foreign policy.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أسقط قاضٍ أمريكي سياسة الرئيس دونالد ترمب القاضية باحتجاز مهاجرين في خليج غوانتانامو.",
+          "ar": "من المتوقع أن يعيّن الرئيس البرازيلي لولا دا سيلفا أودو فاليرو وزيراً لخارجية البرازيل، بحسب مصادر.",
           "src_ar": "رويترز",
-          "en": "A US judge struck down President Donald Trump's policy of holding migrants at Guantanamo Bay.",
+          "en": "Brazilian President Luiz Inacio Lula da Silva is expected to name Audo Faleiro as Brazil's foreign minister, according to sources.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أعلنت الولايات المتحدة إجراء تغييرات كبيرة في الرقابة بعد انقطاع في اتصالات الطيران.",
-          "src_ar": "رويترز",
-          "en": "The United States announced significant oversight changes after an aviation telecom outage.",
-          "src_en": "Reuters"
+          "ar": "تظاهر محتجون أمام المقر الرئيسي لهيئة الإذاعة البريطانية «بي بي سي» متهمين الهيئة بالتواطؤ في الإبادة الجماعية في غزة ومطالبين بإظهار جرائم إسرائيل.",
+          "src_ar": "الجزيرة",
+          "en": "Protesters demonstrated outside the BBC's headquarters, accusing the broadcaster of complicity in the genocide in Gaza and demanding it show Israel's crimes.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ضربت فيضانات عارمة نويفو تاركي في مدينة مانتا بالإكوادور، وفرّ السكان إلى أسطح المنازل هرباً من ارتفاع منسوب المياه.",
-          "src_ar": "CNBC عربية",
-          "en": "Massive flooding hit Nuevo Tarqui in the city of Manta, Ecuador, and residents fled to rooftops to escape rising water levels.",
-          "src_en": "CNBC Arabia"
+          "ar": "أغلقت قوات الاحتلال الإسرائيلي طريق «سدة قراوة بني حسان» غرب سلفيت في الضفة الغربية بحواجز معدنية، ما عرقل تنقل الفلسطينيين بين مدينتي سلفيت ونابلس، وفق وكالة الأنباء الفلسطينية.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli occupation forces closed the Sadda Qarawat Bani Hassan road west of Salfit in the West Bank with metal barriers, hindering Palestinian movement between Salfit and Nablus, according to the Palestinian news agency.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تسبب هبوط أرضي في وقف المترو وإخلاء أربعة مبانٍ في مدينة نيويورك الأمريكية إثر انكسار خط مياه رئيسي، ما استدعى قطع إمدادات المياه في المنطقة لوقف التسرب، وفق إدارة حماية البيئة.",
+          "src_ar": "الجزيرة",
+          "en": "A sinkhole halted the subway and forced the evacuation of four buildings in New York City after a water main broke, prompting water supplies in the area to be cut to stop the leak, according to the Department of Environmental Protection.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "شهد مطار لوس أنجلوس بولاية كاليفورنيا الأمريكية مظاهرة طالبت بإخراج وكالة الهجرة والجمارك ووقف عملياتها داخل المطارات.",
+          "src_ar": "الجزيرة",
+          "en": "A demonstration at Los Angeles airport in California demanded the removal of Immigration and Customs Enforcement and an end to its operations inside airports.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حذّرت الأمم المتحدة من أن طرد عرب المحاميد من النيجر يهددهم بانعدام الجنسية، بعد فرار 15 ألفاً منهم إلى نيجيريا وتشاد.",
+          "src_ar": "الجزيرة",
+          "en": "The United Nations warned that the expulsion of Mahamid Arabs from Niger threatens them with statelessness, after 15,000 of them fled to Nigeria and Chad.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,28 +60,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أعلن البنك المركزي التركي خطته للسياسة النقدية في عام 2027، مؤكداً أن هدف التضخم عند 5% يظل كما هو، وأنه يستخدم كل أدواته لخفض الأسعار وتحقيق الاستقرار.",
-          "src_ar": "CNBC عربية",
-          "en": "Turkey's central bank announced its monetary policy plan for 2027, affirming that the 5% inflation target remains unchanged and that it is using all its tools to lower prices and achieve stability.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قالت شركة أوبن إيه آي إن باحثيها غالباً لا يستطيعون معرفة ما قررته أدوات الذكاء الاصطناعي الخاصة بها، حتى في الخيارات الرئيسية.",
-          "src_ar": "رويترز",
-          "en": "OpenAI said its researchers often cannot tell what their AI tools decided, even on key choices.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "وافقت الولايات المتحدة على تمديد رد الرسوم الجمركية التي فرضها ترمب للمستوردين الأصغر حجماً.",
-          "src_ar": "رويترز",
-          "en": "The United States agreed to extend Trump tariff refunds for smaller importers.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "تستعد أمازون لمنافسة مايكروسوفت وغوغل بحزمة برامج مكتبية جديدة.",
+          "ar": "قال المكتب الوطني المغربي للسياحة إن المغرب استقبل 17 مليون سائح حتى أكتوبر، وإن العائدات ارتفعت 13% إلى نحو 12 مليار دولار.",
           "src_ar": "الجزيرة",
-          "en": "Amazon is preparing to compete with Microsoft and Google with a new office software suite.",
+          "en": "Morocco's National Tourism Office said the country received 17 million tourists through October, with revenues rising 13% to about $12 billion.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أقنعت شركة أبل قاضياً أمريكياً بخفض حكم تعويض في قضية براءة اختراع من 110.7 مليون دولار إلى دولارين.",
+          "src_ar": "رويترز",
+          "en": "Apple convinced a US judge to cut a $110.7 million patent verdict to $2.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "تبطئ شركة جنرال موتورز جهودها لسحب سلاسل توريدها من الصين، بحسب مصادر.",
+          "src_ar": "رويترز",
+          "en": "General Motors is decelerating its effort to pull its supply chains from China, according to sources.",
+          "src_en": "Reuters"
         }
       ]
     }
