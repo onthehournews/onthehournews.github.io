@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-19T11:00",
+  "id": "2026-12-19T12:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "مدّدت إيران التعليم الجامعي عن بُعد حتى نهاية الفصل الدراسي، لمواجهة موجة البرد وترشيد الطاقة وضمان استقرار إمداداتها، على أن تبدأ الامتحانات النهائية في يناير.",
+          "ar": "أعلنت الهيئة العامة للأرصاد الجوية في مصر استمرار الارتفاع الطفيف والتدريجي في درجات الحرارة على أغلب الأنحاء من الأحد 20 ديسمبر حتى الخميس 24 ديسمبر 2026، مع طقس مائل للدفء نهاراً وشديد البرودة ليلاً وفي الصباح الباكر، وشبورة مائية قد تكون كثيفة أحياناً على بعض الطرق المؤدية من وإلى شمال البلاد حتى القاهرة الكبرى ومدن القناة ووسط سيناء وشمال الصعيد، وفرص أمطار خفيفة على مناطق متفرقة من السواحل الشمالية وشمال الوجه البحري.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Meteorological Authority announced a continued slight, gradual rise in temperatures across most of the country from Sunday 20 December to Thursday 24 December 2026, with weather tending to be warm by day and very cold at night and in the early morning, water mist that may at times be dense on some roads to and from the north of the country as far as Greater Cairo, the Canal cities, central Sinai and northern Upper Egypt, and chances of light rain in scattered areas of the northern coast and northern Lower Egypt.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "أعلن وزير الخارجية الأمريكي ماركو روبيو تفعيل إجراءات تتيح ترحيل اللاجئين الصوماليين الذين لم يحصلوا قانونياً على صفة المقيم الدائم، استناداً إلى قانون الهجرة الفيدرالي، وقال إن الإجراءات الجديدة تستهدف من يسيئون استغلال نظام الهجرة، وإن واشنطن ستواصل حماية حدودها وسيادة قانونها وترحيل كل من لا يحق له البقاء في الولايات المتحدة قانونياً.",
           "src_ar": "الجزيرة",
-          "en": "Iran has extended remote university learning until the end of the semester to cope with the cold wave, rationalise energy use and ensure stable supplies, with final exams set to begin in January.",
+          "en": "US Secretary of State Marco Rubio announced the activation of measures allowing the deportation of Somali refugees who have not legally obtained permanent resident status, based on federal immigration law, saying the new measures target those who abuse the immigration system and that Washington will continue to protect its borders and the rule of law and deport everyone not legally entitled to remain in the United States.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دعت الخارجية اليمنية المنظمات الدولية إلى الضغط على الحوثيين لرفع الحصار عن تعز، في رسائل وجّهتها إلى اللجنة الدولية للصليب الأحمر ومنظمة أطباء بلا حدود والمنظمة الدولية للهجرة.",
+          "ar": "حذّرت النيابة العامة في الإمارات من القيادة تحت تأثير الكحول، مؤكدة أن عقوبتها الحبس والغرامة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE Public Prosecution warned against driving under the influence of alcohol, affirming that its penalty is imprisonment and a fine.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "كشفت بيانات مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية أن 95% من الأسر في غزة تواجه صعوبة في تحمّل أسعار الغذاء، بينما لا يتمكن سوى 8% من السكان من الحصول على غاز الطهي، ويلجأ 82% منهم إلى حرق النفايات لإعداد الطعام.",
           "src_ar": "الجزيرة",
-          "en": "Yemen's foreign ministry called on international organisations to pressure the Houthis to lift the siege of Taiz, in letters to the International Committee of the Red Cross, Doctors Without Borders and the International Organization for Migration.",
+          "en": "Data from the UN Office for the Coordination of Humanitarian Affairs revealed that 95% of families in Gaza face difficulty affording food prices, while only 8% of residents can obtain cooking gas and 82% of them resort to burning waste to prepare food.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أرسل الجيش الإسرائيلي تعزيزات إلى الضفة الغربية وأغلق نابلس وجنين وقلقيلية وطولكرم، وتلقى سكان المستوطنات تعليمات بعدم الخروج، إثر تحذير أمني غير عادي وصل إلى الشاباك خلال الليل.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The Israeli army sent reinforcements to the West Bank and closed Nablus, Jenin, Qalqilya and Tulkarm, while settlement residents were told not to go out, after an unusual security warning reached the Shin Bet during the night.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "حذّرت اليابان من زلزال كبير عقب هزة بقوة 7.4 درجة قبالة جزيرة هوكايدو.",
+          "src_ar": "مركز الأخبار",
+          "en": "Japan warned of a major earthquake following a magnitude 7.4 tremor off the island of Hokkaido.",
+          "src_en": "News Center"
         },
         {
-          "ar": "كشفت رويترز كيفية استخدام إسرائيل مليشيات فلسطينية في غزة لمحاربة حماس، بالتمويل والتسليح والغطاء الجوي.",
-          "src_ar": "الجزيرة",
-          "en": "Reuters has revealed how Israel uses Palestinian militias in Gaza to fight Hamas, with funding, arming and air cover.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رُفعت دعوى قضائية ضد إدارة الرئيس الأمريكي دونالد ترمب بسبب استخدام بيانات ركاب شركات الطيران في اعتقالات متعلقة بالهجرة.",
-          "src_ar": "رويترز",
-          "en": "The administration of US President Donald Trump has been sued over the use of airline passenger data for immigration arrests.",
-          "src_en": "Reuters"
+          "ar": "أعلنت الإكوادور حالة الطوارئ في 9 مقاطعات بسبب العنف المرتبط بالمخدرات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Ecuador declared a state of emergency in 9 provinces due to drug-related violence.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -48,27 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "كشفت إنفيديا للكونغرس تفاصيل جديدة بشأن قرار إعادة جنسن هوانغ إلى منصب الرئيس التنفيذي، موضحة أن مجلس إدارتها تواصل مع مسؤولين كبار في إدارة ترمب خلال الأيام التي أعقبت استقالته.",
-          "src_ar": "CNBC عربية",
-          "en": "Nvidia disclosed new details to Congress about the decision to reinstate Jensen Huang as chief executive, saying its board contacted senior Trump administration officials in the days after his resignation.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "جاءت دبي ضمن قائمة أقوى 10 مدن عالمياً في عام 2026، فيما تصدرت لندن القائمة.",
-          "src_ar": "CNBC عربية",
-          "en": "Dubai ranked among the world's 10 most powerful cities in 2026, with London topping the list.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن بيسنت ولوتنيك سوّيا النزاع مع الصين بشأن صادرات الرقائق.",
+          "ar": "قال الرئيس الإندونيسي برابوو إن إندونيسيا ستستخدم أموال الدولة لبناء مدارس ومستشفيات.",
           "src_ar": "رويترز",
-          "en": "US President Donald Trump said Bessent and Lutnick had straightened out the China chip export dispute.",
+          "en": "Indonesian President Prabowo said Indonesia will use state funds to build schools and hospitals.",
           "src_en": "Reuters"
         },
         {
-          "ar": "تتسلم شركة فيت جيت الفيتنامية 14 طائرة جديدة من إيرباص وبوينغ خلال أسبوعين.",
+          "ar": "قفزت أسهم أوروبيندو فارما بعد انتهاء تفتيش إدارة الغذاء والدواء الأمريكية دون أي ملاحظات.",
           "src_ar": "رويترز",
-          "en": "Vietnam's Vietjet is to take delivery of 14 new Airbus and Boeing aircraft over two weeks.",
+          "en": "Aurobindo Pharma shares jumped after a US Food and Drug Administration inspection ended with zero observations.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "استدعت شركة جاك الصينية أكثر من 25 ألف سيارة كهربائية من طراز مايكسترو بسبب خلل في دواسة الفرامل.",
+          "src_ar": "رويترز",
+          "en": "China's JAC recalled over 25,000 Maextro electric vehicles due to a brake pedal flaw.",
           "src_en": "Reuters"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ينطلق حمدان بن محمد أولاً إلى المرحلة الثالثة في بطولة العالم للقدرة والتحمل «أبوظبي 2026»، بعد تصدره المرحلة الثانية من السباق مع فرسان فريق الإمارات.",
-          "src_ar": "وام",
-          "en": "Hamdan bin Mohammed will be first to start the third stage of the Abu Dhabi 2026 World Endurance Championship, after topping the second stage of the race with the UAE team riders.",
-          "src_en": "WAM"
+          "ar": "هزم وايتكابس فريق ريفولوشن ليفوز بأول لقب له في كأس الدوري الأمريكي لكرة القدم.",
+          "src_ar": "رويترز",
+          "en": "The Whitecaps defeated the Revolution to capture their first MLS Cup title.",
+          "src_en": "Reuters"
         }
       ]
     }
