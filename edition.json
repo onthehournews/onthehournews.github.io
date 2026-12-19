@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-19T22:00",
+  "id": "2026-12-20T00:00",
   "date": {
-    "ar": "السبت 19 ديسمبر 2026",
-    "en": "Saturday 19 December 2026"
+    "ar": "الأحد 20 ديسمبر 2026",
+    "en": "Sunday 20 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن بلاده تريد إنهاء المهمة في إيران، ووصف الحصار البحري المفروض عليها بأنه الأعظم في التاريخ، داعياً إلى إقرار موازنة الدفاع اللازمة لاستكمال المهمة.",
+          "ar": "أعلنت النيابة العامة المصرية استدعاء شخص نشر معلومات متداولة بشأن وفاة طالبة بإحدى الجامعات الخاصة بالعاصمة الإدارية الجديدة إثر سقوطها من الطابق الثالث داخل الحرم الجامعي، وأمرت بحبسه على ذمة التحقيقات ومنع تداول المعلومات المتصلة بها.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Public Prosecution announced it had summoned a person who published circulating information about the death of a female student at a private university in the New Administrative Capital after she fell from the third floor on campus, and ordered his detention pending investigations and a ban on circulating information related to them.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "وصفت النائبة الديمقراطية في الكونغرس الأمريكي إلهان عمر استهداف الرئيس دونالد ترمب للاجئين الصوماليين بأنه حملة عنصرية ومعادية للأجانب تهدف إلى ترويع مجتمع بأكمله.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said his country wants to finish the mission in Iran, describing the naval blockade imposed on it as the greatest in history and calling for approval of the defence budget needed to complete the mission.",
+          "en": "US Democratic congresswoman Ilhan Omar described President Donald Trump's targeting of Somali refugees as a racist and xenophobic campaign aimed at terrorising an entire community.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "استقبل مطار دبي الدولي اليوم السبت أكثر من 260 ألف مسافر، تزامناً مع ذروة موسم السفر الشتوي.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Dubai International Airport received more than 260,000 passengers on Saturday, coinciding with the peak of the winter travel season.",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "قُتل أربعة من عناصر حماس في غارة إسرائيلية استهدفت نقطة أمنية في خان يونس جنوبي قطاع غزة.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "Four Hamas members were killed in an Israeli strike that targeted a security point in Khan Younis in the southern Gaza Strip.",
-          "src_en": "Sky News Arabia and Al Jazeera"
-        },
-        {
-          "ar": "اعتقلت قوات الاحتلال الإسرائيلي 19 فلسطينياً خلال اقتحام بلدات في الضفة الغربية المحتلة.",
+          "ar": "تعرض مراسل الجزيرة والمصور المرافق له لهجوم خلال احتجاجات في بيروت أثناء البث المباشر.",
           "src_ar": "الجزيرة",
-          "en": "Israeli occupation forces arrested 19 Palestinians during raids on towns in the occupied West Bank.",
+          "en": "Al Jazeera's correspondent and the cameraman accompanying him were attacked during protests in Beirut while broadcasting live.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قُتل ستة أشخاص وأُصيب أكثر من 60 آخرين خلال اشتباكات بين قوات الأمن وأنصار رئيسة الوزراء المخلوعة الشيخة حسينة في منطقتي جوبالجانج وماداريبور وسط بنغلاديش.",
-          "src_ar": "الجزيرة",
-          "en": "Six people were killed and more than 60 others injured during clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina in the Gopalganj and Madaripur districts of central Bangladesh.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلن وزير الداخلية الفرنسي اعتقال 662 شخصاً خلال الاحتجاجات المناهضة لسياسات الحكومة.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "France's interior minister announced the arrest of 662 people during protests against government policies.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "أطلقت شركة سبيس إكس صاروخ فالكون 9 محملاً بـ24 قمراً صناعياً للاتصالات إلى مدار الأرض المنخفض.",
-          "src_ar": "الجزيرة",
-          "en": "SpaceX launched a Falcon 9 rocket carrying 24 communications satellites into low Earth orbit.",
-          "src_en": "Al Jazeera"
+          "ar": "يستعد الأردن لتنفيذ حكم الإعدام بحق ثلاثة مدانين في قضية هجوم الكنيسة في الحمود فجر الأحد.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Jordan is preparing to carry out death sentences against three people convicted in the church attack case in Al-Hamoud at dawn on Sunday.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "ذكرت صحيفة واشنطن بوست أن علاجاً ثورياً لمرض السكري من النوع الأول يدخل أول تجربة سريرية على البشر.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Washington Post reported that a revolutionary treatment for type 1 diabetes is entering its first clinical trial in humans.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -54,10 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تعاقدت مصر مع شركة زيتو الروسية لتوريد معدات كهربائية حديثة لمحطة كهرباء السد العالي في أسوان، بدلاً من معدات سوفيتية الصنع تعمل بالمحطة منذ نحو 60 عاماً.",
+          "ar": "تسعى مصر للحصول على تمويلات بقيمة 1.6 مليار دولار من أربع مؤسسات دولية، منها صندوق النقد الدولي والبنك الدولي، خلال الفترة المقبلة، بحسب مسؤولين حكوميين.",
           "src_ar": "العربية مصر",
-          "en": "Egypt contracted Russian company ZETO to supply modern electrical equipment for the Aswan High Dam power station, replacing Soviet-made equipment that has operated at the station for about 60 years.",
+          "en": "Egypt is seeking $1.6 billion in financing from four international institutions, including the International Monetary Fund and the World Bank, in the coming period, according to government officials.",
           "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "سجلت بورصة مسقط أفضل أداء لها في شهرين.",
+          "src_ar": "مركز الأخبار",
+          "en": "The Muscat Stock Exchange recorded its best performance in two months.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "أجل مجلس الوزراء العراقي التصويت على حصة إقليم كردستان في الموازنة إلى السبت.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Iraq's cabinet postponed the vote on the Kurdistan Region's share of the budget until Saturday.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -66,22 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال ناصر بن حمد إن حمدان بن محمد بن راشد استحق لقب بطولة العالم للقدرة 2026.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Nasser bin Hamad said Hamdan bin Mohammed bin Rashid deserved the 2026 World Endurance Championship title.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أعلن الأهلي قائمته لمواجهة الرجاء في الكونفدرالية، بعودة توفيق محمد وأفشة، وغياب أليو ديانج للإيقاف وأشرف بن شرقي ومحمد بن رمضان وطاهر محمد طاهر وكريم فؤاد للإصابة.",
-          "src_ar": "في الجول",
-          "en": "Al Ahly announced their squad to face Raja in the Confederation Cup, with Tawfik Mohamed and Afsha returning, Aliou Dieng absent through suspension, and Achraf Bencharki, Mohamed Ben Romdhane, Taher Mohamed Taher and Karim Fouad out injured.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "فاز باير ليفركوزن 4-1 على آينتراخت فرانكفورت، الذي أكمل المباراة بعشرة لاعبين، ليتصدر الدوري الألماني لكرة القدم.",
-          "src_ar": "رويترز العربية",
-          "en": "Bayer Leverkusen beat Eintracht Frankfurt, who finished the match with ten players, 4-1 to top the German football league.",
-          "src_en": "Reuters Arabic"
+          "ar": "فاز ليفربول على توتنهام هوتسبير 2-1 في الدوري الإنجليزي الممتاز لكرة القدم.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Liverpool beat Tottenham Hotspur 2-1 in the English Premier League.",
+          "src_en": "beIN Sports"
         }
       ]
     }
