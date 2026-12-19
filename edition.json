@@ -1,44 +1,50 @@
 {
-  "id": "2026-12-19T21:00",
+  "id": "2026-12-19T22:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شهد الفريق أشرف سالم زاهر، القائد العام للقوات المسلحة وزير الدفاع والإنتاج الحربي، تنفيذ المرحلة الرئيسية لمشروع مراكز القيادة الاستراتيجي التعبوي للمنطقة الغربية العسكرية ومختلف الأسلحة التخصصية بالقوات المسلحة، عبر تقنية الفيديو كونفرانس، في إطار خطة التدريب القتالي.",
-          "src_ar": "العربية مصر",
-          "en": "Lieutenant General Ashraf Salem Zaher, Commander-in-Chief of the Armed Forces and Minister of Defence and Military Production, witnessed the implementation of the main phase of the strategic tactical command centres project for the Western Military Region and the various specialised branches of the Armed Forces, via video conference, as part of the combat training plan.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "ذكرت صحيفة نيويورك تايمز أن إدارة الرئيس الأمريكي دونالد ترمب تمضي قدماً في صفقات أسلحة هجومية لإسرائيل بقيمة تقارب 7 مليارات دولار.",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن بلاده تريد إنهاء المهمة في إيران، ووصف الحصار البحري المفروض عليها بأنه الأعظم في التاريخ، داعياً إلى إقرار موازنة الدفاع اللازمة لاستكمال المهمة.",
           "src_ar": "الجزيرة",
-          "en": "The New York Times reported that US President Donald Trump's administration is moving ahead with offensive weapons deals for Israel worth nearly $7 billion.",
+          "en": "US President Donald Trump said his country wants to finish the mission in Iran, describing the naval blockade imposed on it as the greatest in history and calling for approval of the defence budget needed to complete the mission.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "شاركت سلطنة عُمان، بصفتها عضواً مؤسساً في المنظمة العالمية للتعاون في الذكاء الاصطناعي، في أعمال الجلسة العامة الأولى لمجلس المنظمة بمدينة شنغهاي الصينية، التي أقرت النظام الداخلي للمجلس وعيّنت أول أمين عام لها وتوصلت إلى توافق واسع بشأن أولويات عمل المنظمة لعام 2027.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman, as a founding member of the World Artificial Intelligence Cooperation Organization, took part in the first plenary session of the organisation's council in the Chinese city of Shanghai, which adopted the council's internal regulations, appointed its first secretary-general and reached broad consensus on the organisation's work priorities for 2027.",
-          "src_en": "News Center"
+          "ar": "استقبل مطار دبي الدولي اليوم السبت أكثر من 260 ألف مسافر، تزامناً مع ذروة موسم السفر الشتوي.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Dubai International Airport received more than 260,000 passengers on Saturday, coinciding with the peak of the winter travel season.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "دعت سوريا ونيبال إلى إجراء تحقيق مستقل بقيادة الأمم المتحدة في مقتل أربعة من أفراد قوات حفظ السلام النيباليين بنيران مدفعية إسرائيلية يوم الأربعاء في المنطقة العازلة بين سوريا وهضبة الجولان التي تحتلها إسرائيل.",
-          "src_ar": "رويترز العربية",
-          "en": "Syria and Nepal called for an independent UN-led investigation into the killing of four Nepalese peacekeepers by Israeli artillery fire on Wednesday in the buffer zone between Syria and the Israeli-occupied Golan Heights.",
-          "src_en": "Reuters Arabic"
+          "ar": "قُتل أربعة من عناصر حماس في غارة إسرائيلية استهدفت نقطة أمنية في خان يونس جنوبي قطاع غزة.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Four Hamas members were killed in an Israeli strike that targeted a security point in Khan Younis in the southern Gaza Strip.",
+          "src_en": "Sky News Arabia and Al Jazeera"
         },
         {
-          "ar": "دفع الجيش السوداني بتعزيزات إلى مدينة القضارف على الحدود الشرقية لمواجهة أي هجوم محتمل لقوات الدعم السريع.",
+          "ar": "اعتقلت قوات الاحتلال الإسرائيلي 19 فلسطينياً خلال اقتحام بلدات في الضفة الغربية المحتلة.",
           "src_ar": "الجزيرة",
-          "en": "The Sudanese army deployed reinforcements to the city of Gedaref on the eastern border to confront any possible attack by the Rapid Support Forces.",
+          "en": "Israeli occupation forces arrested 19 Palestinians during raids on towns in the occupied West Bank.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قُتل ستة أشخاص وأُصيب أكثر من 60 آخرين خلال اشتباكات بين قوات الأمن وأنصار رئيسة الوزراء المخلوعة الشيخة حسينة في منطقتي جوبالجانج وماداريبور وسط بنغلاديش.",
+          "src_ar": "الجزيرة",
+          "en": "Six people were killed and more than 60 others injured during clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina in the Gopalganj and Madaripur districts of central Bangladesh.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أطلقت شركة سبيس إكس صاروخ فالكون 9 محملاً بـ24 قمراً صناعياً للاتصالات إلى مدار الأرض المنخفض.",
+          "src_ar": "الجزيرة",
+          "en": "SpaceX launched a Falcon 9 rocket carrying 24 communications satellites into low Earth orbit.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,22 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال رئيس الوزراء مصطفى مدبولي إن شراكات القطاع الخاص في الإسكان تجاوزت التريليون جنيه.",
-          "src_ar": "العربية أعمال",
-          "en": "Prime Minister Mostafa Madbouly said private-sector partnerships in housing have exceeded one trillion Egyptian pounds.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "تحقق تايوان مع شركات مدرجة على القائمة السوداء الأميركية بتهمة تهريب الرقائق.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Taiwan is investigating companies on the US blacklist on charges of chip smuggling.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "تراجعت أسعار الذهب والفضة للأسبوع الثاني على التوالي، فيما اشترت البنوك المركزية 675 طناً من الذهب خلال الأشهر التسعة الأولى من عام 2026.",
-          "src_ar": "الجزيرة",
-          "en": "Gold and silver prices fell for the second consecutive week, while central banks bought 675 tonnes of gold during the first nine months of 2026.",
-          "src_en": "Al Jazeera"
+          "ar": "تعاقدت مصر مع شركة زيتو الروسية لتوريد معدات كهربائية حديثة لمحطة كهرباء السد العالي في أسوان، بدلاً من معدات سوفيتية الصنع تعمل بالمحطة منذ نحو 60 عاماً.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt contracted Russian company ZETO to supply modern electrical equipment for the Aswan High Dam power station, replacing Soviet-made equipment that has operated at the station for about 60 years.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -72,16 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تقدّم الزمالك على يانج أفريكانز بثلاثة أهداف مقابل هدف في نهاية الشوط الأول، في شوط شهد تسجيل أحمد شريف.",
+          "ar": "قال ناصر بن حمد إن حمدان بن محمد بن راشد استحق لقب بطولة العالم للقدرة 2026.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Nasser bin Hamad said Hamdan bin Mohammed bin Rashid deserved the 2026 World Endurance Championship title.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "أعلن الأهلي قائمته لمواجهة الرجاء في الكونفدرالية، بعودة توفيق محمد وأفشة، وغياب أليو ديانج للإيقاف وأشرف بن شرقي ومحمد بن رمضان وطاهر محمد طاهر وكريم فؤاد للإصابة.",
           "src_ar": "في الجول",
-          "en": "Zamalek led Young Africans 3-1 at the end of the first half, in a half that saw Ahmed Sherif score.",
+          "en": "Al Ahly announced their squad to face Raja in the Confederation Cup, with Tawfik Mohamed and Afsha returning, Aliou Dieng absent through suspension, and Achraf Bencharki, Mohamed Ben Romdhane, Taher Mohamed Taher and Karim Fouad out injured.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "قلّص إلياس أنساه الفارق لهال سيتي أمام مانشستر سيتي إلى 2-1 في الدقيقة 86 بعد خطأ من دوناروما.",
-          "src_ar": "في الجول",
-          "en": "Elias Ansah pulled a goal back for Hull City against Manchester City to make it 2-1 in the 86th minute after an error by Donnarumma.",
-          "src_en": "FilGoal"
+          "ar": "فاز باير ليفركوزن 4-1 على آينتراخت فرانكفورت، الذي أكمل المباراة بعشرة لاعبين، ليتصدر الدوري الألماني لكرة القدم.",
+          "src_ar": "رويترز العربية",
+          "en": "Bayer Leverkusen beat Eintracht Frankfurt, who finished the match with ten players, 4-1 to top the German football league.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
