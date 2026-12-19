@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-19T03:00",
+  "id": "2026-12-19T04:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حذّرت الهيئة العامة للأرصاد الجوية في مصر من شبورة مائية قد تكون كثيفة أحياناً من الثالثة فجراً حتى التاسعة صباحاً على مناطق من شمال البلاد والوجه البحري والقاهرة الكبرى ومدن القناة ووسط سيناء وشمال الصعيد، ما قد يخفض مستوى الرؤية الأفقية على الطرق السريعة والزراعية والقريبة من المسطحات المائية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Meteorological Authority warned of water fog, at times dense, from 3 a.m. to 9 a.m. over areas of the north of the country, the Delta, Greater Cairo, the Canal cities, central Sinai and northern Upper Egypt, which could reduce horizontal visibility on highways, agricultural roads and roads near water bodies.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "انتقدت وزارة الخارجية الإيرانية تصريحات مسؤولة الشؤون الخارجية بالاتحاد الأوروبي كايا كالاس بشأن تصدير طهران للفوضى، وقالت إن الحرب الأميركية الإسرائيلية على إيران هي سبب التوتر في المنطقة.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's foreign ministry criticised remarks by EU foreign policy chief Kaja Kallas about Tehran exporting chaos, saying the US-Israeli war on Iran is the cause of tension in the region.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إنه سيتم تحديد موعد اجتماع له مع زعيم كوريا الشمالية كيم جونغ أون في وقت ما من العام المقبل.",
+          "ar": "قال رئيس عمليات حفظ السلام في الأمم المتحدة إن قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل) ستخفض مستويات قواتها بعد انتهاء ولايتها في 31 ديسمبر.",
           "src_ar": "رويترز",
-          "en": "US President Donald Trump said a date will be set for a meeting with North Korean leader Kim Jong Un sometime next year.",
+          "en": "The UN peacekeeping chief said the UN Interim Force in Lebanon (UNIFIL) will draw down its force levels after its mandate ends on December 31.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أُجّلت في تونس محاكمة الصحفي زياد الهاني في ملف قرطاج، فيما وثّقت نقابة الصحفيين 8 اعتداءات خلال نوفمبر وطالبت بتعزيز الحماية القانونية.",
+          "ar": "أعلنت وزارة الصحة في تشاد انتهاء وباء الكوليرا الذي تفشى منذ يونيو في أقاليم عدة بينها العاصمة إنجمينا، بعد 28 يوماً بلا إصابات.",
           "src_ar": "الجزيرة",
-          "en": "In Tunisia, the trial of journalist Ziad El Hani in the Carthage case was postponed, while the journalists' syndicate documented 8 attacks during November and called for stronger legal protection.",
+          "en": "Chad's health ministry announced the end of the cholera outbreak that had spread since June in several regions including the capital N'Djamena, after 28 days with no cases.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "كُشفت بيانات عملاء في منصتين تابعتين لبرامج الرعاية الصحية الأميركية في إلينوي ونيفادا بعد هجوم إلكتروني، بحسب أسوشيتد برس.",
+          "ar": "عقدت كوريا الشمالية اجتماعاً مهماً للحزب الحاكم برئاسة الزعيم كيم جونغ أون يوم السبت بالتوقيت المحلي، بحسب وكالة الأنباء المركزية الكورية.",
+          "src_ar": "رويترز",
+          "en": "North Korea held an important meeting of the ruling party chaired by leader Kim Jong Un on Saturday local time, according to the Korean Central News Agency.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أسقط قاضٍ إسباني في الوقت الحالي التحقيق مع الرئيسة الكولومبية السابقة بيتانكور بسبب غياب شهادة أميركية، في قضية مرتبطة بحصار قصر العدل عام 1985.",
+          "src_ar": "رويترز",
+          "en": "A Spanish judge dropped for now the investigation into former Colombian president Betancourt over missing US testimony, in a case linked to the 1985 Palace of Justice siege.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال سفير بنما لدى الأمم المتحدة إيلوي ألفارو دي ألبا إن الأعضاء سيتشاورون مع عواصمهم ويجتمعون مجدداً يوم الاثنين لمعرفة ما إذا كان يمكن التوصل إلى توافق حول تعيين أمين عام مؤقت لتسيير أعمال المنظمة.",
           "src_ar": "الجزيرة",
-          "en": "Customer data was exposed at two platforms linked to US healthcare programmes in Illinois and Nevada after a cyberattack, according to the Associated Press.",
+          "en": "Panama's ambassador to the United Nations, Eloy Alfaro de Alba, said members will consult their capitals and meet again on Monday to see whether consensus can be reached on appointing an interim secretary-general to run the organisation.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "كشف رئيس الوزراء البريطاني آندي بورنهام عن خطط لإصلاح مجلس اللوردات، تشمل خفض حجمه بأكثر من النصف وإدخال نظام انتخاب غير مباشر.",
+          "src_ar": "غلف نيوز",
+          "en": "UK Prime Minister Andy Burnham unveiled plans to reform the House of Lords, including cutting its size by more than half and introducing an indirect election system.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -48,40 +54,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أغلق سهم أنثروبيك مرتفعاً بنسبة 12% يوم الجمعة بعد موجة صعود استمرت ست جلسات، لترتفع القيمة السوقية للشركة فوق تريليوني دولار للمرة الأولى، متجاوزة ميتا وبرودكوم ومقتربة من ألفابت، بحسب بيانات بلومبرغ.",
+          "ar": "استعرض محافظ المصرف المركزي الليبي في القاهرة خريطة طريق مع صندوق النقد الدولي لمعالجة سوق الصرف ومكافحة غسل الأموال وتمويل الإرهاب.",
+          "src_ar": "الجزيرة",
+          "en": "Libya's central bank governor reviewed in Cairo a roadmap with the International Monetary Fund to address the foreign exchange market and combat money laundering and terrorism financing.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "سجلت المؤشرات الأميركية الثلاثة الرئيسية مكاسب أسبوعية، إذ ارتفع داو جونز بنسبة 1.2% وستاندرد آند بورز 500 بنسبة 3.3% وناسداك المركب بنسبة 5.5% خلال الأسبوع.",
           "src_ar": "CNBC عربية",
-          "en": "Anthropic shares closed up 12% on Friday after a six-session rally, lifting the company's market value above $2 trillion for the first time, surpassing Meta and Broadcom and approaching Alphabet, according to Bloomberg data.",
+          "en": "The three main US indices recorded weekly gains, with the Dow Jones up 1.2%, the S&P 500 up 3.3% and the Nasdaq Composite up 5.5% during the week.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "كشفت مجموعة «إم تي إن» الجنوب إفريقية حصول شريكتها الإيرانية على تكنولوجيا خاضعة للرقابة الأميركية دون الحصول على إذن واشنطن.",
-          "src_ar": "CNBC عربية",
-          "en": "South Africa's MTN Group disclosed that its Iranian partner obtained US-controlled technology without Washington's permission.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أدرجت الإدارة الأميركية يوم الجمعة وحدة إندونيسية تابعة لشركة ميجاسبيد السنغافورية للخدمات السحابية في قائمة تجارية سوداء تضم عشرات الشركات، في إطار إجراءات صارمة ضد تهريب رقائق الذكاء الاصطناعي إلى الصين وسط فضيحة تحيط بشركة إنفيديا.",
+          "ar": "يستعد ميناء لوس أنجلوس للحاويات لتحطيم رقم قياسي في حجم المناولة بعد الهدنة التجارية بين الولايات المتحدة والصين.",
           "src_ar": "رويترز",
-          "en": "The US administration on Friday added an Indonesian unit of Singapore cloud services company Megaspeed to a trade blacklist of dozens of companies, as part of a crackdown on AI chip smuggling to China amid a scandal surrounding Nvidia.",
-          "src_en": "Reuters"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "دخل بايرن ميونيخ فترة العطلة الاحتفالية بعد فوزه 2-صفر على ضيفه فيردر بريمن في دوري الدرجة الأولى الألماني لكرة القدم يوم الجمعة، بفضل هدفي لويس دياز ودايو أوباميكانو.",
-          "src_ar": "رويترز",
-          "en": "Bayern Munich went into the festive break after beating visitors Werder Bremen 2-0 in the German Bundesliga on Friday, thanks to goals from Luis Diaz and Dayot Upamecano.",
+          "en": "The Los Angeles container port is set to break a volume record after the US-China trade truce.",
           "src_en": "Reuters"
         },
         {
-          "ar": "سجّل ناتان نغومو أول أهدافه بقميص نيس في الوقت بدل الضائع من مواجهة تولوز في كأس فرنسا، بعد مراوغته حارس المرمى، وذلك بعد معاناة طويلة مع الإصابة، وجاء الهدف في شباك تولوز النادي الذي نشأ فيه وبدأ معه مسيرته الاحترافية.",
-          "src_ar": "beIN Sports",
-          "en": "Nathan Ngomou scored his first goal in a Nice shirt in stoppage time against Toulouse in the French Cup, rounding the goalkeeper after a long struggle with injury, with the goal coming against Toulouse, the club where he grew up and began his professional career.",
-          "src_en": "beIN Sports"
+          "ar": "قال مساهم إن على شركة إمبريال، المستهدفة بالاستحواذ، أن تسعى للحصول على 52 جنيهاً إسترلينياً للسهم من إمبريال أويل.",
+          "src_ar": "رويترز",
+          "en": "A shareholder said takeover target Imperial should seek 52 pounds per share from Imperial Oil.",
+          "src_en": "Reuters"
         }
       ]
     }
