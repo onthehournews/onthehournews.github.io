@@ -1,39 +1,51 @@
 {
-  "id": "2026-12-19T17:00",
+  "id": "2026-12-19T19:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شهد طريق الواحات في مصر مطاردة بين سائق سيارة ربع نقل ومواطنين بعد اصطدامه بعدة سيارات، وسط مطالبات بضبطه.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Wahat Road saw a chase between a pickup truck driver and citizens after he collided with several cars, amid calls for his arrest.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "حظرت إيران حركة جميع السفن في مضيق هرمز حتى صباح الغد بسبب الرياح القوية وارتفاع الأمواج، وفق وسائل إعلام رسمية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Iran banned the movement of all ships in the Strait of Hormuz until tomorrow morning due to strong winds and high waves, according to official media.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أدانت الإمارات بشدة استهداف جماعة الحوثي محطة توزيع الأحمال الكهربائية في منطقة جازان السعودية.",
-          "src_ar": "وام وسكاي نيوز عربية",
-          "en": "The UAE strongly condemned the Houthi group's targeting of the electricity load-distribution station in Saudi Arabia's Jazan region.",
-          "src_en": "WAM and Sky News Arabia"
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه استخدم حق النقض ضد قانون الشفافية الخاص بملفات إبستين «لحماية الدستور»، رافضاً اعتبار تجاوز الكونغرس المحتمل لنقضه انتقاصاً من نفوذه على الجمهوريين.",
+          "src_ar": "رويترز",
+          "en": "President Donald Trump said he vetoed the Epstein Files Transparency Act to \"protect the Constitution,\" dismissing suggestions that a congressional override of his veto was a rebuke of his influence over Republicans.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قُتل 7 جنود روس نتيجة حريق في مستشفى عسكري، بحسب وسائل إعلام رسمية روسية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Seven Russian soldiers were killed in a fire at a military hospital, according to Russian state media.",
-          "src_en": "Sky News Arabia"
+          "ar": "أسفرت اشتباكات في بنغلاديش بين أنصار رئيسة الوزراء السابقة الشيخة حسينة والشرطة عن مقتل 4 أشخاص وإصابة العشرات، وسط اضطرابات في غوبالغانج والمناطق المجاورة.",
+          "src_ar": "غلف نيوز",
+          "en": "Clashes in Bangladesh between supporters of former Prime Minister Sheikh Hasina and police left four people dead and dozens injured, amid unrest in Gopalganj and nearby areas.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "كشفت صحيفة يديعوت أحرونوت عن خطة يدرسها مجلس السلام في غزة لتفكيك الأونروا عبر عقوبات أمريكية وإيجاد بديل، وسط تحذيرات من تداعياتها على قضية اللاجئين.",
+          "ar": "عادت حركة «السترات الصفراء» إلى الشارع الفرنسي احتجاجاً على غلاء المعيشة والضرائب وسياسات التقشف، وسط استنفار أمني واسع.",
           "src_ar": "الجزيرة",
-          "en": "Yedioth Ahronoth revealed a plan being studied by the Gaza Board of Peace to dismantle UNRWA through US sanctions and finding an alternative, amid warnings over its repercussions for the refugee issue.",
+          "en": "The Yellow Vests movement returned to the streets of France in protest against the cost of living, taxes and austerity policies, amid a wide security mobilisation.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أصيب 3 أشخاص بحروق وتضررت أكثر من 40 سيارة جراء انفجار وحريق في محطة لتعبئة الغاز بمدينة لاغوس النيجيرية.",
+          "src_ar": "الجزيرة",
+          "en": "Three people suffered burns and more than 40 cars were damaged in an explosion and fire at a gas filling station in the Nigerian city of Lagos.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عاماً في سجن اتحادي بتهمة ملاحقة وقتل مسؤول تنفيذي في شركة تأمين صحي بالرصاص على رصيف في مانهاتن.",
+          "src_ar": "رويترز",
+          "en": "Luigi Mangione was sentenced to over 35 years in federal prison for stalking and fatally shooting a health-insurance executive on a Manhattan sidewalk.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -42,28 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تسعى مصر للحصول على 1.6 مليار دولار من 4 مؤسسات دولية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt is seeking $1.6 billion from four international institutions.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تنشئ مصر أول مصنع في أفريقيا لبطاريات الليثيوم أيون باستثمارات 50 مليون دولار في منطقة السخنة الصناعية، بطاقة إنتاجية سنوية تبلغ 1 غيغاواط ساعة، على أن يبدأ إنتاج أنظمة تخزين الطاقة في مارس 2027.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Egypt is establishing Africa's first lithium-ion battery factory with $50 million in investment in the Sokhna industrial zone, with annual production capacity of 1 gigawatt-hour, with energy storage system production set to begin in March 2027.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قال وزير المالية المصري أحمد كجوك إنه تم تسجيل 5 ملايين وحدة عقارية طواعية إلكترونيًا عبر تطبيق الضرائب العقارية.",
+          "ar": "استحوذت مجموعة «أوازيس جروب جاردن بيتش» المصرية على مشروع «جيزة نايل تاورز» الفندقي بمحافظة الجيزة باستثمارات 7 مليارات جنيه (130 مليون دولار)، ويضم المشروع نحو 350 غرفة فندقية، وتعتزم المجموعة تنفيذ أعمال تجديد وتأهيل لرفع كفاءته التشغيلية.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Finance Minister Ahmed Kouchouk said 5 million real estate units had been voluntarily registered electronically through the real estate tax app.",
+          "en": "Egypt's Oasis Group Garden Beach acquired the Giza Nile Towers hotel project in Giza Governorate with investments of 7 billion Egyptian pounds ($130 million); the project includes about 350 hotel rooms, and the group plans renovation and rehabilitation work to raise its operational efficiency.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تراجعت احتياطيات مصرف لبنان بنحو 700 مليون دولار، في وقت تشير فيه التوقعات إلى انكماش الاقتصاد اللبناني بنسبة 8%.",
-          "src_ar": "الجزيرة",
-          "en": "Banque du Liban reserves fell by about $700 million, at a time when forecasts point to Lebanon's economy contracting by 8%.",
-          "src_en": "Al Jazeera"
+          "ar": "تواجه اليابان معضلة اقتصادية مع رفع الفائدة إلى 1.5%، وهو أعلى مستوى في 31 عاماً.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Japan faces an economic dilemma as interest rates rise to 1.5%, the highest level in 31 years.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال الألماني يوزيف تسنباور، مدرب الهلال السوداني، إن بيراميدز المصري أفضل فريق في أفريقيا حاليًا، ومن الصعب للغاية اللعب أمامه لأنه يجيد الأداء بنفس القوة على أرضه وخارجها.",
-          "src_ar": "رويترز العربية",
-          "en": "German coach Josef Zinnbauer of Sudan's Al-Hilal said Egypt's Pyramids are currently the best team in Africa and extremely difficult to play against because they perform with the same strength at home and away.",
-          "src_en": "Reuters Arabic"
+          "ar": "لن تقام مباراة النادي الإفريقي ومولودية الجزائر ضمن منافسات دوري أبطال إفريقيا في موعدها المحدد، إذ قرر مراقب المباراة عدم إقامتها في موعدها بسبب رفض جماهير مولودية الجزائر مغادرة ملعب رادس.",
+          "src_ar": "بي إن سبورتس",
+          "en": "The CAF Champions League match between Club Africain and MC Alger will not be played at its scheduled time, as the match commissioner decided not to hold it on schedule because MC Alger fans refused to leave Rades Stadium.",
+          "src_en": "beIN Sports"
         },
         {
-          "ar": "قال رئيس اتحاد الفروسية إن بطولة العالم للقدرة والتحمل «أبوظبي 2026» تسجل أرقام مشاركة غير مسبوقة.",
-          "src_ar": "وام",
-          "en": "The president of the Equestrian Federation said the Abu Dhabi 2026 World Endurance Championship is recording unprecedented participation numbers.",
-          "src_en": "WAM"
+          "ar": "تأخر الأهلي في الشوط الأول أمام ألورون ڤارتا زاڤييرتشه بنتيجة 12-25 في نصف نهائي كأس العالم للأندية للكرة الطائرة.",
+          "src_ar": "في الجول",
+          "en": "Al Ahly trailed Aluron Warta Zawiercie 12-25 in the first set of the Club World Championship volleyball semi-final.",
+          "src_en": "FilGoal"
         }
       ]
     }
