@@ -1,50 +1,62 @@
 {
-  "id": "2026-12-19T07:00",
+  "id": "2026-12-19T08:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "التقى الشيخ محمد بن راشد المشاركين في رحلة الهجن في سيح السلم بدبي، احتفاءً بتراث الإمارات وتقاليدها الثقافية.",
+          "ar": "أعلنت وزارتا الخارجية والخزانة الأمريكيتان فرض حزمة عقوبات جديدة تستهدف قطاع النفط الإيراني، وتشمل 12 شركة و4 أفراد وناقلة غاز مسال.",
+          "src_ar": "الجزيرة وغلف نيوز",
+          "en": "The US State and Treasury departments announced a new package of sanctions targeting Iran's oil sector, covering 12 companies, 4 individuals and an LNG tanker.",
+          "src_en": "Al Jazeera and Gulf News"
+        },
+        {
+          "ar": "توقّع المركز الوطني للأرصاد انخفاض درجات الحرارة ورياحاً تصل سرعتها إلى 60 كيلومتراً في الساعة وغباراً مثاراً وبحراً مضطرباً وفرصاً لهطول الأمطار على أجزاء من الإمارات حتى 23 ديسمبر.",
           "src_ar": "غلف نيوز",
-          "en": "Sheikh Mohammed bin Rashid met Camel Trek participants in Saih Al Salam, Dubai, celebrating UAE heritage and cultural traditions.",
+          "en": "The National Center of Meteorology forecasts cooler temperatures, winds of up to 60 km/h, blowing dust, rough seas and chances of rain across parts of the UAE until December 23.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "تقدّم إسرائيل مئات آلاف الدولارات شهرياً لمليشيات فلسطينية مسلحة في غزة لتشغيل قواتها ودفع رواتب عناصرها وقادتها، وفق تحقيق لوكالة رويترز، ومن بينها قوات الوطن الحر بقيادة شوقي أبو نصيرة والقوات الشعبية بقيادة غسان الدهيني.",
+          "ar": "خفّض خطأ المتوفى في حادث دهس قيمة الدية من 200 ألف درهم إلى 80 ألف درهم.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The deceased's fault in a run-over accident reduced the blood money (diya) from 200,000 dirhams to 80,000 dirhams.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "تحرّكت إدارة الرئيس الأمريكي دونالد ترمب لبيع أسلحة لإسرائيل بنحو 7 مليارات دولار رغم اعتراضات في الكونغرس، وتشمل الصفقات المقترحة عشرات آلاف القنابل الثقيلة وصواريخ اعتراضية بقيمة مليار دولار، وفق وثائق نقلتها نيويورك تايمز.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
+          "en": "The Trump administration moved to sell Israel weapons worth about $7 billion despite objections in Congress, with the proposed deals including tens of thousands of heavy bombs and interceptor missiles worth $1 billion, according to documents cited by the New York Times.",
+          "src_en": "Al Jazeera and Sky News Arabia Breaking"
+        },
+        {
+          "ar": "رفضت السيناتور جين شاهين وعضو مجلس النواب غريغوري ميكس الموافقة على بيع قنابل ثقيلة لإسرائيل، وقالت شاهين لنيويورك تايمز إن تجاوز اعتراضاتهما مع اقتراب نهاية دورة الكونغرس الحالية يتناقض تماماً مع مبدأ الشفافية.",
           "src_ar": "الجزيرة",
-          "en": "Israel provides hundreds of thousands of dollars monthly to armed Palestinian militias in Gaza to run their forces and pay their members and leaders, according to a Reuters investigation, including the Free Homeland Forces led by Shawqi Abu Nasira and the Popular Forces led by Ghassan al-Duhaini.",
+          "en": "Senator Jeanne Shaheen and Representative Gregory Meeks refused to approve the sale of heavy bombs to Israel, with Shaheen telling the New York Times that overriding their objections as the current Congress nears its end completely contradicts the principle of transparency.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أوقفت إدارة الطيران الفيدرالية الأميركية حركة الإقلاع في مطار لوس أنجلوس بسبب عطل في الرادار.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "The US Federal Aviation Administration halted departures at Los Angeles airport due to a radar outage.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "تطعن إدارة الرئيس الأميركي دونالد ترمب في قانون ملفات إبستين، مستندة إلى مخاوف دستورية وتعارضات قانونية محتملة بشأن متطلبات الشفافية.",
-          "src_ar": "غلف نيوز",
-          "en": "The Trump administration is challenging the Epstein files law, citing constitutional concerns and potential legal conflicts over transparency requirements.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "يغادر سكان منازلهم بالقوارب إثر فيضان نهر باراغواي في العاصمة أسونسيون، فيما قالت السلطات المحلية إن ارتفاع منسوب المياه أثّر على أكثر من 10 آلاف أسرة.",
+          "ar": "قالت وزارة الخارجية الأمريكية لنيويورك تايمز إنها أبلغت الكونغرس بـ13 صفقة أسلحة لأربع دول بقيمة 7.8 مليارات دولار بعد التشاور معه.",
           "src_ar": "الجزيرة",
-          "en": "Residents are leaving their homes by boat after the Paraguay River flooded in the capital Asuncion, with local authorities saying rising water levels have affected more than 10,000 families.",
+          "en": "The US State Department told the New York Times it had notified Congress of 13 arms deals for four countries worth $7.8 billion after consulting it.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تسرّع البرتغال دخول المهاجرين ذوي المهارات والمستثمرين مع اشتداد نقص العمالة.",
+          "ar": "أدان أعضاء مجلس الأمن الدولي القصف الإسرائيلي الأخير لموقع للأمم المتحدة في جبل الشيخ، ودعوا إلى تحقيق أممي، معربين عن قلق بالغ إزاء كل ما قد يقوّض التقدم نحو تسوية سلمية بين سوريا وإسرائيل.",
+          "src_ar": "الجزيرة",
+          "en": "UN Security Council members condemned the recent Israeli shelling of a UN site in Jabal al-Sheikh and called for a UN investigation, expressing grave concern over anything that could undermine progress toward a peaceful settlement between Syria and Israel.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تقاتل نقابة المحامين الأمريكية للاحتفاظ بدورها كجهة اعتماد لكليات الحقوق أثناء الاستئناف.",
           "src_ar": "رويترز",
-          "en": "Portugal is fast-tracking the entry of skilled migrants and investors as labour shortages bite.",
+          "en": "The American Bar Association is fighting to retain its law school accreditor role during an appeal.",
           "src_en": "Reuters"
         }
       ]
@@ -54,28 +66,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ألغى مجلس العمل الأميركي حظراً على الاجتماعات الإلزامية المناهضة للنقابات في قضية شركة يو بي إس.",
-          "src_ar": "رويترز",
-          "en": "The US labor board overturned a ban on mandatory anti-union meetings in the UPS case.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "تعتزم شركة نايكي الحد من التوظيف والسفر ضمن مسعى لخفض التكاليف مع تراجع المبيعات.",
-          "src_ar": "رويترز",
-          "en": "Nike plans to limit hiring and travel in a cost-cutting push as sales plunge.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "من المتوقع أن يتفق الاتحاد الأوروبي وبريطانيا على تأجيل اتفاق تجارة السيارات الكهربائية لما بعد بريكست لمدة عامين لتجنّب الرسوم الجمركية، بحسب مصادر.",
-          "src_ar": "رويترز",
-          "en": "The EU and UK are expected to agree a two-year delay to the post-Brexit EV trade deal to avoid tariffs, according to sources.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "يدخل الاقتصاد العالمي عام 2027 محاطاً بتحديات متقاطعة بين الضغوط المالية والاضطرابات الجيوسياسية والتجارية وصدمات المناخ والطاقة والغذاء والاضطرابات التكنولوجية، بحسب بيانات فيجوال كابيتاليست.",
+          "ar": "يشهد قطاع أشباه الموصلات تباطؤاً مع اقتراب نهاية العام، لكن بنك أوف أميركا يتوقع اقتراب الصناعة من أدنى مستوياتها، فيما قد يتباطأ الإنفاق الرأسمالي على الذكاء الاصطناعي مطلع 2027، وينصح المحلل فيفيك آريا المستثمرين بالاستعداد لتباطؤ النمو لا لانخفاضه.",
           "src_ar": "CNBC عربية",
-          "en": "The global economy enters 2027 surrounded by intersecting challenges spanning financial pressures, geopolitical and trade disruptions, climate, energy and food shocks, and technological disruption, according to Visual Capitalist data.",
+          "en": "The semiconductor sector is slowing as the year ends, but Bank of America expects the industry is nearing its trough, while AI capital spending may slow in early 2027, with analyst Vivek Arya advising investors to prepare for slower growth rather than a decline.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تتجه أوروبا نحو التعاون مع الصين لإدارة مخاطر الذكاء الاصطناعي عالمياً، وسط اختلاف الأولويات مع واشنطن التي تركز على التفوق التكنولوجي، فيما توقّع الرئيس الفنلندي وقوع كارثة مرتبطة بالذكاء الاصطناعي خلال الأشهر الستة المقبلة دون أن يعرف طبيعتها.",
+          "src_ar": "العربية Business",
+          "en": "Europe is moving toward cooperation with China to manage global AI risks, amid differing priorities with Washington, which focuses on technological supremacy, while Finland's president predicted an AI-related disaster within the next six months without knowing its nature.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     }
