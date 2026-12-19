@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-19T10:00",
+  "id": "2026-12-19T11:00",
   "date": {
     "ar": "السبت 19 ديسمبر 2026",
     "en": "Saturday 19 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تتحول بحيرة البرج إلى مسرح متحرّك في احتفالات «رأس السنة 2027».",
-          "src_ar": "الإمارات اليوم",
-          "en": "The Burj Lake is turning into a moving stage for the “New Year 2027” celebrations.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "ألغى جراح عملية لمريض تناول رشفة ماء، فقام بتحطيم سيارته.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A surgeon cancelled an operation for a patient who had taken a sip of water, and his car was smashed.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "ألغى قاضٍ أمريكي سياسة الرئيس دونالد ترمب القاضية باحتجاز مهاجرين في قاعدة غوانتانامو.",
-          "src_ar": "رويترز",
-          "en": "A US judge struck down President Donald Trump's policy of holding migrants at Guantanamo Bay.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "توفيت الرضيعة رجاء أبو حطب (33 يوماً) بعد ستة أيام في العناية المركزة، متأثرة بتداعيات البرد القارس في قطاع غزة.",
+          "ar": "مدّدت إيران التعليم الجامعي عن بُعد حتى نهاية الفصل الدراسي، لمواجهة موجة البرد وترشيد الطاقة وضمان استقرار إمداداتها، على أن تبدأ الامتحانات النهائية في يناير.",
           "src_ar": "الجزيرة",
-          "en": "Baby Rajaa Abu Hatab (33 days old) died after six days in intensive care, affected by the consequences of the bitter cold in the Gaza Strip.",
+          "en": "Iran has extended remote university learning until the end of the semester to cope with the cold wave, rationalise energy use and ensure stable supplies, with final exams set to begin in January.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "يُتوقع أن يعيّن الرئيس البرازيلي لولا أودو فاليرو وزيراً لخارجية البرازيل، بحسب مصادر.",
-          "src_ar": "رويترز",
-          "en": "Brazilian President Lula is expected to name Audo Faleiro as Brazil's foreign minister, sources say.",
-          "src_en": "Reuters"
+          "ar": "دعت الخارجية اليمنية المنظمات الدولية إلى الضغط على الحوثيين لرفع الحصار عن تعز، في رسائل وجّهتها إلى اللجنة الدولية للصليب الأحمر ومنظمة أطباء بلا حدود والمنظمة الدولية للهجرة.",
+          "src_ar": "الجزيرة",
+          "en": "Yemen's foreign ministry called on international organisations to pressure the Houthis to lift the siege of Taiz, in letters to the International Committee of the Red Cross, Doctors Without Borders and the International Organization for Migration.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تحاصر الشرطة مشتبهاً به في جريمة قتل أثناء تخييمه بمنطقة شجرية بولاية واشنطن الأمريكية.",
+          "ar": "أرسل الجيش الإسرائيلي تعزيزات إلى الضفة الغربية وأغلق نابلس وجنين وقلقيلية وطولكرم، وتلقى سكان المستوطنات تعليمات بعدم الخروج، إثر تحذير أمني غير عادي وصل إلى الشاباك خلال الليل.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The Israeli army sent reinforcements to the West Bank and closed Nablus, Jenin, Qalqilya and Tulkarm, while settlement residents were told not to go out, after an unusual security warning reached the Shin Bet during the night.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "كشفت رويترز كيفية استخدام إسرائيل مليشيات فلسطينية في غزة لمحاربة حماس، بالتمويل والتسليح والغطاء الجوي.",
           "src_ar": "الجزيرة",
-          "en": "Police are surrounding a murder suspect camping in a wooded area in the US state of Washington.",
+          "en": "Reuters has revealed how Israel uses Palestinian militias in Gaza to fight Hamas, with funding, arming and air cover.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رُفعت دعوى قضائية ضد إدارة الرئيس الأمريكي دونالد ترمب بسبب استخدام بيانات ركاب شركات الطيران في اعتقالات متعلقة بالهجرة.",
+          "src_ar": "رويترز",
+          "en": "The administration of US President Donald Trump has been sued over the use of airline passenger data for immigration arrests.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استردت استثمار القابضة القطرية صكوكاً بقيمة 381.6 مليون ريال وسط تصاعد الالتزامات التمويلية.",
+          "ar": "كشفت إنفيديا للكونغرس تفاصيل جديدة بشأن قرار إعادة جنسن هوانغ إلى منصب الرئيس التنفيذي، موضحة أن مجلس إدارتها تواصل مع مسؤولين كبار في إدارة ترمب خلال الأيام التي أعقبت استقالته.",
           "src_ar": "CNBC عربية",
-          "en": "Qatar's Istithmar Holding redeemed sukuk worth 381.6 million riyals amid rising financing obligations.",
+          "en": "Nvidia disclosed new details to Congress about the decision to reinstate Jensen Huang as chief executive, saying its board contacted senior Trump administration officials in the days after his resignation.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "يتجه ميناء الحاويات في لوس أنجلوس إلى تحطيم رقم قياسي في حجم المناولة بعد الهدنة التجارية بين الولايات المتحدة والصين.",
+          "ar": "جاءت دبي ضمن قائمة أقوى 10 مدن عالمياً في عام 2026، فيما تصدرت لندن القائمة.",
+          "src_ar": "CNBC عربية",
+          "en": "Dubai ranked among the world's 10 most powerful cities in 2026, with London topping the list.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن بيسنت ولوتنيك سوّيا النزاع مع الصين بشأن صادرات الرقائق.",
           "src_ar": "رويترز",
-          "en": "The Los Angeles container port is set to break a volume record after the US-China trade truce.",
+          "en": "US President Donald Trump said Bessent and Lutnick had straightened out the China chip export dispute.",
           "src_en": "Reuters"
         },
         {
-          "ar": "وضعت الهند هدفاً طموحاً بأن تصبح ضمن أكبر خمس دول عالمياً في تصميم أشباه الموصلات خلال عقد، في إطار مبادرة «سيميكون 2.0».",
-          "src_ar": "غلف نيوز",
-          "en": "India has set an ambitious goal to rank among the top five global semiconductor design countries within a decade under the Semicon 2.0 initiative.",
-          "src_en": "Gulf News"
+          "ar": "تتسلم شركة فيت جيت الفيتنامية 14 طائرة جديدة من إيرباص وبوينغ خلال أسبوعين.",
+          "src_ar": "رويترز",
+          "en": "Vietnam's Vietjet is to take delivery of 14 new Airbus and Boeing aircraft over two weeks.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يصدر القضاة حكمهم في محاكمة ستة من العاملين في المجال الطبي متهمين بالإهمال في وفاة دييغو مارادونا، في لحظة محورية في تاريخ الأرجنتين.",
-          "src_ar": "غلف نيوز",
-          "en": "Judges are to deliver their verdict in the trial of six medical professionals accused of negligence in Diego Maradona's death, in a pivotal moment in Argentina's history.",
-          "src_en": "Gulf News"
+          "ar": "ينطلق حمدان بن محمد أولاً إلى المرحلة الثالثة في بطولة العالم للقدرة والتحمل «أبوظبي 2026»، بعد تصدره المرحلة الثانية من السباق مع فرسان فريق الإمارات.",
+          "src_ar": "وام",
+          "en": "Hamdan bin Mohammed will be first to start the third stage of the Abu Dhabi 2026 World Endurance Championship, after topping the second stage of the race with the UAE team riders.",
+          "src_en": "WAM"
         }
       ]
     }
