@@ -1,45 +1,27 @@
 {
-  "id": "2026-12-20T01:00",
+  "id": "2026-12-20T02:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "بحث رئيس الدولة هاتفياً مع رئيس وزراء إسرائيل العلاقات الثنائية وسبل تطويرها.",
-          "src_ar": "وكالة أنباء الإمارات ورويترز العربية والإمارات اليوم",
-          "en": "The UAE President discussed bilateral relations and ways to develop them by phone with Israel's prime minister.",
-          "src_en": "WAM, Reuters Arabic and Emirates Today"
+          "ar": "حقق الجراح المصري محمد عبد الوهاب إنجازاً دولياً بتتويجه بجائزة «رجل العام 2026» بعد إسهاماته العلمية والبحثية، وقال إنه أجرى أكثر من 1270 عملية زراعة كبد وأهدى التقدير للمصريين.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian surgeon Mohamed Abdel Wahab won the \"Man of the Year 2026\" award for his scientific and research contributions, saying he had performed more than 1,270 liver transplants and dedicated the honour to Egyptians.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "يعتزم الكونغرس الأمريكي مراجعة قرار الرئيس دونالد ترمب شن الحرب على إيران والتحقيق في كيفية اتخاذه دون استشارة الحلفاء.",
-          "src_ar": "الجزيرة",
-          "en": "The US Congress intends to review President Donald Trump's decision to wage war on Iran and investigate how it was taken without consulting allies.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "شهد رئيس الدولة فعاليات النسخة الحادية عشرة من العرض العسكري «حصن الاتحاد 11» الذي تنظمه وزارة الدفاع.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE President attended the 11th edition of the \"Union Fortress 11\" military parade organised by the Ministry of Defence.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "وافقت اليابان على تعديلات في ثلاث وثائق أمنية رئيسية لتعزيز قدراتها العسكرية والاستعداد لخوض صراع طويل، بعد عقود من التزامها بالسلمية منذ هزيمتها في الحرب العالمية الثانية.",
-          "src_ar": "الجزيرة",
-          "en": "Japan approved amendments to three key security documents to boost its military capabilities and prepare for a prolonged conflict, after decades of pacifism since its defeat in World War II.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "حيّا نجم بوليوود شاروخان آلاف المعجبين عند برج خليفة وفي ريل سينما بدبي مول، قبل عرض فيلمه «كينغ» في دور السينما بالإمارات في 24 ديسمبر.",
-          "src_ar": "غلف نيوز",
-          "en": "Bollywood star Shah Rukh Khan greeted thousands of fans at Burj Khalifa and Reel Cinemas, Dubai Mall, ahead of his film \"King\" hitting UAE cinemas on December 24.",
-          "src_en": "Gulf News"
+          "ar": "اعتُقل 11 من المشاركين في احتجاجات شارع أيالون في تل أبيب.",
+          "src_ar": "الجزيرة وهيئة البث الإسرائيلية",
+          "en": "Eleven participants in protests on Ayalon Street in Tel Aviv were arrested.",
+          "src_en": "Al Jazeera and the Israeli Broadcasting Authority"
         }
       ]
     },
@@ -48,22 +30,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت أسعار الذهب في مصر خلال الأسبوع الممتد من 12 إلى 19 ديسمبر، إذ فقد غرام الذهب عيار 21 نحو 135 جنيهاً منخفضاً من 5935 إلى 5800 جنيه، بنسبة 2.27%، وفق بيانات منصة «آي صاغة».",
-          "src_ar": "العربية مصر",
-          "en": "Gold prices in Egypt fell during the week from 12 to 19 December, with the 21-carat gram losing about 135 pounds, down from 5,935 to 5,800 pounds, a drop of 2.27%, according to iSagha platform data.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تراجعت حجوزات الفنادق في لبنان وانخفضت أعداد الوافدين بنسبة 10%، في انعكاس لتصعيد حزب الله على موسم الأعياد.",
-          "src_ar": "الجزيرة",
-          "en": "Hotel bookings in Lebanon declined and visitor arrivals fell by 10%, reflecting the impact of Hezbollah's escalation on the holiday season.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تراجع مؤشر «إس آند بي غلوبال» لمديري المشتريات الصناعي الأمريكي إلى 52.2 نقطة في ديسمبر، مسجلاً أدنى مستوى منذ فبراير، فيما انخفض مؤشر قطاع الخدمات إلى 51.7 نقطة.",
+          "ar": "حققت الأسهم الأميركية عودة قوية الأسبوع الماضي مع إقبال المستثمرين على شراء أسهم التكنولوجيا المتراجعة، ليرتفع مؤشر ناسداك بنسبة 5.5% ومؤشر ستاندرد آند بورز 500 بنسبة 3.3%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The S&P Global US manufacturing purchasing managers' index fell to 52.2 points in December, its lowest level since February, while the services index dropped to 51.7 points.",
+          "en": "US stocks staged a strong comeback last week as investors bought beaten-down technology shares, with the Nasdaq rising 5.5% and the S&P 500 gaining 3.3%.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "يبسّط تطبيق «تم» في أبوظبي شراء السيارات المستعملة والتأمين عليها ونقل ملكيتها بسجلات موثقة حكومياً ومعاملات سلسة.",
+          "src_ar": "غلف نيوز",
+          "en": "Abu Dhabi's TAMM app simplifies buying, insuring and transferring ownership of used cars with government-verified records and seamless transactions.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أطلقت أبوظبي نظاماً مدعوماً بالذكاء الاصطناعي لرصد سبعة مخاطر رئيسية في مواقع البناء، بما يعزز السلامة والتطوير الحضري بحلول عام 2027.",
+          "src_ar": "غلف نيوز",
+          "en": "Abu Dhabi launched an AI-powered system to detect seven key construction site risks, enhancing safety and urban development by 2027.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -72,16 +54,34 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تأهل فريق سيدات الأهلي لكرة السلة إلى نهائي بطولة إفريقيا بعد فوزه على فاب الكاميروني، ليواجه فيروفيارو الموزمبيقي.",
+          "ar": "تعقد جلسة مرتقبة بين الأهلي ومحمد هاني لحسم ملف تجديد تعاقده مع الفريق.",
           "src_ar": "في الجول",
-          "en": "Al Ahly's women's basketball team reached the African championship final after beating Cameroon's FAP, and will face Mozambique's Ferroviario.",
+          "en": "A session is expected between Al Ahly and Mohamed Hany to settle the renewal of his contract with the team.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "طُرد جيرارد مارتن لاعب برشلونة بعد تدخل عنيف على لاعب ريال سوسيداد، بينما تقدم برشلونة على ريال سوسيداد بهدفين دون رد.",
+          "ar": "أضاف كانسيلو الهدف الثالث لبرشلونة في الدقيقة 51 ليتقدم على ريال سوسيداد بثلاثة أهداف دون رد.",
           "src_ar": "في الجول",
-          "en": "Barcelona's Gerard Martin was sent off after a violent tackle on a Real Sociedad player, with Barcelona leading Real Sociedad 2-0.",
+          "en": "Cancelo added Barcelona's third goal in the 51st minute to put them 3-0 ahead of Real Sociedad.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "حسم يوفنتوس القمة بفوزه على مستضيفه روما بثلاثة أهداف دون رد في الدوري الإيطالي.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Juventus settled the summit clash by beating hosts Roma 3-0 in Serie A.",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "حسم باريس سان جيرمان مواجهته أمام إم سي جوبا في كأس فرنسا بفوز عريض بسبعة أهداف دون رد.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Paris Saint-Germain settled their Coupe de France tie against MC Juba with a resounding 7-0 win.",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "خطف النهضة فوزاً ثميناً على حساب ضيفه الخلود بهدف دون رد في الدوري السعودي.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Al Nahda snatched a valuable 1-0 win over visitors Al Kholood in the Saudi league.",
+          "src_en": "beIN Sports"
         }
       ]
     }
