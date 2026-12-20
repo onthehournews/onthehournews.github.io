@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-20T12:00",
+  "id": "2026-12-20T13:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رحّلت مصر سائحاً إيطالياً تسلّق هرم خوفو.",
+          "ar": "تتوقع هيئة الأرصاد الجوية المصرية استمرار الارتفاع الطفيف والتدريجي في درجات الحرارة على أغلب الأنحاء، ليسود طقس معتدل إلى مائل للبرودة نهاراً وبارد إلى شديد البرودة ليلاً وفي الصباح الباكر.",
           "src_ar": "العربية مصر",
-          "en": "Egypt deported an Italian tourist who climbed the Pyramid of Khufu.",
+          "en": "Egypt's Meteorological Authority expects a continued slight, gradual rise in temperatures across most areas, with mild to cool weather by day and cold to very cold conditions at night and in the early morning.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "هبط كابتن طيار سوري بطائرة ركاب في مطار القاهرة، للمرة الأولى منذ 15 عاماً.",
-          "src_ar": "العربية مصر",
-          "en": "A Syrian pilot landed a passenger plane at Cairo Airport for the first time in 15 years.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وافق البرلمان الإيراني على تعيين حميد بوفارد وزيراً للنفط.",
+          "src_ar": "رويترز والعربية بيزنس",
+          "en": "Iran's parliament approved Hamid Bovard as oil minister.",
+          "src_en": "Reuters and Al Arabiya Business"
         },
         {
-          "ar": "حظرت إيران لعبة «GTA VI» بسبب العنف والعري والمحتوى الصريح، في خطوة لافتة من الجهة المنظمة للألعاب في البلاد.",
-          "src_ar": "غلف نيوز",
-          "en": "Iran banned GTA VI citing violence, nudity and explicit content, in a significant move by the country's gaming regulator.",
-          "src_en": "Gulf News"
+          "ar": "قال الشيخ محمد بن راشد إن الاحتفاء بصنّاع الأمل سيكون في 3 يناير 2027، بمشاركة أكثر من 25 ألف مشارك.",
+          "src_ar": "الإمارات اليوم ووام",
+          "en": "Sheikh Mohammed bin Rashid said the Hope Makers celebration will be held on 3 January 2027, with more than 25,000 participants.",
+          "src_en": "Emirates Today and WAM"
         },
         {
-          "ar": "يشهد أحد الطرق الرئيسية في دبي تطويراً كبيراً يهدف إلى خفض زمن التنقل إلى النصف وتحسين الربط والمساحات الصديقة للمشاة في مناطق أعمال وسكن رئيسية.",
-          "src_ar": "غلف نيوز",
-          "en": "A major road upgrade in Dubai aims to halve commute times and improve connectivity and pedestrian-friendly spaces in key business and residential areas.",
-          "src_en": "Gulf News"
+          "ar": "أعلنت الحكومة الأردنية تنفيذ أحكام الإعدام بحق 9 مدانين بارتكاب جرائم إرهابية.",
+          "src_ar": "الجزيرة وغلف نيوز",
+          "en": "The Jordanian government announced the execution of nine people convicted of terrorist crimes.",
+          "src_en": "Al Jazeera and Gulf News"
         },
         {
-          "ar": "قُتل ستة أشخاص وأُصيب عشرات آخرون في حادث سير في بنغلاديش.",
-          "src_ar": "رويترز",
-          "en": "A road crash in Bangladesh killed six people and injured scores of others.",
-          "src_en": "Reuters"
+          "ar": "قال رئيس الوزراء الإسرائيلي، بعد أعمال شغب مؤيدة لنتنياهو، إن إسرائيل لن تستسلم للعنف، فيما أعلنت الشرطة اعتقال 3 مشتبه بهم إثر حرق مركبة للشرطة في تل أبيب خلال احتجاجات لليمين المتطرف.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "The Israeli prime minister said, after pro-Netanyahu riots, that Israel will not surrender to violence, while police announced the arrest of three suspects after a police vehicle was burned in Tel Aviv during far-right protests.",
+          "src_en": "Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "لبّى مناصرو حزب الله دعوة لتجمع شعبي مركزي متاخم للسراي الحكومي في بيروت، وسط انتشار أمني للجيش وقوى الأمن الداخلي.",
+          "src_ar": "الجزيرة",
+          "en": "Hezbollah supporters answered a call for a central popular gathering adjacent to the Grand Serail in Beirut, amid a security deployment by the army and Internal Security Forces.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اعتمدت السعودية آليات تنفيذية لإدارة الأصول المصادرة في جرائم غسل الأموال وتمويل الإرهاب، تشمل تقييمها واستثمارها والتصرف فيها، بموجب القرار رقم 409 الصادر عن وزير المالية محمد الجدعان.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi Arabia adopted executive mechanisms to manage assets confiscated in money-laundering and terror-financing crimes, including valuing, investing and disposing of them, under Decision No. 409 issued by Finance Minister Mohammed Al-Jadaan.",
-          "src_en": "CNBC Arabia"
+          "ar": "قال وزير المالية المصري أحمد كجوك إنه يتوقع انخفاض تكلفة التمويل مع تراجع معدلات التضخم، مستهدفاً خفض دين أجهزة الموازنة العامة إلى أقل من 70% من الناتج المحلي الإجمالي بحلول يونيو 2029، وإصدار سندات خضراء بقيمة 500 مليون دولار وسندات باندا بما يعادل 500 مليون دولار.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Finance Minister Ahmed Kojouk said he expects financing costs to fall as inflation declines, targeting a reduction in budget-sector debt to below 70% of GDP by June 2029, and issuing $500 million in green bonds and the equivalent of $500 million in Panda bonds.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ارتفع المؤشر السعودي إلى 9900 نقطة، مواصلاً مكاسبه للجلسة الثالثة على التوالي.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Saudi index rose to 9,900 points, extending its gains for a third straight session.",
-          "src_en": "CNBC Arabia"
+          "ar": "أعلن بنك SAIB إتمام الإصدار الأول لسندات بقيمة 5 مليارات جنيه ضمن برنامج إصدار بإجمالي 20 مليار جنيه، بالتعاون مع بنك الاستثمار EFG Hermes.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "SAIB bank announced completion of its first bond issuance worth EGP 5 billion under a EGP 20 billion issuance programme, in cooperation with investment bank EFG Hermes.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "اشترت شركة «الجادة» للتطوير العقاري أرضاً في جدة بقيمة 18.7 مليون دولار.",
-          "src_ar": "العربية بيزنس",
-          "en": "AlJada Real Estate Development bought land in Jeddah for $18.7 million.",
-          "src_en": "Al Arabiya Business"
+          "ar": "ارتفعت المؤشرات المصرية في مستهل جلسة بداية الأسبوع، وصعد المؤشر الثلاثيني هامشياً فوق مستوى 50 ألف نقطة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Egyptian indices rose at the start of the week's first session, with the EGX30 edging up above the 50,000-point level.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز الشيخ حمدان بلقبه العالمي الثاني في القدرة وقاد منتخب الإمارات إلى ذهبية بطولة العالم للقدرة 2026 في أبوظبي.",
-          "src_ar": "غلف نيوز",
-          "en": "Sheikh Hamdan won his second world endurance title and led the UAE team to gold at the FEI Endurance World Championship 2026 in Abu Dhabi.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "فاز أتلانتا هوكس على كليفلاند كافالييرز 99-91 في دوري كرة السلة الأمريكي.",
-          "src_ar": "رويترز",
-          "en": "The Atlanta Hawks beat the Cleveland Cavaliers 99-91 in the NBA.",
-          "src_en": "Reuters"
+          "ar": "تواصل وزير الخارجية المصري بدر عبد العاطي من برلين مع أسرة الكابتن محمود الخطيب، رئيس النادي الأهلي، للاطمئنان على حالته الصحية.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Foreign Minister Badr Abdelatty contacted from Berlin the family of Captain Mahmoud El Khatib, president of Al Ahly club, to check on his health.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
