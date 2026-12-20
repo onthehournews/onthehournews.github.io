@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-20T10:00",
+  "id": "2026-12-20T11:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أفاد التلفزيون الإيراني بوقوع زلزال بقوة 4.2 درجات في محيط مدينة ألوان بمحافظة خوزستان جنوب غربي إيران.",
+          "ar": "قال الرئيس الإيراني إن بلاده ستكرر النفط محلياً بدلاً من تصديره إذا مُنعت من تصديره عبر البحر.",
           "src_ar": "الجزيرة",
-          "en": "Iranian television reported a 4.2-magnitude earthquake near the city of Alwan in Khuzestan province in southwestern Iran.",
+          "en": "Iran's president said his country would refine oil locally instead of exporting it if it were prevented from exporting it by sea.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دخل قانون المرور الجديد في قطر حيز التنفيذ، متضمناً تحديد عمر السيارات المسموح بترخيصها بحد أقصى 15 عاماً من سنة الصنع مع استثناء السيارات الأثرية، ورفع الحد الأدنى لسن القيادة إلى 18 عاماً، وتشديد العقوبات على مخالفات السرعة والقيادة المتهورة وتجاوز الإشارة الحمراء.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Qatar's new traffic law has entered into force, capping the age of cars eligible for registration at 15 years from manufacture, with an exception for classic cars, raising the minimum driving age to 18, and toughening penalties for speeding, reckless driving and running red lights.",
-          "src_en": "CNBC Arabia"
+          "ar": "يقوم رئيس وزراء باكستان بزيارة رسمية إلى سلطنة عُمان غداً تستغرق يومين، يجري خلالها مباحثات رسمية مع سلطان عُمان.",
+          "src_ar": "مركز الأخبار",
+          "en": "Pakistan's prime minister will pay a two-day official visit to Oman starting tomorrow, during which he will hold official talks with the Sultan of Oman.",
+          "src_en": "News Center"
         },
         {
-          "ar": "تتضمن خطة أولية لإدارة الطيران الفيدرالية الأمريكية إسناد مهام التحكم إلى الذكاء الاصطناعي، على أن يتولى البشر التعامل مع حالات الطوارئ.",
-          "src_ar": "غلف نيوز",
-          "en": "The US Federal Aviation Administration's early-stage plan would give AI control duties while humans handle emergencies.",
-          "src_en": "Gulf News"
+          "ar": "ضرب زلزال بقوة 5.7 درجات ولاية وان شرقي تركيا، وأكد وزير الداخلية عدم تسجيل خسائر بشرية.",
+          "src_ar": "الجزيرة",
+          "en": "A 5.7-magnitude earthquake struck Van province in eastern Turkey, and the interior minister confirmed no human losses were recorded.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "عدّل مهندس ألماني مساره في دبي قائلاً إنه وجد فيها معنى حياته.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A German engineer changed his course in Dubai, saying he found the meaning of his life there.",
-          "src_en": "Emirates Today"
+          "ar": "توافدت حشود من مناصري حزب الله إلى ساحة رياض الصلح في بيروت للمطالبة بفتح مطار القليعات.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Crowds of Hezbollah supporters gathered in Riad al-Solh Square in Beirut to demand the opening of Qlayaat Airport.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "عثرت بائعة دواجن على ذهب داخل بطتين، ورفض صائغ شراءه منها.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A poultry seller found gold inside two ducks, and a goldsmith refused to buy it from her.",
-          "src_en": "Emirates Today"
+          "ar": "أكد مجلس الشيوخ الأمريكي مرشح الرئيس ترمب لقيادة مكتب حماية المستهلك، إلى جانب مرشحين آخرين.",
+          "src_ar": "رويترز",
+          "en": "The US Senate confirmed President Trump's pick to lead the consumer bureau, along with other nominees.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفعت تجارة مصر وكندا إلى 620 مليون دولار وسط مساعي أوتاوا لتنويع الأسواق.",
-          "src_ar": "العربية مصر",
-          "en": "Trade between Egypt and Canada has risen to $620 million amid Ottawa's efforts to diversify markets.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "خفض البنك المركزي الفرنسي توقعات النمو الاقتصادي إلى 0.2% وسط ارتفاع تكاليف المعيشة.",
+          "src_ar": "الجزيرة",
+          "en": "The French central bank cut its economic growth forecast to 0.2% amid rising living costs.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "توقع «جي بي مورغان» ضخ 140 مليار دولار في الأسهم قبل نهاية العام.",
+          "ar": "وقعت شركة «نادك» السعودية ثلاث اتفاقيات للاستحواذ على قطيع أبقار بقيمة 98.7 مليون دولار من شركة «ندى».",
           "src_ar": "العربية بيزنس",
-          "en": "JPMorgan expects $140 billion to flow into equities before the end of the year.",
+          "en": "Saudi firm NADEC signed three agreements to acquire a cattle herd worth $98.7 million from Nada.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "حققت شركة «أكوا» الإغلاق المالي لمشروع الحمرية المستقل لتحلية المياه في إمارة الشارقة، بعد تأمين تمويل بقيمة 500 مليون دولار لمدة 28 عاماً لتطوير محطة لتحلية مياه البحر بطاقة 90 مليون جالون إمبراطوري يومياً، على أن تبدأ العمليات التجارية في الربع الثاني من عام 2028.",
-          "src_ar": "العربية بيزنس",
-          "en": "ACWA achieved financial close on the Hamriyah independent water desalination project in Sharjah after securing $500 million in financing over 28 years to develop a seawater desalination plant with a capacity of 90 million imperial gallons per day, with commercial operations expected to start in the second quarter of 2028.",
-          "src_en": "Al Arabiya Business"
+          "ar": "استحوذت «أنعام القابضة» السعودية على 51% من «مسار العلا» المالكة لسلسلة مطاعم «حاشيكم».",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Saudi firm Anaam Holding acquired 51% of Masar AlUla, owner of the Hashikam restaurant chain.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل رافينيا هدفين ليقود برشلونة، الذي لعب بعشرة لاعبين، للفوز على ريال سوسيداد والابتعاد بصدارة الترتيب بفارق 11 نقطة.",
+          "ar": "واصل ليدز يونايتد نتائجه القوية قبل مباريات فترة الأعياد بعد ثنائية كالفيرت-لوين.",
           "src_ar": "رويترز",
-          "en": "A Raphinha double helped 10-man Barcelona beat Real Sociedad and go 11 points clear at the top.",
+          "en": "Leeds United continued their strong run into the festive fixtures after a Calvert-Lewin double.",
           "src_en": "Reuters"
         },
         {
-          "ar": "يغيب نجم لوس أنجلوس ليكرز لوكا دونتشيتش عن مواجهة دنفر ناغتس بسبب كدمة في ربلة الساق.",
+          "ar": "حققت بريتوريوس مفاجأة بإقصاء سابالينكا في بطولة كوينز للتنس، فيما خرجت إيالا من البطولة.",
           "src_ar": "رويترز",
-          "en": "Lakers star Luka Doncic will miss the game against the Nuggets with a calf contusion.",
+          "en": "Pretorius upset Sabalenka at the Queen's tennis tournament, while Eala was ousted.",
           "src_en": "Reuters"
         }
       ]
