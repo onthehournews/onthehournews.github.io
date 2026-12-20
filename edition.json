@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-20T22:00",
+  "id": "2026-12-21T00:00",
   "date": {
-    "ar": "الأحد 20 ديسمبر 2026",
-    "en": "Sunday 20 December 2026"
+    "ar": "الاثنين 21 ديسمبر 2026",
+    "en": "Monday 21 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن إيران ترتكب خطأ كبيرا، وإن الولايات المتحدة ستضربها بقوة إذا حاولت إعادة بناء برنامجها النووي.",
+          "ar": "استقبل الهلال الأحمر المصري الدفعة الـ114 من المرضى والمصابين الفلسطينيين القادمين عبر معبر رفح لتلقي العلاج، ورافق المتعافين خلال مغادرتهم وعودتهم إلى قطاع غزة بعد استكمال رحلتهم العلاجية.",
+          "src_ar": "العربية مصر",
+          "en": "The Egyptian Red Crescent received the 114th batch of Palestinian patients and injured people arriving through the Rafah crossing for treatment, and accompanied those who had recovered as they left and returned to the Gaza Strip after completing their treatment.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "ينظم مكتب المؤسس مسابقة مجاراة أشعار الشيخ زايد بن سلطان آل نهيان.",
+          "src_ar": "وام",
+          "en": "The Founder's Office is organising a competition for poems in the style of Sheikh Zayed bin Sultan Al Nahyan.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "أطلقت قوات الأمن اللبنانية الغاز المسيل للدموع لتفريق أنصار حزب الله المحتشدين قرب القصر الحكومي في بيروت، بعدما أفادت مصادر أمنية بمقتل شخص وإصابة ثلاثة آخرين عقب تجمع للحزب.",
+          "src_ar": "سكاي نيوز عربية، رويترز",
+          "en": "Lebanese security forces fired tear gas to disperse Hezbollah supporters gathered near the government palace in Beirut, after security officials said one person was killed and three others injured following a Hezbollah rally.",
+          "src_en": "Sky News Arabia, Reuters"
+        },
+        {
+          "ar": "قال وزير الخارجية الفرنسي لنظيره الإسرائيلي إن فرنسا ليست لديها أي نية لمواصلة فرض العقوبات على إسرائيل.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The French foreign minister told his Israeli counterpart that France has no intention of continuing to impose sanctions on Israel.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "قال رئيس حزب القوات اللبنانية سمير جعجع إن وجود حزب الله المسلح أضعف قدرة الدولة على حشد الدعم العربي والأوروبي والدولي، وإن لبنان لا يحتاج إلى انتظار اتفاق أمريكي إيراني لاستعادة سيادته.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said Iran is making a big mistake and that the United States will hit it hard if it tries to rebuild its nuclear programme.",
+          "en": "Lebanese Forces leader Samir Geagea said Hezbollah's armed presence has weakened the state's ability to rally Arab, European and international support, and that Lebanon does not need to wait for a US-Iran agreement to restore its sovereignty.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "التقى سلطان عمان برئيس الوزراء الكندي مارك كارني خلال زيارة دولة إلى كندا، وبحثا التعاون الثنائي، لا سيما في القطاعات الاقتصادية والاستثمارية.",
-          "src_ar": "مركز الأخبار",
-          "en": "The Sultan of Oman met Canadian Prime Minister Mark Carney during a state visit to Canada, and they discussed bilateral cooperation, particularly in the economic and investment sectors.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "قال نائب الرئيس الأمريكي جيه دي فانس إنه وزوجته أوشا، رغم اختلاف ديانتيهما، يربيان أطفالهما كمسيحيين.",
-          "src_ar": "غلف نيوز",
-          "en": "US Vice President JD Vance said that although he and his wife Usha are of different faiths, they are both raising their children as Christians.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أكد الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا تعيين أودو فاليرو وزيرا جديدا للخارجية، خلفا لماورو فييرا الذي استقال في وقت سابق من هذا الأسبوع.",
-          "src_ar": "رويترز",
-          "en": "Brazilian President Luiz Inacio Lula da Silva confirmed Audo Faleiro as the country's next foreign minister, replacing Mauro Vieira, who resigned earlier this week.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -42,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أجلت مصر للطيران إطلاق خطها اليومي بين القاهرة والرياض.",
-          "src_ar": "العربية مصر",
-          "en": "EgyptAir has postponed the launch of its daily Cairo-Riyadh route.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وقع الرئيس الجزائري عبد المجيد تبون قانون المالية لعام 2027، متضمنا إطارا اقتصاديا وميزانياتيا حتى عام 2029 لدعم الاستقرار والاستثمار المنتج والتنويع خارج المحروقات.",
+          "src_ar": "سي إن بي سي عربية، رويترز",
+          "en": "Algerian President Abdelmadjid Tebboune signed the 2027 finance law, including an economic and budgetary framework through 2029 to support stability, productive investment and diversification beyond hydrocarbons.",
+          "src_en": "CNBC Arabia, Reuters"
         },
         {
-          "ar": "وصلت حصة الطاقة النظيفة في دبي إلى 25.8%، في طريقها نحو الاعتماد الكامل على الطاقة المتجددة.",
-          "src_ar": "غلف نيوز",
-          "en": "Dubai's clean-energy share has reached 25.8%, on its way towards fully renewable energy.",
-          "src_en": "Gulf News"
+          "ar": "تصدرت البحرين الدول العربية في مؤشر الصناعة المرتبط بالهدف التاسع للتنمية المستدامة بحلولها في المركز 27 عالميا، تلتها قطر في المركز الثاني عربيا والـ36 عالميا، ثم الإمارات في المركز الثالث عربيا والـ50 عالميا، وفق تقرير الإحصاءات الصناعية الدولية لعام 2026 الصادر عن اليونيدو.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Bahrain topped Arab countries in the industry index linked to Sustainable Development Goal 9, ranking 27th globally, followed by Qatar second in the Arab world and 36th globally, then the UAE third in the Arab world and 50th globally, according to UNIDO's International Industrial Statistics Report 2026.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -60,28 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تقدم أرسنال على مانشستر يونايتد 3-2، بعدما قلص برونو فرنانديز الفارق في الدقيقة 53.",
+          "ar": "توجت سيدات الأهلي ببطولة إفريقيا لكرة السلة للعام الثاني على التوالي، بعد الفوز في النهائي على فيروفيارو بطل موزمبيق بنتيجة 111-82.",
           "src_ar": "في الجول",
-          "en": "Arsenal led Manchester United 3-2 after Bruno Fernandes reduced the deficit in the 53rd minute.",
+          "en": "Al Ahly's women were crowned African basketball champions for the second year in a row after beating Mozambique's Ferroviario 111-82 in the final.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "تعادل الأهلي مع الرجاء 1-1، إذ سجل كوكا للأهلي في الدقيقة 64 قبل أن يدرك الرجاء التعادل في الدقيقة 67.",
+          "ar": "قال سامي قمصان إن الإسماعيلي سيستمع إلى عروض كل اللاعبين.",
           "src_ar": "في الجول",
-          "en": "Al Ahly drew 1-1 with Raja, as Koka scored for Al Ahly in the 64th minute before Raja equalised in the 67th.",
+          "en": "Sami Qamsan said Ismaily will listen to offers for all players.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "عاد أتلتيكو مدريد بنقاط الفوز بتغلبه على مضيفه سيلتا فيغو 2-0 ضمن الدوري الإسباني.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Atletico Madrid returned with the winning points after beating hosts Celta Vigo 2-0 in La Liga.",
-          "src_en": "beIN Sports"
-        },
-        {
-          "ar": "قال حمدان بن محمد إن ناصر بن حمد رشح له الخيل التي فاز بها ببطولة العالم للقدرة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Hamdan bin Mohammed said Nasser bin Hamad had recommended to him the horse with which he won the World Endurance Championship.",
-          "src_en": "Emirates Today"
+          "ar": "يقود كيليان مبابي تشكيل ريال مدريد لمواجهة ديبورتيفو لاكورونيا في الدوري الإسباني.",
+          "src_ar": "في الجول",
+          "en": "Kylian Mbappe leads Real Madrid's lineup to face Deportivo La Coruna in La Liga.",
+          "src_en": "FilGoal"
         }
       ]
     }
