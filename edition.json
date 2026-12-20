@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-20T15:00",
+  "id": "2026-12-20T16:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أصدر وزير التربية والتعليم المصري محمد عبد اللطيف تعديلات على القرار المنظم لمصروفات المدارس الخاصة والدولية، تتضمن ضوابط للزيادات السنوية بحد أقصى 10%.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Minister of Education Mohamed Abdel Latif issued amendments to the decree regulating private and international school fees, including controls capping annual increases at 10%.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أفادت وكالة مهر باندلاع حريق في مستودع نفطي بمدينة قم الإيرانية، من دون تسجيل إصابات حتى الآن.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Mehr news agency reported a fire at an oil depot in the Iranian city of Qom, with no injuries reported so far.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "تنسق دبي مراكز الاتصال الحكومية وفرق التواصل الاجتماعي للرد بصورة أسرع على الجمهور في ليلة رأس السنة.",
+          "ar": "ينظم مجلس دبي للإعلام، بالتعاون مع هيئة تنمية المجتمع في دبي، التصوير الفوتوغرافي والمرئي في الأعراس والمناسبات الاجتماعية العامة، اعتباراً من 1 يناير 2027.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "In collaboration with Dubai's Community Development Authority, Dubai Media Council is regulating photography and videography at public weddings and social events, effective 1 January 2027.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "انخفضت درجات الحرارة على جبل جيس إلى 2.1 درجة مئوية، مع بدء فصل الشتاء في الإمارات.",
           "src_ar": "غلف نيوز",
-          "en": "Dubai is coordinating government call centres and social media teams for faster public responses on New Year's Eve.",
+          "en": "Temperatures at Jais Mountain dropped to 2.1°C, marking the start of winter in the UAE.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "انطلقت أول رحلة تجريبية من مطار القليعات في لبنان، بالتزامن مع افتتاح معبر العريضة بين لبنان وسوريا، ووصف رئيس الوزراء نواف سلام الخطوة بأنها إنجاز كبير لربط لبنان بالعالم.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The first trial flight took off from Qleiat Airport in Lebanon, coinciding with the opening of the Arida crossing between Lebanon and Syria, and Prime Minister Nawaf Salam described the step as a major achievement in connecting Lebanon to the world.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "قال رئيس الحكومة اللبنانية نواف سلام إن لبنان أعاد تنظيم علاقاته مع سوريا من دولة إلى دولة، وإن الأمن في بيروت لم يكن يوماً بهذه الدرجة من الاستقرار.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Lebanese Prime Minister Nawaf Salam said Lebanon had reorganised its relations with Syria on a state-to-state basis, and that security in Beirut had never been this stable.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قالت وزارة الخارجية الهندية إنها استدعت دبلوماسياً رفيع المستوى من المفوضية العليا الباكستانية بشأن ما وصفته بتسلل على الحدود بين البلدين.",
-          "src_ar": "رويترز",
-          "en": "India's foreign ministry said it summoned a senior diplomat from the Pakistani High Commission over what it described as an infiltration on the border between the two countries.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "اكتشفت الشرطة التايلاندية أكثر من 120 مهاجراً من ميانمار وبنغلاديش، بينهم من الروهينغا، على جزيرة غير مأهولة، وفتحت تحقيقاً في الاتجار بالبشر.",
-          "src_ar": "غلف نيوز",
-          "en": "Thai police discovered more than 120 migrants from Myanmar and Bangladesh, including Rohingya, on an uninhabited island, sparking a human trafficking investigation.",
-          "src_en": "Gulf News"
+          "ar": "قالت هيئة البث الإسرائيلية إن حكومة نتنياهو تواصل التملص من تحمل المسؤولية عن توسيع الخدمة العسكرية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Israeli Broadcasting Authority said Netanyahu's government continues to evade taking responsibility for expanding military service.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -48,21 +48,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال وزير التموين المصري شريف فاروق إن تطبيق منظومة الدعم النقدي سيبدأ بعد رمضان في محافظة البحيرة، وسيُقسم المواطنون إلى ثلاث شرائح، أقلها دعماً الطبقة المتوسطة.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Minister of Supply Sherif Farouk said the cash support system will begin after Ramadan in Beheira governorate, with citizens divided into three tiers, the middle class receiving the least support.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تجاوزت دبي مستهدفاتها للطاقة النظيفة لعام 2030 قبل موعدها بأربع سنوات، إذ بلغت الطاقة النظيفة 25.8% من مزيج الطاقة.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "Dubai surpassed its 2030 clean energy targets four years ahead of schedule, with clean energy reaching 25.8% of the energy mix.",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "أتاح صندوق النقد الدولي للأردن تمويلاً فورياً بقيمة 288 مليون دولار.",
+          "ar": "أغلق مؤشر السوق السعودية على ارتفاع بنسبة 1.1% عند 11250 نقطة.",
           "src_ar": "العربية أعمال",
-          "en": "The International Monetary Fund made $288 million in immediate financing available to Jordan.",
+          "en": "Saudi Arabia's market index closed up 1.1% at 11,250 points.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "قالت شركة «منزل» السعودية إن إيراداتها نمت بنحو 8 مرات خلال عام، وإنها تخدم 250 شركة.",
+          "src_ar": "العربية أعمال",
+          "en": "Saudi company Manzil said its revenues grew about eightfold within a year and that it serves 250 companies.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "تفرض فرنسا رسماً بقيمة 1.07 يورو على كل مسافر يصل إلى مطار شارل ديغول في باريس أو يغادر منه، للمساهمة في تمويل خط قطار سريع جديد يربط المطار بالعاصمة، على أن يبدأ تشغيله في 28 مارس ويختصر الرحلة إلى 20 دقيقة، ولا يشمل الرسم المسافرين العابرين.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "France is imposing a €1.07 charge on every passenger arriving at or departing from Paris Charles de Gaulle Airport to help fund a new fast train line linking the airport to the capital, due to start operating on 28 March and cut the journey to 20 minutes; transit passengers are exempt.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "عزز المغرب وبريطانيا شراكتهما التجارية مع رفع الرسوم عن بعض المنتجات الزراعية.",
+          "src_ar": "العربية أعمال",
+          "en": "Morocco and Britain strengthened their trade partnership, lifting tariffs on some agricultural products.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -72,15 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز فريق اتحاد الإمارات للصقور بكأس «IFFSR» للعام الثالث على التوالي.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "The UAE Falcons Federation team won the IFFSR Cup for the third consecutive year.",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "سيكون غارسيا جاهزاً لدربي كتالونيا أمام برشلونة.",
+          "ar": "أصبح أيمن المزين مدرباً لفريق الداخلية.",
           "src_ar": "فيل جول",
-          "en": "Garcia will be fit for the Catalan derby against Barcelona.",
+          "en": "Ayman El Mozain has become coach of El Dakhleya.",
           "src_en": "FilGoal"
         }
       ]
