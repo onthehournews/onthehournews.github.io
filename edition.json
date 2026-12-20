@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-20T06:00",
+  "id": "2026-12-20T07:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انتقدت ميلانيا ترمب، زوجة الرئيس الأمريكي دونالد ترمب، يوم السبت أحد المشرّعين الجمهوريين لإشارته، دون أدلة، إلى أن ملفات جيفري إبستين تحتوي على معلومات محرجة عنها، في انتقاد غير معتاد من جانب سيدة أولى أمريكية لشخصية عامة.",
-          "src_ar": "رويترز العربية",
-          "en": "Melania Trump, wife of US President Donald Trump, on Saturday criticized a Republican lawmaker for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing information about her, in unusual criticism by a US first lady of a public figure.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال وزير الخارجية الأمريكي ماركو روبيو إن مضيق هرمز استعاد عافيته بنسبة 80%، وإن النفط الوحيد الذي لا يمر عبره هو النفط الإيراني، مضيفاً أن المضيق أُعيد فتحه إلى حد كبير.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "US Secretary of State Marco Rubio said the Strait of Hormuz has recovered 80% and that the only oil not passing through it is Iranian oil, adding that the strait has largely reopened.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "قالت وزارة الداخلية الأسترالية إنها تتعامل مع حادث إلكتروني يؤثر على عدد محدود من الخدمات الإلكترونية، وإنها تحقق في المسألة.",
+          "ar": "قال وزير الخارجية الأمريكي ماركو روبيو إن الولايات المتحدة أحرزت تقدماً حقيقياً نحو التوصل إلى سلام بين إسرائيل ولبنان، وإنها بذلت الكثير من العمل في لبنان وتأمل في سلام دائم مع إسرائيل، مع الحاجة إلى مزيد من العمل.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "US Secretary of State Marco Rubio said the United States has made real progress toward peace between Israel and Lebanon, that it has done a great deal of work in Lebanon and hopes for a lasting peace with Israel, while more work is needed.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "بحث رئيس دولة الإمارات ورئيس الوزراء الإسرائيلي، خلال اتصال هاتفي، تعزيز العلاقات الثنائية والتعاون المستقبلي، مؤكدين التزامهما المشترك بالتقدم.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE President and the Israeli Prime Minister discussed strengthening bilateral ties and future cooperation during a phone call, highlighting their mutual commitment to progress.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "شهدت تل أبيب مواجهات وعنفاً خلال احتجاجات حاشدة مناهضة لحكومة رئيس الوزراء الإسرائيلي غادي آيزنكوت، وأعلنت الشرطة إصابة أكثر من 29 من عناصرها.",
+          "src_ar": "الجزيرة وغلف نيوز",
+          "en": "Tel Aviv saw clashes and violence during mass protests against the government of Israeli Prime Minister Gadi Eisenkot, and police said more than 29 of their officers were wounded.",
+          "src_en": "Al Jazeera and Gulf News"
+        },
+        {
+          "ar": "قالت حكومة بوركينا فاسو إن الجيش يسيطر على أكثر من 74% من مساحة البلاد.",
           "src_ar": "الجزيرة",
-          "en": "Australia's Interior Ministry said it is dealing with a cyber incident affecting a limited number of electronic services and is investigating the matter.",
+          "en": "Burkina Faso's government said the army controls more than 74% of the country's territory.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حذّرت رابطة حقوق الإنسان بتونس من تدهور حرية التعبير والصحافة واستقلال القضاء.",
+          "ar": "نقلت وول ستريت جورنال عن رؤساء أجهزة استخبارات أن وكالات الاستخبارات الغربية أصبحت أكثر حذراً في تبادل المعلومات مع واشنطن، وعن مسؤولين كنديين أن إنشاء جهاز استخباري محلي يعكس شعوراً بغياب إمكانية الاعتماد على واشنطن.",
           "src_ar": "الجزيرة",
-          "en": "Tunisia's Human Rights League warned of a deterioration in freedom of expression and the press and the independence of the judiciary.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أمرت السلطات الموريتانية بإخلاء المطاعم التقليدية والاستراحات شمالي نواكشوط.",
-          "src_ar": "الجزيرة",
-          "en": "Mauritanian authorities ordered the evacuation of traditional restaurants and rest stops north of Nouakchott.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "ظهرت بقع سوداء مجهولة المصدر على شواطئ شمال شرقي البرازيل على امتداد 200 كيلومتر، وسط مخاوف من تفاقم التلوث البحري.",
-          "src_ar": "الجزيرة",
-          "en": "Black spots of unknown origin appeared on beaches in north-eastern Brazil along 200 kilometres, amid fears of worsening marine pollution.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أثارت تقارير عن سحب وثائق الهوية من عرب المحاميد في النيجر قلق الأمم المتحدة.",
-          "src_ar": "الجزيرة",
-          "en": "Reports of identity documents being withdrawn from Mahamid Arabs in Niger raised United Nations concern.",
+          "en": "The Wall Street Journal quoted intelligence chiefs as saying Western intelligence agencies have become more cautious about sharing information with Washington, and Canadian officials as saying the creation of a domestic intelligence service reflects a feeling that Washington cannot be relied upon.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,9 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "يحوّل شباب جزائريون النفايات إلى فرص اقتصادية.",
+          "ar": "تبرم الهند اتفاقات تجارية مع الولايات المتحدة والاتحاد الأوروبي وكندا خلال أيام لتعزيز صادراتها، إذ يمنح اتفاق الاتحاد الأوروبي 99.5% من الصادرات الهندية وصولاً تفضيلياً إلى أسواق التكتل، فيما يلغي اتفاق كندا أو يخفض الحواجز أمام أكثر من 95% من التجارة الثنائية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "India is concluding trade agreements with the United States, the European Union and Canada within days to boost its exports, with the EU deal granting 99.5% of Indian exports preferential access to the bloc's markets and the Canada deal removing or lowering barriers on more than 95% of bilateral trade.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قفز سعر الأرز الخشن 102% منذ بداية عام 2026 إلى 19.37 دولاراً لكل 100 رطل مقابل 9.60 دولار في نهاية 2025، فيما صعد القطن 43% إلى 91.82 سنتاً للرطل وارتفع الصويا 35% إلى 13.40 دولاراً للبوشل، وفق منصة ذا سبيكتيتور إندكس.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Rough rice has jumped 102% since the start of 2026 to $19.37 per 100 pounds, compared with $9.60 at the end of 2025, while cotton rose 43% to 91.82 cents per pound and soybeans climbed 35% to $13.40 per bushel, according to The Spectator Index.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "دعا الرئيس التونسي إلى خفض أسعار زيت الزيتون لتصبح في متناول المواطنين.",
           "src_ar": "الجزيرة",
-          "en": "Algerian youths are turning waste into economic opportunities.",
+          "en": "Tunisia's president called for olive oil prices to be lowered so they are within citizens' reach.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -66,22 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بيعت بطاقة مايكل جوردان الشهيرة لعام 1998، التي تحمل رقعة من قميصه، بمبلغ قياسي قدره 5.55 مليون دولار.",
-          "src_ar": "رويترز",
-          "en": "An iconic 1998 Michael Jordan patch card sold for a record $5.55 million.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "استُبعد بريتوريوس، لاعب جنوب إفريقيا، من سلسلة مباريات إنجلترا بسبب كسر في إبهامه.",
-          "src_ar": "رويترز",
-          "en": "South Africa's Pretorius was ruled out of the England series with a broken thumb.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "خرج مادوكس مادسن، لاعب بويزي ستيت، من مباراة التصفيات الجامعية أمام تكساس.",
-          "src_ar": "رويترز",
-          "en": "Boise State quarterback Maddux Madsen was knocked out of the College Football Playoff game against Texas.",
-          "src_en": "Reuters"
+          "ar": "سجل رافينيا، مهاجم برشلونة، هدفين في فوز فريقه 3-صفر على ضيفه ريال سوسيداد يوم السبت، رغم طرد لاعبه جيرارد مارتين في الشوط الأول، ليوسع برشلونة الفارق في صدارة دوري الدرجة الأولى الإسباني لكرة القدم إلى 11 نقطة.",
+          "src_ar": "رويترز العربية",
+          "en": "Barcelona forward Raphinha scored twice as his team beat visiting Real Sociedad 3-0 on Saturday despite Gerard Martin's first-half sending-off, extending Barcelona's lead at the top of Spain's La Liga to 11 points.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
