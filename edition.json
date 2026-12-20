@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-21T01:00",
+  "id": "2026-12-21T02:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مستشار رئيس الجمهورية للشؤون الصحية إن الفيروسات المنتشرة حاليا ليست جديدة ولم تتحول إلى أوبئة.",
+          "ar": "قررت النيابة العامة في قليوب إخلاء سبيل مروة عيد محمد، المعروفة إعلاميا بـ«معلمة القليوبية»، بضمان محل إقامتها، على خلفية اتهامها بنشر مقطع فيديو من داخل سنتر تعليمي غير مرخص.",
           "src_ar": "العربية مصر",
-          "en": "The presidential adviser for health affairs said the viruses currently spreading are not new and have not turned into epidemics.",
+          "en": "The public prosecution in Qalyub decided to release Marwa Eid Mohamed, known in the media as the 'Qalyubia teacher', on guarantee of her place of residence, over accusations of publishing a video from inside an unlicensed educational centre.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال وزير خارجية إيران إن العقوبات قاسية ومرهقة، لكن بلاده لن تخضع لهذه الضغوط.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Iran's foreign minister said sanctions are harsh and exhausting, but his country will not submit to this pressure.",
-          "src_en": "Sky News Arabia"
+          "ar": "قال نائب وزير الخارجية الإيراني إن بلاده لن تسمح بعبور سفن حربية أو معدات عسكرية عبر مضيق هرمز واستخدامها ضدها، مضيفا أنها سهلت عبور سفن هندية وتسعى مع نيودلهي إلى توسيع التعاون في مختلف المجالات.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's deputy foreign minister said his country will not allow warships or military equipment to pass through the Strait of Hormuz and be used against it, adding that it facilitated the passage of Indian ships and seeks with New Delhi to expand cooperation in various fields.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "حلّت دبي ضمن أكثر الوجهات بحثا لدى البريطانيين لقضاء عطلة الميلاد ورأس السنة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai ranked among the most searched destinations by Britons for Christmas and New Year holidays.",
-          "src_en": "Emirates Today"
+          "ar": "أعادت فرنسا فتح قنصليتها العامة في بنغازي، المغلقة منذ عام 1984، لتسهيل التبادلات مع شرق ليبيا دون المساس بعلاقاتها مع طرابلس، فيما تواصل قنصليتها في تونس تقديم الخدمات القنصلية وإصدار التأشيرات.",
+          "src_ar": "الجزيرة",
+          "en": "France reopened its consulate general in Benghazi, closed since 1984, to facilitate exchanges with eastern Libya without harming its relations with Tripoli, while its consulate in Tunisia continues to provide consular services and issue visas.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال ممثل مجلس السلام في غزة نيكولاي ملادينوف إنه يجب منح عملية نزع السلاح والانتقال إلى إدارة جديدة في غزة فرصة حقيقية للنجاح، مضيفا أنه يتشارك مع وزير الدفاع الإسرائيلي هدف نزع السلاح في غزة.",
-          "src_ar": "الجزيرة، سكاي نيوز عربية",
-          "en": "Gaza Board of Peace representative Nikolay Mladenov said the disarmament process and transition to a new administration in Gaza must be given a real chance to succeed, adding that he shares with Israel's defence minister the goal of disarmament in Gaza.",
-          "src_en": "Al Jazeera, Sky News Arabia"
+          "ar": "قال مدير مشروع العراق وسوريا ولبنان في مجموعة الأزمات الدولية هايكو فيمن إن في سوريا حكومة مستعدة للتعاون، وإن إسرائيل تتجاهل عروض الحكومة السورية لتأمين جنوب البلاد وتواصل توسيع نطاق احتلالها.",
+          "src_ar": "الجزيرة",
+          "en": "Heiko Wimmen, director of the Iraq, Syria and Lebanon project at the International Crisis Group, said Syria has a government ready to cooperate, and that Israel is ignoring the Syrian government's offers to secure the south of the country and continues to expand its occupation.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "رفض مجلس الشيوخ الأمريكي يوم الأحد المضي قدما في مشروع قانون يحدد سياسة الدفاع للعام المقبل، رغم محاولات القادة الجمهوريين إقراره قبل أن يتولى الديمقراطيون السيطرة على الكونغرس في الثالث من يناير.",
-          "src_ar": "رويترز",
-          "en": "The US Senate on Sunday refused to move forward with a bill setting defence policy for next year, despite Republican leaders' attempts to pass it before Democrats take control of Congress on 3 January.",
-          "src_en": "Reuters"
+          "ar": "شارك مسيحيون فلسطينيون في قداس عيد الميلاد بكنيسة العائلة المقدسة في مدينة غزة، برئاسة بطريرك القدس للاتين الكاردينال بييرباتيستا بيتسابالا.",
+          "src_ar": "الجزيرة",
+          "en": "Palestinian Christians took part in a Christmas Mass at the Holy Family Church in Gaza City, led by the Latin Patriarch of Jerusalem, Cardinal Pierbattista Pizzaballa.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "باع إيلون ماسك أسهما في شركته تسلا بقيمة 3 مليارات دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Elon Musk sold shares in his company Tesla worth $3 billion.",
-          "src_en": "CNBC Arabia"
+          "ar": "ارتفع الطلب على السيارات الكهربائية في الإمارات ليصل إلى 30% من مبيعات السيارات الجديدة في عام 2026.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Demand for electric vehicles in the UAE rose to 30% of new-car sales in 2026.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "ارتفعت الروبية الهندية في التعاملات الخارجية يوم الاثنين، بعد أن تدخل البنك المركزي بقوة يوم الجمعة ودفع العملة إلى أكبر مكسب لها في أكثر من سبع سنوات.",
-          "src_ar": "رويترز",
-          "en": "The Indian rupee rose in offshore trading on Monday after the central bank intervened forcefully on Friday, pushing the currency to its biggest gain in more than seven years.",
-          "src_en": "Reuters"
+          "ar": "تواجه نحو عُشر الأسر في اليابان صعوبات في تحمل تكاليف التدفئة والتبريد، رغم استئناف الحكومة تقديم الدعم الشتوي لفواتير الكهرباء والغاز.",
+          "src_ar": "الجزيرة",
+          "en": "About a tenth of households in Japan face difficulty affording heating and cooling costs, despite the government resuming winter support for electricity and gas bills.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -66,22 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "توج حمدان بن محمد بطلا لبطولة العالم للقدرة 2026، التي أقيمت في العلا بالمملكة العربية السعودية.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي، وام",
-          "en": "Hamdan bin Mohammed was crowned champion of the 2026 FEI Endurance World Championship, held in AlUla, Saudi Arabia.",
-          "src_en": "Dubai Media Office, WAM"
+          "ar": "فاز ريال مدريد على ديبورتيفو لاكورونيا بثلاثية دون رد في الجولة 18 من الدوري الإسباني.",
+          "src_ar": "في الجول، بي إن سبورتس",
+          "en": "Real Madrid beat Deportivo La Coruna 3-0 in round 18 of La Liga.",
+          "src_en": "FilGoal, beIN Sports"
         },
         {
-          "ar": "انتهى الشوط الأول بتقدم ريال مدريد على ديبورتيفو لاكورونيا بهدف دون رد سجله كيليان مبابي في الدوري الإسباني.",
+          "ar": "جدد محمد هاني تعاقده مع الأهلي حتى عام 2030.",
           "src_ar": "في الجول",
-          "en": "The first half ended with Real Madrid leading Deportivo La Coruna 1-0 through a goal by Kylian Mbappe in La Liga.",
+          "en": "Mohamed Hany renewed his contract with Al Ahly until 2030.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "عين إبسويتش تاون، المنافس في دوري الدرجة الثانية الإنجليزي، كيفن جونسون مدربا مؤقتا بعد إقالة كيران ماكينا عقب الهزيمة 3-صفر أمام أرسنال في كأس الرابطة.",
-          "src_ar": "رويترز، بي إن سبورتس",
-          "en": "Ipswich Town, who play in England's second tier, appointed Kevin Johnson as interim manager after sacking Kieran McKenna following a 3-0 defeat by Arsenal in the League Cup.",
-          "src_en": "Reuters, beIN Sports"
+          "ar": "سيقضي مانشستر يونايتد عطلة عيد الميلاد في قاع ترتيب الدوري الإنجليزي الممتاز لكرة القدم لأول مرة منذ 90 عاما، بعدما خسر 3-2 أمام مضيفه أرسنال المتصدر يوم الأحد.",
+          "src_ar": "رويترز",
+          "en": "Manchester United will spend the Christmas holiday at the bottom of the English Premier League for the first time in 90 years, after losing 3-2 to hosts and leaders Arsenal on Sunday.",
+          "src_en": "Reuters"
         }
       ]
     }
