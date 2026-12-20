@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-20T11:00",
+  "id": "2026-12-20T12:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الإيراني إن بلاده ستكرر النفط محلياً بدلاً من تصديره إذا مُنعت من تصديره عبر البحر.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's president said his country would refine oil locally instead of exporting it if it were prevented from exporting it by sea.",
-          "src_en": "Al Jazeera"
+          "ar": "رحّلت مصر سائحاً إيطالياً تسلّق هرم خوفو.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt deported an Italian tourist who climbed the Pyramid of Khufu.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "يقوم رئيس وزراء باكستان بزيارة رسمية إلى سلطنة عُمان غداً تستغرق يومين، يجري خلالها مباحثات رسمية مع سلطان عُمان.",
-          "src_ar": "مركز الأخبار",
-          "en": "Pakistan's prime minister will pay a two-day official visit to Oman starting tomorrow, during which he will hold official talks with the Sultan of Oman.",
-          "src_en": "News Center"
+          "ar": "هبط كابتن طيار سوري بطائرة ركاب في مطار القاهرة، للمرة الأولى منذ 15 عاماً.",
+          "src_ar": "العربية مصر",
+          "en": "A Syrian pilot landed a passenger plane at Cairo Airport for the first time in 15 years.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ضرب زلزال بقوة 5.7 درجات ولاية وان شرقي تركيا، وأكد وزير الداخلية عدم تسجيل خسائر بشرية.",
-          "src_ar": "الجزيرة",
-          "en": "A 5.7-magnitude earthquake struck Van province in eastern Turkey, and the interior minister confirmed no human losses were recorded.",
-          "src_en": "Al Jazeera"
+          "ar": "حظرت إيران لعبة «GTA VI» بسبب العنف والعري والمحتوى الصريح، في خطوة لافتة من الجهة المنظمة للألعاب في البلاد.",
+          "src_ar": "غلف نيوز",
+          "en": "Iran banned GTA VI citing violence, nudity and explicit content, in a significant move by the country's gaming regulator.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "توافدت حشود من مناصري حزب الله إلى ساحة رياض الصلح في بيروت للمطالبة بفتح مطار القليعات.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Crowds of Hezbollah supporters gathered in Riad al-Solh Square in Beirut to demand the opening of Qlayaat Airport.",
-          "src_en": "Sky News Arabia"
+          "ar": "يشهد أحد الطرق الرئيسية في دبي تطويراً كبيراً يهدف إلى خفض زمن التنقل إلى النصف وتحسين الربط والمساحات الصديقة للمشاة في مناطق أعمال وسكن رئيسية.",
+          "src_ar": "غلف نيوز",
+          "en": "A major road upgrade in Dubai aims to halve commute times and improve connectivity and pedestrian-friendly spaces in key business and residential areas.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "أكد مجلس الشيوخ الأمريكي مرشح الرئيس ترمب لقيادة مكتب حماية المستهلك، إلى جانب مرشحين آخرين.",
+          "ar": "قُتل ستة أشخاص وأُصيب عشرات آخرون في حادث سير في بنغلاديش.",
           "src_ar": "رويترز",
-          "en": "The US Senate confirmed President Trump's pick to lead the consumer bureau, along with other nominees.",
+          "en": "A road crash in Bangladesh killed six people and injured scores of others.",
           "src_en": "Reuters"
         }
       ]
@@ -48,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "خفض البنك المركزي الفرنسي توقعات النمو الاقتصادي إلى 0.2% وسط ارتفاع تكاليف المعيشة.",
-          "src_ar": "الجزيرة",
-          "en": "The French central bank cut its economic growth forecast to 0.2% amid rising living costs.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وقعت شركة «نادك» السعودية ثلاث اتفاقيات للاستحواذ على قطيع أبقار بقيمة 98.7 مليون دولار من شركة «ندى».",
-          "src_ar": "العربية بيزنس",
-          "en": "Saudi firm NADEC signed three agreements to acquire a cattle herd worth $98.7 million from Nada.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "استحوذت «أنعام القابضة» السعودية على 51% من «مسار العلا» المالكة لسلسلة مطاعم «حاشيكم».",
+          "ar": "اعتمدت السعودية آليات تنفيذية لإدارة الأصول المصادرة في جرائم غسل الأموال وتمويل الإرهاب، تشمل تقييمها واستثمارها والتصرف فيها، بموجب القرار رقم 409 الصادر عن وزير المالية محمد الجدعان.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi firm Anaam Holding acquired 51% of Masar AlUla, owner of the Hashikam restaurant chain.",
+          "en": "Saudi Arabia adopted executive mechanisms to manage assets confiscated in money-laundering and terror-financing crimes, including valuing, investing and disposing of them, under Decision No. 409 issued by Finance Minister Mohammed Al-Jadaan.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "ارتفع المؤشر السعودي إلى 9900 نقطة، مواصلاً مكاسبه للجلسة الثالثة على التوالي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The Saudi index rose to 9,900 points, extending its gains for a third straight session.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "اشترت شركة «الجادة» للتطوير العقاري أرضاً في جدة بقيمة 18.7 مليون دولار.",
+          "src_ar": "العربية بيزنس",
+          "en": "AlJada Real Estate Development bought land in Jeddah for $18.7 million.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "واصل ليدز يونايتد نتائجه القوية قبل مباريات فترة الأعياد بعد ثنائية كالفيرت-لوين.",
-          "src_ar": "رويترز",
-          "en": "Leeds United continued their strong run into the festive fixtures after a Calvert-Lewin double.",
-          "src_en": "Reuters"
+          "ar": "فاز الشيخ حمدان بلقبه العالمي الثاني في القدرة وقاد منتخب الإمارات إلى ذهبية بطولة العالم للقدرة 2026 في أبوظبي.",
+          "src_ar": "غلف نيوز",
+          "en": "Sheikh Hamdan won his second world endurance title and led the UAE team to gold at the FEI Endurance World Championship 2026 in Abu Dhabi.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "حققت بريتوريوس مفاجأة بإقصاء سابالينكا في بطولة كوينز للتنس، فيما خرجت إيالا من البطولة.",
+          "ar": "فاز أتلانتا هوكس على كليفلاند كافالييرز 99-91 في دوري كرة السلة الأمريكي.",
           "src_ar": "رويترز",
-          "en": "Pretorius upset Sabalenka at the Queen's tennis tournament, while Eala was ousted.",
+          "en": "The Atlanta Hawks beat the Cleveland Cavaliers 99-91 in the NBA.",
           "src_en": "Reuters"
         }
       ]
