@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-20T14:00",
+  "id": "2026-12-20T15:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أصدر حمدان بن محمد قراراً بتشكيل مجلس أمناء مؤسسة مدارس راشد ولطيفة.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "Hamdan bin Mohammed issued a decision forming the board of trustees of the Rashid and Latifa Schools Foundation.",
-          "src_en": "Dubai Media Office"
+          "ar": "أصدر وزير التربية والتعليم المصري محمد عبد اللطيف تعديلات على القرار المنظم لمصروفات المدارس الخاصة والدولية، تتضمن ضوابط للزيادات السنوية بحد أقصى 10%.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Minister of Education Mohamed Abdel Latif issued amendments to the decree regulating private and international school fees, including controls capping annual increases at 10%.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "رحّلت السعودية أكثر من 15 ألف مقيم مخالف خلال أسبوع واحد.",
+          "ar": "تنسق دبي مراكز الاتصال الحكومية وفرق التواصل الاجتماعي للرد بصورة أسرع على الجمهور في ليلة رأس السنة.",
           "src_ar": "غلف نيوز",
-          "en": "Saudi Arabia deported more than 15,000 expatriates in one week.",
+          "en": "Dubai is coordinating government call centres and social media teams for faster public responses on New Year's Eve.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "شنّت القوات الإسرائيلية حملة اعتقالات وتنكيل استهدفت أكثر من 70 فلسطينياً في مناطق متفرقة بالضفة الغربية، بينهم أسرى محررون.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli forces carried out a campaign of arrests and abuse targeting more than 70 Palestinians in various areas of the West Bank, including released prisoners.",
-          "src_en": "Al Jazeera"
+          "ar": "انطلقت أول رحلة تجريبية من مطار القليعات في لبنان، بالتزامن مع افتتاح معبر العريضة بين لبنان وسوريا، ووصف رئيس الوزراء نواف سلام الخطوة بأنها إنجاز كبير لربط لبنان بالعالم.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The first trial flight took off from Qleiat Airport in Lebanon, coinciding with the opening of the Arida crossing between Lebanon and Syria, and Prime Minister Nawaf Salam described the step as a major achievement in connecting Lebanon to the world.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "يواجه اللاجئون السودانيون في تشاد أزمة غذائية مع تعليق برنامج الأغذية العالمي مساعداته لهم.",
-          "src_ar": "الجزيرة",
-          "en": "Sudanese refugees in Chad are facing a food crisis as the World Food Programme suspends its aid to them.",
-          "src_en": "Al Jazeera"
+          "ar": "قالت وزارة الخارجية الهندية إنها استدعت دبلوماسياً رفيع المستوى من المفوضية العليا الباكستانية بشأن ما وصفته بتسلل على الحدود بين البلدين.",
+          "src_ar": "رويترز",
+          "en": "India's foreign ministry said it summoned a senior diplomat from the Pakistani High Commission over what it described as an infiltration on the border between the two countries.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "اكتشفت الشرطة التايلاندية أكثر من 120 مهاجراً من ميانمار وبنغلاديش، بينهم من الروهينغا، على جزيرة غير مأهولة، وفتحت تحقيقاً في الاتجار بالبشر.",
+          "src_ar": "غلف نيوز",
+          "en": "Thai police discovered more than 120 migrants from Myanmar and Bangladesh, including Rohingya, on an uninhabited island, sparking a human trafficking investigation.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -42,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تخطط مصر لفرض ضريبة تكميلية جديدة على الشركات متعددة الجنسيات.",
-          "src_ar": "العربية مصر والعربية أعمال",
-          "en": "Egypt plans to impose a new supplementary tax on multinational companies.",
-          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
+          "ar": "قال وزير التموين المصري شريف فاروق إن تطبيق منظومة الدعم النقدي سيبدأ بعد رمضان في محافظة البحيرة، وسيُقسم المواطنون إلى ثلاث شرائح، أقلها دعماً الطبقة المتوسطة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Minister of Supply Sherif Farouk said the cash support system will begin after Ramadan in Beheira governorate, with citizens divided into three tiers, the middle class receiving the least support.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أقر مجلس الشيوخ الأمريكي تعيين برايان جونسون، المدير التنفيذي لشركة كابيتال وان، لقيادة مكتب الحماية المالية للمستهلك.",
-          "src_ar": "رويترز",
-          "en": "The US Senate approved the appointment of Brian Johnson, chief executive of Capital One, to lead the Consumer Financial Protection Bureau.",
-          "src_en": "Reuters Arabic"
+          "ar": "تجاوزت دبي مستهدفاتها للطاقة النظيفة لعام 2030 قبل موعدها بأربع سنوات، إذ بلغت الطاقة النظيفة 25.8% من مزيج الطاقة.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "Dubai surpassed its 2030 clean energy targets four years ahead of schedule, with clean energy reaching 25.8% of the energy mix.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "تعتزم «تسلا» تعيين آلاف الموظفين الجدد لتوسيع مصنعها في ألمانيا.",
+          "ar": "أتاح صندوق النقد الدولي للأردن تمويلاً فورياً بقيمة 288 مليون دولار.",
           "src_ar": "العربية أعمال",
-          "en": "Tesla plans to hire thousands of new employees to expand its factory in Germany.",
+          "en": "The International Monetary Fund made $288 million in immediate financing available to Jordan.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "حذّر صندوق النقد الدولي من استمرار المخاطر التي تواجه الاقتصاد الباكستاني مع ضعف تحصيل الضرائب واحتمال تعثر مسار الإصلاح المالي.",
-          "src_ar": "الجزيرة",
-          "en": "The International Monetary Fund warned of continued risks facing Pakistan's economy amid weak tax collection and possible derailment of fiscal reform.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "غرّمت رابطة الدوري الأمريكي لكرة السلة نادي ميلووكي باكس 15 مليون دولار وحرمته من اختيارين في الجولة الأولى من درافت عامي 2031 و2032 بسبب التحايل على قواعد سقف الرواتب في عقد غاري ترنت جونيور، وعاقبت المدير العام جون هورتس بالإيقاف دون راتب حتى 31 أغسطس 2027.",
-          "src_ar": "بي إن سبورتس",
-          "en": "The NBA fined the Milwaukee Bucks $15 million and stripped them of two first-round draft picks in 2031 and 2032 for circumventing salary-cap rules in Gary Trent Jr.'s contract, and suspended general manager Jon Horst without pay until 31 August 2027.",
-          "src_en": "beIN Sports"
+          "ar": "فاز فريق اتحاد الإمارات للصقور بكأس «IFFSR» للعام الثالث على التوالي.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "The UAE Falcons Federation team won the IFFSR Cup for the third consecutive year.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "عادل كوبر فلاغ رقم ليبرون جيمس القياسي بتسجيله 30 نقطة على الأقل في 20 مباراة قبل بلوغه سن العشرين في دوري كرة السلة الأمريكي، بعدما أحرز 48 نقطة قادت دالاس مافريكس للفوز 128-107 على ضيفه شيكاغو بولز.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Cooper Flagg matched LeBron James's record by scoring at least 30 points in 20 games before turning 20 in the NBA, after scoring 48 points to lead the Dallas Mavericks to a 128-107 win over the visiting Chicago Bulls.",
-          "src_en": "beIN Sports"
+          "ar": "سيكون غارسيا جاهزاً لدربي كتالونيا أمام برشلونة.",
+          "src_ar": "فيل جول",
+          "en": "Garcia will be fit for the Catalan derby against Barcelona.",
+          "src_en": "FilGoal"
         }
       ]
     }
