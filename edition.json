@@ -1,57 +1,45 @@
 {
-  "id": "2026-12-20T04:00",
+  "id": "2026-12-20T05:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "عثر أهالي على حفرة بها رفات بشرية بجوار المقابر في أبو قرقاص بالمنيا، فيما قال رئيس المدينة إن الأمن يحقق مع الحفارين لكشف الملابسات.",
+          "ar": "أعلنت وزارة الداخلية المصرية كشف ملابسات العثور على مقبرة مفتوحة تضم رفات بشرية في أبو قرقاص بالمنيا، موضحة أنها مقبرة عائلية انهار سقفها في 19 ديسمبر الجاري وتضم رفات سبعة من أفراد إحدى العائلات، وأنها لم تُستخدم منذ نحو 50 عاماً، مع اتخاذ الإجراءات القانونية.",
           "src_ar": "العربية مصر",
-          "en": "Residents found a pit containing human remains next to the cemeteries in Abu Qurqas in Minya, while the city head said security forces were questioning the gravediggers to uncover the circumstances.",
+          "en": "Egypt's Interior Ministry said it had clarified the circumstances of an open tomb containing human remains found in Abu Qurqas, Minya, explaining it was a family tomb whose roof collapsed on 19 December, containing the remains of seven members of one family and unused for about 50 years, with legal procedures taken.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال زعيم الديمقراطيين في مجلس النواب الأمريكي حكيم جيفريز إن إدارة الرئيس دونالد ترمب قررت نقل قنابل تزن ألفي رطل إلى إسرائيل، معتبراً أنه ينبغي عدم المضي قدماً في هذه الصفقة.",
+          "ar": "نفى التحالف ما تروّجه الميليشيا الحوثية بشأن تحذير لإخلاء مدارس وبدء استهدافها، واصفاً ذلك بالادعاءات الباطلة، ومؤكداً تطبيق قواعد القانون الدولي الإنساني واتخاذ الاحتياطات اللازمة لحماية المدنيين والأعيان المدنية.",
           "src_ar": "الجزيرة",
-          "en": "US House Democratic leader Hakeem Jeffries said President Donald Trump's administration had decided to transfer 2,000-pound bombs to Israel, arguing that the deal should not go ahead.",
+          "en": "The coalition denied Houthi militia claims of a warning to evacuate schools ahead of targeting them, calling them false allegations and affirming it applies international humanitarian law and takes the necessary precautions to protect civilians and civilian objects.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه يريد أن تعمل المجموعة التي تحقق في تدخل صيني مزعوم لفترة أطول.",
+          "ar": "قالت وسائل إعلام رسمية إن الأردن سيعدم ثلاثة رجال على خلفية هجوم مميت على كنيسة.",
           "src_ar": "رويترز",
-          "en": "US President Donald Trump said he wants the group probing alleged China interference to work longer.",
+          "en": "Jordan will execute three men over a deadly church attack, state media said.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أثارت عبارة «فليساعدني الله» جدلاً بعد توجيهات من وزير الحرب الأمريكي بإلزام المسؤولين بتلاوتها ضمن القسم العسكري.",
-          "src_ar": "الجزيرة",
-          "en": "The phrase \"so help me God\" sparked controversy after directives from the US secretary of war requiring officials to recite it as part of the military oath.",
-          "src_en": "Al Jazeera"
+          "ar": "قال الرئيس الفرنسي إيمانويل ماكرون إن 35 ألف شخص احتجوا على إصلاح نظام التقاعد، وفق ما ذكرته وزارة الداخلية.",
+          "src_ar": "رويترز",
+          "en": "France's President Emmanuel Macron said 35,000 people protested against pension reform, the interior ministry said.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "تلتقي مناظر ليوا الطبيعية بعالم «أراكيس» في عرض متحفي رائد.",
-          "src_ar": "غلف نيوز",
-          "en": "Liwa's landscapes meet Arrakis in a groundbreaking museum showcase.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أفاد تقرير نشرته صحيفة نيويورك تايمز بأن أجهزة المخابرات الأمريكية خلصت إلى أن مديرية المخابرات العسكرية الروسية ضالعة في الانفجارات التي وقعت في مصنع للمتفجرات في صربيا.",
-          "src_ar": "رويترز العربية",
-          "en": "A New York Times report said US intelligence agencies concluded that Russia's military intelligence directorate was involved in the explosions at an explosives factory in Serbia.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "قال الإسعاف الإسرائيلي إن أكثر من 30 شخصاً أصيبوا في مظاهرات شارع أيالون بتل أبيب بينهم عناصر شرطة، فيما أعلنت الشرطة إصابة 29 من عناصرها واعتقال أكثر من 20 من المحتجين ضد حكومة آيزنكوت.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Israel's ambulance service said more than 30 people were injured in the Ayalon Street demonstrations in Tel Aviv, including police officers, while police said 29 of their personnel were injured and more than 20 protesters against the Eisenkot government were arrested.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "أفادت وكالة الأنباء المركزية الكورية بأن زعيم كوريا الشمالية كيم ألقى «خطاباً مهماً» في اجتماع عام.",
+          "src_ar": "رويترز",
+          "en": "North Korean leader Kim delivered an \"important speech\" at a plenary meeting, KCNA reported.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -60,10 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "هبطت طائرة إيرباص A380 التابعة لطيران الإمارات في مطار مدريد باراخاس وسط هبات رياح قوية وصلت سرعتها إلى 72 كيلومتراً في الساعة.",
+          "ar": "يرفض وارش إنقاذ الأسواق عند كل هبوط، منهياً ما يُعرف بـ«خيار الفدرالي»، ويضع استقرار الأسعار للأسر والشركات فوق رغبة وول ستريت في أموال رخيصة، مع أولوية إعادة التضخم إلى 2% حتى لو تألمت الأسواق.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "An Emirates Airbus A380 landed at Madrid-Barajas Airport amid strong wind gusts reaching 72 kilometres per hour.",
+          "en": "Warsh refuses to rescue markets at every dip, ending the so-called \"Fed put\", putting price stability for households and businesses above Wall Street's desire for cheap money, with priority on returning inflation to 2% even if markets suffer.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قالت مصادر إن شركة رايزن البرازيلية ستستعين بـ«مويلس» و«سيتي غروب» لإدارة بيع وحدة توزيع الوقود التابعة لها.",
+          "src_ar": "رويترز",
+          "en": "Brazil's Raizen will tap Moelis and Citigroup to run the sale of its fuel distribution unit, sources said.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "تستعين الولايات المتحدة بسرعة الضوء لمحاصرة الصين، إذ قد يكشف جزء من ألف من الثانية مكان رقائق «إنفيديا» المهرّبة.",
+          "src_ar": "العربية Business",
+          "en": "The United States is using the speed of light to encircle China, as a thousandth of a second could reveal the location of smuggled Nvidia chips.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تلقى روما هزيمة بثلاثة أهداف دون رد أمام يوفنتوس.",
+          "ar": "واصل ليدز تألقه قبل مباريات فترة الأعياد بعد ثنائية كالفرت-لوين.",
           "src_ar": "رويترز",
-          "en": "Roma were handed a 3-0 defeat by Juventus.",
+          "en": "Leeds are flying high into the festive fixtures after a Calvert-Lewin double.",
           "src_en": "Reuters"
         },
         {
-          "ar": "تعادل ميلان للمرة الثانية توالياً في الدوري الإيطالي، إذ سجل نيكو باز هدفاً لكومو بعد أن تقدم كريستيان بوليسيك لميلان، لتنتهي المباراة بالتعادل بهدف لكل فريق على ملعب سان سيرو.",
-          "src_ar": "رويترز العربية",
-          "en": "Milan drew for the second straight time in Italy's top flight, as Nico Paz scored for Como after Christian Pulisic had put Milan ahead, with the match ending 1-1 at San Siro.",
-          "src_en": "Reuters Arabic"
+          "ar": "أصبح لاعب ليكرز ليبرون جيمس أول لاعب يصل إلى 50 ألف نقطة مجمعة.",
+          "src_ar": "رويترز",
+          "en": "Lakers' LeBron James became the first player to reach 50,000 combined points.",
+          "src_en": "Reuters"
         }
       ]
     }
