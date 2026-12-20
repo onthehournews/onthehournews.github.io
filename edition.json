@@ -1,50 +1,38 @@
 {
-  "id": "2026-12-20T13:00",
+  "id": "2026-12-20T14:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تتوقع هيئة الأرصاد الجوية المصرية استمرار الارتفاع الطفيف والتدريجي في درجات الحرارة على أغلب الأنحاء، ليسود طقس معتدل إلى مائل للبرودة نهاراً وبارد إلى شديد البرودة ليلاً وفي الصباح الباكر.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Meteorological Authority expects a continued slight, gradual rise in temperatures across most areas, with mild to cool weather by day and cold to very cold conditions at night and in the early morning.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أصدر حمدان بن محمد قراراً بتشكيل مجلس أمناء مؤسسة مدارس راشد ولطيفة.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "Hamdan bin Mohammed issued a decision forming the board of trustees of the Rashid and Latifa Schools Foundation.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "وافق البرلمان الإيراني على تعيين حميد بوفارد وزيراً للنفط.",
-          "src_ar": "رويترز والعربية بيزنس",
-          "en": "Iran's parliament approved Hamid Bovard as oil minister.",
-          "src_en": "Reuters and Al Arabiya Business"
+          "ar": "رحّلت السعودية أكثر من 15 ألف مقيم مخالف خلال أسبوع واحد.",
+          "src_ar": "غلف نيوز",
+          "en": "Saudi Arabia deported more than 15,000 expatriates in one week.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "قال الشيخ محمد بن راشد إن الاحتفاء بصنّاع الأمل سيكون في 3 يناير 2027، بمشاركة أكثر من 25 ألف مشارك.",
-          "src_ar": "الإمارات اليوم ووام",
-          "en": "Sheikh Mohammed bin Rashid said the Hope Makers celebration will be held on 3 January 2027, with more than 25,000 participants.",
-          "src_en": "Emirates Today and WAM"
-        },
-        {
-          "ar": "أعلنت الحكومة الأردنية تنفيذ أحكام الإعدام بحق 9 مدانين بارتكاب جرائم إرهابية.",
-          "src_ar": "الجزيرة وغلف نيوز",
-          "en": "The Jordanian government announced the execution of nine people convicted of terrorist crimes.",
-          "src_en": "Al Jazeera and Gulf News"
-        },
-        {
-          "ar": "قال رئيس الوزراء الإسرائيلي، بعد أعمال شغب مؤيدة لنتنياهو، إن إسرائيل لن تستسلم للعنف، فيما أعلنت الشرطة اعتقال 3 مشتبه بهم إثر حرق مركبة للشرطة في تل أبيب خلال احتجاجات لليمين المتطرف.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "The Israeli prime minister said, after pro-Netanyahu riots, that Israel will not surrender to violence, while police announced the arrest of three suspects after a police vehicle was burned in Tel Aviv during far-right protests.",
-          "src_en": "Sky News Arabia and Al Jazeera"
-        },
-        {
-          "ar": "لبّى مناصرو حزب الله دعوة لتجمع شعبي مركزي متاخم للسراي الحكومي في بيروت، وسط انتشار أمني للجيش وقوى الأمن الداخلي.",
+          "ar": "شنّت القوات الإسرائيلية حملة اعتقالات وتنكيل استهدفت أكثر من 70 فلسطينياً في مناطق متفرقة بالضفة الغربية، بينهم أسرى محررون.",
           "src_ar": "الجزيرة",
-          "en": "Hezbollah supporters answered a call for a central popular gathering adjacent to the Grand Serail in Beirut, amid a security deployment by the army and Internal Security Forces.",
+          "en": "Israeli forces carried out a campaign of arrests and abuse targeting more than 70 Palestinians in various areas of the West Bank, including released prisoners.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "يواجه اللاجئون السودانيون في تشاد أزمة غذائية مع تعليق برنامج الأغذية العالمي مساعداته لهم.",
+          "src_ar": "الجزيرة",
+          "en": "Sudanese refugees in Chad are facing a food crisis as the World Food Programme suspends its aid to them.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال وزير المالية المصري أحمد كجوك إنه يتوقع انخفاض تكلفة التمويل مع تراجع معدلات التضخم، مستهدفاً خفض دين أجهزة الموازنة العامة إلى أقل من 70% من الناتج المحلي الإجمالي بحلول يونيو 2029، وإصدار سندات خضراء بقيمة 500 مليون دولار وسندات باندا بما يعادل 500 مليون دولار.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Finance Minister Ahmed Kojouk said he expects financing costs to fall as inflation declines, targeting a reduction in budget-sector debt to below 70% of GDP by June 2029, and issuing $500 million in green bonds and the equivalent of $500 million in Panda bonds.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "تخطط مصر لفرض ضريبة تكميلية جديدة على الشركات متعددة الجنسيات.",
+          "src_ar": "العربية مصر والعربية أعمال",
+          "en": "Egypt plans to impose a new supplementary tax on multinational companies.",
+          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
         },
         {
-          "ar": "أعلن بنك SAIB إتمام الإصدار الأول لسندات بقيمة 5 مليارات جنيه ضمن برنامج إصدار بإجمالي 20 مليار جنيه، بالتعاون مع بنك الاستثمار EFG Hermes.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "SAIB bank announced completion of its first bond issuance worth EGP 5 billion under a EGP 20 billion issuance programme, in cooperation with investment bank EFG Hermes.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أقر مجلس الشيوخ الأمريكي تعيين برايان جونسون، المدير التنفيذي لشركة كابيتال وان، لقيادة مكتب الحماية المالية للمستهلك.",
+          "src_ar": "رويترز",
+          "en": "The US Senate approved the appointment of Brian Johnson, chief executive of Capital One, to lead the Consumer Financial Protection Bureau.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "ارتفعت المؤشرات المصرية في مستهل جلسة بداية الأسبوع، وصعد المؤشر الثلاثيني هامشياً فوق مستوى 50 ألف نقطة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Egyptian indices rose at the start of the week's first session, with the EGX30 edging up above the 50,000-point level.",
-          "src_en": "CNBC Arabia"
+          "ar": "تعتزم «تسلا» تعيين آلاف الموظفين الجدد لتوسيع مصنعها في ألمانيا.",
+          "src_ar": "العربية أعمال",
+          "en": "Tesla plans to hire thousands of new employees to expand its factory in Germany.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "حذّر صندوق النقد الدولي من استمرار المخاطر التي تواجه الاقتصاد الباكستاني مع ضعف تحصيل الضرائب واحتمال تعثر مسار الإصلاح المالي.",
+          "src_ar": "الجزيرة",
+          "en": "The International Monetary Fund warned of continued risks facing Pakistan's economy amid weak tax collection and possible derailment of fiscal reform.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تواصل وزير الخارجية المصري بدر عبد العاطي من برلين مع أسرة الكابتن محمود الخطيب، رئيس النادي الأهلي، للاطمئنان على حالته الصحية.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Minister Badr Abdelatty contacted from Berlin the family of Captain Mahmoud El Khatib, president of Al Ahly club, to check on his health.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "غرّمت رابطة الدوري الأمريكي لكرة السلة نادي ميلووكي باكس 15 مليون دولار وحرمته من اختيارين في الجولة الأولى من درافت عامي 2031 و2032 بسبب التحايل على قواعد سقف الرواتب في عقد غاري ترنت جونيور، وعاقبت المدير العام جون هورتس بالإيقاف دون راتب حتى 31 أغسطس 2027.",
+          "src_ar": "بي إن سبورتس",
+          "en": "The NBA fined the Milwaukee Bucks $15 million and stripped them of two first-round draft picks in 2031 and 2032 for circumventing salary-cap rules in Gary Trent Jr.'s contract, and suspended general manager Jon Horst without pay until 31 August 2027.",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "عادل كوبر فلاغ رقم ليبرون جيمس القياسي بتسجيله 30 نقطة على الأقل في 20 مباراة قبل بلوغه سن العشرين في دوري كرة السلة الأمريكي، بعدما أحرز 48 نقطة قادت دالاس مافريكس للفوز 128-107 على ضيفه شيكاغو بولز.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Cooper Flagg matched LeBron James's record by scoring at least 30 points in 20 games before turning 20 in the NBA, after scoring 48 points to lead the Dallas Mavericks to a 128-107 win over the visiting Chicago Bulls.",
+          "src_en": "beIN Sports"
         }
       ]
     }
