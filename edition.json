@@ -1,45 +1,33 @@
 {
-  "id": "2026-12-21T02:00",
+  "id": "2026-12-21T03:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قررت النيابة العامة في قليوب إخلاء سبيل مروة عيد محمد، المعروفة إعلاميا بـ«معلمة القليوبية»، بضمان محل إقامتها، على خلفية اتهامها بنشر مقطع فيديو من داخل سنتر تعليمي غير مرخص.",
-          "src_ar": "العربية مصر",
-          "en": "The public prosecution in Qalyub decided to release Marwa Eid Mohamed, known in the media as the 'Qalyubia teacher', on guarantee of her place of residence, over accusations of publishing a video from inside an unlicensed educational centre.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال نائب وزير الخارجية الإيراني إن بلاده لن تسمح بعبور سفن حربية أو معدات عسكرية عبر مضيق هرمز واستخدامها ضدها، مضيفا أنها سهلت عبور سفن هندية وتسعى مع نيودلهي إلى توسيع التعاون في مختلف المجالات.",
+          "ar": "اعتقلت قوات حكومية ليبية آمر الشرطة العسكرية التابعة لقوات حفتر في طرابلس بعد رصد تحركات عسكرية.",
           "src_ar": "الجزيرة",
-          "en": "Iran's deputy foreign minister said his country will not allow warships or military equipment to pass through the Strait of Hormuz and be used against it, adding that it facilitated the passage of Indian ships and seeks with New Delhi to expand cooperation in various fields.",
+          "en": "Libyan government forces arrested the commander of the military police affiliated with Haftar's forces in Tripoli after military movements were detected.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعادت فرنسا فتح قنصليتها العامة في بنغازي، المغلقة منذ عام 1984، لتسهيل التبادلات مع شرق ليبيا دون المساس بعلاقاتها مع طرابلس، فيما تواصل قنصليتها في تونس تقديم الخدمات القنصلية وإصدار التأشيرات.",
+          "ar": "توصلت بغداد وأربيل، بعد أسابيع من الخلاف، إلى اتفاق على تشكيل غرفة عمليات مشتركة بقيادة الجيش العراقي لإدارة الملف الأمني في المناطق المتنازع عليها.",
           "src_ar": "الجزيرة",
-          "en": "France reopened its consulate general in Benghazi, closed since 1984, to facilitate exchanges with eastern Libya without harming its relations with Tripoli, while its consulate in Tunisia continues to provide consular services and issue visas.",
+          "en": "After weeks of disagreement, Baghdad and Erbil reached an agreement to form a joint operations room led by the Iraqi army to manage the security file in the disputed areas.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مدير مشروع العراق وسوريا ولبنان في مجموعة الأزمات الدولية هايكو فيمن إن في سوريا حكومة مستعدة للتعاون، وإن إسرائيل تتجاهل عروض الحكومة السورية لتأمين جنوب البلاد وتواصل توسيع نطاق احتلالها.",
-          "src_ar": "الجزيرة",
-          "en": "Heiko Wimmen, director of the Iraq, Syria and Lebanon project at the International Crisis Group, said Syria has a government ready to cooperate, and that Israel is ignoring the Syrian government's offers to secure the south of the country and continues to expand its occupation.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "شارك مسيحيون فلسطينيون في قداس عيد الميلاد بكنيسة العائلة المقدسة في مدينة غزة، برئاسة بطريرك القدس للاتين الكاردينال بييرباتيستا بيتسابالا.",
-          "src_ar": "الجزيرة",
-          "en": "Palestinian Christians took part in a Christmas Mass at the Holy Family Church in Gaza City, led by the Latin Patriarch of Jerusalem, Cardinal Pierbattista Pizzaballa.",
-          "src_en": "Al Jazeera"
+          "ar": "تعطلت خدمات قطارات يوروستار بعد مشكلات في إمدادات الطاقة العلوية في نفق القناة.",
+          "src_ar": "رويترز",
+          "en": "Eurostar services were disrupted after overhead power supply issues in the Channel Tunnel.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,16 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفع الطلب على السيارات الكهربائية في الإمارات ليصل إلى 30% من مبيعات السيارات الجديدة في عام 2026.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Demand for electric vehicles in the UAE rose to 30% of new-car sales in 2026.",
-          "src_en": "Emirates Today"
+          "ar": "بحثت الجزائر والولايات المتحدة توسيع الاستثمارات والشراكات في قطاع المحروقات.",
+          "src_ar": "الجزيرة",
+          "en": "Algeria and the United States discussed expanding investments and partnerships in the hydrocarbons sector.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تواجه نحو عُشر الأسر في اليابان صعوبات في تحمل تكاليف التدفئة والتبريد، رغم استئناف الحكومة تقديم الدعم الشتوي لفواتير الكهرباء والغاز.",
-          "src_ar": "الجزيرة",
-          "en": "About a tenth of households in Japan face difficulty affording heating and cooling costs, despite the government resuming winter support for electricity and gas bills.",
-          "src_en": "Al Jazeera"
+          "ar": "عاد الهدوء إلى الأسواق بينما ينتظر المستثمرون قرارات أسعار الفائدة من بنك اليابان وبنك إنجلترا وبيانات التضخم الأمريكية، مع استمرار التساؤلات حول عام 2026 والذكاء الاصطناعي.",
+          "src_ar": "رويترز",
+          "en": "Calm returned to markets as investors await rate decisions from the Bank of Japan and the Bank of England and inflation data from the United States, while questions still linger over 2026 and artificial intelligence.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -66,21 +54,33 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز ريال مدريد على ديبورتيفو لاكورونيا بثلاثية دون رد في الجولة 18 من الدوري الإسباني.",
-          "src_ar": "في الجول، بي إن سبورتس",
-          "en": "Real Madrid beat Deportivo La Coruna 3-0 in round 18 of La Liga.",
-          "src_en": "FilGoal, beIN Sports"
-        },
-        {
-          "ar": "جدد محمد هاني تعاقده مع الأهلي حتى عام 2030.",
+          "ar": "سجل كيليان مبابي في الدوري الإسباني يوم عيد ميلاده الـ28، ورفع رصيده إلى 29 هدفا في عام 2026 بالليغا، ليعادل رقم كريستيانو رونالدو كأكثر لاعبي ريال مدريد تسجيلا في عام ميلادي واحد بالدوري خلال القرن الحالي.",
           "src_ar": "في الجول",
-          "en": "Mohamed Hany renewed his contract with Al Ahly until 2030.",
+          "en": "Kylian Mbappe scored in La Liga on his 28th birthday and raised his tally to 29 goals in La Liga in 2026, equalling Cristiano Ronaldo's record as Real Madrid's top scorer in a single calendar year in the league this century.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "سيقضي مانشستر يونايتد عطلة عيد الميلاد في قاع ترتيب الدوري الإنجليزي الممتاز لكرة القدم لأول مرة منذ 90 عاما، بعدما خسر 3-2 أمام مضيفه أرسنال المتصدر يوم الأحد.",
+          "ar": "قال ميلان، متصدر الدوري الإيطالي، إن مهاجمه المكسيكي سانتياجو خيمينيز خضع لعملية جراحية في الكاحل وسيغيب عن الملاعب لبعض الوقت.",
+          "src_ar": "رويترز عربي",
+          "en": "AC Milan, leaders of Italy's Serie A, said their Mexican striker Santiago Gimenez had undergone ankle surgery and would be out for some time.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أبدى غلاسنر، مدرب كريستال بالاس، إحباطه من نقص الخيارات الهجومية في الهزيمة أمام ليدز.",
           "src_ar": "رويترز",
-          "en": "Manchester United will spend the Christmas holiday at the bottom of the English Premier League for the first time in 90 years, after losing 3-2 to hosts and leaders Arsenal on Sunday.",
+          "en": "Crystal Palace's Glasner was frustrated by the lack of attacking options in the defeat to Leeds.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "وصل ليونيل ميسي إلى ملعب لا بومبونيرا للمشاركة في مباراة اعتزال كارلوس تيفيز.",
+          "src_ar": "في الجول",
+          "en": "Lionel Messi arrived at La Bombonera stadium to take part in Carlos Tevez's farewell match.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "قاد لاعب الوسط المبتدئ تايلر شوغ فريق سينتس للفوز على جيتس.",
+          "src_ar": "رويترز",
+          "en": "Rookie quarterback Tyler Shough led the Saints to a win over the Jets.",
           "src_en": "Reuters"
         }
       ]
