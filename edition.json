@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-20T07:00",
+  "id": "2026-12-20T09:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الخارجية الأمريكي ماركو روبيو إن مضيق هرمز استعاد عافيته بنسبة 80%، وإن النفط الوحيد الذي لا يمر عبره هو النفط الإيراني، مضيفاً أن المضيق أُعيد فتحه إلى حد كبير.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "US Secretary of State Marco Rubio said the Strait of Hormuz has recovered 80% and that the only oil not passing through it is Iranian oil, adding that the strait has largely reopened.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "اكتُشفت في مصر مقبرة مجهولة تخفي عشرات الجثث.",
+          "src_ar": "العربية مصر",
+          "en": "An unknown cemetery concealing dozens of bodies has been discovered in Egypt.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال وزير الخارجية الأمريكي ماركو روبيو إن الولايات المتحدة أحرزت تقدماً حقيقياً نحو التوصل إلى سلام بين إسرائيل ولبنان، وإنها بذلت الكثير من العمل في لبنان وتأمل في سلام دائم مع إسرائيل، مع الحاجة إلى مزيد من العمل.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "US Secretary of State Marco Rubio said the United States has made real progress toward peace between Israel and Lebanon, that it has done a great deal of work in Lebanon and hopes for a lasting peace with Israel, while more work is needed.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "بدأ الناخبون العُمانيون في الخارج التصويت في انتخابات أعضاء المجالس البلدية للفترة الرابعة عبر تطبيق «أنتخب»، على أن يستمر التصويت حتى الساعة السابعة مساءً بتوقيت سلطنة عُمان.",
+          "src_ar": "مركز الأخبار",
+          "en": "Omani voters abroad have begun voting in the elections for members of the municipal councils for the fourth term via the \"Intakheb\" app, with voting continuing until 7:00 PM Oman time.",
+          "src_en": "News Center"
         },
         {
-          "ar": "بحث رئيس دولة الإمارات ورئيس الوزراء الإسرائيلي، خلال اتصال هاتفي، تعزيز العلاقات الثنائية والتعاون المستقبلي، مؤكدين التزامهما المشترك بالتقدم.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE President and the Israeli Prime Minister discussed strengthening bilateral ties and future cooperation during a phone call, highlighting their mutual commitment to progress.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "شهدت تل أبيب مواجهات وعنفاً خلال احتجاجات حاشدة مناهضة لحكومة رئيس الوزراء الإسرائيلي غادي آيزنكوت، وأعلنت الشرطة إصابة أكثر من 29 من عناصرها.",
-          "src_ar": "الجزيرة وغلف نيوز",
-          "en": "Tel Aviv saw clashes and violence during mass protests against the government of Israeli Prime Minister Gadi Eisenkot, and police said more than 29 of their officers were wounded.",
-          "src_en": "Al Jazeera and Gulf News"
-        },
-        {
-          "ar": "قالت حكومة بوركينا فاسو إن الجيش يسيطر على أكثر من 74% من مساحة البلاد.",
+          "ar": "بحثت الجزائر وواشنطن مكافحة الإرهاب وملف الصحراء الغربية.",
           "src_ar": "الجزيرة",
-          "en": "Burkina Faso's government said the army controls more than 74% of the country's territory.",
+          "en": "Algeria and Washington discussed counterterrorism and the Western Sahara file.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقلت وول ستريت جورنال عن رؤساء أجهزة استخبارات أن وكالات الاستخبارات الغربية أصبحت أكثر حذراً في تبادل المعلومات مع واشنطن، وعن مسؤولين كنديين أن إنشاء جهاز استخباري محلي يعكس شعوراً بغياب إمكانية الاعتماد على واشنطن.",
+          "ar": "رشق متظاهرون قوات الأمن بالحجارة خلال اشتباكات في مقاطعة ماداريبو جنوبي بنغلاديش، بسبب دعمهم لعودة رئيسة الوزراء المعزولة الشيخة حسينة إلى البلاد.",
           "src_ar": "الجزيرة",
-          "en": "The Wall Street Journal quoted intelligence chiefs as saying Western intelligence agencies have become more cautious about sharing information with Washington, and Canadian officials as saying the creation of a domestic intelligence service reflects a feeling that Washington cannot be relied upon.",
+          "en": "Protesters threw stones at security forces during clashes in Madaripur district in southern Bangladesh over their support for the return of ousted Prime Minister Sheikh Hasina to the country.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "نشرت الهند غواصين من الجيش لإنقاذ تسعة عمال مناجم محاصرين في منجم فحم.",
+          "src_ar": "رويترز",
+          "en": "India deployed army divers to rescue nine miners trapped in a coal mine.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "حث زعيم كوريا الشمالية كيم جونغ أون على دفع السياسة الاقتصادية في خطاب ألقاه أمام اجتماع عام للحزب، بحسب وسائل إعلام رسمية.",
+          "src_ar": "رويترز",
+          "en": "North Korean leader Kim Jong Un urged an economic policy push in a speech at a party plenary, according to state media.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تبرم الهند اتفاقات تجارية مع الولايات المتحدة والاتحاد الأوروبي وكندا خلال أيام لتعزيز صادراتها، إذ يمنح اتفاق الاتحاد الأوروبي 99.5% من الصادرات الهندية وصولاً تفضيلياً إلى أسواق التكتل، فيما يلغي اتفاق كندا أو يخفض الحواجز أمام أكثر من 95% من التجارة الثنائية.",
+          "ar": "أظهر استطلاع أن عقارات مصر في عام 2027 ستشهد هدوءاً في زيادات الأسعار وطلباً على التسليم السريع.",
+          "src_ar": "العربية مصر",
+          "en": "A survey showed that Egypt's real estate in 2027 will see calmer price increases and demand for fast delivery.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "وافق مساهمو بنك دبي الإسلامي على الاستحواذ على حصة بنك دبي الوطني في مصرف الإمارات الإسلامي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "India is concluding trade agreements with the United States, the European Union and Canada within days to boost its exports, with the EU deal granting 99.5% of Indian exports preferential access to the bloc's markets and the Canada deal removing or lowering barriers on more than 95% of bilateral trade.",
+          "en": "Dubai Islamic Bank shareholders approved the acquisition of National Bank of Dubai's stake in Emirates Islamic Bank.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قفز سعر الأرز الخشن 102% منذ بداية عام 2026 إلى 19.37 دولاراً لكل 100 رطل مقابل 9.60 دولار في نهاية 2025، فيما صعد القطن 43% إلى 91.82 سنتاً للرطل وارتفع الصويا 35% إلى 13.40 دولاراً للبوشل، وفق منصة ذا سبيكتيتور إندكس.",
+          "ar": "احتفلت شركة «كاواساكي كيسن كايشا» اليابانية (كيه لاين) بتسمية ناقلتي الغاز الطبيعي المسال «المزروعة» و«قفال»، المخصصتين للعمل لصالح قطر للطاقة، في منشآت «إتش دي هيونداي للصناعات الثقيلة» بكوريا الجنوبية، وتبلغ سعة كل ناقلة 174 ألف متر مكعب، ليكتمل بذلك بناء 12 ناقلة ضمن السلسلة المخصصة لقطر للطاقة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Rough rice has jumped 102% since the start of 2026 to $19.37 per 100 pounds, compared with $9.60 at the end of 2025, while cotton rose 43% to 91.82 cents per pound and soybeans climbed 35% to $13.40 per bushel, according to The Spectator Index.",
+          "en": "Japan's Kawasaki Kisen Kaisha (K Line) celebrated the naming of the liquefied natural gas carriers \"Al Mazroua\" and \"Qaffal\", designated to operate for QatarEnergy, at HD Hyundai Heavy Industries facilities in South Korea; each carrier has a capacity of 174,000 cubic metres, completing construction of 12 carriers in the series designated for QatarEnergy.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "دعا الرئيس التونسي إلى خفض أسعار زيت الزيتون لتصبح في متناول المواطنين.",
-          "src_ar": "الجزيرة",
-          "en": "Tunisia's president called for olive oil prices to be lowered so they are within citizens' reach.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل رافينيا، مهاجم برشلونة، هدفين في فوز فريقه 3-صفر على ضيفه ريال سوسيداد يوم السبت، رغم طرد لاعبه جيرارد مارتين في الشوط الأول، ليوسع برشلونة الفارق في صدارة دوري الدرجة الأولى الإسباني لكرة القدم إلى 11 نقطة.",
-          "src_ar": "رويترز العربية",
-          "en": "Barcelona forward Raphinha scored twice as his team beat visiting Real Sociedad 3-0 on Saturday despite Gerard Martin's first-half sending-off, extending Barcelona's lead at the top of Spain's La Liga to 11 points.",
-          "src_en": "Reuters Arabic"
+          "ar": "سجلت بطولة العالم للقدرة أبوظبي 2026 مشاركة قياسية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The Abu Dhabi 2026 World Endurance Championship recorded record participation.",
+          "src_en": "Emirates Today"
         }
       ]
     }
