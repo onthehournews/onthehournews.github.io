@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-20T05:00",
+  "id": "2026-12-20T06:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة الداخلية المصرية كشف ملابسات العثور على مقبرة مفتوحة تضم رفات بشرية في أبو قرقاص بالمنيا، موضحة أنها مقبرة عائلية انهار سقفها في 19 ديسمبر الجاري وتضم رفات سبعة من أفراد إحدى العائلات، وأنها لم تُستخدم منذ نحو 50 عاماً، مع اتخاذ الإجراءات القانونية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Interior Ministry said it had clarified the circumstances of an open tomb containing human remains found in Abu Qurqas, Minya, explaining it was a family tomb whose roof collapsed on 19 December, containing the remains of seven members of one family and unused for about 50 years, with legal procedures taken.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "انتقدت ميلانيا ترمب، زوجة الرئيس الأمريكي دونالد ترمب، يوم السبت أحد المشرّعين الجمهوريين لإشارته، دون أدلة، إلى أن ملفات جيفري إبستين تحتوي على معلومات محرجة عنها، في انتقاد غير معتاد من جانب سيدة أولى أمريكية لشخصية عامة.",
+          "src_ar": "رويترز العربية",
+          "en": "Melania Trump, wife of US President Donald Trump, on Saturday criticized a Republican lawmaker for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing information about her, in unusual criticism by a US first lady of a public figure.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "نفى التحالف ما تروّجه الميليشيا الحوثية بشأن تحذير لإخلاء مدارس وبدء استهدافها، واصفاً ذلك بالادعاءات الباطلة، ومؤكداً تطبيق قواعد القانون الدولي الإنساني واتخاذ الاحتياطات اللازمة لحماية المدنيين والأعيان المدنية.",
+          "ar": "قالت وزارة الداخلية الأسترالية إنها تتعامل مع حادث إلكتروني يؤثر على عدد محدود من الخدمات الإلكترونية، وإنها تحقق في المسألة.",
           "src_ar": "الجزيرة",
-          "en": "The coalition denied Houthi militia claims of a warning to evacuate schools ahead of targeting them, calling them false allegations and affirming it applies international humanitarian law and takes the necessary precautions to protect civilians and civilian objects.",
+          "en": "Australia's Interior Ministry said it is dealing with a cyber incident affecting a limited number of electronic services and is investigating the matter.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت وسائل إعلام رسمية إن الأردن سيعدم ثلاثة رجال على خلفية هجوم مميت على كنيسة.",
-          "src_ar": "رويترز",
-          "en": "Jordan will execute three men over a deadly church attack, state media said.",
-          "src_en": "Reuters"
+          "ar": "حذّرت رابطة حقوق الإنسان بتونس من تدهور حرية التعبير والصحافة واستقلال القضاء.",
+          "src_ar": "الجزيرة",
+          "en": "Tunisia's Human Rights League warned of a deterioration in freedom of expression and the press and the independence of the judiciary.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الفرنسي إيمانويل ماكرون إن 35 ألف شخص احتجوا على إصلاح نظام التقاعد، وفق ما ذكرته وزارة الداخلية.",
-          "src_ar": "رويترز",
-          "en": "France's President Emmanuel Macron said 35,000 people protested against pension reform, the interior ministry said.",
-          "src_en": "Reuters"
+          "ar": "أمرت السلطات الموريتانية بإخلاء المطاعم التقليدية والاستراحات شمالي نواكشوط.",
+          "src_ar": "الجزيرة",
+          "en": "Mauritanian authorities ordered the evacuation of traditional restaurants and rest stops north of Nouakchott.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "أفادت وكالة الأنباء المركزية الكورية بأن زعيم كوريا الشمالية كيم ألقى «خطاباً مهماً» في اجتماع عام.",
-          "src_ar": "رويترز",
-          "en": "North Korean leader Kim delivered an \"important speech\" at a plenary meeting, KCNA reported.",
-          "src_en": "Reuters"
+          "ar": "ظهرت بقع سوداء مجهولة المصدر على شواطئ شمال شرقي البرازيل على امتداد 200 كيلومتر، وسط مخاوف من تفاقم التلوث البحري.",
+          "src_ar": "الجزيرة",
+          "en": "Black spots of unknown origin appeared on beaches in north-eastern Brazil along 200 kilometres, amid fears of worsening marine pollution.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أثارت تقارير عن سحب وثائق الهوية من عرب المحاميد في النيجر قلق الأمم المتحدة.",
+          "src_ar": "الجزيرة",
+          "en": "Reports of identity documents being withdrawn from Mahamid Arabs in Niger raised United Nations concern.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "يرفض وارش إنقاذ الأسواق عند كل هبوط، منهياً ما يُعرف بـ«خيار الفدرالي»، ويضع استقرار الأسعار للأسر والشركات فوق رغبة وول ستريت في أموال رخيصة، مع أولوية إعادة التضخم إلى 2% حتى لو تألمت الأسواق.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Warsh refuses to rescue markets at every dip, ending the so-called \"Fed put\", putting price stability for households and businesses above Wall Street's desire for cheap money, with priority on returning inflation to 2% even if markets suffer.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قالت مصادر إن شركة رايزن البرازيلية ستستعين بـ«مويلس» و«سيتي غروب» لإدارة بيع وحدة توزيع الوقود التابعة لها.",
-          "src_ar": "رويترز",
-          "en": "Brazil's Raizen will tap Moelis and Citigroup to run the sale of its fuel distribution unit, sources said.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "تستعين الولايات المتحدة بسرعة الضوء لمحاصرة الصين، إذ قد يكشف جزء من ألف من الثانية مكان رقائق «إنفيديا» المهرّبة.",
-          "src_ar": "العربية Business",
-          "en": "The United States is using the speed of light to encircle China, as a thousandth of a second could reveal the location of smuggled Nvidia chips.",
-          "src_en": "Al Arabiya Business"
+          "ar": "يحوّل شباب جزائريون النفايات إلى فرص اقتصادية.",
+          "src_ar": "الجزيرة",
+          "en": "Algerian youths are turning waste into economic opportunities.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -72,15 +66,21 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "واصل ليدز تألقه قبل مباريات فترة الأعياد بعد ثنائية كالفرت-لوين.",
+          "ar": "بيعت بطاقة مايكل جوردان الشهيرة لعام 1998، التي تحمل رقعة من قميصه، بمبلغ قياسي قدره 5.55 مليون دولار.",
           "src_ar": "رويترز",
-          "en": "Leeds are flying high into the festive fixtures after a Calvert-Lewin double.",
+          "en": "An iconic 1998 Michael Jordan patch card sold for a record $5.55 million.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أصبح لاعب ليكرز ليبرون جيمس أول لاعب يصل إلى 50 ألف نقطة مجمعة.",
+          "ar": "استُبعد بريتوريوس، لاعب جنوب إفريقيا، من سلسلة مباريات إنجلترا بسبب كسر في إبهامه.",
           "src_ar": "رويترز",
-          "en": "Lakers' LeBron James became the first player to reach 50,000 combined points.",
+          "en": "South Africa's Pretorius was ruled out of the England series with a broken thumb.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "خرج مادوكس مادسن، لاعب بويزي ستيت، من مباراة التصفيات الجامعية أمام تكساس.",
+          "src_ar": "رويترز",
+          "en": "Boise State quarterback Maddux Madsen was knocked out of the College Football Playoff game against Texas.",
           "src_en": "Reuters"
         }
       ]
