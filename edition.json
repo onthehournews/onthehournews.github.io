@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-21T03:00",
+  "id": "2026-12-21T04:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اعتقلت قوات حكومية ليبية آمر الشرطة العسكرية التابعة لقوات حفتر في طرابلس بعد رصد تحركات عسكرية.",
+          "ar": "ألقى الرئيس عبد الفتاح السيسي كلمة خلال احتفالية إطلاق الاستراتيجية الوطنية الثانية لحقوق الإنسان.",
+          "src_ar": "رئاسة جمهورية مصر العربية",
+          "en": "President Abdel Fattah El-Sisi delivered a speech during the ceremony launching the second national human rights strategy.",
+          "src_en": "Egyptian Presidency"
+        },
+        {
+          "ar": "تُوّج الفيلم المصري «خروج آمن» بالتانيت الذهبي في ختام مهرجان قرطاج السينمائي بتونس.",
           "src_ar": "الجزيرة",
-          "en": "Libyan government forces arrested the commander of the military police affiliated with Haftar's forces in Tripoli after military movements were detected.",
+          "en": "The Egyptian film 'Safe Exit' won the Golden Tanit at the closing of the Carthage Film Festival in Tunisia.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "توصلت بغداد وأربيل، بعد أسابيع من الخلاف، إلى اتفاق على تشكيل غرفة عمليات مشتركة بقيادة الجيش العراقي لإدارة الملف الأمني في المناطق المتنازع عليها.",
+          "ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية أن ربان ناقلة بضائع سائبة في مضيق هرمز أبلغ عن إصابة سفينته بمقذوف مجهول في الجانب الخلفي الأيمن، مما أدى إلى اندلاع حريق.",
+          "src_ar": "رويترز والجزيرة وسي إن بي سي عربية وسكاي نيوز عربية",
+          "en": "The United Kingdom Maritime Trade Operations said the master of a bulk carrier in the Strait of Hormuz reported his vessel was hit by an unknown projectile on the starboard aft side, causing a fire.",
+          "src_en": "Reuters, Al Jazeera, CNBC Arabia and Sky News Arabia"
+        },
+        {
+          "ar": "قال وزير الخزانة الأمريكي إن الإيرانيين يدفعون اليوم ثمن فساد النظام وسوء إدارته واختلال أولوياته.",
           "src_ar": "الجزيرة",
-          "en": "After weeks of disagreement, Baghdad and Erbil reached an agreement to form a joint operations room led by the Iraqi army to manage the security file in the disputed areas.",
+          "en": "The US Treasury Secretary said Iranians are today paying the price for the regime's corruption, mismanagement and misplaced priorities.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تعطلت خدمات قطارات يوروستار بعد مشكلات في إمدادات الطاقة العلوية في نفق القناة.",
-          "src_ar": "رويترز",
-          "en": "Eurostar services were disrupted after overhead power supply issues in the Channel Tunnel.",
-          "src_en": "Reuters"
+          "ar": "قال كوشنر إن الهدف هو التوصل إلى غزة خالية بالكامل من السلاح ومن حكم حماس، وألا يشكل قطاع غزة تهديدا لإسرائيل مجددا وأن يتمكن الفلسطينيون من بناء مستقبل أفضل، معربا عن التفاؤل إزاء الشراكة البناءة والجهود الجارية لتحويل رؤية ترمب إلى واقع.",
+          "src_ar": "الجزيرة",
+          "en": "Kushner said the goal is to reach a Gaza completely free of weapons and of Hamas rule, that the Gaza Strip should not pose a threat to Israel again and that Palestinians should be able to build a better future, expressing optimism over the constructive partnership and ongoing efforts to turn Trump's vision into reality.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,16 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بحثت الجزائر والولايات المتحدة توسيع الاستثمارات والشراكات في قطاع المحروقات.",
-          "src_ar": "الجزيرة",
-          "en": "Algeria and the United States discussed expanding investments and partnerships in the hydrocarbons sector.",
-          "src_en": "Al Jazeera"
+          "ar": "بدأت شركة سبيس إكس الاستعدادات لطرح عام أولي في عام 2026، بحسب مذكرة من مديرها المالي.",
+          "src_ar": "رويترز",
+          "en": "SpaceX has begun preparations for a 2026 initial public offering, according to a memo from its chief financial officer.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "عاد الهدوء إلى الأسواق بينما ينتظر المستثمرون قرارات أسعار الفائدة من بنك اليابان وبنك إنجلترا وبيانات التضخم الأمريكية، مع استمرار التساؤلات حول عام 2026 والذكاء الاصطناعي.",
+          "ar": "تقدمت شركة بيرنو ريكار الهند بطلب سري لطرح عام أولي.",
           "src_ar": "رويترز",
-          "en": "Calm returned to markets as investors await rate decisions from the Bank of Japan and the Bank of England and inflation data from the United States, while questions still linger over 2026 and artificial intelligence.",
+          "en": "Pernod Ricard India has confidentially filed for an initial public offering.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "أثار قرار إزالة خيام المطاعم التقليدية في نواكشوط جدلا اقتصاديا واجتماعيا في موريتانيا.",
+          "src_ar": "الجزيرة",
+          "en": "A decision to remove traditional restaurant tents in Nouakchott has sparked economic and social controversy in Mauritania.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,33 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل كيليان مبابي في الدوري الإسباني يوم عيد ميلاده الـ28، ورفع رصيده إلى 29 هدفا في عام 2026 بالليغا، ليعادل رقم كريستيانو رونالدو كأكثر لاعبي ريال مدريد تسجيلا في عام ميلادي واحد بالدوري خلال القرن الحالي.",
-          "src_ar": "في الجول",
-          "en": "Kylian Mbappe scored in La Liga on his 28th birthday and raised his tally to 29 goals in La Liga in 2026, equalling Cristiano Ronaldo's record as Real Madrid's top scorer in a single calendar year in the league this century.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "قال ميلان، متصدر الدوري الإيطالي، إن مهاجمه المكسيكي سانتياجو خيمينيز خضع لعملية جراحية في الكاحل وسيغيب عن الملاعب لبعض الوقت.",
-          "src_ar": "رويترز عربي",
-          "en": "AC Milan, leaders of Italy's Serie A, said their Mexican striker Santiago Gimenez had undergone ankle surgery and would be out for some time.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أبدى غلاسنر، مدرب كريستال بالاس، إحباطه من نقص الخيارات الهجومية في الهزيمة أمام ليدز.",
+          "ar": "توفي مشجع لمولودية الجزائر وأصيب 20 آخرون في حادث حافلة بعد مباراة في دوري أبطال أفريقيا بتونس.",
           "src_ar": "رويترز",
-          "en": "Crystal Palace's Glasner was frustrated by the lack of attacking options in the defeat to Leeds.",
+          "en": "An MC Alger fan died and 20 others were injured in a bus crash after a Champions League game in Tunisia.",
           "src_en": "Reuters"
         },
         {
-          "ar": "وصل ليونيل ميسي إلى ملعب لا بومبونيرا للمشاركة في مباراة اعتزال كارلوس تيفيز.",
-          "src_ar": "في الجول",
-          "en": "Lionel Messi arrived at La Bombonera stadium to take part in Carlos Tevez's farewell match.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "قاد لاعب الوسط المبتدئ تايلر شوغ فريق سينتس للفوز على جيتس.",
+          "ar": "عاد أتلانتا مرتين ليفرض التعادل على نابولي، مع استمرار الضغط على أليغري.",
           "src_ar": "رويترز",
-          "en": "Rookie quarterback Tyler Shough led the Saints to a win over the Jets.",
+          "en": "Atalanta fought back twice to hold Napoli, as pressure persisted on Allegri.",
           "src_en": "Reuters"
         }
       ]
