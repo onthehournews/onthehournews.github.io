@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-20T19:00",
+  "id": "2026-12-20T20:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال المعهد القومي للبحوث الفلكية إن غداً الاثنين يبدأ فصل الشتاء رسمياً في مصر ونصف الكرة الشمالي، مع أطول ليل وأقصر نهار.",
+          "ar": "نفت الفنانة نادية مصطفى، عضو مجلس إدارة نقابة المهن الموسيقية، صحة الأنباء المتداولة بشأن وفاة الفنان محمد منير، مؤكدة أنها تواصلت مع مدير أعماله الموجود معه داخل المستشفى للاطمئنان عليه.",
           "src_ar": "العربية مصر",
-          "en": "The National Research Institute of Astronomy and Geophysics said winter officially begins tomorrow, Monday, in Egypt and the Northern Hemisphere, with the longest night and shortest day.",
+          "en": "Artist Nadia Mustafa, a board member of the Musicians Syndicate, denied reports of the death of artist Mohamed Mounir, saying she had contacted his manager, who is with him in hospital, to check on him.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ألقت شرطة دبي القبض على مشتبهين اثنين في قضية سرقة بقيمة 500 ألف درهم في منطقة القوز.",
-          "src_ar": "غلف نيوز",
-          "en": "Dubai Police arrested two suspects over a Dh500,000 robbery in Al Quoz.",
-          "src_en": "Gulf News"
+          "ar": "قررت المحكمة الاقتصادية تأجيل محاكمة الدكتورة مونيكا حنا، على خلفية اتهامها بسب وإزعاج الدكتور زاهي حواس عبر مواقع التواصل الاجتماعي، إلى جلسة 2 يناير المقبل لتمكين الدفاع من الاطلاع على الأوراق.",
+          "src_ar": "العربية مصر",
+          "en": "The Economic Court postponed the trial of Dr Monica Hanna, accused of insulting and harassing Dr Zahi Hawass on social media, to the 2 January session to allow the defence to review the papers.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "فتحت سلطنة عمان باب التصويت لمواطنيها في الخارج في انتخابات مجلس الشورى.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman opened voting for its citizens abroad in the Shura Council elections.",
-          "src_en": "News Center"
+          "ar": "أدانت وزارة الخارجية الباكستانية بشدة الهجوم الذي وقع في إقليم سيستان وبلوشستان بإيران وأسفر عن مقتل أربعة باكستانيين.",
+          "src_ar": "سي إن بي سي عربية ورويترز العربية",
+          "en": "Pakistan's foreign ministry strongly condemned the attack in Iran's Sistan-Baluchestan province that killed four Pakistanis.",
+          "src_en": "CNBC Arabia and Reuters Arabic"
         },
         {
-          "ar": "قُتل شخص وأُصيب ثلاثة آخرون بأعيرة نارية في منطقة الكولا بالعاصمة اللبنانية بيروت، ووجه رئيس الحكومة اللبنانية نواف سلام الأجهزة الأمنية والعسكرية بالتحقيق في الحادث.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية ورويترز العربية",
-          "en": "One person was killed and three others wounded by gunfire in the Cola area of the Lebanese capital, Beirut, and Lebanese Prime Minister Nawaf Salam directed the security and military agencies to investigate the incident.",
-          "src_en": "Al Jazeera, Sky News Arabia and Reuters Arabic"
+          "ar": "يبدأ من أول يناير المقبل تطبيق تصريح إلزامي لتصوير الأعراس والمناسبات الاجتماعية في دبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A mandatory permit for photographing weddings and social events in Dubai will take effect from 1 January.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قالت وزارة الدفاع الفرنسية إن فرنسا بدأت سحب قواتها من تشاد والسنغال وساحل العاج.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The French Defence Ministry said France has begun withdrawing its forces from Chad, Senegal and Ivory Coast.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "قالت وزارة الدفاع اللبنانية إن الجيش سيبقى الضامن الوحيد لاستقرار البلاد ووحدة مواطنيه، ولن يتهاون مع أي شخص أو جهة تسعى إلى المس بالسلم الأهلي.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Lebanon's Defence Ministry said the army will remain the sole guarantor of the country's stability and citizens' unity, and will not tolerate anyone seeking to harm civil peace.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "اتهمت حركة حماس إسرائيل بالتنصل من اتفاق وقف إطلاق النار، وطالبت الضامنين بوقف الاعتداءات وإدخال المساعدات.",
+          "src_ar": "الجزيرة",
+          "en": "Hamas accused Israel of reneging on the ceasefire agreement and called on the guarantors to stop the attacks and allow aid in.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تستهدف مصر توفير 3 ملايين فرصة عمل جديدة بحلول عام 2030، وقال وزير العمل محمد جبران إن معدل البطالة بلغ 6.2% في عام 2025.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt aims to create 3 million new jobs by 2030, and Labour Minister Mohamed Gobran said the unemployment rate reached 6.2% in 2025.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "فُتحت مظاريف 39 مناقصة حكومية في سلطنة عمان بقيمة تتجاوز 44.6 مليون ريال.",
-          "src_ar": "مركز الأخبار",
-          "en": "Bids were opened for 39 government tenders in Oman worth more than 44.6 million rials.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "ارتفعت مبيعات التجزئة في منطقة اليورو بنسبة 0.8% في نوفمبر، مقارنة بتوقعات بزيادة قدرها 0.6%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Retail sales in the eurozone rose 0.8% in November, compared with expectations of a 0.6% increase.",
-          "src_en": "CNBC Arabia"
+          "ar": "يعود آلاف من المتخصصين الهنود في التكنولوجيا إلى الهند في ظل قيود تأشيرة H-1B وتسريحات في الولايات المتحدة، مدفوعين بتوسع فرص العمل وأدوار في دول مجلس التعاون الخليجي.",
+          "src_ar": "غلف نيوز",
+          "en": "Thousands of Indian tech professionals are returning to India amid H-1B visa restrictions and US layoffs, drawn by expanding career prospects and GCC roles.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -72,16 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل محمد صلاح هدفاً في فوز ليفربول على برايتون بثلاثية.",
-          "src_ar": "فيل جول",
-          "en": "Mohamed Salah scored a goal in Liverpool's three-goal win over Brighton.",
-          "src_en": "FilGoal"
+          "ar": "فاز برايتون على إبسويتش تاون بأربعة أهداف دون رد.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Brighton beat Ipswich Town 4-0.",
+          "src_en": "beIN Sports"
         },
         {
-          "ar": "حقق منتخب الإمارات للمواي تاي إنجازاً تاريخياً في بطولة العالم بتايلاند، وتوّج البطل الإماراتي محمد المازمي بلقب العالم في المواي تاي.",
-          "src_ar": "وام والإمارات اليوم",
-          "en": "The UAE Muay Thai team achieved a historic feat at the World Championship in Thailand, and Emirati champion Mohamed Al Mazmi was crowned world Muay Thai champion.",
-          "src_en": "WAM and Emirates Today"
+          "ar": "تأهل ليل إلى دور الـ32 في كأس فرنسا بفوزه على فالنسيان بثلاثة أهداف مقابل هدف.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Lille reached the round of 32 of the French Cup with a 3-1 win over Valenciennes.",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "تأهل مارسيليا إلى دور الـ32 في كأس فرنسا بفوزه على كاستانيه بخمسة أهداف دون رد.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Marseille reached the round of 32 of the French Cup with a 5-0 win over Castanet.",
+          "src_en": "beIN Sports"
         }
       ]
     }
