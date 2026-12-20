@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-20T20:00",
+  "id": "2026-12-20T22:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نفت الفنانة نادية مصطفى، عضو مجلس إدارة نقابة المهن الموسيقية، صحة الأنباء المتداولة بشأن وفاة الفنان محمد منير، مؤكدة أنها تواصلت مع مدير أعماله الموجود معه داخل المستشفى للاطمئنان عليه.",
-          "src_ar": "العربية مصر",
-          "en": "Artist Nadia Mustafa, a board member of the Musicians Syndicate, denied reports of the death of artist Mohamed Mounir, saying she had contacted his manager, who is with him in hospital, to check on him.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قررت المحكمة الاقتصادية تأجيل محاكمة الدكتورة مونيكا حنا، على خلفية اتهامها بسب وإزعاج الدكتور زاهي حواس عبر مواقع التواصل الاجتماعي، إلى جلسة 2 يناير المقبل لتمكين الدفاع من الاطلاع على الأوراق.",
-          "src_ar": "العربية مصر",
-          "en": "The Economic Court postponed the trial of Dr Monica Hanna, accused of insulting and harassing Dr Zahi Hawass on social media, to the 2 January session to allow the defence to review the papers.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أدانت وزارة الخارجية الباكستانية بشدة الهجوم الذي وقع في إقليم سيستان وبلوشستان بإيران وأسفر عن مقتل أربعة باكستانيين.",
-          "src_ar": "سي إن بي سي عربية ورويترز العربية",
-          "en": "Pakistan's foreign ministry strongly condemned the attack in Iran's Sistan-Baluchestan province that killed four Pakistanis.",
-          "src_en": "CNBC Arabia and Reuters Arabic"
-        },
-        {
-          "ar": "يبدأ من أول يناير المقبل تطبيق تصريح إلزامي لتصوير الأعراس والمناسبات الاجتماعية في دبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A mandatory permit for photographing weddings and social events in Dubai will take effect from 1 January.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قالت وزارة الدفاع اللبنانية إن الجيش سيبقى الضامن الوحيد لاستقرار البلاد ووحدة مواطنيه، ولن يتهاون مع أي شخص أو جهة تسعى إلى المس بالسلم الأهلي.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Lebanon's Defence Ministry said the army will remain the sole guarantor of the country's stability and citizens' unity, and will not tolerate anyone seeking to harm civil peace.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "اتهمت حركة حماس إسرائيل بالتنصل من اتفاق وقف إطلاق النار، وطالبت الضامنين بوقف الاعتداءات وإدخال المساعدات.",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن إيران ترتكب خطأ كبيرا، وإن الولايات المتحدة ستضربها بقوة إذا حاولت إعادة بناء برنامجها النووي.",
           "src_ar": "الجزيرة",
-          "en": "Hamas accused Israel of reneging on the ceasefire agreement and called on the guarantors to stop the attacks and allow aid in.",
+          "en": "US President Donald Trump said Iran is making a big mistake and that the United States will hit it hard if it tries to rebuild its nuclear programme.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "التقى سلطان عمان برئيس الوزراء الكندي مارك كارني خلال زيارة دولة إلى كندا، وبحثا التعاون الثنائي، لا سيما في القطاعات الاقتصادية والاستثمارية.",
+          "src_ar": "مركز الأخبار",
+          "en": "The Sultan of Oman met Canadian Prime Minister Mark Carney during a state visit to Canada, and they discussed bilateral cooperation, particularly in the economic and investment sectors.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "قال نائب الرئيس الأمريكي جيه دي فانس إنه وزوجته أوشا، رغم اختلاف ديانتيهما، يربيان أطفالهما كمسيحيين.",
+          "src_ar": "غلف نيوز",
+          "en": "US Vice President JD Vance said that although he and his wife Usha are of different faiths, they are both raising their children as Christians.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أكد الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا تعيين أودو فاليرو وزيرا جديدا للخارجية، خلفا لماورو فييرا الذي استقال في وقت سابق من هذا الأسبوع.",
+          "src_ar": "رويترز",
+          "en": "Brazilian President Luiz Inacio Lula da Silva confirmed Audo Faleiro as the country's next foreign minister, replacing Mauro Vieira, who resigned earlier this week.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,9 +42,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "يعود آلاف من المتخصصين الهنود في التكنولوجيا إلى الهند في ظل قيود تأشيرة H-1B وتسريحات في الولايات المتحدة، مدفوعين بتوسع فرص العمل وأدوار في دول مجلس التعاون الخليجي.",
+          "ar": "أجلت مصر للطيران إطلاق خطها اليومي بين القاهرة والرياض.",
+          "src_ar": "العربية مصر",
+          "en": "EgyptAir has postponed the launch of its daily Cairo-Riyadh route.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "وصلت حصة الطاقة النظيفة في دبي إلى 25.8%، في طريقها نحو الاعتماد الكامل على الطاقة المتجددة.",
           "src_ar": "غلف نيوز",
-          "en": "Thousands of Indian tech professionals are returning to India amid H-1B visa restrictions and US layoffs, drawn by expanding career prospects and GCC roles.",
+          "en": "Dubai's clean-energy share has reached 25.8%, on its way towards fully renewable energy.",
           "src_en": "Gulf News"
         }
       ]
@@ -66,22 +60,28 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز برايتون على إبسويتش تاون بأربعة أهداف دون رد.",
+          "ar": "تقدم أرسنال على مانشستر يونايتد 3-2، بعدما قلص برونو فرنانديز الفارق في الدقيقة 53.",
+          "src_ar": "في الجول",
+          "en": "Arsenal led Manchester United 3-2 after Bruno Fernandes reduced the deficit in the 53rd minute.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "تعادل الأهلي مع الرجاء 1-1، إذ سجل كوكا للأهلي في الدقيقة 64 قبل أن يدرك الرجاء التعادل في الدقيقة 67.",
+          "src_ar": "في الجول",
+          "en": "Al Ahly drew 1-1 with Raja, as Koka scored for Al Ahly in the 64th minute before Raja equalised in the 67th.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "عاد أتلتيكو مدريد بنقاط الفوز بتغلبه على مضيفه سيلتا فيغو 2-0 ضمن الدوري الإسباني.",
           "src_ar": "بي إن سبورتس",
-          "en": "Brighton beat Ipswich Town 4-0.",
+          "en": "Atletico Madrid returned with the winning points after beating hosts Celta Vigo 2-0 in La Liga.",
           "src_en": "beIN Sports"
         },
         {
-          "ar": "تأهل ليل إلى دور الـ32 في كأس فرنسا بفوزه على فالنسيان بثلاثة أهداف مقابل هدف.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Lille reached the round of 32 of the French Cup with a 3-1 win over Valenciennes.",
-          "src_en": "beIN Sports"
-        },
-        {
-          "ar": "تأهل مارسيليا إلى دور الـ32 في كأس فرنسا بفوزه على كاستانيه بخمسة أهداف دون رد.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Marseille reached the round of 32 of the French Cup with a 5-0 win over Castanet.",
-          "src_en": "beIN Sports"
+          "ar": "قال حمدان بن محمد إن ناصر بن حمد رشح له الخيل التي فاز بها ببطولة العالم للقدرة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Hamdan bin Mohammed said Nasser bin Hamad had recommended to him the horse with which he won the World Endurance Championship.",
+          "src_en": "Emirates Today"
         }
       ]
     }
