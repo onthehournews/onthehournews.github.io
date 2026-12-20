@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-20T09:00",
+  "id": "2026-12-20T10:00",
   "date": {
     "ar": "الأحد 20 ديسمبر 2026",
     "en": "Sunday 20 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اكتُشفت في مصر مقبرة مجهولة تخفي عشرات الجثث.",
-          "src_ar": "العربية مصر",
-          "en": "An unknown cemetery concealing dozens of bodies has been discovered in Egypt.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "بدأ الناخبون العُمانيون في الخارج التصويت في انتخابات أعضاء المجالس البلدية للفترة الرابعة عبر تطبيق «أنتخب»، على أن يستمر التصويت حتى الساعة السابعة مساءً بتوقيت سلطنة عُمان.",
-          "src_ar": "مركز الأخبار",
-          "en": "Omani voters abroad have begun voting in the elections for members of the municipal councils for the fourth term via the \"Intakheb\" app, with voting continuing until 7:00 PM Oman time.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "بحثت الجزائر وواشنطن مكافحة الإرهاب وملف الصحراء الغربية.",
+          "ar": "أفاد التلفزيون الإيراني بوقوع زلزال بقوة 4.2 درجات في محيط مدينة ألوان بمحافظة خوزستان جنوب غربي إيران.",
           "src_ar": "الجزيرة",
-          "en": "Algeria and Washington discussed counterterrorism and the Western Sahara file.",
+          "en": "Iranian television reported a 4.2-magnitude earthquake near the city of Alwan in Khuzestan province in southwestern Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رشق متظاهرون قوات الأمن بالحجارة خلال اشتباكات في مقاطعة ماداريبو جنوبي بنغلاديش، بسبب دعمهم لعودة رئيسة الوزراء المعزولة الشيخة حسينة إلى البلاد.",
-          "src_ar": "الجزيرة",
-          "en": "Protesters threw stones at security forces during clashes in Madaripur district in southern Bangladesh over their support for the return of ousted Prime Minister Sheikh Hasina to the country.",
-          "src_en": "Al Jazeera"
+          "ar": "دخل قانون المرور الجديد في قطر حيز التنفيذ، متضمناً تحديد عمر السيارات المسموح بترخيصها بحد أقصى 15 عاماً من سنة الصنع مع استثناء السيارات الأثرية، ورفع الحد الأدنى لسن القيادة إلى 18 عاماً، وتشديد العقوبات على مخالفات السرعة والقيادة المتهورة وتجاوز الإشارة الحمراء.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Qatar's new traffic law has entered into force, capping the age of cars eligible for registration at 15 years from manufacture, with an exception for classic cars, raising the minimum driving age to 18, and toughening penalties for speeding, reckless driving and running red lights.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "نشرت الهند غواصين من الجيش لإنقاذ تسعة عمال مناجم محاصرين في منجم فحم.",
-          "src_ar": "رويترز",
-          "en": "India deployed army divers to rescue nine miners trapped in a coal mine.",
-          "src_en": "Reuters"
+          "ar": "تتضمن خطة أولية لإدارة الطيران الفيدرالية الأمريكية إسناد مهام التحكم إلى الذكاء الاصطناعي، على أن يتولى البشر التعامل مع حالات الطوارئ.",
+          "src_ar": "غلف نيوز",
+          "en": "The US Federal Aviation Administration's early-stage plan would give AI control duties while humans handle emergencies.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "حث زعيم كوريا الشمالية كيم جونغ أون على دفع السياسة الاقتصادية في خطاب ألقاه أمام اجتماع عام للحزب، بحسب وسائل إعلام رسمية.",
-          "src_ar": "رويترز",
-          "en": "North Korean leader Kim Jong Un urged an economic policy push in a speech at a party plenary, according to state media.",
-          "src_en": "Reuters"
+          "ar": "عدّل مهندس ألماني مساره في دبي قائلاً إنه وجد فيها معنى حياته.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A German engineer changed his course in Dubai, saying he found the meaning of his life there.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "عثرت بائعة دواجن على ذهب داخل بطتين، ورفض صائغ شراءه منها.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A poultry seller found gold inside two ducks, and a goldsmith refused to buy it from her.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أظهر استطلاع أن عقارات مصر في عام 2027 ستشهد هدوءاً في زيادات الأسعار وطلباً على التسليم السريع.",
+          "ar": "ارتفعت تجارة مصر وكندا إلى 620 مليون دولار وسط مساعي أوتاوا لتنويع الأسواق.",
           "src_ar": "العربية مصر",
-          "en": "A survey showed that Egypt's real estate in 2027 will see calmer price increases and demand for fast delivery.",
+          "en": "Trade between Egypt and Canada has risen to $620 million amid Ottawa's efforts to diversify markets.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وافق مساهمو بنك دبي الإسلامي على الاستحواذ على حصة بنك دبي الوطني في مصرف الإمارات الإسلامي.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Dubai Islamic Bank shareholders approved the acquisition of National Bank of Dubai's stake in Emirates Islamic Bank.",
-          "src_en": "CNBC Arabia"
+          "ar": "توقع «جي بي مورغان» ضخ 140 مليار دولار في الأسهم قبل نهاية العام.",
+          "src_ar": "العربية بيزنس",
+          "en": "JPMorgan expects $140 billion to flow into equities before the end of the year.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "احتفلت شركة «كاواساكي كيسن كايشا» اليابانية (كيه لاين) بتسمية ناقلتي الغاز الطبيعي المسال «المزروعة» و«قفال»، المخصصتين للعمل لصالح قطر للطاقة، في منشآت «إتش دي هيونداي للصناعات الثقيلة» بكوريا الجنوبية، وتبلغ سعة كل ناقلة 174 ألف متر مكعب، ليكتمل بذلك بناء 12 ناقلة ضمن السلسلة المخصصة لقطر للطاقة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's Kawasaki Kisen Kaisha (K Line) celebrated the naming of the liquefied natural gas carriers \"Al Mazroua\" and \"Qaffal\", designated to operate for QatarEnergy, at HD Hyundai Heavy Industries facilities in South Korea; each carrier has a capacity of 174,000 cubic metres, completing construction of 12 carriers in the series designated for QatarEnergy.",
-          "src_en": "CNBC Arabia"
+          "ar": "حققت شركة «أكوا» الإغلاق المالي لمشروع الحمرية المستقل لتحلية المياه في إمارة الشارقة، بعد تأمين تمويل بقيمة 500 مليون دولار لمدة 28 عاماً لتطوير محطة لتحلية مياه البحر بطاقة 90 مليون جالون إمبراطوري يومياً، على أن تبدأ العمليات التجارية في الربع الثاني من عام 2028.",
+          "src_ar": "العربية بيزنس",
+          "en": "ACWA achieved financial close on the Hamriyah independent water desalination project in Sharjah after securing $500 million in financing over 28 years to develop a seawater desalination plant with a capacity of 90 million imperial gallons per day, with commercial operations expected to start in the second quarter of 2028.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجلت بطولة العالم للقدرة أبوظبي 2026 مشاركة قياسية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The Abu Dhabi 2026 World Endurance Championship recorded record participation.",
-          "src_en": "Emirates Today"
+          "ar": "سجل رافينيا هدفين ليقود برشلونة، الذي لعب بعشرة لاعبين، للفوز على ريال سوسيداد والابتعاد بصدارة الترتيب بفارق 11 نقطة.",
+          "src_ar": "رويترز",
+          "en": "A Raphinha double helped 10-man Barcelona beat Real Sociedad and go 11 points clear at the top.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "يغيب نجم لوس أنجلوس ليكرز لوكا دونتشيتش عن مواجهة دنفر ناغتس بسبب كدمة في ربلة الساق.",
+          "src_ar": "رويترز",
+          "en": "Lakers star Luka Doncic will miss the game against the Nuggets with a calf contusion.",
+          "src_en": "Reuters"
         }
       ]
     }
