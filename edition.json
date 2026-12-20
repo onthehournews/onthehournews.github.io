@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-21T00:00",
+  "id": "2026-12-21T01:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "استقبل الهلال الأحمر المصري الدفعة الـ114 من المرضى والمصابين الفلسطينيين القادمين عبر معبر رفح لتلقي العلاج، ورافق المتعافين خلال مغادرتهم وعودتهم إلى قطاع غزة بعد استكمال رحلتهم العلاجية.",
+          "ar": "قال مستشار رئيس الجمهورية للشؤون الصحية إن الفيروسات المنتشرة حاليا ليست جديدة ولم تتحول إلى أوبئة.",
           "src_ar": "العربية مصر",
-          "en": "The Egyptian Red Crescent received the 114th batch of Palestinian patients and injured people arriving through the Rafah crossing for treatment, and accompanied those who had recovered as they left and returned to the Gaza Strip after completing their treatment.",
+          "en": "The presidential adviser for health affairs said the viruses currently spreading are not new and have not turned into epidemics.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ينظم مكتب المؤسس مسابقة مجاراة أشعار الشيخ زايد بن سلطان آل نهيان.",
-          "src_ar": "وام",
-          "en": "The Founder's Office is organising a competition for poems in the style of Sheikh Zayed bin Sultan Al Nahyan.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أطلقت قوات الأمن اللبنانية الغاز المسيل للدموع لتفريق أنصار حزب الله المحتشدين قرب القصر الحكومي في بيروت، بعدما أفادت مصادر أمنية بمقتل شخص وإصابة ثلاثة آخرين عقب تجمع للحزب.",
-          "src_ar": "سكاي نيوز عربية، رويترز",
-          "en": "Lebanese security forces fired tear gas to disperse Hezbollah supporters gathered near the government palace in Beirut, after security officials said one person was killed and three others injured following a Hezbollah rally.",
-          "src_en": "Sky News Arabia, Reuters"
-        },
-        {
-          "ar": "قال وزير الخارجية الفرنسي لنظيره الإسرائيلي إن فرنسا ليست لديها أي نية لمواصلة فرض العقوبات على إسرائيل.",
+          "ar": "قال وزير خارجية إيران إن العقوبات قاسية ومرهقة، لكن بلاده لن تخضع لهذه الضغوط.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The French foreign minister told his Israeli counterpart that France has no intention of continuing to impose sanctions on Israel.",
+          "en": "Iran's foreign minister said sanctions are harsh and exhausting, but his country will not submit to this pressure.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال رئيس حزب القوات اللبنانية سمير جعجع إن وجود حزب الله المسلح أضعف قدرة الدولة على حشد الدعم العربي والأوروبي والدولي، وإن لبنان لا يحتاج إلى انتظار اتفاق أمريكي إيراني لاستعادة سيادته.",
-          "src_ar": "الجزيرة",
-          "en": "Lebanese Forces leader Samir Geagea said Hezbollah's armed presence has weakened the state's ability to rally Arab, European and international support, and that Lebanon does not need to wait for a US-Iran agreement to restore its sovereignty.",
-          "src_en": "Al Jazeera"
+          "ar": "حلّت دبي ضمن أكثر الوجهات بحثا لدى البريطانيين لقضاء عطلة الميلاد ورأس السنة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai ranked among the most searched destinations by Britons for Christmas and New Year holidays.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال ممثل مجلس السلام في غزة نيكولاي ملادينوف إنه يجب منح عملية نزع السلاح والانتقال إلى إدارة جديدة في غزة فرصة حقيقية للنجاح، مضيفا أنه يتشارك مع وزير الدفاع الإسرائيلي هدف نزع السلاح في غزة.",
+          "src_ar": "الجزيرة، سكاي نيوز عربية",
+          "en": "Gaza Board of Peace representative Nikolay Mladenov said the disarmament process and transition to a new administration in Gaza must be given a real chance to succeed, adding that he shares with Israel's defence minister the goal of disarmament in Gaza.",
+          "src_en": "Al Jazeera, Sky News Arabia"
+        },
+        {
+          "ar": "رفض مجلس الشيوخ الأمريكي يوم الأحد المضي قدما في مشروع قانون يحدد سياسة الدفاع للعام المقبل، رغم محاولات القادة الجمهوريين إقراره قبل أن يتولى الديمقراطيون السيطرة على الكونغرس في الثالث من يناير.",
+          "src_ar": "رويترز",
+          "en": "The US Senate on Sunday refused to move forward with a bill setting defence policy for next year, despite Republican leaders' attempts to pass it before Democrats take control of Congress on 3 January.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,16 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وقع الرئيس الجزائري عبد المجيد تبون قانون المالية لعام 2027، متضمنا إطارا اقتصاديا وميزانياتيا حتى عام 2029 لدعم الاستقرار والاستثمار المنتج والتنويع خارج المحروقات.",
-          "src_ar": "سي إن بي سي عربية، رويترز",
-          "en": "Algerian President Abdelmadjid Tebboune signed the 2027 finance law, including an economic and budgetary framework through 2029 to support stability, productive investment and diversification beyond hydrocarbons.",
-          "src_en": "CNBC Arabia, Reuters"
+          "ar": "باع إيلون ماسك أسهما في شركته تسلا بقيمة 3 مليارات دولار.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Elon Musk sold shares in his company Tesla worth $3 billion.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تصدرت البحرين الدول العربية في مؤشر الصناعة المرتبط بالهدف التاسع للتنمية المستدامة بحلولها في المركز 27 عالميا، تلتها قطر في المركز الثاني عربيا والـ36 عالميا، ثم الإمارات في المركز الثالث عربيا والـ50 عالميا، وفق تقرير الإحصاءات الصناعية الدولية لعام 2026 الصادر عن اليونيدو.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Bahrain topped Arab countries in the industry index linked to Sustainable Development Goal 9, ranking 27th globally, followed by Qatar second in the Arab world and 36th globally, then the UAE third in the Arab world and 50th globally, according to UNIDO's International Industrial Statistics Report 2026.",
-          "src_en": "CNBC Arabia"
+          "ar": "ارتفعت الروبية الهندية في التعاملات الخارجية يوم الاثنين، بعد أن تدخل البنك المركزي بقوة يوم الجمعة ودفع العملة إلى أكبر مكسب لها في أكثر من سبع سنوات.",
+          "src_ar": "رويترز",
+          "en": "The Indian rupee rose in offshore trading on Monday after the central bank intervened forcefully on Friday, pushing the currency to its biggest gain in more than seven years.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -66,22 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "توجت سيدات الأهلي ببطولة إفريقيا لكرة السلة للعام الثاني على التوالي، بعد الفوز في النهائي على فيروفيارو بطل موزمبيق بنتيجة 111-82.",
+          "ar": "توج حمدان بن محمد بطلا لبطولة العالم للقدرة 2026، التي أقيمت في العلا بالمملكة العربية السعودية.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي، وام",
+          "en": "Hamdan bin Mohammed was crowned champion of the 2026 FEI Endurance World Championship, held in AlUla, Saudi Arabia.",
+          "src_en": "Dubai Media Office, WAM"
+        },
+        {
+          "ar": "انتهى الشوط الأول بتقدم ريال مدريد على ديبورتيفو لاكورونيا بهدف دون رد سجله كيليان مبابي في الدوري الإسباني.",
           "src_ar": "في الجول",
-          "en": "Al Ahly's women were crowned African basketball champions for the second year in a row after beating Mozambique's Ferroviario 111-82 in the final.",
+          "en": "The first half ended with Real Madrid leading Deportivo La Coruna 1-0 through a goal by Kylian Mbappe in La Liga.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "قال سامي قمصان إن الإسماعيلي سيستمع إلى عروض كل اللاعبين.",
-          "src_ar": "في الجول",
-          "en": "Sami Qamsan said Ismaily will listen to offers for all players.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "يقود كيليان مبابي تشكيل ريال مدريد لمواجهة ديبورتيفو لاكورونيا في الدوري الإسباني.",
-          "src_ar": "في الجول",
-          "en": "Kylian Mbappe leads Real Madrid's lineup to face Deportivo La Coruna in La Liga.",
-          "src_en": "FilGoal"
+          "ar": "عين إبسويتش تاون، المنافس في دوري الدرجة الثانية الإنجليزي، كيفن جونسون مدربا مؤقتا بعد إقالة كيران ماكينا عقب الهزيمة 3-صفر أمام أرسنال في كأس الرابطة.",
+          "src_ar": "رويترز، بي إن سبورتس",
+          "en": "Ipswich Town, who play in England's second tier, appointed Kevin Johnson as interim manager after sacking Kieran McKenna following a 3-0 defeat by Arsenal in the League Cup.",
+          "src_en": "Reuters, beIN Sports"
         }
       ]
     }
