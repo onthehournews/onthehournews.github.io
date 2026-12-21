@@ -1,50 +1,56 @@
 {
-  "id": "2026-12-21T21:00",
+  "id": "2026-12-21T23:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نعى الاتحاد الأوروبي في مصر الفنان محمد منير، مشيدا بمسيرته الفنية التي امتدت لأكثر من أربعة عقود وإسهاماته في إثراء الثقافة المصرية والعالمية.",
+          "ar": "استقبلت الأكاديمية العسكرية المصرية دفعة جديدة من الطلبة المقبولين بالأكاديمية والكليات العسكرية بعد اجتيازهم مرحلة الاختبارات.",
+          "en": "The Egyptian Military Academy received a new batch of students admitted to the academy and military colleges after passing the testing phase.",
           "src_ar": "العربية مصر",
-          "en": "The European Union in Egypt mourned artist Mohamed Mounir, praising his artistic career spanning more than four decades and his contributions to enriching Egyptian and world culture.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترامب إن بلاده تقترب من تحقيق النصر في الحرب مع إيران.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "US President Donald Trump said his country was nearing victory in the war with Iran.",
-          "src_en": "Sky News Arabia and Al Jazeera"
+          "ar": "ضبطت مصر شحنة مخدرات ضخمة تزن طنا ونصف الطن قبل توزيعها في البلاد.",
+          "en": "Egypt seized a huge drug shipment weighing one and a half tonnes before it was distributed in the country.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وسّع الشيخ محمد بن راشد إجازات الأمومة والأبوة ورعاية الأطفال بالتبني في حكومة دبي لتعزيز الحياة الأسرية والتوازن مع العمل.",
-          "src_ar": "غلف نيوز والإمارات اليوم",
-          "en": "Sheikh Mohammed bin Rashid expanded maternity, paternity and foster-care leave in the Dubai Government to enhance family life and work balance.",
-          "src_en": "Gulf News and Emirates Today"
+          "ar": "قالت وسائل إعلام رسمية نقلا عن مسؤول محلي إن الانفجار الذي وقع يوم الأحد قرب العاصمة الإيرانية طهران كان مرتبطا بأسباب أمنية، وإن القتيلين كانا يعملان لدى شركة خاصة في مجال العلوم.",
+          "en": "State media quoted a local official as saying the explosion that occurred on Sunday near the Iranian capital Tehran was linked to security reasons, and that the two people killed worked for a private science company.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "اعتمد حاكم الشارقة تصميم نصب قرية شيص التذكاري الجديد الذي سيقام مقابل سوق شيص، احتفاء باختيار القرية ضمن قائمة أفضل القرى السياحية في العالم لعام 2026.",
+          "ar": "أدانت دولة الإمارات بشدة هجوم جماعة الحوثي على ميناء جازان.",
+          "en": "The UAE strongly condemned the Houthi group's attack on Jazan port.",
+          "src_ar": "وام والإمارات اليوم",
+          "src_en": "WAM and Emirates Today"
+        },
+        {
+          "ar": "هنأ الشيخ عبدالله بن زايد هاتفيا وزيرة خارجية السويد، وبحث معها تعزيز العلاقات الثنائية بين البلدين.",
+          "en": "Sheikh Abdullah bin Zayed congratulated Sweden's foreign minister by phone and discussed with her strengthening bilateral relations between the two countries.",
           "src_ar": "وام",
-          "en": "The Ruler of Sharjah approved the design of the new Shees village memorial, to be built opposite Shees Market, celebrating the village's selection among the world's best tourism villages for 2026.",
           "src_en": "WAM"
         },
         {
-          "ar": "أصدر رئيس مجلس النواب الليبي قرارا بتعيين صدام حفتر رئيسا للقوات المسلحة في شرقي البلاد.",
-          "src_ar": "الجزيرة",
-          "en": "The speaker of Libya's parliament issued a decision appointing Saddam Haftar as head of the armed forces in the east of the country.",
-          "src_en": "Al Jazeera"
+          "ar": "قلصت الطائرات المسيرة زمن نقل عينات الدم في أبوظبي بنسبة 90%، بما يمهد لتشخيص أسرع وحلول أذكى للتنقل في الرعاية الصحية.",
+          "en": "Drones have slashed blood sample transport time in Abu Dhabi by 90%, paving the way for faster diagnostics and smarter healthcare mobility solutions.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "وصل الرئيس الفرنسي إلى بيروت وانتقل إلى جنوب لبنان لتفقد كتيبة بلاده العاملة في إطار قوات الأمم المتحدة المؤقتة اليونيفيل.",
+          "ar": "انتُشل جثمانا طفلين بعد غرقهما في حادثين منفصلين في إندونيسيا، بعدما جرفتهما مياه الأنهار.",
+          "en": "The bodies of two children were recovered after they drowned in two separate incidents in Indonesia, after being swept away by river waters.",
           "src_ar": "الجزيرة",
-          "en": "The French president arrived in Beirut and travelled to southern Lebanon to inspect his country's battalion serving with the UNIFIL peacekeeping force.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,22 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شهد رئيس الوزراء المصري مصطفى مدبولي توقيع 4 مذكرات تفاهم استراتيجية لتطوير وتمويل وتنفيذ وتشغيل مشروعات لتحلية مياه البحر باستخدام الطاقة المتجددة، بطاقة إنتاجية إجمالية تصل إلى 1.9 مليون متر مكعب يوميا واستثمارات تقدر بنحو ملياري دولار.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Prime Minister Mostafa Madbouly witnessed the signing of four strategic memoranda of understanding to develop, finance, implement and operate seawater desalination projects using renewable energy, with total production capacity of up to 1.9 million cubic metres per day and investments estimated at about $2 billion.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تراجعت أسهم شركة أنثروبيك بما يصل إلى 11% لتصل إلى 138.35 دولارا في أول جلسة تداول لها ضمن مؤشر ناسداك 100، مسجلة أكبر تراجع منذ 24 نوفمبر.",
-          "src_ar": "العربية أعمال",
-          "en": "Anthropic shares fell by up to 11% to $138.35 in their first trading session as part of the Nasdaq-100 index, recording their biggest decline since 24 November.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "ارتفعت ثقة المستهلكين في منطقة اليورو خلال ديسمبر بمقدار 0.8 نقطة مقارنة بنوفمبر لتسجل سالب 16.1 نقطة، وفق تقديرات أولية أصدرتها المفوضية الأوروبية.",
+          "ar": "تراجعت أسعار الغاز الطبيعي في الأسواق الأوروبية بنسبة 7% خلال تعاملات الاثنين، لتسجل أدنى مستوياتها في نحو 16 أسبوعا، مع انخفاض الطلب نتيجة اعتدال درجات الحرارة وتباطؤ وتيرة السحب من مرافق التخزين.",
+          "en": "Natural gas prices in European markets fell by 7% during Monday trading, recording their lowest levels in about 16 weeks, as demand fell due to mild temperatures and a slower pace of withdrawals from storage facilities.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Eurozone consumer confidence rose in December by 0.8 points compared with November to minus 16.1 points, according to preliminary estimates issued by the European Commission.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "يستحوذ المقرض الأميركي كابيتال وان على موقع كارز دوت كوم في صفقة لتمويل السيارات بقيمة 993 مليون دولار.",
+          "en": "US lender Capital One is to buy Cars.com in a $993 million auto-finance deal.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز الهلال على الرياض بأربعة أهداف في لقاء مؤجل لينفرد بصدارة الدوري السعودي برصيد 43 نقطة، وسط غياب تريزيجيه بسبب الإيقاف.",
+          "ar": "تقدم الشباب على اتحاد جدة بثلاثة أهداف لهدفين في الشوط الأول من مباراتهما بالدوري السعودي، بعدما شهد الشوط خمسة أهداف.",
+          "en": "Al Shabab led Al Ittihad Jeddah 3-2 in the first half of their Saudi league match, after five goals were scored in the half.",
           "src_ar": "في الجول",
-          "en": "Al Hilal beat Al Riyadh by four goals in a postponed match to take sole lead of the Saudi league with 43 points, with Trezeguet absent through suspension.",
           "src_en": "FilGoal"
         }
       ]
