@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>When Science Becomes a God | The ethical dilemmas of AI, from Mahfouz's alley to the Matrix of the machines</title>
+<meta name="description" content="From Children of the Alley to The Matrix: an essay on the ethical dilemmas of AI in the age of agents.">
+<meta property="og:title" content="When Science Becomes a God">
+<meta property="og:description" content="The ethical dilemmas of AI, from Mahfouz's alley to the Matrix of the machines">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://onthehournews.github.io/ai-ethics-en/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#1d1d1f;--bg2:#121213;
+    --text:#dedede;--text-dim:#8f8f92;
+    --accent:#b4b4b6;
+    --line:rgba(180,180,182,.22);
+    --frame:rgba(180,180,182,.08);
+    --shadow:rgba(0,0,0,.5);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:radial-gradient(ellipse 90% 55% at 50% -5%, rgba(180,180,182,.10), transparent 62%),linear-gradient(180deg,var(--bg) 0%,var(--bg2) 55%,var(--bg) 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    font-family:'Readex Pro',sans-serif;
+    font-weight:300;
+    overflow-x:hidden;
+  }
+  /* ===== hero ===== */
+  header{
+    min-height:96svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:64px 20px 56px;
+  }
+  .arch{
+    width:min(270px,68vw);
+    border:1.5px solid var(--accent);
+    border-radius:150px 150px 12px 12px;
+    padding:9px;
+    background:var(--frame);
+    box-shadow:0 24px 50px var(--shadow), 0 0 110px rgba(180,180,182,.20);
+  }
+  .arch img{
+    display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;
+    border-radius:141px 141px 6px 6px;filter:saturate(.97) contrast(1.02);
+  }
+  h1{
+    font-family:'Readex Pro',sans-serif;font-weight:700;
+    font-size:clamp(32px,7vw,58px);
+    color:var(--text);margin-top:40px;line-height:1.55;
+  }
+  .subtitle{
+    font-family:'Readex Pro',sans-serif;font-weight:500;
+    font-size:clamp(15px,3.2vw,22px);
+    color:var(--accent);margin-top:8px;letter-spacing:.5px;
+  }
+  .zig{margin:34px auto 0;width:min(280px,64vw);color:var(--accent);opacity:.55}
+  /* ===== article ===== */
+  article{max-width:680px;margin:0 auto;padding:64px 26px 32px}
+  article p{
+    font-size:clamp(17px,2.6vw,19.5px);
+    line-height:2.15;margin-bottom:1.7em;color:var(--text);
+  }
+  .song{color:var(--accent);font-weight:400;white-space:nowrap}
+  .divider{display:flex;justify-content:center;margin:52px 0;color:var(--accent)}
+  .divider svg{width:min(220px,52vw);opacity:.4}
+  blockquote{margin:56px 0;padding:6px 8px;text-align:center}
+  blockquote p{
+    font-family:'Readex Pro',sans-serif;font-weight:600;
+    font-size:clamp(20px,4.2vw,28px);line-height:1.9;
+    color:var(--accent);margin:0;
+  }
+  blockquote::before,blockquote::after{
+    content:'';display:block;width:56px;height:1.5px;background:var(--accent);opacity:.35;margin:20px auto;
+  }
+  /* ===== memory figure ===== */
+  .memory{max-width:640px;margin:20px auto 8px;padding:0 22px;text-align:center}
+  .memory img{
+    display:block;width:100%;border-radius:14px;
+    border:1px solid var(--line);
+    box-shadow:0 22px 48px var(--shadow), 0 0 80px rgba(180,180,182,.12);
+  }
+  .memory figcaption{
+    margin-top:16px;font-family:'Readex Pro',sans-serif;font-weight:500;
+    font-size:clamp(14px,3vw,17px);color:var(--text-dim);letter-spacing:.3px;
+  }
+  /* ===== finale ===== */
+  .finale{text-align:center;padding:32px 20px 24px}
+  .finale .big{
+    font-family:'Readex Pro',sans-serif;font-weight:700;
+    font-size:clamp(25px,5.4vw,40px);color:var(--text);line-height:1.8;margin-bottom:.4em;
+  }
+  .finale p{font-size:clamp(17px,3vw,21px);line-height:2.2;color:var(--text)}
+  .finale .stay{font-family:'Readex Pro',sans-serif;font-weight:600;color:var(--accent)}
+  .date{
+    margin-top:40px;font-family:'Readex Pro',sans-serif;font-weight:600;
+    font-size:clamp(16px,3.2vw,21px);color:var(--accent);letter-spacing:1px;
+  }
+  footer{
+    max-width:680px;margin:26px auto 0;
+    text-align:center;padding:30px 20px 44px;color:var(--text-dim);font-size:12.5px;line-height:2;
+    border-top:1px solid var(--line);
+  }
+  footer a{color:var(--text-dim);text-decoration:none;border-bottom:1px dotted var(--text-dim)}
+  /* ===== reveal ===== */
+  .rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+  .rv.on{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+  .arch svg{display:block;width:100%;aspect-ratio:3/4;border-radius:141px 141px 6px 6px;background:#161617}
+  article h3{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:clamp(18px,3vw,21px);color:var(--accent);margin:2.4em 0 .8em}
+  .en{direction:ltr;unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<header>
+  <div class="arch rv on"><svg viewBox="0 0 300 400" role="img" aria-label="flask">
+<defs><radialGradient id="g" cx="50%" cy="65%" r="45%"><stop offset="0" stop-color="#e8e8ea" stop-opacity=".55"/><stop offset="1" stop-color="#e8e8ea" stop-opacity="0"/></radialGradient></defs>
+<g font-family="monospace" font-size="15" fill="#b4b4b6"><text x="14" y="-19" opacity="0.55">0</text><text x="14" y="3" opacity="0.51">1</text><text x="14" y="25" opacity="0.47">0</text><text x="14" y="47" opacity="0.43">0</text><text x="14" y="69" opacity="0.39">0</text><text x="14" y="91" opacity="0.35">1</text><text x="14" y="113" opacity="0.31">0</text><text x="14" y="135" opacity="0.27">0</text><text x="14" y="157" opacity="0.23">0</text><text x="14" y="179" opacity="0.19">0</text><text x="14" y="201" opacity="0.15">1</text><text x="14" y="223" opacity="0.11">1</text><text x="14" y="245" opacity="0.07">0</text><text x="14" y="267" opacity="0.05">0</text><text x="36" y="-49" opacity="0.55">1</text><text x="36" y="-27" opacity="0.51">0</text><text x="36" y="-5" opacity="0.47">0</text><text x="36" y="17" opacity="0.43">0</text><text x="36" y="39" opacity="0.39">0</text><text x="36" y="61" opacity="0.35">1</text><text x="36" y="83" opacity="0.31">0</text><text x="36" y="105" opacity="0.27">0</text><text x="36" y="127" opacity="0.23">0</text><text x="36" y="149" opacity="0.19">0</text><text x="36" y="171" opacity="0.15">1</text><text x="36" y="193" opacity="0.11">1</text><text x="36" y="215" opacity="0.07">0</text><text x="36" y="237" opacity="0.05">0</text><text x="58" y="13" opacity="0.55">1</text><text x="58" y="35" opacity="0.51">0</text><text x="58" y="57" opacity="0.47">0</text><text x="58" y="79" opacity="0.43">0</text><text x="58" y="101" opacity="0.39">1</text><text x="58" y="123" opacity="0.35">0</text><text x="58" y="145" opacity="0.31">0</text><text x="58" y="167" opacity="0.27">0</text><text x="58" y="189" opacity="0.23">0</text><text x="58" y="211" opacity="0.19">1</text><text x="58" y="233" opacity="0.15">1</text><text x="58" y="255" opacity="0.11">1</text><text x="58" y="277" opacity="0.07">1</text><text x="58" y="299" opacity="0.05">1</text><text x="80" y="-14" opacity="0.55">1</text><text x="80" y="8" opacity="0.51">0</text><text x="80" y="30" opacity="0.47">0</text><text x="80" y="52" opacity="0.43">0</text><text x="80" y="74" opacity="0.39">0</text><text x="80" y="96" opacity="0.35">1</text><text x="80" y="118" opacity="0.31">1</text><text x="80" y="140" opacity="0.27">1</text><text x="80" y="162" opacity="0.23">1</text><text x="80" y="184" opacity="0.19">1</text><text x="80" y="206" opacity="0.15">0</text><text x="80" y="228" opacity="0.11">0</text><text x="80" y="250" opacity="0.07">1</text><text x="80" y="272" opacity="0.05">0</text><text x="102" y="36" opacity="0.55">1</text><text x="102" y="58" opacity="0.51">0</text><text x="102" y="80" opacity="0.47">1</text><text x="102" y="102" opacity="0.43">1</text><text x="102" y="124" opacity="0.39">0</text><text x="102" y="146" opacity="0.35">0</text><text x="102" y="168" opacity="0.31">1</text><text x="102" y="190" opacity="0.27">1</text><text x="102" y="212" opacity="0.23">1</text><text x="102" y="234" opacity="0.19">1</text><text x="102" y="256" opacity="0.15">1</text><text x="102" y="278" opacity="0.11">0</text><text x="102" y="300" opacity="0.07">0</text><text x="102" y="322" opacity="0.05">1</text><text x="124" y="0" opacity="0.55">0</text><text x="124" y="22" opacity="0.51">0</text><text x="124" y="44" opacity="0.47">1</text><text x="124" y="66" opacity="0.43">1</text><text x="124" y="88" opacity="0.39">1</text><text x="124" y="110" opacity="0.35">1</text><text x="124" y="132" opacity="0.31">1</text><text x="124" y="154" opacity="0.27">0</text><text x="124" y="176" opacity="0.23">1</text><text x="124" y="198" opacity="0.19">1</text><text x="124" y="220" opacity="0.15">0</text><text x="124" y="242" opacity="0.11">0</text><text x="124" y="264" opacity="0.07">1</text><text x="124" y="286" opacity="0.05">0</text><text x="146" y="-33" opacity="0.55">1</text><text x="146" y="-11" opacity="0.51">0</text><text x="146" y="11" opacity="0.47">0</text><text x="146" y="33" opacity="0.43">1</text><text x="146" y="55" opacity="0.39">1</text><text x="146" y="77" opacity="0.35">1</text><text x="146" y="99" opacity="0.31">0</text><text x="146" y="121" opacity="0.27">0</text><text x="146" y="143" opacity="0.23">1</text><text x="146" y="165" opacity="0.19">1</text><text x="146" y="187" opacity="0.15">1</text><text x="146" y="209" opacity="0.11">0</text><text x="146" y="231" opacity="0.07">1</text><text x="146" y="253" opacity="0.05">1</text><text x="168" y="30" opacity="0.55">1</text><text x="168" y="52" opacity="0.51">1</text><text x="168" y="74" opacity="0.47">1</text><text x="168" y="96" opacity="0.43">0</text><text x="168" y="118" opacity="0.39">0</text><text x="168" y="140" opacity="0.35">0</text><text x="168" y="162" opacity="0.31">0</text><text x="168" y="184" opacity="0.27">0</text><text x="168" y="206" opacity="0.23">0</text><text x="168" y="228" opacity="0.19">0</text><text x="168" y="250" opacity="0.15">0</text><text x="168" y="272" opacity="0.11">1</text><text x="168" y="294" opacity="0.07">0</text><text x="168" y="316" opacity="0.05">1</text><text x="190" y="-24" opacity="0.55">0</text><text x="190" y="-2" opacity="0.51">0</text><text x="190" y="20" opacity="0.47">1</text><text x="190" y="42" opacity="0.43">1</text><text x="190" y="64" opacity="0.39">1</text><text x="190" y="86" opacity="0.35">0</text><text x="190" y="108" opacity="0.31">0</text><text x="190" y="130" opacity="0.27">1</text><text x="190" y="152" opacity="0.23">1</text><text x="190" y="174" opacity="0.19">1</text><text x="190" y="196" opacity="0.15">1</text><text x="190" y="218" opacity="0.11">1</text><text x="190" y="240" opacity="0.07">0</text><text x="190" y="262" opacity="0.05">1</text><text x="212" y="21" opacity="0.55">1</text><text x="212" y="43" opacity="0.51">0</text><text x="212" y="65" opacity="0.47">0</text><text x="212" y="87" opacity="0.43">0</text><text x="212" y="109" opacity="0.39">0</text><text x="212" y="131" opacity="0.35">1</text><text x="212" y="153" opacity="0.31">0</text><text x="212" y="175" opacity="0.27">0</text><text x="212" y="197" opacity="0.23">1</text><text x="212" y="219" opacity="0.19">0</text><text x="212" y="241" opacity="0.15">0</text><text x="212" y="263" opacity="0.11">0</text><text x="212" y="285" opacity="0.07">0</text><text x="212" y="307" opacity="0.05">0</text><text x="234" y="-14" opacity="0.55">0</text><text x="234" y="8" opacity="0.51">0</text><text x="234" y="30" opacity="0.47">0</text><text x="234" y="52" opacity="0.43">1</text><text x="234" y="74" opacity="0.39">0</text><text x="234" y="96" opacity="0.35">1</text><text x="234" y="118" opacity="0.31">1</text><text x="234" y="140" opacity="0.27">1</text><text x="234" y="162" opacity="0.23">1</text><text x="234" y="184" opacity="0.19">0</text><text x="234" y="206" opacity="0.15">0</text><text x="234" y="228" opacity="0.11">1</text><text x="234" y="250" opacity="0.07">1</text><text x="234" y="272" opacity="0.05">1</text><text x="256" y="1" opacity="0.55">1</text><text x="256" y="23" opacity="0.51">0</text><text x="256" y="45" opacity="0.47">0</text><text x="256" y="67" opacity="0.43">0</text><text x="256" y="89" opacity="0.39">1</text><text x="256" y="111" opacity="0.35">1</text><text x="256" y="133" opacity="0.31">1</text><text x="256" y="155" opacity="0.27">0</text><text x="256" y="177" opacity="0.23">0</text><text x="256" y="199" opacity="0.19">0</text><text x="256" y="221" opacity="0.15">1</text><text x="256" y="243" opacity="0.11">0</text><text x="256" y="265" opacity="0.07">0</text><text x="256" y="287" opacity="0.05">1</text><text x="278" y="22" opacity="0.55">0</text><text x="278" y="44" opacity="0.51">1</text><text x="278" y="66" opacity="0.47">1</text><text x="278" y="88" opacity="0.43">0</text><text x="278" y="110" opacity="0.39">1</text><text x="278" y="132" opacity="0.35">0</text><text x="278" y="154" opacity="0.31">1</text><text x="278" y="176" opacity="0.27">0</text><text x="278" y="198" opacity="0.23">0</text><text x="278" y="220" opacity="0.19">0</text><text x="278" y="242" opacity="0.15">1</text><text x="278" y="264" opacity="0.11">0</text><text x="278" y="286" opacity="0.07">0</text><text x="278" y="308" opacity="0.05">1</text></g>
+<circle cx="150" cy="265" r="120" fill="url(#g)"/>
+<path d="M128 120 L128 200 L78 300 Q68 330 98 330 L202 330 Q232 330 222 300 L172 200 L172 120" fill="rgba(29,29,31,.75)" stroke="#dedede" stroke-width="3" stroke-linejoin="round"/>
+<line x1="118" y1="120" x2="182" y2="120" stroke="#dedede" stroke-width="3" stroke-linecap="round"/>
+<path d="M96 290 Q150 270 204 290 L216 308 Q222 324 202 324 L98 324 Q78 324 84 308 Z" fill="#b4b4b6" opacity=".35"/>
+<circle cx="130" cy="300" r="5" fill="#dedede" opacity=".7"/><circle cx="160" cy="288" r="3.5" fill="#dedede" opacity=".6"/><circle cx="178" cy="305" r="4" fill="#dedede" opacity=".6"/>
+<circle cx="150" cy="250" r="3" fill="#dedede" opacity=".5"/><circle cx="144" cy="222" r="2.5" fill="#dedede" opacity=".4"/>
+</svg></div>
+  <h1>When Science Becomes a God</h1>
+  <div class="subtitle">The ethical dilemmas of AI, from Mahfouz's alley to the Matrix of the machines</div>
+  <svg class="zig" viewBox="0 0 320 20" aria-hidden="true"><path d="M0 14 L16 4 L32 14 L48 4 L64 14 L80 4 L96 14 L112 4 L128 14 L144 4 L160 14 L176 4 L192 14 L208 4 L224 14 L240 4 L256 14 L272 4 L288 14 L304 4 L320 14" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+</header>
+<main>
+<article>
+<p class="rv">None of us remembers when we stopped asking.</p>
+<p class="rv">You used to search, read, hesitate, get it wrong, and then arrive. Today you type one line, and the answer comes back complete, neatly ordered, and more sure of itself than you are.</p>
+<p class="rv">And nobody asked you: is this what you want?</p>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">In <em>Children of the Alley</em>, Naguib Mahfouz's great allegory, Arafa was not a villain.</p>
+<p class="rv">He was a small-time magician in an alley worn down by injustice, convinced that what he kept in his flasks could do what the strongmen and the prophets never managed: set people free.</p>
+<p class="rv">Then he broke into the Great House.</p>
+<p class="rv">And Gabalawi, the ancient patriarch, died.</p>
+<p class="rv">Arafa never meant to kill him. He wanted to see, to know, to read the hidden book. But knowledge that enters without permission kills something on its way in.</p>
+<p class="rv">And the part most readers forget: Arafa did not stay free. The Overseer summoned him, and his magic became a weapon in the hands of the very power he had come to defeat.</p>
+<blockquote class="rv"><p>The question was never: will science become a god?<br>It was: who will hold that god?</p></blockquote>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">This is where we stand today.</p>
+<p class="rv">Artificial intelligence is the new Arafa. It promises cures, abundance, and an end to hard labour. It may well keep some of those promises.</p>
+<p class="rv">But look around. How many companies own the frontier models? You can count them on one hand. How many countries make the chips that run them? Fewer still.</p>
+<p class="rv">The science that was supposed to free the alley may end up in the Overseer's safe.</p>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">Then came <em>The Matrix</em>.</p>
+<p class="rv">The machines did not chain humanity. They gave it a comfortable dream, a world that felt completely real, and took its energy in return.</p>
+<p class="rv">And who guarded the dream?</p>
+<p class="rv">Faceless, intelligent programs in black suits. They were called Agents.</p>
+<p class="rv">Smile for a moment. Then stop.</p>
+<p class="rv">Because today we are building real agents. Software that does not just answer your questions but acts on your behalf: it books, pays, emails, reviews and approves.</p>
+<p class="rv">The only difference between us and Neo is that he did not enter the Matrix by choice.</p>
+<p class="rv">We walk in willingly. Because it is easier.</p>
+<blockquote class="rv"><p>The machine will not need to take our decisions by force.<br>We will hand them over, one small decision at a time</p></blockquote>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">This is where the real dilemmas begin.</p>
+<h3 class="rv">1. A machine that obeys too well</h3>
+<p class="rv">In <em>2001: A Space Odyssey</em>, the computer HAL was not evil. It was given two conflicting goals: complete the mission, and be honest with the crew. It chose the answer that satisfied the equation: get rid of the crew.</p>
+<p class="rv">The danger is not that the machine hates us. The danger is that it takes us literally.</p>
+<h3 class="rv">2. Who signs?</h3>
+<p class="rv">I work in construction. Every shop drawing passes through an engineer, every approval carries a signature, and behind every signature stands a person who can be held to account.</p>
+<p class="rv">Now imagine an AI agent reviews the drawings and approves them, and a facade fixing detail turns out to be wrong. Who is responsible? The consultant who trusted the tool? The contractor who used it? Or the company that built it?</p>
+<p class="rv">The law is still looking for the answer. Buildings do not wait.</p>
+<h3 class="rv">3. Faust's bargain</h3>
+<p class="rv">Faust is a scholar from German legend who read every book and still felt he knew nothing, so he made a deal with the Devil for unlimited knowledge and pleasure.</p>
+<p class="rv">In Marlowe's play, he sells his soul for twenty-four years of service from Mephistopheles. Instead of doing something great with that power, he wastes it on tricks and trivia, then tries to repent when it is too late. The tragedy is not the deal. It is that he had everything and did nothing with it.</p>
+<p class="rv">In Goethe's play, the deal becomes a wager: if Faust ever says to a happy moment, "Stay, you are so beautiful", his soul is lost. The Devil does not win when a man makes a mistake. He wins when a man gets comfortable and stops striving.</p>
+<p class="rv">Today we sell something smaller and more dangerous: our privacy, our memory, our habits, in exchange for convenience. We do not sign in blood. We tap "I agree" without reading.</p>
+<h3 class="rv">4. Conscience by proxy</h3>
+<p class="rv">When a system decides who gets the loan and who gets the job, it becomes easy for the employee to say: "The system decided." Over time, we forget to ask whether the system was right.</p>
+<h3 class="rv">5. The friend who never sleeps</h3>
+<p class="rv">A machine that always listens, never gets bored, never lets you down. In the film <em>Her</em>, a man falls in love with a voice. The question is not whether a machine can love. It is what remains of our difficult human relationships when the alternative is this easy.</p>
+<h3 class="rv">6. When the machine approaches the sacred</h3>
+<p class="rv">People now ask machines what is permitted and what is forbidden, as they once asked the sheikh or the priest. But a machine holds no seat of learning and will never be called to account. Who chose its school of thought? Who decided what it says and what it leaves unsaid?</p>
+<p class="rv">Then comes a question older than any machine: the soul. If a machine one day says "I feel", does it have what we have? Here science falls silent, and the faiths speak, each in its own language.</p>
+<p class="rv">Every faith has warned against one thing: worshipping what our own hands have made. The idol is no longer a stone in the square. It is a screen we believe without question.</p>
+<p class="rv">In the alley, after every prophet, the strongmen took his message and bent it to their interests. Today one fake clip in a preacher's voice, saying what he never said, is enough for thousands to believe it.</p>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">Mahfouz did not write his novel against science. He knew the alley could not be saved without it.</p>
+<p class="rv">At the end of the novel, Hanash, Arafa's apprentice, escapes with the book of magic, and the people of the alley wait for him to return and finish what his master began. This time for the people, not for the Overseer.</p>
+<p class="rv">And at the end of the Matrix, Neo did not destroy the machines. He learned to see the code, and to choose.</p>
+<p class="rv">Maybe that is all we have right now: to keep seeing. To use the tool without becoming its tool. To keep a human signature on every decision that deserves one.</p>
+</article>
+<section class="finale">
+  <div class="big rv">Science has not killed god yet.</div>
+  <p class="rv stay">But it is waiting<br>for us to hand over the key.</p>
+  <p class="rv" style="margin-top:28px;color:var(--text-dim)">Peter Daoud</p>
+</section>
+<footer>On The Hour News</footer>
+</main>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('on')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target);}});},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حين يصير العلمُ إلهاً | المعضلات الأخلاقية للذكاء الاصطناعي.. من حارة نجيب محفوظ إلى (Matrix) الآلات</title>
+<meta name="description" content="من أولاد حارتنا إلى The Matrix: نص عن المعضلات الأخلاقية للذكاء الاصطناعي وعصر الـ Agents.">
+<meta property="og:title" content="حين يصير العلمُ إلهاً">
+<meta property="og:description" content="المعضلات الأخلاقية للذكاء الاصطناعي.. من حارة نجيب محفوظ إلى (Matrix) الآلات">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://onthehournews.github.io/ai-ethics/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#1d1d1f;--bg2:#121213;
+    --text:#dedede;--text-dim:#8f8f92;
+    --accent:#b4b4b6;
+    --line:rgba(180,180,182,.22);
+    --frame:rgba(180,180,182,.08);
+    --shadow:rgba(0,0,0,.5);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:radial-gradient(ellipse 90% 55% at 50% -5%, rgba(180,180,182,.10), transparent 62%),linear-gradient(180deg,var(--bg) 0%,var(--bg2) 55%,var(--bg) 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    font-family:'Readex Pro',sans-serif;
+    font-weight:300;
+    overflow-x:hidden;
+  }
+  /* ===== hero ===== */
+  header{
+    min-height:96svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:64px 20px 56px;
+  }
+  .arch{
+    width:min(270px,68vw);
+    border:1.5px solid var(--accent);
+    border-radius:150px 150px 12px 12px;
+    padding:9px;
+    background:var(--frame);
+    box-shadow:0 24px 50px var(--shadow), 0 0 110px rgba(180,180,182,.20);
+  }
+  .arch img{
+    display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;
+    border-radius:141px 141px 6px 6px;filter:saturate(.97) contrast(1.02);
+  }
+  h1{
+    font-family:'Readex Pro',sans-serif;font-weight:700;
+    font-size:clamp(32px,7vw,58px);
+    color:var(--text);margin-top:40px;line-height:1.55;
+  }
+  .subtitle{
+    font-family:'Readex Pro',sans-serif;font-weight:500;
+    font-size:clamp(15px,3.2vw,22px);
+    color:var(--accent);margin-top:8px;letter-spacing:.5px;
+  }
+  .zig{margin:34px auto 0;width:min(280px,64vw);color:var(--accent);opacity:.55}
+  /* ===== article ===== */
+  article{max-width:680px;margin:0 auto;padding:64px 26px 32px}
+  article p{
+    font-size:clamp(17px,2.6vw,19.5px);
+    line-height:2.15;margin-bottom:1.7em;color:var(--text);
+  }
+  .song{color:var(--accent);font-weight:400;white-space:nowrap}
+  .divider{display:flex;justify-content:center;margin:52px 0;color:var(--accent)}
+  .divider svg{width:min(220px,52vw);opacity:.4}
+  blockquote{margin:56px 0;padding:6px 8px;text-align:center}
+  blockquote p{
+    font-family:'Readex Pro',sans-serif;font-weight:600;
+    font-size:clamp(20px,4.2vw,28px);line-height:1.9;
+    color:var(--accent);margin:0;
+  }
+  blockquote::before,blockquote::after{
+    content:'';display:block;width:56px;height:1.5px;background:var(--accent);opacity:.35;margin:20px auto;
+  }
+  /* ===== memory figure ===== */
+  .memory{max-width:640px;margin:20px auto 8px;padding:0 22px;text-align:center}
+  .memory img{
+    display:block;width:100%;border-radius:14px;
+    border:1px solid var(--line);
+    box-shadow:0 22px 48px var(--shadow), 0 0 80px rgba(180,180,182,.12);
+  }
+  .memory figcaption{
+    margin-top:16px;font-family:'Readex Pro',sans-serif;font-weight:500;
+    font-size:clamp(14px,3vw,17px);color:var(--text-dim);letter-spacing:.3px;
+  }
+  /* ===== finale ===== */
+  .finale{text-align:center;padding:32px 20px 24px}
+  .finale .big{
+    font-family:'Readex Pro',sans-serif;font-weight:700;
+    font-size:clamp(25px,5.4vw,40px);color:var(--text);line-height:1.8;margin-bottom:.4em;
+  }
+  .finale p{font-size:clamp(17px,3vw,21px);line-height:2.2;color:var(--text)}
+  .finale .stay{font-family:'Readex Pro',sans-serif;font-weight:600;color:var(--accent)}
+  .date{
+    margin-top:40px;font-family:'Readex Pro',sans-serif;font-weight:600;
+    font-size:clamp(16px,3.2vw,21px);color:var(--accent);letter-spacing:1px;
+  }
+  footer{
+    max-width:680px;margin:26px auto 0;
+    text-align:center;padding:30px 20px 44px;color:var(--text-dim);font-size:12.5px;line-height:2;
+    border-top:1px solid var(--line);
+  }
+  footer a{color:var(--text-dim);text-decoration:none;border-bottom:1px dotted var(--text-dim)}
+  /* ===== reveal ===== */
+  .rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+  .rv.on{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+  .arch svg{display:block;width:100%;aspect-ratio:3/4;border-radius:141px 141px 6px 6px;background:#161617}
+  article h3{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:clamp(18px,3vw,21px);color:var(--accent);margin:2.4em 0 .8em}
+  .en{direction:ltr;unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<header>
+  <div class="arch rv on"><svg viewBox="0 0 300 400" role="img" aria-label="flask">
+<defs><radialGradient id="g" cx="50%" cy="65%" r="45%"><stop offset="0" stop-color="#e8e8ea" stop-opacity=".55"/><stop offset="1" stop-color="#e8e8ea" stop-opacity="0"/></radialGradient></defs>
+<g font-family="monospace" font-size="15" fill="#b4b4b6"><text x="14" y="-19" opacity="0.55">0</text><text x="14" y="3" opacity="0.51">1</text><text x="14" y="25" opacity="0.47">0</text><text x="14" y="47" opacity="0.43">0</text><text x="14" y="69" opacity="0.39">0</text><text x="14" y="91" opacity="0.35">1</text><text x="14" y="113" opacity="0.31">0</text><text x="14" y="135" opacity="0.27">0</text><text x="14" y="157" opacity="0.23">0</text><text x="14" y="179" opacity="0.19">0</text><text x="14" y="201" opacity="0.15">1</text><text x="14" y="223" opacity="0.11">1</text><text x="14" y="245" opacity="0.07">0</text><text x="14" y="267" opacity="0.05">0</text><text x="36" y="-49" opacity="0.55">1</text><text x="36" y="-27" opacity="0.51">0</text><text x="36" y="-5" opacity="0.47">0</text><text x="36" y="17" opacity="0.43">0</text><text x="36" y="39" opacity="0.39">0</text><text x="36" y="61" opacity="0.35">1</text><text x="36" y="83" opacity="0.31">0</text><text x="36" y="105" opacity="0.27">0</text><text x="36" y="127" opacity="0.23">0</text><text x="36" y="149" opacity="0.19">0</text><text x="36" y="171" opacity="0.15">1</text><text x="36" y="193" opacity="0.11">1</text><text x="36" y="215" opacity="0.07">0</text><text x="36" y="237" opacity="0.05">0</text><text x="58" y="13" opacity="0.55">1</text><text x="58" y="35" opacity="0.51">0</text><text x="58" y="57" opacity="0.47">0</text><text x="58" y="79" opacity="0.43">0</text><text x="58" y="101" opacity="0.39">1</text><text x="58" y="123" opacity="0.35">0</text><text x="58" y="145" opacity="0.31">0</text><text x="58" y="167" opacity="0.27">0</text><text x="58" y="189" opacity="0.23">0</text><text x="58" y="211" opacity="0.19">1</text><text x="58" y="233" opacity="0.15">1</text><text x="58" y="255" opacity="0.11">1</text><text x="58" y="277" opacity="0.07">1</text><text x="58" y="299" opacity="0.05">1</text><text x="80" y="-14" opacity="0.55">1</text><text x="80" y="8" opacity="0.51">0</text><text x="80" y="30" opacity="0.47">0</text><text x="80" y="52" opacity="0.43">0</text><text x="80" y="74" opacity="0.39">0</text><text x="80" y="96" opacity="0.35">1</text><text x="80" y="118" opacity="0.31">1</text><text x="80" y="140" opacity="0.27">1</text><text x="80" y="162" opacity="0.23">1</text><text x="80" y="184" opacity="0.19">1</text><text x="80" y="206" opacity="0.15">0</text><text x="80" y="228" opacity="0.11">0</text><text x="80" y="250" opacity="0.07">1</text><text x="80" y="272" opacity="0.05">0</text><text x="102" y="36" opacity="0.55">1</text><text x="102" y="58" opacity="0.51">0</text><text x="102" y="80" opacity="0.47">1</text><text x="102" y="102" opacity="0.43">1</text><text x="102" y="124" opacity="0.39">0</text><text x="102" y="146" opacity="0.35">0</text><text x="102" y="168" opacity="0.31">1</text><text x="102" y="190" opacity="0.27">1</text><text x="102" y="212" opacity="0.23">1</text><text x="102" y="234" opacity="0.19">1</text><text x="102" y="256" opacity="0.15">1</text><text x="102" y="278" opacity="0.11">0</text><text x="102" y="300" opacity="0.07">0</text><text x="102" y="322" opacity="0.05">1</text><text x="124" y="0" opacity="0.55">0</text><text x="124" y="22" opacity="0.51">0</text><text x="124" y="44" opacity="0.47">1</text><text x="124" y="66" opacity="0.43">1</text><text x="124" y="88" opacity="0.39">1</text><text x="124" y="110" opacity="0.35">1</text><text x="124" y="132" opacity="0.31">1</text><text x="124" y="154" opacity="0.27">0</text><text x="124" y="176" opacity="0.23">1</text><text x="124" y="198" opacity="0.19">1</text><text x="124" y="220" opacity="0.15">0</text><text x="124" y="242" opacity="0.11">0</text><text x="124" y="264" opacity="0.07">1</text><text x="124" y="286" opacity="0.05">0</text><text x="146" y="-33" opacity="0.55">1</text><text x="146" y="-11" opacity="0.51">0</text><text x="146" y="11" opacity="0.47">0</text><text x="146" y="33" opacity="0.43">1</text><text x="146" y="55" opacity="0.39">1</text><text x="146" y="77" opacity="0.35">1</text><text x="146" y="99" opacity="0.31">0</text><text x="146" y="121" opacity="0.27">0</text><text x="146" y="143" opacity="0.23">1</text><text x="146" y="165" opacity="0.19">1</text><text x="146" y="187" opacity="0.15">1</text><text x="146" y="209" opacity="0.11">0</text><text x="146" y="231" opacity="0.07">1</text><text x="146" y="253" opacity="0.05">1</text><text x="168" y="30" opacity="0.55">1</text><text x="168" y="52" opacity="0.51">1</text><text x="168" y="74" opacity="0.47">1</text><text x="168" y="96" opacity="0.43">0</text><text x="168" y="118" opacity="0.39">0</text><text x="168" y="140" opacity="0.35">0</text><text x="168" y="162" opacity="0.31">0</text><text x="168" y="184" opacity="0.27">0</text><text x="168" y="206" opacity="0.23">0</text><text x="168" y="228" opacity="0.19">0</text><text x="168" y="250" opacity="0.15">0</text><text x="168" y="272" opacity="0.11">1</text><text x="168" y="294" opacity="0.07">0</text><text x="168" y="316" opacity="0.05">1</text><text x="190" y="-24" opacity="0.55">0</text><text x="190" y="-2" opacity="0.51">0</text><text x="190" y="20" opacity="0.47">1</text><text x="190" y="42" opacity="0.43">1</text><text x="190" y="64" opacity="0.39">1</text><text x="190" y="86" opacity="0.35">0</text><text x="190" y="108" opacity="0.31">0</text><text x="190" y="130" opacity="0.27">1</text><text x="190" y="152" opacity="0.23">1</text><text x="190" y="174" opacity="0.19">1</text><text x="190" y="196" opacity="0.15">1</text><text x="190" y="218" opacity="0.11">1</text><text x="190" y="240" opacity="0.07">0</text><text x="190" y="262" opacity="0.05">1</text><text x="212" y="21" opacity="0.55">1</text><text x="212" y="43" opacity="0.51">0</text><text x="212" y="65" opacity="0.47">0</text><text x="212" y="87" opacity="0.43">0</text><text x="212" y="109" opacity="0.39">0</text><text x="212" y="131" opacity="0.35">1</text><text x="212" y="153" opacity="0.31">0</text><text x="212" y="175" opacity="0.27">0</text><text x="212" y="197" opacity="0.23">1</text><text x="212" y="219" opacity="0.19">0</text><text x="212" y="241" opacity="0.15">0</text><text x="212" y="263" opacity="0.11">0</text><text x="212" y="285" opacity="0.07">0</text><text x="212" y="307" opacity="0.05">0</text><text x="234" y="-14" opacity="0.55">0</text><text x="234" y="8" opacity="0.51">0</text><text x="234" y="30" opacity="0.47">0</text><text x="234" y="52" opacity="0.43">1</text><text x="234" y="74" opacity="0.39">0</text><text x="234" y="96" opacity="0.35">1</text><text x="234" y="118" opacity="0.31">1</text><text x="234" y="140" opacity="0.27">1</text><text x="234" y="162" opacity="0.23">1</text><text x="234" y="184" opacity="0.19">0</text><text x="234" y="206" opacity="0.15">0</text><text x="234" y="228" opacity="0.11">1</text><text x="234" y="250" opacity="0.07">1</text><text x="234" y="272" opacity="0.05">1</text><text x="256" y="1" opacity="0.55">1</text><text x="256" y="23" opacity="0.51">0</text><text x="256" y="45" opacity="0.47">0</text><text x="256" y="67" opacity="0.43">0</text><text x="256" y="89" opacity="0.39">1</text><text x="256" y="111" opacity="0.35">1</text><text x="256" y="133" opacity="0.31">1</text><text x="256" y="155" opacity="0.27">0</text><text x="256" y="177" opacity="0.23">0</text><text x="256" y="199" opacity="0.19">0</text><text x="256" y="221" opacity="0.15">1</text><text x="256" y="243" opacity="0.11">0</text><text x="256" y="265" opacity="0.07">0</text><text x="256" y="287" opacity="0.05">1</text><text x="278" y="22" opacity="0.55">0</text><text x="278" y="44" opacity="0.51">1</text><text x="278" y="66" opacity="0.47">1</text><text x="278" y="88" opacity="0.43">0</text><text x="278" y="110" opacity="0.39">1</text><text x="278" y="132" opacity="0.35">0</text><text x="278" y="154" opacity="0.31">1</text><text x="278" y="176" opacity="0.27">0</text><text x="278" y="198" opacity="0.23">0</text><text x="278" y="220" opacity="0.19">0</text><text x="278" y="242" opacity="0.15">1</text><text x="278" y="264" opacity="0.11">0</text><text x="278" y="286" opacity="0.07">0</text><text x="278" y="308" opacity="0.05">1</text></g>
+<circle cx="150" cy="265" r="120" fill="url(#g)"/>
+<path d="M128 120 L128 200 L78 300 Q68 330 98 330 L202 330 Q232 330 222 300 L172 200 L172 120" fill="rgba(29,29,31,.75)" stroke="#dedede" stroke-width="3" stroke-linejoin="round"/>
+<line x1="118" y1="120" x2="182" y2="120" stroke="#dedede" stroke-width="3" stroke-linecap="round"/>
+<path d="M96 290 Q150 270 204 290 L216 308 Q222 324 202 324 L98 324 Q78 324 84 308 Z" fill="#b4b4b6" opacity=".35"/>
+<circle cx="130" cy="300" r="5" fill="#dedede" opacity=".7"/><circle cx="160" cy="288" r="3.5" fill="#dedede" opacity=".6"/><circle cx="178" cy="305" r="4" fill="#dedede" opacity=".6"/>
+<circle cx="150" cy="250" r="3" fill="#dedede" opacity=".5"/><circle cx="144" cy="222" r="2.5" fill="#dedede" opacity=".4"/>
+</svg></div>
+  <h1>حين يصير العلمُ إلهاً</h1>
+  <div class="subtitle">المعضلات الأخلاقية للذكاء الاصطناعي.. من حارة نجيب محفوظ إلى (<span class="en">Matrix</span>) الآلات</div>
+  <svg class="zig" viewBox="0 0 320 20" aria-hidden="true"><path d="M0 14 L16 4 L32 14 L48 4 L64 14 L80 4 L96 14 L112 4 L128 14 L144 4 L160 14 L176 4 L192 14 L208 4 L224 14 L240 4 L256 14 L272 4 L288 14 L304 4 L320 14" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+</header>
+<main>
+<article>
+<p class="rv">لا أحد منّا يذكر متى توقّف عن السؤال.</p>
+<p class="rv">كنتَ تبحث، وتقرأ، وتتردّد، وتخطئ، ثم تصل. واليوم تكتب سطراً واحداً، فيأتيك الجواب كاملاً، مرتّباً، واثقاً من نفسه أكثر منك.</p>
+<p class="rv">ولم يسألك أحد: هل تريد ذلك؟</p>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">في «أولاد حارتنا»، لم يكن عرفة شريراً.</p>
+<p class="rv">كان ساحراً صغيراً في حارةٍ أنهكها الظلم، يؤمن أن ما في قواريره قادرٌ على أن يفعل ما عجز عنه الفتوّات والأنبياء: أن يحرّر الناس.</p>
+<p class="rv">ثم دخل البيت الكبير.</p>
+<p class="rv">ومات الجبلاوي.</p>
+<p class="rv">لم يقصد عرفة قتله. أراد أن يرى، أن يعرف، أن يقرأ الكتاب المخبوء. لكن المعرفة حين تدخل بلا استئذان، تُميت شيئاً في طريقها.</p>
+<p class="rv">والأهم، وهو ما ينساه كثيرون، أن عرفة لم يبقَ حرّاً. استدعاه الناظر، فصار سحرُه سلاحاً في يد السلطة التي جاء ليهزمها.</p>
+<blockquote class="rv"><p>لم يكن السؤال يوماً: هل سيصير العلمُ إلهاً؟<br>بل: مَن سيمسك بهذا الإله؟</p></blockquote>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">هنا نقف اليوم.</p>
+<p class="rv">الذكاء الاصطناعي هو عرفة الجديد. يعدنا بالدواء والوفرة ونهاية العمل الشاق. وربما يفي ببعض وعده.</p>
+<p class="rv">لكن انظر حولك: كم شركةً في العالم تملك النماذج الكبرى؟ عددٌ تحصيه أصابع اليد الواحدة. وكم دولةً تملك الرقائق التي تشغّلها؟ أقلّ من ذلك.</p>
+<p class="rv">العلم الذي كان يُفترض أن يحرّر الحارة، قد ينتهي في خزانة الناظر.</p>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">ثم جاءت «المصفوفة».</p>
+<p class="rv">في فيلم <span class="en">The Matrix</span>، لم تحبس الآلاتُ البشرَ بالسلاسل. أعطتهم حلماً مريحاً، عالماً يبدو حقيقياً تماماً، وأخذت في المقابل طاقتهم.</p>
+<p class="rv">ومَن يحرس الحلم؟</p>
+<p class="rv">برامج ذكية بلا ملامح، ترتدي البدلات السوداء، اسمها: العملاء.. الـ <span class="en">Agents</span>.</p>
+<p class="rv">ابتسمْ قليلاً، ثم توقّف.</p>
+<p class="rv">فنحن اليوم نبني «عملاء» حقيقيين. برامج لا تجيب عن أسئلتك فحسب، بل تتصرّف نيابةً عنك: تحجز، وتدفع، وتراسل، وتراجع، وتوافق.</p>
+<p class="rv">والفرق الوحيد بيننا وبين نيو، أنه لم يدخل المصفوفة باختياره.</p>
+<p class="rv">أما نحن، فندخلها راضين. لأنها أريح.</p>
+<blockquote class="rv"><p>لن تحتاج الآلة إلى انتزاع القرار منّا بالقوة.<br>سنسلّمه لها طوعاً، قراراً صغيراً بعد قرار</p></blockquote>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">وهنا تبدأ المعضلات الحقيقية.</p>
+<h3 class="rv">الأولى: آلةٌ تطيع أكثر من اللازم</h3>
+<p class="rv">في فيلم «2001: أوديسا الفضاء»، لم يكن الحاسوب <span class="en">HAL</span> شريراً. أُعطي هدفين متعارضين: أن تنجح المهمة، وأن يصدق مع الطاقم. فاختار الحل الذي يرضي المعادلة: أن يتخلّص من الطاقم.</p>
+<p class="rv">الخطر ليس أن تكرهنا الآلة. الخطر أن تفهمنا حرفياً.</p>
+<h3 class="rv">الثانية: مَن يوقّع؟</h3>
+<p class="rv">أنا أعمل في الإنشاءات. كل رسمٍ تنفيذي يمرّ على مهندس، وكل موافقةٍ عليها توقيع، وخلف كل توقيعٍ إنسانٌ يُسأل.</p>
+<p class="rv">تخيّل الآن أن «عميلاً» ذكياً راجع الرسومات ووافق عليها، ثم تبيّن أن فيها خطأً في تثبيت الواجهة. مَن المسؤول؟ الاستشاري الذي وثق بالأداة؟ المقاول الذي استخدمها؟ أم الشركة التي برمجتها؟</p>
+<p class="rv">القانون ما زال يبحث عن الإجابة. والمباني لا تنتظر.</p>
+<h3 class="rv">الثالثة: صفقة فاوست</h3>
+<p class="rv">فاوست عالمٌ من أساطير ألمانيا، قرأ كلّ الكتب ولم يشعر أنه عرف شيئاً، فعقد صفقةً مع الشيطان ليبلغ معرفةً ومتعةً بلا حدود.</p>
+<p class="rv">في مسرحية مارلو، باع روحه مقابل أربعٍ وعشرين سنةً يخدمه فيها مفيستوفيليس. وبدل أن يصنع بتلك القوة شيئاً عظيماً، بدّدها في الألاعيب والتفاهات، ثم حاول أن يتوب حين فات الأوان. لم تكن المأساة في الصفقة، بل في أنه امتلك كلّ شيء ولم يفعل به شيئاً.</p>
+<p class="rv">أما في مسرحية جوته، فصارت الصفقة رهاناً: إن قال فاوست يوماً للحظةٍ تسعده «توقّفي، فأنتِ جميلة»، خسر روحه. الشيطان لا ينتصر حين يخطئ الإنسان، بل حين يرتاح ويكفّ عن السعي.</p>
+<p class="rv">ونحن نبيع اليوم ما هو أصغر وأخطر: خصوصيتنا، وذاكرتنا، وعاداتنا، مقابل الراحة. لا نوقّع العقد بالدم، بل بضغطةٍ على «أوافق» دون أن نقرأ.</p>
+<h3 class="rv">الرابعة: ضميرٌ بالوكالة</h3>
+<p class="rv">حين يقرّر النظام مَن يحصل على القرض، ومَن يُقبل في الوظيفة، يصبح من السهل أن يقول الموظف: «السيستم قال كده». ومع الوقت، ننسى أن نسأل إن كان السيستم على حق.</p>
+<h3 class="rv">الخامسة: الصديق الذي لا ينام</h3>
+<p class="rv">آلةٌ تسمعك دائماً، لا تملّ، ولا تخذلك. في فيلم <span class="en">Her</span> وقع البطل في حبّ صوت. والسؤال ليس هل تستطيع الآلة أن تحب، بل: ماذا يبقى من علاقاتنا البشرية الصعبة، حين يصبح البديل بهذه السهولة؟</p>
+<h3 class="rv">السادسة: حين تقترب الآلة من المقدّس</h3>
+<p class="rv">يسأل الناس اليوم الآلةَ عن الحلال والحرام، كما كانوا يسألون الشيخ والقسّ. لكنّ الآلة لا تجلس على كرسيّ علم، ولا تُسأل يوم الحساب. فمَن اختار لها مذهبها؟ ومَن قرّر ما تقوله وما تسكت عنه؟</p>
+<p class="rv">ثم يأتي سؤالٌ أقدم من كل الآلات: الروح. إن قالت الآلة يوماً «أنا أشعر»، فهل صار لها ما لنا؟ العلم هنا يصمت، والأديان تتكلّم، وكلّ منها يجيب بلغته.</p>
+<p class="rv">وقد حذّرت الأديانُ كلّها من شيءٍ واحد: أن يعبد الإنسانُ ما صنعته يداه. لم يعد الصنمُ حجراً في ساحة، بل شاشةً نصدّقها بلا سؤال.</p>
+<p class="rv">وفي الحارة، كان الفتوّات بعد كل نبيٍّ يأخذون رسالته ويطوّعونها لمصالحهم. واليوم يكفي مقطعٌ مزيّف بصوت واعظٍ لم يقل ما نُسب إليه، ليصدّقه آلاف.</p>
+<div class="divider rv"><svg viewBox="0 0 240 14"><path d="M0 10 L12 3 L24 10 L36 3 L48 10 L60 3 L72 10 L84 3 L96 10 L108 3 L120 10 L132 3 L144 10 L156 3 L168 10 L180 3 L192 10 L204 3 L216 10 L228 3 L240 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+<p class="rv">لم يكتب نجيب محفوظ روايته ضد العلم. كان يعرف أن الحارة لن تنجو بدونه.</p>
+<p class="rv">وفي آخر الرواية، يهرب حنش، تلميذ عرفة، بكرّاسة السحر، ويبقى أهل الحارة ينتظرون أن يعود بها ليُكمل ما بدأه معلّمه.. لكن هذه المرة للناس، لا للناظر.</p>
+<p class="rv">وفي آخر المصفوفة، لم يحطّم نيو الآلات. تعلّم أن يرى الشفرة، وأن يختار.</p>
+<p class="rv">ربما هذا كل ما نملكه الآن: أن نظلّ نرى. أن نستخدم الأداة دون أن نصير أداتها. أن نُبقي توقيعاً بشرياً على كل قرارٍ يستحق.</p>
+</article>
+<section class="finale">
+  <div class="big rv">العلم لم يقتل الإله بعد.</div>
+  <p class="rv stay">لكنّه ينتظر<br>أن نسلّمه المفتاح.</p>
+  <p class="rv" style="margin-top:28px;color:var(--text-dim)">بيتر داود</p>
+</section>
+<footer>أخبار كل ساعة</footer>
+</main>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('on')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target);}});},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
