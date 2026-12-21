@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-21T09:00",
+  "id": "2026-12-21T10:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وقّعت شركة الديار القطرية للاستثمار العقاري اتفاقيتين مع شركة حسن علام للإنشاءات المصرية بقيمة إجمالية تبلغ 16.04 مليار جنيه لتنفيذ مشروعات سكنية وإدارية ضمن مشروع سيتي جيت بالقاهرة الجديدة.",
+          "ar": "قال وزير الخارجية الأميركي ماركو روبيو إن واشنطن ليست قريبة من التوصل إلى حل بشأن الحرب مع إيران، وإن الأسواق بدأت تتكيف مع التغيرات في الشرق الأوسط، فيما قالت هيئة عمليات التجارة البحرية البريطانية إن الولايات المتحدة ساعدت أكثر من 100 سفينة على عبور مضيق هرمز خلال 72 ساعة، رغم بقاء الحركة دون المتوسط التاريخي البالغ نحو 138 سفينة يوميا قبل الحرب.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Qatari Diar Real Estate Investment Company signed two agreements with Egypt's Hassan Allam Construction worth a total of 16.04 billion Egyptian pounds to carry out residential and administrative projects within the City Gate project in New Cairo.",
+          "en": "US Secretary of State Marco Rubio said Washington is not close to reaching a solution regarding the war with Iran and that markets have begun adapting to changes in the Middle East, while UK Maritime Trade Operations said the United States helped more than 100 ships transit the Strait of Hormuz in 72 hours, though traffic remains below the historical average of about 138 ships a day before the war.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "نقلت معاريف عن مسؤولين أن آيزنكوت لا يرى أن إسقاط النظام في إيران يشكل هدفا وأن هذه المسألة ستخضع لإعادة النظر، وأن مصير مخزون اليورانيوم عالي التخصيب هو ما يقلقه بشأن إيران.",
+          "ar": "تعاملت شرطة أبوظبي مع حادث مروري بين مركبات عدة على شارع الشيخ خليفة بن زايد قبل جزيرة رمحان صباح الاثنين، وحوّلت حركة السير من مجمع جسور ياس باتجاه شاطئ الراحة ودعت السائقين إلى الحذر واستخدام طرق بديلة.",
+          "src_ar": "الإمارات اليوم وغلف نيوز",
+          "en": "Abu Dhabi Police responded to a multi-vehicle traffic accident on Sheikh Khalifa bin Zayed Street before Ramhan Island on Monday morning, diverted traffic from the Yas Bridges complex toward Al Raha Beach and urged drivers to exercise caution and use alternative routes.",
+          "src_en": "Emirates Today and Gulf News"
+        },
+        {
+          "ar": "قالت كوريا الجنوبية إنها لم تعقد أي محادثات مع الولايات المتحدة بشأن سحب القوات الأميركية أو خفض أعدادها.",
+          "src_ar": "رويترز",
+          "en": "South Korea said it has held no talks with the United States on withdrawing or reducing US troop numbers.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أُنقذ 20 شخصا من الفيضانات في مدينة فينتيميليا الإيطالية.",
           "src_ar": "الجزيرة",
-          "en": "Maariv quoted officials as saying Eisenkot does not see toppling the regime in Iran as a goal and that the matter will be reconsidered, and that the fate of the highly enriched uranium stockpile is what worries him regarding Iran.",
+          "en": "Twenty people were rescued from floods in the Italian city of Ventimiglia.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ذكرت صحيفة معاريف أن آيزنكوت حدد إطارا زمنيا يصل إلى عام ونصف لتفكيك القدرات العسكرية والحكومية لحماس، مع توضيح أن الحاجة إلى استخدام القوة قد تظهر في غضون أشهر.",
+          "ar": "أنقذ الدفاع المدني العراقي خمسة أشخاص من عائلة واحدة بعد انهيار منزلهم في العاصمة بغداد.",
           "src_ar": "الجزيرة",
-          "en": "Maariv newspaper said Eisenkot set a timeframe of up to a year and a half to dismantle Hamas's military and governmental capabilities, while clarifying that the need to use force could arise within months.",
+          "en": "Iraqi Civil Defence rescued five people from one family after their home collapsed in the capital, Baghdad.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تسبب حادث مروري على شارع الإمارات قرب التقاطع 7 في تأخيرات، ونصحت شرطة الشارقة بالحذر وسلوك طرق بديلة لتسهيل التنقل.",
-          "src_ar": "غلف نيوز",
-          "en": "A traffic accident on Emirates Road near Junction 7 caused delays, and Sharjah Police advised caution and suggested alternative routes for smoother commutes.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "عقدت GDRFA دبي شراكة مع HPE لتعزيز الذكاء الاصطناعي والبنية التحتية الرقمية والخدمات الحكومية.",
-          "src_ar": "غلف نيوز",
-          "en": "GDRFA Dubai partnered with HPE to enhance AI, digital infrastructure and government services.",
-          "src_en": "Gulf News"
         }
       ]
     },
@@ -48,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تمهد مصر لطرح البورصة وشركة الإيداع المركزي في سوق المال.",
+          "ar": "تستقبل مصر 190 شحنة من الغاز الطبيعي المسال في عام 2027.",
           "src_ar": "العربية مصر والعربية بزنس",
-          "en": "Egypt is paving the way to list the stock exchange and the central depository company on the capital market.",
+          "en": "Egypt will receive 190 liquefied natural gas cargoes in 2027.",
           "src_en": "Al Arabiya Egypt and Al Arabiya Business"
         },
         {
-          "ar": "ارتفعت أسعار النفط في بداية تعاملات الاثنين مع تصاعد المخاوف من الهجمات الإيرانية وهجمات الحوثيين على منشآت الطاقة وناقلات النفط في المنطقة، إذ صعد خام برنت 0.53% إلى 90.50 دولار للبرميل وارتفع خام غرب تكساس الوسيط 0.62% إلى 81.19 دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices rose at the start of Monday trading amid escalating fears of Iranian and Houthi attacks on energy facilities and oil tankers in the region, with Brent crude up 0.53% to $90.50 a barrel and West Texas Intermediate up 0.62% to $81.19.",
-          "src_en": "CNBC Arabia"
+          "ar": "تصدّرت غرفة فندقية مطلة على النيل بقيمة 10.6 ألف دولار قائمة أسعار فنادق القاهرة، مع زيادة الأسعار بنسبة 30% ومعدلات إشغال تتجاوز 95% خلال ديسمبر.",
+          "src_ar": "العربية مصر والعربية بزنس",
+          "en": "A Nile-view hotel room priced at $10,600 topped the list of Cairo hotel prices, with prices up 30% and occupancy rates exceeding 95% during December.",
+          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
         },
         {
-          "ar": "باعت شركة IMI الفلبينية وحدتها في المملكة المتحدة مع استمرارها في ترشيد أصولها.",
-          "src_ar": "غلف نيوز",
-          "en": "The Philippines' IMI sold its UK unit as it continues asset rationalization.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قالت شركة Aspial Lifestyle في سنغافورة إن بيانات مستخدمي تطبيقها تعرضت للكشف في حادث سيبراني.",
-          "src_ar": "رويترز",
-          "en": "Singapore's Aspial Lifestyle said its app user data was exposed in a cyber incident.",
-          "src_en": "Reuters"
+          "ar": "ارتفعت أسعار الذهب في تعاملات اليوم إلى 3677 دولارا للأونصة، بعد تراجعها بنحو 1% في الجلسة السابقة، مع ترقب المستثمرين بيانات التضخم الأميركية هذا الأسبوع، وعلى رأسها مؤشر أسعار نفقات الاستهلاك الشخصي.",
+          "src_ar": "العربية بزنس",
+          "en": "Gold prices rose in today's trading to $3,677 an ounce, after falling by about 1% in the previous session, as investors awaited US inflation data this week, led by the personal consumption expenditures price index.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قلب باتريوتس تأخره بفارق 11 في الربع الرابع ليفاجئ ريفنز في دوري كرة القدم الأمريكية.",
+          "ar": "عاد أتالانتا مرتين في النتيجة ليتعادل مع نابولي ويزيد الضغط على المدرب أليغري.",
           "src_ar": "رويترز",
-          "en": "The Patriots rallied from 11 down in the fourth quarter to stun the Ravens in the NFL.",
+          "en": "Atalanta came back twice to draw with Napoli and increase the pressure on manager Allegri.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أصيب أليكس سينغلتون ومايك ماكغلينتشي، لاعبا برونكوس، في الكاحل خلال مباراة رايدرز.",
+          "src_ar": "رويترز",
+          "en": "Broncos linebacker Alex Singleton and right tackle Mike McGlinchey hurt their ankles against the Raiders.",
           "src_en": "Reuters"
         }
       ]
