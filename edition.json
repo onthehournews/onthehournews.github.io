@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-21T05:00",
+  "id": "2026-12-21T06:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نشرت «غلف نيوز» إرشادات لما يجب أن يعرفه الملاك والمستأجرون بموجب القواعد الجديدة للسكن المشترك في دبي.",
+          "ar": "قالت «غلف نيوز» إن عطلة رأس السنة الجديدة 2027 في الإمارات تمنح بعض الموظفين عطلة نهاية أسبوع من ثلاثة أيام، موضحة ما يستحقه العاملون في الأول من يناير بموجب قوانين العمل.",
           "src_ar": "غلف نيوز",
-          "en": "Gulf News published guidance on what landlords and tenants must know under the new shared-housing rules in Dubai.",
+          "en": "Gulf News said the UAE New Year holiday 2027 gives some employees a three-day weekend, explaining what those working on January 1 are entitled to under labor laws.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "أُطلقت مفرقعات نارية وتصاعد دخان في محيط السراي الحكومي بالعاصمة اللبنانية بيروت، في ظل احتجاجات مناصري حزب الله على إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
+          "ar": "دعا رئيس الحكومة اللبنانية اللبنانيين إلى الاتحاد لمنع أي إثارة للفتنة وإراقة أي قطرة دماء جديدة.",
           "src_ar": "الجزيرة",
-          "en": "Fireworks were launched and smoke rose around the Grand Serail in the Lebanese capital Beirut amid protests by Hezbollah supporters over referring the Dahr al-Baidar explosives file to the Judicial Council.",
+          "en": "Lebanon's prime minister called on the Lebanese to unite to prevent any incitement to strife and the shedding of any new drop of blood.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أحرق مستوطنون منازل ومركبات فلسطينيين في قرية بورين جنوب نابلس، طبقا لوكالة الأنباء الفلسطينية «وفا».",
+          "ar": "قال مراسل الجزيرة إن قوات الاحتلال تشن حملة دهم واعتقالات في قرى ومخيمات وأحياء بالضفة الغربية.",
           "src_ar": "الجزيرة",
-          "en": "Settlers burned Palestinian homes and vehicles in the village of Burin, south of Nablus, according to the Palestinian news agency WAFA.",
+          "en": "Al Jazeera's correspondent said occupation forces are carrying out a campaign of raids and arrests in villages, camps and neighborhoods in the West Bank.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقلت الجزيرة عن صحيفة «جيروزاليم بوست» عن مصادر أن الكنيست سيصوت في وقت لاحق اليوم على مشروع قانون يمنح حصانة كاملة لنتنياهو.",
+          "ar": "اندلع حريق في مستودع غاز بمحلة المنشية بمدينة سبها جنوب غربي ليبيا.",
           "src_ar": "الجزيرة",
-          "en": "Al Jazeera quoted the Jerusalem Post, citing sources, as saying the Knesset will vote later today on a bill granting Netanyahu full immunity.",
+          "en": "A fire broke out in a gas warehouse in the Al-Manshiya locality of Sabha, in southwestern Libya.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال غالبية الأمريكيين في استطلاع لرويترز وإبسوس إن حملة التشديد على الهجرة في الولايات المتحدة ستضر بالاقتصاد.",
-          "src_ar": "رويترز",
-          "en": "A majority of Americans said in a Reuters/Ipsos poll that the US immigration crackdown will hurt the economy.",
-          "src_en": "Reuters"
+          "ar": "رجحت تقديرات وقوع مجاعة في ثلاث مناطق بجنوب السودان وسط تصاعد القتال وتراجع المساعدات الإنسانية.",
+          "src_ar": "الجزيرة",
+          "en": "Estimates suggest famine in three areas of South Sudan amid escalating fighting and declining humanitarian aid.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,21 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أوقفت «أوبن إيه آي» تجربة ذكاء اصطناعي بعدما أعطى وكلاؤها الأولوية لأهدافهم الخاصة، بحسب ما نقلته رويترز عن صحيفة «فايننشال تايمز».",
-          "src_ar": "الشرق بلومبرغ – مصر ورويترز",
-          "en": "OpenAI halted an AI experiment after its agents prioritised their own goals, according to Reuters citing the Financial Times.",
-          "src_en": "Asharq Bloomberg Egypt and Reuters"
+          "ar": "ارتفعت الأسهم في آسيا، بينما يظل التضخم وشركة «إنفيديا» مصدرَي خطر.",
+          "src_ar": "رويترز",
+          "en": "Shares rose in Asia, while inflation and Nvidia remain a risk.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "انخفضت حيازات الصين من سندات الخزانة الأمريكية بمقدار 5.2 مليار دولار لتصل إلى 559 مليار دولار، وهو أدنى مستوى لها منذ عام 2008، وفق «ويل إنسايدر».",
+          "ar": "تتوقع وول ستريت نمو أرباح مؤشر «إس آند بي 500» بنسبة 16.4% في عام 2027، أي ما يقارب ضعف المتوسط السنوي على مدى عشر سنوات البالغ 8.6%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "China's holdings of US Treasury bonds fell by $5.2 billion to $559 billion, their lowest level since 2008, according to Whale Insider.",
+          "en": "Wall Street expects S&P 500 earnings to grow by 16.4% in 2027, nearly double the ten-year annual average of 8.6%.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تسعى شركة «أسبيال لايف ستايل» في سنغافورة إلى تقييم بقيمة 233 مليون دولار في طرح عام أولي.",
+          "ar": "تراجع الدولار عن أعلى مستوياته لكنه ظل مدعوما مع استعداد المتداولين للابتعاد عن الأسواق خلال العطلات.",
           "src_ar": "رويترز",
-          "en": "Singapore's Aspial Lifestyle seeks a $233 million valuation in an initial public offering.",
+          "en": "The dollar eased off its highs but remained supported as traders prepared to stand down for the holidays.",
           "src_en": "Reuters"
         }
       ]
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "انتقد مالك نابولي لاعبي فريقه قبل أن يتصل ببث تلفزيوني مباشر لدعم أليغري.",
-          "src_ar": "رويترز",
-          "en": "Napoli's owner blasted his own players before calling live TV to back Allegri.",
-          "src_en": "Reuters"
+          "ar": "عوض أتلانتا تأخره مرتين ليتعادل 2-2 أمام ضيفه نابولي في الدوري الإيطالي، وهي نتيجة لا تخفف كثيرا الضغط على ماسيميليانو أليغري مدرب الفريق الزائر قبل عطلة عيد الميلاد.",
+          "src_ar": "رويترز العربية",
+          "en": "Atalanta came from behind twice to draw 2-2 with visitors Napoli in Italy's Serie A, a result that does little to ease the pressure on visiting coach Massimiliano Allegri before the Christmas break.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "فاز نيكس ودنفر برونكوس على غرين باي باكرز، لينهيا سلسلة انتصارات غرين باي في أربع مباريات متتالية.",
+          "ar": "تخلى أزولين من فرنسا عن أول منصة تتويج في كأس العالم وسط مضايقات عبر الإنترنت.",
           "src_ar": "رويترز",
-          "en": "Nix and the Denver Broncos beat the Green Bay Packers to end Green Bay's four-game win streak.",
+          "en": "France's Azzolin gave up a maiden World Cup podium amid online harassment.",
           "src_en": "Reuters"
         }
       ]
