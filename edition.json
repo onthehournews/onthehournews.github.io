@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-21T10:00",
+  "id": "2026-12-21T11:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الخارجية الأميركي ماركو روبيو إن واشنطن ليست قريبة من التوصل إلى حل بشأن الحرب مع إيران، وإن الأسواق بدأت تتكيف مع التغيرات في الشرق الأوسط، فيما قالت هيئة عمليات التجارة البحرية البريطانية إن الولايات المتحدة ساعدت أكثر من 100 سفينة على عبور مضيق هرمز خلال 72 ساعة، رغم بقاء الحركة دون المتوسط التاريخي البالغ نحو 138 سفينة يوميا قبل الحرب.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US Secretary of State Marco Rubio said Washington is not close to reaching a solution regarding the war with Iran and that markets have begun adapting to changes in the Middle East, while UK Maritime Trade Operations said the United States helped more than 100 ships transit the Strait of Hormuz in 72 hours, though traffic remains below the historical average of about 138 ships a day before the war.",
-          "src_en": "CNBC Arabia"
+          "ar": "تعلن مصر اليوم عن كشف أثري مهم في سقارة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt announces today an important archaeological discovery in Saqqara.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تعاملت شرطة أبوظبي مع حادث مروري بين مركبات عدة على شارع الشيخ خليفة بن زايد قبل جزيرة رمحان صباح الاثنين، وحوّلت حركة السير من مجمع جسور ياس باتجاه شاطئ الراحة ودعت السائقين إلى الحذر واستخدام طرق بديلة.",
-          "src_ar": "الإمارات اليوم وغلف نيوز",
-          "en": "Abu Dhabi Police responded to a multi-vehicle traffic accident on Sheikh Khalifa bin Zayed Street before Ramhan Island on Monday morning, diverted traffic from the Yas Bridges complex toward Al Raha Beach and urged drivers to exercise caution and use alternative routes.",
-          "src_en": "Emirates Today and Gulf News"
+          "ar": "قال جاريد كوشنر، المبعوث الخاص للرئيس الأميركي، إن واشنطن تريد ضمان ألا يشكل قطاع غزة تهديدا لإسرائيل مجددا وأن يتمكن الفلسطينيون من بناء مستقبل أفضل.",
+          "src_ar": "الجزيرة",
+          "en": "Jared Kushner, the US president's special envoy, said Washington wants to ensure the Gaza Strip does not pose a threat to Israel again and that Palestinians can build a better future.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت كوريا الجنوبية إنها لم تعقد أي محادثات مع الولايات المتحدة بشأن سحب القوات الأميركية أو خفض أعدادها.",
+          "ar": "أعربت الإمارات عن تضامنها مع الإكوادور جراء الفيضانات.",
+          "src_ar": "وام",
+          "en": "The UAE expressed its solidarity with Ecuador over the floods.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "أعلنت وزارة التعليم في حكومة الوحدة الوطنية الليبية استمرار الدراسة بجميع المدارس والمرافق التعليمية التابعة لها في طرابلس الكبرى، ودعت أولياء الأمور إلى إرسال أبنائهم إلى مدارسهم.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Libya's Government of National Unity education ministry announced that classes would continue at all its schools and educational facilities in Greater Tripoli, and urged parents to send their children to school.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "يبدأ اليوم الاثنين إضراب وطني للأطباء الشبان في تونس لمدة يومين احتجاجا على ظروف العمل والتكوين الطبي وعدم تنفيذ اتفاقات سابقة مع السلطات، ويشمل وقف الأنشطة الأكاديمية والاستشفائية في جميع كليات الطب والمستشفيات باستثناء أقسام الطوارئ والمناوبات الطبية.",
+          "src_ar": "الجزيرة",
+          "en": "A two-day national strike by young doctors in Tunisia begins today, Monday, in protest at working conditions, medical training and the non-implementation of previous agreements with the authorities, covering a halt to academic and hospital activities at all medical faculties and hospitals except emergency departments and medical on-call shifts.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أسفر حريق داخل سكن جامعي للطالبات في مدينة حماة السورية عن إصابة 50 طالبة بحالات اختناق.",
+          "src_ar": "الجزيرة",
+          "en": "A fire inside a female students' university dormitory in the Syrian city of Hama left 50 students suffering from suffocation.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "توفي فرانكي فالي، المغني الرئيسي في فرقة فور سيزونز، عن عمر 92 عاما، بحسب فريقه.",
           "src_ar": "رويترز",
-          "en": "South Korea said it has held no talks with the United States on withdrawing or reducing US troop numbers.",
+          "en": "Frankie Valli, the lead singer of the Four Seasons, has died at age 92, his team said.",
           "src_en": "Reuters"
-        },
-        {
-          "ar": "أُنقذ 20 شخصا من الفيضانات في مدينة فينتيميليا الإيطالية.",
-          "src_ar": "الجزيرة",
-          "en": "Twenty people were rescued from floods in the Italian city of Ventimiglia.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أنقذ الدفاع المدني العراقي خمسة أشخاص من عائلة واحدة بعد انهيار منزلهم في العاصمة بغداد.",
-          "src_ar": "الجزيرة",
-          "en": "Iraqi Civil Defence rescued five people from one family after their home collapsed in the capital, Baghdad.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,40 +60,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تستقبل مصر 190 شحنة من الغاز الطبيعي المسال في عام 2027.",
-          "src_ar": "العربية مصر والعربية بزنس",
-          "en": "Egypt will receive 190 liquefied natural gas cargoes in 2027.",
-          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
+          "ar": "تراجعت الأسهم الهندية مع ضغط ارتفاع أسعار النفط الخام بسبب مخاوف الإمدادات على معنويات المستثمرين، وتتبع السوق الأوسع خسائر شركتي ريلاينس إندستريز وإتش دي إف سي بنك.",
+          "src_ar": "رويترز",
+          "en": "Indian shares fell as higher crude prices on supply concerns weighed on sentiment, with the broader market tracking losses in heavyweights Reliance Industries and HDFC Bank.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "تصدّرت غرفة فندقية مطلة على النيل بقيمة 10.6 ألف دولار قائمة أسعار فنادق القاهرة، مع زيادة الأسعار بنسبة 30% ومعدلات إشغال تتجاوز 95% خلال ديسمبر.",
-          "src_ar": "العربية مصر والعربية بزنس",
-          "en": "A Nile-view hotel room priced at $10,600 topped the list of Cairo hotel prices, with prices up 30% and occupancy rates exceeding 95% during December.",
-          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
-        },
-        {
-          "ar": "ارتفعت أسعار الذهب في تعاملات اليوم إلى 3677 دولارا للأونصة، بعد تراجعها بنحو 1% في الجلسة السابقة، مع ترقب المستثمرين بيانات التضخم الأميركية هذا الأسبوع، وعلى رأسها مؤشر أسعار نفقات الاستهلاك الشخصي.",
+          "ar": "انضمت أنثروبيك، المالكة لنموذج الذكاء الاصطناعي كلود، رسميا إلى مؤشر ناسداك 100.",
           "src_ar": "العربية بزنس",
-          "en": "Gold prices rose in today's trading to $3,677 an ounce, after falling by about 1% in the previous session, as investors awaited US inflation data this week, led by the personal consumption expenditures price index.",
+          "en": "Anthropic, owner of the Claude artificial intelligence model, has officially joined the Nasdaq-100 index.",
           "src_en": "Al Arabiya Business"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "عاد أتالانتا مرتين في النتيجة ليتعادل مع نابولي ويزيد الضغط على المدرب أليغري.",
-          "src_ar": "رويترز",
-          "en": "Atalanta came back twice to draw with Napoli and increase the pressure on manager Allegri.",
-          "src_en": "Reuters"
         },
         {
-          "ar": "أصيب أليكس سينغلتون ومايك ماكغلينتشي، لاعبا برونكوس، في الكاحل خلال مباراة رايدرز.",
-          "src_ar": "رويترز",
-          "en": "Broncos linebacker Alex Singleton and right tackle Mike McGlinchey hurt their ankles against the Raiders.",
-          "src_en": "Reuters"
+          "ar": "أعلن سوق دبي المالي إنجاز المراجعة الدورية لمؤشرات السوق، وحذف شركة إعمار للتطوير من المؤشر العام والمؤشر الإسلامي ومؤشر قطاع العقارات، وشركة يونيكاي للأغذية من المؤشر الإسلامي، ويسري القرار اعتبارا من اليوم 21 ديسمبر 2026.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Dubai Financial Market announced the completion of its periodic index review, removing Emaar Development from the general index, the Islamic index and the real estate sector index, and Unikai Foods from the Islamic index, effective today, 21 December 2026.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
