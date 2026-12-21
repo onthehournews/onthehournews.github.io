@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-21T23:00",
+  "id": "2026-12-22T00:00",
   "date": {
-    "ar": "الاثنين 21 ديسمبر 2026",
-    "en": "Monday 21 December 2026"
+    "ar": "الثلاثاء 22 ديسمبر 2026",
+    "en": "Tuesday 22 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "استقبلت الأكاديمية العسكرية المصرية دفعة جديدة من الطلبة المقبولين بالأكاديمية والكليات العسكرية بعد اجتيازهم مرحلة الاختبارات.",
-          "en": "The Egyptian Military Academy received a new batch of students admitted to the academy and military colleges after passing the testing phase.",
+          "ar": "قال وزير الخارجية المصري بدر عبد العاطي إن مصر تنسق مع واشنطن لإدخال 600 شاحنة مساعدات يوميا إلى قطاع غزة.",
+          "en": "Egyptian Foreign Minister Badr Abdelatty said Egypt is coordinating with Washington to bring 600 aid trucks a day into the Gaza Strip.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ضبطت مصر شحنة مخدرات ضخمة تزن طنا ونصف الطن قبل توزيعها في البلاد.",
-          "en": "Egypt seized a huge drug shipment weighing one and a half tonnes before it was distributed in the country.",
+          "ar": "أعلنت الهيئة العامة للأرصاد الجوية في مصر استمرار ارتفاع درجات الحرارة على أغلب أنحاء البلاد من الأربعاء 23 ديسمبر حتى الأحد 27 ديسمبر، ليسود طقس معتدل إلى دافئ نهارا وبارد إلى شديد البرودة ليلا وفي الصباح الباكر.",
+          "en": "Egypt's Meteorological Authority announced that temperatures will remain high across most of the country from Wednesday 23 December to Sunday 27 December, with mild to warm weather by day and cold to very cold weather at night and in the early morning.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت وسائل إعلام رسمية نقلا عن مسؤول محلي إن الانفجار الذي وقع يوم الأحد قرب العاصمة الإيرانية طهران كان مرتبطا بأسباب أمنية، وإن القتيلين كانا يعملان لدى شركة خاصة في مجال العلوم.",
-          "en": "State media quoted a local official as saying the explosion that occurred on Sunday near the Iranian capital Tehran was linked to security reasons, and that the two people killed worked for a private science company.",
-          "src_ar": "رويترز العربية",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أدانت دولة الإمارات بشدة هجوم جماعة الحوثي على ميناء جازان.",
-          "en": "The UAE strongly condemned the Houthi group's attack on Jazan port.",
-          "src_ar": "وام والإمارات اليوم",
-          "src_en": "WAM and Emirates Today"
-        },
-        {
-          "ar": "هنأ الشيخ عبدالله بن زايد هاتفيا وزيرة خارجية السويد، وبحث معها تعزيز العلاقات الثنائية بين البلدين.",
-          "en": "Sheikh Abdullah bin Zayed congratulated Sweden's foreign minister by phone and discussed with her strengthening bilateral relations between the two countries.",
-          "src_ar": "وام",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "قلصت الطائرات المسيرة زمن نقل عينات الدم في أبوظبي بنسبة 90%، بما يمهد لتشخيص أسرع وحلول أذكى للتنقل في الرعاية الصحية.",
-          "en": "Drones have slashed blood sample transport time in Abu Dhabi by 90%, paving the way for faster diagnostics and smarter healthcare mobility solutions.",
+          "ar": "أبرزت البعثة الإماراتية الرابعة إلى القارة القطبية الجنوبية التزام دولة الإمارات ببحوث المناخ والابتكار العلمي والتعاون الدولي.",
+          "en": "The UAE's fourth Antarctic expedition highlighted its commitment to climate research, scientific innovation and international collaboration.",
           "src_ar": "غلف نيوز",
           "src_en": "Gulf News"
         },
         {
-          "ar": "انتُشل جثمانا طفلين بعد غرقهما في حادثين منفصلين في إندونيسيا، بعدما جرفتهما مياه الأنهار.",
-          "en": "The bodies of two children were recovered after they drowned in two separate incidents in Indonesia, after being swept away by river waters.",
+          "ar": "حل صدام حفتر محل والده القائد العسكري خليفة حفتر في قيادة قوات شرق ليبيا (الجيش الوطني الليبي) المتمركزة في شرق البلاد.",
+          "en": "Saddam Haftar has succeeded his father, military commander Khalifa Haftar, in leading the eastern Libya forces (the Libyan National Army) based in the east of the country.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قالت حماس إن المعطيات الميدانية تكشف ارتفاع خروقات وقف إطلاق النار بنسبة 39% ونسف المنازل بنسبة 147% في عهد آيزنكوت.",
+          "en": "Hamas said field data shows ceasefire violations rising by 39% and house demolitions by 147% under Eisenkot.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تعهد المدير التنفيذي لبرنامج الأغذية العالمي لوك ليندبرج ببذل كل ما في وسعه لمنع حدوث مجاعة في جنوب السودان، بعد تحذير خبراء أمن غذائي مدعومين من الأمم المتحدة من أن مناطق في البلاد قد تتعرض للمجاعة في أي وقت حتى نهاية مارس.",
+          "en": "World Food Programme Executive Director Luke Lindberg pledged to do everything in his power to prevent famine in South Sudan, after UN-backed food security experts warned that areas of the country could face famine at any time until the end of March.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -60,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت أسعار الغاز الطبيعي في الأسواق الأوروبية بنسبة 7% خلال تعاملات الاثنين، لتسجل أدنى مستوياتها في نحو 16 أسبوعا، مع انخفاض الطلب نتيجة اعتدال درجات الحرارة وتباطؤ وتيرة السحب من مرافق التخزين.",
-          "en": "Natural gas prices in European markets fell by 7% during Monday trading, recording their lowest levels in about 16 weeks, as demand fell due to mild temperatures and a slower pace of withdrawals from storage facilities.",
+          "ar": "تتابع وزارة البترول والثروة المعدنية المصرية مع شركات إيني الإيطالية وشيفرون الأمريكية وبي بي البريطانية تسريع تنمية اكتشافات الغاز الطبيعي في البحر المتوسط والتعجيل بربطها بالإنتاج المحلي، بما يسهم في زيادة الإنتاج وخفض فاتورة الاستيراد.",
+          "en": "Egypt's Ministry of Petroleum and Mineral Resources is following up with Italy's Eni, America's Chevron and Britain's BP on accelerating development of natural gas discoveries in the Mediterranean and speeding their connection to local production, helping raise output and cut the import bill.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "استقبلت مطارات المغرب أكثر من 36 مليون مسافر خلال الأشهر الأحد عشر الأولى من عام 2026، بارتفاع نسبته 8.71% مقارنة بالفترة ذاتها من العام الماضي، وفق مطارات المغرب.",
+          "en": "Morocco's airports received more than 36 million passengers during the first 11 months of 2026, up 8.71% compared with the same period last year, according to Morocco Airports.",
           "src_ar": "سي إن بي سي عربية",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "يستحوذ المقرض الأميركي كابيتال وان على موقع كارز دوت كوم في صفقة لتمويل السيارات بقيمة 993 مليون دولار.",
-          "en": "US lender Capital One is to buy Cars.com in a $993 million auto-finance deal.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "ارتفعت السيولة المحلية في قطر بنسبة 1.5% على أساس شهري خلال نوفمبر 2026 لتصل إلى نحو 775 مليار ريال، بزيادة شهرية بلغت 11.1 مليار ريال عن أكتوبر، وفق بيانات مصرف قطر المركزي.",
+          "en": "Domestic liquidity in Qatar rose by 1.5% month on month during November 2026 to about 775 billion riyals, a monthly increase of 11.1 billion riyals from October, according to Qatar Central Bank data.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,8 +78,8 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تقدم الشباب على اتحاد جدة بثلاثة أهداف لهدفين في الشوط الأول من مباراتهما بالدوري السعودي، بعدما شهد الشوط خمسة أهداف.",
-          "en": "Al Shabab led Al Ittihad Jeddah 3-2 in the first half of their Saudi league match, after five goals were scored in the half.",
+          "ar": "ودع ميشيل يانكون النادي الأهلي.",
+          "en": "Michel Yankon bid farewell to Al Ahly.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
         }
