@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-21T06:00",
+  "id": "2026-12-21T07:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قالت «غلف نيوز» إن عطلة رأس السنة الجديدة 2027 في الإمارات تمنح بعض الموظفين عطلة نهاية أسبوع من ثلاثة أيام، موضحة ما يستحقه العاملون في الأول من يناير بموجب قوانين العمل.",
+          "ar": "قال رئيس منظمة التعبئة الإيرانية «الباسيج» إن اغتيال علماء إيران لن يوقف مسيرة التقدم العلمي في البلاد.",
+          "src_ar": "الجزيرة",
+          "en": "The head of Iran's Basij mobilisation organisation said assassinating Iran's scientists will not stop the country's scientific progress.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "توقعت «غلف نيوز» أمطارا خفيفة وانخفاضا في درجات الحرارة ورياحا تصل سرعتها إلى 45 كيلومترا في الساعة في أنحاء الإمارات، مع ارتفاع الرطوبة في المناطق الداخلية واضطراب البحر قرب السواحل.",
           "src_ar": "غلف نيوز",
-          "en": "Gulf News said the UAE New Year holiday 2027 gives some employees a three-day weekend, explaining what those working on January 1 are entitled to under labor laws.",
+          "en": "Gulf News forecast light rain, cooler temperatures and winds reaching 45km/h across the UAE, with humidity rising inland and rough seas in coastal areas.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "دعا رئيس الحكومة اللبنانية اللبنانيين إلى الاتحاد لمنع أي إثارة للفتنة وإراقة أي قطرة دماء جديدة.",
+          "ar": "عرضت «غلف نيوز» 15 تغييرا رئيسيا في قوانين الإمارات لعام 2027، من قواعد قيادة جديدة إلى قيود على وسائل التواصل الاجتماعي للأطفال.",
+          "src_ar": "غلف نيوز",
+          "en": "Gulf News set out 15 major changes in UAE laws for 2027, from new driving rules to social media restrictions for kids.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "سحب ائتلاف الجبهة الوطنية الماليزي الحاكم الثقة من رئيس الوزراء أنور إبراهيم، وسيستقيل الوزراء التابعون له، بحسب رويترز.",
           "src_ar": "الجزيرة",
-          "en": "Lebanon's prime minister called on the Lebanese to unite to prevent any incitement to strife and the shedding of any new drop of blood.",
+          "en": "Malaysia's ruling National Front coalition withdrew confidence from Prime Minister Anwar Ibrahim, and its ministers will resign, according to Reuters.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مراسل الجزيرة إن قوات الاحتلال تشن حملة دهم واعتقالات في قرى ومخيمات وأحياء بالضفة الغربية.",
-          "src_ar": "الجزيرة",
-          "en": "Al Jazeera's correspondent said occupation forces are carrying out a campaign of raids and arrests in villages, camps and neighborhoods in the West Bank.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "اندلع حريق في مستودع غاز بمحلة المنشية بمدينة سبها جنوب غربي ليبيا.",
-          "src_ar": "الجزيرة",
-          "en": "A fire broke out in a gas warehouse in the Al-Manshiya locality of Sabha, in southwestern Libya.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رجحت تقديرات وقوع مجاعة في ثلاث مناطق بجنوب السودان وسط تصاعد القتال وتراجع المساعدات الإنسانية.",
-          "src_ar": "الجزيرة",
-          "en": "Estimates suggest famine in three areas of South Sudan amid escalating fighting and declining humanitarian aid.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلنت «الإمارات اليوم» وفاة «الرجل الأكثر تعرضا للقتل في هوليوود».",
+          "src_ar": "الإمارات اليوم",
+          "en": "Emirates Today announced the death of \"the most killed man in Hollywood\".",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -48,21 +48,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفعت الأسهم في آسيا، بينما يظل التضخم وشركة «إنفيديا» مصدرَي خطر.",
-          "src_ar": "رويترز",
-          "en": "Shares rose in Asia, while inflation and Nvidia remain a risk.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "تتوقع وول ستريت نمو أرباح مؤشر «إس آند بي 500» بنسبة 16.4% في عام 2027، أي ما يقارب ضعف المتوسط السنوي على مدى عشر سنوات البالغ 8.6%.",
+          "ar": "قال وزير الخزانة الأميركي سكوت بيسنت إن النظام الإيراني أمضى عقودا يعطي الأولوية لطموحاته النووية وحروبه بالوكالة على حساب الاحتياجات الأساسية لشعبه، وإن الشعب الإيراني يدفع الآن ثمن فساد النظام وسوء إدارته وسط إغلاق المدارس وانقطاع الكهرباء وأزمة غاز.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Wall Street expects S&P 500 earnings to grow by 16.4% in 2027, nearly double the ten-year annual average of 8.6%.",
+          "en": "US Treasury Secretary Scott Bessent said the Iranian regime spent decades prioritising its nuclear ambitions and proxy wars over its people's basic needs, and that Iranians are now paying the price of the regime's corruption and mismanagement amid school closures, power cuts and a gas crisis.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تراجع الدولار عن أعلى مستوياته لكنه ظل مدعوما مع استعداد المتداولين للابتعاد عن الأسواق خلال العطلات.",
+          "ar": "أبلغت شركة «يوروستار» عن حادث أمن بيانات يتعلق بتطبيق أحد الموردين.",
           "src_ar": "رويترز",
-          "en": "The dollar eased off its highs but remained supported as traders prepared to stand down for the holidays.",
+          "en": "Eurostar reported a data security incident involving a supplier app.",
           "src_en": "Reuters"
         }
       ]
@@ -72,15 +66,21 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عوض أتلانتا تأخره مرتين ليتعادل 2-2 أمام ضيفه نابولي في الدوري الإيطالي، وهي نتيجة لا تخفف كثيرا الضغط على ماسيميليانو أليغري مدرب الفريق الزائر قبل عطلة عيد الميلاد.",
-          "src_ar": "رويترز العربية",
-          "en": "Atalanta came from behind twice to draw 2-2 with visitors Napoli in Italy's Serie A, a result that does little to ease the pressure on visiting coach Massimiliano Allegri before the Christmas break.",
-          "src_en": "Reuters Arabic"
+          "ar": "أقال إبسويتش مدربه أونيل بعد هزيمة ثقيلة أمام برايتون.",
+          "src_ar": "رويترز",
+          "en": "Ipswich sacked manager O'Neil after a heavy defeat by Brighton.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "تخلى أزولين من فرنسا عن أول منصة تتويج في كأس العالم وسط مضايقات عبر الإنترنت.",
+          "ar": "سجل كيلين مور، مدرب سينتس، رقما قياسيا في دوري كرة القدم الأميركية بتأخر فريقه في المباراة الحادية والثلاثين على التوالي.",
           "src_ar": "رويترز",
-          "en": "France's Azzolin gave up a maiden World Cup podium amid online harassment.",
+          "en": "Saints coach Kellen Moore set an NFL record by trailing in a 31st straight game.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أفادت تقارير بأن مدربي نيكس وطاقمه تسلموا أخيرا خواتم البطولة.",
+          "src_ar": "رويترز",
+          "en": "Reports said the Knicks' coaches and staff finally received their championship rings.",
           "src_en": "Reuters"
         }
       ]
