@@ -1,39 +1,51 @@
 {
-  "id": "2026-12-21T14:00",
+  "id": "2026-12-21T15:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وفاة الفنان الكبير محمد منير عن عمر ناهز 72 عاماً، بعد صراع مع المرض.",
-          "src_ar": "سكاي نيوز عربية والعربية مصر",
-          "en": "The great artist Mohamed Mounir has died aged 72, after a battle with illness.",
-          "src_en": "Sky News Arabia and Al Arabiya Egypt"
+          "ar": "نعت حكومة مصر الفنان محمد منير، وقالت إن «حدوتة مصرية» نقلت التراث النوبي إلى العالم.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's government mourned artist Mohamed Mounir, saying 'Hadouta Masriya' carried Nubian heritage to the world.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أصدر حاكم الشارقة قانونا لتنظيم الممتلكات المفقودة والمهجورة، بما يضمن إجراءات واضحة للإبلاغ عنها والتعامل معها ومكافأة الأمانة في الإمارة.",
-          "src_ar": "غلف نيوز",
-          "en": "The Ruler of Sharjah enacted a law to regulate lost and abandoned property, ensuring clear procedures for reporting and handling it and rewarding honesty in the emirate.",
-          "src_en": "Gulf News"
+          "ar": "بحث الرئيس المصري عبد الفتاح السيسي مع آيزنكوت مستجدات غزة وموقف مصر الداعي للسلام.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian President Abdel Fattah el-Sisi discussed Gaza developments and Egypt's pro-peace position with Eisenkot.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "استقبل سلطان عمان رئيس وزراء باكستان في قصر البركة.",
-          "src_ar": "مركز الأخبار العماني",
-          "en": "The Sultan of Oman received Pakistan's prime minister at Al Baraka Palace.",
-          "src_en": "Oman News Center"
+          "ar": "قال وزير الخارجية الإيراني عباس عراقجي إن إيران مستعدة لأي اتفاق عادل يضمن حقوقها ويرفع العقوبات، وإنها لا تريد تصعيدا أو حربا.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Iranian Foreign Minister Abbas Araghchi said Iran is ready for any fair agreement that guarantees its rights and lifts sanctions, and that it does not want escalation or war.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "عززت شركات الدفاع الأوروبية إجراءاتها الأمنية، بالاستعانة بحراس شخصيين وهواتف مخصصة، في مواجهة التهديد الروسي.",
-          "src_ar": "رويترز",
-          "en": "European defence firms have stepped up security measures, using bodyguards and burner phones, over the Russian threat.",
-          "src_en": "Reuters"
+          "ar": "أطلق الشيخ حمدان بن محمد مبادرة «مخيمات أهل دبي» للحفاظ على التراث الإماراتي وتعزيز الروابط الأسرية وترسيخ الهوية الوطنية عبر التعلم التجريبي.",
+          "src_ar": "غلف نيوز والمكتب الإعلامي لحكومة دبي والإمارات اليوم",
+          "en": "Sheikh Hamdan bin Mohammed launched the Ahl Dubai Camps initiative to preserve Emirati heritage, strengthen family bonds and instill national identity through experiential learning.",
+          "src_en": "Gulf News, Dubai Media Office and Emirates Today"
+        },
+        {
+          "ar": "عيّنت إسرائيل سفيرا جديدا لدى الإمارات.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Israel appointed a new ambassador to the UAE.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "اتفقت روسيا وأوكرانيا على عقد جولة محادثات جديدة في إسطنبول.",
+          "src_ar": "الجزيرة",
+          "en": "Russia and Ukraine agreed to hold a new round of talks in Istanbul.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,28 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تعاقدت الديار القطرية مع شركة اتحاد المقاولين لتنفيذ أعمال بمشروع سيتي جيت شرق القاهرة بقيمة 10.22 مليار جنيه، تشمل 629 فيلا سكنية على مساحة 556,817 مترا مربعا وحديقة رياضية وترفيهية على مساحة 92,603 أمتار مربعة.",
+          "ar": "تراجع سعر الدولار في مصر مقابل الجنيه خلال تعاملات الاثنين، وسجل أعلى سعر لدى بنك «إتش إس بي سي» عند 54.09 جنيه للشراء و54.19 جنيه للبيع، فيما سجل أقل سعر لدى البنك العقاري المصري عند 53.80 جنيه للشراء و53.90 جنيه للبيع.",
+          "src_ar": "العربية مصر",
+          "en": "The dollar fell against the Egyptian pound in Monday trading, with the highest rate at HSBC at 54.09 pounds for buying and 54.19 for selling, and the lowest at the Egyptian Arab Land Bank at 53.80 pounds for buying and 53.90 for selling.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "فرضت مصر قيودا على منشآت سياحية مخالفة في الأقصر وأسوان والبحر الأحمر والغردقة.",
           "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Qatari Diar contracted Consolidated Contractors Company to carry out works at the City Gate project in east Cairo worth 10.22 billion Egyptian pounds, including 629 residential villas over 556,817 square metres and a sports and leisure park over 92,603 square metres.",
+          "en": "Egypt imposed restrictions on violating tourism establishments in Luxor, Aswan, the Red Sea and Hurghada.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "توقع تقرير لمجموعة بوسطن الاستشارية نمو صافي الثروات في السعودية إلى 4.4 تريليون دولار في عام 2030.",
-          "src_ar": "العربية بزنس",
-          "en": "A BCG report forecast that net wealth in Saudi Arabia would grow to $4.4 trillion in 2030.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "تراجعت أسعار الغاز الطبيعي الأوروبي بأكثر من 5% إلى أقل من 68 يورو لكل ميغاواط/ساعة، مقتربة من أدنى مستوياتها في ثلاثة أشهر ونصف، مع وصول شحنات قياسية من الغاز الطبيعي المسال، معظمها من الولايات المتحدة، وضعف الطلب في آسيا.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "European natural gas prices fell by more than 5% to below 68 euros per megawatt-hour, approaching their lowest levels in three and a half months, amid record liquefied natural gas shipments, mostly from the United States, and weak demand in Asia.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "حثت وزارة التجارة الماليزية مشغلي مراكز البيانات في البلاد على التحقق من عملائهم وشركائهم التجاريين للتأكد من عدم ارتباطهم بالكيانات المدرجة حديثا على القائمة السوداء التجارية الأميركية، ونصحت بعدم إبرام عقود جديدة معهم.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Malaysia's trade ministry urged the country's data centre operators to verify their customers and business partners to ensure they are not linked to entities newly placed on the US trade blacklist, and advised against signing new contracts with them.",
-          "src_en": "CNBC Arabia"
+          "ar": "ارتفع معدل التضخم السنوي لأسعار المستهلكين في المغرب إلى 2.9% في نوفمبر على أساس سنوي.",
+          "src_ar": "رويترز",
+          "en": "Morocco's annual consumer price inflation rose to 2.9% in November year on year.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال أحمد دياب إن الدوري أصبح له الآن موعد معلن لبدايته ونهايته وجدول منتظم وحضور جماهيري.",
+          "ar": "نعى في الجول الفنان محمد منير، مستذكرا اختياره في نوفمبر 2025 سفيرا للجنة الأولمبية المصرية وتقليده قلادة العظماء الأولمبية تقديرا لمسيرته.",
           "src_ar": "في الجول",
-          "en": "Ahmed Diab said the league now has an announced start and end date, a regular schedule and fan attendance.",
+          "en": "FilGoal mourned artist Mohamed Mounir, recalling his selection in November 2025 as ambassador of the Egyptian Olympic Committee and his award of the Olympic Greats necklace in appreciation of his career.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "ينتقل الملاكم الياباني إينوي إلى وزن الريشة لمواجهة كارينغتون.",
-          "src_ar": "رويترز",
-          "en": "Japan's Inoue is stepping up to featherweight to fight Carrington.",
-          "src_en": "Reuters"
         }
       ]
     }
