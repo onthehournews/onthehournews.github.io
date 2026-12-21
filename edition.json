@@ -1,44 +1,50 @@
 {
-  "id": "2026-12-21T07:00",
+  "id": "2026-12-21T08:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال رئيس منظمة التعبئة الإيرانية «الباسيج» إن اغتيال علماء إيران لن يوقف مسيرة التقدم العلمي في البلاد.",
+          "ar": "قال ترمب إن عمليات التصويت عبر البريد وأمورا كثيرة أخرى باتت خارج السيطرة وإن انتخاباتنا مزورة.",
           "src_ar": "الجزيرة",
-          "en": "The head of Iran's Basij mobilisation organisation said assassinating Iran's scientists will not stop the country's scientific progress.",
+          "en": "Trump said mail-in voting operations and many other things have got out of control and our elections are rigged.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "توقعت «غلف نيوز» أمطارا خفيفة وانخفاضا في درجات الحرارة ورياحا تصل سرعتها إلى 45 كيلومترا في الساعة في أنحاء الإمارات، مع ارتفاع الرطوبة في المناطق الداخلية واضطراب البحر قرب السواحل.",
-          "src_ar": "غلف نيوز",
-          "en": "Gulf News forecast light rain, cooler temperatures and winds reaching 45km/h across the UAE, with humidity rising inland and rough seas in coastal areas.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "عرضت «غلف نيوز» 15 تغييرا رئيسيا في قوانين الإمارات لعام 2027، من قواعد قيادة جديدة إلى قيود على وسائل التواصل الاجتماعي للأطفال.",
-          "src_ar": "غلف نيوز",
-          "en": "Gulf News set out 15 major changes in UAE laws for 2027, from new driving rules to social media restrictions for kids.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "سحب ائتلاف الجبهة الوطنية الماليزي الحاكم الثقة من رئيس الوزراء أنور إبراهيم، وسيستقيل الوزراء التابعون له، بحسب رويترز.",
-          "src_ar": "الجزيرة",
-          "en": "Malaysia's ruling National Front coalition withdrew confidence from Prime Minister Anwar Ibrahim, and its ministers will resign, according to Reuters.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أعلنت «الإمارات اليوم» وفاة «الرجل الأكثر تعرضا للقتل في هوليوود».",
+          "ar": "ضمّت قائمة خريجي جامعة الشارقة وخريجاتها مواطنين ومقيمين.",
           "src_ar": "الإمارات اليوم",
-          "en": "Emirates Today announced the death of \"the most killed man in Hollywood\".",
+          "en": "The University of Sharjah's list of male and female graduates included citizens and residents.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "يقطّر صانع عطور الحلم الإماراتي الفاخر، إذ تفوح رائحة «زمن الطيبين» في أسواق العالم.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A perfumer is distilling the luxurious Emirati dream, as the scent of \"Zaman Al Tayebeen\" spreads through world markets.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "يسعى حزب عوامي المحظور إلى إعادة زعيمته الشيخة حسينة إلى بنغلاديش.",
+          "src_ar": "الجزيرة",
+          "en": "The banned Awami League is seeking to return its leader Sheikh Hasina to Bangladesh.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رشّح الرئيس ماركوس السيناتور المخضرم تيتو سوتو لمنصب نائب الرئيس بعد عزل سارة دوتيرتي، في تحول سياسي كبير في الفلبين.",
+          "src_ar": "غلف نيوز",
+          "en": "President Marcos nominated veteran Senator Tito Sotto as vice president after Sara Duterte's impeachment, marking a major political shift in the Philippines.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "جمّد الصقيع باب طائرة في تركيا وحبس الركاب داخلها.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Frost froze an aeroplane door in Turkey and trapped the passengers inside.",
           "src_en": "Emirates Today"
         }
       ]
@@ -48,15 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال وزير الخزانة الأميركي سكوت بيسنت إن النظام الإيراني أمضى عقودا يعطي الأولوية لطموحاته النووية وحروبه بالوكالة على حساب الاحتياجات الأساسية لشعبه، وإن الشعب الإيراني يدفع الآن ثمن فساد النظام وسوء إدارته وسط إغلاق المدارس وانقطاع الكهرباء وأزمة غاز.",
+          "ar": "كشفت أحدث بيانات الاتحاد الوطني للأعمال المستقلة أن الشركات الصغيرة في الولايات المتحدة تواجه ضغوطا متزايدة، إذ تصدّر نقص العمالة وضعف جودتها التحديات بنسبة 26% مقتربا من أعلى مستوياته التاريخية، بينما شكّل التضخم عائقا أساسيا لدى 20% من الشركات، وارتفع ضعف المبيعات للشهر الثالث تواليا إلى 11% وهو الأعلى منذ عام 2021.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "US Treasury Secretary Scott Bessent said the Iranian regime spent decades prioritising its nuclear ambitions and proxy wars over its people's basic needs, and that Iranians are now paying the price of the regime's corruption and mismanagement amid school closures, power cuts and a gas crisis.",
+          "en": "The latest National Federation of Independent Business data showed small businesses in the United States face mounting pressures, with labour shortages and poor labour quality the biggest challenge at 26%, near historic highs, inflation a key obstacle for 20% of companies, and weak sales rising for a third straight month to 11%, the highest since 2021.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أبلغت شركة «يوروستار» عن حادث أمن بيانات يتعلق بتطبيق أحد الموردين.",
+          "ar": "أظهر إعلان أن الشركة التابعة لبرنود ريكار في الهند تقدمت سرا بملف لطرح عام أولي.",
           "src_ar": "رويترز",
-          "en": "Eurostar reported a data security incident involving a supplier app.",
+          "en": "Pernod Ricard's Indian subsidiary confidentially filed for an initial public offering, an advertisement showed.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "دعا تعليق مستثمري الأسهم الآسيوية إلى جعل تقليص مخاطر التركّز قرارهم للعام الجديد.",
+          "src_ar": "رويترز",
+          "en": "A commentary urged Asian equity investors to make cutting concentration risk their New Year's resolution.",
           "src_en": "Reuters"
         }
       ]
@@ -66,21 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أقال إبسويتش مدربه أونيل بعد هزيمة ثقيلة أمام برايتون.",
+          "ar": "غادر دريك لندن، لاعب الاستقبال الواسع في فالكونز، مباراة كوماندرز بسبب ارتجاج.",
           "src_ar": "رويترز",
-          "en": "Ipswich sacked manager O'Neil after a heavy defeat by Brighton.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "سجل كيلين مور، مدرب سينتس، رقما قياسيا في دوري كرة القدم الأميركية بتأخر فريقه في المباراة الحادية والثلاثين على التوالي.",
-          "src_ar": "رويترز",
-          "en": "Saints coach Kellen Moore set an NFL record by trailing in a 31st straight game.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أفادت تقارير بأن مدربي نيكس وطاقمه تسلموا أخيرا خواتم البطولة.",
-          "src_ar": "رويترز",
-          "en": "Reports said the Knicks' coaches and staff finally received their championship rings.",
+          "en": "Falcons wide receiver Drake London exited the Commanders game with a concussion.",
           "src_en": "Reuters"
         }
       ]
