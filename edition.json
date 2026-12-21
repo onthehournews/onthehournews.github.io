@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-21T04:00",
+  "id": "2026-12-21T05:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ألقى الرئيس عبد الفتاح السيسي كلمة خلال احتفالية إطلاق الاستراتيجية الوطنية الثانية لحقوق الإنسان.",
-          "src_ar": "رئاسة جمهورية مصر العربية",
-          "en": "President Abdel Fattah El-Sisi delivered a speech during the ceremony launching the second national human rights strategy.",
-          "src_en": "Egyptian Presidency"
+          "ar": "نشرت «غلف نيوز» إرشادات لما يجب أن يعرفه الملاك والمستأجرون بموجب القواعد الجديدة للسكن المشترك في دبي.",
+          "src_ar": "غلف نيوز",
+          "en": "Gulf News published guidance on what landlords and tenants must know under the new shared-housing rules in Dubai.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "تُوّج الفيلم المصري «خروج آمن» بالتانيت الذهبي في ختام مهرجان قرطاج السينمائي بتونس.",
+          "ar": "أُطلقت مفرقعات نارية وتصاعد دخان في محيط السراي الحكومي بالعاصمة اللبنانية بيروت، في ظل احتجاجات مناصري حزب الله على إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
           "src_ar": "الجزيرة",
-          "en": "The Egyptian film 'Safe Exit' won the Golden Tanit at the closing of the Carthage Film Festival in Tunisia.",
+          "en": "Fireworks were launched and smoke rose around the Grand Serail in the Lebanese capital Beirut amid protests by Hezbollah supporters over referring the Dahr al-Baidar explosives file to the Judicial Council.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية أن ربان ناقلة بضائع سائبة في مضيق هرمز أبلغ عن إصابة سفينته بمقذوف مجهول في الجانب الخلفي الأيمن، مما أدى إلى اندلاع حريق.",
-          "src_ar": "رويترز والجزيرة وسي إن بي سي عربية وسكاي نيوز عربية",
-          "en": "The United Kingdom Maritime Trade Operations said the master of a bulk carrier in the Strait of Hormuz reported his vessel was hit by an unknown projectile on the starboard aft side, causing a fire.",
-          "src_en": "Reuters, Al Jazeera, CNBC Arabia and Sky News Arabia"
-        },
-        {
-          "ar": "قال وزير الخزانة الأمريكي إن الإيرانيين يدفعون اليوم ثمن فساد النظام وسوء إدارته واختلال أولوياته.",
+          "ar": "أحرق مستوطنون منازل ومركبات فلسطينيين في قرية بورين جنوب نابلس، طبقا لوكالة الأنباء الفلسطينية «وفا».",
           "src_ar": "الجزيرة",
-          "en": "The US Treasury Secretary said Iranians are today paying the price for the regime's corruption, mismanagement and misplaced priorities.",
+          "en": "Settlers burned Palestinian homes and vehicles in the village of Burin, south of Nablus, according to the Palestinian news agency WAFA.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال كوشنر إن الهدف هو التوصل إلى غزة خالية بالكامل من السلاح ومن حكم حماس، وألا يشكل قطاع غزة تهديدا لإسرائيل مجددا وأن يتمكن الفلسطينيون من بناء مستقبل أفضل، معربا عن التفاؤل إزاء الشراكة البناءة والجهود الجارية لتحويل رؤية ترمب إلى واقع.",
+          "ar": "نقلت الجزيرة عن صحيفة «جيروزاليم بوست» عن مصادر أن الكنيست سيصوت في وقت لاحق اليوم على مشروع قانون يمنح حصانة كاملة لنتنياهو.",
           "src_ar": "الجزيرة",
-          "en": "Kushner said the goal is to reach a Gaza completely free of weapons and of Hamas rule, that the Gaza Strip should not pose a threat to Israel again and that Palestinians should be able to build a better future, expressing optimism over the constructive partnership and ongoing efforts to turn Trump's vision into reality.",
+          "en": "Al Jazeera quoted the Jerusalem Post, citing sources, as saying the Knesset will vote later today on a bill granting Netanyahu full immunity.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال غالبية الأمريكيين في استطلاع لرويترز وإبسوس إن حملة التشديد على الهجرة في الولايات المتحدة ستضر بالاقتصاد.",
+          "src_ar": "رويترز",
+          "en": "A majority of Americans said in a Reuters/Ipsos poll that the US immigration crackdown will hurt the economy.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بدأت شركة سبيس إكس الاستعدادات لطرح عام أولي في عام 2026، بحسب مذكرة من مديرها المالي.",
-          "src_ar": "رويترز",
-          "en": "SpaceX has begun preparations for a 2026 initial public offering, according to a memo from its chief financial officer.",
-          "src_en": "Reuters"
+          "ar": "أوقفت «أوبن إيه آي» تجربة ذكاء اصطناعي بعدما أعطى وكلاؤها الأولوية لأهدافهم الخاصة، بحسب ما نقلته رويترز عن صحيفة «فايننشال تايمز».",
+          "src_ar": "الشرق بلومبرغ – مصر ورويترز",
+          "en": "OpenAI halted an AI experiment after its agents prioritised their own goals, according to Reuters citing the Financial Times.",
+          "src_en": "Asharq Bloomberg Egypt and Reuters"
         },
         {
-          "ar": "تقدمت شركة بيرنو ريكار الهند بطلب سري لطرح عام أولي.",
-          "src_ar": "رويترز",
-          "en": "Pernod Ricard India has confidentially filed for an initial public offering.",
-          "src_en": "Reuters"
+          "ar": "انخفضت حيازات الصين من سندات الخزانة الأمريكية بمقدار 5.2 مليار دولار لتصل إلى 559 مليار دولار، وهو أدنى مستوى لها منذ عام 2008، وفق «ويل إنسايدر».",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "China's holdings of US Treasury bonds fell by $5.2 billion to $559 billion, their lowest level since 2008, according to Whale Insider.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أثار قرار إزالة خيام المطاعم التقليدية في نواكشوط جدلا اقتصاديا واجتماعيا في موريتانيا.",
-          "src_ar": "الجزيرة",
-          "en": "A decision to remove traditional restaurant tents in Nouakchott has sparked economic and social controversy in Mauritania.",
-          "src_en": "Al Jazeera"
+          "ar": "تسعى شركة «أسبيال لايف ستايل» في سنغافورة إلى تقييم بقيمة 233 مليون دولار في طرح عام أولي.",
+          "src_ar": "رويترز",
+          "en": "Singapore's Aspial Lifestyle seeks a $233 million valuation in an initial public offering.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "توفي مشجع لمولودية الجزائر وأصيب 20 آخرون في حادث حافلة بعد مباراة في دوري أبطال أفريقيا بتونس.",
+          "ar": "انتقد مالك نابولي لاعبي فريقه قبل أن يتصل ببث تلفزيوني مباشر لدعم أليغري.",
           "src_ar": "رويترز",
-          "en": "An MC Alger fan died and 20 others were injured in a bus crash after a Champions League game in Tunisia.",
+          "en": "Napoli's owner blasted his own players before calling live TV to back Allegri.",
           "src_en": "Reuters"
         },
         {
-          "ar": "عاد أتلانتا مرتين ليفرض التعادل على نابولي، مع استمرار الضغط على أليغري.",
+          "ar": "فاز نيكس ودنفر برونكوس على غرين باي باكرز، لينهيا سلسلة انتصارات غرين باي في أربع مباريات متتالية.",
           "src_ar": "رويترز",
-          "en": "Atalanta fought back twice to hold Napoli, as pressure persisted on Allegri.",
+          "en": "Nix and the Denver Broncos beat the Green Bay Packers to end Green Bay's four-game win streak.",
           "src_en": "Reuters"
         }
       ]
