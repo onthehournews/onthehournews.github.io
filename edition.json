@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-21T12:00",
+  "id": "2026-12-21T13:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تعامدت الشمس على معبد الكرنك في الأقصر إيذانا ببدء فصل الشتاء، في ظاهرة فلكية لفتت الأنظار.",
-          "src_ar": "العربية مصر",
-          "en": "The sun aligned over Karnak Temple in Luxor, marking the start of winter, in an astronomical phenomenon that drew attention.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "توعدت الصين باتخاذ «تدابير حازمة» لصون سيادتها وأمنها ومصالحها التنموية، بعد إقرار مجلس الشيوخ الأميركي ثلاثة مشاريع قوانين لتشديد القيود على صادرات الرقائق الإلكترونية، بحسب المتحدث باسم وزارة الخارجية الصينية غوو جياكون.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "China vowed to take \"firm measures\" to safeguard its sovereignty, security and development interests after the US Senate passed three bills tightening restrictions on chip exports, according to Chinese foreign ministry spokesman Guo Jiakun.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قالت وزارة الخارجية الصينية إن بكين تعارض العقوبات الأميركية على إيران، وستتخذ التدابير اللازمة لحماية المصالح المشروعة لشركاتها.",
+          "ar": "صدرت مذكرة توقيف غيابية بحق المدير العام السابق للأمن العام اللبناني عباس إبراهيم في قضية مرفأ بيروت.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "An arrest warrant in absentia was issued against former Lebanese General Security chief Abbas Ibrahim in the Beirut port case.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "أعلنت سلطات تايلاند إنقاذ 240 شخصا من بنغلاديش وأقلية الروهينغيا في ميانمار، في محافظة كرابي جنوبي البلاد، عقب العثور على مخيم يشتبه في استخدامه لاحتجاز ضحايا الاتجار بالبشر.",
           "src_ar": "الجزيرة",
-          "en": "China's foreign ministry said Beijing opposes US sanctions on Iran and will take the necessary measures to protect the legitimate interests of its companies.",
+          "en": "Thai authorities announced the rescue of 240 people from Bangladesh and Myanmar's Rohingya minority in Krabi province in the south of the country, after a camp suspected of being used to detain human-trafficking victims was found.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تسبب انحراف شاحنة عن مسارها في تصادم مميت مع حافلة في الشارقة.",
-          "src_ar": "غلف نيوز",
-          "en": "A truck veering off course caused a fatal collision with a bus in Sharjah.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قال مصدر فلسطيني إن هناك تفاهمات بين السلطة الفلسطينية ودول أوروبية بشأن تحويل ملياري دولار بعد الحصول على موافقات وضمانات إسرائيلية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "A Palestinian source said there are understandings between the Palestinian Authority and European countries on transferring two billion dollars after obtaining Israeli approvals and guarantees.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال سفير كوبا لدى الأمم المتحدة إن بلاده مستعدة للدفاع عن سيادتها، وإن أولويتها ليست المواجهة العسكرية مع واشنطن.",
+          "ar": "يعقد مجلس الأمن الدولي اليوم جلسة إحاطة مفتوحة بشأن الأوضاع في السودان، وسط تعثر المساعي السياسية لإنهاء الحرب.",
           "src_ar": "الجزيرة",
-          "en": "Cuba's ambassador to the United Nations said his country is ready to defend its sovereignty and that its priority is not a military confrontation with Washington.",
+          "en": "The UN Security Council is holding an open briefing today on the situation in Sudan, amid stalled political efforts to end the war.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دعا المدير العام لمنظمة الصحة العالمية، تيدروس أدهانوم غيبريسوس، إلى هدنة إنسانية في شرق جمهورية الكونغو الديمقراطية، محذرا من أن انعدام الأمن يقوض جهود احتواء تفشي إيبولا.",
-          "src_ar": "رويترز",
-          "en": "World Health Organization Director-General Tedros Adhanom Ghebreyesus called for humanitarian truces in eastern Democratic Republic of Congo, warning that insecurity was undermining efforts to contain the Ebola outbreak.",
-          "src_en": "Reuters"
+          "ar": "عقد مجلس النواب الليبي اجتماعا وسط تساؤلات بشأن مستقبل صدام حفتر العسكري والسياسي.",
+          "src_ar": "الجزيرة",
+          "en": "Libya's House of Representatives held a meeting amid questions over Saddam Haftar's military and political future.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,21 +48,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفع إجمالي أصول بنك فيصل الإسلامي المصري بنسبة 20.1% على أساس سنوي إلى نحو 302 مليار جنيه بنهاية نوفمبر 2026، مقابل 251.3 مليار جنيه بنهاية الشهر نفسه من العام الماضي، بزيادة قدرها 50.6 مليار جنيه.",
+          "ar": "يتجه المغرب إلى تمديد الرسوم الحمائية على الخشب المصري.",
+          "src_ar": "العربية بزنس",
+          "en": "Morocco is moving to extend protective duties on Egyptian wood.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "قال الرئيس التنفيذي لمؤسسة دبي للمستقبل إن أكثر من 150 شركة انضمت إلى برنامج المسرعات، من بين أكثر من 2300 شركة تقدمت إليه.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Faisal Islamic Bank of Egypt's total assets rose 20.1% year on year to about 302 billion Egyptian pounds at the end of November 2026, compared with 251.3 billion pounds at the end of the same month last year, an increase of 50.6 billion pounds.",
+          "en": "The chief executive of the Dubai Future Foundation said more than 150 companies had joined the accelerators programme, out of more than 2,300 companies that applied to it.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال الرئيس التنفيذي للبنك الأهلي المصري، محمد الإتربي، إنه لا يعلم بوجود أي توجه حالي لطرح حصص من بنكي الأهلي ومصر، ولم يسمع بوجود خطة في هذا الشأن.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "National Bank of Egypt chief executive Mohamed El-Etreby said he was not aware of any current move to offer stakes in National Bank of Egypt and Banque Misr, and had not heard of a plan in that regard.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أبرمت الشركة الوطنية للتنمية الزراعية السعودية «نادك» صفقة بقيمة 99 مليون دولار مع «ندى»، بما يمنحها قطيعا منتجا وإيرادات طويلة الأجل ويضمن استمرارية إمدادات الألبان لعقدين.",
+          "src_ar": "غلف نيوز",
+          "en": "Saudi Arabia's NADEC struck a $99 million deal with NADA, gaining a productive herd and long-term revenue while ensuring dairy supply continuity for two decades.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "قفزت واردات الصين من النفط السعودي بنسبة 60% في نوفمبر.",
+          "ar": "تشير التوقعات إلى استقرار إنتاج روسيا من الغاز الطبيعي المسال عند 32.9 مليون طن في عام 2026.",
           "src_ar": "العربية بزنس",
-          "en": "China's imports of Saudi oil jumped 60% in November.",
+          "en": "Russia's liquefied natural gas production is expected to remain stable at 32.9 million tonnes in 2026.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "توج حمدان بن محمد بطلا للعالم للقدرة والتحمل للمرة الثانية، بعد فوزه بلقب بطولة العالم «أبوظبي 2026» لمسافة 160 كيلومترا، وقيادته فرسان الإمارات للتتويج بذهبية الفرق.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Hamdan bin Mohammed was crowned world endurance champion for the second time after winning the Abu Dhabi 2026 World Championship title over 160 kilometres and leading the UAE riders to team gold.",
-          "src_en": "Dubai Media Office"
+          "ar": "سجل ستيفن كري 17 نقطة في الربع الرابع من أصل 31 نقطة له في المباراة، ليقود غولدن ستيت وريورز للعودة إلى طريق الانتصارات بفوزه 116-101 على مضيفه ميلووكي باكس في دوري كرة السلة الأميركي للمحترفين.",
+          "src_ar": "رويترز",
+          "en": "Stephen Curry scored 17 of his 31 points in the fourth quarter to lead the Golden State Warriors back to winning ways with a 116-101 victory at the Milwaukee Bucks in the NBA.",
+          "src_en": "Reuters"
         }
       ]
     }
