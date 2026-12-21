@@ -1,56 +1,50 @@
 {
-  "id": "2026-12-21T11:00",
+  "id": "2026-12-21T12:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تعلن مصر اليوم عن كشف أثري مهم في سقارة.",
+          "ar": "تعامدت الشمس على معبد الكرنك في الأقصر إيذانا ببدء فصل الشتاء، في ظاهرة فلكية لفتت الأنظار.",
           "src_ar": "العربية مصر",
-          "en": "Egypt announces today an important archaeological discovery in Saqqara.",
+          "en": "The sun aligned over Karnak Temple in Luxor, marking the start of winter, in an astronomical phenomenon that drew attention.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال جاريد كوشنر، المبعوث الخاص للرئيس الأميركي، إن واشنطن تريد ضمان ألا يشكل قطاع غزة تهديدا لإسرائيل مجددا وأن يتمكن الفلسطينيون من بناء مستقبل أفضل.",
+          "ar": "قالت وزارة الخارجية الصينية إن بكين تعارض العقوبات الأميركية على إيران، وستتخذ التدابير اللازمة لحماية المصالح المشروعة لشركاتها.",
           "src_ar": "الجزيرة",
-          "en": "Jared Kushner, the US president's special envoy, said Washington wants to ensure the Gaza Strip does not pose a threat to Israel again and that Palestinians can build a better future.",
+          "en": "China's foreign ministry said Beijing opposes US sanctions on Iran and will take the necessary measures to protect the legitimate interests of its companies.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعربت الإمارات عن تضامنها مع الإكوادور جراء الفيضانات.",
-          "src_ar": "وام",
-          "en": "The UAE expressed its solidarity with Ecuador over the floods.",
-          "src_en": "WAM"
+          "ar": "تسبب انحراف شاحنة عن مسارها في تصادم مميت مع حافلة في الشارقة.",
+          "src_ar": "غلف نيوز",
+          "en": "A truck veering off course caused a fatal collision with a bus in Sharjah.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "أعلنت وزارة التعليم في حكومة الوحدة الوطنية الليبية استمرار الدراسة بجميع المدارس والمرافق التعليمية التابعة لها في طرابلس الكبرى، ودعت أولياء الأمور إلى إرسال أبنائهم إلى مدارسهم.",
+          "ar": "قال مصدر فلسطيني إن هناك تفاهمات بين السلطة الفلسطينية ودول أوروبية بشأن تحويل ملياري دولار بعد الحصول على موافقات وضمانات إسرائيلية.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Libya's Government of National Unity education ministry announced that classes would continue at all its schools and educational facilities in Greater Tripoli, and urged parents to send their children to school.",
+          "en": "A Palestinian source said there are understandings between the Palestinian Authority and European countries on transferring two billion dollars after obtaining Israeli approvals and guarantees.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "يبدأ اليوم الاثنين إضراب وطني للأطباء الشبان في تونس لمدة يومين احتجاجا على ظروف العمل والتكوين الطبي وعدم تنفيذ اتفاقات سابقة مع السلطات، ويشمل وقف الأنشطة الأكاديمية والاستشفائية في جميع كليات الطب والمستشفيات باستثناء أقسام الطوارئ والمناوبات الطبية.",
+          "ar": "قال سفير كوبا لدى الأمم المتحدة إن بلاده مستعدة للدفاع عن سيادتها، وإن أولويتها ليست المواجهة العسكرية مع واشنطن.",
           "src_ar": "الجزيرة",
-          "en": "A two-day national strike by young doctors in Tunisia begins today, Monday, in protest at working conditions, medical training and the non-implementation of previous agreements with the authorities, covering a halt to academic and hospital activities at all medical faculties and hospitals except emergency departments and medical on-call shifts.",
+          "en": "Cuba's ambassador to the United Nations said his country is ready to defend its sovereignty and that its priority is not a military confrontation with Washington.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أسفر حريق داخل سكن جامعي للطالبات في مدينة حماة السورية عن إصابة 50 طالبة بحالات اختناق.",
-          "src_ar": "الجزيرة",
-          "en": "A fire inside a female students' university dormitory in the Syrian city of Hama left 50 students suffering from suffocation.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "توفي فرانكي فالي، المغني الرئيسي في فرقة فور سيزونز، عن عمر 92 عاما، بحسب فريقه.",
+          "ar": "دعا المدير العام لمنظمة الصحة العالمية، تيدروس أدهانوم غيبريسوس، إلى هدنة إنسانية في شرق جمهورية الكونغو الديمقراطية، محذرا من أن انعدام الأمن يقوض جهود احتواء تفشي إيبولا.",
           "src_ar": "رويترز",
-          "en": "Frankie Valli, the lead singer of the Four Seasons, has died at age 92, his team said.",
+          "en": "World Health Organization Director-General Tedros Adhanom Ghebreyesus called for humanitarian truces in eastern Democratic Republic of Congo, warning that insecurity was undermining efforts to contain the Ebola outbreak.",
           "src_en": "Reuters"
         }
       ]
@@ -60,22 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت الأسهم الهندية مع ضغط ارتفاع أسعار النفط الخام بسبب مخاوف الإمدادات على معنويات المستثمرين، وتتبع السوق الأوسع خسائر شركتي ريلاينس إندستريز وإتش دي إف سي بنك.",
-          "src_ar": "رويترز",
-          "en": "Indian shares fell as higher crude prices on supply concerns weighed on sentiment, with the broader market tracking losses in heavyweights Reliance Industries and HDFC Bank.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "انضمت أنثروبيك، المالكة لنموذج الذكاء الاصطناعي كلود، رسميا إلى مؤشر ناسداك 100.",
-          "src_ar": "العربية بزنس",
-          "en": "Anthropic, owner of the Claude artificial intelligence model, has officially joined the Nasdaq-100 index.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أعلن سوق دبي المالي إنجاز المراجعة الدورية لمؤشرات السوق، وحذف شركة إعمار للتطوير من المؤشر العام والمؤشر الإسلامي ومؤشر قطاع العقارات، وشركة يونيكاي للأغذية من المؤشر الإسلامي، ويسري القرار اعتبارا من اليوم 21 ديسمبر 2026.",
+          "ar": "ارتفع إجمالي أصول بنك فيصل الإسلامي المصري بنسبة 20.1% على أساس سنوي إلى نحو 302 مليار جنيه بنهاية نوفمبر 2026، مقابل 251.3 مليار جنيه بنهاية الشهر نفسه من العام الماضي، بزيادة قدرها 50.6 مليار جنيه.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Dubai Financial Market announced the completion of its periodic index review, removing Emaar Development from the general index, the Islamic index and the real estate sector index, and Unikai Foods from the Islamic index, effective today, 21 December 2026.",
+          "en": "Faisal Islamic Bank of Egypt's total assets rose 20.1% year on year to about 302 billion Egyptian pounds at the end of November 2026, compared with 251.3 billion pounds at the end of the same month last year, an increase of 50.6 billion pounds.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قال الرئيس التنفيذي للبنك الأهلي المصري، محمد الإتربي، إنه لا يعلم بوجود أي توجه حالي لطرح حصص من بنكي الأهلي ومصر، ولم يسمع بوجود خطة في هذا الشأن.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "National Bank of Egypt chief executive Mohamed El-Etreby said he was not aware of any current move to offer stakes in National Bank of Egypt and Banque Misr, and had not heard of a plan in that regard.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "قفزت واردات الصين من النفط السعودي بنسبة 60% في نوفمبر.",
+          "src_ar": "العربية بزنس",
+          "en": "China's imports of Saudi oil jumped 60% in November.",
+          "src_en": "Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "توج حمدان بن محمد بطلا للعالم للقدرة والتحمل للمرة الثانية، بعد فوزه بلقب بطولة العالم «أبوظبي 2026» لمسافة 160 كيلومترا، وقيادته فرسان الإمارات للتتويج بذهبية الفرق.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Hamdan bin Mohammed was crowned world endurance champion for the second time after winning the Abu Dhabi 2026 World Championship title over 160 kilometres and leading the UAE riders to team gold.",
+          "src_en": "Dubai Media Office"
         }
       ]
     }
