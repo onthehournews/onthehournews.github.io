@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-21T15:00",
+  "id": "2026-12-21T16:00",
   "date": {
     "ar": "الاثنين 21 ديسمبر 2026",
     "en": "Monday 21 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نعت حكومة مصر الفنان محمد منير، وقالت إن «حدوتة مصرية» نقلت التراث النوبي إلى العالم.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's government mourned artist Mohamed Mounir, saying 'Hadouta Masriya' carried Nubian heritage to the world.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "اعتمد الشيخ محمد بن راشد قرارات لتطوير المنظومة التشريعية للشركات التجارية وتعزيز تنافسية بيئة الأعمال في الإمارات، تشمل إصلاحات لتعزيز مرونة الأعمال وجذب الاستثمارات وتحديث أنظمة الشركات غير الربحية وهياكل الأسهم.",
+          "src_ar": "وام وغلف نيوز",
+          "en": "Sheikh Mohammed bin Rashid approved decisions to develop the legislative system for commercial companies and enhance the competitiveness of the UAE business environment, including reforms to enhance business flexibility, attract investments and modernize regulations for non-profit firms and share structures.",
+          "src_en": "WAM and Gulf News"
         },
         {
-          "ar": "بحث الرئيس المصري عبد الفتاح السيسي مع آيزنكوت مستجدات غزة وموقف مصر الداعي للسلام.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian President Abdel Fattah el-Sisi discussed Gaza developments and Egypt's pro-peace position with Eisenkot.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال وزير الخارجية الإيراني عباس عراقجي إن إيران مستعدة لأي اتفاق عادل يضمن حقوقها ويرفع العقوبات، وإنها لا تريد تصعيدا أو حربا.",
+          "ar": "قالت وكالة ريا نوفوستي إن روسيا مستعدة للمشاركة في التحقيق في الانفجار قرب بلغراد.",
           "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Iranian Foreign Minister Abbas Araghchi said Iran is ready for any fair agreement that guarantees its rights and lifts sanctions, and that it does not want escalation or war.",
+          "en": "RIA Novosti said Russia is ready to take part in the investigation into the explosion near Belgrade.",
           "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "أطلق الشيخ حمدان بن محمد مبادرة «مخيمات أهل دبي» للحفاظ على التراث الإماراتي وتعزيز الروابط الأسرية وترسيخ الهوية الوطنية عبر التعلم التجريبي.",
-          "src_ar": "غلف نيوز والمكتب الإعلامي لحكومة دبي والإمارات اليوم",
-          "en": "Sheikh Hamdan bin Mohammed launched the Ahl Dubai Camps initiative to preserve Emirati heritage, strengthen family bonds and instill national identity through experiential learning.",
-          "src_en": "Gulf News, Dubai Media Office and Emirates Today"
-        },
-        {
-          "ar": "عيّنت إسرائيل سفيرا جديدا لدى الإمارات.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Israel appointed a new ambassador to the UAE.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "اتفقت روسيا وأوكرانيا على عقد جولة محادثات جديدة في إسطنبول.",
+          "ar": "دخل وزير الخارجية الفرنسي جان نويل بارو قطاع غزة عبر معبر كرم أبو سالم، والتقى مسؤولا في برنامج الأغذية العالمي التابع للأمم المتحدة.",
           "src_ar": "الجزيرة",
-          "en": "Russia and Ukraine agreed to hold a new round of talks in Istanbul.",
+          "en": "French Foreign Minister Jean-Noël Barrot entered the Gaza Strip through the Kerem Shalom crossing and met an official from the UN World Food Programme.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال وزير الخارجية السوري إن سوريا تدعم حكومة لبنان في مساعيها لحصر السلاح بيد الدولة، وتدعم استقرار لبنان.",
+          "src_ar": "الجزيرة",
+          "en": "The Syrian foreign minister said Syria supports the Lebanese government in its efforts to restrict weapons to the state, and supports Lebanon's stability.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أصدر القاضي البيطار مذكرة توقيف غيابية بحق مدعي عام التمييز السابق القاضي غسان عويدات في قضية مرفأ بيروت.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Judge Bitar issued an in-absentia arrest warrant for former Court of Cassation public prosecutor Judge Ghassan Oweidat in the Beirut port case.",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -54,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجع سعر الدولار في مصر مقابل الجنيه خلال تعاملات الاثنين، وسجل أعلى سعر لدى بنك «إتش إس بي سي» عند 54.09 جنيه للشراء و54.19 جنيه للبيع، فيما سجل أقل سعر لدى البنك العقاري المصري عند 53.80 جنيه للشراء و53.90 جنيه للبيع.",
-          "src_ar": "العربية مصر",
-          "en": "The dollar fell against the Egyptian pound in Monday trading, with the highest rate at HSBC at 54.09 pounds for buying and 54.19 for selling, and the lowest at the Egyptian Arab Land Bank at 53.80 pounds for buying and 53.90 for selling.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "تراجع سعر الذهب في مصر مجددا، وتجاوزت فجوة التسعير 236 جنيها.",
+          "src_ar": "العربية مصر والعربية أعمال",
+          "en": "The gold price in Egypt fell again, with the pricing gap exceeding 236 pounds.",
+          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
         },
         {
-          "ar": "فرضت مصر قيودا على منشآت سياحية مخالفة في الأقصر وأسوان والبحر الأحمر والغردقة.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt imposed restrictions on violating tourism establishments in Luxor, Aswan, the Red Sea and Hurghada.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تراجع مؤشر سوق الأسهم السعودية بنسبة 0.55% قبيل نهاية جلسة الاثنين، وبلغت قيم التداول 2.7 مليار ريال، مع تراجع سهم الراجحي بأكثر من 1% وسهم الأهلي بنسبة 1.3%.",
+          "src_ar": "العربية أعمال",
+          "en": "Saudi Arabia's stock market index fell 0.55% ahead of the end of Monday's session, with trading values reaching 2.7 billion riyals, as Al Rajhi shares fell by more than 1% and AlAhli shares by 1.3%.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ارتفع معدل التضخم السنوي لأسعار المستهلكين في المغرب إلى 2.9% في نوفمبر على أساس سنوي.",
-          "src_ar": "رويترز",
-          "en": "Morocco's annual consumer price inflation rose to 2.9% in November year on year.",
-          "src_en": "Reuters"
+          "ar": "بلغت الاستثمارات الجريئة في الذكاء الاصطناعي في السعودية 870 مليون ريال في عام 2025.",
+          "src_ar": "العربية أعمال",
+          "en": "Venture investment in artificial intelligence in Saudi Arabia reached 870 million riyals in 2025.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "تراجعت ثقة المستهلكين في تركيا إلى 85.6 نقطة في ديسمبر.",
+          "src_ar": "العربية أعمال",
+          "en": "Consumer confidence in Turkey fell to 85.6 points in December.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "نعى في الجول الفنان محمد منير، مستذكرا اختياره في نوفمبر 2025 سفيرا للجنة الأولمبية المصرية وتقليده قلادة العظماء الأولمبية تقديرا لمسيرته.",
+          "ar": "أعلنت هيئة استاد القاهرة غلق الملعب الرئيسي لمدة 35 يوما ابتداء من الاثنين.",
           "src_ar": "في الجول",
-          "en": "FilGoal mourned artist Mohamed Mounir, recalling his selection in November 2025 as ambassador of the Egyptian Olympic Committee and his award of the Olympic Greats necklace in appreciation of his career.",
+          "en": "The Cairo Stadium Authority announced the closure of the main pitch for 35 days starting Monday.",
           "src_en": "FilGoal"
         }
       ]
