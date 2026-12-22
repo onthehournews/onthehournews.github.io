@@ -1,49 +1,49 @@
 {
-  "id": "2026-12-22T07:00",
+  "id": "2026-12-22T08:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تبحث موريتانيا ومصر في نواكشوط تحويل 13 اتفاقية إلى مشاريع استثمارية مشتركة.",
-          "en": "Mauritania and Egypt are discussing in Nouakchott turning 13 agreements into joint investment projects.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "ألقت أجهزة الأمن المصرية القبض على صاحبة مقولة «كل الرجال أندال» في قضية تتعلق بشهادة دكتوراه مزيفة.",
+          "en": "Egyptian security forces arrested the woman behind the phrase \"all men are scoundrels\" in a case involving a fake doctorate.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "نقل موقع أكسيوس عن مصادر أن العالم رضا شهرابي فراهاني، الذي اغتيل في طهران الأحد، كان يقود مشروع الأسلحة الكيميائية.",
-          "en": "Axios quoted sources as saying scientist Reza Shahrabi Farahani, who was assassinated in Tehran on Sunday, had led the chemical weapons project.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تسلط غلف نيوز الضوء على سبع غرامات رئيسية في الإمارات لعام 2027، من مخالفات المرور إلى قواعد السكن المشترك، وكيفية تجنب العقوبات المكلفة بموجب اللوائح الجديدة.",
-          "en": "Gulf News highlighted seven key fines in the UAE for 2027, from traffic violations to shared housing rules, and how to avoid costly penalties under new regulations.",
+          "ar": "تتوقع الأرصاد هطول أمطار خفيفة وانخفاض درجات الحرارة وهبوب رياح قوية تصل سرعتها إلى 40 كيلومتراً في الساعة في الإمارات، مع ارتفاع الرطوبة ليلاً في المناطق الداخلية.",
+          "en": "Light rain, cooler temperatures and strong winds of up to 40km/h are forecast for the UAE, with humidity rising overnight in inland areas.",
           "src_ar": "غلف نيوز",
           "src_en": "Gulf News"
         },
         {
-          "ar": "أدى انهيار جزئي لمنزل في ولاية قونيا التركية إلى وفاة شخص وإصابة ستة آخرين، فيما تواصلت أعمال إنقاذ العالقين.",
-          "en": "A partial house collapse in Turkey's Konya province killed one person and injured six others, while work continued to rescue those trapped.",
+          "ar": "قال الرئيس التركي رجب طيب أردوغان إن أي نهج يستبعد تركيا لن يسهم في حل مشكلات أوروبا، بل سيتسبب في ظهور مجالات جديدة للمشكلات.",
+          "en": "Turkish President Recep Tayyip Erdogan said any approach that excludes Turkey will not help solve Europe's problems, but will instead create new areas of problems.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أوصى مجلس الأمن الدولي بتعيين مسؤول رفيع من داخل المنظمة قائماً بالأعمال للإشراف عليها خلال الشهرين المقبلين، بعد فشل الدول الكبرى في الاتفاق على أمين عام جديد رغم أشهر من المفاوضات الدبلوماسية.",
-          "en": "The UN Security Council recommended a senior insider as caretaker to oversee the organization for the next two months, after the world's most powerful nations failed to agree on a new UN chief despite months of diplomatic negotiations.",
+          "ar": "صدر بعد ست سنوات القرار الاتهامي في قضية مرفأ بيروت، وأُحيل ملف ميشيل عون إلى البرلمان.",
+          "en": "Six years on, the indictment decision in the Beirut port case was issued, and Michel Aoun's file was referred to parliament.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رفعت نقابات دعوى ضد لجنة تكافؤ فرص العمل الأمريكية بشأن قيود جديدة على قضايا التمييز الداخلية للموظفين الفيدراليين.",
+          "en": "Unions sued the US Equal Employment Opportunity Commission over new limits on federal workers' in-house discrimination cases.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         },
         {
-          "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية دعوى ضد شركة روبلوكس ورئيسها التنفيذي بشأن سلامة الأطفال والخصوصية.",
-          "en": "The US Federal Trade Commission sued Roblox and its CEO over child safety and privacy.",
+          "ar": "تتعامل خدمة البريد الأمريكية مع حادث سيبراني في أعقاب ادعاءات مجموعة قرصنة.",
+          "en": "The US Postal Service is tackling a cyber incident in the wake of hacking group claims.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
@@ -54,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "حثت السيناتور وارن وزارة العدل الأمريكية على التدقيق في استحواذ إنفيديا على شركة هاغينغ فيس مقابل 13 مليار دولار.",
-          "en": "Senator Warren urged the US Justice Department to scrutinize Nvidia's $13 billion acquisition of Hugging Face.",
+          "ar": "وافق الرئيس التنفيذي لبنك كوميرزبانك وثلاثة من أعضاء مجلس إدارته على الاستقالة مع سيطرة يونيكريديت على البنك.",
+          "en": "Commerzbank's CEO and three board members agreed to step down as UniCredit takes control.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         },
         {
-          "ar": "استقرت أسعار النفط يوم الثلاثاء، إذ ارتفع خام برنت 12 سنتاً أو 0.13% إلى 90.73 دولار للبرميل، وزاد خام غرب تكساس الوسيط سنتين أو 0.02% إلى 81.69 دولار للبرميل.",
-          "en": "Oil prices were stable on Tuesday, with Brent crude up 12 cents, or 0.13%, to $90.73 a barrel and US West Texas Intermediate up two cents, or 0.02%, to $81.69 a barrel.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "لعب الملياردير الروسي رومان أبراموفيتش دوراً محورياً في حشد دعم الكرملين لتأسيس شبكة مالية عابرة للحدود صُممت لمساعدة موسكو على تجاوز العقوبات الغربية، بحسب فايننشال تايمز.",
-          "en": "Russian billionaire Roman Abramovich played a pivotal role in rallying Kremlin support to set up a cross-border financial network designed to help Moscow circumvent Western sanctions, according to the Financial Times.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "قالت شركة إيري إندمنيتي إن جهة غير مصرح لها سرقت بيانات وثائق التأمين والمطالبات.",
+          "en": "Erie Indemnity said an unauthorized party stole insurance policy and claims data.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ودّع والد مشجع لمولودية الجزائر جثمان ابنه بالدموع، بعد وفاته في حادث انقلاب حافلة كانت تقله مع مشجعين آخرين عقب مباراة فريقه أمام الإفريقي التونسي في دوري أبطال إفريقيا.",
-          "en": "The father of an MC Alger fan tearfully bid farewell to his son's body after he died in a bus overturn accident carrying him with other fans following their team's match against Tunisia's Club Africain in the CAF Champions League.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "أنهت شركة نايكي عقدها مدى الحياة مع نجم دوري كرة السلة الأمريكي للمحترفين كيفن دورانت.",
+          "en": "Nike ended its lifetime contract with NBA star Kevin Durant.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "رفع المدعي العام لولاية كاليفورنيا دعوى ضد شركة درافت كينغز، معتبراً أن مسابقات الرياضات الخيالية اليومية على منصتها غير قانونية بموجب قانون الولاية ويجب إيقافها.",
+          "en": "California's attorney general sued DraftKings, arguing that its popular online platform's daily fantasy sports contests are illegal under state law and must be shut down in the most populous US state.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     }
