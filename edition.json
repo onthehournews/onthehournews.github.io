@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-22T16:00",
+  "id": "2026-12-22T17:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال رئيس معهد البحوث الفلكية والجيوفيزيقية في مصر باسم نبوي إن الهزة المسجلة في نطاق منطقة سقارة الأثرية بمحافظة الجيزة صباح الثلاثاء لم تكن زلزالاً طبيعياً، بل ناتجة عن أعمال إنشائية وحفر، موضحاً أن قوتها بلغت 1.5 درجة على مقياس ريختر دون تأثيرات على المنشآت أو المواقع الأثرية.",
-          "en": "The head of Egypt's National Research Institute of Astronomy and Geophysics, Bassem Nabawy, said the tremor recorded near the Saqqara archaeological area in Giza Governorate on Tuesday morning was not a natural earthquake but resulted from construction and excavation work, adding that it measured 1.5 on the Richter scale with no impact on buildings or archaeological sites.",
+          "ar": "أكد الرئيس المصري عبد الفتاح السيسي ضرورة قيام هيئة قناة السويس بتنويع مصادر دخل القناة واستحداث أنشطة جديدة، بما يعزز قدراتها التنافسية ويدعم مكانتها في حركة التجارة العالمية، مع استمرار تطوير المجرى الملاحي.",
+          "en": "Egyptian President Abdel Fattah El-Sisi stressed the need for the Suez Canal Authority to diversify the canal's sources of income and create new activities, enhancing its competitiveness and supporting its standing in global trade, while continuing to develop the waterway.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ودّع محمد صلاح محمد منير بصورة وقلب مكسور.",
-          "en": "Mohamed Salah bid farewell to Mohamed Mounir with a photo and a broken heart.",
+          "ar": "قضت محكمة جنايات جنوب الزقازيق بالسجن 10 سنوات على متهم يبلغ من العمر 33 عاماً، لاتهامه بتهديد سيدة وابتزازها إلكترونياً عبر تطبيق واتساب بنشر صور خاصة في محافظة الشرقية.",
+          "en": "The South Zagazig Criminal Court sentenced a 33-year-old defendant to 10 years in prison for threatening a woman and extorting her electronically via WhatsApp by threatening to publish private photos in Sharqia Governorate.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال المتحدث باسم الكرملين إن روسيا تؤكد تمسكها باتفاق وقف إطلاق النار مع أوكرانيا خلال فترة عيد الميلاد ورأس السنة الجديدة.",
-          "en": "The Kremlin spokesman said Russia affirms its commitment to the ceasefire agreement with Ukraine over the Christmas and New Year period.",
-          "src_ar": "رويترز عربي",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "يُطبق برنامج الفحوصات الجينية للمواليد الإماراتيين على مستوى الدولة بدءاً من يونيو 2027.",
-          "en": "A genetic screening programme for Emirati newborns will be rolled out nationwide starting in June 2027.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "قال مصدر أمني عراقي إن ناقلة النفط المستهدفة في الموانئ العراقية تعرضت لهجوم بمسيّرتين، وإن الناقلة نفسها تعرضت لهجوم مشابه قبل أيام في منطقة تحميل النفط.",
+          "en": "An Iraqi security source said the oil tanker targeted in Iraqi ports was attacked by two drones, and that the same tanker had been subjected to a similar attack days earlier in the oil loading area.",
+          "src_ar": "الجزيرة والعربية أعمال",
+          "src_en": "Al Jazeera and Al Arabiya Business"
         }
       ]
     },
@@ -42,28 +36,40 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تدرس مصر مشروعاً لاحتجاز الكربون ضمن خطة لتعزيز تنافسية الصناعة والصادرات.",
-          "en": "Egypt is studying a carbon capture project as part of a plan to boost the competitiveness of industry and exports.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أعلن السودان عن آليات جديدة لتمويل الموازنة ومواجهة أزمة السيولة.",
-          "en": "Sudan announced new mechanisms to finance the budget and tackle the liquidity crisis.",
-          "src_ar": "العربية أعمال",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "هبط الاحتياطي النفطي الاستراتيجي الأميركي إلى أدنى مستوى منذ عام 1982.",
-          "en": "The US strategic petroleum reserve fell to its lowest level since 1982.",
-          "src_ar": "العربية أعمال",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "توعدت الصين بالرد على إقرار الكونغرس الأميركي قيوداً على تصدير الرقائق الإلكترونية.",
-          "en": "China vowed to respond to the US Congress approving restrictions on semiconductor chip exports.",
+          "ar": "كشف الجهاز المركزي للتعبئة العامة والإحصاء في مصر عن ارتفاع الفقر المادي إلى 36.6% خلال العام المالي 2023-2024 مقارنة مع 33.5% في 2020-2021، وارتفاع معدل الفقر متعدد الأبعاد إلى 23.8% مقارنة مع 21.3%.",
+          "en": "Egypt's Central Agency for Public Mobilization and Statistics revealed that monetary poverty rose to 36.6% in fiscal year 2023-2024 compared with 33.5% in 2020-2021, while multidimensional poverty rose to 23.8% compared with 21.3%.",
           "src_ar": "CNBC عربية",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تتجه مصر لفتح مطاراتها أمام مزيد من الشراكات الدولية، إذ تقدمت 10 تحالفات تضم 22 شركة عالمية للمنافسة على إدارة وتشغيل وتطوير مطار الغردقة الدولي، ضمن خطة لتحديث المطارات وزيادة طاقتها الاستيعابية وجذب الاستثمارات مع احتفاظ الدولة بملكيتها.",
+          "en": "Egypt is moving to open its airports to more international partnerships, with 10 alliances comprising 22 global companies bidding to manage, operate and develop Hurghada International Airport, under a plan to modernise airports, increase capacity and attract investment while the state retains ownership.",
+          "src_ar": "العربية أعمال",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "حصلت شركة أليك على عقود في الإمارات بقيمة 403 ملايين دولار.",
+          "en": "ALEC secured contracts in the UAE worth $403 million.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قدم الاتحاد الأوروبي دعماً بقيمة 10 مليارات يورو لأوكرانيا.",
+          "en": "The European Union provided €10 billion in support to Ukraine.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "يوزع إيلون ماسك أسهماً في سبيس إكس على 9.2 مليون طفل أميركي.",
+          "en": "Elon Musk is distributing SpaceX shares to 9.2 million American children.",
+          "src_ar": "العربية أعمال",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "قال البنك المركزي الأسترالي إن السياسة النقدية تحتاج إلى أن تبقى مقيدة لفترة من الوقت.",
+          "en": "Australia's central bank said monetary policy needs to stay restrictive for a time.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "غاب مدرب الأهلي عن تدريبات الفريق بسبب نزلة برد قوية، وسيتحدد موقفه من حضور مباراة سيراميكا كليوباترا بعد فحص طبي غداً الأربعاء.",
-          "en": "Al Ahly's coach missed team training due to a severe cold, and his availability for the Ceramica Cleopatra match will be decided after a medical check tomorrow, Wednesday.",
+          "ar": "قال مدرب إيطاليا جينارو غاتوزو قبل مواجهة السوبر الإيطالي إنه قد يعتزل التدريب بعد عامين أو ثلاثة.",
+          "en": "Italy coach Gennaro Gattuso said before the Italian Super Cup match that he may retire from coaching in two or three years.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "ينطلق غداً مهرجان محمد بن زايد لسباقات الهجن في رأس الخيمة بمشاركة 198 شوطاً و36 رمزاً.",
-          "en": "The Mohammed bin Zayed Camel Racing Festival kicks off tomorrow in Ras Al Khaimah with 198 rounds and 36 prizes.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "src_en": "WAM"
         }
       ]
     }
