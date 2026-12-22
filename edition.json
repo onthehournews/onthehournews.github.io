@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-22T20:00",
+  "id": "2026-12-22T21:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "سادت حالة من الحزن الواسع في محافظة الدقهلية عقب تشييع جثامين ثلاثة أشقاء توائم لقوا مصرعهم في حريق بمنزلهم.",
-          "src_ar": "العربية مصر",
-          "en": "Widespread grief prevailed in Dakahlia Governorate after the funeral of three triplet siblings who died in a fire at their home.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قالت إيران إن الهجوم الذي قتل إيرانيين في العراق لن يمر دون رد، فيما شُيّعت في محافظة البصرة جنوبي العراق جثامين ثلاثة إيرانيين قتلوا في هجوم بطائرة مسيّرة استهدف المركبة التي كانوا يستقلونها.",
-          "src_ar": "رويترز والجزيرة",
-          "en": "Iran said the attack that killed Iranians in Iraq will not go unanswered, while the bodies of three Iranians killed in a drone attack on the vehicle they were travelling in were buried in Basra Governorate in southern Iraq.",
-          "src_en": "Reuters and Al Jazeera"
-        },
-        {
-          "ar": "ستطبق المدارس الخاصة في الشارقة جدولاً موحداً لحصص يوم الجمعة اعتباراً من يناير 2027، بما يتماشى مع المدارس الحكومية.",
+          "ar": "ارتفعت حصيلة قتلى حادث تصادم شاحنة وحافلة على شارع الإمارات في الشارقة إلى 14 قتيلاً.",
           "src_ar": "غلف نيوز",
-          "en": "Private schools in Sharjah will implement a unified schedule for Friday classes from January 2027, aligning with government schools.",
+          "en": "The death toll from the truck-bus collision on Emirates Road in Sharjah has risen to 14.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "كثّف الحوثيون في اليمن عمليات احتجاز موظفي الأمم المتحدة مع تصاعد التوترات مع إسرائيل.",
-          "src_ar": "رويترز",
-          "en": "The Houthis in Yemen have stepped up detentions of UN staff as tensions with Israel mount.",
-          "src_en": "Reuters"
+          "ar": "قال مسؤولون أميركيون إن الولايات المتحدة تنفذ مناورات عسكرية واسعة النطاق قرب سواحل كوبا، فيما حثّت الصين الولايات المتحدة على وقف «تصعيد التوترات» في أميركا اللاتينية.",
+          "src_ar": "سكاي نيوز عربية ورويترز",
+          "en": "US officials said the United States is conducting large-scale military maneuvers near Cuba's coasts, while China urged the US to stop \"escalating tensions\" in Latin America.",
+          "src_en": "Sky News Arabia and Reuters"
         },
         {
-          "ar": "قال رئيس وزراء ماليزيا إنه يحظى بالدعم اللازم للمضي قدماً في أجندة الإصلاح بعد خروج أحد حلفائه.",
-          "src_ar": "رويترز",
-          "en": "Malaysia's prime minister said he has the backing to advance his reform agenda after an ally's exit.",
-          "src_en": "Reuters"
+          "ar": "خرجت مسيرة بالسيارات والدراجات النارية لمناصري حزب الله في بيروت للمطالبة بطرد السفير الأمريكي.",
+          "src_ar": "الجزيرة",
+          "en": "A motorcade of cars and motorcycles by Hezbollah supporters took to the streets of Beirut demanding the expulsion of the US ambassador.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رفعت الأمم المتحدة حجم مناشدتها للمساعدات التي تعتزم تقديمها للأراضي الفلسطينية المحتلة، ومنها قطاع غزة، بأكثر من 10 بالمئة إلى 4.6 مليار دولار في العام المقبل، منها 4.06 مليار دولار لقطاع غزة وحده و526 مليون دولار للضفة الغربية بما فيها القدس الشرقية.",
+          "src_ar": "مركز الأخبار",
+          "en": "The United Nations raised its aid appeal for the occupied Palestinian territories, including the Gaza Strip, by more than 10 percent to $4.6 billion next year, including $4.06 billion for Gaza alone and $526 million for the West Bank, including East Jerusalem.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "قُتل 23 شخصاً في انهيار أرضي في بيرو.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Twenty-three people were killed in a landslide in Peru.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -48,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت ثقة المستهلك في الولايات المتحدة خلال ديسمبر بشكل يخالف التوقعات، إذ سجل المسح الشهري الصادر عن «ذا كونفرنس بورد» قراءة بلغت 92.2، انخفاضاً عن 102.4 في نوفمبر، وأقل أيضاً من توقعات الاقتصاديين الذين استطلعت «داو جونز» آراءهم.",
-          "src_ar": "CNBC عربية",
-          "en": "US consumer confidence fell in December against expectations, as The Conference Board's monthly survey recorded a reading of 92.2, down from 102.4 in November and also below the expectations of economists surveyed by Dow Jones.",
-          "src_en": "CNBC Arabia"
+          "ar": "أعلن الجهاز المركزي للإحصاء ارتفاع معدلات الفقر في مصر إلى 36.6 بالمئة، وسط إجراءات حكومية منعت وصولها إلى 46.9 بالمئة.",
+          "src_ar": "العربية مصر",
+          "en": "The Central Agency for Public Mobilization and Statistics announced that poverty rates in Egypt rose to 36.6 percent, amid government measures that prevented them from reaching 46.9 percent.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تراجعت أسعار الذهب في الإمارات مع هبوط المعدن الأصفر عالمياً، وسجل عيار 24 نحو 436 درهماً، وعيار 22 نحو 403.75 درهم، وعيار 21 نحو 387 درهماً، وعيار 18 نحو 331.75 درهم.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Gold prices fell in the UAE as the yellow metal declined globally, with 24-karat at Dh436.00, 22-karat at Dh403.75, 21-karat at Dh387.00 and 18-karat at Dh331.75.",
-          "src_en": "Emirates Today"
+          "ar": "قررت وزارة الطيران المدني تحصيل رسوم بقيمة 30 دولاراً على كل راكب مغادر عبر مطار القاهرة الدولي مقابل الخدمات المقدمة، اعتباراً من 1 يناير 2027 وحتى نهاية ديسمبر 2029، على أن تشمل ركاب الرحلات المنتظمة ورحلات الطيران العارض «الشارتر»، وتُحصّل لصالح الشركة المصرية للمطارات.",
+          "src_ar": "العربية مصر والشرق بلومبرغ – مصر",
+          "en": "The Ministry of Civil Aviation decided to charge a $30 fee on every passenger departing through Cairo International Airport for services provided, from 1 January 2027 until the end of December 2029, covering passengers on scheduled and charter flights, to be collected for the Egyptian Airports Company.",
+          "src_en": "Al Arabiya Egypt and Asharq Bloomberg Egypt"
         },
         {
-          "ar": "أعلنت الشركة العُمانية للغاز الطبيعي المسال البدء جزئياً في تنفيذ الأعمال الكهربائية الرئيسية ضمن مشروع وحدة الإسالة المشتركة، واستيراد الطاقة الكهربائية بمجمع الشركة الصناعي في قلهات بولاية صور.",
-          "src_ar": "CNBC عربية",
-          "en": "Oman LNG announced the partial start of main electrical works under the joint liquefaction unit project, and the import of electric power at the company's industrial complex in Qalhat, in the wilayat of Sur.",
-          "src_en": "CNBC Arabia"
+          "ar": "سجل المستثمرون الأجانب والعرب صافي شراء بنحو 891 مليون دولار في أذون الخزانة المحلية بالسوق الثانوية خلال تعاملات الثلاثاء، وساهمت التدفقات القوية في ارتفاع متوسط قيمة الجنيه المصري أمام الدولار بنحو 10 قروش، ليسجل نحو 47.35 جنيه للدولار.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Foreign and Arab investors recorded net purchases of about $891 million in local treasury bills on the secondary market during Tuesday's trading, and strong inflows helped lift the Egyptian pound's average value against the dollar by about 10 piasters, to around 47.35 pounds per dollar.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "وقّع بنك مصر اتفاقية تمويل بقيمة 500 مليون دولار مع مؤسسة التمويل الأفريقية، تمتد إلى 5 سنوات، لدعم القطاعات الإنتاجية وتمويل التجارة.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Banque Misr signed a $500 million financing agreement with the Africa Finance Corporation, extending over five years, to support productive sectors and finance trade.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن النادي الأهلي رسمياً تمديد عقد لاعب الفريق الأول لكرة القدم محمد هاني لمدة ثلاث سنوات مقبلة، بخلاف ما تبقى من الموسم الحالي.",
-          "src_ar": "العربية مصر",
-          "en": "Al Ahly officially announced the extension of first-team footballer Mohamed Hany's contract for the next three years, in addition to what remains of the current season.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أدانت محكمة أرجنتينية أفراداً من الفريق الطبي لنجم كرة القدم دييغو مارادونا بتهمة القتل غير العمد نتيجة الإهمال في قضية وفاته عام 2020، وحكمت على الطبيب ليوبولدو لوكي بالسجن عشر سنوات، ضمن أحكام بالسجن تراوحت بين 3 و10 سنوات بحق ستة من أفراد الطاقم الطبي.",
-          "src_ar": "رويترز العربية وbeIN Sports",
-          "en": "An Argentine court convicted members of football star Diego Maradona's medical team of negligent manslaughter over his death in 2020, sentencing Dr Leopoldo Luque to ten years in prison, among sentences of between 3 and 10 years for six members of the medical staff.",
-          "src_en": "Reuters Arabic and beIN Sports"
+          "ar": "جدّد النجم البرازيلي نيمار عقده مع نادي سانتوس حتى نهاية عام 2027.",
+          "src_ar": "beIN Sports",
+          "en": "Brazilian star Neymar renewed his contract with Santos until the end of 2027.",
+          "src_en": "beIN Sports"
         }
       ]
     }
