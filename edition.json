@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-22T05:00",
+  "id": "2026-12-22T06:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "كشفت مذكرة سرية عن موافقة رئيس الوزراء الإسرائيلي غادي آيزنكوت سابقاً على تدريب قوة فلسطينية في مصر، رغم اعتراضه حالياً.",
-          "en": "A secret memo revealed that Israeli Prime Minister Gadi Eisenkot had previously approved training a Palestinian force in Egypt, despite his current objection.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "غادر رئيس الوزراء الإسرائيلي غادي آيزنكوت متجهاً إلى الولايات المتحدة للقاء الرئيس الأمريكي دونالد ترمب، في أول زيارة له منذ توليه المنصب.",
-          "en": "Israeli Prime Minister Gadi Eisenkot left for the United States to meet US President Donald Trump, on his first visit since taking office.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أصدرت الإمارات تنبيهاً بشأن تأخيرات السفر إلى منطقة شنغن بسبب نظام الحدود البيومتري الجديد، داعية إلى التخطيط مبكراً لتجنب الاضطرابات.",
-          "en": "The UAE issued an advisory on Schengen Area travel delays due to the new biometric border system, urging early planning to avoid disruptions.",
+          "ar": "ستزيل دبي هامش السرعة البالغ 20 كيلومتراً في الساعة في عام 2027، مع مراجعة حدود السرعة على الطرق الرئيسية، في تغيير يستهدف التأثير في حركة السائقين وتعزيز إجراءات السلامة على الطرق.",
+          "en": "Dubai will remove the 20km/h speed buffer in 2027, revising speed limits on key roads, in a change affecting motorists and enhancing road safety measures.",
           "src_ar": "غلف نيوز",
           "src_en": "Gulf News"
         },
         {
-          "ar": "تناولت مباحثات ليبية أمريكية إنهاء الانقسام السياسي وتوحيد المؤسسات في ليبيا تمهيداً لإجراء الانتخابات.",
-          "en": "Libyan-American talks addressed ending the political division and unifying institutions in Libya in preparation for holding elections.",
+          "ar": "نقلت وكالة الأنباء المركزية الكورية الرسمية عن الزعيم الكوري الشمالي كيم جونج أون قوله إن حزب العمال الحاكم اتخذ تدابير إضافية لتعزيز وضع الدولة النووي.",
+          "en": "North Korea's official KCNA quoted leader Kim Jong Un as saying the ruling Workers' Party had taken additional measures to strengthen the state's nuclear status.",
+          "src_ar": "رويترز العربية",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "تسلمت الجزائر ستة صينيين قالت إن مجموعة تابعة لتنظيم الدولة في الساحل اختطفتهم في مالي منذ أكثر من عام.",
+          "en": "Algeria received six Chinese nationals who it said had been kidnapped in Mali more than a year ago by a group affiliated with Islamic State in the Sahel.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تساءل المحلل السياسي عمر بو سعيدة عما إذا كان الترحيب الأمريكي بتعيين صدام حفتر قائداً لقوات شرق ليبيا يفتح الطريق لإنهاء الانقسام في البلاد.",
-          "en": "Political analyst Omar Bou Saida asked whether the US welcome for Saddam Haftar's appointment as commander of eastern Libya's forces opens the way to ending the country's division.",
+          "ar": "جرفت فيضانات سيارة تقل خمسة أشخاص بالقرب من مدينة قلات، مركز ولاية زابل جنوبي أفغانستان.",
+          "en": "Floods swept away a car carrying five people near the city of Qalat, the capital of Zabul province in southern Afghanistan.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أظهرت لقطات متداولة حريقاً على أرض مطار سياتل-تاكوما الدولي المغطاة بالثلوج، وسط تقارير عن بقاء الركاب عالقين داخل الطائرات لأكثر من سبع ساعات.",
-          "en": "Circulating footage showed a fire on the snow-covered ground at Seattle-Tacoma International Airport, amid reports that passengers remained stuck inside aircraft for more than seven hours.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
+          "ar": "رفعت وزارة العدل الأمريكية دعوى لإغلاق مركز في رود آيلاند للإشراف على تعاطي المخدرات.",
+          "en": "The US Justice Department sued to shut down a supervised drug use center in Rhode Island.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "بدأ إيلون ماسك وشركة سبيس إكس توزيع أسهم على ملايين الأطفال في الولايات المتحدة.",
+          "en": "Elon Musk and SpaceX began distributing shares to millions of children in the United States.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,20 +54,14 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تتضمن خطة حكومية مصرية تنفيذ خط غاز بطول 22 كيلومتراً لتعزيز اكتشافات البحر المتوسط وربطها بالإنتاج المحلي.",
-          "en": "An Egyptian government plan includes building a 22-kilometre gas pipeline to boost Mediterranean discoveries and link them to domestic production.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "شدّدت واشنطن قيود تصدير رقائق الذكاء الاصطناعي إلى الصين.",
+          "en": "Washington tightened restrictions on exporting AI chips to China.",
+          "src_ar": "الشرق Bloomberg مصر",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "أطلقت شركة أنثروبيك نموذجي الذكاء الاصطناعي «كلود أوبوس 5.6» و«كلود سونيت 5.6»، قائلة إنهما يوفران قدرات أقوى في البرمجة والأعمال المهنية دون تغيير في الأسعار، وإن أوبوس 5.6 حقق نتيجة تفوق ضعف ما حققه سلفه في سير العمل التجاري.",
-          "en": "Anthropic launched the AI models 'Claude Opus 5.6' and 'Claude Sonnet 5.6', saying they offer stronger coding and professional-work capabilities with no price change, and that Opus 5.6 scored more than double its predecessor in commercial workflows.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الثلاثاء مستقراً، وسط تحسن شهية المستثمرين للمخاطرة مدعوماً بالمكاسب التي سجلتها وول ستريت.",
-          "en": "Japan's Nikkei index opened Tuesday trading steady, amid improved investor risk appetite supported by Wall Street gains.",
+          "ar": "تعرّض مركز البيانات الرئيسي التابع لشركة إنسكايل، البالغة تكلفته 45 مليار دولار والذي تطوره لصالح شركة أنثروبيك، لانهيار هيكلي جزئي، في تطور جديد يعكس تفاقم المشكلات التي تواجه الشركة الناشئة بالتزامن مع محاولاتها تأمين التمويل اللازم للمشروع.",
+          "en": "Nscale's main data center, costing $45 billion and being developed for Anthropic, suffered a partial structural collapse, in a new development reflecting worsening problems facing the startup as it tries to secure financing for the project.",
           "src_ar": "سي إن بي سي عربية",
           "src_en": "CNBC Arabia"
         }
@@ -78,8 +72,14 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل أليسون ثنائية إثر تمريرتين من يوهان مانزامبي ليقود أستون فيلا إلى الفوز 2-صفر على مضيفه تشيلسي في ختام الجولة 16 من الدوري الإنجليزي الممتاز لكرة القدم.",
-          "en": "Alisson scored twice from two Johan Manzambi assists to lead Aston Villa to a 2-0 win at Chelsea in the closing match of round 16 of the English Premier League.",
+          "ar": "أعلن رؤساء كبار الأندية التركية تضامنهم مع غزة، ودعوا الجماهير إلى المشاركة في مسيرة دعم فلسطين على جسر غلطة في إسطنبول مطلع العام المقبل.",
+          "en": "Presidents of major Turkish clubs announced their solidarity with Gaza and called on fans to take part in a pro-Palestine march on Istanbul's Galata Bridge early next year.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "يطالب رياضي أولمبي أمريكي بمبلغ 3.3 مليون دولار، مدعياً تعرضه لملاحقة قضائية غير مشروعة في قضية البركة العاكسة.",
+          "en": "A US Olympian is seeking $3.3 million, alleging wrongful prosecution in the Reflecting Pool case.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
