@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-22T12:00",
+  "id": "2026-12-22T13:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أدانت الكويت بأشد العبارات تكرار الاعتداءات الإيرانية على أراضيها بالصواريخ والمسيّرات، وقالت وزارة الخارجية الكويتية إن آخرها وقع فجر اليوم، ووصفت الاعتداءات بأنها انتهاك صارخ لسيادة الكويت وتهديد مباشر لأمنها وخرق جسيم للقانون الدولي.",
-          "en": "Kuwait strongly condemned the repeated Iranian attacks on its territory with missiles and drones, with the Kuwaiti foreign ministry saying the latest occurred at dawn today and describing the attacks as a flagrant violation of Kuwait's sovereignty, a direct threat to its security and a grave breach of international law.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "src_en": "Sky News Arabia and Al Jazeera"
+          "ar": "بقرار رئاسي، يُطلق اسم محمد منير على أحد شوارع أسوان.",
+          "en": "By presidential decree, a street in Aswan will be named after Mohamed Mounir.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال رئيس الأركان الإسرائيلي إن الجيش سيواصل حماية البلدات الإسرائيلية انطلاقاً من خطوط دفاعية أمامية.",
-          "en": "The Israeli chief of staff said the army will continue protecting Israeli towns from forward defensive lines.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
+          "ar": "شهد رئيس وزراء باكستان ونائب رئيس الوزراء العُماني للشؤون الاقتصادية منتدى الأعمال العُماني الباكستاني في مركز عُمان للمؤتمرات والمعارض.",
+          "en": "Pakistan's prime minister and Oman's deputy prime minister for economic affairs attended the Omani-Pakistani Business Forum at the Oman Convention and Exhibition Centre.",
+          "src_ar": "مركز الأخبار",
+          "src_en": "News Center"
         },
         {
-          "ar": "قال المدير العام لوزارة الصحة في غزة إن الاحتلال يصعّد بشكل خطير وتيرة اعتداءاته على المدنيين في قطاع غزة، مشيراً إلى وفاة 3 أطفال بسبب البرد الشديد خلال الأيام الثلاثة الماضية وارتفاع كبير في نسبة الأمراض الجلدية والتنفسية في القطاع.",
-          "en": "The director general of Gaza's health ministry said the occupation is dangerously escalating its attacks on civilians in the Gaza Strip, noting that 3 children had died from severe cold over the past three days and that skin and respiratory diseases had risen sharply in the Strip.",
+          "ar": "أعلنت محافظة القدس تلقّي أكثر من 30 منشأة في حي البركة ببلدة الزعيم شرقي القدس المحتلة إخطارات إسرائيلية بوقف العمل فوراً، وسط مخاوف من تنفيذ عمليات هدم مرتقبة.",
+          "en": "The Jerusalem Governorate announced that more than 30 facilities in the Al-Baraka neighbourhood of Al-Za'im, east of occupied Jerusalem, received Israeli notices to stop work immediately, amid fears of impending demolitions.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "عُدّلت بعض أحكام قانون تنظيم المؤسسات العقابية والإصلاحية في الإمارات.",
-          "en": "Some provisions of the UAE law regulating penal and correctional institutions have been amended.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "تفتح الدورة الثالثة من مهرجان الشارقة للآداب فصولاً جديدة للحكاية في 11 يناير.",
+          "en": "The third edition of the Sharjah Literature Festival opens new chapters of storytelling on 11 January.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "حُدّدت مواعيد رمضان وعيد الفطر وعيد الأضحى في الإمارات لعام 2027 والعطلات الرسمية والاستراحات الطويلة المحتملة، استناداً إلى التوقعات الفلكية ورؤية الهلال.",
+          "en": "The UAE's Ramadan, Eid Al Fitr and Eid Al Adha dates for 2027, public holidays and potential long breaks have been set out based on astronomical forecasts and moon sightings.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -42,34 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال مسؤول إن مصر حصرت بشكل مبدئي أصولاً بقيمة 50 مليار جنيه تمهيداً لإدراجها ضمن صندوق عقاري حكومي مرتقب في 2027، وقد ترتفع القيمة النهائية إلى نحو 80 مليار جنيه مع انتهاء الحصر النهائي، وتتوزع الأصول المحصورة على مدينة العلمين الجديدة والعاصمة الإدارية الجديدة بمنطقة الأعمال المركزية، في إطار سعي الحكومة لتعظيم العائد من أصول هيئة المجتمعات العمرانية الجديدة.",
-          "en": "An official said Egypt has initially inventoried assets worth 50 billion pounds ahead of including them in a planned government real-estate fund in 2027, with the final value possibly rising to about 80 billion pounds once the final inventory is complete; the inventoried assets are spread across New Alamein City and the New Administrative Capital's central business district, as the government seeks to maximise returns from New Urban Communities Authority assets.",
-          "src_ar": "الشرق بلومبرغ - مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "رفعت مصر تقديراتها لواردات النفط الخام إلى 16.2 مليون برميل في الربع الأول من 2027.",
+          "en": "Egypt raised its crude oil import estimates to 16.2 million barrels in the first quarter of 2027.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال متعاملون إن شركة برتامينا الإندونيسية اشترت شحنة نادرة من النفط الخفيف جداً من مشروع الجافورة للغاز في السعودية، الذي تُقدّر تكلفته بنحو 100 مليار دولار ويُعد أكبر مشروع محتمل للغاز الصخري خارج الولايات المتحدة.",
-          "en": "Traders said Indonesia's Pertamina bought a rare cargo of very light oil from Saudi Arabia's Jafurah gas project, whose cost is estimated at about $100 billion and which is the largest potential shale gas project outside the United States.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "يتجه اليورو لأكبر خسائر سنوية أمام الدولار في أكثر من عقد خلال العام الجاري، إذ تسبب التضخم الناتج عن حرب إيران والموجة البيعية التي ضربت سوق السندات في فرنسا في تدهور التوقعات الاقتصادية لمنطقة اليورو.",
-          "en": "The euro is heading for its biggest annual losses against the dollar in more than a decade this year, as inflation resulting from the Iran war and the sell-off that hit France's bond market deteriorated the eurozone's economic outlook.",
-          "src_ar": "سي إن بي سي عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "عُدّلت قراءة نمو الاقتصاد البريطاني في الربع الثالث إلى 0.6% من 0.7% سابقاً.",
-          "en": "The reading of UK economic growth in the third quarter was revised to 0.6% from 0.7% previously.",
+          "ar": "وقّعت قطر للطاقة اتفاقية لتزويد كوريا الجنوبية بالغاز المسال لثلاث سنوات.",
+          "en": "QatarEnergy signed an agreement to supply South Korea with liquefied natural gas for three years.",
           "src_ar": "العربية Business",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "يستفيد المقيمون في الإمارات من ربط الدرهم بالدولار مع هبوط العملات الآسيوية إلى مستويات قياسية منخفضة، ما يعزز قيمة التحويلات المالية.",
-          "en": "UAE expats are benefiting from the dirham's dollar peg as Asian currencies hit record lows, boosting the value of remittances.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
+          "ar": "افتتحت المؤشرات المصرية على تباين في مستهل تعاملات جلسة الثلاثاء، واستقر المؤشر الثلاثيني مسجلاً 50409 نقاط.",
+          "en": "Egyptian indices opened mixed at the start of Tuesday's session, with the EGX30 stable at 50,409 points.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "سجّل الذهب أدنى مستوى له في 3 أسابيع.",
+          "en": "Gold recorded its lowest level in three weeks.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تشارك 86 خيلاً غداً في بطولة جمعية الإمارات للخيول العربية في الظفرة.",
-          "en": "86 horses will take part tomorrow in the Emirates Arabian Horse Society championship in Al Dhafra.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "src_en": "WAM"
+          "ar": "أعلن سانتوس تجديد عقد نيمار حتى نهاية 2027.",
+          "en": "Santos announced the renewal of Neymar's contract until the end of 2027.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         }
       ]
     }
