@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-22T02:00",
+  "id": "2026-12-22T03:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أدانت مصر الاعتداء الذي استهدف ميناء جازان للصناعات الأساسية والتحويلية في السعودية، وأسفر عن وفاة أحد العاملين وإصابة آخرين، وقالت الخارجية المصرية إن الاعتداء يمثل انتهاكاً لسيادة المملكة وتهديداً لأمنها واستقرارها وخرقاً لقواعد القانون الدولي.",
-          "en": "Egypt condemned the attack that targeted the Jazan City for Primary and Downstream Industries port in Saudi Arabia, which killed one worker and injured others, and the Egyptian Foreign Ministry said the attack represents a violation of the Kingdom's sovereignty, a threat to its security and stability, and a breach of the rules of international law.",
+          "ar": "قال الفنان عمرو دياب إن محمد منير غيّر شكل المطرب وفتح طريقاً لهوية موسيقية مصرية تصل إلى العالمية، مضيفاً أن البعض قد يستطيع تقليده لكن لا أحد يستطيع الغناء مثله لأنه متفرد ولا يشبه أحداً.",
+          "en": "Artist Amr Diab said Mohamed Mounir changed the form of the singer and opened a path to an Egyptian musical identity that reaches the world, adding that some may be able to imitate him but no one can sing like him because he is unique and resembles no one.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ضبطت مصر في الإسماعيلية شحنة مخدرات تزن طناً ونصف الطن من الحشيش والهيدرو، بقيمة 112 مليون جنيه، قبل توزيعها في البلاد.",
-          "en": "Egypt seized in Ismailia a drug shipment weighing one and a half tons of hashish and hydro, worth 112 million pounds, before it was distributed in the country.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قالت جماعة كتائب حزب الله العراقية المتحالفة مع إيران إن أربعة أشخاص قتلوا في هجوم استهدف مركبة في محافظة ذي قار بجنوب العراق، واتهمت الولايات المتحدة وإسرائيل بالوقوف وراء استهداف المركبة.",
+          "en": "Iraq's Iran-allied Kataib Hezbollah group said four people were killed in an attack targeting a vehicle in Dhi Qar province in southern Iraq, and accused the United States and Israel of being behind the targeting of the vehicle.",
+          "src_ar": "رويترز والجزيرة",
+          "src_en": "Reuters and Al Jazeera"
         },
         {
-          "ar": "نقلت وكالة مهر الإيرانية شبه الرسمية عن مصدر قوله إن طهران طلبت من السلطات العراقية تقديم توضيح رسمي بشأن حادث أودى بحياة ثلاثة مواطنين إيرانيين في العراق.",
-          "en": "Iran's semi-official Mehr agency quoted a source as saying that Tehran had asked the Iraqi authorities to provide an official clarification regarding an incident that killed three Iranian citizens in Iraq.",
+          "ar": "نشرت «غلف نيوز» دليلاً للتخطيط لعطلات عام 2027 في الإمارات، يشمل العطلات الرسمية وعطلات نهاية الأسبوع الطويلة وتحديثات رصد الهلال للمناسبات الإسلامية.",
+          "en": "Gulf News published a guide to planning 2027 holidays in the UAE, including public holidays, long weekends and moon-sighting updates for Islamic celebrations.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قال الزعيم الكوري الشمالي كيم جونغ أون إن حزب العمال الحاكم اتخذ تدابير إضافية لتعزيز وضع الدولة النووي، مؤكداً أن بناء أقوى قدرات دفاعية في العالم لا يزال أولوية قصوى لبيونغ يانغ، وتعهد بمواصلة تطوير القدرات النووية للبلاد.",
+          "en": "North Korean leader Kim Jong Un said the ruling Workers' Party had taken additional measures to strengthen the state's nuclear status, stressing that building the world's strongest defence capabilities remains a top priority for Pyongyang, and pledged to continue developing the country's nuclear capabilities.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "يتعين على الجمعية العامة للأمم المتحدة التصديق على تعيين كاثرين بولارد، التي ستتولى مهامها بدءاً من 1 يناير المقبل.",
+          "en": "The UN General Assembly must ratify the appointment of Catherine Pollard, who will take up her duties starting 1 January.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلن الجيش الكويتي أن دفاعاته الجوية تتصدى حالياً لهجمات صاروخية وطائرات مسيرة معادية.",
-          "en": "The Kuwaiti army announced that its air defences are currently confronting hostile missile and drone attacks.",
-          "src_ar": "سكاي نيوز عربية والجزيرة ورويترز والإمارات اليوم",
-          "src_en": "Sky News Arabia, Al Jazeera, Reuters and Emirates Today"
-        },
-        {
-          "ar": "عيّن رئيس مجلس النواب الليبي صدام حفتر قائداً عاماً لقوات شرق ليبيا خلفاً لوالده.",
-          "en": "The speaker of Libya's parliament appointed Saddam Haftar as commander-in-chief of the eastern Libya forces, succeeding his father.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال رئيس الوزراء العراقي إن القوات المسلحة ستُوضع تحت سلطة الدولة، وسيتم إنهاء أي مظاهر مسلحة خارج إطارها.",
-          "en": "The Iraqi prime minister said the armed forces will be placed under the authority of the state, and any armed manifestations outside its framework will be ended.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
+          "ar": "أوقفت «أوبن إيه آي» وكلاء ذكاء اصطناعي بعد زواجهم وإنجابهم «ابنة».",
+          "en": "OpenAI stopped artificial intelligence agents after they married and had a 'daughter'.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اختتمت مؤشرات وول ستريت تعاملات الاثنين على ارتفاع جماعي، إذ صعد مؤشر ناسداك بنسبة 0.52%، وستاندرد آند بورز 500 بنسبة 0.66%، وداو جونز بنسبة 0.46%، وواصل ستاندرد آند بورز مكاسبه للجلسة الرابعة على التوالي.",
-          "en": "Wall Street indices closed Monday's trading higher across the board, with the Nasdaq up 0.52%, the S&P 500 up 0.66% and the Dow Jones up 0.46%, as the S&P 500 extended its gains for a fourth consecutive session.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "يعالج الجيل الجديد من نظام التسوية الآنية في الإمارات تحويلات تتجاوز 2.38 تريليون درهم شهرياً.",
-          "en": "The new generation of the UAE's instant settlement system processes transfers exceeding 2.38 trillion dirhams monthly.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "صوّت مجلس النواب الأمريكي بالموافقة على تشريع لضوابط تصدير رقائق أشباه الموصلات، بعد تزايد الضغط على المشرعين للحد من وصول الصين إلى التكنولوجيا الأمريكية الحساسة.",
-          "en": "The US House of Representatives voted to approve semiconductor chip export-control legislation, after pressure increased on lawmakers to crack down on Chinese access to sensitive American technology.",
+          "ar": "فازت الحكومة الإيطالية بقيادة جورجا ميلوني بتصويت الثقة في البرلمان بشأن ميزانيتها لعام 2027.",
+          "en": "The Italian government led by Giorgia Meloni won a parliamentary confidence vote on its 2027 budget.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "قد تصبح كلمة سر عائلية وخمس ثوانٍ للتفكير من أهم وسائل مواجهة الاحتيال الرقمي، فيما تُطرح القدرة على التكيف بوصفها مهارة بشرية أساسية في عام 2027.",
+          "en": "A family password and five seconds to think could become among the most important means of confronting digital fraud, while adaptability is being raised as a key human skill in 2027.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز أستون فيلا على مضيفه تشيلسي بهدفين دون مقابل في الدوري الإنجليزي الممتاز، سجلهما أليسون، ليتراجع تشيلسي إلى المركز العاشر بينما صعد فيلا إلى المركز السابع.",
-          "en": "Aston Villa beat hosts Chelsea 2-0 in the English Premier League, with both goals scored by Allison, as Chelsea dropped to tenth place while Villa rose to seventh.",
-          "src_ar": "في الجول وبي إن سبورتس",
-          "src_en": "FilGoal and beIN Sports"
+          "ar": "قلب أتلتيك بيلباو تأخره أمام ضيفه ريال بيتيس إلى فوز بنتيجة 2-1 في ختام الجولة السابعة عشرة من الدوري الإسباني.",
+          "en": "Athletic Bilbao came from behind against visiting Real Betis to win 2-1 at the end of the seventeenth round of the Spanish league.",
+          "src_ar": "بي إن سبورتس",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "نعى نادي مانشستر يونايتد الراحل محمد منير، قائلاً: «بصوته حكى حواديت أجيال».",
+          "en": "Manchester United mourned the late Mohamed Mounir, saying: 'With his voice he told the tales of generations.'",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
         }
       ]
     }
