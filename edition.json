@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-22T10:00",
+  "id": "2026-12-22T11:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رواية إسرائيلية تربط آثار مصر بالنبي يوسف، وحواس يصفها بأنها «خزعبلات».",
-          "en": "An Israeli account links Egypt's antiquities to Prophet Joseph, and Hawass describes it as \"nonsense\".",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "عقب مقارنتها بـ«الباسيج» الإيراني، اتهم وزير الأمن الإسرائيلي يائير غولان نتنياهو بالتحريض على قتل عناصر الشرطة.",
-          "en": "Following its comparison to Iran's Basij, Israeli Security Minister Yair Golan accused Netanyahu of inciting the killing of police officers.",
+          "ar": "رفضت الولايات المتحدة خطة رئيس الوزراء الإسرائيلي بنيامين نتنياهو لمهاجمة إيران، بحسب ما نقل موقع «والا» عن مصدر.",
+          "en": "The United States rejected Israeli Prime Minister Benjamin Netanyahu's plan to attack Iran, according to the Walla website citing a source.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تعهد رئيس برنامج الأغذية العالمي التابع للأمم المتحدة ببذل كل ما يمكن لمنع مجاعة في جنوب السودان، بعد تحذير خبراء أمن غذائي مدعومين من الأمم المتحدة من أن أجزاء من البلاد قد تتضرر في أي وقت بين الآن ونهاية مارس.",
-          "en": "The head of the UN World Food Programme pledged to do everything possible to prevent a famine in South Sudan, after UN-backed food security experts warned that parts of the country could be hit any time between now and the end of March.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "اندلع حريق داخل سجن بالمكسيك عقب أعمال شغب نفذها عدد من النزلاء.",
-          "en": "A fire broke out inside a prison in Mexico following riots by a number of inmates.",
+          "ar": "قال زعيم حزب «يشر» الإسرائيلي غادي آيزنكوت إنه سيجتمع اليوم بالرئيس الأميركي دونالد ترامب، وسينقل له رسالة واضحة مفادها أن نتنياهو يمثل الأقلية.",
+          "en": "Israeli Yashar party leader Gadi Eisenkot said he will meet US President Donald Trump today and convey a clear message that Netanyahu represents the minority.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "يحتاج «أبوليالي» إلى 100 ألف درهم لعلاج ورم في الكليتين.",
-          "en": "\"Abu Layali\" needs 100,000 dirhams to treat a tumour in both kidneys.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "ألقت شرطة دبي القبض على سبعة أشخاص بعد تفكيك عصابة إجرامية دولية استهدفت مقيمين في الإمارات والخليج بعملية احتيال بقيمة 30 مليون درهم، وكشفت شبكة للاتجار بالبشر.",
+          "en": "Dubai Police arrested seven people after busting an international crime syndicate that targeted UAE and Gulf residents in a Dh30 million scam, exposing a human trafficking network.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "انتشلت فرق الإنقاذ التركية شخصاً على قيد الحياة بعد نحو ثماني ساعات من البحث تحت أنقاض مبنى من ستة طوابق انهار جزئياً في ولاية قونيا، فيما بلغت حصيلة الحادث حتى الآن وفاة شخص وإنقاذ ثمانية آخرين.",
+          "en": "Turkish rescue teams pulled a person alive after about eight hours of searching under the rubble of a partially collapsed six-storey building in Konya province, with the toll so far at one dead and eight others rescued.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حثت منظمة «بيتا» قيادة الدفاع الجوي الأميركية الشمالية «نوراد» على تحديث مزلقة بابا نويل بترقية كهربائية، ما أثار جدلاً حول التقاليد ورعاية الحيوان في موسم عيد الميلاد.",
+          "en": "PETA urged NORAD to modernise Santa's sleigh with an electric upgrade, sparking debate over tradition and animal welfare this Christmas season.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -48,40 +48,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رفعت مصر تقديراتها لواردات النفط الخام إلى 16.2 مليون برميل في الربع الأول من عام 2027.",
-          "en": "Egypt raised its crude oil import estimates to 16.2 million barrels in the first quarter of 2027.",
-          "src_ar": "العربية مصر والعربية Business",
-          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
-        },
-        {
-          "ar": "أثار منتج ادخار شهية المستثمرين الأفراد في مصر، مع منافسة تتجاوز أسعار الفائدة.",
-          "en": "A savings product whetted the appetite of individual investors in Egypt, with competition going beyond interest rates.",
-          "src_ar": "العربية مصر والعربية Business",
-          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
-        },
-        {
-          "ar": "تراجعت أسعار الذهب في دبي، إذ بلغ سعر عيار 22 قيراطاً 401.25 درهم للغرام، وسط معاناة الذهب عالمياً من ارتفاع تكاليف الاقتراض ومخاوف التضخم.",
-          "en": "Dubai gold prices fell, with 22K at Dh401.25 per gram, as global bullion struggled amid higher borrowing costs and inflation concerns.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أعلنت شركة أليك القابضة الإماراتية حصول شركتين تابعتين لها على عقود وأوامر تغيير بقيمة إجمالية تقارب 1.476 مليار درهم.",
-          "en": "UAE company Alec Holding announced that two of its subsidiaries had obtained contracts and change orders worth a total of nearly AED 1.476 billion.",
+          "ar": "نددت الصين بشدة، الثلاثاء، بالقيود الجديدة التي أقرها المشرعون الأميركيون على صادرات الرقائق، متوعدة باتخاذ تدابير مضادة، وقال متحدث باسم وزارة التجارة الصينية إن الإجراءات الأميركية تتجاهل القواعد الدولية.",
+          "en": "China strongly condemned on Tuesday the new restrictions approved by US lawmakers on chip exports, vowing countermeasures, and a Chinese commerce ministry spokesman said the US measures ignore international rules.",
           "src_ar": "سي إن بي سي عربية",
           "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+        },
         {
-          "ar": "قال الصهباني إن زلاتكو سيفتح أبواب «الأبيض» لوجوه جديدة في معسكر أبوظبي.",
-          "en": "Al-Sahbani said Zlatko will open the doors of \"Al Abyad\" to new faces at the Abu Dhabi camp.",
+          "ar": "وقعت شركة أنابيب الشرق الأوسط اتفاقيات مع شركة أرامكو بقيمة 133 مليون دولار.",
+          "en": "Middle East Pipes Company signed agreements with Aramco worth $133 million.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أعلن مصرف الإمارات المركزي نمو التسهيلات الائتمانية للعملاء المقترضين بنسبة 10.6% في سبتمبر الماضي.",
+          "en": "The UAE Central Bank announced that credit facilities for borrowing customers grew by 10.6% last September.",
           "src_ar": "الإمارات اليوم",
           "src_en": "Emirates Today"
+        },
+        {
+          "ar": "بدأ الملياردير إيلون ماسك وشركة سبيس إكس توزيع أسهم مجانية على الأطفال الأميركيين ضمن برنامج «حسابات ترامب الاستثمارية»، وقد تتجاوز القيمة الإجمالية للهبة 20 مليار دولار، إذ سيحصل كل طفل لديه حساب نشط على سهمين من سبيس إكس.",
+          "en": "Billionaire Elon Musk and SpaceX began distributing free shares to American children under the \"Trump investment accounts\" programme, with the total gift potentially exceeding $20 billion, as each child with an active account will receive two SpaceX shares.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أُطلق برنامج وطني لإعادة هيكلة الشركات المملوكة للدولة في ليبيا، وأكد رئيس الوزراء عبد الحميد الدبيبة أن الخطوة تأتي في إطار إصلاح اقتصادي شامل.",
+          "en": "A national programme was launched to restructure state-owned companies in Libya, and Prime Minister Abdul Hamid Dbeibah said the step comes as part of comprehensive economic reform.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
