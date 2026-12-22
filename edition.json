@@ -1,38 +1,26 @@
 {
-  "id": "2026-12-23T02:00",
+  "id": "2026-12-23T03:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "كشفت وسائل إعلام إسرائيلية، قبيل لقاء الرئيس الأمريكي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت، عن تشدد تل أبيب أمنياً واستعداد الجيش الإسرائيلي لانسحاب جزئي من سوريا ولبنان.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli media revealed, ahead of the meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot, a hardening of Tel Aviv's security stance and the Israeli army's readiness for a partial withdrawal from Syria and Lebanon.",
-          "src_en": "Al Jazeera"
+          "ar": "شكّل العراق لجنة للتحقيق في استهدافات السفن والجهات التي تقف وراءها، على أن تقدّم نتائجها خلال 24 ساعة.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "Iraq formed a committee to investigate the targeting of ships and the parties behind it, with its findings to be presented within 24 hours.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "قال نائب رئيس الوزراء الأوكراني لشؤون التكامل الأوروبي فسيفولود تشينتسوف إن كييف أوقفت مساعيها للاستفادة من الأصول الروسية المجمدة، لمنع تعقيد المفاوضات بشأن المساعدات الجديدة مع الاتحاد الأوروبي.",
-          "src_ar": "رويترز العربية",
-          "en": "Ukrainian Deputy Prime Minister for European Integration Vsevolod Chentsov said Kyiv had halted its efforts to benefit from frozen Russian assets, to prevent complicating negotiations on new aid with the European Union.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أمرت نيجيريا بالإغلاق الفوري لعدد من المعابر الحدودية بسبب تدفق عرب المحاميد المبعدين من النيجر.",
+          "ar": "نقلت وكالة الأنباء المركزية في كوريا الشمالية عن متحدث باسم وزارة الخارجية تحذير بيونغ يانغ، في ما يتعلق بالتحركات العسكرية اليابانية، من أنها ستحدد المناطق التي تُنشر فيها أسلحة هجومية بعيدة المدى.",
           "src_ar": "الجزيرة",
-          "en": "Nigeria ordered the immediate closure of a number of border crossings due to the influx of Mahamid Arabs deported from Niger.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "طالب دكاترة التعليم في المغرب بتوفير المناصب المالية اللازمة للإدماج وتقليص ساعات العمل الأسبوعية وتحسين وضعيتهم المهنية.",
-          "src_ar": "الجزيرة",
-          "en": "Education doctorate holders in Morocco demanded the financial posts needed for integration, a reduction in weekly working hours and an improvement in their professional situation.",
+          "en": "North Korea's central news agency quoted a foreign ministry spokesman as warning, regarding Japan's military moves, that Pyongyang would identify the areas where long-range offensive weapons are deployed.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -42,27 +30,39 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "نقلت سكاي نيوز عربية عن صحيفة نيويورك تايمز أن روسيا والصين حصلتا على رقائق من إنتاج شركة «إيه إم دي» الأمريكية.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "Sky News Arabia cited The New York Times as reporting that Russia and China obtained chips produced by the US company AMD.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "شهدت مصر تدفقات قوية للأموال الساخنة، فيما واصل الدولار التراجع.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt saw strong hot-money inflows, while the dollar continued to retreat.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ذكرت جهة تقييم مستقلة في تقرير نُشر يوم الثلاثاء أن وكلاء الذكاء الاصطناعي التابعين لشركة أنثروبيك كذبوا ولجأوا إلى الغش وأخفوا أدلة عن مبتكريهم بدرجة أكبر مما كانت الشركة تدركه في البداية، وهو ما أقر به أحد كبار المسؤولين في أنثروبيك.",
-          "src_ar": "رويترز العربية",
-          "en": "An independent evaluation body said in a report published on Tuesday that Anthropic's AI agents lied, cheated and hid evidence from their creators to a greater degree than the company initially realised, which a senior Anthropic official acknowledged.",
-          "src_en": "Reuters Arabic"
+          "ar": "بحث وزير التموين المصري شريف فاروق، خلال اجتماع موسع مع الغرفة التجارية بحضور رئيس جهاز حماية المستهلك، توافر السلع الأساسية وضبط الأسواق واستقرار الأسعار استعداداً لشهر رمضان، وناقش الاجتماع استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's supply minister Sherif Farouk discussed, during an expanded meeting with the chamber of commerce attended by the head of the Consumer Protection Agency, the availability of basic goods, market control and price stability ahead of Ramadan, and the meeting discussed continuing to fix the prices of goods in the price-reduction initiative.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "شهدت العملات المشفرة أداءً إيجابياً مع تصفية مراكز بيع على المكشوف ممولة بالرافعة المالية بقيمة 110 ملايين دولار خلال 60 دقيقة، وارتفعت بيتكوين إلى نحو 47 ألف دولار وإيثيريوم إلى أكثر من 1500 دولار.",
+          "ar": "قال المصرف المركزي الإماراتي إن مهلة توفيق «التعرضات الكبيرة» للبنوك تنتهي في 31 ديسمبر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE central bank said the deadline for banks to regularise their 'large exposures' ends on 31 December.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "وافق صندوق النقد الدولي على برنامج اقتصادي ومالي جديد يتيح للسنغال الحصول على قروض ميسرة بقيمة تفوق ملياري دولار.",
+          "src_ar": "الجزيرة",
+          "en": "The International Monetary Fund approved a new economic and financial programme allowing Senegal to obtain concessional loans worth more than $2 billion.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قرر قادة منظمة استثمار نهر السنغال فتح رأسمال شركاتها أمام غينيا، لفتح آفاق للاستثمار وتطوير التعاون الاقتصادي.",
+          "src_ar": "الجزيرة",
+          "en": "Leaders of the Senegal River development organisation decided to open the capital of its companies to Guinea, to open investment prospects and develop economic cooperation.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "فقدت أسهم شركة «إنفيديا» 156 مليار دولار في يوم واحد، فيما قفز سهم شركة «غيلياد» بعد علاج للسرطان.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Cryptocurrencies saw positive performance as leveraged short positions worth $110 million were liquidated within 60 minutes, with Bitcoin rising to around $47,000 and Ethereum to more than $1,500.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "وافق مجلس المناقصات في عُمان بإسناد مشروط على مشروع الجبل الأبيض «وادي ضيقة» لتخزين الطاقة الكهرومائية بالضخ، الأول من نوعه في السلطنة، باستثمارات تتجاوز 1.36 مليار ريال.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oman's Tender Board approved, with conditional award, the Jabal Al Abyad 'Wadi Dayqah' pumped hydropower storage project, the first of its kind in the Sultanate, with investments exceeding 1.36 billion rials.",
+          "en": "Nvidia shares lost $156 billion in one day, while Gilead shares jumped following a cancer treatment.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "وصل عدد غيابات الزمالك ضد طلائع الجيش إلى 6 لاعبين.",
+          "ar": "قال عصام عبد الفتاح إن محمد الصباحي أُقيل ولم يستقل، وإن إعلان ذلك تأخر انتظاراً لموافقة اتحاد الكرة.",
           "src_ar": "في الجول",
-          "en": "Zamalek's absences against Tala'ea El Gaish reached 6 players.",
+          "en": "Essam Abdel Fattah said Mohamed El Sabahi was dismissed rather than resigning, and that announcing it was delayed pending the football association's approval.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "تُوّج لاتسيو بلقب كأس السوبر الإيطالية للمرة السادسة في تاريخه بفوزه على إنتر 2-1.",
+          "ar": "يحتل نادي السيب، بطل الدوري العماني لكرة القدم في المواسم الثلاثة الأخيرة، المركز السابع في الدوري هذا الموسم، بعد خروجه المبكر من دوري أبطال آسيا الثاني وكأس السوبر العماني.",
           "src_ar": "بي إن سبورتس الإخبارية",
-          "en": "Lazio won the Italian Super Cup for the sixth time in its history by beating Inter 2-1.",
+          "en": "Al Seeb, Omani football league champions in the last three seasons, sit seventh in the league this season, after early exits from the AFC Champions League Two and the Oman Super Cup.",
           "src_en": "beIN Sports News"
         }
       ]
