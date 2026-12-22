@@ -1,49 +1,49 @@
 {
-  "id": "2026-12-22T08:00",
+  "id": "2026-12-22T09:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ألقت أجهزة الأمن المصرية القبض على صاحبة مقولة «كل الرجال أندال» في قضية تتعلق بشهادة دكتوراه مزيفة.",
-          "en": "Egyptian security forces arrested the woman behind the phrase \"all men are scoundrels\" in a case involving a fake doctorate.",
+          "ar": "أثار عدم إقامة جنازة عسكرية لمحمد منير جدلاً، فيما قال رئيس اتحاد النقابات الفنية إنه لم يطلبها.",
+          "en": "The absence of a military funeral for Mohamed Mounir sparked debate, while the head of the Federation of Artistic Syndicates said he had not requested one.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تتوقع الأرصاد هطول أمطار خفيفة وانخفاض درجات الحرارة وهبوب رياح قوية تصل سرعتها إلى 40 كيلومتراً في الساعة في الإمارات، مع ارتفاع الرطوبة ليلاً في المناطق الداخلية.",
-          "en": "Light rain, cooler temperatures and strong winds of up to 40km/h are forecast for the UAE, with humidity rising overnight in inland areas.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قال الرئيس التركي رجب طيب أردوغان إن أي نهج يستبعد تركيا لن يسهم في حل مشكلات أوروبا، بل سيتسبب في ظهور مجالات جديدة للمشكلات.",
-          "en": "Turkish President Recep Tayyip Erdogan said any approach that excludes Turkey will not help solve Europe's problems, but will instead create new areas of problems.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "صدر بعد ست سنوات القرار الاتهامي في قضية مرفأ بيروت، وأُحيل ملف ميشيل عون إلى البرلمان.",
-          "en": "Six years on, the indictment decision in the Beirut port case was issued, and Michel Aoun's file was referred to parliament.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رفعت نقابات دعوى ضد لجنة تكافؤ فرص العمل الأمريكية بشأن قيود جديدة على قضايا التمييز الداخلية للموظفين الفيدراليين.",
-          "en": "Unions sued the US Equal Employment Opportunity Commission over new limits on federal workers' in-house discrimination cases.",
+          "ar": "قالت وزارة الخارجية الأمريكية إنها وافقت على صفقة محتملة لبيع السعودية نظاماً للإنذار من الصواريخ الباليستية والاتصالات عبر الأقمار الصناعية ومعدات ذات صلة بقيمة 12 مليار دولار.",
+          "en": "The US State Department said it approved a possible sale to Saudi Arabia of a ballistic missile warning and satellite communications system and related equipment for $12 billion.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         },
         {
-          "ar": "تتعامل خدمة البريد الأمريكية مع حادث سيبراني في أعقاب ادعاءات مجموعة قرصنة.",
-          "en": "The US Postal Service is tackling a cyber incident in the wake of hacking group claims.",
+          "ar": "قالت وزارة الدفاع الروسية إن قواتها استهدفت سفن شحن في البحر الأسود وميناء تشورنومورسك الأوكراني.",
+          "en": "Russia's Defence Ministry said its forces targeted cargo ships in the Black Sea and Ukraine's Chornomorsk port.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "قال الجيش الإسرائيلي إن تفعيل صفارات الإنذار في منطقة عرب العرامشة وحنيتا شمال إسرائيل سببه تشخيص خاطئ.",
+          "en": "The Israeli army said sirens activated in the Arab al-Aramshe and Hanita area in northern Israel were due to a false identification.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "أطلقت شركة سبيس إكس مركبة ستارشيب الفضائية العملاقة من ولاية تكساس، في محاولة لإعادة سفينة فضاء كاملة إلى برج الإطلاق.",
+          "en": "SpaceX launched its giant Starship spacecraft from Texas in a bid to return a full spacecraft to the launch tower.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قالت الشرطة البريطانية إن أندرو تيت وُجهت إليه تهمتا الاغتصاب والاتجار بالبشر في بريطانيا.",
+          "en": "British police said Andrew Tate was charged with rape and human trafficking in Britain.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
@@ -54,32 +54,26 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وافق الرئيس التنفيذي لبنك كوميرزبانك وثلاثة من أعضاء مجلس إدارته على الاستقالة مع سيطرة يونيكريديت على البنك.",
-          "en": "Commerzbank's CEO and three board members agreed to step down as UniCredit takes control.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "قد يصل الدولار في مصر إلى 55 جنيهاً بنهاية عام 2027.",
+          "en": "The dollar in Egypt could reach 55 pounds by the end of 2027.",
+          "src_ar": "العربية مصر والعربية Business",
+          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
         },
         {
-          "ar": "قالت شركة إيري إندمنيتي إن جهة غير مصرح لها سرقت بيانات وثائق التأمين والمطالبات.",
-          "en": "Erie Indemnity said an unauthorized party stole insurance policy and claims data.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "أنهت شركة نايكي عقدها مدى الحياة مع نجم دوري كرة السلة الأمريكي للمحترفين كيفن دورانت.",
-          "en": "Nike ended its lifetime contract with NBA star Kevin Durant.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "استقرت أسعار النفط مع تراجع أثر زيادة المعروض بفعل مخاطر الشرق الأوسط.",
+          "en": "Oil prices were stable as Middle East risks offset the effect of increased supply.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "رفع المدعي العام لولاية كاليفورنيا دعوى ضد شركة درافت كينغز، معتبراً أن مسابقات الرياضات الخيالية اليومية على منصتها غير قانونية بموجب قانون الولاية ويجب إيقافها.",
-          "en": "California's attorney general sued DraftKings, arguing that its popular online platform's daily fantasy sports contests are illegal under state law and must be shut down in the most populous US state.",
+          "ar": "تبرع إيلون ماسك بأسهم في سبيس إكس بقيمة تتجاوز 20 مليار دولار.",
+          "en": "Elon Musk donated SpaceX shares worth more than $20 billion.",
+          "src_ar": "العربية Business",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أعلن الرئيس الأمريكي دونالد ترامب فرض رسوم جمركية بنسبة 100% على واردات فحم الأنثراسيت، مستنداً إلى مخاوف تتعلق بالأمن القومي.",
+          "en": "US President Donald Trump announced a new 100% tariff on anthracite coal imports, citing national security concerns.",
           "src_ar": "رويترز",
           "src_en": "Reuters"
         }
