@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-22T17:00",
+  "id": "2026-12-22T18:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أكد الرئيس المصري عبد الفتاح السيسي ضرورة قيام هيئة قناة السويس بتنويع مصادر دخل القناة واستحداث أنشطة جديدة، بما يعزز قدراتها التنافسية ويدعم مكانتها في حركة التجارة العالمية، مع استمرار تطوير المجرى الملاحي.",
-          "en": "Egyptian President Abdel Fattah El-Sisi stressed the need for the Suez Canal Authority to diversify the canal's sources of income and create new activities, enhancing its competitiveness and supporting its standing in global trade, while continuing to develop the waterway.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وجّه الرئيس المصري عبد الفتاح السيسي بإنهاء نظام الفترات المسائية بجميع المدارس الحكومية بحلول عام 2029، وأكد ضرورة التوسع في إنشاء مدارس المتفوقين في العلوم والتكنولوجيا (STEM) وتطوير منظومة التعليم.",
+          "src_ar": "رئاسة الجمهورية المصرية والعربية مصر",
+          "en": "Egyptian President Abdel Fattah El-Sisi directed that the evening-period system in all government schools be ended by 2029, and stressed the need to expand STEM schools for outstanding students and develop the education system.",
+          "src_en": "Egyptian Presidency and Al Arabiya Egypt"
         },
         {
-          "ar": "قضت محكمة جنايات جنوب الزقازيق بالسجن 10 سنوات على متهم يبلغ من العمر 33 عاماً، لاتهامه بتهديد سيدة وابتزازها إلكترونياً عبر تطبيق واتساب بنشر صور خاصة في محافظة الشرقية.",
-          "en": "The South Zagazig Criminal Court sentenced a 33-year-old defendant to 10 years in prison for threatening a woman and extorting her electronically via WhatsApp by threatening to publish private photos in Sharqia Governorate.",
-          "src_ar": "العربية مصر",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "عقدت الإمارات وزيمبابوي الجولة الثانية من المشاورات السياسية في هراري.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "The UAE and Zimbabwe held the second round of political consultations in Harare.",
+          "src_en": "WAM"
         },
         {
-          "ar": "قال مصدر أمني عراقي إن ناقلة النفط المستهدفة في الموانئ العراقية تعرضت لهجوم بمسيّرتين، وإن الناقلة نفسها تعرضت لهجوم مشابه قبل أيام في منطقة تحميل النفط.",
-          "en": "An Iraqi security source said the oil tanker targeted in Iraqi ports was attacked by two drones, and that the same tanker had been subjected to a similar attack days earlier in the oil loading area.",
-          "src_ar": "الجزيرة والعربية أعمال",
-          "src_en": "Al Jazeera and Al Arabiya Business"
+          "ar": "تلقى سلطان عُمان هيثم بن طارق رسالة خطية من الرئيس السوري أحمد الشرع.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman's Sultan Haitham bin Tariq received a written message from Syrian President Ahmed al-Sharaa.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "قال الدفاع المدني في غزة إن شاباً توفي جراء سقوطه من مرتفع أثناء محاولته إصلاح خيمة نازحين في خان يونس.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza's civil defence said a young man died after falling from a height while trying to repair a displaced people's tent in Khan Younis.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال ليبرمان إن الوقت حان لاستبدال حكومة نتنياهو بحكومة تعتمد على كتلة صهيونية واسعة.",
+          "src_ar": "الجزيرة",
+          "en": "Lieberman said the time has come to replace Netanyahu's government with a government based on a broad Zionist bloc.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,40 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "كشف الجهاز المركزي للتعبئة العامة والإحصاء في مصر عن ارتفاع الفقر المادي إلى 36.6% خلال العام المالي 2023-2024 مقارنة مع 33.5% في 2020-2021، وارتفاع معدل الفقر متعدد الأبعاد إلى 23.8% مقارنة مع 21.3%.",
-          "en": "Egypt's Central Agency for Public Mobilization and Statistics revealed that monetary poverty rose to 36.6% in fiscal year 2023-2024 compared with 33.5% in 2020-2021, while multidimensional poverty rose to 23.8% compared with 21.3%.",
+          "ar": "قال البنك الأوروبي لإعادة الإعمار والتنمية إنه يستثمر ما يصل إلى 15 مليار جنيه مصري في سندات الاستدامة الخاصة ببنك QNB مصر، لدعم الاستثمارات الخضراء والإسكان ميسور التكلفة والشمول المالي وتوسيع حصول المشروعات الصغيرة والمتوسطة على التمويل.",
           "src_ar": "CNBC عربية",
+          "en": "The European Bank for Reconstruction and Development said it is investing up to EGP 15 billion in QNB Egypt's sustainability bonds to support green investments, affordable housing, financial inclusion and wider access to finance for small and medium-sized enterprises.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تتجه مصر لفتح مطاراتها أمام مزيد من الشراكات الدولية، إذ تقدمت 10 تحالفات تضم 22 شركة عالمية للمنافسة على إدارة وتشغيل وتطوير مطار الغردقة الدولي، ضمن خطة لتحديث المطارات وزيادة طاقتها الاستيعابية وجذب الاستثمارات مع احتفاظ الدولة بملكيتها.",
-          "en": "Egypt is moving to open its airports to more international partnerships, with 10 alliances comprising 22 global companies bidding to manage, operate and develop Hurghada International Airport, under a plan to modernise airports, increase capacity and attract investment while the state retains ownership.",
-          "src_ar": "العربية أعمال",
-          "src_en": "Al Arabiya Business"
+          "ar": "يُرفع الحدان الأدنى والأقصى لأجر الاشتراك التأميني إلى ما بين 3200 و19 ألف جنيه بدءاً من يناير 2027.",
+          "src_ar": "العربية مصر",
+          "en": "The minimum and maximum insurance subscription wage will be raised to between EGP 3,200 and EGP 19,000 starting January 2027.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حصلت شركة أليك على عقود في الإمارات بقيمة 403 ملايين دولار.",
-          "en": "ALEC secured contracts in the UAE worth $403 million.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قدم الاتحاد الأوروبي دعماً بقيمة 10 مليارات يورو لأوكرانيا.",
-          "en": "The European Union provided €10 billion in support to Ukraine.",
-          "src_ar": "CNBC عربية",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "يوزع إيلون ماسك أسهماً في سبيس إكس على 9.2 مليون طفل أميركي.",
-          "en": "Elon Musk is distributing SpaceX shares to 9.2 million American children.",
-          "src_ar": "العربية أعمال",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "قال البنك المركزي الأسترالي إن السياسة النقدية تحتاج إلى أن تبقى مقيدة لفترة من الوقت.",
-          "en": "Australia's central bank said monetary policy needs to stay restrictive for a time.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
+          "ar": "ارتفع مؤشر البورصة المصرية الرئيسي 0.4% بنهاية تعاملات الثلاثاء، بدعم من صعود سهم التجاري الدولي 1.2%.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Egypt's main stock market index rose 0.4% at the end of Tuesday's trading, supported by a 1.2% rise in Commercial International Bank shares.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال مدرب إيطاليا جينارو غاتوزو قبل مواجهة السوبر الإيطالي إنه قد يعتزل التدريب بعد عامين أو ثلاثة.",
-          "en": "Italy coach Gennaro Gattuso said before the Italian Super Cup match that he may retire from coaching in two or three years.",
+          "ar": "قال الاتحاد السنغالي لكرة القدم إن منتخب السنغال انسحب من بطولة كأس الأمم الأفريقية 2027 بسبب ما وصفه بالمعاملة التمييزية من الاتحاد الأفريقي (الكاف)، في أحدث حلقة في نزاع بين الطرفين.",
+          "src_ar": "رويترز العربية",
+          "en": "The Senegalese Football Federation said Senegal's national team had withdrawn from the 2027 Africa Cup of Nations over what it described as discriminatory treatment by the Confederation of African Football (CAF), in the latest episode of a dispute between the two sides.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "مُنع روبياليس من الاقتراب من هيرموسو لمسافة تقل عن 200 متر أو التواصل معها لمدة عام، وأُلزم بدفع 3000 يورو تعويضاً عن الأضرار المعنوية.",
           "src_ar": "في الجول",
+          "en": "Rubiales was banned from approaching Hermoso within 200 metres or contacting her for a year, and ordered to pay €3,000 in compensation for moral damages.",
           "src_en": "FilGoal"
         }
       ]
