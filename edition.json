@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-22T21:00",
+  "id": "2026-12-22T22:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ارتفعت حصيلة قتلى حادث تصادم شاحنة وحافلة على شارع الإمارات في الشارقة إلى 14 قتيلاً.",
-          "src_ar": "غلف نيوز",
-          "en": "The death toll from the truck-bus collision on Emirates Road in Sharjah has risen to 14.",
-          "src_en": "Gulf News"
+          "ar": "هنّأت القوات المسلحة المصرية الفريق أول ركن صدام خليفة حفتر بمناسبة توليه منصب القائد العام للجيش الليبي، مؤكدة عمق العلاقات التاريخية بين الشعبين المصري والليبي واستمرار التنسيق والتعاون المشترك بما يدعم أمن ليبيا واستقرارها.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's armed forces congratulated Lieutenant General Saddam Khalifa Haftar on assuming the post of commander-in-chief of the Libyan army, affirming the depth of historic relations between the Egyptian and Libyan peoples and continued joint coordination and cooperation in support of Libya's security and stability.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال مسؤولون أميركيون إن الولايات المتحدة تنفذ مناورات عسكرية واسعة النطاق قرب سواحل كوبا، فيما حثّت الصين الولايات المتحدة على وقف «تصعيد التوترات» في أميركا اللاتينية.",
-          "src_ar": "سكاي نيوز عربية ورويترز",
-          "en": "US officials said the United States is conducting large-scale military maneuvers near Cuba's coasts, while China urged the US to stop \"escalating tensions\" in Latin America.",
-          "src_en": "Sky News Arabia and Reuters"
-        },
-        {
-          "ar": "خرجت مسيرة بالسيارات والدراجات النارية لمناصري حزب الله في بيروت للمطالبة بطرد السفير الأمريكي.",
+          "ar": "قال الرئيس الأمريكي إنه حقق انتصاراً في إيران دون خوض قتال فعلي، ووصف الهجوم على إيران بأنه كان مثالياً والحصار البحري المفروض عليها بأنه الأنجح في تاريخ البحرية.",
           "src_ar": "الجزيرة",
-          "en": "A motorcade of cars and motorcycles by Hezbollah supporters took to the streets of Beirut demanding the expulsion of the US ambassador.",
+          "en": "The US president said he had achieved a victory in Iran without having to engage in actual fighting, describing the attack on Iran as ideal and the naval blockade imposed on it as the most successful in the navy's history.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رفعت الأمم المتحدة حجم مناشدتها للمساعدات التي تعتزم تقديمها للأراضي الفلسطينية المحتلة، ومنها قطاع غزة، بأكثر من 10 بالمئة إلى 4.6 مليار دولار في العام المقبل، منها 4.06 مليار دولار لقطاع غزة وحده و526 مليون دولار للضفة الغربية بما فيها القدس الشرقية.",
+          "ar": "احتلت الإمارات المركز الأول إقليمياً والثاني عشر عالمياً في مؤشر عدم المساواة بين الجنسين، وفق تقرير التنمية البشرية 2026 الصادر عن برنامج الأمم المتحدة الإنمائي.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "The UAE ranked first regionally and 12th globally in the Gender Inequality Index, according to the United Nations Development Programme's Human Development Report 2026.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "أعلن مصدر في وزارة الكهرباء العمانية اكتمال إصلاح العطل في الشبكة الرئيسية الناجم عن الأحمال الزائدة، واستئناف التيار الكهربائي في المناطق المتضررة من الانقطاع.",
           "src_ar": "مركز الأخبار",
-          "en": "The United Nations raised its aid appeal for the occupied Palestinian territories, including the Gaza Strip, by more than 10 percent to $4.6 billion next year, including $4.06 billion for Gaza alone and $526 million for the West Bank, including East Jerusalem.",
+          "en": "A source at Oman's Ministry of Electricity announced the completion of repairs to the main-grid fault caused by excess loads, and the resumption of electricity supply in the areas affected by the outage.",
           "src_en": "News Center"
         },
         {
-          "ar": "قُتل 23 شخصاً في انهيار أرضي في بيرو.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Twenty-three people were killed in a landslide in Peru.",
-          "src_en": "Sky News Arabia"
+          "ar": "اعتقلت الشرطة الإسرائيلية فلسطينياً واستجوبته للاشتباه في تخطيطه لتنفيذ هجوم في القدس.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli police arrested a Palestinian and interrogated him on suspicion of planning an attack in Jerusalem.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,28 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أعلن الجهاز المركزي للإحصاء ارتفاع معدلات الفقر في مصر إلى 36.6 بالمئة، وسط إجراءات حكومية منعت وصولها إلى 46.9 بالمئة.",
-          "src_ar": "العربية مصر",
-          "en": "The Central Agency for Public Mobilization and Statistics announced that poverty rates in Egypt rose to 36.6 percent, amid government measures that prevented them from reaching 46.9 percent.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "عمّق سهم إنفيديا خسائره إلى 5 بالمئة بعد أن خفضت وكالة ستاندرد آند بورز التصنيف الائتماني طويل الأجل للشركة درجة واحدة إلى «AA-» من «AA»، مشيرة إلى أن الانتهاكات المحتملة لضوابط التصدير الأمريكية تزيد من المخاطر رغم قوة الأسس التشغيلية والمالية للشركة.",
+          "src_ar": "العربية Business وسي إن بي سي عربية",
+          "en": "Nvidia shares deepened their losses to 5 percent after S&P lowered the company's long-term credit rating by one notch to \"AA-\" from \"AA\", noting that potential violations of US export controls increase risks despite the company's strong operational and financial fundamentals.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         },
         {
-          "ar": "قررت وزارة الطيران المدني تحصيل رسوم بقيمة 30 دولاراً على كل راكب مغادر عبر مطار القاهرة الدولي مقابل الخدمات المقدمة، اعتباراً من 1 يناير 2027 وحتى نهاية ديسمبر 2029، على أن تشمل ركاب الرحلات المنتظمة ورحلات الطيران العارض «الشارتر»، وتُحصّل لصالح الشركة المصرية للمطارات.",
-          "src_ar": "العربية مصر والشرق بلومبرغ – مصر",
-          "en": "The Ministry of Civil Aviation decided to charge a $30 fee on every passenger departing through Cairo International Airport for services provided, from 1 January 2027 until the end of December 2029, covering passengers on scheduled and charter flights, to be collected for the Egyptian Airports Company.",
-          "src_en": "Al Arabiya Egypt and Asharq Bloomberg Egypt"
+          "ar": "ستدخل الإمارات فحوص تقييم رقمية على جميع واردات وصادرات الألماس الخام اعتباراً من 1 يناير 2027، باستخدام بيانات سوق تغطي 3,566 فئة من فئات الألماس.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE will introduce digital valuation checks for all rough diamond imports and exports from 1 January 2027, using market data covering 3,566 diamond categories.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "سجل المستثمرون الأجانب والعرب صافي شراء بنحو 891 مليون دولار في أذون الخزانة المحلية بالسوق الثانوية خلال تعاملات الثلاثاء، وساهمت التدفقات القوية في ارتفاع متوسط قيمة الجنيه المصري أمام الدولار بنحو 10 قروش، ليسجل نحو 47.35 جنيه للدولار.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Foreign and Arab investors recorded net purchases of about $891 million in local treasury bills on the secondary market during Tuesday's trading, and strong inflows helped lift the Egyptian pound's average value against the dollar by about 10 piasters, to around 47.35 pounds per dollar.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "حصلت مجموعة برق «اتحاد التقنيات القابضة»، الشركة الأم لمنصة برق، على الموافقة المبدئية للترخيص من مصرف سورية المركزي لتقديم خدمات الدفع والتحويل الإلكتروني في سوريا.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Barq Group (Ittihad Technologies Holding), the parent company of the Barq platform, obtained preliminary licensing approval from the Central Bank of Syria to provide electronic payment and transfer services in Syria.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وقّع بنك مصر اتفاقية تمويل بقيمة 500 مليون دولار مع مؤسسة التمويل الأفريقية، تمتد إلى 5 سنوات، لدعم القطاعات الإنتاجية وتمويل التجارة.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Banque Misr signed a $500 million financing agreement with the Africa Finance Corporation, extending over five years, to support productive sectors and finance trade.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أغلقت المؤشرات الأوروبية على ارتفاعات جماعية بدعم من القطاعين المصرفي والدفاعي، بينما تعرضت أسهم شركات التكنولوجيا لضغوط، إذ صعد مؤشر ستوكس 600 بنحو 0.55 بالمئة ومؤشر داكس الألماني بنحو 0.64 بالمئة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "European indices closed higher across the board, supported by the banking and defence sectors while technology shares came under pressure, with the STOXX 600 up about 0.55 percent and Germany's DAX up about 0.64 percent.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "جدّد النجم البرازيلي نيمار عقده مع نادي سانتوس حتى نهاية عام 2027.",
-          "src_ar": "beIN Sports",
-          "en": "Brazilian star Neymar renewed his contract with Santos until the end of 2027.",
-          "src_en": "beIN Sports"
+          "ar": "حصدت الإمارات 59 ميدالية في ختام منافسات الألعاب الإقليمية العاشرة للأولمبياد الخاص للشرق الأوسط وشمال أفريقيا، التي استضافتها مدينة العين.",
+          "src_ar": "وكالة أنباء الإمارات (وام)",
+          "en": "The UAE won 59 medals at the conclusion of the 10th Special Olympics Middle East and North Africa Regional Games, hosted by Al Ain.",
+          "src_en": "WAM"
         }
       ]
     }
