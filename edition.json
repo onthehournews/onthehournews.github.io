@@ -1,45 +1,39 @@
 {
-  "id": "2026-12-22T15:00",
+  "id": "2026-12-22T16:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وجّه الرئيس المصري عبد الفتاح السيسي بزيادة مخصصات التعليم والصحة في موازنة العام المالي المقبل.",
-          "en": "Egyptian President Abdel Fattah El-Sisi directed an increase in education and health allocations in next fiscal year's budget.",
+          "ar": "قال رئيس معهد البحوث الفلكية والجيوفيزيقية في مصر باسم نبوي إن الهزة المسجلة في نطاق منطقة سقارة الأثرية بمحافظة الجيزة صباح الثلاثاء لم تكن زلزالاً طبيعياً، بل ناتجة عن أعمال إنشائية وحفر، موضحاً أن قوتها بلغت 1.5 درجة على مقياس ريختر دون تأثيرات على المنشآت أو المواقع الأثرية.",
+          "en": "The head of Egypt's National Research Institute of Astronomy and Geophysics, Bassem Nabawy, said the tremor recorded near the Saqqara archaeological area in Giza Governorate on Tuesday morning was not a natural earthquake but resulted from construction and excavation work, adding that it measured 1.5 on the Richter scale with no impact on buildings or archaeological sites.",
           "src_ar": "العربية مصر",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت وزارة الخارجية الإيرانية إن أي هجوم إسرائيلي على لبنان سيقوّض اتفاق وقف إطلاق النار.",
-          "en": "Iran's foreign ministry said any Israeli attack on Lebanon would undermine the ceasefire agreement.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "ودّع محمد صلاح محمد منير بصورة وقلب مكسور.",
+          "en": "Mohamed Salah bid farewell to Mohamed Mounir with a photo and a broken heart.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال وزير الطاقة السعودي إن المملكة ملتزمة باستقرار أسواق النفط العالمية.",
-          "en": "Saudi Arabia's energy minister said the kingdom is committed to the stability of global oil markets.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "حلّت الإمارات في المركز الأول عربياً والثاني عشر عالمياً في مؤشر عدم المساواة بين الجنسين الصادر عن برنامج الأمم المتحدة الإنمائي.",
-          "en": "The UAE ranked first in the Arab world and 12th globally in the UNDP Gender Inequality Index.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "حذّرت الصين الولايات المتحدة من عرقلة التعاون بين بكين ودول أميركا اللاتينية، عقب إلغاء واشنطن تأشيرات دخول تسعة مواطنين من أميركا اللاتينية بسبب علاقاتهم بالحزب الشيوعي.",
-          "en": "China warned the United States against obstructing cooperation between Beijing and Latin American countries, after Washington cancelled entry visas for nine Latin American citizens over their ties to the Communist Party.",
+          "ar": "قال المتحدث باسم الكرملين إن روسيا تؤكد تمسكها باتفاق وقف إطلاق النار مع أوكرانيا خلال فترة عيد الميلاد ورأس السنة الجديدة.",
+          "en": "The Kremlin spokesman said Russia affirms its commitment to the ceasefire agreement with Ukraine over the Christmas and New Year period.",
           "src_ar": "رويترز عربي",
           "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "يُطبق برنامج الفحوصات الجينية للمواليد الإماراتيين على مستوى الدولة بدءاً من يونيو 2027.",
+          "en": "A genetic screening programme for Emirati newborns will be rolled out nationwide starting in June 2027.",
+          "src_ar": "الإمارات اليوم",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -48,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "انخفضت إيرادات قناة السويس بنحو 50% إلى 4.2 مليار دولار في عام 2025، وتراجع عدد السفن العابرة من 26 ألف سفينة في 2023 إلى 13 ألف سفينة في 2025، بحسب رئيس هيئة قناة السويس أسامة ربيع.",
-          "en": "Suez Canal revenues fell by about 50% to $4.2 billion in 2025, and transiting ships dropped from 26,000 in 2023 to 13,000 in 2025, according to Suez Canal Authority chairman Osama Rabie.",
-          "src_ar": "اقتصاد الشرق",
-          "src_en": "Asharq Business"
+          "ar": "تدرس مصر مشروعاً لاحتجاز الكربون ضمن خطة لتعزيز تنافسية الصناعة والصادرات.",
+          "en": "Egypt is studying a carbon capture project as part of a plan to boost the competitiveness of industry and exports.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تدرس مصر إصدار أذون خزانة متوافقة مع الشريعة الإسلامية، بحسب مساعد وزير المالية المصري لإدارة الدين العام.",
-          "en": "Egypt is studying issuing Sharia-compliant treasury bills, according to the Egyptian finance minister's assistant for public debt management.",
-          "src_ar": "الشرق بلومبرغ - مصر",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أعلن السودان عن آليات جديدة لتمويل الموازنة ومواجهة أزمة السيولة.",
+          "en": "Sudan announced new mechanisms to finance the budget and tackle the liquidity crisis.",
+          "src_ar": "العربية أعمال",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "قال وزير الخزانة الأميركي إنه يثق بأن سوق السندات ستكون متقبلة لمرشحي الرئيس دونالد ترمب لرئاسة الاحتياطي الفيدرالي.",
-          "en": "The US Treasury secretary said he is confident the bond market will be receptive to President Donald Trump's nominees to chair the Federal Reserve.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "هبط الاحتياطي النفطي الاستراتيجي الأميركي إلى أدنى مستوى منذ عام 1982.",
+          "en": "The US strategic petroleum reserve fell to its lowest level since 1982.",
+          "src_ar": "العربية أعمال",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "توعدت الصين بالرد على إقرار الكونغرس الأميركي قيوداً على تصدير الرقائق الإلكترونية.",
+          "en": "China vowed to respond to the US Congress approving restrictions on semiconductor chip exports.",
+          "src_ar": "CNBC عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن الأهلي التعاقد مع لاعب الوسط الفرنسي فالنتينو ليوناردو.",
-          "en": "Al Ahly announced the signing of French midfielder Valentino Leonardo.",
+          "ar": "غاب مدرب الأهلي عن تدريبات الفريق بسبب نزلة برد قوية، وسيتحدد موقفه من حضور مباراة سيراميكا كليوباترا بعد فحص طبي غداً الأربعاء.",
+          "en": "Al Ahly's coach missed team training due to a severe cold, and his availability for the Ceramica Cleopatra match will be decided after a medical check tomorrow, Wednesday.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
         },
         {
-          "ar": "تأهل روما إلى دور الستة عشر بعد تغلبه على سبيتسيا بهدفين مقابل هدف، في مباراة شهدت تألق حمزة عبد الكريم.",
-          "en": "Roma advanced to the round of 16 after beating Spezia 2-1, in a match that saw Hamza Abdel Karim shine.",
-          "src_ar": "في الجول",
-          "src_en": "FilGoal"
+          "ar": "ينطلق غداً مهرجان محمد بن زايد لسباقات الهجن في رأس الخيمة بمشاركة 198 شوطاً و36 رمزاً.",
+          "en": "The Mohammed bin Zayed Camel Racing Festival kicks off tomorrow in Ras Al Khaimah with 198 rounds and 36 prizes.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "src_en": "WAM"
         }
       ]
     }
