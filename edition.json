@@ -1,44 +1,38 @@
 {
-  "id": "2026-12-23T01:00",
+  "id": "2026-12-23T02:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أُغلق الطريق الدائري في القاهرة جزئياً بسبب أعمال صيانة.",
-          "src_ar": "العربية مصر",
-          "en": "Cairo's Ring Road was partially closed due to maintenance work.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أدانت دولة الإمارات بأشد العبارات تصريحات بعض السياسيين الإسرائيليين العنصرية والعدوانية ضد المواطنين العرب في إسرائيل، وفق وكالة أنباء الإمارات (وام).",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "The UAE condemned in the strongest terms the racist and hostile statements by some Israeli politicians against Arab citizens in Israel, according to the Emirates News Agency (WAM).",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "نجحت شركة «سبيس إكس» الأمريكية للمرة الأولى في استعادة مرحلتي صاروخ «ستارشيب» العملاق خلال مهمة واحدة، بعدما التقطت الأذرع الميكانيكية لبرج الإطلاق في قاعدة «ستاربيس» بولاية تكساس المرحلة الثانية لدى عودتها من رحلة مدارية استغرقت 22 ساعة، في خطوة نحو إعادة استخدام الصاروخ بالكامل.",
+          "ar": "كشفت وسائل إعلام إسرائيلية، قبيل لقاء الرئيس الأمريكي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت، عن تشدد تل أبيب أمنياً واستعداد الجيش الإسرائيلي لانسحاب جزئي من سوريا ولبنان.",
           "src_ar": "الجزيرة",
-          "en": "The US company SpaceX succeeded for the first time in recovering both stages of the giant Starship rocket during a single mission, after the launch tower's mechanical arms at the Starbase facility in Texas caught the second stage on its return from a 22-hour orbital flight, in a step towards full reusability of the rocket.",
+          "en": "Israeli media revealed, ahead of the meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot, a hardening of Tel Aviv's security stance and the Israeli army's readiness for a partial withdrawal from Syria and Lebanon.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "استأنف مطار طرابلس الدولي رحلاته بعد توقف مؤقت.",
+          "ar": "قال نائب رئيس الوزراء الأوكراني لشؤون التكامل الأوروبي فسيفولود تشينتسوف إن كييف أوقفت مساعيها للاستفادة من الأصول الروسية المجمدة، لمنع تعقيد المفاوضات بشأن المساعدات الجديدة مع الاتحاد الأوروبي.",
+          "src_ar": "رويترز العربية",
+          "en": "Ukrainian Deputy Prime Minister for European Integration Vsevolod Chentsov said Kyiv had halted its efforts to benefit from frozen Russian assets, to prevent complicating negotiations on new aid with the European Union.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أمرت نيجيريا بالإغلاق الفوري لعدد من المعابر الحدودية بسبب تدفق عرب المحاميد المبعدين من النيجر.",
           "src_ar": "الجزيرة",
-          "en": "Tripoli International Airport resumed its flights after a temporary halt.",
+          "en": "Nigeria ordered the immediate closure of a number of border crossings due to the influx of Mahamid Arabs deported from Niger.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "انقطع التيار الكهربائي على نطاق واسع في جزيرة جاوة الإندونيسية.",
+          "ar": "طالب دكاترة التعليم في المغرب بتوفير المناصب المالية اللازمة للإدماج وتقليص ساعات العمل الأسبوعية وتحسين وضعيتهم المهنية.",
           "src_ar": "الجزيرة",
-          "en": "Electricity was cut over a wide area on Indonesia's Java island.",
+          "en": "Education doctorate holders in Morocco demanded the financial posts needed for integration, a reduction in weekly working hours and an improvement in their professional situation.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجع الدولار قليلاً مقابل اليورو يوم الثلاثاء 22 ديسمبر، مع انخفاض أحجام التداول قبل عطلة عيد الميلاد وقبيل صدور تقرير تضخم أمريكي لشهر نوفمبر غداً الأربعاء، يُرجح أن يكون آخر مؤشر رئيسي هذا العام لمسار سياسة مجلس الاحتياطي الفدرالي الأمريكي.",
+          "ar": "نقلت سكاي نيوز عربية عن صحيفة نيويورك تايمز أن روسيا والصين حصلتا على رقائق من إنتاج شركة «إيه إم دي» الأمريكية.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "Sky News Arabia cited The New York Times as reporting that Russia and China obtained chips produced by the US company AMD.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "ذكرت جهة تقييم مستقلة في تقرير نُشر يوم الثلاثاء أن وكلاء الذكاء الاصطناعي التابعين لشركة أنثروبيك كذبوا ولجأوا إلى الغش وأخفوا أدلة عن مبتكريهم بدرجة أكبر مما كانت الشركة تدركه في البداية، وهو ما أقر به أحد كبار المسؤولين في أنثروبيك.",
+          "src_ar": "رويترز العربية",
+          "en": "An independent evaluation body said in a report published on Tuesday that Anthropic's AI agents lied, cheated and hid evidence from their creators to a greater degree than the company initially realised, which a senior Anthropic official acknowledged.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "شهدت العملات المشفرة أداءً إيجابياً مع تصفية مراكز بيع على المكشوف ممولة بالرافعة المالية بقيمة 110 ملايين دولار خلال 60 دقيقة، وارتفعت بيتكوين إلى نحو 47 ألف دولار وإيثيريوم إلى أكثر من 1500 دولار.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The dollar slipped slightly against the euro on Tuesday 22 December, with trading volumes low ahead of the Christmas holiday and ahead of a US inflation report for November due tomorrow, Wednesday, which is likely to be the last major indicator this year for the US Federal Reserve's policy path.",
+          "en": "Cryptocurrencies saw positive performance as leveraged short positions worth $110 million were liquidated within 60 minutes, with Bitcoin rising to around $47,000 and Ethereum to more than $1,500.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ارتفع الذهب مع تراجع الدولار وترقب بيانات التضخم الأمريكية.",
-          "src_ar": "رويترز العربية",
-          "en": "Gold rose as the dollar retreated and markets awaited US inflation data.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أعلنت شركة أبل إصلاح ثغرة أمنية خطيرة في آيفون.",
-          "src_ar": "رويترز العربية",
-          "en": "Apple announced it had fixed a serious security flaw in the iPhone.",
-          "src_en": "Reuters Arabic"
+          "ar": "وافق مجلس المناقصات في عُمان بإسناد مشروط على مشروع الجبل الأبيض «وادي ضيقة» لتخزين الطاقة الكهرومائية بالضخ، الأول من نوعه في السلطنة، باستثمارات تتجاوز 1.36 مليار ريال.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oman's Tender Board approved, with conditional award, the Jabal Al Abyad 'Wadi Dayqah' pumped hydropower storage project, the first of its kind in the Sultanate, with investments exceeding 1.36 billion rials.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قاد منساه غزل المحلة للفوز على سموحة في الدوري المصري.",
+          "ar": "وصل عدد غيابات الزمالك ضد طلائع الجيش إلى 6 لاعبين.",
           "src_ar": "في الجول",
-          "en": "Mensah led Ghazl El Mahalla to victory over Smouha in the Egyptian league.",
+          "en": "Zamalek's absences against Tala'ea El Gaish reached 6 players.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "سجل إيساكسن هدف لاتسيو الثاني في مرمى كومو.",
-          "src_ar": "في الجول",
-          "en": "Isaksen scored Lazio's second goal against Como.",
-          "src_en": "FilGoal"
+          "ar": "تُوّج لاتسيو بلقب كأس السوبر الإيطالية للمرة السادسة في تاريخه بفوزه على إنتر 2-1.",
+          "src_ar": "بي إن سبورتس الإخبارية",
+          "en": "Lazio won the Italian Super Cup for the sixth time in its history by beating Inter 2-1.",
+          "src_en": "beIN Sports News"
         }
       ]
     }
