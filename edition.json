@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-22T14:00",
+  "id": "2026-12-22T15:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تعرّضت ناقلة نفط لإصابة على بعد 25 ميلاً بحرياً شمال شرقي خورفكان بالإمارات، بحسب هيئة عمليات التجارة البحرية البريطانية.",
-          "en": "An oil tanker was hit 25 nautical miles northeast of Khorfakan in the UAE, according to the UK Maritime Trade Operations authority.",
-          "src_ar": "رويترز عربي والجزيرة",
-          "src_en": "Reuters Arabic and Al Jazeera"
+          "ar": "وجّه الرئيس المصري عبد الفتاح السيسي بزيادة مخصصات التعليم والصحة في موازنة العام المالي المقبل.",
+          "en": "Egyptian President Abdel Fattah El-Sisi directed an increase in education and health allocations in next fiscal year's budget.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "افتتح منصور بن زايد مركز الإمارات للمؤتمرات.",
-          "en": "Mansour bin Zayed opened the Emirates Conference Centre.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "قال الكرملين إنه لا تعليق لديه على تقارير عن هدنة عيد الميلاد حول جسر القرم.",
-          "en": "The Kremlin said it had no comment on reports of a Christmas truce around the Crimean Bridge.",
+          "ar": "قالت وزارة الخارجية الإيرانية إن أي هجوم إسرائيلي على لبنان سيقوّض اتفاق وقف إطلاق النار.",
+          "en": "Iran's foreign ministry said any Israeli attack on Lebanon would undermine the ceasefire agreement.",
           "src_ar": "سكاي نيوز عربية - عاجل",
           "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "قال الرئيس الفرنسي إن بلاده تعمل على تعزيز سيادة لبنان وتواصل دعم الجيش اللبناني في مواجهة حزب الله.",
-          "en": "The French president said his country is working to strengthen Lebanon's sovereignty and continues to support the Lebanese army against Hezbollah.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "قال وزير الطاقة السعودي إن المملكة ملتزمة باستقرار أسواق النفط العالمية.",
+          "en": "Saudi Arabia's energy minister said the kingdom is committed to the stability of global oil markets.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "أُنقذ 9 أشخاص وانتُشل جثمان إثر انهيار جزئي لمبنى من 6 طوابق في ولاية قونيا التركية.",
-          "en": "Nine people were rescued and one body recovered after the partial collapse of a six-storey building in Turkey's Konya province.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "حلّت الإمارات في المركز الأول عربياً والثاني عشر عالمياً في مؤشر عدم المساواة بين الجنسين الصادر عن برنامج الأمم المتحدة الإنمائي.",
+          "en": "The UAE ranked first in the Arab world and 12th globally in the UNDP Gender Inequality Index.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "حذّرت الصين الولايات المتحدة من عرقلة التعاون بين بكين ودول أميركا اللاتينية، عقب إلغاء واشنطن تأشيرات دخول تسعة مواطنين من أميركا اللاتينية بسبب علاقاتهم بالحزب الشيوعي.",
+          "en": "China warned the United States against obstructing cooperation between Beijing and Latin American countries, after Washington cancelled entry visas for nine Latin American citizens over their ties to the Communist Party.",
+          "src_ar": "رويترز عربي",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -48,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفع خام برنت 1.5% إلى 91.52 دولار للبرميل، وصعد الخام الأمريكي 1.62% إلى 82.56 دولار.",
-          "en": "Brent crude rose 1.5% to $91.52 a barrel, and US crude climbed 1.62% to $82.56.",
+          "ar": "انخفضت إيرادات قناة السويس بنحو 50% إلى 4.2 مليار دولار في عام 2025، وتراجع عدد السفن العابرة من 26 ألف سفينة في 2023 إلى 13 ألف سفينة في 2025، بحسب رئيس هيئة قناة السويس أسامة ربيع.",
+          "en": "Suez Canal revenues fell by about 50% to $4.2 billion in 2025, and transiting ships dropped from 26,000 in 2023 to 13,000 in 2025, according to Suez Canal Authority chairman Osama Rabie.",
+          "src_ar": "اقتصاد الشرق",
+          "src_en": "Asharq Business"
+        },
+        {
+          "ar": "تدرس مصر إصدار أذون خزانة متوافقة مع الشريعة الإسلامية، بحسب مساعد وزير المالية المصري لإدارة الدين العام.",
+          "en": "Egypt is studying issuing Sharia-compliant treasury bills, according to the Egyptian finance minister's assistant for public debt management.",
+          "src_ar": "الشرق بلومبرغ - مصر",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "قال وزير الخزانة الأميركي إنه يثق بأن سوق السندات ستكون متقبلة لمرشحي الرئيس دونالد ترمب لرئاسة الاحتياطي الفيدرالي.",
+          "en": "The US Treasury secretary said he is confident the bond market will be receptive to President Donald Trump's nominees to chair the Federal Reserve.",
           "src_ar": "سكاي نيوز عربية - عاجل",
           "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "تراجعت العقود الآجلة لمؤشر ناسداك 100 بنسبة 1% مع هبوط أسهم شركات التكنولوجيا.",
-          "en": "Nasdaq 100 futures fell 1% as technology stocks declined.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "توقّعت «كامكو إنفست» استحقاق سندات وصكوك خليجية بقيمة 630 مليار دولار بين عامي 2027 و2031.",
-          "en": "Kamco Invest expects Gulf bonds and sukuk worth $630 billion to mature between 2027 and 2031.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أعلنت أمازون شراكة مع شركة الذكاء الاصطناعي الناشئة Instinct تتيح لمساعدها الذكي الوصول إلى ميزات التسوق في «أليكسا»، على أن يظل إتمام الشراء عبر موقع أمازون مباشرة.",
-          "en": "Amazon announced a partnership with AI startup Instinct giving its assistant access to Alexa shopping features, while purchases will still be completed directly on Amazon's website.",
-          "src_ar": "العربية Business",
-          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,8 +72,14 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال روي كين إن لاعبي مانشستر يونايتد يفتقرون إلى الذكاء.",
-          "en": "Roy Keane said Manchester United players lack intelligence.",
+          "ar": "أعلن الأهلي التعاقد مع لاعب الوسط الفرنسي فالنتينو ليوناردو.",
+          "en": "Al Ahly announced the signing of French midfielder Valentino Leonardo.",
+          "src_ar": "في الجول",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "تأهل روما إلى دور الستة عشر بعد تغلبه على سبيتسيا بهدفين مقابل هدف، في مباراة شهدت تألق حمزة عبد الكريم.",
+          "en": "Roma advanced to the round of 16 after beating Spezia 2-1, in a match that saw Hamza Abdel Karim shine.",
           "src_ar": "في الجول",
           "src_en": "FilGoal"
         }
