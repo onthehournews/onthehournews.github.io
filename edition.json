@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-22T04:00",
+  "id": "2026-12-22T05:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال آيزنكوت قبيل مغادرته إلى الولايات المتحدة إنه سيناقش مع الرئيس الأمريكي دونالد ترامب جوانب الأمن القومي الإسرائيلي، وأهمية الأنشطة المشتركة بين البلدين لتعزيز أمن إسرائيل.",
-          "en": "Eisenkot said before leaving for the United States that he will discuss with US President Donald Trump aspects of Israeli national security, and the importance of joint activities between the two countries to strengthen Israel's security.",
-          "src_ar": "سكاي نيوز عربية",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "وافقت وزارة الخارجية الأمريكية على صفقة محتملة لبيع نظام للإنذار من الصواريخ الباليستية واتصالات الأقمار الصناعية والمعدات ذات الصلة إلى السعودية، بقيمة تقديرية تبلغ 12 مليار دولار.",
-          "en": "The US State Department approved a possible sale to Saudi Arabia of a ballistic missile warning system, satellite communications and related equipment, at an estimated value of $12 billion.",
-          "src_ar": "رويترز وسي إن بي سي عربية",
-          "src_en": "Reuters and CNBC Arabia"
-        },
-        {
-          "ar": "حذّر وكيل الأمين العام للأمم المتحدة لعمليات السلام جان بيير لاكروا من أن خطر حدوث فراغ أمني في جنوب لبنان بعد انتهاء تفويض قوة الأمم المتحدة المؤقتة في لبنان «اليونيفيل» خطر حقيقي، مؤكداً أن بيروت ستظل بحاجة إلى دعم دولي.",
-          "en": "UN Under-Secretary-General for Peace Operations Jean-Pierre Lacroix warned that the risk of a security vacuum in southern Lebanon after the mandate of the UN Interim Force in Lebanon (UNIFIL) ends is real, stressing that Beirut will still need international support.",
-          "src_ar": "رويترز",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "سلّطت «الإمارات اليوم» الضوء على حمدان الشميلي، الذي يعمل نحّالاً في الجبال.",
-          "en": "Emirates Today highlighted Hamdan Al Shumaili, who works as a beekeeper in the mountains.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "عرضت الجزيرة تقريراً عن مشاعر الفرح والألم المصاحبة للعودة إلى منطقة العويسات في محافظة الأنبار العراقية، وترقّب أهالي جرف الصخر.",
-          "en": "Al Jazeera aired a report on the feelings of joy and pain accompanying the return to the Al Owaisat area in Iraq's Anbar province, and the anticipation of the people of Jurf al-Sakhar.",
+          "ar": "كشفت مذكرة سرية عن موافقة رئيس الوزراء الإسرائيلي غادي آيزنكوت سابقاً على تدريب قوة فلسطينية في مصر، رغم اعتراضه حالياً.",
+          "en": "A secret memo revealed that Israeli Prime Minister Gadi Eisenkot had previously approved training a Palestinian force in Egypt, despite his current objection.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "يتمتع نموذج «جي بي تي 6.3 أسترا» بقدرات لافتة تشمل قراءة الشفاه وتخمين ما يُكتب على لوحة المفاتيح وإعادة تجميع الأوراق الممزقة.",
-          "en": "The 'GPT 6.3 Astra' model has notable capabilities including reading lips, guessing what is typed on a keyboard, and reassembling torn papers.",
+          "ar": "غادر رئيس الوزراء الإسرائيلي غادي آيزنكوت متجهاً إلى الولايات المتحدة للقاء الرئيس الأمريكي دونالد ترمب، في أول زيارة له منذ توليه المنصب.",
+          "en": "Israeli Prime Minister Gadi Eisenkot left for the United States to meet US President Donald Trump, on his first visit since taking office.",
           "src_ar": "الجزيرة",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أصدرت الإمارات تنبيهاً بشأن تأخيرات السفر إلى منطقة شنغن بسبب نظام الحدود البيومتري الجديد، داعية إلى التخطيط مبكراً لتجنب الاضطرابات.",
+          "en": "The UAE issued an advisory on Schengen Area travel delays due to the new biometric border system, urging early planning to avoid disruptions.",
+          "src_ar": "غلف نيوز",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "تناولت مباحثات ليبية أمريكية إنهاء الانقسام السياسي وتوحيد المؤسسات في ليبيا تمهيداً لإجراء الانتخابات.",
+          "en": "Libyan-American talks addressed ending the political division and unifying institutions in Libya in preparation for holding elections.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تساءل المحلل السياسي عمر بو سعيدة عما إذا كان الترحيب الأمريكي بتعيين صدام حفتر قائداً لقوات شرق ليبيا يفتح الطريق لإنهاء الانقسام في البلاد.",
+          "en": "Political analyst Omar Bou Saida asked whether the US welcome for Saddam Haftar's appointment as commander of eastern Libya's forces opens the way to ending the country's division.",
+          "src_ar": "الجزيرة",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أظهرت لقطات متداولة حريقاً على أرض مطار سياتل-تاكوما الدولي المغطاة بالثلوج، وسط تقارير عن بقاء الركاب عالقين داخل الطائرات لأكثر من سبع ساعات.",
+          "en": "Circulating footage showed a fire on the snow-covered ground at Seattle-Tacoma International Airport, amid reports that passengers remained stuck inside aircraft for more than seven hours.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفعت العقود الآجلة لمؤشر داو جونز الصناعي 44 نقطة، أي بنحو 0.1%، خلال تعاملات مساء الاثنين قبيل أسبوع تداول قصير بسبب العطلات، بينما تراجعت العقود الآجلة لمؤشري ستاندرد آند بورز 500 وناسداك 100 بنسبة 0.2% لكل منهما.",
-          "en": "Dow Jones Industrial Average futures rose 44 points, or about 0.1%, in Monday evening trading ahead of a short holiday trading week, while S&P 500 and Nasdaq 100 futures each fell 0.2%.",
+          "ar": "تتضمن خطة حكومية مصرية تنفيذ خط غاز بطول 22 كيلومتراً لتعزيز اكتشافات البحر المتوسط وربطها بالإنتاج المحلي.",
+          "en": "An Egyptian government plan includes building a 22-kilometre gas pipeline to boost Mediterranean discoveries and link them to domestic production.",
+          "src_ar": "العربية مصر",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "أطلقت شركة أنثروبيك نموذجي الذكاء الاصطناعي «كلود أوبوس 5.6» و«كلود سونيت 5.6»، قائلة إنهما يوفران قدرات أقوى في البرمجة والأعمال المهنية دون تغيير في الأسعار، وإن أوبوس 5.6 حقق نتيجة تفوق ضعف ما حققه سلفه في سير العمل التجاري.",
+          "en": "Anthropic launched the AI models 'Claude Opus 5.6' and 'Claude Sonnet 5.6', saying they offer stronger coding and professional-work capabilities with no price change, and that Opus 5.6 scored more than double its predecessor in commercial workflows.",
           "src_ar": "سي إن بي سي عربية",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "حدّثت الإمارات قواعد الفوترة الإلكترونية، مستثنية مهام مجالس الإدارة والواردات منخفضة القيمة، بما يوفر وضوحاً للشركات والمستقلين بشأن التزامات ضريبة القيمة المضافة.",
-          "en": "The UAE updated its e-invoicing rules, excluding board duties and low-value imports, offering clarity for businesses and freelancers on VAT obligations.",
-          "src_ar": "غلف نيوز",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "يُحال مشروع قانون حظي بموافقة أغلبية واسعة إلى الرئيس الأمريكي دونالد ترامب لتوقيعه ليصبح قانوناً، رغم تحفظاته حيال مساعي المشرّعين لتقييد صادرات الرقائق الإلكترونية.",
-          "en": "A bill approved by a wide majority is being referred to US President Donald Trump to sign into law, despite his reservations about lawmakers' efforts to restrict electronic chip exports.",
-          "src_ar": "الجزيرة",
-          "src_en": "Al Jazeera"
+          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الثلاثاء مستقراً، وسط تحسن شهية المستثمرين للمخاطرة مدعوماً بالمكاسب التي سجلتها وول ستريت.",
+          "en": "Japan's Nikkei index opened Tuesday trading steady, amid improved investor risk appetite supported by Wall Street gains.",
+          "src_ar": "سي إن بي سي عربية",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال الصهباني إن المدرب زلاتكو سيفتح أبواب منتخب الإمارات «الأبيض» لوجوه جديدة في معسكر أبوظبي، استعداداً لخوض مباراتين وديتين في يناير المقبل.",
-          "en": "Al Sahbani said coach Zlatko will open the doors of the UAE national team, 'Al Abyad', to new faces at the Abu Dhabi camp, in preparation for two friendly matches next January.",
-          "src_ar": "الإمارات اليوم",
-          "src_en": "Emirates Today"
+          "ar": "سجل أليسون ثنائية إثر تمريرتين من يوهان مانزامبي ليقود أستون فيلا إلى الفوز 2-صفر على مضيفه تشيلسي في ختام الجولة 16 من الدوري الإنجليزي الممتاز لكرة القدم.",
+          "en": "Alisson scored twice from two Johan Manzambi assists to lead Aston Villa to a 2-0 win at Chelsea in the closing match of round 16 of the English Premier League.",
+          "src_ar": "رويترز",
+          "src_en": "Reuters"
         }
       ]
     }
