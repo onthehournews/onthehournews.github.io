@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-22T18:00",
+  "id": "2026-12-22T19:00",
   "date": {
     "ar": "الثلاثاء 22 ديسمبر 2026",
     "en": "Tuesday 22 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وجّه الرئيس المصري عبد الفتاح السيسي بإنهاء نظام الفترات المسائية بجميع المدارس الحكومية بحلول عام 2029، وأكد ضرورة التوسع في إنشاء مدارس المتفوقين في العلوم والتكنولوجيا (STEM) وتطوير منظومة التعليم.",
-          "src_ar": "رئاسة الجمهورية المصرية والعربية مصر",
-          "en": "Egyptian President Abdel Fattah El-Sisi directed that the evening-period system in all government schools be ended by 2029, and stressed the need to expand STEM schools for outstanding students and develop the education system.",
-          "src_en": "Egyptian Presidency and Al Arabiya Egypt"
+          "ar": "قال رئيس هيئة قناة السويس أسامة ربيع إن مصر تستهدف مضاعفة الطاقة الإنتاجية لترسانات قناة السويس والشركات التابعة، ورفع معدلات الإنتاج لتدشين وحدتين بحريتين شهرياً لتلبية احتياجات السوق المحلية والتصدير.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Suez Canal Authority Chairman Osama Rabie said Egypt aims to double the production capacity of the Suez Canal shipyards and affiliated companies and raise production rates to launch two naval units a month to meet local market and export needs.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "عقدت الإمارات وزيمبابوي الجولة الثانية من المشاورات السياسية في هراري.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE and Zimbabwe held the second round of political consultations in Harare.",
-          "src_en": "WAM"
+          "ar": "أدانت الإمارات بشدة الاعتداء الإيراني على الكويت وأكدت تضامنها الكامل معها، فيما أعربت وزارة الخارجية السعودية عن إدانة المملكة واستنكارها بأشد العبارات تكرار الاعتداءات الإيرانية على الكويت.",
+          "src_ar": "وكالة أنباء الإمارات والجزيرة",
+          "en": "The UAE strongly condemned the Iranian attack on Kuwait and affirmed its full solidarity with it, while Saudi Arabia's Foreign Ministry expressed the Kingdom's condemnation and denunciation in the strongest terms of the repeated Iranian attacks on Kuwait.",
+          "src_en": "WAM and Al Jazeera"
         },
         {
-          "ar": "تلقى سلطان عُمان هيثم بن طارق رسالة خطية من الرئيس السوري أحمد الشرع.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman's Sultan Haitham bin Tariq received a written message from Syrian President Ahmed al-Sharaa.",
-          "src_en": "News Center"
+          "ar": "التقى حمدان بن محمد فريق عمل «مبادرة استدامة» واطّلع على خطط تعزيز تنافسية القطاع الخاص في دبي.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Hamdan bin Mohammed met the Istidama initiative team and reviewed plans to enhance the competitiveness of Dubai's private sector.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "قال الدفاع المدني في غزة إن شاباً توفي جراء سقوطه من مرتفع أثناء محاولته إصلاح خيمة نازحين في خان يونس.",
+          "ar": "قال رئيس الوزراء البريطاني كير ستارمر إن بريطانيا وفرنسا ستقودان عملية نشر قوة متعددة الجنسيات في أوكرانيا.",
           "src_ar": "الجزيرة",
-          "en": "Gaza's civil defence said a young man died after falling from a height while trying to repair a displaced people's tent in Khan Younis.",
+          "en": "British Prime Minister Keir Starmer said Britain and France will lead the deployment of a multinational force in Ukraine.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال ليبرمان إن الوقت حان لاستبدال حكومة نتنياهو بحكومة تعتمد على كتلة صهيونية واسعة.",
+          "ar": "قال الرئيس الفرنسي إيمانويل ماكرون إن زيارته إلى لبنان كانت بهدف دعم جنود اليونيفيل واللبنانيين في بلدات الجنوب.",
           "src_ar": "الجزيرة",
-          "en": "Lieberman said the time has come to replace Netanyahu's government with a government based on a broad Zionist bloc.",
+          "en": "French President Emmanuel Macron said his visit to Lebanon was aimed at supporting UNIFIL troops and the Lebanese in the towns of the south.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال البنك الأوروبي لإعادة الإعمار والتنمية إنه يستثمر ما يصل إلى 15 مليار جنيه مصري في سندات الاستدامة الخاصة ببنك QNB مصر، لدعم الاستثمارات الخضراء والإسكان ميسور التكلفة والشمول المالي وتوسيع حصول المشروعات الصغيرة والمتوسطة على التمويل.",
+          "ar": "انخفض مؤشر ناسداك المركب بنحو 1.24% وتراجع مؤشر إس آند بي 500 بنحو 0.57% خلال تعاملات الثلاثاء، بعد سلسلة مكاسب استمرت أربعة أيام، مع اتجاه المستثمرين للتخارج من أسهم شركات الرقائق الإلكترونية وسط مخاوف تتعلق بقيود التصدير، فيما استقر مؤشر داو جونز الصناعي تقريباً.",
           "src_ar": "CNBC عربية",
-          "en": "The European Bank for Reconstruction and Development said it is investing up to EGP 15 billion in QNB Egypt's sustainability bonds to support green investments, affordable housing, financial inclusion and wider access to finance for small and medium-sized enterprises.",
+          "en": "The Nasdaq Composite fell about 1.24% and the S&P 500 dropped about 0.57% in Tuesday trading after a four-day winning streak, as investors exited chip stocks amid export-restriction concerns, while the Dow Jones Industrial Average was broadly flat.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "يُرفع الحدان الأدنى والأقصى لأجر الاشتراك التأميني إلى ما بين 3200 و19 ألف جنيه بدءاً من يناير 2027.",
-          "src_ar": "العربية مصر",
-          "en": "The minimum and maximum insurance subscription wage will be raised to between EGP 3,200 and EGP 19,000 starting January 2027.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "يفرض الرئيس الأميركي دونالد ترمب رسوماً جمركية بنسبة 100% على واردات الفحم اعتباراً من يناير 2027.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "US President Donald Trump is imposing 100% tariffs on coal imports starting January 2027.",
+          "src_en": "Asharq Bloomberg"
         },
         {
-          "ar": "ارتفع مؤشر البورصة المصرية الرئيسي 0.4% بنهاية تعاملات الثلاثاء، بدعم من صعود سهم التجاري الدولي 1.2%.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt's main stock market index rose 0.4% at the end of Tuesday's trading, supported by a 1.2% rise in Commercial International Bank shares.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "نما الاقتصاد البريطاني بنسبة 0.6% في الربع الثالث من عام 2025.",
+          "src_ar": "CNBC عربية",
+          "en": "The British economy grew by 0.6% in the third quarter of 2025.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تحقق شركات الطيران أرباحاً بقيمة 4.30 دولار عن كل راكب في عام 2025.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Airlines are making profits of $4.30 per passenger in 2025.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال الاتحاد السنغالي لكرة القدم إن منتخب السنغال انسحب من بطولة كأس الأمم الأفريقية 2027 بسبب ما وصفه بالمعاملة التمييزية من الاتحاد الأفريقي (الكاف)، في أحدث حلقة في نزاع بين الطرفين.",
-          "src_ar": "رويترز العربية",
-          "en": "The Senegalese Football Federation said Senegal's national team had withdrawn from the 2027 Africa Cup of Nations over what it described as discriminatory treatment by the Confederation of African Football (CAF), in the latest episode of a dispute between the two sides.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "مُنع روبياليس من الاقتراب من هيرموسو لمسافة تقل عن 200 متر أو التواصل معها لمدة عام، وأُلزم بدفع 3000 يورو تعويضاً عن الأضرار المعنوية.",
-          "src_ar": "في الجول",
-          "en": "Rubiales was banned from approaching Hermoso within 200 metres or contacting her for a year, and ordered to pay €3,000 in compensation for moral damages.",
-          "src_en": "FilGoal"
+          "ar": "رفض كيليان مبابي الاحتفال بهدفه في مرمى إشبيلية احتراماً لجماهير فريقه السابق.",
+          "src_ar": "الشرق بلومبرغ",
+          "en": "Kylian Mbappe refused to celebrate his goal against Sevilla out of respect for his former team's fans.",
+          "src_en": "Asharq Bloomberg"
         }
       ]
     }
