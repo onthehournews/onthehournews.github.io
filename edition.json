@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-23T00:00",
+  "id": "2026-12-23T01:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "التقى وزير الخارجية المصري بدر عبد العاطي نظيره السوداني محيي الدين سالم على هامش المنتدى الوزاري العربي الروسي، وبحث الجانبان تطورات الأوضاع في السودان وجهود دعم التعافي وإعادة الإعمار ومشروعات البنية التحتية، وجدد عبد العاطي موقف مصر الداعم لوحدة السودان وسيادته وسلامة أراضيه.",
+          "ar": "أُغلق الطريق الدائري في القاهرة جزئياً بسبب أعمال صيانة.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Minister Badr Abdel Aty met his Sudanese counterpart Mohieddin Salem on the sidelines of the Arab-Russian ministerial forum, and the two discussed developments in Sudan and efforts to support recovery, reconstruction and infrastructure projects, with Abdel Aty renewing Egypt's support for Sudan's unity, sovereignty and territorial integrity.",
+          "en": "Cairo's Ring Road was partially closed due to maintenance work.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن تغيير النظام الإيراني أمر صعب ولا يضمن وصول قيادة أفضل إلى السلطة، متوقعاً أن يتخذ رئيس الوزراء الإسرائيلي غادي آيزنكوت موقفاً متشدداً تجاه إيران، ومؤكداً أنه سيحثه على التوصل إلى اتفاق مع الحكومة السورية الجديدة.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said regime change in Iran is difficult and does not guarantee a better leadership coming to power, expecting Israeli Prime Minister Gadi Eisenkot to take a hardline stance towards Iran and saying he will urge him to reach an agreement with the new Syrian government.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تراهن الإدارة الأمريكية على الالتزام الإسرائيلي العلني والضغط السياسي لمنع انهيار وقف إطلاق النار في غزة وفتح الطريق للمرحلة الثانية خطوة بخطوة، وتحاول واشنطن فك الاشتباك بين ثلاث خطوات متنازع على ترتيبها بشأن غزة، وهي نزع السلاح والانسحاب الإسرائيلي.",
-          "src_ar": "مركز الأخبار",
-          "en": "The US administration is betting on public Israeli commitment and political pressure to prevent the Gaza ceasefire from collapsing and to open the way to the second phase step by step, with Washington trying to disentangle three steps disputed in their ordering regarding Gaza, namely disarmament and the Israeli withdrawal.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "أفادت رويترز بأن لائحة الاتهام في قضية انفجار مرفأ بيروت توجه تهمة القتل إلى 50 مسؤولاً سابقاً، من بينهم رئيس وزراء سابق.",
+          "ar": "أدانت دولة الإمارات بأشد العبارات تصريحات بعض السياسيين الإسرائيليين العنصرية والعدوانية ضد المواطنين العرب في إسرائيل، وفق وكالة أنباء الإمارات (وام).",
           "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "Reuters reported that the indictment in the Beirut port explosion case charges 50 former officials, including a former prime minister, with murder.",
+          "en": "The UAE condemned in the strongest terms the racist and hostile statements by some Israeli politicians against Arab citizens in Israel, according to the Emirates News Agency (WAM).",
           "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "طالبت النيابة التركية بسجن أكرم إمام أوغلو 377 عاماً و9 أشهر بتهم فساد.",
+          "ar": "نجحت شركة «سبيس إكس» الأمريكية للمرة الأولى في استعادة مرحلتي صاروخ «ستارشيب» العملاق خلال مهمة واحدة، بعدما التقطت الأذرع الميكانيكية لبرج الإطلاق في قاعدة «ستاربيس» بولاية تكساس المرحلة الثانية لدى عودتها من رحلة مدارية استغرقت 22 ساعة، في خطوة نحو إعادة استخدام الصاروخ بالكامل.",
           "src_ar": "الجزيرة",
-          "en": "The Turkish prosecution demanded a prison sentence of 377 years and 9 months for Ekrem Imamoglu on corruption charges.",
+          "en": "The US company SpaceX succeeded for the first time in recovering both stages of the giant Starship rocket during a single mission, after the launch tower's mechanical arms at the Starbase facility in Texas caught the second stage on its return from a 22-hour orbital flight, in a step towards full reusability of the rocket.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "استأنف مطار طرابلس الدولي رحلاته بعد توقف مؤقت.",
+          "src_ar": "الجزيرة",
+          "en": "Tripoli International Airport resumed its flights after a temporary halt.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "انقطع التيار الكهربائي على نطاق واسع في جزيرة جاوة الإندونيسية.",
+          "src_ar": "الجزيرة",
+          "en": "Electricity was cut over a wide area on Indonesia's Java island.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تغلق الولايات المتحدة أبوابها أمام السيارات الصينية حتى عام 2042، وسط تحذيرات من أن يدفع المستهلك الأمريكي ثمن غياب المنافسة.",
-          "src_ar": "العربية Business",
-          "en": "The United States is closing its doors to Chinese cars until 2042, amid warnings that the American consumer will pay the price for the absence of competition.",
-          "src_en": "Al Arabiya Business"
+          "ar": "تراجع الدولار قليلاً مقابل اليورو يوم الثلاثاء 22 ديسمبر، مع انخفاض أحجام التداول قبل عطلة عيد الميلاد وقبيل صدور تقرير تضخم أمريكي لشهر نوفمبر غداً الأربعاء، يُرجح أن يكون آخر مؤشر رئيسي هذا العام لمسار سياسة مجلس الاحتياطي الفدرالي الأمريكي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The dollar slipped slightly against the euro on Tuesday 22 December, with trading volumes low ahead of the Christmas holiday and ahead of a US inflation report for November due tomorrow, Wednesday, which is likely to be the last major indicator this year for the US Federal Reserve's policy path.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وافق صندوق النقد الدولي على شريحة تمويل بقيمة 1.6 مليار دولار لأوكرانيا.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "The International Monetary Fund approved a $1.6 billion financing tranche for Ukraine.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "ارتفع الذهب مع تراجع الدولار وترقب بيانات التضخم الأمريكية.",
+          "src_ar": "رويترز العربية",
+          "en": "Gold rose as the dollar retreated and markets awaited US inflation data.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "يوسّع بنك باركليز استخدام الذكاء الاصطناعي في تقييم طلبات القروض والجدارة الائتمانية.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Barclays is expanding its use of artificial intelligence in loan underwriting and credit assessment.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أعلنت شركة أبل إصلاح ثغرة أمنية خطيرة في آيفون.",
+          "src_ar": "رويترز العربية",
+          "en": "Apple announced it had fixed a serious security flaw in the iPhone.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل أحمد ياسر ريان 17 هدفاً من 17 ركلة جزاء سددها في الدوري المصري، بنسبة نجاح 100 بالمئة.",
+          "ar": "قاد منساه غزل المحلة للفوز على سموحة في الدوري المصري.",
           "src_ar": "في الجول",
-          "en": "Ahmed Yasser Rayyan scored 17 goals from 17 penalties he took in the Egyptian league, a 100 percent success rate.",
+          "en": "Mensah led Ghazl El Mahalla to victory over Smouha in the Egyptian league.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "يدرس الاتحاد الأوروبي لكرة القدم «يويفا» إنشاء بطولة أوروبية رابعة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "UEFA is studying creating a fourth European competition.",
-          "src_en": "Emirates Today"
+          "ar": "سجل إيساكسن هدف لاتسيو الثاني في مرمى كومو.",
+          "src_ar": "في الجول",
+          "en": "Isaksen scored Lazio's second goal against Como.",
+          "src_en": "FilGoal"
         }
       ]
     }
