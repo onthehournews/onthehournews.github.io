@@ -1,57 +1,45 @@
 {
-  "id": "2026-12-23T22:00",
+  "id": "2026-12-23T23:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "فرضت مصر ضوابط جديدة لدخول اليمنيين تُطبق من يناير المقبل، تشمل تأشيرة مسبقة بموافقة أمنية وإقامة سياحية مدتها شهر.",
+          "ar": "أكد وزير الخارجية المصري بدر عبد العاطي لسيرغي شويغو رفض مصر الإجراءات الأحادية في حوض النيل الشرقي، ودعمها الجهود الإقليمية والدولية لتحقيق الاستقرار في الصومال ومنطقة القرن الأفريقي.",
           "src_ar": "العربية مصر",
-          "en": "Egypt has imposed new controls on the entry of Yemenis, to be applied from next January, including a prior visa with security approval and a one-month tourist residence.",
+          "en": "Egyptian Foreign Minister Badr Abdelatty told Sergei Shoigu that Egypt rejects unilateral measures in the Eastern Nile Basin and supports regional and international efforts to achieve stability in Somalia and the Horn of Africa.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "نقلت وكالة الأنباء العراقية عن مجلس البصرة أن لجنة التحقيق ثبت لديها أن الهجمات على الناقلات لم تنطلق من العراق.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "The Iraqi News Agency quoted the Basra Council as saying the investigation committee had established that the attacks on the tankers did not originate from Iraq.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "يُخفَّض حد السرعة في شارعي الوطن وخليفة بن زايد اعتباراً من 29 ديسمبر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The speed limit on Al Watan Street and Khalifa bin Zayed Street will be reduced from 29 December.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "حذرت وزارة الصحة في قطاع غزة من تداعيات توقف المولدين الكهربائيين الرئيسيين في مستشفى الرنتيسي للأطفال، وناشدت المؤسسات الدولية والأممية التدخل العاجل لإنقاذ حياة المرضى.",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب للقناة 12 الإسرائيلية إنه لا نية لديه لمهاجمة إيران بشكل فوري، ووصف لقاءه مع غادي آيزنكوت بأنه كان ممتازاً.",
           "src_ar": "الجزيرة",
-          "en": "Gaza's health ministry warned of the repercussions of the two main electricity generators at Al-Rantisi Children's Hospital stopping, and appealed to international and UN institutions to intervene urgently to save patients' lives.",
+          "en": "US President Donald Trump told Israel's Channel 12 he has no intention of attacking Iran immediately, and described his meeting with Gadi Eisenkot as excellent.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ذكر موقع «المونيتور» أن إسرائيل ستقدم تنازلات في سوريا مقابل الحصول على ضوء أخضر لعملية عسكرية جديدة في غزة.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Al-Monitor reported that Israel will make concessions in Syria in exchange for a green light for a new military operation in Gaza.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "هاجم مستوطنون منازل وأحرقوا مركبة في منطقة واد جحيش شرق بلدة السموع جنوبي الخليل بالضفة الغربية.",
+          "ar": "قال غادي آيزنكوت للقناة 12 الإسرائيلية إن إيران لا تكتفي بالقدرات النووية بل تحاول تطوير قدرات غير تقليدية، واصفاً ذلك بأنه تطور خطير.",
           "src_ar": "الجزيرة",
-          "en": "Settlers attacked homes and burned a vehicle in the Wad Jheish area east of the town of As-Samu, south of Hebron in the West Bank.",
+          "en": "Gadi Eisenkot told Israel's Channel 12 that Iran is not content with nuclear capabilities but is trying to develop unconventional capabilities, describing this as a dangerous development.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تعتزم رئيسة وزراء بنغلادش المعزولة الشيخة حسينة العودة إلى بلادها السبت قادمة من نيودلهي بعد أكثر من عامين في المنفى، وفق فرانس برس.",
-          "src_ar": "الجزيرة",
-          "en": "Bangladesh's deposed prime minister Sheikh Hasina intends to return to her country on Saturday from New Delhi after more than two years in exile, according to AFP.",
-          "src_en": "Al Jazeera"
+          "ar": "تلقى الرئيس الفلسطيني محمود عباس اتصالاً هاتفياً من الرئيس الفرنسي إيمانويل ماكرون، بحثا خلاله آخر التطورات في المنطقة.",
+          "src_ar": "رويترز العربية",
+          "en": "Palestinian President Mahmoud Abbas received a phone call from French President Emmanuel Macron, during which they discussed the latest developments in the region.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "التقى وزير الخارجية العُماني بنظيره الروسي في موسكو.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman's foreign minister met his Russian counterpart in Moscow.",
+          "src_en": "News Center"
         }
       ]
     },
@@ -60,16 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تباطأ التضخم الشهري في الولايات المتحدة في نوفمبر وسط انخفاض تكاليف الطاقة، لكن الضغوط الأساسية على الأسعار ظلت مستمرة، مما عزز توقعات الأسواق المالية بأن يرفع مجلس الاحتياطي الاتحادي أسعار الفائدة مجدداً في يناير.",
+          "ar": "تسارع النمو الاقتصادي في الولايات المتحدة بشكل حاد في الربع الثالث، لكنه يبدو أنه تباطأ مع اقتراب نهاية العام.",
           "src_ar": "رويترز العربية",
-          "en": "Monthly inflation in the United States slowed in November amid falling energy costs, but underlying price pressures persisted, reinforcing financial markets' expectations that the Federal Reserve will raise interest rates again in January.",
+          "en": "Economic growth in the United States accelerated sharply in the third quarter, but appears to have slowed towards the end of the year.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "تتجه إيرادات روسيا من النفط والغاز إلى أدنى مستوياتها منذ 6 سنوات.",
-          "src_ar": "مركز الأخبار",
-          "en": "Russia's oil and gas revenues are heading to their lowest levels in six years.",
-          "src_en": "News Center"
+          "ar": "أعلن بنك قطر الوطني تعليق عمليات إعادة شراء أسهمه اعتباراً من 24 ديسمبر 2026 وحتى 13 يناير 2027، التزاماً بتعليمات هيئة قطر للأسواق المالية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Qatar National Bank announced the suspension of its share buyback operations from 24 December 2026 until 13 January 2027, in compliance with Qatar Financial Markets Authority instructions.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "نفدت الأموال النقدية من بعض فروع البنوك الكندية بعد توصية حكومية بالاحتفاظ بأموال نقدية تكفي 72 ساعة.",
+          "src_ar": "العربية أعمال",
+          "en": "Cash ran out at some Canadian bank branches after a government recommendation to keep enough cash for 72 hours.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "استُبعد إمام عاشور من قائمة الأهلي لمواجهة سيراميكا كليوباترا في الدوري، مع استمرار غياب منصف بقرار.",
+          "ar": "تقدم الزمالك بهدف عدي الدباغ في الشوط الأول، الذي شهد طرد أحمد شريف وخروج محمود الونش مصاباً.",
           "src_ar": "في الجول",
-          "en": "Imam Ashour was excluded from Al Ahly's squad to face Ceramica Cleopatra in the league, while Monssef Bakrar remains absent.",
+          "en": "Zamalek led through a goal by Oday Dabbagh in the first half, which saw Ahmed Sherif sent off and Mahmoud El-Wensh go off injured.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "حقق النصر كأس السوبر السعودي للمرة الثالثة في تاريخه بالفوز على أهلي جدة بنتيجة 3-1.",
+          "src_ar": "في الجول",
+          "en": "Al Nassr won the Saudi Super Cup for the third time in its history by beating Al Ahli Jeddah 3-1.",
           "src_en": "FilGoal"
         }
       ]
