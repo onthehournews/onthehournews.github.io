@@ -1,27 +1,51 @@
 {
-  "id": "2026-12-23T03:00",
+  "id": "2026-12-23T04:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شكّل العراق لجنة للتحقيق في استهدافات السفن والجهات التي تقف وراءها، على أن تقدّم نتائجها خلال 24 ساعة.",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه لا توجد خطة فورية بشأن إيران، وإنه ناقش إيران وحزب الله مع رئيس الوزراء الإسرائيلي غادي آيزنكوت، وإن إيران تريد إبرام اتفاق وعليها أن تُحسن التصرف، مضيفاً أنها تحاول ممارسة البلطجة في الشرق الأوسط لكنها لم تعد قادرة على ذلك.",
+          "src_ar": "سي إن بي سي عربية والجزيرة وسكاي نيوز عربية - عاجل",
+          "en": "US President Donald Trump said there is no immediate plan regarding Iran, that he discussed Iran and Hezbollah with Israeli Prime Minister Gadi Eisenkot, and that Iran wants to reach a deal and must behave, adding that it is trying to bully the Middle East but is no longer able to do so.",
+          "src_en": "CNBC Arabia, Al Jazeera and Sky News Arabia Breaking"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه ناقش مع رئيس الوزراء الإسرائيلي غادي آيزنكوت ملف غزة ونزع سلاح حماس، وإنهما متوافقان بهذا الخصوص.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said he discussed the Gaza file and disarming Hamas with Israeli Prime Minister Gadi Eisenkot, and that they are aligned on this.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ذكرت القناة 12 الإسرائيلية أن رئيس الوزراء الإسرائيلي غادي آيزنكوت سيلتقي وزير الدفاع الأمريكي عقب المحادثات مع الرئيس دونالد ترامب.",
           "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "Iraq formed a committee to investigate the targeting of ships and the parties behind it, with its findings to be presented within 24 hours.",
+          "en": "Israel's Channel 12 reported that Israeli Prime Minister Gadi Eisenkot will meet the US Secretary of Defense following talks with President Donald Trump.",
           "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "نقلت وكالة الأنباء المركزية في كوريا الشمالية عن متحدث باسم وزارة الخارجية تحذير بيونغ يانغ، في ما يتعلق بالتحركات العسكرية اليابانية، من أنها ستحدد المناطق التي تُنشر فيها أسلحة هجومية بعيدة المدى.",
-          "src_ar": "الجزيرة",
-          "en": "North Korea's central news agency quoted a foreign ministry spokesman as warning, regarding Japan's military moves, that Pyongyang would identify the areas where long-range offensive weapons are deployed.",
-          "src_en": "Al Jazeera"
+          "ar": "وسّعت الإمارات نطاق الإفراج مقابل مبلغ مالي، إذ وسّعت تعديلات قانونية نطاق الاستفادة من النظام ليشمل عقوبات تصل إلى 3 سنوات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE expanded the scope of release in exchange for a financial amount, as legal amendments widened eligibility for the system to include penalties of up to 3 years.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه يعتقد أن سوريا ستكون ناجحة بعد رفع العقوبات عنها، مشيراً إلى أنها تواجه مشكلة صعبة وتسعى لدمج الفصائل في الجيش.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "US President Donald Trump said he believes Syria will succeed after sanctions on it were lifted, noting that it faces a difficult problem and is seeking to integrate factions into the army.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة تحتاج إلى غرينلاند لأغراض الأمن القومي.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "US President Donald Trump said the United States needs Greenland for national security purposes.",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -30,40 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شهدت مصر تدفقات قوية للأموال الساخنة، فيما واصل الدولار التراجع.",
+          "ar": "توقعت وزارة الزراعة الأمريكية تراجع صادرات مصر من البرتقال بنسبة 10% خلال العام التسويقي 2026/2027، لتصل إلى 1.8 مليون طن مقابل مليوني طن في الموسم السابق، مع احتفاظها بصدارة أكبر مصدِّر للبرتقال عالمياً، كما توقعت انخفاض الإنتاج بنسبة 10% إلى 3.6 مليون طن مقابل 4 ملايين طن، وانخفاض الاستهلاك المحلي بنسبة 10% إلى 2.2 مليون طن، مع ثبات الواردات عند 70 ألف طن.",
           "src_ar": "العربية مصر",
-          "en": "Egypt saw strong hot-money inflows, while the dollar continued to retreat.",
+          "en": "The US Department of Agriculture forecast Egypt's orange exports to fall by 10% during the 2026/2027 marketing year, to 1.8 million tons compared with 2 million tons in the previous season, while retaining its position as the world's largest orange exporter; it also forecast production to fall by 10% to 3.6 million tons compared with 4 million tons, local consumption to fall by 10% to 2.2 million tons, and imports to remain steady at 70,000 tons.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "بحث وزير التموين المصري شريف فاروق، خلال اجتماع موسع مع الغرفة التجارية بحضور رئيس جهاز حماية المستهلك، توافر السلع الأساسية وضبط الأسواق واستقرار الأسعار استعداداً لشهر رمضان، وناقش الاجتماع استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's supply minister Sherif Farouk discussed, during an expanded meeting with the chamber of commerce attended by the head of the Consumer Protection Agency, the availability of basic goods, market control and price stability ahead of Ramadan, and the meeting discussed continuing to fix the prices of goods in the price-reduction initiative.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال المصرف المركزي الإماراتي إن مهلة توفيق «التعرضات الكبيرة» للبنوك تنتهي في 31 ديسمبر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE central bank said the deadline for banks to regularise their 'large exposures' ends on 31 December.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "وافق صندوق النقد الدولي على برنامج اقتصادي ومالي جديد يتيح للسنغال الحصول على قروض ميسرة بقيمة تفوق ملياري دولار.",
-          "src_ar": "الجزيرة",
-          "en": "The International Monetary Fund approved a new economic and financial programme allowing Senegal to obtain concessional loans worth more than $2 billion.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قرر قادة منظمة استثمار نهر السنغال فتح رأسمال شركاتها أمام غينيا، لفتح آفاق للاستثمار وتطوير التعاون الاقتصادي.",
-          "src_ar": "الجزيرة",
-          "en": "Leaders of the Senegal River development organisation decided to open the capital of its companies to Guinea, to open investment prospects and develop economic cooperation.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "فقدت أسهم شركة «إنفيديا» 156 مليار دولار في يوم واحد، فيما قفز سهم شركة «غيلياد» بعد علاج للسرطان.",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب لصحيفة وول ستريت جورنال إن مشروع القانون الذي يشدد ضوابط تصدير رقائق الذكاء الاصطناعي المتطورة قد يضر بصناعة الرقائق الأمريكية إذا أصبح قانوناً، ورفض الإفصاح عما إذا كان سيوقّع عليه واكتفى بالرد: «ربما».",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Nvidia shares lost $156 billion in one day, while Gilead shares jumped following a cancer treatment.",
+          "en": "US President Donald Trump told the Wall Street Journal that the bill tightening controls on exports of advanced AI chips could harm the US chip industry if it becomes law, and declined to say whether he would sign it, replying only: 'Maybe.'",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه سيعلن عن رئيس الاحتياطي الفيدرالي الجديد في يناير.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "US President Donald Trump said he will announce the new Federal Reserve chair in January.",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال عصام عبد الفتاح إن محمد الصباحي أُقيل ولم يستقل، وإن إعلان ذلك تأخر انتظاراً لموافقة اتحاد الكرة.",
-          "src_ar": "في الجول",
-          "en": "Essam Abdel Fattah said Mohamed El Sabahi was dismissed rather than resigning, and that announcing it was delayed pending the football association's approval.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "يحتل نادي السيب، بطل الدوري العماني لكرة القدم في المواسم الثلاثة الأخيرة، المركز السابع في الدوري هذا الموسم، بعد خروجه المبكر من دوري أبطال آسيا الثاني وكأس السوبر العماني.",
-          "src_ar": "بي إن سبورتس الإخبارية",
-          "en": "Al Seeb, Omani football league champions in the last three seasons, sit seventh in the league this season, after early exits from the AFC Champions League Two and the Oman Super Cup.",
-          "src_en": "beIN Sports News"
+          "ar": "نعت الصفحة الرسمية للدوري الإنجليزي الممتاز الفنان الراحل محمد منير، ونشرت مقطع فيديو لشخص يعزف على الناي لحن أغنية «الليلة يا سمرا»، معلّقة: «من أرض الجذور، سيظل صوتك جزءاً من روح مصر ووجدانها».",
+          "src_ar": "العربية مصر",
+          "en": "The Premier League's official page mourned the late artist Mohamed Mounir, publishing a video of a person playing the tune of the song 'El Leila Ya Samra' on the nay, commenting: 'From the land of roots, your voice will remain part of Egypt's soul and conscience.'",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
