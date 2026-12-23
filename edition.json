@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-23T19:00",
+  "id": "2026-12-23T20:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "احتجّ متظاهرون في بيروت على مخيمات النازحين السوريين.",
-          "src_ar": "الجزيرة",
-          "en": "Protesters in Beirut demonstrated over Syrian displaced camps.",
-          "src_en": "Al Jazeera"
+          "ar": "أحبطت الكويت مخططاً إرهابياً لاستهداف إحدى المنشآت الحيوية في البلاد، وضبطت متهماً منضماً إلى تنظيم القاعدة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Kuwait thwarted a terrorist plot targeting a vital facility in the country and arrested a suspect who had joined al-Qaeda.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قُتل شخص وأُصيب 3 آخرون في غارة إسرائيلية على بلدة عيتا الشعب جنوبي لبنان، فيما شنّت إسرائيل غارات جوية على جنوب لبنان بعد تحذيرات بالإخلاء.",
-          "src_ar": "الجزيرة وGulf News",
-          "en": "One person was killed and three others injured in an Israeli raid on the town of Aita al-Shaab in southern Lebanon, while Israel launched airstrikes on southern Lebanon after evacuation warnings.",
-          "src_en": "Al Jazeera and Gulf News"
-        },
-        {
-          "ar": "تعرضت العاصمة الأوكرانية كييف ومناطق أوكرانية متفرقة لهجمات روسية بالصواريخ والمسيرات، وسُمع دوي انفجارات في كييف.",
+          "ar": "قالت وزارة الصحة في غزة إن غارات إسرائيلية أسفرت عن مقتل خمسة أشخاص في القطاع، فيما أفادت مصادر بأن شخصاً قُتل وأُصيب آخرون في قصف من مسيّرة إسرائيلية على مواصي رفح جنوبي القطاع.",
           "src_ar": "رويترز العربية والجزيرة",
-          "en": "The Ukrainian capital Kyiv and various Ukrainian regions came under Russian missile and drone attacks, and explosions were heard in Kyiv.",
+          "en": "Gaza's health ministry said Israeli raids killed five people in the Strip, while sources reported one person killed and others injured in an Israeli drone strike on Mawasi Rafah in the south of the Strip.",
           "src_en": "Reuters Arabic and Al Jazeera"
         },
         {
-          "ar": "قال رئيس الوزراء اللبناني إن الحكومة تعمل على بسط سلطة الدولة على كامل الأراضي اللبنانية وحصر السلاح بيدها.",
+          "ar": "قالت حركة حماس إن حرب الإبادة لم تتوقف بتوقيع اتفاق وقف إطلاق النار ولا بتغيّر حكومة الاحتلال، واتهمت الاحتلال بتفاقم الكارثة الإنسانية في غزة بمواصلة الحصار ومنع إدخال مواد الإيواء واستهداف خيام النازحين.",
           "src_ar": "الجزيرة",
-          "en": "Lebanon's prime minister said the government is working to extend state authority over all Lebanese territory and restrict weapons to the state.",
+          "en": "Hamas said the war of extermination had not stopped with the signing of the ceasefire agreement or the change of the occupation government, accusing the occupation of worsening Gaza's humanitarian catastrophe by continuing the siege, blocking shelter materials and targeting displaced people's tents.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أفرجت السلطات السورية عن 18 معتقلاً لبنانياً كانوا محتجزين في سجونها منذ سقوط نظام الأسد.",
-          "src_ar": "العربية مصر",
-          "en": "The Syrian authorities released 18 Lebanese detainees who had been held in their prisons since the fall of the Assad regime.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "صعّد حزب الله احتجاجاته ضد الحكومة اللبنانية، وأغلق طرقاً في أنحاء بيروت ومناطق أخرى من لبنان، في أوسع تحرك منذ أكثر من ثلاثة أسابيع من المظاهرات.",
+          "src_ar": "رويترز",
+          "en": "Hezbollah stepped up its protests against the Lebanese government, blocking roads across Beirut and other parts of Lebanon in the widest mobilization in over three weeks of demonstrations.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أوقفت الشرطة البريطانية رجلاً هدّد بقتل مسلمين.",
+          "src_ar": "الجزيرة",
+          "en": "British police arrested a man who threatened to kill Muslims.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تُخفَّض سرعة شارعي الوطن وخليفة بن زايد اعتباراً من 29 ديسمبر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The speed limit on Al Watan Street and Khalifa bin Zayed Street will be reduced from 29 December.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -48,28 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "يستحوذ بنك الإمارات دبي الوطني على كامل حصة مؤسسة دبي للاستثمارات الحكومية في بنك دبي الإسلامي مقابل إصدار أسهم جديدة في بنك الإمارات دبي الوطني، في صفقة ستتم بالكامل عبر تبادل الأسهم وترفع حصة المؤسسة في البنك إلى 45%، ونسبة ملكيته في بنك دبي الإسلامي إلى نحو 51.4% بعد إتمامها.",
+          "ar": "نما الاقتصاد الأميركي بنسبة 4.3% في الربع الثالث دون تعديل.",
           "src_ar": "العربية Business",
-          "en": "Emirates NBD is acquiring the Investment Corporation of Dubai's entire stake in Dubai Islamic Bank in exchange for issuing new Emirates NBD shares, in an all-share-swap deal that will raise the corporation's stake in the bank to 45% and the bank's ownership of Dubai Islamic Bank to about 51.4% upon completion.",
+          "en": "The US economy grew 4.3% in the third quarter, unrevised.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ارتفع الذهب في المعاملات الفورية بنسبة 0.2% إلى 3605.90 دولار للأونصة.",
-          "src_ar": "رويترز العربية",
-          "en": "Spot gold rose 0.2% to 3,605.90 dollars an ounce.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "ارتفع النفط 1% مع تراجع مخزونات الخام الأميركية بأكثر من المتوقع.",
-          "src_ar": "العربية Business",
-          "en": "Oil rose 1% as US crude inventories fell by more than expected.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "ارتفع الإنفاق الشخصي في الولايات المتحدة بنسبة 0.5% في نوفمبر.",
-          "src_ar": "CNBC عربية",
-          "en": "US personal spending rose 0.5% in November.",
-          "src_en": "CNBC Arabia"
+          "ar": "حثّ وزير ألماني منصة تيك توك على الدخول في محادثات بشأن ملكية أوروبية.",
+          "src_ar": "رويترز",
+          "en": "A German minister urged TikTok to enter talks on European ownership.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أصدرت محكمة أرجنتينية أحكاماً بالسجن تصل إلى 10 سنوات بحق 6 من أعضاء الفريق الطبي المعالج لأسطورة كرة القدم دييغو مارادونا.",
-          "src_ar": "الجزيرة",
-          "en": "An Argentine court issued prison sentences of up to 10 years against six members of the medical team that treated football legend Diego Maradona.",
-          "src_en": "Al Jazeera"
+          "ar": "تقدّم المصري على الجونة بهدفين دون رد في الدوري.",
+          "src_ar": "في الجول",
+          "en": "Al Masry led El Gouna 2-0 in the league.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "تتنافس أندية الأهلي وبيراميدز والمصري على ضم أحمد ياسر ريان، مهاجم البنك الأهلي، قبل أسبوع من دخوله الفترة الحرة من عقده.",
+          "src_ar": "العربية مصر",
+          "en": "Al Ahly, Pyramids and Al Masry are competing to sign Ahmed Yasser Rayan, the National Bank of Egypt striker, a week before he enters the free period of his contract.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
