@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-23T11:00",
+  "id": "2026-12-23T12:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الصحة المصري خالد عبد الغفار إنه تم تفعيل مسار التصدير إلى الأسواق العالمية لأربعة مستحضرات لعلاج أمراض الأورام والمناعة والسكري تنتجها شركات مصرية.",
+          "ar": "أثارت المناورة العسكرية التي نفذتها القوات المسلحة المصرية في المنطقة الغربية العسكرية بالقرب من الحدود الليبية، بحضور كبار قادة الجيش، اهتماماً وتحليلاً واسعين في الأوساط الإعلامية والاستراتيجية في إسرائيل.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Health Minister Khaled Abdel Ghaffar said the export pathway to global markets had been activated for four products treating oncology, immune and diabetes conditions, produced by Egyptian companies.",
+          "en": "The military maneuver carried out by Egypt's armed forces in the Western Military Region near the Libyan border, attended by senior army commanders, drew wide attention and analysis in Israeli media and strategic circles.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حذّرت إيران من إغلاق مضيق هرمز إذا تعرّضت لهجوم جديد.",
+          "ar": "أعلن محمد بن راشد تسمية عام 2027 في الإمارات «عام العزم».",
+          "src_ar": "الإمارات اليوم ووام",
+          "en": "Mohammed bin Rashid announced that 2027 in the UAE would be named the Year of Determination.",
+          "src_en": "Emirates Today and WAM"
+        },
+        {
+          "ar": "تستضيف أبوظبي النسخة الثانية من «أسبوع أبوظبي للأنظمة ذاتية الحركة» من 17 إلى 20 مارس 2027، تحت رعاية حمدان بن محمد بن زايد.",
+          "src_ar": "وام",
+          "en": "Abu Dhabi will host the second edition of Abu Dhabi Autonomous Systems Week from 17 to 20 March 2027, under the patronage of Hamdan bin Mohammed bin Zayed.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "فتحت بغداد تحقيقاً داخلياً وبدأت مشاورات مع طهران، عبر لجنتين إحداهما برئاسة هادي العامري، بشأن ملابسات استهداف ناقلات النفط العراقية.",
           "src_ar": "الجزيرة",
-          "en": "Iran warned it would close the Strait of Hormuz if it came under a new attack.",
+          "en": "Baghdad opened an internal investigation and began consultations with Tehran, through two committees, one headed by Hadi al-Amiri, into the circumstances of the targeting of Iraqi oil tankers.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دعت الجهات المختصة في الإمارات السائقين إلى القيادة بحذر مع انخفاض مدى الرؤية بسبب الضباب.",
+          "ar": "تم تأكيد تيتو سوتو نائباً جديداً لرئيس الفلبين خلفاً لسارة دوتيرتي بعد عزلها، على أن يستمر في المنصب حتى 30 يونيو 2028.",
           "src_ar": "غلف نيوز",
-          "en": "Motorists in the UAE were urged to drive carefully as fog reduced visibility.",
+          "en": "Tito Sotto was confirmed as the Philippines' new vice president, replacing Sara Duterte after her impeachment, and will serve until 30 June 2028.",
           "src_en": "Gulf News"
-        },
-        {
-          "ar": "أودت سلسلة انهيارات في مناجم الذهب في السودان بحياة العشرات، مجدّدة التحذير من مخاطر التعدين الأهلي وسط الحرب.",
-          "src_ar": "الجزيرة",
-          "en": "A series of collapses at gold mines in Sudan killed dozens of people, renewing warnings over the dangers of artisanal mining amid the war.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "نظّم أنصار حزب الله مظاهرات وأغلقوا طرقاً رئيسية في بيروت بإحراق الإطارات، بالتزامن مع إعادة تشغيل مطار القليعات في محافظة عكار.",
-          "src_ar": "الجزيرة",
-          "en": "Hezbollah supporters staged protests and blocked main roads in Beirut by burning tyres, coinciding with the reopening of Qleiat airport in Akkar governorate.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,28 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفع الناتج المحلي الإجمالي الحقيقي في السعودية بنسبة 4.8% على أساس سنوي في الربع الثالث من عام 2026، وفقاً لبيانات الهيئة العامة للإحصاء السعودية.",
-          "src_ar": "CNBC عربية",
-          "en": "Saudi Arabia's real GDP rose by 4.8% year on year in the third quarter of 2026, according to data from the Saudi General Authority for Statistics.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أعلنت شركة أرامكو السعودية اكتشاف حقل غاز جديد في المنطقة الشرقية.",
+          "ar": "تستعد الصين لاستخدام مجموعة من الأدوات الاقتصادية والقانونية للرد على القيود الأميركية الجديدة التي تستهدف وصولها إلى رقائق الذكاء الاصطناعي المتقدمة ومعدات تصنيع أشباه الموصلات.",
           "src_ar": "العربية Business",
-          "en": "Saudi Aramco announced the discovery of a new gas field in the Eastern Province.",
+          "en": "China is preparing to use a range of economic and legal tools to respond to new US restrictions targeting its access to advanced AI chips and semiconductor manufacturing equipment.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ارتفعت أسعار النفط بنسبة 2% مدعومة بمخاوف تعطل الإمدادات.",
+          "ar": "توسّع الاقتصاد العُماني بنسبة 5.1% في الربع الثالث من عام 2026، محافظاً على أعلى معدل نمو في أكثر من ثلاث سنوات.",
           "src_ar": "CNBC عربية",
-          "en": "Oil prices rose by 2%, supported by fears of supply disruption.",
+          "en": "Oman's economy expanded by 5.1% in the third quarter of 2026, maintaining its highest growth rate in more than three years.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ارتفعت أسعار الذهب إلى مستوى قياسي جديد مدعومة بطلب الملاذات الآمنة.",
+          "ar": "تم تدشين «زين سوريا» للاتصالات باستثمارات قدرها 1.5 مليار دولار وشراكة مع الصندوق السيادي.",
           "src_ar": "العربية Business",
-          "en": "Gold prices rose to a new record high, driven by safe-haven demand.",
+          "en": "Zain Syria telecoms was launched with investments of 1.5 billion dollars and a partnership with the sovereign fund.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "ارتفعت أسعار الواردات في ألمانيا بنسبة 11.3% على أساس سنوي خلال نوفمبر 2026، متباطئة من 12.2% في أكتوبر، مدفوعة بشكل رئيسي بارتفاع تكاليف الطاقة بنسبة 68.1%.",
+          "src_ar": "CNBC عربية",
+          "en": "German import prices rose by 11.3% year on year in November 2026, slowing from 12.2% in October, driven mainly by a 68.1% rise in energy costs.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حصلت هيئة تنظيم المنافسة البريطانية على تفويض من الحكومة لفتح تحقيق في صفقات الدوري الإنجليزي الممتاز.",
-          "src_ar": "رويترز",
-          "en": "Britain's competition regulator received a mandate from the government to open an investigation into Premier League deals.",
-          "src_en": "Reuters"
+          "ar": "أوقفت الوكالة الدولية لنزاهة التنس اللاعب الياباني أكيرا سانتيلان سبع سنوات بسبب انتهاك قواعد مكافحة المنشطات والتلاعب بإجراءات الرقابة عليها، في أطول عقوبة إيقاف تفرضها الوكالة في قضايا المنشطات.",
+          "src_ar": "رويترز العربية",
+          "en": "The International Tennis Integrity Agency suspended Japanese player Akira Santillan for seven years for breaching anti-doping rules and tampering with doping control, the longest ban the agency has imposed in a doping case.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
