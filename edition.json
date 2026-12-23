@@ -1,51 +1,33 @@
 {
-  "id": "2026-12-23T20:00",
+  "id": "2026-12-23T21:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أحبطت الكويت مخططاً إرهابياً لاستهداف إحدى المنشآت الحيوية في البلاد، وضبطت متهماً منضماً إلى تنظيم القاعدة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Kuwait thwarted a terrorist plot targeting a vital facility in the country and arrested a suspect who had joined al-Qaeda.",
-          "src_en": "Emirates Today"
+          "ar": "قال مصدر أمني عراقي إنه جرى استهداف ناقلة نفط ثالثة بمسيرة قبالة ميناء البصرة جنوبي العراق، وإن العراق لم يتمكن من تصدير النفط اليوم نتيجة استهداف ناقلات النفط، فيما أفادت هيئة بحرية بريطانية بإصابة ناقلة بمقذوف مجهول المصدر جنوب البصرة من دون خسائر بشرية.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "An Iraqi security source said a third oil tanker was targeted by a drone off Basra port in southern Iraq and that Iraq was unable to export oil today as a result of the tanker attacks, while a British maritime authority reported a tanker hit by an unknown projectile south of Basra with no human casualties.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "قالت وزارة الصحة في غزة إن غارات إسرائيلية أسفرت عن مقتل خمسة أشخاص في القطاع، فيما أفادت مصادر بأن شخصاً قُتل وأُصيب آخرون في قصف من مسيّرة إسرائيلية على مواصي رفح جنوبي القطاع.",
-          "src_ar": "رويترز العربية والجزيرة",
-          "en": "Gaza's health ministry said Israeli raids killed five people in the Strip, while sources reported one person killed and others injured in an Israeli drone strike on Mawasi Rafah in the south of the Strip.",
-          "src_en": "Reuters Arabic and Al Jazeera"
+          "ar": "يعمل مترو دبي خلال فعاليات رأس السنة من الساعة 5:00 صباحاً يوم الخميس 31 ديسمبر 2026 حتى الساعة 1:00 صباحاً يوم السبت 2 يناير 2027، بواقع 44 ساعة متواصلة، ويعمل الترام من الساعة 6:00 صباحاً يوم 31 ديسمبر حتى الساعة 1:00 صباحاً يوم 2 يناير، بواقع 43 ساعة متواصلة.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Dubai Metro will operate during New Year events from 5:00 a.m. on Thursday 31 December 2026 until 1:00 a.m. on Saturday 2 January 2027, for 44 continuous hours, and the tram from 6:00 a.m. on 31 December until 1:00 a.m. on 2 January, for 43 continuous hours.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "قالت حركة حماس إن حرب الإبادة لم تتوقف بتوقيع اتفاق وقف إطلاق النار ولا بتغيّر حكومة الاحتلال، واتهمت الاحتلال بتفاقم الكارثة الإنسانية في غزة بمواصلة الحصار ومنع إدخال مواد الإيواء واستهداف خيام النازحين.",
+          "ar": "أعلن وزير الصحة الكيني أدين ديال انتهاء تفشي فيروس إيبولا في بلاده.",
           "src_ar": "الجزيرة",
-          "en": "Hamas said the war of extermination had not stopped with the signing of the ceasefire agreement or the change of the occupation government, accusing the occupation of worsening Gaza's humanitarian catastrophe by continuing the siege, blocking shelter materials and targeting displaced people's tents.",
+          "en": "Kenyan Health Minister Aden Duale announced the end of the Ebola virus outbreak in his country.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "صعّد حزب الله احتجاجاته ضد الحكومة اللبنانية، وأغلق طرقاً في أنحاء بيروت ومناطق أخرى من لبنان، في أوسع تحرك منذ أكثر من ثلاثة أسابيع من المظاهرات.",
-          "src_ar": "رويترز",
-          "en": "Hezbollah stepped up its protests against the Lebanese government, blocking roads across Beirut and other parts of Lebanon in the widest mobilization in over three weeks of demonstrations.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أوقفت الشرطة البريطانية رجلاً هدّد بقتل مسلمين.",
-          "src_ar": "الجزيرة",
-          "en": "British police arrested a man who threatened to kill Muslims.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تُخفَّض سرعة شارعي الوطن وخليفة بن زايد اعتباراً من 29 ديسمبر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The speed limit on Al Watan Street and Khalifa bin Zayed Street will be reduced from 29 December.",
-          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,16 +36,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "نما الاقتصاد الأميركي بنسبة 4.3% في الربع الثالث دون تعديل.",
-          "src_ar": "العربية Business",
-          "en": "The US economy grew 4.3% in the third quarter, unrevised.",
-          "src_en": "Al Arabiya Business"
+          "ar": "عاد سعر الذهب في مصر إلى تسجيل المكاسب، وتراجعت الفجوة السعرية.",
+          "src_ar": "العربية مصر",
+          "en": "The gold price in Egypt returned to recording gains, and the price gap narrowed.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حثّ وزير ألماني منصة تيك توك على الدخول في محادثات بشأن ملكية أوروبية.",
-          "src_ar": "رويترز",
-          "en": "A German minister urged TikTok to enter talks on European ownership.",
-          "src_en": "Reuters"
+          "ar": "قال عضو الجمعية المصرية للاقتصاد والتشريع محمد أنيس إن التوسع في الصيرفة الإسلامية في مصر تحت مسمى الصكوك أفضل من إصدار أذون خزانة متوافقة مع الشريعة، وإن الأفضل استهداف السيولة الدولارية لا الاكتفاء بالسيولة بالجنيه المصري.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Mohamed Anis, a member of the Egyptian Society for Economics and Legislation, said expanding Islamic banking in Egypt under the name of sukuk is better than issuing Sharia-compliant treasury bills, and that it is better to target dollar liquidity rather than settle for Egyptian-pound liquidity.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "تعزز إنفيديا وتيرة استثماراتها بصورة كبيرة خلال عام 2026 بضخ استثمارات لا تقل قيمتها عن 70 مليار دولار، معظمها في شركات مرتبطة بطفرة الذكاء الاصطناعي.",
+          "src_ar": "CNBC عربية",
+          "en": "Nvidia is greatly stepping up its investments during 2026, injecting investments worth at least $70 billion, most of them in companies linked to the artificial intelligence boom.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "ارتفعت صناديق الاستثمار المتداولة للمعادن واليورانيوم خلال تداولات الأربعاء في وول ستريت، وارتفع صندوق SPDR S&P Metals & Mining ETF بنحو 2% متجهاً نحو مكاسب للجلسة السادسة على التوالي، للمرة الأولى منذ 28 مايو.",
+          "src_ar": "CNBC عربية",
+          "en": "Metals and uranium exchange-traded funds rose during Wednesday trading on Wall Street, with the SPDR S&P Metals & Mining ETF up about 2%, heading for gains for a sixth straight session for the first time since 28 May.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قالت وكالة رويترز إن شركة تويوتا تواصلت مع شركة نيسان بشأن التعاون في مجال المحركات، وعرضت تزويدها بتقنية السيارات الهجينة.",
+          "src_ar": "العربية Business",
+          "en": "Reuters said Toyota contacted Nissan about cooperation on engines and offered to supply it with hybrid vehicle technology.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تقدّم المصري على الجونة بهدفين دون رد في الدوري.",
+          "ar": "أضاف حسن علي الهدف الخامس للمصري في الدقيقة 83، ليتقدم المصري على الجونة 5-2 في الدوري.",
           "src_ar": "في الجول",
-          "en": "Al Masry led El Gouna 2-0 in the league.",
+          "en": "Hassan Ali added Al Masry's fifth goal in the 83rd minute, as Al Masry led El Gouna 5-2 in the league.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "تتنافس أندية الأهلي وبيراميدز والمصري على ضم أحمد ياسر ريان، مهاجم البنك الأهلي، قبل أسبوع من دخوله الفترة الحرة من عقده.",
-          "src_ar": "العربية مصر",
-          "en": "Al Ahly, Pyramids and Al Masry are competing to sign Ahmed Yasser Rayan, the National Bank of Egypt striker, a week before he enters the free period of his contract.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "تلقى سندرلاند ضربة في صراعه للابتعاد عن منطقة الهبوط في الدوري الإنجليزي الممتاز، إذ من المرجح أن يغيب مهاجمه بريان بروبي عن جدول المباريات المزدحم خلال فترة عيد الميلاد.",
+          "src_ar": "رويترز العربية",
+          "en": "Sunderland received a blow in their fight to move away from the Premier League relegation zone, with striker Brian Brobbey likely to miss the busy Christmas fixture schedule.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
