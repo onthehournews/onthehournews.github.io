@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-24T01:00",
+  "id": "2026-12-24T02:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أدانت مصر بشدة استهداف ناقلة الغاز الطبيعي المسال القطرية «الشمال» أثناء إبحارها في الخليج العربي، معلنة تضامنها مع قطر وداعية إلى حماية طرق الملاحة والحفاظ على أمن الخليج واستقراره.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt strongly condemned the targeting of the Qatari liquefied natural gas tanker Al Shamal while it was sailing in the Arabian Gulf, declaring solidarity with Qatar and calling for protecting maritime routes and preserving Gulf security and stability.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "اتهمت بريطانيا رسمياً إيران باحتجاز زوجين بريطانيين تعسفياً.",
+          "src_ar": "رويترز",
+          "en": "Britain formally accused Iran of arbitrarily detaining a British couple.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "تجددت المواجهات بين مناصري حزب الله والقوى الأمنية في محيط السرايا الحكومي في لبنان.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Clashes renewed between Hezbollah supporters and security forces around the government palace in Lebanon.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "وصل 18 أسيراً محرراً، بينهم مصابة بالسرطان، إلى مجمع ناصر الطبي في مدينة خان يونس جنوبي قطاع غزة عبر معبر كرم أبو سالم.",
+          "ar": "كشفت تقارير عن وجود رقائق إنفيديا داخل مسيرات إيرانية، بما يثير تساؤلات بشأن ثغرات في العقوبات والرقابة الأمريكية.",
           "src_ar": "الجزيرة",
-          "en": "Eighteen freed prisoners, including a woman with cancer, arrived at Nasser Medical Complex in Khan Younis in the southern Gaza Strip via the Kerem Shalom crossing.",
+          "en": "Reports revealed Nvidia chips inside Iranian drones, raising questions about gaps in US sanctions and oversight.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أكدت الولايات المتحدة، عبر فحص الحمض النووي، وفاة أمريكي مفقود من أصل أفغاني، بحسب عائلته.",
+          "ar": "أعلنت وزارة الدفاع الروسية بدء سريان هدنة عيد الميلاد التي تستمر 48 ساعة بين موسكو وكييف، وقال الرئيس الأوكراني فولوديمير زيلينسكي إن أوكرانيا مستعدة للقيام بكل ما يلزم من جانبها لضمان سريان الهدنة.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Russia's Defence Ministry announced that a 48-hour Christmas truce between Moscow and Kyiv had taken effect, and Ukrainian President Volodymyr Zelenskyy said Ukraine was ready to do everything required on its side to ensure the truce holds.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "قالت شركة سبيس إكس إنها أبطأت خدمة ستارلينك في أوكرانيا بسبب استخدام غير مصرح به للمسيرات.",
           "src_ar": "رويترز",
-          "en": "The United States confirmed through DNA testing the death of a missing Afghan-born American, according to his family.",
+          "en": "SpaceX said it slowed its Starlink service in Ukraine over unauthorized drone use.",
           "src_en": "Reuters"
         },
         {
-          "ar": "مثل الرئيس التنفيذي لشركة أنغلو أمريكان أمام المدعين في تشيلي بشأن تسربات منجم لوس برونكيس.",
-          "src_ar": "رويترز",
-          "en": "Anglo American's chief executive appeared before prosecutors in Chile over spills at the Los Bronces mine.",
-          "src_en": "Reuters"
+          "ar": "قُتل شخصان على الأقل جراء انفجار مصنع للكيماويات بمدينة يونتشنغ في مقاطعة شانشي شمالي الصين.",
+          "src_ar": "الجزيرة",
+          "en": "At least two people were killed in an explosion at a chemical plant in Yuncheng, in China's northern Shanxi province.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,27 +48,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجلت أسعار النفط تراجعاً بنحو 3% خلال تعاملات الأربعاء، بعد إعلان الرئيس الأمريكي دونالد ترمب أنه لا توجد خطط فورية للقيام بعمل عسكري ضد إيران.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices fell by about 3% during Wednesday trading, after US President Donald Trump announced there were no immediate plans for military action against Iran.",
-          "src_en": "CNBC Arabia"
+          "ar": "شهدت مصر تدفقات إيجابية جديدة من الأموال الساخنة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt saw new positive hot-money inflows.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلنت شركتا آي آر إتش غلوبال تريدنج في أبوظبي وإيسار غروب الهندية أن الشركة الإماراتية المتخصصة في تجارة السلع الأولية ستستثمر 1.25 مليار دولار في قطاع الطاقة التابع للشركة الهندية.",
+          "ar": "أعلن وزير الخزانة الأمريكي سكوت بيسنت اتفاق بلاده والصين على تمديد الهدنة التجارية بينهما لمدة 6 أشهر، تنتهي في 10 يوليو المقبل.",
+          "src_ar": "الجزيرة",
+          "en": "US Treasury Secretary Scott Bessent announced that his country and China had agreed to extend their trade truce for six months, ending on 10 July.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال مسعود سليمان، رئيس المؤسسة الوطنية للنفط في ليبيا، إن خط أنابيب النفط الحمادة-الزاوية أُعيد فتحه واستُؤنفت عملياته.",
           "src_ar": "رويترز العربية",
-          "en": "Abu Dhabi's IRH Global Trading and India's Essar Group announced that the UAE commodities trading company will invest 1.25 billion dollars in the Indian company's energy sector.",
+          "en": "Masoud Suleiman, head of Libya's National Oil Corporation, said the Hamada-Zawiya oil pipeline had been reopened and its operations resumed.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قالت إدارة معلومات الطاقة الأمريكية إن مخزونات النفط الخام والبنزين ونواتج التقطير في الولايات المتحدة ارتفعت الأسبوع الماضي.",
-          "src_ar": "رويترز العربية",
-          "en": "The US Energy Information Administration said US crude oil, gasoline and distillate inventories rose last week.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "سجلت صناديق الاستثمار المتداولة في قطاع الأمن السيبراني «CIBR» و«HACK» مستويات قياسية جديدة خلال تعاملات الأربعاء.",
+          "ar": "أغلقت مؤشرات الأسهم الأمريكية على ارتفاعات جماعية في ختام جلسة الأربعاء 23 ديسمبر في وول ستريت، إذ صعد مؤشر داو جونز بنحو 0.65%، وناسداك بنحو 1.14%، وستاندرد آند بورز 500 بنحو 0.83%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Cybersecurity exchange-traded funds CIBR and HACK recorded new record levels during Wednesday trading.",
+          "en": "US stock indexes closed broadly higher at the end of Wednesday's 23 December session on Wall Street, with the Dow Jones up about 0.65%, the Nasdaq up about 1.14%, and the S&P 500 up about 0.83%.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قرر مجلس إدارة نادي الزمالك برئاسة حسين لبيب عقد اجتماع طارئ مساء اليوم لمناقشة الأخطاء التحكيمية المتكررة، مع التصعيد ضد لجنة الحكام.",
+          "ar": "جاء طرد معتمد جمال بسبب تحريضه لاعبي الزمالك على الانسحاب أمام طلائع الجيش.",
           "src_ar": "في الجول",
-          "en": "Zamalek's board, headed by Hussein Labib, decided to hold an emergency meeting this evening to discuss repeated refereeing errors, escalating against the referees committee.",
+          "en": "Moatamed Gamal's expulsion came because he incited Zamalek's players to withdraw against Tala'ea El Gaish.",
           "src_en": "FilGoal"
         }
       ]
