@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-23T09:00",
+  "id": "2026-12-23T10:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قطع مناصرو حزب الله عدداً من الطرقات في العاصمة اللبنانية بيروت احتجاجاً على استدعاء القضاء اللبناني عناصر من الحزب في ملف تفجير مرفأ بيروت.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Hezbollah supporters blocked a number of roads in the Lebanese capital Beirut in protest at the Lebanese judiciary summoning party members in the Beirut port explosion case.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "قال آيزنكوت إنه اتفق مع الرئيس الأمريكي دونالد ترامب على منع إيران من امتلاك سلاح نووي.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Eisenkot said he had agreed with US President Donald Trump to prevent Iran from obtaining a nuclear weapon.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "منحت وزارة الأمن الداخلي الأمريكية اللاجئين الصوماليين مهلة شهرين لمغادرة الولايات المتحدة.",
-          "src_ar": "رويترز",
-          "en": "The US Department of Homeland Security has given Somali refugees two months to leave the United States.",
-          "src_en": "Reuters"
+          "ar": "أعلن رئيس دولة الإمارات عام 2027 «عام الصمود»، و28 فبراير «يوم العزم».",
+          "src_ar": "وكالة أنباء الإمارات وغلف نيوز",
+          "en": "The UAE President declared 2027 the “Year of Resilience” and 28 February “Resolve Day”.",
+          "src_en": "WAM and Gulf News"
         },
         {
-          "ar": "اتهم قاضٍ لبناني حاكم مصرف لبنان السابق رياض سلامة وشقيقه ونائبه السابق وآخرَين باختلاس 44.6 مليون دولار، وفق مصدر قضائي.",
-          "src_ar": "رويترز",
-          "en": "A Lebanese judge has indicted former central bank governor Riad Salameh, his brother, his former deputy and two others over alleged embezzlement of $44.6 million, a judicial source said.",
-          "src_en": "Reuters"
+          "ar": "قُتل 31 شخصاً على الأقل وأُصيب أكثر من 100 في انهيار أرضي بمنطقة بونو جنوب بيرو وسط أمطار مرتبطة بظاهرة النينيو.",
+          "src_ar": "غلف نيوز والجزيرة",
+          "en": "At least 31 people were killed and more than 100 injured in a landslide in the Puno region of southern Peru amid El Niño rains.",
+          "src_en": "Gulf News and Al Jazeera"
         },
         {
-          "ar": "أمرت محكمة في دبي امرأة بإعادة 2.81 مليون درهم حُوّلت إلى حسابها بالخطأ بعد رفضها ردّ المبلغ، وألزمتها بدفع 25 ألف درهم إضافية تعويضاً للمدعي.",
-          "src_ar": "غلف نيوز",
-          "en": "A Dubai court ordered a woman to repay Dh2.81 million wrongly transferred to her account after she refused to return the funds, awarding the claimant an additional Dh25,000 in damages.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "فرضت النيابة غرامة 35.4 ألف درهم على شاب استأجر مركبة للتهرب من المخالفات المرورية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The prosecution fined a young man Dh35,400 after he rented a vehicle to evade traffic fines.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "رفضت محكمة في أبوظبي دعوى ميراث بقيمة 77 مليون درهم بعدما عجز المدعي عن إثبات ملكية الأصول المتنازع عليها بمستندات.",
-          "src_ar": "غلف نيوز",
-          "en": "An Abu Dhabi court dismissed a Dh77 million inheritance claim after the plaintiff failed to prove ownership of the disputed assets with documented evidence.",
-          "src_en": "Gulf News"
+          "ar": "اعتقلت القوات الإسرائيلية فلسطينيين في مخيم الفوار جنوب الخليل.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli forces arrested Palestinians in Fawwar camp, south of Hebron.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,28 +42,46 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تدرس مصر إصدار أذون خزانة متوافقة مع الشريعة الإسلامية لتوسيع قاعدة المستثمرين وتنويع مصادر التمويل، وترى «أرقام كابيتال» أنها قد تستقبل طلباً كبيراً حال إقرارها.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt is studying issuing Sharia-compliant treasury bills to widen its investor base and diversify funding sources, and Arqaam Capital believes they could attract strong demand if approved.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تستهدف مصر استثمارات بقيمة 500 مليون دولار في مشروعين للسياحة الصحية.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt is targeting $500 million of investment in two health-tourism projects.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تدرس شركة الاستثمار المباشر GTCR بيع شركة المدفوعات Worldpay أو طرحها للاكتتاب العام، بعد أشهر من استحواذها على حصة الأغلبية فيها، وفق أشخاص مطلعين.",
+          "ar": "ارتفع إنتاج شركة شلاتين المصرية من الذهب بنسبة 27%، وتستهدف الشركة إنتاج 1.4 طن في عام 2027.",
+          "src_ar": "العربية Business",
+          "en": "Egypt’s Shalateen gold output rose by 27%, and the company is targeting production of 1.4 tonnes in 2027.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "حذّرت وكالة الطاقة الدولية من أن صدمة إمدادات الطاقة الناجمة عن حرب إيران ستكون لها آثار طويلة الأمد.",
+          "src_ar": "CNBC عربية",
+          "en": "The International Energy Agency warned that the energy-supply shock caused by the Iran war will have long-term effects.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أبرمت شركة سيمبكورب صفقة غاز بقيمة 507 ملايين دولار مع شركة أستر.",
           "src_ar": "رويترز",
-          "en": "Private equity firm GTCR is considering a sale or initial public offering for payments company Worldpay, just months after acquiring a majority stake, according to people familiar with the matter.",
+          "en": "Sembcorp agreed a $507 million gas deal with Aster.",
           "src_en": "Reuters"
         },
         {
-          "ar": "استوردت الصين معدات لصناعة الرقائق بقيمة نحو 8 مليارات دولار في الأرباع الثلاثة الأولى من العام، بزيادة 25% على أساس سنوي، مع تسريع بكين استثماراتها في إنتاج الرقائق المحلي.",
-          "src_ar": "رويترز",
-          "en": "China imported about $8 billion worth of chipmaking equipment in the first three quarters of the year, up 25% from a year earlier, as Beijing ramps up investment in domestic chip production.",
-          "src_en": "Reuters"
-        },
+          "ar": "أنهت محكمة في جدة إعادة تنظيم شركة جازادكو وعيّنت أمين تصفية في إجراءات الإفلاس.",
+          "src_ar": "العربية Business",
+          "en": "A Jeddah court terminated Jazadco’s reorganisation and appointed a liquidation trustee in bankruptcy proceedings.",
+          "src_en": "Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
         {
-          "ar": "تجري شركة أنثروبيك محادثات لجمع تمويل عند تقييم يبلغ 500 مليار دولار.",
-          "src_ar": "رويترز",
-          "en": "Anthropic is in talks to raise funds at a $500 billion valuation.",
-          "src_en": "Reuters"
+          "ar": "احتفلت جماهير أسطورة كرة القدم الأرجنتينية دييغو مارادونا، بعد ست سنوات على وفاته، بإدانة ستة من أعضاء فريقه الطبي بتهمة القتل غير العمد.",
+          "src_ar": "الجزيرة",
+          "en": "Fans of Argentine football legend Diego Maradona celebrated, six years after his death, the conviction of six members of his medical team for manslaughter.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
