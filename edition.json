@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-24T00:00",
+  "id": "2026-12-24T01:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "كشفت مصادر مطلعة عن ضوابط جديدة لدخول وإقامة اليمنيين في مصر اعتباراً من يناير 2027، تشمل تأشيرة مسبقة بموافقة أمنية وتحديد مدة الإقامة السياحية.",
+          "ar": "أدانت مصر بشدة استهداف ناقلة الغاز الطبيعي المسال القطرية «الشمال» أثناء إبحارها في الخليج العربي، معلنة تضامنها مع قطر وداعية إلى حماية طرق الملاحة والحفاظ على أمن الخليج واستقراره.",
           "src_ar": "العربية مصر",
-          "en": "Informed sources revealed new controls on the entry and residence of Yemenis in Egypt from January 2027, including a prior visa with security approval and a set duration for tourist residence.",
+          "en": "Egypt strongly condemned the targeting of the Qatari liquefied natural gas tanker Al Shamal while it was sailing in the Arabian Gulf, declaring solidarity with Qatar and calling for protecting maritime routes and preserving Gulf security and stability.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال كبير مستشاري مجلس السلام جوش غرينباوم إنه أُرسل مئات من الشرطة الفلسطينية إلى مصر للتدريب قبل العودة إلى غزة.",
-          "src_ar": "الجزيرة",
-          "en": "Josh Greenbaum, senior adviser to the Board of Peace, said hundreds of Palestinian police were sent to Egypt for training before returning to Gaza.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "نقلت القناة 13 الإسرائيلية عن قائد القيادة المركزية الأمريكية براد كوبر إبلاغه إسرائيل مؤخراً بأن بلاده قررت تقليص قواتها في الشرق الأوسط.",
-          "src_ar": "الجزيرة",
-          "en": "Israel's Channel 13 reported that US Central Command chief Brad Cooper recently told Israel his country had decided to reduce its forces in the Middle East.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أعلنت الإمارات اليوم مواعيد إغلاقات الشوارع المؤدية إلى برج خليفة خلال احتفالات رأس السنة في دبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Emirates Today announced the timings of road closures leading to Burj Khalifa during New Year celebrations in Dubai.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي لموقع أكسيوس إن أوكرانيا اقترحت على الرئيس الأمريكي دونالد ترمب تمديد وقف إطلاق النار بين أوكرانيا وروسيا لما بعد 8 يناير.",
+          "ar": "تجددت المواجهات بين مناصري حزب الله والقوى الأمنية في محيط السرايا الحكومي في لبنان.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Ukrainian President Volodymyr Zelensky told Axios that Ukraine had proposed to US President Donald Trump extending the ceasefire between Ukraine and Russia beyond 8 January.",
+          "en": "Clashes renewed between Hezbollah supporters and security forces around the government palace in Lebanon.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال كبير مستشاري مجلس السلام جوش غرينباوم إن على حماس إلقاء سلاحها وعلى إسرائيل الانسحاب من قطاع غزة، متوقعاً بدء انتشار قوة الاستقرار في غزة في فبراير المقبل.",
+          "ar": "وصل 18 أسيراً محرراً، بينهم مصابة بالسرطان، إلى مجمع ناصر الطبي في مدينة خان يونس جنوبي قطاع غزة عبر معبر كرم أبو سالم.",
           "src_ar": "الجزيرة",
-          "en": "Josh Greenbaum, senior adviser to the Board of Peace, said Hamas must lay down its weapons and Israel must withdraw from the Gaza Strip, expecting the stabilisation force to begin deploying in Gaza next February.",
+          "en": "Eighteen freed prisoners, including a woman with cancer, arrived at Nasser Medical Complex in Khan Younis in the southern Gaza Strip via the Kerem Shalom crossing.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أكدت الولايات المتحدة، عبر فحص الحمض النووي، وفاة أمريكي مفقود من أصل أفغاني، بحسب عائلته.",
+          "src_ar": "رويترز",
+          "en": "The United States confirmed through DNA testing the death of a missing Afghan-born American, according to his family.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "مثل الرئيس التنفيذي لشركة أنغلو أمريكان أمام المدعين في تشيلي بشأن تسربات منجم لوس برونكيس.",
+          "src_ar": "رويترز",
+          "en": "Anglo American's chief executive appeared before prosecutors in Chile over spills at the Los Bronces mine.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال مصدر مطلع إن شركة تويوتا تواصلت مع شركة نيسان بشأن التعاون في مجال المحركات، وعرضت تزويدها بتقنية السيارات الهجينة.",
+          "ar": "سجلت أسعار النفط تراجعاً بنحو 3% خلال تعاملات الأربعاء، بعد إعلان الرئيس الأمريكي دونالد ترمب أنه لا توجد خطط فورية للقيام بعمل عسكري ضد إيران.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oil prices fell by about 3% during Wednesday trading, after US President Donald Trump announced there were no immediate plans for military action against Iran.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أعلنت شركتا آي آر إتش غلوبال تريدنج في أبوظبي وإيسار غروب الهندية أن الشركة الإماراتية المتخصصة في تجارة السلع الأولية ستستثمر 1.25 مليار دولار في قطاع الطاقة التابع للشركة الهندية.",
           "src_ar": "رويترز العربية",
-          "en": "An informed source said Toyota had contacted Nissan about cooperation on engines and offered to supply it with hybrid car technology.",
+          "en": "Abu Dhabi's IRH Global Trading and India's Essar Group announced that the UAE commodities trading company will invest 1.25 billion dollars in the Indian company's energy sector.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "أعلن البنك المركزي العُماني نتائج مزاد الإصدارين رقمي 86 و87 من سندات التنمية الحكومية، وبلغت طلبات الاكتتاب على الإصدار 86 نحو 127 مليوناً و63 ألف ريال عُماني، وعلى الإصدار 87 نحو 65 مليوناً و751 ألف ريال عُماني.",
-          "src_ar": "مركز الأخبار",
-          "en": "The Central Bank of Oman announced the results of the auction of government development bond issues 86 and 87, with subscription requests of about 127,063,000 Omani rials for issue 86 and about 65,751,000 Omani rials for issue 87.",
-          "src_en": "News Center"
+          "ar": "قالت إدارة معلومات الطاقة الأمريكية إن مخزونات النفط الخام والبنزين ونواتج التقطير في الولايات المتحدة ارتفعت الأسبوع الماضي.",
+          "src_ar": "رويترز العربية",
+          "en": "The US Energy Information Administration said US crude oil, gasoline and distillate inventories rose last week.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "أبقى التضخم الأمريكي المرتفع بعناد مجلس الاحتياطي الاتحادي على مسار رفع أسعار الفائدة في عام 2027.",
-          "src_ar": "رويترز",
-          "en": "Sticky US inflation keeps the Federal Reserve on track for rate hikes in 2027.",
-          "src_en": "Reuters"
+          "ar": "سجلت صناديق الاستثمار المتداولة في قطاع الأمن السيبراني «CIBR» و«HACK» مستويات قياسية جديدة خلال تعاملات الأربعاء.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Cybersecurity exchange-traded funds CIBR and HACK recorded new record levels during Wednesday trading.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تأكد غياب شيكو بانزا عن مواجهة الزمالك وبيراميدز بعد تلقيه البطاقة الصفراء الثالثة في الدوري هذا الموسم، فيما طرد الحكم مدرب الزمالك معتمد جمال بعد الاعتراض على بطاقة بانزا.",
+          "ar": "قرر مجلس إدارة نادي الزمالك برئاسة حسين لبيب عقد اجتماع طارئ مساء اليوم لمناقشة الأخطاء التحكيمية المتكررة، مع التصعيد ضد لجنة الحكام.",
           "src_ar": "في الجول",
-          "en": "Chico Banza will miss Zamalek's match against Pyramids after receiving his third yellow card in the league this season, while the referee sent off Zamalek coach Moatamed Gamal for protesting Banza's card.",
+          "en": "Zamalek's board, headed by Hussein Labib, decided to hold an emergency meeting this evening to discuss repeated refereeing errors, escalating against the referees committee.",
           "src_en": "FilGoal"
         }
       ]
