@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-23T15:00",
+  "id": "2026-12-23T16:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "التقى قائد القوات البحرية المصرية الفريق محمود عادل فوزي بقائد البحرية السلطانية العمانية اللواء الركن بحري سيف بن ناصر الرحبي خلال زيارته الرسمية إلى سلطنة عمان، وبحث الجانبان سبل دعم التعاون البحري.",
+          "ar": "كشفت الأجهزة الأمنية في مصر ملابسات منع سورية من دخول البلاد بمطار الغردقة، بعد أن استخدمت جواز سفر وتأشيرة مزوّرين، إثر شكوى أثارت ضجة واسعة.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Navy Commander Lieutenant General Mahmoud Adel Fawzi met Royal Navy of Oman Commander Rear Admiral Saif bin Nasser Al Rahbi during his official visit to Oman, and the two sides discussed ways to support naval cooperation.",
+          "en": "Egyptian security services revealed the circumstances of preventing a Syrian woman from entering the country at Hurghada Airport after she used a forged passport and visa, following a complaint that sparked wide controversy.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "استقبل حاكم الشارقة حاكم أم القيوين، الذي هنأه بعودته إلى أرض الوطن معافى بعد عملية جراحية بسيطة خارج البلاد.",
+          "ar": "أقرّ البيت الأبيض بالاستعانة برجل الأعمال غوراف سريفاستافا قناةً غير رسمية للتواصل مع إيران وجمع المعلومات، واصفاً دوره بأنه مفيد، فيما كشفت تقارير عن تعاونه مع جاريد كوشنر وستيف ويتكوف في الملف الإيراني.",
+          "src_ar": "العربية Business",
+          "en": "The White House acknowledged using businessman Gaurav Srivastava as an unofficial back-channel to communicate with Iran and gather information, describing his role as useful, while reports revealed his cooperation with Jared Kushner and Steve Witkoff on the Iran file.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "قال وزير الخارجية البريطاني إن إيران تحتجز زوجين بريطانيين بشكل تعسفي.",
+          "src_ar": "الجزيرة",
+          "en": "The British Foreign Secretary said Iran is arbitrarily detaining a British couple.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "وقّعت هيئة الشارقة للكتاب ومعهد العالم العربي في باريس مذكرة تفاهم للعمل على إنشاء «البيت العربي» في العاصمة الفرنسية، لإتاحة فرص تعلّم اللغة العربية والتعريف بثقافتها، إلى جانب تنظيم معرض سنوي للكتاب العربي.",
           "src_ar": "وكالة أنباء الإمارات",
-          "en": "The Ruler of Sharjah received the Ruler of Umm Al Quwain, who congratulated him on returning home in good health after minor surgery abroad.",
+          "en": "The Sharjah Book Authority and the Arab World Institute in Paris signed a memorandum of understanding to establish the “Arab House” in the French capital, offering opportunities to learn Arabic and showcase its culture, alongside an annual Arab book fair.",
           "src_en": "WAM"
         },
         {
-          "ar": "تستعد لجنة وطنية لإدارة حالات الطوارئ في سلطنة عمان لتداعيات أي تطورات جيوسياسية في المنطقة.",
-          "src_ar": "مركز الأخبار",
-          "en": "A national emergency management committee in Oman is preparing for the repercussions of any geopolitical developments in the region.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "شنّ سلاح الجو الإسرائيلي غارة على موقع لحزب الله في بلدة جنتا بمنطقة البقاع شرقي لبنان.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The Israeli air force carried out a raid on a Hezbollah site in the town of Janta in the Bekaa region of eastern Lebanon.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "فتح الجيش اللبناني الطرق المؤدية إلى مطار بيروت الدولي بعد إغلاقها من محتجين.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The Lebanese army opened the roads leading to Beirut International Airport after protesters had closed them.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "قال الكرملين إن وقف إطلاق النار خلال فترة الأعياد سينجح إذا التزمت به أوكرانيا، مؤكداً أن روسيا ستطبّق وقف إطلاق النار.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Kremlin said a holiday ceasefire would succeed if Ukraine complied with it, confirming that Russia would implement the ceasefire.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -48,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أطلقت مصر تداول التمور في بورصة السلع، وبلغت كمية التداولات في أولى الجلسات 300 طن بقيمة 14.2 مليون جنيه، بمتوسط 47.3 ألف جنيه للطن.",
+          "ar": "طرحت مصر مناقصة عالمية لإنشاء محطة رياح بقدرة 1000 ميغاواط في غرب سوهاج باستثمارات تتجاوز 900 مليون دولار، وهي الأولى في قطاع الطاقة المتجددة منذ 5 سنوات، على أن يموّل المستثمر الفائز المحطة ويمتلكها ويشغّلها وتشتري شركة نقل الكهرباء إنتاجها لمدة 25 عاماً.",
           "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt launched date trading on its commodity exchange, with 300 tonnes traded in the first sessions worth 14.2 million pounds, at an average of 47,300 pounds per tonne.",
+          "en": "Egypt launched a global tender to build a 1,000-megawatt wind plant in West Sohag with investments exceeding 900 million dollars, the first in the renewable energy sector in 5 years, with the winning investor financing, owning and operating the plant and the electricity transmission company buying its output for 25 years.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "شهدت أسعار الغاز الأوروبي تقلبات بعد استبعاد الولايات المتحدة شن هجوم على إيران.",
-          "src_ar": "العربية Business",
-          "en": "European gas prices saw volatility after the United States ruled out launching an attack on Iran.",
-          "src_en": "Al Arabiya Business"
+          "ar": "طرأت تغيّرات متعددة على السوق العقارية في مصر أثّرت على قرارات الشركات بشأن إطلاق وحدات أو مشروعات جديدة، إذ لم تعد ترتبط فقط بتوافر الأراضي وخطط التوسع، بل أصبحت أكثر ارتباطاً بحسابات المبيعات وتكلفة التنفيذ والقدرة على المنافسة.",
+          "src_ar": "العربية مصر",
+          "en": "Multiple changes in Egypt's real estate market have affected companies' decisions on launching new units or projects, as they are no longer tied only to land availability and expansion plans but have become more linked to sales calculations, implementation costs and competitiveness.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حدّثت الإمارات قواعد الضرائب للشركات متعددة الجنسيات، بما يبسّط الامتثال ويقدّم حوافز مرتبطة بالاستثمار وفق المعايير العالمية.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE updated tax rules for multinational companies, simplifying compliance and introducing investment-linked incentives under global standards.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قدّمت السعودية دفعة جديدة لدعم الموازنة اليمنية بأكثر من 224 مليون ريال.",
-          "src_ar": "العربية Business",
-          "en": "Saudi Arabia provided a new payment of more than 224 million riyals to support Yemen's budget.",
-          "src_en": "Al Arabiya Business"
+          "ar": "قال الرئيس الأميركي دونالد ترامب إن تشريعات صادرات الرقائق الإلكترونية من المرجح أن تؤدي إلى حرب تجارية واسعة النطاق وما هو أسوأ من ذلك، داعياً إلى قصر القيود على بيع رقائق «بلاكويل» والرقائق المتقدمة المستقبلية للصين والسماح ببيع جميع الرقائق الأخرى لها.",
+          "src_ar": "CNBC عربية والعربية Business",
+          "en": "US President Donald Trump said chip export legislation would likely lead to a wide-ranging trade war and worse, calling for restrictions to be limited to selling “Blackwell” and future advanced chips to China while allowing all other chips to be sold to it.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قررت رابطة الدوري الأمريكي لكرة السلة ضم فريق جديد من لاس فيغاس اعتباراً من موسم 2029-2030، ليرتفع عدد فرق الدوري إلى 31 فريقاً في أول توسع للمسابقة منذ عام 2004، بعرض قيمته 13 مليار دولار.",
+          "ar": "قال رئيس اتحاد كرة السلة المصري إنه خاطب الاتحاد الدولي للتكفّل بقيمة عقد أحمد عادل مع الاتحاد السكندري بعد تعرّضه لإصابة خلال معسكر منتخب مصر.",
+          "src_ar": "في الجول",
+          "en": "The president of the Egyptian Basketball Federation said he had contacted the international federation to cover the value of Ahmed Adel's contract with Al Ittihad of Alexandria after he was injured during the Egypt national team camp.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "مدّد برشلونة عقد لاعبه مارك بيرنال حتى عام 2031.",
           "src_ar": "beIN سبورتس",
-          "en": "The NBA decided to add a new team from Las Vegas from the 2029-2030 season, taking the league to 31 teams in its first expansion since 2004, in a deal worth 13 billion dollars.",
+          "en": "Barcelona extended the contract of its player Marc Bernal until 2031.",
           "src_en": "beIN Sports"
         }
       ]
