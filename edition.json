@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-23T17:00",
+  "id": "2026-12-23T18:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وافق مجلس الوزراء المصري على مشروع قرار رئيس الجمهورية بشأن العفو عن باقي مدة العقوبة بالنسبة لبعض المحكوم عليهم، بمناسبة الاحتفال بعيد الشرطة وثورة 25 يناير لعام 2027.",
-          "src_ar": "العربية مصر",
-          "en": "The Egyptian Cabinet approved a draft presidential decree pardoning some convicted persons from the remainder of their sentences, on the occasion of Police Day and the 25 January Revolution celebrations for 2027.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أعلن مكتب القائد العام للقوات المسلحة العراقية استهداف ناقلة النفط «فلوريا» بمسيرة في المياه العراقية دون خسائر بشرية، وتعرّض ناقلة النفط «وايلدبيست» لاستهداف في المياه الإقليمية العراقية، مؤكداً اتخاذ الإجراءات اللازمة لتأمين منطقتي الاستهداف وتقييم الأضرار.",
+          "src_ar": "الجزيرة ورويترز العربية وسكاي نيوز عربية",
+          "en": "The office of the Commander-in-Chief of the Iraqi Armed Forces announced that the oil tanker Floria was targeted by a drone in Iraqi waters with no human losses, and the oil tanker Wildebeest was targeted in Iraqi territorial waters, confirming that the necessary measures were taken to secure the two targeted areas and assess the damage.",
+          "src_en": "Al Jazeera, Reuters Arabic and Sky News Arabia"
         },
         {
-          "ar": "تدرس واشنطن خيارات عسكرية تجاه كوبا إذا رفضت هافانا إجراء إصلاحات سياسية واقتصادية.",
-          "src_ar": "الجزيرة",
-          "en": "Washington is studying military options towards Cuba if Havana refuses to carry out political and economic reforms.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلنت وزارة الداخلية الكويتية ضبط مواطن منضم إلى تنظيم «داعش» قبل تنفيذ مخططه، وإحالته إلى جهة الاختصاص.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Kuwait's Interior Ministry announced the arrest of a citizen who had joined ISIS before he could carry out his plot, and his referral to the competent authority.",
+          "src_en": "Sky News Arabia and Al Jazeera"
         },
         {
-          "ar": "حذّرت «الإمارات اليوم» من مخالفتين مروريتين يجب تجنّبهما قبل احتفالات رأس السنة في دبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Emirates Today warned of two traffic violations to avoid ahead of New Year celebrations in Dubai.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قالت كييف إن جسور نهر الدنيبر مجهّزة للتفجير في حال تقدّم القوات الروسية.",
+          "ar": "حثّ الرئيس الفرنسي إيمانويل ماكرون الرئيس الفلسطيني محمود عباس هاتفياً على تحديد موعد للانتخابات الرئاسية والتشريعية.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Kyiv said the bridges over the Dnipro River are rigged for demolition in the event of an advance by Russian forces.",
+          "en": "French President Emmanuel Macron urged Palestinian President Mahmoud Abbas by phone to set a date for presidential and legislative elections.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قطع مناصرو حزب الله طرقاً رئيسية في أنحاء لبنان احتجاجاً على إقالة مدير الأمن العام.",
-          "src_ar": "الجزيرة",
-          "en": "Hezbollah supporters blocked main roads across Lebanon in protest against the dismissal of the Director General of General Security.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلنت هيئة الإذاعة والتلفزيون الإسبانية أن إسبانيا لن تشارك في نسخة العام المقبل من مسابقة الأغنية الأوروبية «يوروفيجن»، احتجاجاً على مشاركة إسرائيل في الحدث.",
+          "src_ar": "رويترز العربية",
+          "en": "Spain's public broadcaster RTVE announced that Spain will not take part in next year's Eurovision Song Contest, in protest at Israel's participation in the event.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "حضر سعود بن صقر أفراح الشامسي والكتبي في رأس الخيمة.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Saud bin Saqr attended the Al Shamsi and Al Ketbi wedding celebrations in Ras Al Khaimah.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -48,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وافق مجلس الوزراء المصري على مشروع قانون بتعديل بعض أحكام قانون الجمارك، بهدف تحفيز الاستثمارات الصناعية وتيسير استيراد الآلات والمعدات اللازمة للإنتاج وخفض زمن الإفراج الجمركي، إلى جانب تعزيز تجارة الترانزيت.",
-          "src_ar": "CNBC عربية",
-          "en": "The Egyptian Cabinet approved a draft law amending some provisions of the Customs Law, aimed at stimulating industrial investment, facilitating imports of machinery and equipment needed for production and reducing customs clearance time, in addition to enhancing transit trade.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أعلنت شركة «أدنوك للحفر» ترسية عقد عليها من «أدنوك البرية» لتقديم خدمات ربط رؤوس الآبار بمنشآت الإنتاج بقيمة تصل إلى نحو 4.5 مليار درهم على مدى أربع سنوات، على جزأين يغطي الأول حقلي عصب وسهل بقيمة نحو 2.1 مليار درهم ويغطي الثاني حقول شاه ومندر.",
-          "src_ar": "CNBC عربية",
-          "en": "ADNOC Drilling announced it had been awarded a contract by ADNOC Onshore to provide wellhead-to-production-facility tie-in services worth up to about 4.5 billion dirhams over four years, in two parts, the first covering the Asab and Sahil fields at about 2.1 billion dirhams and the second covering the Shah and Mender fields.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أغلقت الأسهم السعودية على تراجع طفيف في ختام تعاملات اليوم، وانخفض مؤشر تاسي 0.14% إلى 10485 نقطة.",
+          "ar": "جدّد مجلس إدارة البنك المركزي المصري تعيين حسن عبدالله محافظاً للبنك المركزي لفترة ثانية.",
           "src_ar": "العربية Business",
-          "en": "Saudi stocks closed slightly lower at the end of today's trading, with the TASI index falling 0.14% to 10,485 points.",
+          "en": "The board of the Central Bank of Egypt renewed the appointment of Hassan Abdalla as governor of the central bank for a second term.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أُحيط مجلس الوزراء المصري، برئاسة مصطفى مدبولي، بالتعديلات التي أُدخلت على المواصفات الفنية للعملة المعدنية فئة الجنيهين، في إطار جهود وزارة المالية لتحسين جودة العملات المعدنية وتعزيز قابليتها للتداول.",
+          "src_ar": "العربية مصر",
+          "en": "The Egyptian Cabinet, chaired by Mostafa Madbouly, was briefed on amendments made to the technical specifications of the two-pound coin, as part of the Finance Ministry's efforts to improve the quality of coins and enhance their circulation.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "سجّل الناتج المحلي الإجمالي الحقيقي في الولايات المتحدة نمواً بمعدل سنوي بلغ 4.3% في الربع الثالث من عام 2026، وفقاً للتقدير الثالث لمكتب التحليل الاقتصادي الأميركي، وهو المعدل نفسه في التقدير الثاني، بعد نمو بلغ 3.8% في الربع الثاني.",
+          "src_ar": "CNBC عربية",
+          "en": "US real GDP grew at an annual rate of 4.3% in the third quarter of 2026, according to the US Bureau of Economic Analysis' third estimate, the same rate as in the second estimate, following growth of 3.8% in the second quarter.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "رفعت تركيا الحد الأدنى للأجور إلى نحو 710 دولارات شهرياً اعتباراً من مطلع العام المقبل.",
+          "src_ar": "الجزيرة",
+          "en": "Turkey raised the minimum wage to around 710 dollars a month starting early next year.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن نادي كونيا سبور الاستغناء عن اللاعب المصري مصطفى محمد ضمن قائمة تضم 3 لاعبين.",
-          "src_ar": "في الجول",
-          "en": "Konyaspor announced it had parted ways with Egyptian player Mostafa Mohamed as part of a list of three players.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "أعلن الاتحاد الأفريقي لكرة القدم «كاف» طاقم تحكيم مباراة الزمالك أمام الإفريقي في دوري الأبطال.",
-          "src_ar": "في الجول",
-          "en": "The Confederation of African Football (CAF) announced the refereeing crew for Zamalek's match against Club Africain in the Champions League.",
-          "src_en": "FilGoal"
+          "ar": "طالب الاتحاد الدولي لكرة القدم «فيفا» الاتحاد المصري لكرة القدم باتخاذ الإجراءات اللازمة لمنع تكرار التعليقات الإعلامية السلبية لحكام مصريين سابقين بشأن قرارات تحكيمية في دول أخرى، بعد اعتراض عدد من الاتحادات الوطنية.",
+          "src_ar": "في الجول وbeIN Sports",
+          "en": "FIFA asked the Egyptian Football Association to take the necessary measures to prevent a repeat of negative media comments by former Egyptian referees on refereeing decisions in other countries, after objections from a number of national associations.",
+          "src_en": "FilGoal and beIN Sports"
         }
       ]
     }
