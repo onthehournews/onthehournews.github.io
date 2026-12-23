@@ -1,38 +1,44 @@
 {
-  "id": "2026-12-23T10:00",
+  "id": "2026-12-23T11:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال آيزنكوت إنه اتفق مع الرئيس الأمريكي دونالد ترامب على منع إيران من امتلاك سلاح نووي.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Eisenkot said he had agreed with US President Donald Trump to prevent Iran from obtaining a nuclear weapon.",
-          "src_en": "Sky News Arabia"
+          "ar": "قال وزير الصحة المصري خالد عبد الغفار إنه تم تفعيل مسار التصدير إلى الأسواق العالمية لأربعة مستحضرات لعلاج أمراض الأورام والمناعة والسكري تنتجها شركات مصرية.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Health Minister Khaled Abdel Ghaffar said the export pathway to global markets had been activated for four products treating oncology, immune and diabetes conditions, produced by Egyptian companies.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلن رئيس دولة الإمارات عام 2027 «عام الصمود»، و28 فبراير «يوم العزم».",
-          "src_ar": "وكالة أنباء الإمارات وغلف نيوز",
-          "en": "The UAE President declared 2027 the “Year of Resilience” and 28 February “Resolve Day”.",
-          "src_en": "WAM and Gulf News"
-        },
-        {
-          "ar": "قُتل 31 شخصاً على الأقل وأُصيب أكثر من 100 في انهيار أرضي بمنطقة بونو جنوب بيرو وسط أمطار مرتبطة بظاهرة النينيو.",
-          "src_ar": "غلف نيوز والجزيرة",
-          "en": "At least 31 people were killed and more than 100 injured in a landslide in the Puno region of southern Peru amid El Niño rains.",
-          "src_en": "Gulf News and Al Jazeera"
-        },
-        {
-          "ar": "اعتقلت القوات الإسرائيلية فلسطينيين في مخيم الفوار جنوب الخليل.",
+          "ar": "حذّرت إيران من إغلاق مضيق هرمز إذا تعرّضت لهجوم جديد.",
           "src_ar": "الجزيرة",
-          "en": "Israeli forces arrested Palestinians in Fawwar camp, south of Hebron.",
+          "en": "Iran warned it would close the Strait of Hormuz if it came under a new attack.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "دعت الجهات المختصة في الإمارات السائقين إلى القيادة بحذر مع انخفاض مدى الرؤية بسبب الضباب.",
+          "src_ar": "غلف نيوز",
+          "en": "Motorists in the UAE were urged to drive carefully as fog reduced visibility.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أودت سلسلة انهيارات في مناجم الذهب في السودان بحياة العشرات، مجدّدة التحذير من مخاطر التعدين الأهلي وسط الحرب.",
+          "src_ar": "الجزيرة",
+          "en": "A series of collapses at gold mines in Sudan killed dozens of people, renewing warnings over the dangers of artisanal mining amid the war.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "نظّم أنصار حزب الله مظاهرات وأغلقوا طرقاً رئيسية في بيروت بإحراق الإطارات، بالتزامن مع إعادة تشغيل مطار القليعات في محافظة عكار.",
+          "src_ar": "الجزيرة",
+          "en": "Hezbollah supporters staged protests and blocked main roads in Beirut by burning tyres, coinciding with the reopening of Qleiat airport in Akkar governorate.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -42,33 +48,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تستهدف مصر استثمارات بقيمة 500 مليون دولار في مشروعين للسياحة الصحية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt is targeting $500 million of investment in two health-tourism projects.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "ارتفع إنتاج شركة شلاتين المصرية من الذهب بنسبة 27%، وتستهدف الشركة إنتاج 1.4 طن في عام 2027.",
-          "src_ar": "العربية Business",
-          "en": "Egypt’s Shalateen gold output rose by 27%, and the company is targeting production of 1.4 tonnes in 2027.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "حذّرت وكالة الطاقة الدولية من أن صدمة إمدادات الطاقة الناجمة عن حرب إيران ستكون لها آثار طويلة الأمد.",
+          "ar": "ارتفع الناتج المحلي الإجمالي الحقيقي في السعودية بنسبة 4.8% على أساس سنوي في الربع الثالث من عام 2026، وفقاً لبيانات الهيئة العامة للإحصاء السعودية.",
           "src_ar": "CNBC عربية",
-          "en": "The International Energy Agency warned that the energy-supply shock caused by the Iran war will have long-term effects.",
+          "en": "Saudi Arabia's real GDP rose by 4.8% year on year in the third quarter of 2026, according to data from the Saudi General Authority for Statistics.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أبرمت شركة سيمبكورب صفقة غاز بقيمة 507 ملايين دولار مع شركة أستر.",
-          "src_ar": "رويترز",
-          "en": "Sembcorp agreed a $507 million gas deal with Aster.",
-          "src_en": "Reuters"
+          "ar": "أعلنت شركة أرامكو السعودية اكتشاف حقل غاز جديد في المنطقة الشرقية.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Aramco announced the discovery of a new gas field in the Eastern Province.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أنهت محكمة في جدة إعادة تنظيم شركة جازادكو وعيّنت أمين تصفية في إجراءات الإفلاس.",
+          "ar": "ارتفعت أسعار النفط بنسبة 2% مدعومة بمخاوف تعطل الإمدادات.",
+          "src_ar": "CNBC عربية",
+          "en": "Oil prices rose by 2%, supported by fears of supply disruption.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "ارتفعت أسعار الذهب إلى مستوى قياسي جديد مدعومة بطلب الملاذات الآمنة.",
           "src_ar": "العربية Business",
-          "en": "A Jeddah court terminated Jazadco’s reorganisation and appointed a liquidation trustee in bankruptcy proceedings.",
+          "en": "Gold prices rose to a new record high, driven by safe-haven demand.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "احتفلت جماهير أسطورة كرة القدم الأرجنتينية دييغو مارادونا، بعد ست سنوات على وفاته، بإدانة ستة من أعضاء فريقه الطبي بتهمة القتل غير العمد.",
-          "src_ar": "الجزيرة",
-          "en": "Fans of Argentine football legend Diego Maradona celebrated, six years after his death, the conviction of six members of his medical team for manslaughter.",
-          "src_en": "Al Jazeera"
+          "ar": "حصلت هيئة تنظيم المنافسة البريطانية على تفويض من الحكومة لفتح تحقيق في صفقات الدوري الإنجليزي الممتاز.",
+          "src_ar": "رويترز",
+          "en": "Britain's competition regulator received a mandate from the government to open an investigation into Premier League deals.",
+          "src_en": "Reuters"
         }
       ]
     }
