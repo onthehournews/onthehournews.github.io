@@ -1,38 +1,44 @@
 {
-  "id": "2026-12-24T03:00",
+  "id": "2026-12-24T04:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أكدت وزارة الخارجية المصرية سلامة ثلاثة بحارة مصريين كانوا على متن ناقلة تعرضت لهجوم في البصرة، بعد مغادرتهم الناقلة، فيما أفادت السلطات العراقية بعدم تعرض الناقلة لأضرار جسيمة.",
-          "src_ar": "العربية مصر والجزيرة",
-          "en": "Egypt's Foreign Ministry confirmed the safety of three Egyptian sailors who were aboard a tanker attacked in Basra, after they left the tanker, while Iraqi authorities said the tanker had not sustained major damage.",
-          "src_en": "Al Arabiya Egypt and Al Jazeera"
+          "ar": "أثار اعتداء مسؤول بمجلس مدينة ساقلته على مواطن ضجة واسعة، فيما أحال محافظ سوهاج الواقعة إلى التحقيق العاجل.",
+          "src_ar": "العربية مصر",
+          "en": "An assault by an official at Saqalta city council on a citizen sparked widespread outrage, while the governor of Sohag referred the incident for urgent investigation.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الشيخ عبد الله إن أمن الكويت جزء لا يتجزأ من أمن الإمارات وأمن الخليج العربي.",
-          "src_ar": "غلف نيوز",
-          "en": "Sheikh Abdullah said Kuwait's security is integral to the security of the UAE and the Arab Gulf.",
-          "src_en": "Gulf News"
+          "ar": "قال الرئيس الأمريكي ترمب إن الهدنة في أوكرانيا ستكون أطول توقف للقتال خلال الأعياد منذ اندلاع الحرب قبل نحو خمس سنوات، فيما أكد وزير الخارجية الأمريكي مواصلة العمل مع موسكو وكييف للتوصل إلى حل تفاوضي، وقال المبعوث الأمريكي ويتكوف إن العمل متواصل لإنهاء الحرب ووضع ترتيبات أمنية لضمان سيادة أوكرانيا.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "US President Trump said the truce in Ukraine would be the longest holiday halt to fighting since the war broke out nearly five years ago, while the US secretary of state affirmed continued work with Moscow and Kyiv toward a negotiated solution, and US envoy Witkoff said work continues to end the war and put security arrangements in place to guarantee Ukraine's sovereignty.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال رئيس الوزراء العراقي إن حماية الحدود العراقية مسؤولية وصلاحية حصرية للحكومة الاتحادية وفقاً للدستور.",
+          "ar": "قالت القيادة الوسطى الأمريكية إنها تتوقع من أوكرانيا وروسيا الالتزام التام بتعهداتهما خلال وقف إطلاق النار.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "US Central Command said it expects Ukraine and Russia to fully honour their commitments during the ceasefire.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "عقدت المحكمة العليا الإسرائيلية جلسة مغلقة للنظر في الطعن على تمديد اعتقال الطبيب الفلسطيني حسام أبو صفية، وفق عائلته التي أفادت، نقلاً عن محاميه، بتدهور حالته الصحية واستمرار تعرضه للاعتداءات وحرمانه من الرعاية الطبية.",
           "src_ar": "الجزيرة",
-          "en": "Iraq's prime minister said protecting Iraq's borders is the exclusive responsibility and authority of the federal government under the constitution.",
+          "en": "Israel's Supreme Court held a closed session to consider an appeal against extending the detention of Palestinian doctor Hussam Abu Safiya, according to his family, which said, citing his lawyer, that his health had deteriorated and that he continued to face assaults and denial of medical care.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حذر رئيس الأركان العامة لجيش حكومة الوحدة الوطنية في ليبيا، الفريق أول صلاح الدين النمروش، من تفاقم التحديات الأمنية في ظل الانقسام المؤسساتي في البلاد.",
+          "ar": "هاجم رئيس البرلمان السنغالي عثمان سونكو الرئيس ديوماي فاي بسبب طريقة إدارته للموازنة وشروط الاتفاق مع صندوق النقد الدولي.",
           "src_ar": "الجزيرة",
-          "en": "The chief of the general staff of Libya's Government of National Unity army, Lt. Gen. Salahuddin al-Namroush, warned of worsening security challenges amid institutional division in the country.",
+          "en": "Senegalese parliament speaker Ousmane Sonko attacked President Diomaye Faye over his handling of the budget and the terms of the agreement with the International Monetary Fund.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -42,46 +48,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شهدت رحلات العودة إلى الإمارات ضغطاً كبيراً، مع ارتفاع أسعار التذاكر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Return flights to the UAE faced heavy pressure, with ticket prices rising.",
-          "src_en": "Emirates Today"
+          "ar": "رجح المدير العام للشركة التونسية للكهرباء والغاز إمكانية تسجيل عجز في الكهرباء خلال صيفي 2027 و2028.",
+          "src_ar": "الجزيرة",
+          "en": "The director general of Tunisia's electricity and gas company said a power deficit could be recorded during the summers of 2027 and 2028.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تباطأ التضخم الشهري في الولايات المتحدة في نوفمبر كما كان متوقعاً بفضل انخفاض تكاليف الطاقة، لكن الضغوط الأساسية على الأسعار ظلت مستمرة، مما عزز توقعات الأسواق المالية بأن يرفع مجلس الاحتياطي الاتحادي أسعار الفائدة مجدداً في يناير.",
-          "src_ar": "رويترز العربية",
-          "en": "Monthly inflation in the United States slowed in November as expected thanks to lower energy costs, but underlying price pressures persisted, reinforcing financial market expectations that the Federal Reserve will raise interest rates again in January.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "وقع الرئيس الأمريكي ترمب أول قانون زراعي لخمس سنوات منذ عام 2018، بحزمة تقترب من 1.4 تريليون دولار تحدث الدعم وترفع حدود القروض الزراعية وتسمح ببيع البنزين الممزوج بالإيثانول على مدار العام وتؤجل نقل تكاليف طوابع الطعام إلى الولايات.",
+          "ar": "تتجه إيرادات روسيا من النفط والغاز إلى أدنى مستوى لها في ست سنوات رغم ارتفاع الأسعار.",
           "src_ar": "رويترز",
-          "en": "US President Trump signed the first five-year farm bill since 2018, enacting a package of nearly $1.4 trillion that updates subsidies, raises farm loan limits, allows year-round sales of ethanol-blended gasoline and delays a shift of food stamp costs to states.",
+          "en": "Russia's oil and gas revenue is seen at a six-year low despite the price surge.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أطلقت منظمة التعاون الرقمي الإصدار الرابع من تقرير «توجهات الاقتصاد الرقمي لعام 2027»، متوقعة نمو الاقتصاد الرقمي العالمي بنسبة 9.3% خلال العام المقبل ليصل حجمه إلى نحو 32 تريليون دولار، بما يعادل 24% من الناتج المحلي الإجمالي العالمي.",
+          "ar": "ارتفعت العقود الآجلة لمؤشرات الأسهم الأمريكية خلال تعاملات مساء الأربعاء، مدعومة بإعلان البيت الأبيض تمديد الهدنة التجارية بين الولايات المتحدة والصين.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The Digital Cooperation Organization launched the fourth edition of its \"Digital Economy Trends 2027\" report, expecting the global digital economy to grow by 9.3% next year to about $32 trillion, equivalent to 24% of global GDP.",
+          "en": "US stock index futures rose during Wednesday evening trading, supported by the White House announcement extending the trade truce between the United States and China.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "سلمت شركة تسلا أول سيارة «سايبركاب» إلى عميل خاص وسط تدقيق أمريكي.",
-          "src_ar": "رويترز",
-          "en": "Tesla delivered its first Cybercab to a private customer amid US scrutiny.",
-          "src_en": "Reuters"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن الصين ليست المشكلة الأكبر التي تواجهها الولايات المتحدة، بل الاحتياطي الفدرالي ورفعه المفرط لمعدلات الفائدة، داعياً إلى أدنى معدلات فائدة في العالم لخفض الديون والتكاليف بسرعة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US President Donald Trump said China is not the biggest problem facing the United States, but rather the Federal Reserve and its excessive rate hikes, calling for the world's lowest interest rates to cut debt and costs quickly.",
+          "src_en": "CNBC Arabia"
+        },
         {
-          "ar": "صعد نادي الزمالك ضد لجنة الحكام، مطالباً بإبعاد محمد الغازي وفتح تحقيق عاجل في الأخطاء التحكيمية، معرباً في بيان رسمي عن استيائه من استمرار الأخطاء التحكيمية.",
-          "src_ar": "العربية مصر",
-          "en": "Zamalek escalated against the referees' committee, demanding the removal of Mohamed El-Ghazi and an urgent investigation into refereeing errors, expressing in an official statement its dissatisfaction with the continuation of refereeing errors.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "استقر نمو الناتج المحلي الإجمالي الأمريكي في الربع الثالث عند 4.3% دون تعديل.",
+          "src_ar": "رويترز",
+          "en": "US third-quarter GDP growth was unrevised at 4.3%.",
+          "src_en": "Reuters"
         }
       ]
     }
