@@ -1,44 +1,38 @@
 {
-  "id": "2026-12-24T02:00",
+  "id": "2026-12-24T03:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اتهمت بريطانيا رسمياً إيران باحتجاز زوجين بريطانيين تعسفياً.",
-          "src_ar": "رويترز",
-          "en": "Britain formally accused Iran of arbitrarily detaining a British couple.",
-          "src_en": "Reuters"
+          "ar": "أكدت وزارة الخارجية المصرية سلامة ثلاثة بحارة مصريين كانوا على متن ناقلة تعرضت لهجوم في البصرة، بعد مغادرتهم الناقلة، فيما أفادت السلطات العراقية بعدم تعرض الناقلة لأضرار جسيمة.",
+          "src_ar": "العربية مصر والجزيرة",
+          "en": "Egypt's Foreign Ministry confirmed the safety of three Egyptian sailors who were aboard a tanker attacked in Basra, after they left the tanker, while Iraqi authorities said the tanker had not sustained major damage.",
+          "src_en": "Al Arabiya Egypt and Al Jazeera"
         },
         {
-          "ar": "كشفت تقارير عن وجود رقائق إنفيديا داخل مسيرات إيرانية، بما يثير تساؤلات بشأن ثغرات في العقوبات والرقابة الأمريكية.",
+          "ar": "قال الشيخ عبد الله إن أمن الكويت جزء لا يتجزأ من أمن الإمارات وأمن الخليج العربي.",
+          "src_ar": "غلف نيوز",
+          "en": "Sheikh Abdullah said Kuwait's security is integral to the security of the UAE and the Arab Gulf.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قال رئيس الوزراء العراقي إن حماية الحدود العراقية مسؤولية وصلاحية حصرية للحكومة الاتحادية وفقاً للدستور.",
           "src_ar": "الجزيرة",
-          "en": "Reports revealed Nvidia chips inside Iranian drones, raising questions about gaps in US sanctions and oversight.",
+          "en": "Iraq's prime minister said protecting Iraq's borders is the exclusive responsibility and authority of the federal government under the constitution.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت وزارة الدفاع الروسية بدء سريان هدنة عيد الميلاد التي تستمر 48 ساعة بين موسكو وكييف، وقال الرئيس الأوكراني فولوديمير زيلينسكي إن أوكرانيا مستعدة للقيام بكل ما يلزم من جانبها لضمان سريان الهدنة.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Russia's Defence Ministry announced that a 48-hour Christmas truce between Moscow and Kyiv had taken effect, and Ukrainian President Volodymyr Zelenskyy said Ukraine was ready to do everything required on its side to ensure the truce holds.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "قالت شركة سبيس إكس إنها أبطأت خدمة ستارلينك في أوكرانيا بسبب استخدام غير مصرح به للمسيرات.",
-          "src_ar": "رويترز",
-          "en": "SpaceX said it slowed its Starlink service in Ukraine over unauthorized drone use.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قُتل شخصان على الأقل جراء انفجار مصنع للكيماويات بمدينة يونتشنغ في مقاطعة شانشي شمالي الصين.",
+          "ar": "حذر رئيس الأركان العامة لجيش حكومة الوحدة الوطنية في ليبيا، الفريق أول صلاح الدين النمروش، من تفاقم التحديات الأمنية في ظل الانقسام المؤسساتي في البلاد.",
           "src_ar": "الجزيرة",
-          "en": "At least two people were killed in an explosion at a chemical plant in Yuncheng, in China's northern Shanxi province.",
+          "en": "The chief of the general staff of Libya's Government of National Unity army, Lt. Gen. Salahuddin al-Namroush, warned of worsening security challenges amid institutional division in the country.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,28 +42,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "شهدت مصر تدفقات إيجابية جديدة من الأموال الساخنة.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt saw new positive hot-money inflows.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "شهدت رحلات العودة إلى الإمارات ضغطاً كبيراً، مع ارتفاع أسعار التذاكر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Return flights to the UAE faced heavy pressure, with ticket prices rising.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "أعلن وزير الخزانة الأمريكي سكوت بيسنت اتفاق بلاده والصين على تمديد الهدنة التجارية بينهما لمدة 6 أشهر، تنتهي في 10 يوليو المقبل.",
-          "src_ar": "الجزيرة",
-          "en": "US Treasury Secretary Scott Bessent announced that his country and China had agreed to extend their trade truce for six months, ending on 10 July.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال مسعود سليمان، رئيس المؤسسة الوطنية للنفط في ليبيا، إن خط أنابيب النفط الحمادة-الزاوية أُعيد فتحه واستُؤنفت عملياته.",
+          "ar": "تباطأ التضخم الشهري في الولايات المتحدة في نوفمبر كما كان متوقعاً بفضل انخفاض تكاليف الطاقة، لكن الضغوط الأساسية على الأسعار ظلت مستمرة، مما عزز توقعات الأسواق المالية بأن يرفع مجلس الاحتياطي الاتحادي أسعار الفائدة مجدداً في يناير.",
           "src_ar": "رويترز العربية",
-          "en": "Masoud Suleiman, head of Libya's National Oil Corporation, said the Hamada-Zawiya oil pipeline had been reopened and its operations resumed.",
+          "en": "Monthly inflation in the United States slowed in November as expected thanks to lower energy costs, but underlying price pressures persisted, reinforcing financial market expectations that the Federal Reserve will raise interest rates again in January.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "أغلقت مؤشرات الأسهم الأمريكية على ارتفاعات جماعية في ختام جلسة الأربعاء 23 ديسمبر في وول ستريت، إذ صعد مؤشر داو جونز بنحو 0.65%، وناسداك بنحو 1.14%، وستاندرد آند بورز 500 بنحو 0.83%.",
+          "ar": "وقع الرئيس الأمريكي ترمب أول قانون زراعي لخمس سنوات منذ عام 2018، بحزمة تقترب من 1.4 تريليون دولار تحدث الدعم وترفع حدود القروض الزراعية وتسمح ببيع البنزين الممزوج بالإيثانول على مدار العام وتؤجل نقل تكاليف طوابع الطعام إلى الولايات.",
+          "src_ar": "رويترز",
+          "en": "US President Trump signed the first five-year farm bill since 2018, enacting a package of nearly $1.4 trillion that updates subsidies, raises farm loan limits, allows year-round sales of ethanol-blended gasoline and delays a shift of food stamp costs to states.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أطلقت منظمة التعاون الرقمي الإصدار الرابع من تقرير «توجهات الاقتصاد الرقمي لعام 2027»، متوقعة نمو الاقتصاد الرقمي العالمي بنسبة 9.3% خلال العام المقبل ليصل حجمه إلى نحو 32 تريليون دولار، بما يعادل 24% من الناتج المحلي الإجمالي العالمي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "US stock indexes closed broadly higher at the end of Wednesday's 23 December session on Wall Street, with the Dow Jones up about 0.65%, the Nasdaq up about 1.14%, and the S&P 500 up about 0.83%.",
+          "en": "The Digital Cooperation Organization launched the fourth edition of its \"Digital Economy Trends 2027\" report, expecting the global digital economy to grow by 9.3% next year to about $32 trillion, equivalent to 24% of global GDP.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "سلمت شركة تسلا أول سيارة «سايبركاب» إلى عميل خاص وسط تدقيق أمريكي.",
+          "src_ar": "رويترز",
+          "en": "Tesla delivered its first Cybercab to a private customer amid US scrutiny.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "جاء طرد معتمد جمال بسبب تحريضه لاعبي الزمالك على الانسحاب أمام طلائع الجيش.",
-          "src_ar": "في الجول",
-          "en": "Moatamed Gamal's expulsion came because he incited Zamalek's players to withdraw against Tala'ea El Gaish.",
-          "src_en": "FilGoal"
+          "ar": "صعد نادي الزمالك ضد لجنة الحكام، مطالباً بإبعاد محمد الغازي وفتح تحقيق عاجل في الأخطاء التحكيمية، معرباً في بيان رسمي عن استيائه من استمرار الأخطاء التحكيمية.",
+          "src_ar": "العربية مصر",
+          "en": "Zamalek escalated against the referees' committee, demanding the removal of Mohamed El-Ghazi and an urgent investigation into refereeing errors, expressing in an official statement its dissatisfaction with the continuation of refereeing errors.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
