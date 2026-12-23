@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-23T14:00",
+  "id": "2026-12-23T15:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اعترضت الدفاعات الجوية السعودية طائرة مسيّرة حوثية كانت متجهة نحو الرياض.",
-          "src_ar": "الإمارات اليوم وسكاي نيوز عربية",
-          "en": "Saudi air defences intercepted a Houthi drone that was heading towards Riyadh.",
-          "src_en": "Emirates Today and Sky News Arabia"
+          "ar": "التقى قائد القوات البحرية المصرية الفريق محمود عادل فوزي بقائد البحرية السلطانية العمانية اللواء الركن بحري سيف بن ناصر الرحبي خلال زيارته الرسمية إلى سلطنة عمان، وبحث الجانبان سبل دعم التعاون البحري.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Navy Commander Lieutenant General Mahmoud Adel Fawzi met Royal Navy of Oman Commander Rear Admiral Saif bin Nasser Al Rahbi during his official visit to Oman, and the two sides discussed ways to support naval cooperation.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تراجعت الطلبات المتراكمة لإسكان المواطنين بنسبة 90%، مع الحصول على المسكن خلال 7 أشهر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Backlogged citizen housing applications fell by 90%, with housing obtained within 7 months.",
-          "src_en": "Emirates Today"
+          "ar": "استقبل حاكم الشارقة حاكم أم القيوين، الذي هنأه بعودته إلى أرض الوطن معافى بعد عملية جراحية بسيطة خارج البلاد.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "The Ruler of Sharjah received the Ruler of Umm Al Quwain, who congratulated him on returning home in good health after minor surgery abroad.",
+          "src_en": "WAM"
         },
         {
-          "ar": "تعهدت جهة عمل بتقديم مساعدة بقيمة مليون درهم لضحايا حادث حافلة في الشارقة، بما يضمن الرعاية الطبية والدعم.",
-          "src_ar": "غلف نيوز",
-          "en": "An employer pledged 1 million dirhams in aid for victims of a Sharjah bus crash, ensuring medical care and support.",
-          "src_en": "Gulf News"
+          "ar": "تستعد لجنة وطنية لإدارة حالات الطوارئ في سلطنة عمان لتداعيات أي تطورات جيوسياسية في المنطقة.",
+          "src_ar": "مركز الأخبار",
+          "en": "A national emergency management committee in Oman is preparing for the repercussions of any geopolitical developments in the region.",
+          "src_en": "News Center"
         },
         {
-          "ar": "أُلزمت شركة بإخلاء فيلا وسداد 644 ألف درهم لمالكتها.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A company was ordered to vacate a villa and pay 644,000 dirhams to its owner.",
-          "src_en": "Emirates Today"
+          "ar": "شنّ سلاح الجو الإسرائيلي غارة على موقع لحزب الله في بلدة جنتا بمنطقة البقاع شرقي لبنان.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The Israeli air force carried out a raid on a Hezbollah site in the town of Janta in the Bekaa region of eastern Lebanon.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "فتح الجيش اللبناني الطرق المؤدية إلى مطار بيروت الدولي بعد إغلاقها من محتجين.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The Lebanese army opened the roads leading to Beirut International Airport after protesters had closed them.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         }
       ]
     },
@@ -42,28 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "توقفت خسائر الدولار في مصر، وعاد مستوى 54 جنيهاً من جديد.",
-          "src_ar": "العربية مصر",
-          "en": "The dollar's losses in Egypt stopped, and the 54-pound level returned again.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أطلقت مصر تداول التمور في بورصة السلع، وبلغت كمية التداولات في أولى الجلسات 300 طن بقيمة 14.2 مليون جنيه، بمتوسط 47.3 ألف جنيه للطن.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Egypt launched date trading on its commodity exchange, with 300 tonnes traded in the first sessions worth 14.2 million pounds, at an average of 47,300 pounds per tonne.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تراجعت العقود الآجلة لخام برنت بأكثر من 3% إلى 90.85 دولار للبرميل، وسط آمال بخفض التصعيد بعد تعليقات ترامب بشأن إيران.",
-          "src_ar": "CNBC عربية والعربية Business",
-          "en": "Brent crude futures fell by more than 3% to 90.85 dollars a barrel, amid hopes of de-escalation after Trump's comments on Iran.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
-        },
-        {
-          "ar": "قالت وكالة الطاقة الدولية إن تداعيات صدمة إمدادات الطاقة جراء الحرب الأميركية الإيرانية ستمتد لربع قرن.",
+          "ar": "شهدت أسعار الغاز الأوروبي تقلبات بعد استبعاد الولايات المتحدة شن هجوم على إيران.",
           "src_ar": "العربية Business",
-          "en": "The International Energy Agency said the repercussions of the energy supply shock caused by the US-Iranian war will extend for a quarter of a century.",
+          "en": "European gas prices saw volatility after the United States ruled out launching an attack on Iran.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أغلق مؤشر ستوكس 600 الأوروبي مرتفعاً بنسبة 0.22%، بدعم من أسهم البنوك والتكنولوجيا.",
-          "src_ar": "CNBC عربية",
-          "en": "Europe's Stoxx 600 index closed up 0.22%, supported by bank and technology shares.",
-          "src_en": "CNBC Arabia"
+          "ar": "حدّثت الإمارات قواعد الضرائب للشركات متعددة الجنسيات، بما يبسّط الامتثال ويقدّم حوافز مرتبطة بالاستثمار وفق المعايير العالمية.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE updated tax rules for multinational companies, simplifying compliance and introducing investment-linked incentives under global standards.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قدّمت السعودية دفعة جديدة لدعم الموازنة اليمنية بأكثر من 224 مليون ريال.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Arabia provided a new payment of more than 224 million riyals to support Yemen's budget.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يواجه الأهلي إنبي، ويواجه الزمالك سموحة، اليوم في كأس عاصمة مصر.",
-          "src_ar": "في الجول",
-          "en": "Al Ahly face ENPPI, and Zamalek face Smouha, today in the Egypt Capital Cup.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "قال محمد الصباحي إنه سيحصل على حقه بالقانون من عصام عبد الفتاح.",
-          "src_ar": "في الجول",
-          "en": "Mohamed El Sabbahi said he will obtain his right by law from Essam Abdel Fattah.",
-          "src_en": "FilGoal"
+          "ar": "قررت رابطة الدوري الأمريكي لكرة السلة ضم فريق جديد من لاس فيغاس اعتباراً من موسم 2029-2030، ليرتفع عدد فرق الدوري إلى 31 فريقاً في أول توسع للمسابقة منذ عام 2004، بعرض قيمته 13 مليار دولار.",
+          "src_ar": "beIN سبورتس",
+          "en": "The NBA decided to add a new team from Las Vegas from the 2029-2030 season, taking the league to 31 teams in its first expansion since 2004, in a deal worth 13 billion dollars.",
+          "src_en": "beIN Sports"
         }
       ]
     }
