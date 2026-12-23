@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-23T12:00",
+  "id": "2026-12-23T13:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أثارت المناورة العسكرية التي نفذتها القوات المسلحة المصرية في المنطقة الغربية العسكرية بالقرب من الحدود الليبية، بحضور كبار قادة الجيش، اهتماماً وتحليلاً واسعين في الأوساط الإعلامية والاستراتيجية في إسرائيل.",
+          "ar": "أعلنت محافظة أسوان إقامة عزاء شعبي كبير للفنان الراحل محمد منير بعد غد الجمعة 25 ديسمبر، أمام مبنى ديوان عام المحافظة، بالاتفاق والتنسيق مع أبناء أشقاء الفنان، تقديراً لمكانته الكبيرة في قلوب محبيه.",
           "src_ar": "العربية مصر",
-          "en": "The military maneuver carried out by Egypt's armed forces in the Western Military Region near the Libyan border, attended by senior army commanders, drew wide attention and analysis in Israeli media and strategic circles.",
+          "en": "Aswan governorate announced a large public condolence gathering for the late artist Mohamed Mounir on Friday 25 December, in front of the governorate headquarters building, in agreement and coordination with the artist's nephews, in appreciation of his great place in the hearts of his fans.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلن محمد بن راشد تسمية عام 2027 في الإمارات «عام العزم».",
-          "src_ar": "الإمارات اليوم ووام",
-          "en": "Mohammed bin Rashid announced that 2027 in the UAE would be named the Year of Determination.",
-          "src_en": "Emirates Today and WAM"
+          "ar": "أطلقت هيئة دبي للبيئة والتغير المناخي المرحلة الأولى من خطة دبي المتكاملة للمحميات الطبيعية، بالشراكة مع الاتحاد الدولي لحفظ الطبيعة، بهدف تحسين إدارة شبكة محميات دبي الطبيعية الثماني.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "The Dubai Environment and Climate Change Authority launched the first phase of the Dubai Integrated Nature Reserves Plan, in partnership with the International Union for Conservation of Nature, aiming to improve the management of Dubai's network of eight nature reserves.",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "تستضيف أبوظبي النسخة الثانية من «أسبوع أبوظبي للأنظمة ذاتية الحركة» من 17 إلى 20 مارس 2027، تحت رعاية حمدان بن محمد بن زايد.",
-          "src_ar": "وام",
-          "en": "Abu Dhabi will host the second edition of Abu Dhabi Autonomous Systems Week from 17 to 20 March 2027, under the patronage of Hamdan bin Mohammed bin Zayed.",
-          "src_en": "WAM"
+          "ar": "تشهد دبي 65 رحلة طيران خاص يومياً لحضور فعاليات واحتفالات نهاية العام.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai is seeing 65 private flights a day for year-end events and celebrations.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "فتحت بغداد تحقيقاً داخلياً وبدأت مشاورات مع طهران، عبر لجنتين إحداهما برئاسة هادي العامري، بشأن ملابسات استهداف ناقلات النفط العراقية.",
+          "ar": "قطع مناصرو حزب الله مداخل بيروت عند برج المر وباتجاه الحمرا وزقاق البلاط، وسط تواجد الجيش اللبناني دون تدخل.",
+          "src_ar": "الجزيرة ورويترز العربية",
+          "en": "Hezbollah supporters blocked Beirut's entrances at Burj al-Murr and towards Hamra and Zuqaq al-Blat, amid a Lebanese army presence without intervention.",
+          "src_en": "Al Jazeera and Reuters Arabic"
+        },
+        {
+          "ar": "أقلعت أول رحلة تجارية من مطار رينيه معوض في القليعات شمالي لبنان متجهة إلى القاهرة.",
+          "src_ar": "العربية Business والجزيرة",
+          "en": "The first commercial flight took off from Rene Mouawad Airport in Qleiat, northern Lebanon, bound for Cairo.",
+          "src_en": "Al Arabiya Business and Al Jazeera"
+        },
+        {
+          "ar": "تجاوزت سواتر إسرائيلية الخط الأصفر واقتطعت مساحات جديدة من غزة، وفقاً لصور أقمار صناعية حللتها وحدة المصادر المفتوحة في شبكة الجزيرة.",
           "src_ar": "الجزيرة",
-          "en": "Baghdad opened an internal investigation and began consultations with Tehran, through two committees, one headed by Hadi al-Amiri, into the circumstances of the targeting of Iraqi oil tankers.",
+          "en": "Israeli berms crossed the Yellow Line and carved out new areas of Gaza, according to satellite images analysed by Al Jazeera's open-source unit.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تم تأكيد تيتو سوتو نائباً جديداً لرئيس الفلبين خلفاً لسارة دوتيرتي بعد عزلها، على أن يستمر في المنصب حتى 30 يونيو 2028.",
-          "src_ar": "غلف نيوز",
-          "en": "Tito Sotto was confirmed as the Philippines' new vice president, replacing Sara Duterte after her impeachment, and will serve until 30 June 2028.",
-          "src_en": "Gulf News"
         }
       ]
     },
@@ -48,27 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تستعد الصين لاستخدام مجموعة من الأدوات الاقتصادية والقانونية للرد على القيود الأميركية الجديدة التي تستهدف وصولها إلى رقائق الذكاء الاصطناعي المتقدمة ومعدات تصنيع أشباه الموصلات.",
-          "src_ar": "العربية Business",
-          "en": "China is preparing to use a range of economic and legal tools to respond to new US restrictions targeting its access to advanced AI chips and semiconductor manufacturing equipment.",
-          "src_en": "Al Arabiya Business"
+          "ar": "نجح البنك الأهلي المصري في ترتيب تمويل مسوّق يتجاوز 480 مليون دولار بالتعاون مع مؤسسة التمويل الأفريقية، لتوجيه حصيلته لدعم احتياجاته التمويلية العامة وتعزيز مصادر النقد الأجنبي، مع تعهدات تتجاوز 400 مليون دولار بمشاركة مؤسسات مالية أفريقية.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "The National Bank of Egypt arranged a syndicated financing of more than 480 million dollars in cooperation with Africa Finance Corporation, with proceeds directed to support its general funding needs and strengthen foreign currency sources, and commitments exceeding 400 million dollars with the participation of African financial institutions.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "توسّع الاقتصاد العُماني بنسبة 5.1% في الربع الثالث من عام 2026، محافظاً على أعلى معدل نمو في أكثر من ثلاث سنوات.",
+          "ar": "تستهدف شركة «شلاتين» المصرية زيادة إنتاجها من الذهب بنسبة 27% إلى 1.4 طن خلال عام 2027.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Shalateen company aims to increase its gold production by 27% to 1.4 tonnes during 2027.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "كشفت اليابان عن موازنة قياسية بقيمة 938.5 مليار دولار لعام 2027، بموازنة أولية تبلغ 151.7 تريليون ين بزيادة 24% مقارنة بالسنة المالية الحالية، مع خطة لإصدار سندات جديدة بقيمة 39.5 تريليون ين لتمويل الإنفاق.",
           "src_ar": "CNBC عربية",
-          "en": "Oman's economy expanded by 5.1% in the third quarter of 2026, maintaining its highest growth rate in more than three years.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تم تدشين «زين سوريا» للاتصالات باستثمارات قدرها 1.5 مليار دولار وشراكة مع الصندوق السيادي.",
-          "src_ar": "العربية Business",
-          "en": "Zain Syria telecoms was launched with investments of 1.5 billion dollars and a partnership with the sovereign fund.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "ارتفعت أسعار الواردات في ألمانيا بنسبة 11.3% على أساس سنوي خلال نوفمبر 2026، متباطئة من 12.2% في أكتوبر، مدفوعة بشكل رئيسي بارتفاع تكاليف الطاقة بنسبة 68.1%.",
-          "src_ar": "CNBC عربية",
-          "en": "German import prices rose by 11.3% year on year in November 2026, slowing from 12.2% in October, driven mainly by a 68.1% rise in energy costs.",
+          "en": "Japan unveiled a record budget of 938.5 billion dollars for 2027, with an initial budget of 151.7 trillion yen, up 24% from the current fiscal year, and a plan to issue new bonds worth 39.5 trillion yen to finance spending.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أوقفت الوكالة الدولية لنزاهة التنس اللاعب الياباني أكيرا سانتيلان سبع سنوات بسبب انتهاك قواعد مكافحة المنشطات والتلاعب بإجراءات الرقابة عليها، في أطول عقوبة إيقاف تفرضها الوكالة في قضايا المنشطات.",
-          "src_ar": "رويترز العربية",
-          "en": "The International Tennis Integrity Agency suspended Japanese player Akira Santillan for seven years for breaching anti-doping rules and tampering with doping control, the longest ban the agency has imposed in a doping case.",
-          "src_en": "Reuters Arabic"
+          "ar": "يلتقي النصر والأهلي في كأس السوبر السعودي على استاد جابر الأحمد الدولي في الكويت، ولكل منهما لقبان في البطولة، في رابع مواجهة بين الفريقين هذا العام.",
+          "src_ar": "CNBC عربية",
+          "en": "Al-Nassr and Al-Ahli meet in the Saudi Super Cup at Jaber Al-Ahmad International Stadium in Kuwait, with each side holding two titles in the competition, in the fourth meeting between the teams this year.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
