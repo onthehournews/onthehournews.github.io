@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-23T04:00",
+  "id": "2026-12-23T05:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه لا توجد خطة فورية بشأن إيران، وإنه ناقش إيران وحزب الله مع رئيس الوزراء الإسرائيلي غادي آيزنكوت، وإن إيران تريد إبرام اتفاق وعليها أن تُحسن التصرف، مضيفاً أنها تحاول ممارسة البلطجة في الشرق الأوسط لكنها لم تعد قادرة على ذلك.",
-          "src_ar": "سي إن بي سي عربية والجزيرة وسكاي نيوز عربية - عاجل",
-          "en": "US President Donald Trump said there is no immediate plan regarding Iran, that he discussed Iran and Hezbollah with Israeli Prime Minister Gadi Eisenkot, and that Iran wants to reach a deal and must behave, adding that it is trying to bully the Middle East but is no longer able to do so.",
-          "src_en": "CNBC Arabia, Al Jazeera and Sky News Arabia Breaking"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه ناقش مع رئيس الوزراء الإسرائيلي غادي آيزنكوت ملف غزة ونزع سلاح حماس، وإنهما متوافقان بهذا الخصوص.",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن إيران كانت تمتلك قوة جوية كبيرة ولم يعد لديها الآن أي قوة جوية، وإنها كانت تمتلك 159 سفينة وجميعها الآن في قاع البحر، مضيفاً أنه قد يكون أكثر تشدداً من نتنياهو وآيزنكوت بشأن منع إيران من امتلاك سلاح نووي.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said he discussed the Gaza file and disarming Hamas with Israeli Prime Minister Gadi Eisenkot, and that they are aligned on this.",
+          "en": "US President Donald Trump said Iran once had a large air force and now has none, and that it had 159 ships, all of which are now at the bottom of the sea, adding that he may be tougher than Netanyahu and Eisenkot on preventing Iran from obtaining a nuclear weapon.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ذكرت القناة 12 الإسرائيلية أن رئيس الوزراء الإسرائيلي غادي آيزنكوت سيلتقي وزير الدفاع الأمريكي عقب المحادثات مع الرئيس دونالد ترامب.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "Israel's Channel 12 reported that Israeli Prime Minister Gadi Eisenkot will meet the US Secretary of Defense following talks with President Donald Trump.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن نتنياهو اقترح إنهاء المساعدات العسكرية لإسرائيل، وإنه سيبحث المسألة مع آيزنكوت.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said Netanyahu proposed ending military aid to Israel, and that he will discuss the matter with Eisenkot.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "وسّعت الإمارات نطاق الإفراج مقابل مبلغ مالي، إذ وسّعت تعديلات قانونية نطاق الاستفادة من النظام ليشمل عقوبات تصل إلى 3 سنوات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE expanded the scope of release in exchange for a financial amount, as legal amendments widened eligibility for the system to include penalties of up to 3 years.",
-          "src_en": "Emirates Today"
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه ناقش بإيجاز مسألة الانسحاب الإسرائيلي من سوريا، وإنه يعتقد أن إسرائيل ستعيد الأراضي إلى سوريا، معرباً عن ثقته بأن إسرائيل وسوريا ستتمتعان بعلاقات جيدة، ومشيراً إلى أن سوريا تعاملت بشكل جيد للغاية مع إسرائيل ولم تكن هناك هجمات أو مواجهات بينهما.",
+          "src_ar": "الجزيرة ورويترز العربية",
+          "en": "US President Donald Trump said he briefly discussed the issue of an Israeli withdrawal from Syria and believes Israel will return the land to Syria, expressing confidence that Israel and Syria will enjoy good relations and noting that Syria has dealt very well with Israel, with no attacks or confrontations between them.",
+          "src_en": "Al Jazeera and Reuters Arabic"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه يعتقد أن سوريا ستكون ناجحة بعد رفع العقوبات عنها، مشيراً إلى أنها تواجه مشكلة صعبة وتسعى لدمج الفصائل في الجيش.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "US President Donald Trump said he believes Syria will succeed after sanctions on it were lifted, noting that it faces a difficult problem and is seeking to integrate factions into the army.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن هناك خلافات إسرائيلية تركية، لكن علاقته بأردوغان استثنائية، وإن تركيا ساعدت بشكل كبير في سوريا.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said there are Israeli-Turkish disagreements, but his relationship with Erdogan is exceptional, and Turkey has helped greatly in Syria.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة تحتاج إلى غرينلاند لأغراض الأمن القومي.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "US President Donald Trump said the United States needs Greenland for national security purposes.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "وجّه قرار اتهام في انفجار بيروت اتهامات بالقتل إلى رئيس الوزراء السابق دياب وأكثر من 50 مسؤولاً.",
+          "src_ar": "رويترز",
+          "en": "An indictment in the Beirut blast accused former Prime Minister Diab and more than 50 officials of murder.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "تستعد دبي للاحتفال بليلة رأس السنة 2027 بعروض ألعاب نارية في 42 عرضاً عبر 33 موقعاً بارزاً، تشمل برج خليفة ونخلة جميرا والقرية العالمية.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai is preparing to celebrate New Year's Eve 2027 with 42 fireworks displays across 33 iconic locations, including Burj Khalifa, Palm Jumeirah and Global Village.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قالت شركة آبل إن ثغرة أمنية استُغلت في «هجوم بالغ التعقيد».",
+          "src_ar": "رويترز",
+          "en": "Apple said a security flaw was exploited in an 'extremely sophisticated attack'.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,34 +60,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "توقعت وزارة الزراعة الأمريكية تراجع صادرات مصر من البرتقال بنسبة 10% خلال العام التسويقي 2026/2027، لتصل إلى 1.8 مليون طن مقابل مليوني طن في الموسم السابق، مع احتفاظها بصدارة أكبر مصدِّر للبرتقال عالمياً، كما توقعت انخفاض الإنتاج بنسبة 10% إلى 3.6 مليون طن مقابل 4 ملايين طن، وانخفاض الاستهلاك المحلي بنسبة 10% إلى 2.2 مليون طن، مع ثبات الواردات عند 70 ألف طن.",
-          "src_ar": "العربية مصر",
-          "en": "The US Department of Agriculture forecast Egypt's orange exports to fall by 10% during the 2026/2027 marketing year, to 1.8 million tons compared with 2 million tons in the previous season, while retaining its position as the world's largest orange exporter; it also forecast production to fall by 10% to 3.6 million tons compared with 4 million tons, local consumption to fall by 10% to 2.2 million tons, and imports to remain steady at 70,000 tons.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب لصحيفة وول ستريت جورنال إن مشروع القانون الذي يشدد ضوابط تصدير رقائق الذكاء الاصطناعي المتطورة قد يضر بصناعة الرقائق الأمريكية إذا أصبح قانوناً، ورفض الإفصاح عما إذا كان سيوقّع عليه واكتفى بالرد: «ربما».",
+          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الأربعاء على تراجع بنحو 0.4%، وسط ارتباك الأسواق بشأن صناعة الرقائق.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump told the Wall Street Journal that the bill tightening controls on exports of advanced AI chips could harm the US chip industry if it becomes law, and declined to say whether he would sign it, replying only: 'Maybe.'",
+          "en": "Japan's Nikkei index opened Wednesday's trading down about 0.4%, amid market confusion over the chip industry.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه سيعلن عن رئيس الاحتياطي الفيدرالي الجديد في يناير.",
-          "src_ar": "سكاي نيوز عربية - عاجل",
-          "en": "US President Donald Trump said he will announce the new Federal Reserve chair in January.",
-          "src_en": "Sky News Arabia Breaking"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+          "ar": "وافق صندوق النقد الدولي على تقديم تمويل جديد لأوكرانيا يقارب 1.6 مليار دولار، في وقت تتسبب فيه الهجمات الروسية المتصاعدة على البنية التحتية في ضغوط إضافية على اقتصادها.",
+          "src_ar": "رويترز العربية",
+          "en": "The International Monetary Fund approved new financing for Ukraine of nearly $1.6 billion, at a time when escalating Russian attacks on infrastructure are putting additional pressure on its economy.",
+          "src_en": "Reuters Arabic"
+        },
         {
-          "ar": "نعت الصفحة الرسمية للدوري الإنجليزي الممتاز الفنان الراحل محمد منير، ونشرت مقطع فيديو لشخص يعزف على الناي لحن أغنية «الليلة يا سمرا»، معلّقة: «من أرض الجذور، سيظل صوتك جزءاً من روح مصر ووجدانها».",
-          "src_ar": "العربية مصر",
-          "en": "The Premier League's official page mourned the late artist Mohamed Mounir, publishing a video of a person playing the tune of the song 'El Leila Ya Samra' on the nay, commenting: 'From the land of roots, your voice will remain part of Egypt's soul and conscience.'",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "خفّضت شركة بومباردييه توقعاتها لتسليم الطائرات والإيرادات لعام 2026 بعد اضطرابات عمالية.",
+          "src_ar": "رويترز",
+          "en": "Bombardier cut its 2026 jet delivery and revenue forecasts after labor disruptions.",
+          "src_en": "Reuters"
         }
       ]
     }
