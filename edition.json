@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-23T07:00",
+  "id": "2026-12-23T08:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "لقي 14 شخصاً مصرعهم وأصيب 29 آخرون في حادث تصادم بين شاحنة وحافلة على شارع الإمارات في الشارقة، وسط استمرار جهود الإنقاذ.",
-          "src_ar": "غلف نيوز",
-          "en": "14 people were killed and 29 injured in a truck-bus crash on Emirates Road in Sharjah, amid ongoing rescue efforts.",
-          "src_en": "Gulf News"
+          "ar": "قالت حكومة طالبان إن قصفاً باكستانياً على ولاية باكتيكا شرقي أفغانستان أسفر عن مقتل 12 شخصاً وإصابة 20 آخرين.",
+          "src_ar": "الجزيرة ورويترز العربية",
+          "en": "The Taliban government said Pakistani shelling of Paktika province in eastern Afghanistan killed 12 people and injured 20 others.",
+          "src_en": "Al Jazeera and Reuters Arabic"
         },
         {
-          "ar": "توفي الممثل والمخرج الأمريكي الحائز على جائزة الأوسكار كلينت إيستوود عن عمر 96 عاماً في مزرعته في كارمل بولاية كاليفورنيا، بحسب المتحدثة باسم عائلته.",
-          "src_ar": "رويترز العربية وغلف نيوز",
-          "en": "Oscar-winning American actor and director Clint Eastwood has died aged 96 at his ranch in Carmel, California, according to a family spokesperson.",
-          "src_en": "Reuters Arabic and Gulf News"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه ونظيره التركي رجب طيب أردوغان أديا دوراً كبيراً في تولي الرئيس السوري أحمد الشرع منصبه.",
+          "ar": "شكر رئيس الوزراء الإسرائيلي غادي آيزنكوت الرئيس الأمريكي دونالد ترامب على مساهمته في الأمن القومي الإسرائيلي ووقوفه إلى جانب إسرائيل في أوقات الحرب والسلم، واصفاً إياه بأنه أفضل صديق لإسرائيل.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said he and his Turkish counterpart Recep Tayyip Erdogan played a major role in Syrian President Ahmed al-Sharaa taking office.",
+          "en": "Israeli Prime Minister Gadi Eisenkot thanked US President Donald Trump for his contribution to Israeli national security and for standing by Israel in times of war and peace, calling him Israel's best friend.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "عيّن الرئيس الأمريكي دونالد ترامب جارود آجن مديراً للاتصالات في البيت الأبيض.",
-          "src_ar": "رويترز",
-          "en": "US President Donald Trump appointed Jarrod Agen as White House communications director.",
-          "src_en": "Reuters"
+          "ar": "قال مكتب رئيس الوزراء العراقي إن الزيدي بحث مع القائم بالأعمال الأمريكي الاعتداء على المركبة في ذي قار.",
+          "src_ar": "الجزيرة",
+          "en": "The Iraqi prime minister's office said al-Zaidi discussed with the US chargé d'affaires the attack on the vehicle in Dhi Qar.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "منع قاضٍ أمريكي قانون حماية سائقي التوصيل في مدينة نيويورك، في انتصار لشركتي أمازون وأوبر.",
-          "src_ar": "رويترز",
-          "en": "A US judge blocked New York City's delivery driver protection law, in a win for Amazon and Uber.",
-          "src_en": "Reuters"
+          "ar": "تحقق السلطات الكويتية في وفاتين غامضتين لعاملة منزلية نيبالية ومقيم هندي في حادثتين منفصلتين، مع استمرار فحوص الطب الشرعي.",
+          "src_ar": "غلف نيوز",
+          "en": "Kuwaiti authorities are investigating the mysterious deaths of a Nepalese maid and an Indian expatriate in separate incidents, with forensic examinations under way.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "شكّك وزير في ولاية ساكسونيا-أنهالت الألمانية في نتائج الاستخبارات الألمانية التي استند إليها تصنيف حزب البديل من أجل ألمانيا متطرفاً.",
-          "src_ar": "رويترز",
-          "en": "A minister in Germany's Saxony-Anhalt state questioned German intelligence findings behind the AfD's extremist classification.",
-          "src_en": "Reuters"
+          "ar": "تشهد الإمارات طقساً أكثر برودة مع أمطار خفيفة وانخفاض درجات الحرارة إلى 6 درجات مئوية في المناطق الجبلية.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE is experiencing cooler weather with light rain and temperatures dropping to 6°C in mountainous areas.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "تستعد دبي لاحتفالات رأس السنة 2027 بالألعاب النارية، وعلى الموظفين العاملين في 31 ديسمبر الاستعداد لقيود مرورية وتمديد خدمات المترو.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai is gearing up for New Year's Eve 2027 with fireworks and festivities, and employees working on December 31 should prepare for traffic restrictions and extended Metro services.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -54,28 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قالت «أرقام كابيتال» إن أذون الخزانة الإسلامية في مصر قد تستقبل طلباً كبيراً حال إقرارها.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Arqaam Capital said Islamic treasury bills in Egypt could attract strong demand if approved.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "انخفضت أسعار النفط يوم الأربعاء بعد أن قال الرئيس الأمريكي دونالد ترامب إنه لا توجد خطط لمهاجمة إيران، وتراجعت العقود الآجلة لخام برنت 48 سنتاً، أو 0.5%، إلى 93.42 دولار للبرميل، وانخفض خام غرب تكساس الأمريكي 17 سنتاً، أو 0.2%.",
+          "ar": "ارتفع إجمالي عدد معاملات الدفع المنفذة في قطر بنسبة 20.9% على أساس سنوي ليصل إلى نحو 87.3 مليون معاملة خلال نوفمبر 2026، بقيمة إجمالية بلغت 109.6 مليار ريال، وفق بيانات مصرف قطر المركزي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices fell on Wednesday after US President Donald Trump said there were no plans to attack Iran, with Brent crude futures down 48 cents, or 0.5%, to $93.42 a barrel and US West Texas Intermediate down 17 cents, or 0.2%.",
+          "en": "The total number of payment transactions executed in Qatar rose 20.9% year on year to about 87.3 million in November 2026, with a total value of 109.6 billion riyals, according to Qatar Central Bank data.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ارتفعت عملة بتكوين 6% إلى 47,580 دولاراً.",
-          "src_ar": "رويترز",
-          "en": "Bitcoin rose 6% to $47,580.",
-          "src_en": "Reuters"
+          "ar": "استقرت أسعار الذهب يوم الأربعاء في ظل ترقب المستثمرين بيانات التضخم في الولايات المتحدة بحثاً عن مؤشرات على توقعات السياسة النقدية لمجلس الاحتياطي الفدرالي الأمريكي، وسجل المعدن الأصفر في المعاملات الفورية 3602.99 دولار.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Gold prices were steady on Wednesday as investors awaited US inflation data for clues on Federal Reserve monetary policy expectations, with spot gold at $3,602.99.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قالت مصادر نقلاً عن بيانات معهد البترول الأمريكي إن مخزونات النفط الخام والبنزين ونواتج التقطير في الولايات المتحدة ارتفعت الأسبوع الماضي.",
-          "src_ar": "رويترز العربية",
-          "en": "Sources citing American Petroleum Institute data said US crude oil, gasoline and distillate inventories rose last week.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة ستسمح لشركة إنفيديا ببيع رقائق H200 إلى الصين مقابل رسم بنسبة 25%.",
+          "src_ar": "رويترز",
+          "en": "US President Donald Trump said the United States will allow Nvidia to sell H200 chips to China, with a 25% fee.",
+          "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "احتُجز أسطورة كرة السلة اللبنانية فادي الخطيب في مطار بيروت على خلفية نزاع مالي، ما أثار غضباً شعبياً ومطالبات بالإفراج عنه.",
+          "src_ar": "غلف نيوز",
+          "en": "Lebanese basketball legend Fady El Khatib was detained at Beirut airport over a financial dispute, sparking public outcry and calls for his release.",
+          "src_en": "Gulf News"
         }
       ]
     }
