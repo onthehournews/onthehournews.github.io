@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-23T05:00",
+  "id": "2026-12-23T06:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن إيران كانت تمتلك قوة جوية كبيرة ولم يعد لديها الآن أي قوة جوية، وإنها كانت تمتلك 159 سفينة وجميعها الآن في قاع البحر، مضيفاً أنه قد يكون أكثر تشدداً من نتنياهو وآيزنكوت بشأن منع إيران من امتلاك سلاح نووي.",
+          "ar": "قال مجلس السلام بشأن غزة إن على حماس نزع سلاحها بشكل كامل، وإن الرئيس الأمريكي دونالد ترامب أوضح ذلك خلال لقائه آيزنكوت، مضيفاً أن سكان غزة عانوا بما فيه الكفاية ويستحقون مستقبلاً يسوده السلام.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said Iran once had a large air force and now has none, and that it had 159 ships, all of which are now at the bottom of the sea, adding that he may be tougher than Netanyahu and Eisenkot on preventing Iran from obtaining a nuclear weapon.",
+          "en": "The Gaza Board of Peace said Hamas must disarm completely and that US President Donald Trump made that clear during his meeting with Eisenkot, adding that Gaza's residents have suffered enough and deserve a peaceful future.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن نتنياهو اقترح إنهاء المساعدات العسكرية لإسرائيل، وإنه سيبحث المسألة مع آيزنكوت.",
+          "ar": "ذكرت هيئة البث الإسرائيلية أنه بدأ التنسيق لعقد اجتماع جديد وموسع بين آيزنكوت والرئيس الأمريكي دونالد ترامب في البيت الأبيض الشهر المقبل.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said Netanyahu proposed ending military aid to Israel, and that he will discuss the matter with Eisenkot.",
+          "en": "The Israeli Broadcasting Corporation said coordination has begun for a new, expanded meeting between Eisenkot and US President Donald Trump at the White House next month.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه ناقش بإيجاز مسألة الانسحاب الإسرائيلي من سوريا، وإنه يعتقد أن إسرائيل ستعيد الأراضي إلى سوريا، معرباً عن ثقته بأن إسرائيل وسوريا ستتمتعان بعلاقات جيدة، ومشيراً إلى أن سوريا تعاملت بشكل جيد للغاية مع إسرائيل ولم تكن هناك هجمات أو مواجهات بينهما.",
-          "src_ar": "الجزيرة ورويترز العربية",
-          "en": "US President Donald Trump said he briefly discussed the issue of an Israeli withdrawal from Syria and believes Israel will return the land to Syria, expressing confidence that Israel and Syria will enjoy good relations and noting that Syria has dealt very well with Israel, with no attacks or confrontations between them.",
-          "src_en": "Al Jazeera and Reuters Arabic"
+          "ar": "قالت إدارة الرئيس الأمريكي دونالد ترامب إنها قررت منح آلاف المهاجرين الصوماليين الذين قُبلوا في الولايات المتحدة بصفتهم لاجئين مهلة حتى منتصف فبراير لمغادرة البلاد طوعاً أو مواجهة الترحيل.",
+          "src_ar": "رويترز العربية",
+          "en": "US President Donald Trump's administration said it has decided to give thousands of Somali migrants admitted to the United States as refugees until mid-February to leave the country voluntarily or face deportation.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن هناك خلافات إسرائيلية تركية، لكن علاقته بأردوغان استثنائية، وإن تركيا ساعدت بشكل كبير في سوريا.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said there are Israeli-Turkish disagreements, but his relationship with Erdogan is exceptional, and Turkey has helped greatly in Syria.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وجّه قرار اتهام في انفجار بيروت اتهامات بالقتل إلى رئيس الوزراء السابق دياب وأكثر من 50 مسؤولاً.",
+          "ar": "اعتُقل رجل بريطاني للاشتباه في تهديده بقتل أندرو ماونتباتن-وندسور.",
           "src_ar": "رويترز",
-          "en": "An indictment in the Beirut blast accused former Prime Minister Diab and more than 50 officials of murder.",
+          "en": "A British man was arrested on suspicion of threatening to kill Andrew Mountbatten-Windsor.",
           "src_en": "Reuters"
         },
         {
-          "ar": "تستعد دبي للاحتفال بليلة رأس السنة 2027 بعروض ألعاب نارية في 42 عرضاً عبر 33 موقعاً بارزاً، تشمل برج خليفة ونخلة جميرا والقرية العالمية.",
+          "ar": "زار نجم بوليوود موهانلال معبد BAPS الهندوسي في أبوظبي وأدى الصلاة فيه.",
           "src_ar": "غلف نيوز",
-          "en": "Dubai is preparing to celebrate New Year's Eve 2027 with 42 fireworks displays across 33 iconic locations, including Burj Khalifa, Palm Jumeirah and Global Village.",
+          "en": "Bollywood icon Mohanlal visited the BAPS Hindu temple in Abu Dhabi and offered prayers there.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قالت شركة آبل إن ثغرة أمنية استُغلت في «هجوم بالغ التعقيد».",
-          "src_ar": "رويترز",
-          "en": "Apple said a security flaw was exploited in an 'extremely sophisticated attack'.",
-          "src_en": "Reuters"
+          "ar": "حققت شركة سبيس إكس أول استرداد كامل لصاروخ مداري بعد هبوط مركبتها ستارشيب في تكساس.",
+          "src_ar": "رويترز والجزيرة",
+          "en": "SpaceX achieved its first full orbital rocket recovery after its Starship spacecraft landed in Texas.",
+          "src_en": "Reuters and Al Jazeera"
         }
       ]
     },
@@ -60,21 +54,33 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الأربعاء على تراجع بنحو 0.4%، وسط ارتباك الأسواق بشأن صناعة الرقائق.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's Nikkei index opened Wednesday's trading down about 0.4%, amid market confusion over the chip industry.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "وافق صندوق النقد الدولي على تقديم تمويل جديد لأوكرانيا يقارب 1.6 مليار دولار، في وقت تتسبب فيه الهجمات الروسية المتصاعدة على البنية التحتية في ضغوط إضافية على اقتصادها.",
-          "src_ar": "رويترز العربية",
-          "en": "The International Monetary Fund approved new financing for Ukraine of nearly $1.6 billion, at a time when escalating Russian attacks on infrastructure are putting additional pressure on its economy.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "خفّضت شركة بومباردييه توقعاتها لتسليم الطائرات والإيرادات لعام 2026 بعد اضطرابات عمالية.",
+          "ar": "خفّضت وكالة ستاندرد آند بورز تصنيف شركة إنفيديا درجة واحدة وسط مخاوف تتعلق بالحوكمة وتدقيق الصادرات.",
           "src_ar": "رويترز",
-          "en": "Bombardier cut its 2026 jet delivery and revenue forecasts after labor disruptions.",
+          "en": "S&P downgraded Nvidia by one notch amid governance concerns and export scrutiny.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قالت شركة إيني إنها حققت اكتشافاً نفطياً بحرياً كبيراً في نيجيريا.",
+          "src_ar": "رويترز",
+          "en": "Eni said it has made a significant offshore oil discovery in Nigeria.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أغلقت الأسهم الأمريكية على تراجع بعد إقرار مجلس النواب تشريعاً للرقابة على صادرات الرقائق أحيا المخاوف بشأن تجارة الذكاء الاصطناعي وضغط على أسهم أشباه الموصلات، منهياً موجة صعود استمرت أربع جلسات.",
+          "src_ar": "رويترز",
+          "en": "US stocks ended lower after the House of Representatives passed chip export-control legislation that revived AI trade worries and put semiconductors under pressure, halting a four-session rally.",
+          "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "أدانت محكمة أرجنتينية ستة من أعضاء الفريق الطبي لدييغو مارادونا بالقتل غير العمد في وفاة أسطورة كرة القدم عام 2020، وحكمت على جراح الأعصاب ليوبولدو لوكي بأطول عقوبة سجن وهي 10 سنوات.",
+          "src_ar": "رويترز",
+          "en": "An Argentine court convicted six members of Diego Maradona's medical team of negligent homicide in the soccer legend's 2020 death, handing his neurosurgeon Leopoldo Luque the longest prison sentence of 10 years.",
           "src_en": "Reuters"
         }
       ]
