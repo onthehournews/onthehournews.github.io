@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-23T06:00",
+  "id": "2026-12-23T07:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مجلس السلام بشأن غزة إن على حماس نزع سلاحها بشكل كامل، وإن الرئيس الأمريكي دونالد ترامب أوضح ذلك خلال لقائه آيزنكوت، مضيفاً أن سكان غزة عانوا بما فيه الكفاية ويستحقون مستقبلاً يسوده السلام.",
-          "src_ar": "الجزيرة",
-          "en": "The Gaza Board of Peace said Hamas must disarm completely and that US President Donald Trump made that clear during his meeting with Eisenkot, adding that Gaza's residents have suffered enough and deserve a peaceful future.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "ذكرت هيئة البث الإسرائيلية أنه بدأ التنسيق لعقد اجتماع جديد وموسع بين آيزنكوت والرئيس الأمريكي دونالد ترامب في البيت الأبيض الشهر المقبل.",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli Broadcasting Corporation said coordination has begun for a new, expanded meeting between Eisenkot and US President Donald Trump at the White House next month.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت إدارة الرئيس الأمريكي دونالد ترامب إنها قررت منح آلاف المهاجرين الصوماليين الذين قُبلوا في الولايات المتحدة بصفتهم لاجئين مهلة حتى منتصف فبراير لمغادرة البلاد طوعاً أو مواجهة الترحيل.",
-          "src_ar": "رويترز العربية",
-          "en": "US President Donald Trump's administration said it has decided to give thousands of Somali migrants admitted to the United States as refugees until mid-February to leave the country voluntarily or face deportation.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "اعتُقل رجل بريطاني للاشتباه في تهديده بقتل أندرو ماونتباتن-وندسور.",
-          "src_ar": "رويترز",
-          "en": "A British man was arrested on suspicion of threatening to kill Andrew Mountbatten-Windsor.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "زار نجم بوليوود موهانلال معبد BAPS الهندوسي في أبوظبي وأدى الصلاة فيه.",
+          "ar": "لقي 14 شخصاً مصرعهم وأصيب 29 آخرون في حادث تصادم بين شاحنة وحافلة على شارع الإمارات في الشارقة، وسط استمرار جهود الإنقاذ.",
           "src_ar": "غلف نيوز",
-          "en": "Bollywood icon Mohanlal visited the BAPS Hindu temple in Abu Dhabi and offered prayers there.",
+          "en": "14 people were killed and 29 injured in a truck-bus crash on Emirates Road in Sharjah, amid ongoing rescue efforts.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "حققت شركة سبيس إكس أول استرداد كامل لصاروخ مداري بعد هبوط مركبتها ستارشيب في تكساس.",
-          "src_ar": "رويترز والجزيرة",
-          "en": "SpaceX achieved its first full orbital rocket recovery after its Starship spacecraft landed in Texas.",
-          "src_en": "Reuters and Al Jazeera"
+          "ar": "توفي الممثل والمخرج الأمريكي الحائز على جائزة الأوسكار كلينت إيستوود عن عمر 96 عاماً في مزرعته في كارمل بولاية كاليفورنيا، بحسب المتحدثة باسم عائلته.",
+          "src_ar": "رويترز العربية وغلف نيوز",
+          "en": "Oscar-winning American actor and director Clint Eastwood has died aged 96 at his ranch in Carmel, California, according to a family spokesperson.",
+          "src_en": "Reuters Arabic and Gulf News"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إنه ونظيره التركي رجب طيب أردوغان أديا دوراً كبيراً في تولي الرئيس السوري أحمد الشرع منصبه.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said he and his Turkish counterpart Recep Tayyip Erdogan played a major role in Syrian President Ahmed al-Sharaa taking office.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "عيّن الرئيس الأمريكي دونالد ترامب جارود آجن مديراً للاتصالات في البيت الأبيض.",
+          "src_ar": "رويترز",
+          "en": "US President Donald Trump appointed Jarrod Agen as White House communications director.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "منع قاضٍ أمريكي قانون حماية سائقي التوصيل في مدينة نيويورك، في انتصار لشركتي أمازون وأوبر.",
+          "src_ar": "رويترز",
+          "en": "A US judge blocked New York City's delivery driver protection law, in a win for Amazon and Uber.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "شكّك وزير في ولاية ساكسونيا-أنهالت الألمانية في نتائج الاستخبارات الألمانية التي استند إليها تصنيف حزب البديل من أجل ألمانيا متطرفاً.",
+          "src_ar": "رويترز",
+          "en": "A minister in Germany's Saxony-Anhalt state questioned German intelligence findings behind the AfD's extremist classification.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,34 +54,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "خفّضت وكالة ستاندرد آند بورز تصنيف شركة إنفيديا درجة واحدة وسط مخاوف تتعلق بالحوكمة وتدقيق الصادرات.",
+          "ar": "قالت «أرقام كابيتال» إن أذون الخزانة الإسلامية في مصر قد تستقبل طلباً كبيراً حال إقرارها.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Arqaam Capital said Islamic treasury bills in Egypt could attract strong demand if approved.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "انخفضت أسعار النفط يوم الأربعاء بعد أن قال الرئيس الأمريكي دونالد ترامب إنه لا توجد خطط لمهاجمة إيران، وتراجعت العقود الآجلة لخام برنت 48 سنتاً، أو 0.5%، إلى 93.42 دولار للبرميل، وانخفض خام غرب تكساس الأمريكي 17 سنتاً، أو 0.2%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oil prices fell on Wednesday after US President Donald Trump said there were no plans to attack Iran, with Brent crude futures down 48 cents, or 0.5%, to $93.42 a barrel and US West Texas Intermediate down 17 cents, or 0.2%.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "ارتفعت عملة بتكوين 6% إلى 47,580 دولاراً.",
           "src_ar": "رويترز",
-          "en": "S&P downgraded Nvidia by one notch amid governance concerns and export scrutiny.",
+          "en": "Bitcoin rose 6% to $47,580.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قالت شركة إيني إنها حققت اكتشافاً نفطياً بحرياً كبيراً في نيجيريا.",
-          "src_ar": "رويترز",
-          "en": "Eni said it has made a significant offshore oil discovery in Nigeria.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أغلقت الأسهم الأمريكية على تراجع بعد إقرار مجلس النواب تشريعاً للرقابة على صادرات الرقائق أحيا المخاوف بشأن تجارة الذكاء الاصطناعي وضغط على أسهم أشباه الموصلات، منهياً موجة صعود استمرت أربع جلسات.",
-          "src_ar": "رويترز",
-          "en": "US stocks ended lower after the House of Representatives passed chip export-control legislation that revived AI trade worries and put semiconductors under pressure, halting a four-session rally.",
-          "src_en": "Reuters"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "أدانت محكمة أرجنتينية ستة من أعضاء الفريق الطبي لدييغو مارادونا بالقتل غير العمد في وفاة أسطورة كرة القدم عام 2020، وحكمت على جراح الأعصاب ليوبولدو لوكي بأطول عقوبة سجن وهي 10 سنوات.",
-          "src_ar": "رويترز",
-          "en": "An Argentine court convicted six members of Diego Maradona's medical team of negligent homicide in the soccer legend's 2020 death, handing his neurosurgeon Leopoldo Luque the longest prison sentence of 10 years.",
-          "src_en": "Reuters"
+          "ar": "قالت مصادر نقلاً عن بيانات معهد البترول الأمريكي إن مخزونات النفط الخام والبنزين ونواتج التقطير في الولايات المتحدة ارتفعت الأسبوع الماضي.",
+          "src_ar": "رويترز العربية",
+          "en": "Sources citing American Petroleum Institute data said US crude oil, gasoline and distillate inventories rose last week.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
