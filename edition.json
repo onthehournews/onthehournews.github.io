@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-23T18:00",
+  "id": "2026-12-23T19:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلن مكتب القائد العام للقوات المسلحة العراقية استهداف ناقلة النفط «فلوريا» بمسيرة في المياه العراقية دون خسائر بشرية، وتعرّض ناقلة النفط «وايلدبيست» لاستهداف في المياه الإقليمية العراقية، مؤكداً اتخاذ الإجراءات اللازمة لتأمين منطقتي الاستهداف وتقييم الأضرار.",
-          "src_ar": "الجزيرة ورويترز العربية وسكاي نيوز عربية",
-          "en": "The office of the Commander-in-Chief of the Iraqi Armed Forces announced that the oil tanker Floria was targeted by a drone in Iraqi waters with no human losses, and the oil tanker Wildebeest was targeted in Iraqi territorial waters, confirming that the necessary measures were taken to secure the two targeted areas and assess the damage.",
-          "src_en": "Al Jazeera, Reuters Arabic and Sky News Arabia"
+          "ar": "احتجّ متظاهرون في بيروت على مخيمات النازحين السوريين.",
+          "src_ar": "الجزيرة",
+          "en": "Protesters in Beirut demonstrated over Syrian displaced camps.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت وزارة الداخلية الكويتية ضبط مواطن منضم إلى تنظيم «داعش» قبل تنفيذ مخططه، وإحالته إلى جهة الاختصاص.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "Kuwait's Interior Ministry announced the arrest of a citizen who had joined ISIS before he could carry out his plot, and his referral to the competent authority.",
-          "src_en": "Sky News Arabia and Al Jazeera"
+          "ar": "قُتل شخص وأُصيب 3 آخرون في غارة إسرائيلية على بلدة عيتا الشعب جنوبي لبنان، فيما شنّت إسرائيل غارات جوية على جنوب لبنان بعد تحذيرات بالإخلاء.",
+          "src_ar": "الجزيرة وGulf News",
+          "en": "One person was killed and three others injured in an Israeli raid on the town of Aita al-Shaab in southern Lebanon, while Israel launched airstrikes on southern Lebanon after evacuation warnings.",
+          "src_en": "Al Jazeera and Gulf News"
         },
         {
-          "ar": "حثّ الرئيس الفرنسي إيمانويل ماكرون الرئيس الفلسطيني محمود عباس هاتفياً على تحديد موعد للانتخابات الرئاسية والتشريعية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "French President Emmanuel Macron urged Palestinian President Mahmoud Abbas by phone to set a date for presidential and legislative elections.",
-          "src_en": "Sky News Arabia"
+          "ar": "تعرضت العاصمة الأوكرانية كييف ومناطق أوكرانية متفرقة لهجمات روسية بالصواريخ والمسيرات، وسُمع دوي انفجارات في كييف.",
+          "src_ar": "رويترز العربية والجزيرة",
+          "en": "The Ukrainian capital Kyiv and various Ukrainian regions came under Russian missile and drone attacks, and explosions were heard in Kyiv.",
+          "src_en": "Reuters Arabic and Al Jazeera"
         },
         {
-          "ar": "أعلنت هيئة الإذاعة والتلفزيون الإسبانية أن إسبانيا لن تشارك في نسخة العام المقبل من مسابقة الأغنية الأوروبية «يوروفيجن»، احتجاجاً على مشاركة إسرائيل في الحدث.",
-          "src_ar": "رويترز العربية",
-          "en": "Spain's public broadcaster RTVE announced that Spain will not take part in next year's Eurovision Song Contest, in protest at Israel's participation in the event.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال رئيس الوزراء اللبناني إن الحكومة تعمل على بسط سلطة الدولة على كامل الأراضي اللبنانية وحصر السلاح بيدها.",
+          "src_ar": "الجزيرة",
+          "en": "Lebanon's prime minister said the government is working to extend state authority over all Lebanese territory and restrict weapons to the state.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "حضر سعود بن صقر أفراح الشامسي والكتبي في رأس الخيمة.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Saud bin Saqr attended the Al Shamsi and Al Ketbi wedding celebrations in Ras Al Khaimah.",
-          "src_en": "WAM"
+          "ar": "أفرجت السلطات السورية عن 18 معتقلاً لبنانياً كانوا محتجزين في سجونها منذ سقوط نظام الأسد.",
+          "src_ar": "العربية مصر",
+          "en": "The Syrian authorities released 18 Lebanese detainees who had been held in their prisons since the fall of the Assad regime.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -48,28 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "جدّد مجلس إدارة البنك المركزي المصري تعيين حسن عبدالله محافظاً للبنك المركزي لفترة ثانية.",
+          "ar": "يستحوذ بنك الإمارات دبي الوطني على كامل حصة مؤسسة دبي للاستثمارات الحكومية في بنك دبي الإسلامي مقابل إصدار أسهم جديدة في بنك الإمارات دبي الوطني، في صفقة ستتم بالكامل عبر تبادل الأسهم وترفع حصة المؤسسة في البنك إلى 45%، ونسبة ملكيته في بنك دبي الإسلامي إلى نحو 51.4% بعد إتمامها.",
           "src_ar": "العربية Business",
-          "en": "The board of the Central Bank of Egypt renewed the appointment of Hassan Abdalla as governor of the central bank for a second term.",
+          "en": "Emirates NBD is acquiring the Investment Corporation of Dubai's entire stake in Dubai Islamic Bank in exchange for issuing new Emirates NBD shares, in an all-share-swap deal that will raise the corporation's stake in the bank to 45% and the bank's ownership of Dubai Islamic Bank to about 51.4% upon completion.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أُحيط مجلس الوزراء المصري، برئاسة مصطفى مدبولي، بالتعديلات التي أُدخلت على المواصفات الفنية للعملة المعدنية فئة الجنيهين، في إطار جهود وزارة المالية لتحسين جودة العملات المعدنية وتعزيز قابليتها للتداول.",
-          "src_ar": "العربية مصر",
-          "en": "The Egyptian Cabinet, chaired by Mostafa Madbouly, was briefed on amendments made to the technical specifications of the two-pound coin, as part of the Finance Ministry's efforts to improve the quality of coins and enhance their circulation.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "ارتفع الذهب في المعاملات الفورية بنسبة 0.2% إلى 3605.90 دولار للأونصة.",
+          "src_ar": "رويترز العربية",
+          "en": "Spot gold rose 0.2% to 3,605.90 dollars an ounce.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "سجّل الناتج المحلي الإجمالي الحقيقي في الولايات المتحدة نمواً بمعدل سنوي بلغ 4.3% في الربع الثالث من عام 2026، وفقاً للتقدير الثالث لمكتب التحليل الاقتصادي الأميركي، وهو المعدل نفسه في التقدير الثاني، بعد نمو بلغ 3.8% في الربع الثاني.",
+          "ar": "ارتفع النفط 1% مع تراجع مخزونات الخام الأميركية بأكثر من المتوقع.",
+          "src_ar": "العربية Business",
+          "en": "Oil rose 1% as US crude inventories fell by more than expected.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "ارتفع الإنفاق الشخصي في الولايات المتحدة بنسبة 0.5% في نوفمبر.",
           "src_ar": "CNBC عربية",
-          "en": "US real GDP grew at an annual rate of 4.3% in the third quarter of 2026, according to the US Bureau of Economic Analysis' third estimate, the same rate as in the second estimate, following growth of 3.8% in the second quarter.",
+          "en": "US personal spending rose 0.5% in November.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "رفعت تركيا الحد الأدنى للأجور إلى نحو 710 دولارات شهرياً اعتباراً من مطلع العام المقبل.",
-          "src_ar": "الجزيرة",
-          "en": "Turkey raised the minimum wage to around 710 dollars a month starting early next year.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "طالب الاتحاد الدولي لكرة القدم «فيفا» الاتحاد المصري لكرة القدم باتخاذ الإجراءات اللازمة لمنع تكرار التعليقات الإعلامية السلبية لحكام مصريين سابقين بشأن قرارات تحكيمية في دول أخرى، بعد اعتراض عدد من الاتحادات الوطنية.",
-          "src_ar": "في الجول وbeIN Sports",
-          "en": "FIFA asked the Egyptian Football Association to take the necessary measures to prevent a repeat of negative media comments by former Egyptian referees on refereeing decisions in other countries, after objections from a number of national associations.",
-          "src_en": "FilGoal and beIN Sports"
+          "ar": "أصدرت محكمة أرجنتينية أحكاماً بالسجن تصل إلى 10 سنوات بحق 6 من أعضاء الفريق الطبي المعالج لأسطورة كرة القدم دييغو مارادونا.",
+          "src_ar": "الجزيرة",
+          "en": "An Argentine court issued prison sentences of up to 10 years against six members of the medical team that treated football legend Diego Maradona.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
