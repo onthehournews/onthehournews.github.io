@@ -1,32 +1,56 @@
 {
-  "id": "2026-12-23T21:00",
+  "id": "2026-12-23T22:00",
   "date": {
     "ar": "الأربعاء 23 ديسمبر 2026",
     "en": "Wednesday 23 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مصدر أمني عراقي إنه جرى استهداف ناقلة نفط ثالثة بمسيرة قبالة ميناء البصرة جنوبي العراق، وإن العراق لم يتمكن من تصدير النفط اليوم نتيجة استهداف ناقلات النفط، فيما أفادت هيئة بحرية بريطانية بإصابة ناقلة بمقذوف مجهول المصدر جنوب البصرة من دون خسائر بشرية.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "An Iraqi security source said a third oil tanker was targeted by a drone off Basra port in southern Iraq and that Iraq was unable to export oil today as a result of the tanker attacks, while a British maritime authority reported a tanker hit by an unknown projectile south of Basra with no human casualties.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "فرضت مصر ضوابط جديدة لدخول اليمنيين تُطبق من يناير المقبل، تشمل تأشيرة مسبقة بموافقة أمنية وإقامة سياحية مدتها شهر.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt has imposed new controls on the entry of Yemenis, to be applied from next January, including a prior visa with security approval and a one-month tourist residence.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "يعمل مترو دبي خلال فعاليات رأس السنة من الساعة 5:00 صباحاً يوم الخميس 31 ديسمبر 2026 حتى الساعة 1:00 صباحاً يوم السبت 2 يناير 2027، بواقع 44 ساعة متواصلة، ويعمل الترام من الساعة 6:00 صباحاً يوم 31 ديسمبر حتى الساعة 1:00 صباحاً يوم 2 يناير، بواقع 43 ساعة متواصلة.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Dubai Metro will operate during New Year events from 5:00 a.m. on Thursday 31 December 2026 until 1:00 a.m. on Saturday 2 January 2027, for 44 continuous hours, and the tram from 6:00 a.m. on 31 December until 1:00 a.m. on 2 January, for 43 continuous hours.",
-          "src_en": "Dubai Media Office"
+          "ar": "نقلت وكالة الأنباء العراقية عن مجلس البصرة أن لجنة التحقيق ثبت لديها أن الهجمات على الناقلات لم تنطلق من العراق.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "The Iraqi News Agency quoted the Basra Council as saying the investigation committee had established that the attacks on the tankers did not originate from Iraq.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "أعلن وزير الصحة الكيني أدين ديال انتهاء تفشي فيروس إيبولا في بلاده.",
+          "ar": "يُخفَّض حد السرعة في شارعي الوطن وخليفة بن زايد اعتباراً من 29 ديسمبر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The speed limit on Al Watan Street and Khalifa bin Zayed Street will be reduced from 29 December.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "حذرت وزارة الصحة في قطاع غزة من تداعيات توقف المولدين الكهربائيين الرئيسيين في مستشفى الرنتيسي للأطفال، وناشدت المؤسسات الدولية والأممية التدخل العاجل لإنقاذ حياة المرضى.",
           "src_ar": "الجزيرة",
-          "en": "Kenyan Health Minister Aden Duale announced the end of the Ebola virus outbreak in his country.",
+          "en": "Gaza's health ministry warned of the repercussions of the two main electricity generators at Al-Rantisi Children's Hospital stopping, and appealed to international and UN institutions to intervene urgently to save patients' lives.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ذكر موقع «المونيتور» أن إسرائيل ستقدم تنازلات في سوريا مقابل الحصول على ضوء أخضر لعملية عسكرية جديدة في غزة.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Al-Monitor reported that Israel will make concessions in Syria in exchange for a green light for a new military operation in Gaza.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "هاجم مستوطنون منازل وأحرقوا مركبة في منطقة واد جحيش شرق بلدة السموع جنوبي الخليل بالضفة الغربية.",
+          "src_ar": "الجزيرة",
+          "en": "Settlers attacked homes and burned a vehicle in the Wad Jheish area east of the town of As-Samu, south of Hebron in the West Bank.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تعتزم رئيسة وزراء بنغلادش المعزولة الشيخة حسينة العودة إلى بلادها السبت قادمة من نيودلهي بعد أكثر من عامين في المنفى، وفق فرانس برس.",
+          "src_ar": "الجزيرة",
+          "en": "Bangladesh's deposed prime minister Sheikh Hasina intends to return to her country on Saturday from New Delhi after more than two years in exile, according to AFP.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,34 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "عاد سعر الذهب في مصر إلى تسجيل المكاسب، وتراجعت الفجوة السعرية.",
-          "src_ar": "العربية مصر",
-          "en": "The gold price in Egypt returned to recording gains, and the price gap narrowed.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "تباطأ التضخم الشهري في الولايات المتحدة في نوفمبر وسط انخفاض تكاليف الطاقة، لكن الضغوط الأساسية على الأسعار ظلت مستمرة، مما عزز توقعات الأسواق المالية بأن يرفع مجلس الاحتياطي الاتحادي أسعار الفائدة مجدداً في يناير.",
+          "src_ar": "رويترز العربية",
+          "en": "Monthly inflation in the United States slowed in November amid falling energy costs, but underlying price pressures persisted, reinforcing financial markets' expectations that the Federal Reserve will raise interest rates again in January.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قال عضو الجمعية المصرية للاقتصاد والتشريع محمد أنيس إن التوسع في الصيرفة الإسلامية في مصر تحت مسمى الصكوك أفضل من إصدار أذون خزانة متوافقة مع الشريعة، وإن الأفضل استهداف السيولة الدولارية لا الاكتفاء بالسيولة بالجنيه المصري.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Mohamed Anis, a member of the Egyptian Society for Economics and Legislation, said expanding Islamic banking in Egypt under the name of sukuk is better than issuing Sharia-compliant treasury bills, and that it is better to target dollar liquidity rather than settle for Egyptian-pound liquidity.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "تعزز إنفيديا وتيرة استثماراتها بصورة كبيرة خلال عام 2026 بضخ استثمارات لا تقل قيمتها عن 70 مليار دولار، معظمها في شركات مرتبطة بطفرة الذكاء الاصطناعي.",
-          "src_ar": "CNBC عربية",
-          "en": "Nvidia is greatly stepping up its investments during 2026, injecting investments worth at least $70 billion, most of them in companies linked to the artificial intelligence boom.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "ارتفعت صناديق الاستثمار المتداولة للمعادن واليورانيوم خلال تداولات الأربعاء في وول ستريت، وارتفع صندوق SPDR S&P Metals & Mining ETF بنحو 2% متجهاً نحو مكاسب للجلسة السادسة على التوالي، للمرة الأولى منذ 28 مايو.",
-          "src_ar": "CNBC عربية",
-          "en": "Metals and uranium exchange-traded funds rose during Wednesday trading on Wall Street, with the SPDR S&P Metals & Mining ETF up about 2%, heading for gains for a sixth straight session for the first time since 28 May.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قالت وكالة رويترز إن شركة تويوتا تواصلت مع شركة نيسان بشأن التعاون في مجال المحركات، وعرضت تزويدها بتقنية السيارات الهجينة.",
-          "src_ar": "العربية Business",
-          "en": "Reuters said Toyota contacted Nissan about cooperation on engines and offered to supply it with hybrid vehicle technology.",
-          "src_en": "Al Arabiya Business"
+          "ar": "تتجه إيرادات روسيا من النفط والغاز إلى أدنى مستوياتها منذ 6 سنوات.",
+          "src_ar": "مركز الأخبار",
+          "en": "Russia's oil and gas revenues are heading to their lowest levels in six years.",
+          "src_en": "News Center"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أضاف حسن علي الهدف الخامس للمصري في الدقيقة 83، ليتقدم المصري على الجونة 5-2 في الدوري.",
+          "ar": "استُبعد إمام عاشور من قائمة الأهلي لمواجهة سيراميكا كليوباترا في الدوري، مع استمرار غياب منصف بقرار.",
           "src_ar": "في الجول",
-          "en": "Hassan Ali added Al Masry's fifth goal in the 83rd minute, as Al Masry led El Gouna 5-2 in the league.",
+          "en": "Imam Ashour was excluded from Al Ahly's squad to face Ceramica Cleopatra in the league, while Monssef Bakrar remains absent.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "تلقى سندرلاند ضربة في صراعه للابتعاد عن منطقة الهبوط في الدوري الإنجليزي الممتاز، إذ من المرجح أن يغيب مهاجمه بريان بروبي عن جدول المباريات المزدحم خلال فترة عيد الميلاد.",
-          "src_ar": "رويترز العربية",
-          "en": "Sunderland received a blow in their fight to move away from the Premier League relegation zone, with striker Brian Brobbey likely to miss the busy Christmas fixture schedule.",
-          "src_en": "Reuters Arabic"
         }
       ]
     }
