@@ -1,62 +1,32 @@
 {
-  "id": "2026-12-24T08:00",
+  "id": "2026-12-24T09:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الخارجية الأمريكي ماركو روبيو إن وقف إطلاق نار بمناسبة عيد الميلاد دخل حيز التنفيذ بين روسيا وأوكرانيا، موفراً انفراجة تشتد الحاجة إليها لملايين الأشخاص الذين انقلبت حياتهم رأساً على عقب بسبب الحرب.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US Secretary of State Marco Rubio said a Christmas ceasefire had entered into force between Russia and Ukraine, providing much-needed relief for millions of people whose lives have been turned upside down by the war.",
-          "src_en": "CNBC Arabia"
+          "ar": "تخفض مصر إمدادات الغاز بالشبكة القومية إلى 6.4 مليار قدم مكعبة يومياً.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt is cutting gas supplies to the national grid to 6.4 billion cubic feet per day.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تنخفض درجات الحرارة إلى 6 درجات مئوية في المناطق الجبلية بالإمارات، مع بحر مضطرب ورياح نشطة، وقد ترتفع الرطوبة ليلاً مسببة تشكل الضباب الخفيف.",
-          "src_ar": "غلف نيوز",
-          "en": "Temperatures in the UAE will drop to 6°C in mountainous areas, with rough seas and fresh winds expected, and humidity may rise overnight causing mist formation.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قالت مقررة الأمم المتحدة الخاصة المعنية بالحق في الغذاء صوفيا مونسالف سواريز للجزيرة إن الوضع الإنساني يستمر في التدهور في قطاع غزة.",
+          "ar": "اتهم السيناتور الأمريكي كريس فان هولن الرئيس دونالد ترمب وعدداً من أعضاء الكونغرس بتأجيج الكراهية ضد المسلمين.",
           "src_ar": "الجزيرة",
-          "en": "UN Special Rapporteur on the right to food Sofia Monsalve Suarez told Al Jazeera that the humanitarian situation continues to deteriorate in the Gaza Strip.",
+          "en": "US Senator Chris Van Hollen accused President Donald Trump and a number of members of Congress of fueling hatred against Muslims.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حذر سيناتور أمريكي شركات ميتا وغوغل وأوبن إيه آي وسبيس إكس من الانتقام من المبلغين عن المخالفات.",
+          "ar": "تحرك مدعون في المكسيك لإسقاط قضية ضد روائية متهمة بالتحريض على جريمة قتل.",
           "src_ar": "رويترز",
-          "en": "A US senator warned Meta, Google, OpenAI and SpaceX against whistleblower retaliation.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أغلقت وزارة العدل الأمريكية التحقيق المتعلق بالحقوق المدنية الذي أعلنت عنه في يونيو بشأن سلسلة مقاهٍ صغيرة في مدينة نيويورك، بعد أن منعت هذه السلسلة دخول نائب أمريكي مؤيد لإسرائيل.",
-          "src_ar": "رويترز",
-          "en": "The US Department of Justice closed the civil rights investigation it announced in June into a small New York City coffee chain, after the chain barred entry to a pro-Israel US congressman.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "يصارع توأم عمرهما ثلاثة أشهر من أجل الحياة بعد إلقائهما من نافذة شقة بالطابق الثالث في باريس، فيما تحقق الشرطة في قضية شروع في قتل.",
-          "src_ar": "غلف نيوز",
-          "en": "Twin babies, just three months old, are fighting for their lives after being thrown from a third-floor apartment window in Paris, as police probe an attempted murder case.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "اندلعت اشتباكات بين الشرطة التشيلية ومتظاهرين أمام مقر شركة التعدين أنغلو أمريكان في العاصمة سانتياغو، خلال احتجاجات على تلوث نهر جراء تسرب مخلفات منجم للنحاس.",
-          "src_ar": "الجزيرة",
-          "en": "Clashes broke out between Chilean police and protesters outside the headquarters of mining company Anglo American in the capital Santiago, during protests over river pollution caused by a copper mine waste leak.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "عرضت أوكرانيا لأول مرة باليه ليلة عيد الميلاد في مسرح تعرض لضربة مسيّرة روسية.",
-          "src_ar": "رويترز",
-          "en": "Ukraine premiered a Christmas Eve ballet at a theater hit by a Russian drone.",
+          "en": "Prosecutors in Mexico moved to drop the case against a novelist accused of inspiring a killing.",
           "src_en": "Reuters"
         }
       ]
@@ -66,15 +36,39 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قالت شركة إس كيه هاينكس إنها ستستثمر 10 مليارات دولار في الذكاء الاصطناعي وأشباه الموصلات.",
+          "ar": "واصلت أسعار النفط تراجعها بعد أن استبعد الرئيس الأمريكي دونالد ترامب تنفيذ عمل عسكري فوري ضد إيران.",
           "src_ar": "رويترز",
-          "en": "SK Hynix said it will invest $10 billion in AI and semiconductors.",
+          "en": "Oil prices continued to fall after US President Donald Trump ruled out immediate military action against Iran.",
           "src_en": "Reuters"
         },
         {
-          "ar": "توصل بنك كندا إلى إجماع واضح على رفع سعر الفائدة للحد من مخاطر التضخم، بحسب ما أظهرته مداولاته.",
+          "ar": "صعدت أسهم شركات تعدين العناصر الأرضية النادرة الأمريكية بعد تقرير لرويترز عن قيود صينية على الصادرات.",
           "src_ar": "رويترز",
-          "en": "The Bank of Canada reached a clear consensus to raise the interest rate to reduce inflation risk, its deliberations showed.",
+          "en": "US rare earth miners rallied after a Reuters report on Chinese export curbs.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "تستحوذ شركة إيسيلورلوكسوتيكا، صانعة نظارات راي بان، على مجموعة نيو لوك فيجن الكندية.",
+          "src_ar": "رويترز",
+          "en": "Ray-Ban maker EssilorLuxottica will acquire Canada's New Look Vision Group.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أنهت شركة فورتيسكيو محادثاتها مع الصين، مشيرة إلى بناء مخزون مع تراجع مبيعات النصف الأول عن الشحنات.",
+          "src_ar": "رويترز",
+          "en": "Fortescue ended talks with China, flagging a stockpile build as first-half sales trailed shipments.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "دعا سام ألتمان، الرئيس التنفيذي لشركة أوبن إيه آي، إلى إنشاء وكالة فيدرالية أمريكية جديدة لتنظيم الذكاء الخارق، قائلاً إن نماذج الذكاء الاصطناعي أصبحت الآن أكثر ذكاءً من البشر في بعض الجوانب المهمة، وفق «بول ثيوري».",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "OpenAI chief executive Sam Altman called for a new US federal agency to regulate superintelligence, saying AI models are now smarter than humans in some important aspects, according to Bull Theory.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تعرضت منصة إدارة الثروات التابعة لشركة بريميوم الأسترالية لهجوم إلكتروني.",
+          "src_ar": "رويترز",
+          "en": "Australian company Praemium's wealth management platform was hit by a cyberattack.",
           "src_en": "Reuters"
         }
       ]
