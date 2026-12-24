@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-24T20:00",
+  "id": "2026-12-24T21:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال رئيس مجلس الوزراء المصري مصطفى مدبولي إنه لا صحة لزيادة مرتقبة في أسعار الوقود خلال شهر يناير المقبل.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Prime Minister Mostafa Madbouly said there is no truth to a planned increase in fuel prices during next January.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "زار الشيخ محمد بن راشد حاكم الشارقة في قصر البديع للاطمئنان على صحته.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Sheikh Mohammed bin Rashid visited the Ruler of Sharjah at Al Badee Palace to check on his health.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال الكرملين إن روسيا لم تتفق إلا على ثلاث هدن خلال فترة الأعياد مع أوكرانيا، رداً على اقتراح الرئيس فولوديمير زيلينسكي تمديد وقف إطلاق النار بمناسبة أعياد الميلاد والعام الجديد.",
-          "src_ar": "رويترز العربية",
-          "en": "The Kremlin said Russia had agreed to only three truces with Ukraine during the holiday period, in response to President Volodymyr Zelensky's proposal to extend the ceasefire for Christmas and the New Year.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "حذر مدير الإغاثة الطبية في غزة من إغلاق المراكز الصحية خلال أيام إذا لم يتم إدخال قطع الغيار، مؤكداً أن غياب الاستجابة لتحسين وضع المستشفيات يهدد حياة مرضى بالوفاة.",
+          "ar": "قال الرئيس الإيراني في اتصال مع الرئيس الفرنسي إيمانويل ماكرون إن إيران لا تسعى إلى الحرب، وتعتقد أنها لا تصب في مصلحة أي دولة في المنطقة، مؤكداً أنه لا يمكن إجراء حوار بنّاء في ظل حالة اللاحرب واللاسلم وأجواء الضغط وانعدام الثقة، ودعم بلاده كل المبادرات الرامية إلى تحقيق السلام والاستقرار في لبنان واليمن.",
           "src_ar": "الجزيرة",
-          "en": "The director of medical relief in Gaza warned that health centres could close within days if spare parts are not brought in, saying the lack of response to improve hospitals' situation threatens patients' lives.",
+          "en": "The Iranian president told French President Emmanuel Macron in a call that Iran does not seek war and believes it is not in the interest of any country in the region, saying constructive dialogue is impossible amid a state of neither war nor peace and an atmosphere of pressure and mistrust, and affirming his country's support for all initiatives aimed at achieving peace and stability in Lebanon and Yemen.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قُتل ما لا يقل عن 19 شخصاً في تفجير استهدف جنازة في شمال غرب باكستان، بحسب الشرطة.",
-          "src_ar": "رويترز",
-          "en": "A bombing at a funeral in northwest Pakistan killed at least 19 people, police said.",
-          "src_en": "Reuters"
+          "ar": "أصدر الشيخ محمد بن راشد قانوناً بشأن جامعة الإمام مالك في دبي، على أن يسري القانون من تاريخ صدوره ويُنشر في الجريدة الرسمية.",
+          "src_ar": "غلف نيوز",
+          "en": "Sheikh Mohammed bin Rashid issued a law on Imam Malik University in Dubai; the law is effective from the date of its issuance and will be published in the Official Gazette.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قال الرئيس الروسي فلاديمير بوتين إن وقف إطلاق النار يُحترم على نحو كامل، وإن الانتهاكات البسيطة ليست ذات أهمية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Russian President Vladimir Putin said the ceasefire is being fully respected and that minor violations are insignificant.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "اعتقلت قوات الاحتلال 13 فلسطينياً على الأقل في الضفة الغربية، خلال حملات اقتحام ودهم في عدد من المحافظات.",
+          "src_ar": "الجزيرة",
+          "en": "Occupation forces arrested at least 13 Palestinians in the West Bank during raids and incursions in several governorates.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "وصلت 3 وفيات و7 مصابين إلى مشفى المواساة في دمشق عقب انفجار سيارة أجرة في منطقة المزة.",
+          "src_ar": "الجزيرة والإمارات اليوم",
+          "en": "Three dead and seven injured arrived at Al-Mouwasat Hospital in Damascus following the explosion of a taxi in the Mezzeh area.",
+          "src_en": "Al Jazeera and Emirates Today"
         }
       ]
     },
@@ -48,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تعتزم مصر طرح حصة لا تقل عن 25% من شركة «شل أوت» في البورصة المصرية قريباً، فيما تُوقَّع العقود المنظمة لإدارة وتشغيل شركة «وطنية» بعد غد السبت، عقب الإعلان عن بيع حصة حاكمة فيها لتحالف يضم «طاقة عربية» و«السويدي كابيتال» مقابل 1.8 مليار دولار، بحسب وزير الاستثمار والتجارة الخارجية محمد فريد.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt plans to offer a stake of at least 25% in Chill Out on the Egyptian stock exchange soon, while contracts regulating the management and operation of Wataniya will be signed the day after tomorrow, Saturday, after the announcement of the sale of a controlling stake in it to a consortium including TAQA Arabia and Elsewedy Capital for $1.8 billion, according to Investment and Foreign Trade Minister Mohamed Farid.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أعلن رئيس الوزراء المصري مستهدفات اقتصادية للبرنامج الوطني تشمل نمواً بنسبة 7% بحلول عام 2030، وزيادة نصيب القطاع الخاص إلى 67%، مع خفض البطالة إلى 5.5%.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's prime minister announced economic targets for the national programme including 7% growth by 2030, raising the private sector's share to 67%, and reducing unemployment to 5.5%.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تخطط الحكومة المصرية لتحويل مطار العاصمة الإدارية الجديدة إلى مطار للشحن الجوي يديره القطاع الخاص، وإنشاء مدينة متطورة للخدمات اللوجستية بالعاصمة الإدارية بالشراكة الكاملة مع القطاع الخاص، كما تخطط لإنشاء مطار إضافي للشحن الجوي في مدينة السادات الصناعية بمحافظة المنوفية.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The Egyptian government plans to convert the New Administrative Capital airport into an air cargo airport managed by the private sector, and to establish an advanced logistics services city in the Administrative Capital in full partnership with the private sector. It also plans to establish an additional air cargo airport in Sadat Industrial City in Menoufia Governorate.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أعلن البنك المركزي المصري طرح أذون خزانة مقومة بالدولار بقيمة 750 مليون دولار لأجل عام، يوم الاثنين 28 ديسمبر الجاري، على أن تتم تسوية الطرح يوم الثلاثاء، ويأتي الإصدار الجديد بديلاً لأذون خزانة بقيمة 817 مليون دولار ومتوسط عائد يبلغ 3.5%.",
+          "src_ar": "العربية مصر",
+          "en": "The Central Bank of Egypt announced an offering of one-year dollar-denominated treasury bills worth $750 million on Monday 28 December, with settlement on Tuesday; the new issue replaces treasury bills worth $817 million with an average yield of 3.5%.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قفزت مبيعات السيارات في مصر 26.4% خلال أول 10 أشهر من 2026 إلى 175.9 ألف سيارة، إذ ارتفعت مبيعات سيارات الركوب 23% إلى 132.4 ألف سيارة، ومبيعات الأتوبيسات 76.4% إلى 15.7 ألف أتوبيس، ومبيعات الشاحنات 30.1% إلى 27.8 ألف شاحنة، وفق تقرير مجلس معلومات سوق السيارات «أميك».",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Car sales in Egypt jumped 26.4% during the first 10 months of 2026 to 175.9 thousand cars, with passenger car sales up 23% to 132.4 thousand, bus sales up 76.4% to 15.7 thousand, and truck sales up 30.1% to 27.8 thousand, according to a report by the Automotive Market Information Council (AMIC).",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "تستهدف مصر خفض حصة فوائد الدين من الإيرادات العامة إلى 43.1% بحلول العام المالي 2030-2031، مقابل 67.9% بنهاية العام المالي 2025-2026.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt targets reducing debt interest as a share of public revenues to 43.1% by fiscal year 2030-2031, compared with 67.9% by the end of fiscal year 2025-2026.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "واصلت أسعار النفط تراجعها خلال تعاملات الخميس، بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابات في إمدادات النفط من الشرق الأوسط.",
+          "src_ar": "CNBC عربية",
+          "en": "Oil prices continued to fall during Thursday's trading after US President Donald Trump ruled out immediate military action against Iran, easing fears of further disruption to Middle East oil supplies.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "توقفت مباراة زد والاتحاد السكندري في الدوري بسبب عطل في كشافات الملعب.",
+          "ar": "يقود سفيان بن جديدة هجوم الأهلي في تشكيل الفريق لمواجهة سيراميكا كليوباترا في الدوري المصري.",
           "src_ar": "في الجول",
-          "en": "The league match between ZED and Al Ittihad Alexandria was stopped due to a fault in the stadium floodlights.",
+          "en": "Sofiane Bendjida leads Al Ahly's attack in the team's lineup to face Ceramica Cleopatra in the Egyptian league.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "مدّد نادي الريان القطري عقد لاعبه البرازيلي غابرييل بيريرا حتى عام 2030.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Qatar's Al Rayyan extended Brazilian player Gabriel Pereira's contract until 2030.",
+          "src_en": "beIN Sports"
         }
       ]
     }
