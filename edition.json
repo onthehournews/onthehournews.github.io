@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-24T13:00",
+  "id": "2026-12-24T14:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قالت وزارة الخارجية المصرية إن المساس بأمن السودان يهدد المنطقة بأسرها.",
+          "ar": "قضت محكمة جنايات مستأنف قنا بالسجن 5 سنوات وغرامة مليون جنيه على المتهمين في قضية التنقيب عن الآثار داخل إحدى غرف مكتب صحة مركز دشنا شمال محافظة قنا، بعد أن كانت المحكمة قد قضت ببراءة المتهمين الثمانية قبل أن تستأنف النيابة العامة الحكم.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's foreign ministry said that undermining Sudan's security threatens the entire region.",
+          "en": "Qena's appellate criminal court sentenced the defendants in the case of excavating for antiquities inside a room of the Dishna health office north of Qena governorate to 5 years in prison and a fine of one million pounds, after the court had acquitted the eight defendants before the public prosecution appealed the ruling.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت السفارة اليمنية إنها تدرس مع القاهرة الضوابط الجديدة لدخول رعاياها إلى مصر.",
-          "src_ar": "العربية مصر",
-          "en": "The Yemeni embassy said it is studying with Cairo the new controls on its nationals entering Egypt.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال التلفزيون العراقي الرسمي إن ناقلة نفط تعرضت لهجوم بمسيّرة قرب البصرة.",
+          "src_ar": "العربية أعمال وسكاي نيوز عربية",
+          "en": "Iraqi state television said an oil tanker was attacked by a drone near Basra.",
+          "src_en": "Al Arabiya Business and Sky News Arabia"
         },
         {
-          "ar": "أُلقي القبض على طبيب مصري بتهمة سرقة أعضاء مرضاه خلال عمليات جراحية.",
-          "src_ar": "العربية مصر",
-          "en": "An Egyptian doctor was arrested on charges of stealing his patients' organs during surgical operations.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أدانت الإمارات الهجوم الإيراني الذي استهدف ناقلة غاز طبيعي تابعة لشركة قطر لنقل الغاز.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE condemned the Iranian attack that targeted a natural gas tanker belonging to Qatar Gas Transport Company.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "ذكرت هيئة عمليات التجارة البحرية البريطانية أن ناقلة تعرضت لضربة من مقذوف مجهول بينما كانت راسية بالقرب من شناص، وهي بلدة ساحلية عمانية تقع على بحر عُمان قرب الحدود مع الإمارات.",
-          "src_ar": "رويترز والجزيرة وسكاي نيوز عربية",
-          "en": "The UK Maritime Trade Operations said a tanker was hit by an unknown projectile while anchored near Shinas, an Omani coastal town on the Gulf of Oman near the border with the UAE.",
-          "src_en": "Reuters, Al Jazeera and Sky News Arabia"
+          "ar": "أصدرت الهيئة الوطنية للإعلام في الإمارات ضوابط المحتوى الإعلامي لتغطية المناسبات الاجتماعية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE National Media Authority issued media content controls for covering social occasions.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "دعا قادة أوروبيون إلى وقف شامل ومتواصل لإطلاق النار في أوكرانيا حتى 8 يناير.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "European leaders called for a comprehensive and sustained ceasefire in Ukraine until 8 January.",
-          "src_en": "Sky News Arabia"
+          "ar": "قالت وزارة الدفاع التركية يوم الخميس إن أنقرة بدأت إجراءات التخلي عن ملكية منظومة الدفاع الصاروخي الروسية «إس-400».",
+          "src_ar": "رويترز",
+          "en": "Turkey's defence ministry said on Thursday that Ankara had begun procedures to relinquish ownership of the Russian S-400 missile defence system.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قالت الشرطة الباكستانية إن 13 مدنياً قُتلوا وأُصيب 15 آخرون جراء تفجير استهدف صلاة جنازة في منطقة بار قمبر خيل التابعة لمديرية بارا بإقليم خيبر بختونخوا، وحمّلت جماعة «فتنة الخوارج» (طالبان باكستان) مسؤولية التفجير.",
+          "ar": "أعلن حزب الله تعليق كافة تحركاته في لبنان لمدة يومين بمناسبة عيد الميلاد، ممهلاً السلطة السياسية فرصة للتراجع عن إحالة موقوفيه إلى المجلس العدلي.",
           "src_ar": "الجزيرة",
-          "en": "Pakistani police said 13 civilians were killed and 15 others injured in a bombing targeting a funeral prayer in the Bar Qambar Khel area of Bara district in Khyber Pakhtunkhwa province, and blamed the \"Fitna al-Khawarij\" group (Pakistani Taliban) for the bombing.",
+          "en": "Hezbollah announced it was suspending all its movements in Lebanon for two days for Christmas, giving the political authority a chance to reverse referring its detainees to the Judicial Council.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "غيّرت الحكومة المصرية آلية توريد الأسمدة المدعمة، لتشتري الكميات المخصصة لمنظومة الدعم من المصانع بأسعار التصدير بدلاً من آلية التوريد السابقة.",
-          "src_ar": "العربية مصر",
-          "en": "The Egyptian government changed the mechanism for supplying subsidised fertilisers, buying the quantities allocated to the subsidy system from factories at export prices instead of the previous supply mechanism.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال رئيس الوزراء المصري مصطفى مدبولي إن تكلفة استيراد شحنة الغاز الواحدة في مصر قفزت بأكثر من 130%، من 43 مليون دولار قبل الأزمات الأخيرة إلى أكثر من 100 مليون دولار حالياً، بخلاف ارتفاع تكاليف الشحن والتأمين.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian Prime Minister Mostafa Madbouly said the cost of importing a single gas shipment in Egypt had jumped by more than 130%, from $43 million before the recent crises to more than $100 million now, in addition to higher shipping and insurance costs.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "ارتفعت أسعار الذهب خلال تعاملات اليوم الخميس مع توقف صعود الدولار، إذ صعدت العقود الآجلة للذهب بنحو 1.4% إلى 3667.30 دولار للأونصة، وارتفع سعر الذهب في المعاملات الفورية 1.4% إلى 3655.59 دولار للأونصة.",
+          "ar": "تخطط واشنطن لتوريد غاز مسال إلى أوروبا بقيمة 45 مليار دولار خلال 13 عاماً.",
+          "src_ar": "العربية أعمال",
+          "en": "Washington plans to supply liquefied gas to Europe worth $45 billion over 13 years.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "ارتفعت المؤشرات الأوروبية خلال تعاملات اليوم الخميس، وهي جلسة قصيرة بسبب موسم العطلات، إذ صعد مؤشر ستوكس 600 بنحو 0.3% إلى 658 نقطة، وارتفع مؤشر داكس الألماني 0.2%، ومؤشر فوتسي 100 البريطاني بنحو 0.1%، ومؤشر كاك 40 الفرنسي 0.2%.",
           "src_ar": "CNBC عربية",
-          "en": "Gold prices rose in Thursday trading as the dollar's rise halted, with gold futures up about 1.4% to $3,667.30 an ounce and spot gold up 1.4% to $3,655.59 an ounce.",
+          "en": "European indices rose in Thursday trading, a short session due to the holiday season, with the Stoxx 600 up about 0.3% to 658 points, Germany's DAX up 0.2%, Britain's FTSE 100 up about 0.1%, and France's CAC 40 up 0.2%.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أصدرت الصين تقريراً يوم الخميس يفيد بأن الولايات المتحدة أساءت استخدام إجراءات الحماية التجارية ومراقبة الصادرات هذا العام، ولم تفِ بالتزاماتها تجاه منظمة التجارة العالمية، مما أعاق الانتعاش الاقتصادي العالمي.",
-          "src_ar": "رويترز",
-          "en": "China issued a report on Thursday saying the United States had abused trade protection measures and export controls this year and failed to meet its World Trade Organization commitments, hindering the global economic recovery.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "توفي التونسي أنيس الونيفي، أول أفريقي يتوج بطلاً للعالم في الجودو.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Tunisian Anis Lounifi, the first African to be crowned world judo champion, has died.",
-          "src_en": "Emirates Today"
+          "ar": "يخطط نادي روما، بطلب من جاسبريني، لضم لوكمان من أتلتيكو مدريد.",
+          "src_ar": "في الجول",
+          "en": "Roma, at Gasperini's request, plans to sign Lookman from Atletico Madrid.",
+          "src_en": "FilGoal"
         }
       ]
     }
