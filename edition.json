@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-25T01:00",
+  "id": "2026-12-25T02:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انهار منزل مأهول بالسكان في ديروط بمحافظة أسيوط، وتبحث الحماية المدنية عن ناجين أسفل الأنقاض.",
+          "ar": "أدانت مصر حادث التفجير الذي وقع في حي المزة بالعاصمة السورية دمشق، وأسفر عن سقوط عدد من الضحايا والمصابين، وأكدت الخارجية المصرية رفض مصر الكامل لكافة أشكال العنف والإرهاب التي تستهدف زعزعة الأمن والاستقرار في سوريا، وجددت موقفها الثابت الداعم لوحدة سوريا.",
           "src_ar": "العربية مصر",
-          "en": "An inhabited house collapsed in Dayrut in Assiut governorate, and civil protection teams are searching for survivors under the rubble.",
+          "en": "Egypt condemned the explosion in the Mezzeh district of the Syrian capital Damascus, which left a number of victims and injured, and the Egyptian foreign ministry affirmed Egypt's complete rejection of all forms of violence and terrorism aimed at undermining security and stability in Syria, renewing its firm position supporting Syria's unity.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال وزير الخزانة الأميركي إن قيادة الحرس الثوري الإيراني تكذب حين تدّعي أن ناقلات النفط تصطدم بألغام في مضيق هرمز.",
+          "ar": "أعلنت مؤسسة الإمارات للخدمات الصحية نظاماً جديداً لتوحيد صرف الأدوية المكررة في الصيدليات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Emirates Health Services announced a new system to unify the dispensing of repeat medicines in pharmacies.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "طالبت كييف وحلفاؤها بهدنة متواصلة بين روسيا وأوكرانيا خلال فترة الأعياد، فيما تتمسك موسكو بالهدن على دفعات.",
           "src_ar": "الجزيرة",
-          "en": "The US Treasury secretary said the Iranian Revolutionary Guard leadership is lying when it claims oil tankers are hitting mines in the Strait of Hormuz.",
+          "en": "Kyiv and its allies called for a continuous truce between Russia and Ukraine during the holiday period, while Moscow insists on truces in stages.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مكتب رئيس الوزراء الإسرائيلي إن الحكومة ملتزمة بخطة الرئيس الأميركي دونالد ترامب لقطاع غزة.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Israeli prime minister's office said the government is committed to US President Donald Trump's plan for the Gaza Strip.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال وزير الدفاع الإسرائيلي لصحيفة جيروزاليم بوست إن حماس ليست لديها نية حقيقية لتسليم سلاحها، وإن ما تسعى إليه هو محاولة خداع إسرائيل.",
+          "ar": "أعلن رئيس حكومة الوحدة الوطنية الليبية عبد الحميد الدبيبة افتتاح مطار طرابلس الدولي واستئناف تشغيله بعد توقف دام 12 عاماً إثر اشتباكات مسلحة أدت إلى تدمير مرافقه.",
           "src_ar": "الجزيرة",
-          "en": "The Israeli defence minister told the Jerusalem Post that Hamas has no real intention of handing over its weapons and is trying to deceive Israel.",
+          "en": "Libya's Government of National Unity prime minister Abdul Hamid Dbeibeh announced the opening of Tripoli International Airport and the resumption of its operations after a 12-year halt following armed clashes that destroyed its facilities.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "سادت حالة من الغضب في لبنان بعد إحراق شجرة عيد الميلاد وسط بيروت تزامناً مع احتجاجات لحزب الله، وسط دعوات إلى عدم الانجرار وراء الفتنة ونبذ الطائفية.",
-          "src_ar": "الجزيرة",
-          "en": "Anger spread in Lebanon after a Christmas tree was burned in central Beirut during Hezbollah protests, amid calls not to be drawn into sedition and to reject sectarianism.",
-          "src_en": "Al Jazeera"
+          "ar": "قال الإعلام الأمني العراقي إن ما يتم تداوله عن استهداف الجرف لا يعدو كونه مقاطع فيديو مجهولة المصدر وغير صحيحة.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Iraqi security media said that what is being circulated about the targeting of Jurf is nothing more than video clips of unknown source and is untrue.",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "قال مسؤول أميركي إنه لا علاقة للقوات الأميركية بانفجار الجرف شمال بابل، وأفاد موقع أكسيوس بأن واشنطن لم تشارك في استهداف مركبتين في جرف الصخر بمحافظة بابل العراقية.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "A US official said US forces had no connection to the Jurf explosion north of Babylon, and Axios reported that Washington did not take part in targeting two vehicles in Jurf al-Sakhr in Iraq's Babylon governorate.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "قالت الحكومة العراقية إن استهداف الناقلات النفطية في المياه الإقليمية العراقية انطلق من خارج البلاد وليس من داخلها.",
+          "src_ar": "الجزيرة",
+          "en": "The Iraqi government said the targeting of oil tankers in Iraqi territorial waters was launched from outside the country, not from inside it.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أقرّ مجلس النواب الأردني تعديلات الضمان الاجتماعي، ورفع سن التقاعد والحد الأدنى للرواتب.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Jordan's parliament approved social security amendments, raising the retirement age and the minimum salary.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "استحوذ مايكل بيري، الذي تنبأ بفقاعة الرهن العقاري في عام 2008، على حصة في شركة بارات ريدرو، أكبر شركات بناء المنازل في بريطانيا، وقال إنه يتوقع أن تخرج أكثر قوة من حالة الضعف التي تشهدها السوق حالياً.",
+          "ar": "طعن العشرات ممن رفعوا دعاوى قضائية في الولايات المتحدة على شركة باير، لتسبب مبيدها للأعشاب راوند أب في إصابتهم بالسرطان، على قرار محكمة بقبول تسوية قدمتها الشركة بقيمة 7.25 مليار دولار.",
           "src_ar": "رويترز العربية",
-          "en": "Michael Burry, who predicted the 2008 mortgage bubble, acquired a stake in Barratt Redrow, Britain's largest homebuilder, saying he expects it to emerge stronger from the market's current weakness.",
+          "en": "Dozens of plaintiffs who sued Bayer in the United States, claiming its Roundup weedkiller caused their cancer, appealed a court decision accepting a settlement offered by the company worth 7.25 billion dollars.",
           "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "ارتفعت فائدة التمويل العقاري في أميركا إلى 7.21%.",
-          "src_ar": "العربية Business",
-          "en": "US mortgage rates rose to 7.21%.",
-          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يغيب ياسر إبراهيم، لاعب الأهلي، عن مباراتي الفريق ضد الاتحاد السكندري والجونة، لطرده مباشرة أمام سيراميكا كليوباترا.",
+          "ar": "اعتذر سامي قمصان للجماهير عن النتيجة التي انتهت بها المباراة.",
           "src_ar": "في الجول",
-          "en": "Al Ahly player Yasser Ibrahim will miss the team's matches against Al Ittihad Alexandria and El Gouna after being sent off directly against Ceramica Cleopatra.",
+          "en": "Sami Qomsan apologised to the fans for the result the match ended with.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "قال مدرب العين فلاديمير إن الحظ حالف فريقه بحصد نقاط الشارقة، وإن لاعبيه شعروا بالخوف دون مبرر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Al Ain coach Vladimir said luck was on his team's side in taking the points against Sharjah, and that his players felt unjustified fear.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال البريطاني جاك دريبر عبر وسائل التواصل الاجتماعي إنه سيغيب عن بطولة أستراليا المفتوحة للتنس، في ظل مواصلة تعافيه من مشكلات الإصابة التي يعاني منها منذ فترة طويلة، على أن يبدأ موسمه بدلاً من ذلك في أوروبا الشهر المقبل.",
+          "src_ar": "رويترز العربية",
+          "en": "Britain's Jack Draper said on social media he will miss the Australian Open tennis tournament as he continues recovering from long-standing injury problems, and will instead start his season in Europe next month.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
