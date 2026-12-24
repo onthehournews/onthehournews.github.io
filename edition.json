@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-25T03:00",
+  "id": "2026-12-25T04:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأميركي دونالد ترامب إن على الإيرانيين أن يحسنوا التصرف وإلا فلن يبقوا طويلاً، مضيفاً أن الولايات المتحدة تسيطر على النفط في إيران وعلى مضيق هرمز وعلى كل شيء في إيران.",
+          "ar": "ارتفعت حصيلة ضحايا انهيار منزل مكون من 3 طوابق بمنطقة شرق مزلقان القرشية بمركز ديروط في أسيوط إلى وفاة شخص وإصابة 6 آخرين، فيما تواصل قوات الحماية المدنية أعمال رفع الأنقاض.",
+          "src_ar": "العربية مصر",
+          "en": "The toll from the collapse of a three-storey house in the area east of al-Qurshiya crossing in Dayrut centre in Assiut rose to one person dead and six others injured, while civil protection forces continue clearing the rubble.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قال الرئيس الأميركي دونالد ترامب إن المدمرة الأميركية «يو إس إس رافائيل بيرالتا» تنتشر حالياً في شمال بحر العرب، وإنها لم تسمح لأي سفينة إيرانية بدخول موانئ إيران أو مغادرتها طوال أشهر الحصار، وإنها في الخطوط الأمامية لتنفيذ الحصار البحري على إيران.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said Iranians must behave well or they will not remain long, adding that the United States controls oil in Iran, the Strait of Hormuz and everything in Iran.",
+          "en": "US President Donald Trump said the US destroyer USS Rafael Peralta is currently deployed in the northern Arabian Sea, that it has not allowed any Iranian ship to enter or leave Iran's ports throughout the months of the blockade, and that it is on the front lines of enforcing the naval blockade on Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال المبعوث الأميركي إلى العراق إن واشنطن تدعم سيادة العراق لكن آخرين يعملون على إثارة الاضطراب والبلبلة، ودعا إلى النظر إلى أحداث اليوم قرب جرف النصر في سياق إثارة الاضطرابات.",
-          "src_ar": "الجزيرة",
-          "en": "The US envoy to Iraq said Washington supports Iraq's sovereignty but others are working to stir unrest and confusion, and called for today's events near Jurf al-Nasr to be viewed in the context of stirring disturbances.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "سلّم خليفة حفتر في ليبيا القيادة رسمياً إلى ابنه، بما يعزز قبضة عائلته على السلطة.",
-          "src_ar": "رويترز",
-          "en": "Libya's Khalifa Haftar formally handed command to his son, consolidating his family's grip on power.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أفاد تقرير رسمي بأن مرض الحصبة أودى بحياة 111 طفلاً وأصاب الآلاف في جنوب اليمن وشرقه خلال العام الجاري.",
+          "ar": "قال شخصان مطلعان، أحدهما مسؤول أميركي، إن تركيا تستعد لبدء نقل منظومات الدفاع الصاروخي «إس-400» روسية الصنع إلى إندونيسيا خلال الساعات المقبلة، في خطوة قد تمهد الطريق أمام أنقرة لشراء مقاتلات «إف-35» أميركية الصنع.",
           "src_ar": "رويترز العربية",
-          "en": "An official report said measles killed 111 children and infected thousands in southern and eastern Yemen this year.",
+          "en": "Two informed sources, one of them a US official, said Turkey is preparing to begin transferring Russian-made S-400 missile defence systems to Indonesia in the coming hours, in a step that could pave the way for Ankara to buy US-made F-35 fighter jets.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "أكد الرئيس الجزائري عبد المجيد تبون أن الحوار مع الأحزاب يهدف إلى ترسيخ الديمقراطية التشاركية وتعزيز التشاور لتمكين جبهة وطنية قوية داخلياً وخارجياً.",
+          "ar": "قال الرئيس الأميركي دونالد ترامب للصحفيين إن وزير الخارجية ماركو روبيو يجري محادثات مع كوبا، مشيراً إلى أن كوبا تمر بحالة من الضعف، ومحذراً من أنه لا يمكن السماح لها بامتلاك أي شيء قد يشكل تهديداً، وأجاب عن سؤال بشأن تغيير النظام في كوبا بقوله: «سنرى ما سيحدث مع كوبا».",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US President Donald Trump told reporters that Secretary of State Marco Rubio is holding talks with Cuba, noting that Cuba is in a state of weakness and warning that it cannot be allowed to possess anything that could pose a threat, and he answered a question about regime change in Cuba by saying: \"We will see what happens with Cuba.\"",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أعربت حركة طالبان عن رغبتها في تسوية قضية حبيبي ومناقشة قضايا أخرى عالقة مع واشنطن، وفقاً لموقع أكسيوس.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Taliban expressed its desire to settle the Habibi case and discuss other outstanding issues with Washington, according to Axios.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "نفى الناطق باسم الحكومة الموريتانية محمد ولد ببانة وجود أي قاعدة عسكرية أجنبية على أراضي بلاده أو أي اتفاقية لإنشائها.",
           "src_ar": "الجزيرة",
-          "en": "Algerian President Abdelmadjid Tebboune affirmed that dialogue with parties aims to entrench participatory democracy and strengthen consultation to enable a strong national front internally and externally.",
+          "en": "Mauritanian government spokesman Mohamed Ould Bebana denied the existence of any foreign military base on his country's territory or any agreement to establish one.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حذّرت شركة فورد من أن تسرب غاز مرتبطاً بوفاة شخصين في سيارتي برونكو وإسكيب الرياضيتين متعددتي الاستخدامات يمكن أن يحدث أيضاً أثناء الحركة.",
-          "src_ar": "رويترز",
-          "en": "Ford warned that a gas leak tied to two deaths in Bronco and Escape SUVs can also occur while moving.",
-          "src_en": "Reuters"
+          "ar": "أعلن المكتب الوطني لمكافحة الفساد في السنغال فتح تحقيق بشأن عرض مزعوم لأموال أعلن رئيس البرلمان أنه رفضه أثناء توليه رئاسة الوزراء.",
+          "src_ar": "الجزيرة",
+          "en": "Senegal's National Anti-Corruption Office announced the opening of an investigation into an alleged offer of money that the parliament speaker said he had rejected while serving as prime minister.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال وزير السياحة والآثار المصري شريف فتحي إن مصر تمتلك مقومات لاستقبال أكثر من 30 مليون سائح سنوياً.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Minister of Tourism and Antiquities Sherif Fathy said Egypt has the potential to receive more than 30 million tourists annually.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "وافقت الهند على نموذج جديد لمعاهدات الاستثمار بفترة أقصر لتسوية المنازعات المحلية، وفقاً لمصدر.",
+          "ar": "قال الرئيس الأميركي دونالد ترامب إنه يعتزم توقيع تشريع يشدد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتقدمة.",
           "src_ar": "رويترز",
-          "en": "India approved a new investment treaty model with a shorter local dispute resolution period, a source said.",
+          "en": "US President Donald Trump said he plans to sign legislation that tightens restrictions on China's access to advanced American AI chips.",
           "src_en": "Reuters"
         },
         {
-          "ar": "ستستحوذ شركة أريس على الوحدات العامة لشركة إكس بي إل آر إنفراستراكتشر مقابل نحو مليار دولار.",
-          "src_ar": "رويترز",
-          "en": "Ares will acquire XPLR Infrastructure's public units for about $1 billion.",
-          "src_en": "Reuters"
+          "ar": "قال الرئيس الفرنسي إيمانويل ماكرون في منشور على منصة إكس إن فرنسا ستتخذ خطوات لتسريع طرح وإتاحة دواء «راسونك» لعلاج سرطان البنكرياس الذي تنتجه شركة ريفولوشن ميديسينز.",
+          "src_ar": "رويترز العربية",
+          "en": "French President Emmanuel Macron said in a post on X that France will take steps to accelerate the rollout and availability of the pancreatic cancer drug rasonk produced by Revolution Medicines.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال محمد بسام، تعليقاً على مشاجرته مع ياسر إبراهيم: «أتمنى أن تتم محاسبة الجميع، كل على قدر خطئه».",
-          "src_ar": "في الجول",
-          "en": "Mohamed Bassam, commenting on his altercation with Yasser Ibrahim, said: \"I hope everyone is held accountable, each according to his mistake.\"",
-          "src_en": "FilGoal"
+          "ar": "انتقد سيدي لامب، لاعب دالاس كاوبويز في دوري كرة القدم الأميركية، الغرامات التي يفرضها الدوري.",
+          "src_ar": "رويترز",
+          "en": "Dallas Cowboys wide receiver CeeDee Lamb lashed out about NFL fines.",
+          "src_en": "Reuters"
         }
       ]
     }
