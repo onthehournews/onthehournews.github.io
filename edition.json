@@ -1,44 +1,32 @@
 {
-  "id": "2026-12-24T06:00",
+  "id": "2026-12-24T07:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلن المتحدث باسم قوات التحالف في اليمن اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون باتجاه شرق السعودية، وسقوط شظايا الاعتراض دون وقوع إصابات.",
-          "src_ar": "سي إن بي سي عربية والجزيرة وسكاي نيوز عربية",
-          "en": "The spokesman for the coalition forces in Yemen announced the interception and destruction of a ballistic missile launched by the Houthis toward eastern Saudi Arabia, with interception debris falling and no injuries.",
-          "src_en": "CNBC Arabia, Al Jazeera and Sky News Arabia"
+          "ar": "ذكرت وزارة الدفاع السعودية أن الوزير الأمير خالد بن سلمان وصل إلى بكين في زيارة رسمية لبحث العلاقات الثنائية ومجالات التعاون بين البلدين.",
+          "src_ar": "رويترز",
+          "en": "Saudi Arabia's defence ministry said Minister Prince Khalid bin Salman arrived in Beijing on an official visit to discuss bilateral relations and areas of cooperation between the two countries.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "وجّه الرئيس الأمريكي دونالد ترمب تحذيراً إلى إيران قائلاً: «آمل أن تحسن التصرف وإلا فسنجهز عليها».",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب لصحيفة وول ستريت جورنال إن النظام في كوبا قد يسقط بسرعة تحت وطأة الضغط الأمريكي أو قد يكون الأمر طويل الأمد.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump issued a warning to Iran, saying: \"I hope it behaves well, otherwise we will finish it off.\"",
+          "en": "US President Donald Trump told the Wall Street Journal that the regime in Cuba could fall quickly under US pressure or it could be a long-term matter.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "انتقد الرئيس الأمريكي دونالد ترمب الدول التي تستفيد من الحماية العسكرية الأمريكية بينما تشتري المنتجات الزراعية والعسكرية من دول أخرى.",
+          "ar": "أعرب الرئيس الأمريكي دونالد ترمب عن رغبته في التعاون مع الديمقراطيين والتفاوض معهم لتحقيق مصالح البلاد بدلاً من استخدام حق الفيتو ضد قراراتهم.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump criticised countries that benefit from US military protection while buying agricultural and military products from other countries.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال والي كسلا رشاد عبد الحميد إن الجيش السوداني سيتصدى لأي عدوان أو تمرد يستهدف القضارف، وإن ولايتي كسلا والبحر الأحمر جاهزتان لدعمها وإسنادها.",
-          "src_ar": "الجزيرة",
-          "en": "Kassala governor Rashad Abdel Hamid said the Sudanese army would confront any aggression or rebellion targeting Gedaref, and that Kassala and Red Sea states were ready to support and back it.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أدت كاثرين بولارد اليمين الرسمية عقب تعيينها من قبل الجمعية العامة للأمم المتحدة أمينة عامة مؤقتة للمنظمة، لفترة ولاية تبدأ في الأول من يناير وتنتهي في 28 فبراير 2027.",
-          "src_ar": "الجزيرة",
-          "en": "Catherine Pollard took the official oath after being appointed by the UN General Assembly as interim secretary-general of the organisation, for a term beginning on 1 January and ending on 28 February 2027.",
+          "en": "US President Donald Trump expressed his desire to cooperate and negotiate with Democrats to achieve the country's interests instead of using his veto against their decisions.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,22 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وافقت شركة وودسايد إنرجي الأسترالية على بيع حصة تبلغ 10.67% في مشروع براوز المشترك إلى إحدى الشركات التابعة لإكس.آر.جي، الذراع الاستثمارية لشركة أدنوك، مقابل مبلغ أساسي قدره 225 مليون دولار.",
-          "src_ar": "سي إن بي سي عربية ورويترز",
-          "en": "Australian company Woodside Energy agreed to sell a 10.67% stake in the Browse joint project to a subsidiary of XRG, ADNOC's investment arm, for a base amount of 225 million dollars.",
-          "src_en": "CNBC Arabia and Reuters"
-        },
-        {
-          "ar": "أصدرت وزارة التجارة الصينية تقريراً حول وفاء الولايات المتحدة بالتزاماتها تجاه منظمة التجارة العالمية في عام 2026، يهدف إلى حث الولايات المتحدة على الوفاء بالتزاماتها والالتزام بالقواعد والعودة فعلياً إلى نظام تجاري متعدد الأطراف يتسم بالانفتاح ويقوم على القواعد، وقالت الوزارة إنها ستواصل مراقبة مدى امتثال الولايات المتحدة لالتزاماتها عن كثب.",
+          "ar": "قالت وزارة التجارة الصينية إن الاستثمارات الصينية المباشرة المتجهة إلى الخارج خلال الفترة من يناير إلى نوفمبر تراجعت بنسبة 3.4% على أساس سنوي، لتصل إلى 152.84 مليار دولار.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "China's commerce ministry issued a report on the United States' fulfilment of its commitments to the World Trade Organization in 2026, aimed at urging the United States to fulfil its commitments, abide by the rules and effectively return to an open, rules-based multilateral trading system, and the ministry said it would continue to closely monitor US compliance with its commitments.",
+          "en": "China's commerce ministry said Chinese outbound direct investment from January to November fell 3.4% year on year to 152.84 billion dollars.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن أكبر مشكلة لدى الولايات المتحدة ليست الصين، بل الاحتياطي الفيدرالي وزياداته في أسعار الفائدة التي وصفها بالسخيفة.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said the United States' biggest problem is not China, but the Federal Reserve and its interest-rate increases, which he described as ridiculous.",
-          "src_en": "Al Jazeera"
         }
       ]
     }
