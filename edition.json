@@ -1,50 +1,44 @@
 {
-  "id": "2026-12-24T14:00",
+  "id": "2026-12-24T15:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قضت محكمة جنايات مستأنف قنا بالسجن 5 سنوات وغرامة مليون جنيه على المتهمين في قضية التنقيب عن الآثار داخل إحدى غرف مكتب صحة مركز دشنا شمال محافظة قنا، بعد أن كانت المحكمة قد قضت ببراءة المتهمين الثمانية قبل أن تستأنف النيابة العامة الحكم.",
+          "ar": "حذّرت وزارة الصحة والسكان في مصر من احتمالات تراجع جودة الهواء اليوم نتيجة انخفاض معدلات التهوية الجوية، بما قد يؤدي إلى تراكم الملوثات قرب سطح الأرض خاصة في الصباح الباكر والمساء، وأوصت بارتداء الكمامات وتقليل الأنشطة الخارجية غير الضرورية وغلق النوافذ.",
           "src_ar": "العربية مصر",
-          "en": "Qena's appellate criminal court sentenced the defendants in the case of excavating for antiquities inside a room of the Dishna health office north of Qena governorate to 5 years in prison and a fine of one million pounds, after the court had acquitted the eight defendants before the public prosecution appealed the ruling.",
+          "en": "Egypt's Ministry of Health and Population warned of a possible decline in air quality today due to lower atmospheric ventilation, which could lead to pollutants accumulating near ground level especially in the early morning and evening, and recommended wearing masks, reducing unnecessary outdoor activities and closing windows.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال التلفزيون العراقي الرسمي إن ناقلة نفط تعرضت لهجوم بمسيّرة قرب البصرة.",
-          "src_ar": "العربية أعمال وسكاي نيوز عربية",
-          "en": "Iraqi state television said an oil tanker was attacked by a drone near Basra.",
-          "src_en": "Al Arabiya Business and Sky News Arabia"
+          "ar": "قالت هيئة بحرية بريطانية إن المقذوف الذي استهدف ناقلة قبالة شناص في عُمان أصاب سفينة القطر، فيما أُبلغ عن وقوع إصابات دون الكشف عن عددها أو طبيعتها، ولم يُبلّغ عن أي أثر بيئي.",
+          "src_ar": "سكاي نيوز عربية وغلف نيوز",
+          "en": "A British maritime authority said the projectile that targeted a tanker off Shinas in Oman hit the tug vessel, while casualties were reported without disclosing their number or nature, and no environmental impact was reported.",
+          "src_en": "Sky News Arabia and Gulf News"
         },
         {
-          "ar": "أدانت الإمارات الهجوم الإيراني الذي استهدف ناقلة غاز طبيعي تابعة لشركة قطر لنقل الغاز.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE condemned the Iranian attack that targeted a natural gas tanker belonging to Qatar Gas Transport Company.",
-          "src_en": "Emirates Today"
+          "ar": "يرأس الشيخ خالد بن محمد مجلساً يشرف على التطوير العمراني في أبوظبي.",
+          "src_ar": "غلف نيوز",
+          "en": "Sheikh Khaled bin Mohamed will chair a council overseeing Abu Dhabi's urban development.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "أصدرت الهيئة الوطنية للإعلام في الإمارات ضوابط المحتوى الإعلامي لتغطية المناسبات الاجتماعية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE National Media Authority issued media content controls for covering social occasions.",
-          "src_en": "Emirates Today"
+          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي يوم الخميس إن أوكرانيا اقترحت تمديد أول وقف لإطلاق النار، المقرر لمدة 48 ساعة، ليشمل فترة العطلات التي تمتد أسبوعين وتنتهي في الثامن من يناير، فيما قال الكرملين إنه لا توجد أي مناقشات بشأن إقرار هدنة طويلة في أوكرانيا بدلاً من الهدن القصيرة الثلاث.",
+          "src_ar": "رويترز والجزيرة",
+          "en": "Ukrainian President Volodymyr Zelensky said on Thursday that Ukraine had proposed extending the first ceasefire, scheduled for 48 hours, to cover the two-week holiday period ending on 8 January, while the Kremlin said there were no discussions on establishing a long truce in Ukraine instead of the three short truces.",
+          "src_en": "Reuters and Al Jazeera"
         },
         {
-          "ar": "قالت وزارة الدفاع التركية يوم الخميس إن أنقرة بدأت إجراءات التخلي عن ملكية منظومة الدفاع الصاروخي الروسية «إس-400».",
-          "src_ar": "رويترز",
-          "en": "Turkey's defence ministry said on Thursday that Ankara had begun procedures to relinquish ownership of the Russian S-400 missile defence system.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أعلن حزب الله تعليق كافة تحركاته في لبنان لمدة يومين بمناسبة عيد الميلاد، ممهلاً السلطة السياسية فرصة للتراجع عن إحالة موقوفيه إلى المجلس العدلي.",
+          "ar": "أعلنت المنظمة الدولية للهجرة تسجيل 433 ألفاً و528 حالة نزوح في اليمن منذ بدء التصعيد العسكري في أغسطس الماضي.",
           "src_ar": "الجزيرة",
-          "en": "Hezbollah announced it was suspending all its movements in Lebanon for two days for Christmas, giving the political authority a chance to reverse referring its detainees to the Judicial Council.",
+          "en": "The International Organization for Migration announced it had recorded 433,528 cases of displacement in Yemen since the start of the military escalation last August.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال رئيس الوزراء المصري مصطفى مدبولي إن تكلفة استيراد شحنة الغاز الواحدة في مصر قفزت بأكثر من 130%، من 43 مليون دولار قبل الأزمات الأخيرة إلى أكثر من 100 مليون دولار حالياً، بخلاف ارتفاع تكاليف الشحن والتأمين.",
+          "ar": "كشف رئيس الوزراء المصري مصطفى مدبولي، خلال إطلاق برنامج التحول الاقتصادي الوطني ضمن رؤية مصر 2030، عن مستهدفات حتى 2030 تشمل رفع معدل النمو الاقتصادي الحقيقي إلى 6.8% في العام المالي 2029-2030 مقابل 5.1% في 2025-2026، وخفض معدل التضخم إلى 7% مقابل 13.3%، وخفض معدل البطالة إلى 5.5% مقابل 5.8%.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Prime Minister Mostafa Madbouly said the cost of importing a single gas shipment in Egypt had jumped by more than 130%, from $43 million before the recent crises to more than $100 million now, in addition to higher shipping and insurance costs.",
+          "en": "Egyptian Prime Minister Mostafa Madbouly, during the launch of the national economic transformation programme under Egypt Vision 2030, revealed targets to 2030 including raising real economic growth to 6.8% in fiscal year 2029-2030 compared with 5.1% in 2025-2026, reducing inflation to 7% compared with 13.3%, and reducing unemployment to 5.5% compared with 5.8%.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تخطط واشنطن لتوريد غاز مسال إلى أوروبا بقيمة 45 مليار دولار خلال 13 عاماً.",
-          "src_ar": "العربية أعمال",
-          "en": "Washington plans to supply liquefied gas to Europe worth $45 billion over 13 years.",
-          "src_en": "Al Arabiya Business"
+          "ar": "قال وزير التخطيط والتنمية الاقتصادية المصري أحمد رستم إن الحكومة تستهدف إنشاء 400 ألف وحدة سكنية لمحدودي الدخل و700 ألف وحدة لمتوسطي وفوق متوسطي الدخل حتى 2030، مع إطلاق مرحلة جديدة من مشروع «بيت الوطن» المخصص للمصريين بالخارج.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian Minister of Planning and Economic Development Ahmed Rostom said the government targets building 400,000 housing units for low-income earners and 700,000 units for middle and above-middle income earners by 2030, with a new phase of the Beit El Watan project for Egyptians abroad to be launched.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "ارتفعت المؤشرات الأوروبية خلال تعاملات اليوم الخميس، وهي جلسة قصيرة بسبب موسم العطلات، إذ صعد مؤشر ستوكس 600 بنحو 0.3% إلى 658 نقطة، وارتفع مؤشر داكس الألماني 0.2%، ومؤشر فوتسي 100 البريطاني بنحو 0.1%، ومؤشر كاك 40 الفرنسي 0.2%.",
-          "src_ar": "CNBC عربية",
-          "en": "European indices rose in Thursday trading, a short session due to the holiday season, with the Stoxx 600 up about 0.3% to 658 points, Germany's DAX up 0.2%, Britain's FTSE 100 up about 0.1%, and France's CAC 40 up 0.2%.",
-          "src_en": "CNBC Arabia"
+          "ar": "تعتزم وزارة الخزانة الأميركية بيع سندات بقيمة 183 مليار دولار الأسبوع المقبل.",
+          "src_ar": "العربية أعمال",
+          "en": "The US Treasury intends to sell bonds worth $183 billion next week.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يخطط نادي روما، بطلب من جاسبريني، لضم لوكمان من أتلتيكو مدريد.",
+          "ar": "كشف مصدر من نادي الوحدات الأردني حقيقة التفاوض مع الأهلي لضم أقطاي، مؤكداً عدم وجود مفاوضات مع الأهلي بشأنه.",
           "src_ar": "في الجول",
-          "en": "Roma, at Gasperini's request, plans to sign Lookman from Atletico Madrid.",
+          "en": "A source from Jordan's Al-Wehdat club revealed the truth about negotiations with Al Ahly to sign Aqtay, confirming there had been no negotiations with Al Ahly over him.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "مدّد نادي الريان القطري عقد لاعبه البرتغالي ديوغو أمارو حتى عام 2031.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Qatar's Al Rayyan club extended the contract of its Portuguese player Diogo Amaro until 2031.",
+          "src_en": "beIN Sports"
         }
       ]
     }
