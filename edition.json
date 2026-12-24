@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-24T10:00",
+  "id": "2026-12-24T11:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "عدّلت مصر آلية توريد الأسمدة المدعمة، على أن يكون الشراء بأسعار التصدير.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt amended the mechanism for supplying subsidised fertilisers, with purchases at export prices.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "حذّرت الإمارات مواطنيها في ولايات أميركية من أمطار وفيضانات متوقعة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE warned its citizens in US states of expected rain and floods.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قال الأمين العام لحلف الناتو إن وقف إطلاق النار الذي توسطت فيه الولايات المتحدة يوفر استراحة مرحباً بها من أهوال الحرب لشعب أوكرانيا.",
+          "ar": "قال المتحدث باسم مستشفى شهداء الأقصى خليل الدقران إن قطاع غزة بحاجة ماسة إلى وقود للمولدات ومستلزمات طبية أساسية، وإن إدخال المستلزمات الحيوية للمستشفيات ما يزال ممنوعاً.",
           "src_ar": "الجزيرة",
-          "en": "The NATO Secretary General said the US-mediated ceasefire provides a welcome respite from the horrors of war for the people of Ukraine.",
+          "en": "Al-Aqsa Martyrs Hospital spokesman Khalil al-Daqran said Gaza urgently needs generator fuel and basic medical supplies, and that vital supplies for hospitals are still being blocked.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "عيّنت الأمم المتحدة مسؤولاً كبيراً من داخلها رئيساً مؤقتاً بعد جمود.",
+          "ar": "أطلقت الصين عمليات إنفاذ بحري شرق تايوان.",
           "src_ar": "رويترز",
-          "en": "The UN appointed a senior insider as caretaker chief after a deadlock.",
+          "en": "China launched maritime enforcement operations east of Taiwan.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قال مندوب إسرائيل لدى الأمم المتحدة داني دانون إنهم سعداء بانتهاء ولاية غوتيريش، متهماً الأمين العام أنطونيو غوتيريش بالإضرار بإسرائيل.",
+          "ar": "قال الأمين العام للأمم المتحدة إن مليون شخص في مدينة تعز اليمنية محاصرون فعلياً بسبب القتال.",
           "src_ar": "الجزيرة",
-          "en": "Israel's UN envoy Danny Danon said they are happy that Guterres's term is ending, accusing Secretary-General António Guterres of harming Israel.",
+          "en": "The UN Secretary-General said one million people in Yemen's Taiz are effectively besieged because of the fighting.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "توفي عامل منجم وأُنقذ 26 آخرون من منجم سان لورينزو للذهب في شمال بوليفيا بعد نحو يومين محاصرين تحت الأرض إثر فيضان الأمطار الغزيرة مداخل المنجم وإغلاقها، بحسب وسائل إعلام محلية.",
+          "ar": "عيّن الديمقراطيون في مجلس النواب الأميركي محامياً رئيسياً جديداً لمواجهة ما وصفوه بإساءة الرئيس دونالد ترامب استخدام السلطة.",
           "src_ar": "رويترز",
-          "en": "One miner died and 26 others were rescued from the San Lorenzo gold mine in northern Bolivia after spending nearly two days trapped underground when heavy rains flooded and blocked the mine's entrances, local media reported.",
+          "en": "House Democrats hired a new top lawyer to take on what they call President Donald Trump's abuse of power.",
           "src_en": "Reuters"
         }
       ]
@@ -48,40 +48,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اتفقت الولايات المتحدة والصين على تمديد الهدنة التجارية بينهما 6 أشهر إضافية حتى 10 يوليو 2027، تأجيلاً لانتهائها الذي كان مقرراً في 10 نوفمبر 2026.",
-          "src_ar": "العربية Business",
-          "en": "The United States and China agreed to extend their trade truce by a further 6 months until 10 July 2027, delaying its expiry, which had been scheduled for 10 November 2026.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "ارتفعت صادرات النفط السعودية 48.9% في أكتوبر، فيما تراجعت الصادرات غير البترولية 12%، وارتفعت الصادرات السلعية 28.9%.",
+          "ar": "أصدرت الصين تقريراً تتهم فيه الولايات المتحدة بإساءة استخدام إجراءات الحماية التجارية ومراقبة الصادرات وعدم الوفاء بالتزاماتها تجاه منظمة التجارة العالمية، مما أعاق الانتعاش الاقتصادي العالمي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi oil exports rose 48.9% in October, while non-oil exports fell 12% and merchandise exports rose 28.9%.",
+          "en": "China issued a report accusing the United States of abusing trade protection measures and export controls and failing to meet its World Trade Organization commitments, hindering the global economic recovery.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وقّع الرئيس الأميركي دونالد ترامب قانوناً زراعياً بنحو 1.4 تريليون دولار يتضمن تحديث برامج الدعم الزراعي ورفع حدود قروض المزارعين، ويتيح بيع البنزين المخلوط بالإيثانول بنسبة 15% على مدار العام.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump signed a farm law worth about $1.4 trillion that includes updating farm support programmes and raising farmer loan limits, and allows the year-round sale of 15% ethanol-blended gasoline.",
-          "src_en": "CNBC Arabia"
+          "ar": "رفع بنك الإمارات دبي الوطني حصته في بنك دبي الإسلامي إلى 51.4%.",
+          "src_ar": "العربية Business",
+          "en": "Emirates NBD raised its stake in Dubai Islamic Bank to 51.4%.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أعلنت الشركة العقارية السعودية توقيع اتفاقيتين مع مجموعة روشن لشراء 4 قطع أراضٍ ضمن المرحلة الثانية من مجتمع سدرة في الرياض بقيمة إجمالية 395.2 مليون ريال غير شاملة الضرائب، لتطوير 972 وحدة سكنية.",
-          "src_ar": "العربية Business",
-          "en": "The Saudi Real Estate Company announced signing two agreements with Roshn Group to buy 4 plots of land in the second phase of the Sedra community in Riyadh for a total of 395.2 million riyals excluding taxes, to develop 972 housing units.",
-          "src_en": "Al Arabiya Business"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+          "ar": "ستستحوذ شركة XRG على حصة 10.67% في مشروع براوز للغاز في أستراليا، بما يعزز محفظتها للغاز الطبيعي المسال ويستهدف الطلب المتنامي في آسيا والمحيط الهادئ.",
+          "src_ar": "غلف نيوز",
+          "en": "XRG will acquire a 10.67% stake in Australia's Browse gas project, boosting its LNG portfolio and targeting growing Asia-Pacific demand.",
+          "src_en": "Gulf News"
+        },
         {
-          "ar": "يدخل لاعب الكوارترباك في تينيسي فايزون براندون بوابة الانتقالات.",
-          "src_ar": "رويترز",
-          "en": "Tennessee quarterback Faizon Brandon is entering the transfer portal.",
-          "src_en": "Reuters"
+          "ar": "أعلنت شركة الأنابيب السعودية فوزها بعقد لمدة 15 شهراً مع أرامكو السعودية بقيمة تقدر بنحو 174 مليون ريال.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Steel Pipe announced it had won a 15-month contract with Saudi Aramco worth an estimated 174 million riyals.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "تراجعت بورصة قطر 0.3% في مستهل تعاملات آخر جلسات الأسبوع.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The Qatar Stock Exchange fell 0.3% at the start of trading in the week's final session.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
