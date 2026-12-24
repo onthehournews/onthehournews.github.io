@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-24T04:00",
+  "id": "2026-12-24T05:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أثار اعتداء مسؤول بمجلس مدينة ساقلته على مواطن ضجة واسعة، فيما أحال محافظ سوهاج الواقعة إلى التحقيق العاجل.",
-          "src_ar": "العربية مصر",
-          "en": "An assault by an official at Saqalta city council on a citizen sparked widespread outrage, while the governor of Sohag referred the incident for urgent investigation.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أصدرت وزارة الداخلية البحرينية تنبيهاً بوجود خطر ودعت المواطنين والمقيمين إلى التزام الهدوء والتوجه إلى أقرب مكان آمن، قبل أن تعلن لاحقاً زوال الخطر دون تحديد طبيعته.",
+          "src_ar": "سكاي نيوز عربية والجزيرة ورويترز",
+          "en": "Bahrain's interior ministry issued a danger warning and urged citizens and residents to stay calm and head to the nearest safe place, before later announcing that the danger had passed without specifying its nature.",
+          "src_en": "Sky News Arabia, Al Jazeera and Reuters"
         },
         {
-          "ar": "قال الرئيس الأمريكي ترمب إن الهدنة في أوكرانيا ستكون أطول توقف للقتال خلال الأعياد منذ اندلاع الحرب قبل نحو خمس سنوات، فيما أكد وزير الخارجية الأمريكي مواصلة العمل مع موسكو وكييف للتوصل إلى حل تفاوضي، وقال المبعوث الأمريكي ويتكوف إن العمل متواصل لإنهاء الحرب ووضع ترتيبات أمنية لضمان سيادة أوكرانيا.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "US President Trump said the truce in Ukraine would be the longest holiday halt to fighting since the war broke out nearly five years ago, while the US secretary of state affirmed continued work with Moscow and Kyiv toward a negotiated solution, and US envoy Witkoff said work continues to end the war and put security arrangements in place to guarantee Ukraine's sovereignty.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قالت القيادة الوسطى الأمريكية إنها تتوقع من أوكرانيا وروسيا الالتزام التام بتعهداتهما خلال وقف إطلاق النار.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "US Central Command said it expects Ukraine and Russia to fully honour their commitments during the ceasefire.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "عقدت المحكمة العليا الإسرائيلية جلسة مغلقة للنظر في الطعن على تمديد اعتقال الطبيب الفلسطيني حسام أبو صفية، وفق عائلته التي أفادت، نقلاً عن محاميه، بتدهور حالته الصحية واستمرار تعرضه للاعتداءات وحرمانه من الرعاية الطبية.",
+          "ar": "أشاد الرئيس الأمريكي دونالد ترمب بالقدرات العسكرية لبلاده ونتائج الحصار البحري على إيران، قائلاً: «لقد كنا حمقى لسنوات طويلة».",
           "src_ar": "الجزيرة",
-          "en": "Israel's Supreme Court held a closed session to consider an appeal against extending the detention of Palestinian doctor Hussam Abu Safiya, according to his family, which said, citing his lawyer, that his health had deteriorated and that he continued to face assaults and denial of medical care.",
+          "en": "US President Donald Trump praised his country's military capabilities and the results of the naval blockade on Iran, saying: \"We were fools for many long years.\"",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "هاجم رئيس البرلمان السنغالي عثمان سونكو الرئيس ديوماي فاي بسبب طريقة إدارته للموازنة وشروط الاتفاق مع صندوق النقد الدولي.",
+          "ar": "نقل موقع أكسيوس عن آيزنكوت قوله إنه اتفق مع الرئيس الأمريكي دونالد ترمب على عدم السماح لإيران بتطوير أسلحة كيميائية.",
           "src_ar": "الجزيرة",
-          "en": "Senegalese parliament speaker Ousmane Sonko attacked President Diomaye Faye over his handling of the budget and the terms of the agreement with the International Monetary Fund.",
+          "en": "Axios quoted Eisenkot as saying he had agreed with US President Donald Trump not to allow Iran to develop chemical weapons.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي في مقابلة مع موقع أكسيوس إن أوكرانيا أبلغت الإدارة الأمريكية بقيادة الرئيس دونالد ترمب باستعدادها لتمديد وقف إطلاق النار مع روسيا إلى ما بعد الثامن من يناير كانون الثاني.",
+          "src_ar": "رويترز",
+          "en": "Ukrainian President Volodymyr Zelensky said in an interview with Axios that Ukraine had told the US administration led by President Donald Trump it was ready to extend the ceasefire with Russia beyond 8 January.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال الرئيس دونالد ترمب إن الولايات المتحدة ستصبح بنهاية ولايته دولة تعتمد على نفسها اعتماداً كاملاً ولن يتمكن أحد من إيقافها، معتبراً أنها اليوم أقوى من أي وقت مضى.",
+          "src_ar": "الجزيرة",
+          "en": "President Donald Trump said the United States would by the end of his term become a fully self-reliant country that no one could stop, considering it today stronger than ever before.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "يُطرح تساؤل حول الاقتراب من عصر الشركات بلا بشر، مع حلول وكلاء رقميين مكان الموظفين وإمكانية منح الآلة صلاحيات المدير قانونياً.",
+          "src_ar": "الجزيرة",
+          "en": "A question is raised over whether the era of companies without humans is approaching, with digital agents replacing employees and the possibility of legally granting a machine a manager's powers.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تحفظ مجموعات الطفولة الذكريات وتربط الأجيال وتلهم الفضول.",
+          "src_ar": "غلف نيوز",
+          "en": "Childhood collections preserve memories, connect generations and inspire curiosity.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -48,33 +60,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رجح المدير العام للشركة التونسية للكهرباء والغاز إمكانية تسجيل عجز في الكهرباء خلال صيفي 2027 و2028.",
-          "src_ar": "الجزيرة",
-          "en": "The director general of Tunisia's electricity and gas company said a power deficit could be recorded during the summers of 2027 and 2028.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تتجه إيرادات روسيا من النفط والغاز إلى أدنى مستوى لها في ست سنوات رغم ارتفاع الأسعار.",
+          "ar": "قال وزير الخزانة الأمريكي سكوت بيسنت إن الولايات المتحدة والصين اتفقتا على تمديد اتفاق بوسان التجاري لمدة ستة أشهر حتى 10 يوليو تموز.",
           "src_ar": "رويترز",
-          "en": "Russia's oil and gas revenue is seen at a six-year low despite the price surge.",
+          "en": "US Treasury Secretary Scott Bessent said the United States and China had agreed to extend the Busan trade agreement for six months until 10 July.",
           "src_en": "Reuters"
         },
         {
-          "ar": "ارتفعت العقود الآجلة لمؤشرات الأسهم الأمريكية خلال تعاملات مساء الأربعاء، مدعومة بإعلان البيت الأبيض تمديد الهدنة التجارية بين الولايات المتحدة والصين.",
+          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الخميس على ارتفاع بنحو 0.76%، بدعم من اتفاق أميركا والصين على تمديد اتفاق بوسان التجاري لمدة 6 أشهر إضافية، وتراجع أسعار النفط.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "US stock index futures rose during Wednesday evening trading, supported by the White House announcement extending the trade truce between the United States and China.",
+          "en": "Japan's Nikkei index opened Thursday trading up about 0.76%, supported by the US-China agreement to extend the Busan trade agreement for a further 6 months and a decline in oil prices.",
           "src_en": "CNBC Arabia"
-        },
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن الصين ليست المشكلة الأكبر التي تواجهها الولايات المتحدة، بل الاحتياطي الفدرالي ورفعه المفرط لمعدلات الفائدة، داعياً إلى أدنى معدلات فائدة في العالم لخفض الديون والتكاليف بسرعة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump said China is not the biggest problem facing the United States, but rather the Federal Reserve and its excessive rate hikes, calling for the world's lowest interest rates to cut debt and costs quickly.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "استقر نمو الناتج المحلي الإجمالي الأمريكي في الربع الثالث عند 4.3% دون تعديل.",
+          "ar": "قالت ثلاثة مصادر مطلعة إن منصة البث الرياضي الخاسرة دازون، التي يقودها الملياردير البريطاني الأمريكي لين بلافاتنيك، تستكشف خيارات استراتيجية قد تشمل بيع الشركة.",
           "src_ar": "رويترز",
-          "en": "US third-quarter GDP growth was unrevised at 4.3%.",
+          "en": "Three informed sources said the loss-making sports streaming platform DAZN, led by British-American billionaire Len Blavatnik, is exploring strategic options that could include selling the company.",
           "src_en": "Reuters"
         }
       ]
