@@ -1,45 +1,33 @@
 {
-  "id": "2026-12-24T16:00",
+  "id": "2026-12-24T17:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ارتفعت حصيلة قتلى تفجير انتحاري استهدف جنازة في إقليم خيبر بختونخوا شمال غربي باكستان يوم الخميس إلى 27 قتيلاً، فيما قال حاكم الإقليم إن التحقيق جارٍ في الهجوم على موكب الجنازة قرب بيشاور.",
-          "src_ar": "الجزيرة وغلف نيوز",
-          "en": "The death toll from a suicide bombing targeting a funeral in Pakistan's northwestern Khyber Pakhtunkhwa province on Thursday rose to 27, while the provincial governor said an investigation was under way into the attack on the funeral procession near Peshawar.",
-          "src_en": "Al Jazeera and Gulf News"
+          "ar": "أكد المركز الإعلامي لمجلس الوزراء في مصر عدم صحة ما تردد بشأن اعتزام الحكومة خفض وزن رغيف الخبز البلدي المدعم من 90 إلى 70 غراماً، مؤكداً استمرار صرف الرغيف بوزنه الرسمي البالغ 90 غراماً وبسعر 20 قرشاً، بواقع 5 أرغفة يومياً لكل مواطن مقيد على بطاقة التموين، بإجمالي 150 رغيفاً شهرياً، دون تغيير في الوزن أو السعر أو الحصة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's cabinet media centre denied reports that the government intends to cut the weight of the subsidised baladi bread loaf from 90 to 70 grams, confirming the loaf will continue at its official weight of 90 grams and price of 20 piastres, at 5 loaves a day for each citizen registered on a ration card, totalling 150 loaves a month, with no change to weight, price or quota.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حذّر المدير العام لوزارة الصحة الفلسطينية في قطاع غزة الدكتور منير البرش من كارثة تهدد نحو 30 طفلاً في حاضنات مستشفى الرنتيسي، مع توقف الأكسجين.",
-          "src_ar": "الجزيرة",
-          "en": "The director general of the Palestinian health ministry in Gaza, Dr Mounir al-Bursh, warned of a disaster threatening about 30 children in incubators at Al-Rantisi Hospital, with oxygen supplies stopped.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "زار الشيخ محمد بن راشد آل مكتوم حاكم الشارقة في قصر البديع.",
+          "ar": "أصدر الشيخ محمد بن راشد آل مكتوم قانوناً بتعديل مسمى «كلية الإمام مالك للشريعة والقانون» ليصبح «جامعة الإمام مالك في دبي».",
           "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Sheikh Mohammed bin Rashid Al Maktoum visited the Ruler of Sharjah at Al Badee Palace.",
+          "en": "Sheikh Mohammed bin Rashid Al Maktoum issued a law renaming the Imam Malik College for Sharia and Law to Imam Malik University in Dubai.",
           "src_en": "Dubai Media Office"
         },
         {
-          "ar": "فُحص أكثر من 140 ألف شخص على مستوى الدولة ضمن حملة لاكتشاف ارتفاع ضغط الدم، متجاوزة هدفها بنسبة 56%، فيما تبيّن أن أكثر من نصف الحالات المكتشفة لم تكن مشخصة من قبل.",
-          "src_ar": "غلف نيوز",
-          "en": "More than 140,000 people were screened nationwide in a hypertension detection campaign, exceeding its target by 56%, with more than half of the cases detected previously undiagnosed.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "التهم حريق أجزاء من مخيم للاجئي الروهينغيا في منطقة أوخيا بمقاطعة كوكس بازار جنوب شرقي بنغلاديش، وقالت وسائل إعلام محلية نقلاً عن مسؤول في جهاز الإطفاء إن 5 فرق تعمل على احتواء الحريق، مرجحة أن يكون ناجماً عن انفجار أسطوانة غاز، دون تسجيل إصابات وفق تقارير أولية.",
-          "src_ar": "الجزيرة",
-          "en": "A fire engulfed parts of a Rohingya refugee camp in the Ukhiya area of Cox's Bazar district in southeastern Bangladesh, and local media quoted a fire official as saying five teams were working to contain the blaze, likely caused by a gas cylinder explosion, with no injuries recorded according to preliminary reports.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلنت وزيرة الزراعة الفرنسية آني جينيفار يوم الخميس خلو بلادها من إنفلونزا الطيور، مما قد يعزز صادرات الدواجن، رغم أن البلاد لا تزال معرضة لخطر تفشي المرض مجدداً.",
+          "src_ar": "رويترز العربية",
+          "en": "French Agriculture Minister Annie Genevard announced on Thursday that her country is free of avian influenza, which could boost poultry exports, although the country remains at risk of a renewed outbreak.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -48,28 +36,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تستهدف مصر توفير 48 مليار جنيه سنوياً بخفض حصة الغاز المحلي الموجه لتوليد الكهرباء بنسبة تصل إلى 8% بحلول 2030، من مستواها الحالي البالغ نحو 60%، ورفع حصة الطاقة المتجددة والنظيفة في مزيج الطاقة إلى 50% بحلول 2030 مقابل 11.5% في 2024، مع خفض الانبعاثات بنحو 14 مليون طن، بحسب البرنامج الوطني للتحول الاقتصادي 2027-2030.",
+          "ar": "اتفقت الولايات المتحدة والصين على تمديد الهدنة التجارية بينهما ستة أشهر، بتعليق الرسوم الأمريكية المرتفعة مقابل تعليق قيود تصدير المعادن النادرة.",
+          "src_ar": "الجزيرة",
+          "en": "The United States and China agreed to extend their trade truce for six months, suspending high US tariffs in exchange for suspending rare-earth export restrictions.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تستهدف الحكومة المصرية تعديل أسعار الكهرباء تدريجياً لسد الفجوة بين تكلفة الخدمة وإيرادات بيعها حتى عام 2035، بما يشمل الكهرباء الموردة للقطاع الصناعي، وتحقيق وفورات في استهلاك الطاقة تصل إلى 12% بحلول 2030، بحسب البرنامج الوطني للتحول الاقتصادي 2027-2030.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt targets saving 48 billion pounds annually by reducing the share of domestic gas directed to electricity generation by up to 8% by 2030, from its current level of about 60%, and raising the share of renewable and clean energy in the energy mix to 50% by 2030 compared with 11.5% in 2024, while cutting emissions by about 14 million tonnes, according to the National Economic Transformation Programme 2027-2030.",
+          "en": "Egypt's government aims to gradually adjust electricity prices to close the gap between the cost of the service and sales revenue by 2035, including electricity supplied to the industrial sector, and to achieve energy-consumption savings of up to 12% by 2030, according to the National Economic Transformation Programme 2027-2030.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قال محافظ البنك المركزي المصري حسن عبد الله إن تركيز البنك ينصب على استهداف التضخم وليس سعر الصرف، مستهدفاً خفض متوسط معدل التضخم إلى 7% في الربع الأخير من 2027، ثم إلى 5% لاحقاً.",
+          "ar": "تستهدف مصر تحويل البورصة إلى شركة مساهمة وطرح نسبة منها في البورصة في عام 2027، وتشكيل لجنة وزارية عليا للتفاوض بشأن مبادلة الديون الخارجية باستثمارات في أصول الدولة، ومراجعة القوانين والقرارات ذات الأثر السلبي على الصناعة والاستثمار والحياد التنافسي بحلول نهاية 2028، ضمن برنامج التحول الاقتصادي الجديد.",
+          "src_ar": "CNBC عربية",
+          "en": "Egypt aims to turn the stock exchange into a joint-stock company and offer a stake in it on the bourse in 2027, form a supreme ministerial committee to negotiate swapping external debt for investment in state assets, and review laws and decisions negatively affecting industry, investment and competitive neutrality by the end of 2028, under the new economic transformation programme.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "ذكر البنك المركزي المصري يوم الخميس أن مصر ستطرح يوم الاثنين المقبل أذون خزانة مقومة بالدولار لأجل عام بقيمة 750 مليون دولار.",
+          "src_ar": "رويترز العربية",
+          "en": "Egypt's central bank said on Thursday that Egypt will offer one-year dollar-denominated treasury bills worth $750 million next Monday.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "تعتزم مصر إنشاء لجنة تنسيق استراتيجي دائمة خلال عام 2027 لمنع ازدواجية العمل بين صندوقيها السياديين، مع إتاحة خيار الدمج أو الاستحواذ إذا دعت الحاجة، ومعالجة حالات التداخل المكتشفة خلال 90 يوماً لكل حالة، بحسب البرنامج الوطني للتحول الاقتصادي 2027-2030.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian central bank governor Hassan Abdallah said the bank's focus is on inflation targeting, not the exchange rate, targeting a reduction in average inflation to 7% in the last quarter of 2027, then to 5% later.",
+          "en": "Egypt intends to create a permanent strategic coordination committee during 2027 to prevent duplication between its two sovereign funds, with the option of merger or acquisition if needed, and to address detected overlap cases within 90 days each, according to the National Economic Transformation Programme 2027-2030.",
           "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "وقّعت سلطنة عُمان 3 اتفاقيات تمويل بقيمة إجمالية تبلغ 82.5 مليون ريال عُماني، للمساهمة في تمويل إنشاء مستشفى الفلاح بمحافظة جنوب الشرقية، وتنفيذ طريق جبل شمس بمحافظة الداخلية، ودعم المشروعات الصغيرة والمتوسطة عبر بنك التنمية.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman signed three financing agreements with a total value of 82.5 million Omani rials, to help finance the construction of Al Falah Hospital in South Al Sharqiyah governorate, the implementation of the Jabal Shams road in Al Dakhiliyah governorate, and support for small and medium enterprises through the Development Bank.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "تعتزم الحكومة اليابانية إنفاق نحو 235 مليار دولار على مدى خمس سنوات بدءاً من أبريل 2027، ضمن تحرك استثماري مشترك بين القطاعين العام والخاص حجمه تريليون دولار، في إطار استراتيجية النمو الرئيسية التي تقودها رئيسة الوزراء ساناي تاكايتشي.",
-          "src_ar": "رويترز العربية والعربية أعمال",
-          "en": "The Japanese government intends to spend about $235 billion over five years starting in April 2027, as part of a joint public-private investment drive worth one trillion dollars, under the flagship growth strategy led by Prime Minister Sanae Takaichi.",
-          "src_en": "Reuters Arabic and Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "مدّد نادي تشلسي عقد حارس مرماه البلجيكي مايك بندرز حتى عام 2033.",
+          "ar": "أعلن توتنهام هوتسبير المنافس في الدوري الإنجليزي الممتاز يوم الخميس توصله إلى اتفاق لانتقال مهاجمه البرازيلي ريتشارليسون إلى طرابزون سبور التركي، على أن ينضم اللاعب البالغ عمره 29 عاماً إلى فريقه الجديد في الأول من يناير المقبل.",
+          "src_ar": "رويترز العربية وبي إن سبورتس",
+          "en": "Premier League club Tottenham Hotspur announced on Thursday it had reached an agreement for its Brazilian striker Richarlison to move to Turkey's Trabzonspor, with the 29-year-old to join his new team on 1 January.",
+          "src_en": "Reuters Arabic and beIN Sports"
+        },
+        {
+          "ar": "أعلن الاتحاد السوري لكرة القدم فسخ عقد مدرب المنتخب الأول، الإسباني خوسيه لانا، بالتراضي.",
           "src_ar": "بي إن سبورتس",
-          "en": "Chelsea extended the contract of their Belgian goalkeeper Mike Penders until 2033.",
+          "en": "The Syrian Football Federation announced the termination by mutual consent of first-team coach Jose Lana's contract.",
           "src_en": "beIN Sports"
         }
       ]
