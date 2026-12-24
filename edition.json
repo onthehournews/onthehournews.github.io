@@ -1,39 +1,33 @@
 {
-  "id": "2026-12-24T18:00",
+  "id": "2026-12-24T19:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "لقي عاملان مصرعهما إثر انهيار الرمال عليهما داخل حفرة خلال التنقيب عن الآثار بإحدى قرى مركز الصف، فيما ألقت الأجهزة الأمنية بالجيزة القبض على 3 أشخاص لاتهامهم بالتورط في أعمال التنقيب، وتولت النيابة المختصة التحقيق.",
+          "ar": "ملأ الغبار والشوائب الهواء في القاهرة، مع انخفاض في مستوى الرؤية وحجب جزئي لأشعة الشمس.",
           "src_ar": "العربية مصر",
-          "en": "Two workers died after sand collapsed on them inside a pit during antiquities excavation in a village in Al-Saff centre, while Giza security forces arrested 3 people accused of involvement in the excavation, and the competent prosecution took over the investigation.",
+          "en": "Dust and impurities filled the air in Cairo, with reduced visibility and partial blocking of sunlight.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الرئيس الفرنسي إيمانويل ماكرون إنه تحدث إلى الرئيس الإيراني مسعود بزشكيان وجدد استنكاره للأعمال العدائية التي ترتكبها إيران ضد فرنسا، مؤكداً الالتزام بمواصلة المفاوضات برعاية وسطاء إقليميين للتوصل إلى حل دائم لأزمة الشرق الأوسط.",
-          "src_ar": "الجزيرة",
-          "en": "French President Emmanuel Macron said he spoke to Iranian President Masoud Pezeshkian and renewed his condemnation of the hostile acts Iran commits against France, affirming commitment to continuing negotiations under regional mediators to reach a lasting solution to the Middle East crisis.",
-          "src_en": "Al Jazeera"
+          "ar": "قالت قوى الأمن الداخلي السورية إن انفجاراً وقع بسيارة أجرة في منطقة المزة بدمشق، وإن الجهات المختصة طوقت الموقع.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Syria's internal security forces said an explosion occurred in a taxi in the Mazzeh area of Damascus and that the competent authorities cordoned off the site.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "زار الشيخ محمد بن راشد آل مكتوم حاكم الشارقة في قصر البديع واطمأن على صحته عقب عودته إلى أرض الوطن سالماً معافى إثر إجرائه عملية جراحية بسيطة خارج الدولة.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "Sheikh Mohammed bin Rashid Al Maktoum visited the Ruler of Sharjah at Al Badee Palace and checked on his health after his safe return home following a minor surgical operation abroad.",
-          "src_en": "Emirates News Agency (WAM)"
-        },
-        {
-          "ar": "تبادلت روسيا وأوكرانيا جثامين عشرات القتلى من جنود البلدين في عملية جرت على حدود بيلاروسيا.",
-          "src_ar": "الجزيرة",
-          "en": "Russia and Ukraine exchanged the bodies of dozens of dead soldiers from both countries in an operation on the Belarus border.",
-          "src_en": "Al Jazeera"
+          "ar": "أكدت إثيوبيا دعمها للسلام والأمن والاستقرار في السودان والتزامها بصون سيادته ووحدته.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Ethiopia affirmed its support for peace, security and stability in Sudan and its commitment to preserving its sovereignty and unity.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -42,34 +36,40 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال رئيس الوزراء المصري مصطفى مدبولي إنه لن تكون هناك زيادة في أسعار الوقود خلال يناير المقبل، وإن لجنة التسعير التلقائي للمنتجات البترولية ستجتمع في مارس 2027، مشيراً إلى أن تكلفة استيراد الغاز الطبيعي تجاوزت 25 دولاراً لكل مليون وحدة حرارية بريطانية.",
+          "ar": "سجل المستثمرون الأجانب صافي شراء بنحو 1.1 مليار دولار في أذون الخزانة المحلية المصرية بالسوق الثانوية خلال تعاملات الأسبوع الجاري، وفقاً للتقرير الأسبوعي.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Prime Minister Mostafa Madbouly said there will be no increase in fuel prices next January and that the automatic pricing committee for petroleum products will meet in March 2027, noting that the cost of importing natural gas has exceeded $25 per million British thermal units.",
+          "en": "Foreign investors recorded net purchases of about $1.1 billion in Egyptian local treasury bills on the secondary market during this week's trading, according to the weekly report.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قال رئيس الوزراء المصري مصطفى مدبولي إن مدفوعات الفوائد ستنخفض من 68% من الإيرادات حالياً إلى 43%، بما يخلق حيزاً مالياً لتنفيذ مشروعات في الصحة والتعليم والحماية الاجتماعية والإسكان والصرف الصحي، مؤكداً أن الدولة لا تنسحب من الأصول بل تنقلها إلى جهات أقدر على إدارتها.",
+          "ar": "ارتفع صافي أرباح بنوك مصر، باستثناء البنك المركزي المصري، بنحو 31% خلال أول 9 أشهر من العام الجاري، من يناير إلى سبتمبر 2026، إلى نحو 577.37 مليار جنيه، بدعم زيادة صافي الدخل من الإقراض والعمولات.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Prime Minister Mostafa Madbouly said interest payments will fall from 68% of revenues currently to 43%, creating fiscal space for projects in health, education, social protection, housing and sanitation, affirming that the state is not withdrawing from assets but transferring them to entities better able to manage them.",
+          "en": "Net profits of Egypt's banks, excluding the Central Bank of Egypt, rose by about 31% during the first 9 months of this year, from January to September 2026, to about 577.37 billion pounds, supported by increased net income from lending and commissions.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "أعلن البنك المركزي العراقي تفاهمات مع الخزانة الأمريكية لرفع قيود عن ثلاثة مصارف والسماح لها بالتعامل بالعملات الأجنبية باستثناء الدولار، ورفع سقف بطاقات الدفع إلى 10 آلاف دولار شهرياً.",
-          "src_ar": "الجزيرة",
-          "en": "Iraq's central bank announced understandings with the US Treasury to lift restrictions on three banks and allow them to deal in foreign currencies except the dollar, and to raise the payment-card ceiling to $10,000 a month.",
-          "src_en": "Al Jazeera"
+          "ar": "واصل متوسط سعر الجنيه المصري الارتفاع بنحو 0.5%، ما يعادل نحو 27 قرشاً، خلال الأسبوع الثاني على التوالي، إلى نحو 53.83 جنيه للشراء و53.93 جنيه للبيع، وفق بيانات البنك المركزي المصري.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "The average price of the Egyptian pound continued to rise by about 0.5%, equivalent to about 27 piastres, for the second consecutive week, to about 53.83 pounds for buying and 53.93 pounds for selling, according to Central Bank of Egypt data.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "استأنفت مؤسسة النفط الليبية الضخ بخط الحمادة الزاوية، بعدما تسبب إغلاقه منذ أكتوبر في فقدان أكثر من 600 ألف برميل.",
-          "src_ar": "الجزيرة",
-          "en": "Libya's National Oil Corporation resumed pumping through the Hamada-Zawiya pipeline, after its closure since October caused the loss of more than 600,000 barrels.",
-          "src_en": "Al Jazeera"
+          "ar": "انخفضت معاملات الإنتربنك بين البنوك العاملة في مصر بنحو 6% خلال الأسبوع الجاري إلى نحو 1.5 مليار دولار، مقابل نحو 1.6 مليار دولار الأسبوع الماضي.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Interbank transactions among banks operating in Egypt fell by about 6% this week to about $1.5 billion, compared with about $1.6 billion last week.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تراجعت احتياطيات روسيا الدولية 16.2 مليار دولار في أسبوع.",
+          "ar": "وقعت السعودية اتفاقية تطوير وتشغيل مطار أبها الدولي الجديد لمدة 30 عاماً.",
           "src_ar": "العربية Business",
-          "en": "Russia's international reserves fell by $16.2 billion in a week.",
+          "en": "Saudi Arabia signed an agreement to develop and operate the new Abha International Airport for 30 years.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "ارتفعت مؤشرات الأسهم الأميركية خلال تعاملات الخميس، إذ صعد مؤشر داو جونز الصناعي بنحو 0.56%، ومؤشر إس آند بي 500 بنحو 0.55%، ومؤشر ناسداك المركب بنحو 0.71%.",
+          "src_ar": "CNBC عربية",
+          "en": "US stock indices rose during Thursday's trading, with the Dow Jones Industrial Average up about 0.56%, the S&P 500 up about 0.55%, and the Nasdaq Composite up about 0.71%.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "وقع نادي الزمالك عقد إنشاء فرع له في مدينة أسيوط الجديدة.",
+          "ar": "تعادل الإسماعيلي أمام تيم إف سي 1-1 في الجولة 18 من دوري المحترفين، ليرفع الإسماعيلي رصيده إلى 16 نقطة ويظل في المركز 18، فيما رفع تيم إف سي رصيده إلى 17 نقطة في المركز 17.",
           "src_ar": "في الجول",
-          "en": "Zamalek club signed a contract to establish a branch in New Assiut City.",
+          "en": "Ismaily drew 1-1 with Team FC in round 18 of the Professional League, raising Ismaily's tally to 16 points while remaining in 18th place, while Team FC raised its tally to 17 points in 17th place.",
           "src_en": "FilGoal"
         }
       ]
