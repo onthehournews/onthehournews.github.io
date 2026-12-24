@@ -1,33 +1,39 @@
 {
-  "id": "2026-12-24T17:00",
+  "id": "2026-12-24T18:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أكد المركز الإعلامي لمجلس الوزراء في مصر عدم صحة ما تردد بشأن اعتزام الحكومة خفض وزن رغيف الخبز البلدي المدعم من 90 إلى 70 غراماً، مؤكداً استمرار صرف الرغيف بوزنه الرسمي البالغ 90 غراماً وبسعر 20 قرشاً، بواقع 5 أرغفة يومياً لكل مواطن مقيد على بطاقة التموين، بإجمالي 150 رغيفاً شهرياً، دون تغيير في الوزن أو السعر أو الحصة.",
+          "ar": "لقي عاملان مصرعهما إثر انهيار الرمال عليهما داخل حفرة خلال التنقيب عن الآثار بإحدى قرى مركز الصف، فيما ألقت الأجهزة الأمنية بالجيزة القبض على 3 أشخاص لاتهامهم بالتورط في أعمال التنقيب، وتولت النيابة المختصة التحقيق.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's cabinet media centre denied reports that the government intends to cut the weight of the subsidised baladi bread loaf from 90 to 70 grams, confirming the loaf will continue at its official weight of 90 grams and price of 20 piastres, at 5 loaves a day for each citizen registered on a ration card, totalling 150 loaves a month, with no change to weight, price or quota.",
+          "en": "Two workers died after sand collapsed on them inside a pit during antiquities excavation in a village in Al-Saff centre, while Giza security forces arrested 3 people accused of involvement in the excavation, and the competent prosecution took over the investigation.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أصدر الشيخ محمد بن راشد آل مكتوم قانوناً بتعديل مسمى «كلية الإمام مالك للشريعة والقانون» ليصبح «جامعة الإمام مالك في دبي».",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Sheikh Mohammed bin Rashid Al Maktoum issued a law renaming the Imam Malik College for Sharia and Law to Imam Malik University in Dubai.",
-          "src_en": "Dubai Media Office"
+          "ar": "قال الرئيس الفرنسي إيمانويل ماكرون إنه تحدث إلى الرئيس الإيراني مسعود بزشكيان وجدد استنكاره للأعمال العدائية التي ترتكبها إيران ضد فرنسا، مؤكداً الالتزام بمواصلة المفاوضات برعاية وسطاء إقليميين للتوصل إلى حل دائم لأزمة الشرق الأوسط.",
+          "src_ar": "الجزيرة",
+          "en": "French President Emmanuel Macron said he spoke to Iranian President Masoud Pezeshkian and renewed his condemnation of the hostile acts Iran commits against France, affirming commitment to continuing negotiations under regional mediators to reach a lasting solution to the Middle East crisis.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت وزيرة الزراعة الفرنسية آني جينيفار يوم الخميس خلو بلادها من إنفلونزا الطيور، مما قد يعزز صادرات الدواجن، رغم أن البلاد لا تزال معرضة لخطر تفشي المرض مجدداً.",
-          "src_ar": "رويترز العربية",
-          "en": "French Agriculture Minister Annie Genevard announced on Thursday that her country is free of avian influenza, which could boost poultry exports, although the country remains at risk of a renewed outbreak.",
-          "src_en": "Reuters Arabic"
+          "ar": "زار الشيخ محمد بن راشد آل مكتوم حاكم الشارقة في قصر البديع واطمأن على صحته عقب عودته إلى أرض الوطن سالماً معافى إثر إجرائه عملية جراحية بسيطة خارج الدولة.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Sheikh Mohammed bin Rashid Al Maktoum visited the Ruler of Sharjah at Al Badee Palace and checked on his health after his safe return home following a minor surgical operation abroad.",
+          "src_en": "Emirates News Agency (WAM)"
+        },
+        {
+          "ar": "تبادلت روسيا وأوكرانيا جثامين عشرات القتلى من جنود البلدين في عملية جرت على حدود بيلاروسيا.",
+          "src_ar": "الجزيرة",
+          "en": "Russia and Ukraine exchanged the bodies of dozens of dead soldiers from both countries in an operation on the Belarus border.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,34 +42,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اتفقت الولايات المتحدة والصين على تمديد الهدنة التجارية بينهما ستة أشهر، بتعليق الرسوم الأمريكية المرتفعة مقابل تعليق قيود تصدير المعادن النادرة.",
+          "ar": "قال رئيس الوزراء المصري مصطفى مدبولي إنه لن تكون هناك زيادة في أسعار الوقود خلال يناير المقبل، وإن لجنة التسعير التلقائي للمنتجات البترولية ستجتمع في مارس 2027، مشيراً إلى أن تكلفة استيراد الغاز الطبيعي تجاوزت 25 دولاراً لكل مليون وحدة حرارية بريطانية.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian Prime Minister Mostafa Madbouly said there will be no increase in fuel prices next January and that the automatic pricing committee for petroleum products will meet in March 2027, noting that the cost of importing natural gas has exceeded $25 per million British thermal units.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "قال رئيس الوزراء المصري مصطفى مدبولي إن مدفوعات الفوائد ستنخفض من 68% من الإيرادات حالياً إلى 43%، بما يخلق حيزاً مالياً لتنفيذ مشروعات في الصحة والتعليم والحماية الاجتماعية والإسكان والصرف الصحي، مؤكداً أن الدولة لا تنسحب من الأصول بل تنقلها إلى جهات أقدر على إدارتها.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egyptian Prime Minister Mostafa Madbouly said interest payments will fall from 68% of revenues currently to 43%, creating fiscal space for projects in health, education, social protection, housing and sanitation, affirming that the state is not withdrawing from assets but transferring them to entities better able to manage them.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "أعلن البنك المركزي العراقي تفاهمات مع الخزانة الأمريكية لرفع قيود عن ثلاثة مصارف والسماح لها بالتعامل بالعملات الأجنبية باستثناء الدولار، ورفع سقف بطاقات الدفع إلى 10 آلاف دولار شهرياً.",
           "src_ar": "الجزيرة",
-          "en": "The United States and China agreed to extend their trade truce for six months, suspending high US tariffs in exchange for suspending rare-earth export restrictions.",
+          "en": "Iraq's central bank announced understandings with the US Treasury to lift restrictions on three banks and allow them to deal in foreign currencies except the dollar, and to raise the payment-card ceiling to $10,000 a month.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تستهدف الحكومة المصرية تعديل أسعار الكهرباء تدريجياً لسد الفجوة بين تكلفة الخدمة وإيرادات بيعها حتى عام 2035، بما يشمل الكهرباء الموردة للقطاع الصناعي، وتحقيق وفورات في استهلاك الطاقة تصل إلى 12% بحلول 2030، بحسب البرنامج الوطني للتحول الاقتصادي 2027-2030.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's government aims to gradually adjust electricity prices to close the gap between the cost of the service and sales revenue by 2035, including electricity supplied to the industrial sector, and to achieve energy-consumption savings of up to 12% by 2030, according to the National Economic Transformation Programme 2027-2030.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "استأنفت مؤسسة النفط الليبية الضخ بخط الحمادة الزاوية، بعدما تسبب إغلاقه منذ أكتوبر في فقدان أكثر من 600 ألف برميل.",
+          "src_ar": "الجزيرة",
+          "en": "Libya's National Oil Corporation resumed pumping through the Hamada-Zawiya pipeline, after its closure since October caused the loss of more than 600,000 barrels.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تستهدف مصر تحويل البورصة إلى شركة مساهمة وطرح نسبة منها في البورصة في عام 2027، وتشكيل لجنة وزارية عليا للتفاوض بشأن مبادلة الديون الخارجية باستثمارات في أصول الدولة، ومراجعة القوانين والقرارات ذات الأثر السلبي على الصناعة والاستثمار والحياد التنافسي بحلول نهاية 2028، ضمن برنامج التحول الاقتصادي الجديد.",
-          "src_ar": "CNBC عربية",
-          "en": "Egypt aims to turn the stock exchange into a joint-stock company and offer a stake in it on the bourse in 2027, form a supreme ministerial committee to negotiate swapping external debt for investment in state assets, and review laws and decisions negatively affecting industry, investment and competitive neutrality by the end of 2028, under the new economic transformation programme.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "ذكر البنك المركزي المصري يوم الخميس أن مصر ستطرح يوم الاثنين المقبل أذون خزانة مقومة بالدولار لأجل عام بقيمة 750 مليون دولار.",
-          "src_ar": "رويترز العربية",
-          "en": "Egypt's central bank said on Thursday that Egypt will offer one-year dollar-denominated treasury bills worth $750 million next Monday.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "تعتزم مصر إنشاء لجنة تنسيق استراتيجي دائمة خلال عام 2027 لمنع ازدواجية العمل بين صندوقيها السياديين، مع إتاحة خيار الدمج أو الاستحواذ إذا دعت الحاجة، ومعالجة حالات التداخل المكتشفة خلال 90 يوماً لكل حالة، بحسب البرنامج الوطني للتحول الاقتصادي 2027-2030.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt intends to create a permanent strategic coordination committee during 2027 to prevent duplication between its two sovereign funds, with the option of merger or acquisition if needed, and to address detected overlap cases within 90 days each, according to the National Economic Transformation Programme 2027-2030.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "تراجعت احتياطيات روسيا الدولية 16.2 مليار دولار في أسبوع.",
+          "src_ar": "العربية Business",
+          "en": "Russia's international reserves fell by $16.2 billion in a week.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن توتنهام هوتسبير المنافس في الدوري الإنجليزي الممتاز يوم الخميس توصله إلى اتفاق لانتقال مهاجمه البرازيلي ريتشارليسون إلى طرابزون سبور التركي، على أن ينضم اللاعب البالغ عمره 29 عاماً إلى فريقه الجديد في الأول من يناير المقبل.",
-          "src_ar": "رويترز العربية وبي إن سبورتس",
-          "en": "Premier League club Tottenham Hotspur announced on Thursday it had reached an agreement for its Brazilian striker Richarlison to move to Turkey's Trabzonspor, with the 29-year-old to join his new team on 1 January.",
-          "src_en": "Reuters Arabic and beIN Sports"
-        },
-        {
-          "ar": "أعلن الاتحاد السوري لكرة القدم فسخ عقد مدرب المنتخب الأول، الإسباني خوسيه لانا، بالتراضي.",
-          "src_ar": "بي إن سبورتس",
-          "en": "The Syrian Football Federation announced the termination by mutual consent of first-team coach Jose Lana's contract.",
-          "src_en": "beIN Sports"
+          "ar": "وقع نادي الزمالك عقد إنشاء فرع له في مدينة أسيوط الجديدة.",
+          "src_ar": "في الجول",
+          "en": "Zamalek club signed a contract to establish a branch in New Assiut City.",
+          "src_en": "FilGoal"
         }
       ]
     }
