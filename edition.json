@@ -1,33 +1,63 @@
 {
-  "id": "2026-12-24T07:00",
+  "id": "2026-12-24T08:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ذكرت وزارة الدفاع السعودية أن الوزير الأمير خالد بن سلمان وصل إلى بكين في زيارة رسمية لبحث العلاقات الثنائية ومجالات التعاون بين البلدين.",
+          "ar": "قال وزير الخارجية الأمريكي ماركو روبيو إن وقف إطلاق نار بمناسبة عيد الميلاد دخل حيز التنفيذ بين روسيا وأوكرانيا، موفراً انفراجة تشتد الحاجة إليها لملايين الأشخاص الذين انقلبت حياتهم رأساً على عقب بسبب الحرب.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US Secretary of State Marco Rubio said a Christmas ceasefire had entered into force between Russia and Ukraine, providing much-needed relief for millions of people whose lives have been turned upside down by the war.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تنخفض درجات الحرارة إلى 6 درجات مئوية في المناطق الجبلية بالإمارات، مع بحر مضطرب ورياح نشطة، وقد ترتفع الرطوبة ليلاً مسببة تشكل الضباب الخفيف.",
+          "src_ar": "غلف نيوز",
+          "en": "Temperatures in the UAE will drop to 6°C in mountainous areas, with rough seas and fresh winds expected, and humidity may rise overnight causing mist formation.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قالت مقررة الأمم المتحدة الخاصة المعنية بالحق في الغذاء صوفيا مونسالف سواريز للجزيرة إن الوضع الإنساني يستمر في التدهور في قطاع غزة.",
+          "src_ar": "الجزيرة",
+          "en": "UN Special Rapporteur on the right to food Sofia Monsalve Suarez told Al Jazeera that the humanitarian situation continues to deteriorate in the Gaza Strip.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حذر سيناتور أمريكي شركات ميتا وغوغل وأوبن إيه آي وسبيس إكس من الانتقام من المبلغين عن المخالفات.",
           "src_ar": "رويترز",
-          "en": "Saudi Arabia's defence ministry said Minister Prince Khalid bin Salman arrived in Beijing on an official visit to discuss bilateral relations and areas of cooperation between the two countries.",
+          "en": "A US senator warned Meta, Google, OpenAI and SpaceX against whistleblower retaliation.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب لصحيفة وول ستريت جورنال إن النظام في كوبا قد يسقط بسرعة تحت وطأة الضغط الأمريكي أو قد يكون الأمر طويل الأمد.",
+          "ar": "أغلقت وزارة العدل الأمريكية التحقيق المتعلق بالحقوق المدنية الذي أعلنت عنه في يونيو بشأن سلسلة مقاهٍ صغيرة في مدينة نيويورك، بعد أن منعت هذه السلسلة دخول نائب أمريكي مؤيد لإسرائيل.",
+          "src_ar": "رويترز",
+          "en": "The US Department of Justice closed the civil rights investigation it announced in June into a small New York City coffee chain, after the chain barred entry to a pro-Israel US congressman.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "يصارع توأم عمرهما ثلاثة أشهر من أجل الحياة بعد إلقائهما من نافذة شقة بالطابق الثالث في باريس، فيما تحقق الشرطة في قضية شروع في قتل.",
+          "src_ar": "غلف نيوز",
+          "en": "Twin babies, just three months old, are fighting for their lives after being thrown from a third-floor apartment window in Paris, as police probe an attempted murder case.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "اندلعت اشتباكات بين الشرطة التشيلية ومتظاهرين أمام مقر شركة التعدين أنغلو أمريكان في العاصمة سانتياغو، خلال احتجاجات على تلوث نهر جراء تسرب مخلفات منجم للنحاس.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump told the Wall Street Journal that the regime in Cuba could fall quickly under US pressure or it could be a long-term matter.",
+          "en": "Clashes broke out between Chilean police and protesters outside the headquarters of mining company Anglo American in the capital Santiago, during protests over river pollution caused by a copper mine waste leak.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعرب الرئيس الأمريكي دونالد ترمب عن رغبته في التعاون مع الديمقراطيين والتفاوض معهم لتحقيق مصالح البلاد بدلاً من استخدام حق الفيتو ضد قراراتهم.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump expressed his desire to cooperate and negotiate with Democrats to achieve the country's interests instead of using his veto against their decisions.",
-          "src_en": "Al Jazeera"
+          "ar": "عرضت أوكرانيا لأول مرة باليه ليلة عيد الميلاد في مسرح تعرض لضربة مسيّرة روسية.",
+          "src_ar": "رويترز",
+          "en": "Ukraine premiered a Christmas Eve ballet at a theater hit by a Russian drone.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,10 +66,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قالت وزارة التجارة الصينية إن الاستثمارات الصينية المباشرة المتجهة إلى الخارج خلال الفترة من يناير إلى نوفمبر تراجعت بنسبة 3.4% على أساس سنوي، لتصل إلى 152.84 مليار دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "China's commerce ministry said Chinese outbound direct investment from January to November fell 3.4% year on year to 152.84 billion dollars.",
-          "src_en": "CNBC Arabia"
+          "ar": "قالت شركة إس كيه هاينكس إنها ستستثمر 10 مليارات دولار في الذكاء الاصطناعي وأشباه الموصلات.",
+          "src_ar": "رويترز",
+          "en": "SK Hynix said it will invest $10 billion in AI and semiconductors.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "توصل بنك كندا إلى إجماع واضح على رفع سعر الفائدة للحد من مخاطر التضخم، بحسب ما أظهرته مداولاته.",
+          "src_ar": "رويترز",
+          "en": "The Bank of Canada reached a clear consensus to raise the interest rate to reduce inflation risk, its deliberations showed.",
+          "src_en": "Reuters"
         }
       ]
     }
