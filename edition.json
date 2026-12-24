@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-25T00:00",
+  "id": "2026-12-25T01:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال متحدث حكومي عراقي إن الوفد العراقي سيزور إيران خلال يومين لإبلاغها رفض بغداد استهداف اقتصاد العراق.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "An Iraqi government spokesman said the Iraqi delegation will visit Iran within two days to inform it of Baghdad's rejection of targeting Iraq's economy.",
-          "src_en": "Sky News Arabia"
+          "ar": "انهار منزل مأهول بالسكان في ديروط بمحافظة أسيوط، وتبحث الحماية المدنية عن ناجين أسفل الأنقاض.",
+          "src_ar": "العربية مصر",
+          "en": "An inhabited house collapsed in Dayrut in Assiut governorate, and civil protection teams are searching for survivors under the rubble.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "رحّبت الإمارات بإعلان هدنة مؤقتة بين روسيا وأوكرانيا، وثمّنت جهود الرئيس الأميركي.",
-          "src_ar": "وام",
-          "en": "The UAE welcomed the announcement of a temporary truce between Russia and Ukraine and praised the efforts of the US president.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "استقبل رئيس الوزراء العراقي علي فالح الزيدي وزير الدولة بوزارة الخارجية القطرية محمد بن عبد العزيز الخليفي في بغداد، واستعرض الطرفان علاقات التعاون بين البلدين وسبل دعمها وتعزيزها وتطورات الأوضاع في المنطقة.",
+          "ar": "قال وزير الخزانة الأميركي إن قيادة الحرس الثوري الإيراني تكذب حين تدّعي أن ناقلات النفط تصطدم بألغام في مضيق هرمز.",
           "src_ar": "الجزيرة",
-          "en": "Iraqi Prime Minister Ali Faleh al-Zaidi received Qatari Minister of State for Foreign Affairs Mohammed bin Abdulaziz al-Khulaifi in Baghdad, and the two sides reviewed cooperation between the two countries, ways to support and strengthen it, and regional developments.",
+          "en": "The US Treasury secretary said the Iranian Revolutionary Guard leadership is lying when it claims oil tankers are hitting mines in the Strait of Hormuz.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترامب إنه سيقرر في الأسابيع المقبلة ما إذا كان سيشن عملاً عسكرياً ضد كوبا.",
+          "ar": "قال مكتب رئيس الوزراء الإسرائيلي إن الحكومة ملتزمة بخطة الرئيس الأميركي دونالد ترامب لقطاع غزة.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "US President Donald Trump said he will decide in the coming weeks whether to launch military action against Cuba.",
+          "en": "The Israeli prime minister's office said the government is committed to US President Donald Trump's plan for the Gaza Strip.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "نقل إعلام عراقي عن ناطق حكومي أن قوات الأمن كشفت 8 ثقوب جديدة في أنبوب نقل النفط في جرف الصخر.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Iraqi media quoted a government spokesman as saying security forces uncovered 8 new holes in the oil transport pipeline in Jurf al-Sakhr.",
-          "src_en": "Sky News Arabia"
+          "ar": "قال وزير الدفاع الإسرائيلي لصحيفة جيروزاليم بوست إن حماس ليست لديها نية حقيقية لتسليم سلاحها، وإن ما تسعى إليه هو محاولة خداع إسرائيل.",
+          "src_ar": "الجزيرة",
+          "en": "The Israeli defence minister told the Jerusalem Post that Hamas has no real intention of handing over its weapons and is trying to deceive Israel.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "سادت حالة من الغضب في لبنان بعد إحراق شجرة عيد الميلاد وسط بيروت تزامناً مع احتجاجات لحزب الله، وسط دعوات إلى عدم الانجرار وراء الفتنة ونبذ الطائفية.",
+          "src_ar": "الجزيرة",
+          "en": "Anger spread in Lebanon after a Christmas tree was burned in central Beirut during Hezbollah protests, amid calls not to be drawn into sedition and to reject sectarianism.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال مسؤول أميركي إنه لا علاقة للقوات الأميركية بانفجار الجرف شمال بابل، وأفاد موقع أكسيوس بأن واشنطن لم تشارك في استهداف مركبتين في جرف الصخر بمحافظة بابل العراقية.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "A US official said US forces had no connection to the Jurf explosion north of Babylon, and Axios reported that Washington did not take part in targeting two vehicles in Jurf al-Sakhr in Iraq's Babylon governorate.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         }
       ]
     },
@@ -48,28 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال المتحدث باسم الحكومة العراقية إن خسائر العراق من جراء استهداف ناقلات النفط بلغت 700 مليون دولار.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Iraqi government spokesman said Iraq's losses from the targeting of oil tankers reached $700 million.",
-          "src_en": "Sky News Arabia"
+          "ar": "أقرّ مجلس النواب الأردني تعديلات الضمان الاجتماعي، ورفع سن التقاعد والحد الأدنى للرواتب.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Jordan's parliament approved social security amendments, raising the retirement age and the minimum salary.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أغلقت وول ستريت على ارتفاع عشية عيد الميلاد بفضل أسهم شركات كبرى.",
+          "ar": "استحوذ مايكل بيري، الذي تنبأ بفقاعة الرهن العقاري في عام 2008، على حصة في شركة بارات ريدرو، أكبر شركات بناء المنازل في بريطانيا، وقال إنه يتوقع أن تخرج أكثر قوة من حالة الضعف التي تشهدها السوق حالياً.",
+          "src_ar": "رويترز العربية",
+          "en": "Michael Burry, who predicted the 2008 mortgage bubble, acquired a stake in Barratt Redrow, Britain's largest homebuilder, saying he expects it to emerge stronger from the market's current weakness.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "ارتفعت فائدة التمويل العقاري في أميركا إلى 7.21%.",
           "src_ar": "العربية Business",
-          "en": "Wall Street closed higher on Christmas Eve thanks to major company stocks.",
+          "en": "US mortgage rates rose to 7.21%.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "انخفض سعر نفط عُمان دولاراً أميركياً و92 سنتاً.",
-          "src_ar": "مركز الأخبار",
-          "en": "The price of Oman oil fell by one US dollar and 92 cents.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "أغلق مؤشر بورصة مسقط مرتفعاً بنسبة 0.16%.",
-          "src_ar": "مركز الأخبار",
-          "en": "The Muscat Stock Exchange index closed up 0.16%.",
-          "src_en": "News Center"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تعادل الأهلي مع سيراميكا كليوباترا بهدفين لمثلهما في الدوري المصري، وسجّل بنشرقي هدف التعادل في الدقيقة 70.",
+          "ar": "يغيب ياسر إبراهيم، لاعب الأهلي، عن مباراتي الفريق ضد الاتحاد السكندري والجونة، لطرده مباشرة أمام سيراميكا كليوباترا.",
           "src_ar": "في الجول",
-          "en": "Al Ahly drew 2-2 with Ceramica Cleopatra in the Egyptian league, with Bencharki scoring the equalizer in the 70th minute.",
+          "en": "Al Ahly player Yasser Ibrahim will miss the team's matches against Al Ittihad Alexandria and El Gouna after being sent off directly against Ceramica Cleopatra.",
           "src_en": "FilGoal"
         }
       ]
