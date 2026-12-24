@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-24T22:00",
+  "id": "2026-12-24T23:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قدّم رئيس مجلس الوزراء المصري مصطفى مدبولي، مساء الخميس، واجب العزاء في الفنان الراحل محمد منير، خلال مراسم العزاء التي أُقيمت بمسجد الشرطة بمدينة الشيخ زايد، بحضور أسرة الفقيد وعدد من رموز الفن والثقافة والإعلام.",
+          "ar": "أدانت مصر وعُمان الهجوم الإرهابي الذي وقع في إقليم خيبر بختونخوا في باكستان وأسفر عن سقوط عدد من الضحايا والمصابين، وأكدتا رفضهما جميع أشكال العنف والإرهاب والتطرف وتضامنهما الكامل مع باكستان.",
+          "src_ar": "العربية مصر ومركز الأخبار",
+          "en": "Egypt and Oman condemned the terrorist attack in Pakistan's Khyber Pakhtunkhwa province, which left a number of victims and injured, affirming their rejection of all forms of violence, terrorism and extremism and their full solidarity with Pakistan.",
+          "src_en": "Al Arabiya Egypt and News Center"
+        },
+        {
+          "ar": "قُتل خمسة أشخاص في هجوم استهدف سيارتين لكتائب حزب الله العراقي في منطقة جرف الصخر بمحافظة بابل، بعد قصف جوي استهدف السيارتين داخل المنطقة.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Five people were killed in an attack targeting two vehicles belonging to Iraq's Kataib Hezbollah in the Jurf al-Sakhr area of Babil province, after an airstrike targeted the two vehicles in the area.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "أعلن خليفة حفتر، قائد قوات شرق ليبيا (الجيش الوطني الليبي)، أنه سلّم القيادة إلى ابنه صدام حفتر، الذي اختاره مجلس النواب لهذا المنصب بناء على ترشيحه.",
+          "src_ar": "رويترز العربية وسكاي نيوز عربية",
+          "en": "Khalifa Haftar, commander of eastern Libya's forces (the Libyan National Army), announced that he had handed command to his son Saddam Haftar, whom parliament chose for the post based on his nomination.",
+          "src_en": "Reuters Arabic and Sky News Arabia"
+        },
+        {
+          "ar": "أُلقي القبض على طبيب في الفيوم بمصر، وسط اتهامات بسرقة أعضاء مرضى والسماح لطلاب الامتياز بإجراء عمليات بدعوى تدريبهم.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Prime Minister Mostafa Madbouly offered his condolences on Thursday evening for the late artist Mohamed Mounir during the condolence ceremony held at the Police Mosque in Sheikh Zayed City, in the presence of the deceased's family and a number of figures from art, culture and media.",
+          "en": "A doctor was arrested in Fayoum, Egypt, amid accusations of stealing patients' organs and allowing intern students to perform operations under the pretext of training them.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الجيش الكويتي إن الدفاعات الجوية تتصدى لهجمات طائرات مسيّرة معادية، مشيراً إلى أن دوي الانفجارات ناجم عن اعتراض منظومات الدفاع الجوي للهجمات، وذلك في ثاني بيان من نوعه يصدره الجيش هذا الأسبوع.",
-          "src_ar": "رويترز العربية والإمارات اليوم",
-          "en": "The Kuwaiti army said air defences were confronting hostile drone attacks, noting that the sound of explosions resulted from air defence systems intercepting the attacks, in the second statement of its kind issued by the army this week.",
-          "src_en": "Reuters Arabic and Emirates Today"
-        },
-        {
-          "ar": "أكد العراق استمرار حركة الملاحة البحرية رغم الهجوم على ناقلات النفط.",
-          "src_ar": "العربية Business",
-          "en": "Iraq confirmed that maritime navigation continues despite the attack on oil tankers.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "فتحت السعودية باب التسجيل للحجاج من داخل المملكة لموسم حج 2027 عبر تطبيق نسك.",
+          "ar": "افتُتح طريق بقيمة 16 مليون درهم يوفّر وصولاً آمناً ومباشراً إلى السد التاريخي والمنطقة الخضراء في العين.",
           "src_ar": "غلف نيوز",
-          "en": "Saudi Arabia opened registration for domestic pilgrims for the 2027 Hajj season via the Nusuk app.",
+          "en": "A Dh16 million road opened safe, direct access to the historic dam and green area in Al Ain.",
           "src_en": "Gulf News"
-        },
-        {
-          "ar": "قالت منظمة الصحة العالمية إن السلطات الصينية أعلنت عدم وجود صلات وبائية بين ثلاث حالات إصابة مؤكدة بمتلازمة الشرق الأوسط التنفسية (ميرس)، لكن مصدر العدوى لا يزال قيد التحقيق.",
-          "src_ar": "مركز الأخبار",
-          "en": "The World Health Organization said Chinese authorities announced there were no epidemiological links between three confirmed cases of Middle East respiratory syndrome (MERS), but the source of infection remains under investigation.",
-          "src_en": "News Center"
         }
       ]
     },
@@ -48,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "كشفت شرطة مكافحة الفساد في أوكرانيا عن تفاصيل جديدة في تحقيق بمخطط ذكرت أنه تضمن مسؤولين ورجال أعمال تربحوا من إنشاء هياكل واقية لمنشآت الطاقة، وقال مكتب مكافحة الفساد الأوكراني إن 24 عقداً بقيمة إجمالية وصلت إلى حوالي 33 مليون دولار مُنحت دون مناقصة تنافسية لبناء تلك الهياكل.",
+          "ar": "باع البنك المركزي المصري وثائق خزانة بقيمة 325 مليار جنيه، لأجل 63 يوماً، للمرة الثامنة خلال عام 2026 لصالح وزارة المالية، بمشاركة أربعة بنوك.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "The Central Bank of Egypt sold treasury documents worth 325 billion Egyptian pounds, with a 63-day term, for the eighth time during 2026 on behalf of the Ministry of Finance, with the participation of four banks.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "أفادت وزارة البترول والثروة المعدنية في مصر بأن عدد الآبار المحفورة خلال عامي 2025 و2026 وصل إلى 890 بئراً، إذ ارتفع من 408 آبار عام 2025 إلى 482 بئراً عام 2026، بزيادة 74 بئراً بنسبة 18.1%.",
           "src_ar": "CNBC عربية",
-          "en": "Ukraine's anti-corruption police revealed new details in an investigation into a scheme it said involved officials and businessmen who profited from building protective structures for energy facilities; Ukraine's anti-corruption bureau said 24 contracts with a total value of about $33 million were awarded without competitive tender to build those structures.",
+          "en": "Egypt's Ministry of Petroleum and Mineral Resources said the number of wells drilled during 2025 and 2026 reached 890, rising from 408 wells in 2025 to 482 wells in 2026, an increase of 74 wells or 18.1%.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وافق مجلس النواب الأردني على رفع الحد الأدنى للأجور.",
+          "ar": "انخفضت العقود الآجلة للخام الأميركي 36 سنتاً، أو 0.44%، إلى 80.93 دولار للبرميل عند التسوية، بعد استبعاد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري وشيك ضد إيران، مما هدّأ المخاوف من تعطل إمدادات النفط من الشرق الأوسط.",
+          "src_ar": "CNBC عربية",
+          "en": "US crude futures fell 36 cents, or 0.44%, to $80.93 a barrel at settlement, after US President Donald Trump ruled out imminent military action against Iran, easing fears of disruption to Middle East oil supplies.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قال الرئيس الأميركي دونالد ترامب إنه لن يستخدم حق النقض (الفيتو) ضد مشروع قانون تقييد صادرات الرقائق الإلكترونية.",
           "src_ar": "العربية Business",
-          "en": "Jordan's House of Representatives approved raising the minimum wage.",
+          "en": "US President Donald Trump said he would not use his veto against a bill restricting electronic chip exports.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "تحولت أسعار الذهب نحو الارتفاع خلال تعاملات الخميس، مع توقف صعود الدولار، رغم أن استمرار التضخم في أميركا وتوقعات قيام الفدرالي الأميركي بمزيد من رفع الفائدة العام المقبل ألقيا بظلالهما على آفاق المعدن النفيس.",
-          "src_ar": "CNBC عربية",
-          "en": "Gold prices turned higher during Thursday's trading as the dollar's rise halted, although continued inflation in America and expectations that the US Federal Reserve will raise interest rates further next year cast a shadow over the precious metal's prospects.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز الاتحاد السكندري على زد بثنائية سجلها وحيد وتوني في الدوري المصري، في مباراة توقفت لحوالي 32 دقيقة.",
+          "ar": "تقدّم سيراميكا كليوباترا على الأهلي بهدفين دون رد في الدوري المصري، وسجّل جراديشار الهدف الثاني في الدقيقة 29 بعد مهارة فردية من أحمد رمضان.",
           "src_ar": "في الجول",
-          "en": "Al Ittihad of Alexandria beat ZED with two goals scored by Wahid and Tony in the Egyptian league, in a match that was stopped for about 32 minutes.",
+          "en": "Ceramica Cleopatra led Al Ahly by two goals to nil in the Egyptian league, with Gradisar scoring the second goal in the 29th minute after individual skill from Ahmed Ramadan.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "تغلّب النصر على خورفكان بثلاثة أهداف مقابل هدف، وفاز العين على الشارقة بهدفين مقابل هدف، ضمن منافسات دوري أدنوك للمحترفين.",
-          "src_ar": "وام",
-          "en": "Al Nasr beat Khorfakkan by three goals to one, and Al Ain beat Sharjah by two goals to one, in the ADNOC Pro League.",
-          "src_en": "WAM"
         }
       ]
     }
