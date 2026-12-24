@@ -1,44 +1,50 @@
 {
-  "id": "2026-12-24T11:00",
+  "id": "2026-12-24T12:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حذّرت الإمارات مواطنيها في ولايات أميركية من أمطار وفيضانات متوقعة.",
+          "ar": "أعلن المتحدث باسم الجيش الإسرائيلي اغتيال مؤمن عبد الفتاح عبد الله أبو مهادي، قائد سرية في حركة حماس.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The Israeli army spokesman announced the assassination of Moamen Abdel Fattah Abdullah Abu Mahadi, a company commander in Hamas.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "توقعت هيئة الأرصاد الجوية في مصر استمرار ارتفاع درجات الحرارة اليوم الخميس، مع عظمى 28 درجة وصغرى 16 درجة في القاهرة، وحذّرت من شبورة مائية كثيفة غداً الجمعة على طرق مؤدية من شمال البلاد وإليه وحتى القاهرة الكبرى ووسط سيناء وشمال الصعيد.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Meteorological Authority forecast continued high temperatures on Thursday, with a high of 28 degrees and a low of 16 degrees in Cairo, and warned of dense water fog on Friday on roads to and from the north of the country, Greater Cairo, central Sinai and northern Upper Egypt.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "أصدر رئيس الدولة، بصفته حاكماً لإمارة أبوظبي، مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني.",
           "src_ar": "الإمارات اليوم",
-          "en": "The UAE warned its citizens in US states of expected rain and floods.",
+          "en": "The UAE President, in his capacity as Ruler of Abu Dhabi, issued an Emiri decree establishing the Abu Dhabi Urban Planning Council.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "قال المتحدث باسم مستشفى شهداء الأقصى خليل الدقران إن قطاع غزة بحاجة ماسة إلى وقود للمولدات ومستلزمات طبية أساسية، وإن إدخال المستلزمات الحيوية للمستشفيات ما يزال ممنوعاً.",
+          "ar": "أعلن حزب الله تعليق كل التحركات الشعبية بمناسبة الميلاد يومي الخميس والجمعة، على أن تُستأنف بعد المناسبة.",
           "src_ar": "الجزيرة",
-          "en": "Al-Aqsa Martyrs Hospital spokesman Khalil al-Daqran said Gaza urgently needs generator fuel and basic medical supplies, and that vital supplies for hospitals are still being blocked.",
+          "en": "Hezbollah announced it was suspending all popular movements for Christmas on Thursday and Friday, to resume after the occasion.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أطلقت الصين عمليات إنفاذ بحري شرق تايوان.",
+          "ar": "أطلقت شرطة سنغافورة النار على سائق حافلة فقتلته، بعد إصابة 21 شخصاً بسبب قيادة خطرة.",
           "src_ar": "رويترز",
-          "en": "China launched maritime enforcement operations east of Taiwan.",
+          "en": "Singapore police shot dead a bus driver after 21 people were injured by dangerous driving.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قال الأمين العام للأمم المتحدة إن مليون شخص في مدينة تعز اليمنية محاصرون فعلياً بسبب القتال.",
-          "src_ar": "الجزيرة",
-          "en": "The UN Secretary-General said one million people in Yemen's Taiz are effectively besieged because of the fighting.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "عيّن الديمقراطيون في مجلس النواب الأميركي محامياً رئيسياً جديداً لمواجهة ما وصفوه بإساءة الرئيس دونالد ترامب استخدام السلطة.",
+          "ar": "أمر ملك ماليزيا الوزراء الذين استقالوا من الحكومة بالبقاء في مناصبهم.",
           "src_ar": "رويترز",
-          "en": "House Democrats hired a new top lawyer to take on what they call President Donald Trump's abuse of power.",
+          "en": "Malaysia's king ordered cabinet ministers who had quit to remain in government.",
           "src_en": "Reuters"
         }
       ]
@@ -48,34 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أصدرت الصين تقريراً تتهم فيه الولايات المتحدة بإساءة استخدام إجراءات الحماية التجارية ومراقبة الصادرات وعدم الوفاء بالتزاماتها تجاه منظمة التجارة العالمية، مما أعاق الانتعاش الاقتصادي العالمي.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "China issued a report accusing the United States of abusing trade protection measures and export controls and failing to meet its World Trade Organization commitments, hindering the global economic recovery.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "رفع بنك الإمارات دبي الوطني حصته في بنك دبي الإسلامي إلى 51.4%.",
+          "ar": "توعدت الصين الولايات المتحدة بإجراءات مضادة بسبب قيود رقائق الذكاء الاصطناعي.",
           "src_ar": "العربية Business",
-          "en": "Emirates NBD raised its stake in Dubai Islamic Bank to 51.4%.",
+          "en": "China threatened the United States with countermeasures over AI chip restrictions.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ستستحوذ شركة XRG على حصة 10.67% في مشروع براوز للغاز في أستراليا، بما يعزز محفظتها للغاز الطبيعي المسال ويستهدف الطلب المتنامي في آسيا والمحيط الهادئ.",
-          "src_ar": "غلف نيوز",
-          "en": "XRG will acquire a 10.67% stake in Australia's Browse gas project, boosting its LNG portfolio and targeting growing Asia-Pacific demand.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أعلنت شركة الأنابيب السعودية فوزها بعقد لمدة 15 شهراً مع أرامكو السعودية بقيمة تقدر بنحو 174 مليون ريال.",
+          "ar": "تخطط الولايات المتحدة لتوريد غاز مسال بقيمة 45 مليار دولار إلى أوروبا لتعويض الإمدادات الروسية.",
           "src_ar": "العربية Business",
-          "en": "Saudi Steel Pipe announced it had won a 15-month contract with Saudi Aramco worth an estimated 174 million riyals.",
+          "en": "The United States plans to supply $45 billion worth of liquefied natural gas to Europe to replace Russian supplies.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "تراجعت بورصة قطر 0.3% في مستهل تعاملات آخر جلسات الأسبوع.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Qatar Stock Exchange fell 0.3% at the start of trading in the week's final session.",
-          "src_en": "CNBC Arabia"
+          "ar": "انضم وزير التجارة والصناعة المصري الأسبق رشيد محمد رشيد إلى مجلس إدارة شركة «الدوحة للاستثمار»، الذراع الاستثمارية الجديدة لصندوق قطر السيادي والمملوكة لجهاز قطر للاستثمار.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Former Egyptian trade and industry minister Rachid Mohamed Rachid joined the board of Doha Investment, the new investment arm of Qatar's sovereign wealth fund, owned by the Qatar Investment Authority.",
+          "src_en": "Asharq Bloomberg Egypt"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "نُقل لاعب أوريغون ستيت أيه جيه نيوبيري إلى المستشفى بعد إخراجه على نقالة.",
+          "src_ar": "رويترز",
+          "en": "Oregon State running back AJ Newberry was carted off and taken to hospital.",
+          "src_en": "Reuters"
         }
       ]
     }
