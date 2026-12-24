@@ -1,57 +1,45 @@
 {
-  "id": "2026-12-24T05:00",
+  "id": "2026-12-24T06:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أصدرت وزارة الداخلية البحرينية تنبيهاً بوجود خطر ودعت المواطنين والمقيمين إلى التزام الهدوء والتوجه إلى أقرب مكان آمن، قبل أن تعلن لاحقاً زوال الخطر دون تحديد طبيعته.",
-          "src_ar": "سكاي نيوز عربية والجزيرة ورويترز",
-          "en": "Bahrain's interior ministry issued a danger warning and urged citizens and residents to stay calm and head to the nearest safe place, before later announcing that the danger had passed without specifying its nature.",
-          "src_en": "Sky News Arabia, Al Jazeera and Reuters"
+          "ar": "أعلن المتحدث باسم قوات التحالف في اليمن اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون باتجاه شرق السعودية، وسقوط شظايا الاعتراض دون وقوع إصابات.",
+          "src_ar": "سي إن بي سي عربية والجزيرة وسكاي نيوز عربية",
+          "en": "The spokesman for the coalition forces in Yemen announced the interception and destruction of a ballistic missile launched by the Houthis toward eastern Saudi Arabia, with interception debris falling and no injuries.",
+          "src_en": "CNBC Arabia, Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "أشاد الرئيس الأمريكي دونالد ترمب بالقدرات العسكرية لبلاده ونتائج الحصار البحري على إيران، قائلاً: «لقد كنا حمقى لسنوات طويلة».",
+          "ar": "وجّه الرئيس الأمريكي دونالد ترمب تحذيراً إلى إيران قائلاً: «آمل أن تحسن التصرف وإلا فسنجهز عليها».",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump praised his country's military capabilities and the results of the naval blockade on Iran, saying: \"We were fools for many long years.\"",
+          "en": "US President Donald Trump issued a warning to Iran, saying: \"I hope it behaves well, otherwise we will finish it off.\"",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقل موقع أكسيوس عن آيزنكوت قوله إنه اتفق مع الرئيس الأمريكي دونالد ترمب على عدم السماح لإيران بتطوير أسلحة كيميائية.",
+          "ar": "انتقد الرئيس الأمريكي دونالد ترمب الدول التي تستفيد من الحماية العسكرية الأمريكية بينما تشتري المنتجات الزراعية والعسكرية من دول أخرى.",
           "src_ar": "الجزيرة",
-          "en": "Axios quoted Eisenkot as saying he had agreed with US President Donald Trump not to allow Iran to develop chemical weapons.",
+          "en": "US President Donald Trump criticised countries that benefit from US military protection while buying agricultural and military products from other countries.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي في مقابلة مع موقع أكسيوس إن أوكرانيا أبلغت الإدارة الأمريكية بقيادة الرئيس دونالد ترمب باستعدادها لتمديد وقف إطلاق النار مع روسيا إلى ما بعد الثامن من يناير كانون الثاني.",
-          "src_ar": "رويترز",
-          "en": "Ukrainian President Volodymyr Zelensky said in an interview with Axios that Ukraine had told the US administration led by President Donald Trump it was ready to extend the ceasefire with Russia beyond 8 January.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قال الرئيس دونالد ترمب إن الولايات المتحدة ستصبح بنهاية ولايته دولة تعتمد على نفسها اعتماداً كاملاً ولن يتمكن أحد من إيقافها، معتبراً أنها اليوم أقوى من أي وقت مضى.",
+          "ar": "قال والي كسلا رشاد عبد الحميد إن الجيش السوداني سيتصدى لأي عدوان أو تمرد يستهدف القضارف، وإن ولايتي كسلا والبحر الأحمر جاهزتان لدعمها وإسنادها.",
           "src_ar": "الجزيرة",
-          "en": "President Donald Trump said the United States would by the end of his term become a fully self-reliant country that no one could stop, considering it today stronger than ever before.",
+          "en": "Kassala governor Rashad Abdel Hamid said the Sudanese army would confront any aggression or rebellion targeting Gedaref, and that Kassala and Red Sea states were ready to support and back it.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "يُطرح تساؤل حول الاقتراب من عصر الشركات بلا بشر، مع حلول وكلاء رقميين مكان الموظفين وإمكانية منح الآلة صلاحيات المدير قانونياً.",
+          "ar": "أدت كاثرين بولارد اليمين الرسمية عقب تعيينها من قبل الجمعية العامة للأمم المتحدة أمينة عامة مؤقتة للمنظمة، لفترة ولاية تبدأ في الأول من يناير وتنتهي في 28 فبراير 2027.",
           "src_ar": "الجزيرة",
-          "en": "A question is raised over whether the era of companies without humans is approaching, with digital agents replacing employees and the possibility of legally granting a machine a manager's powers.",
+          "en": "Catherine Pollard took the official oath after being appointed by the UN General Assembly as interim secretary-general of the organisation, for a term beginning on 1 January and ending on 28 February 2027.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تحفظ مجموعات الطفولة الذكريات وتربط الأجيال وتلهم الفضول.",
-          "src_ar": "غلف نيوز",
-          "en": "Childhood collections preserve memories, connect generations and inspire curiosity.",
-          "src_en": "Gulf News"
         }
       ]
     },
@@ -60,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال وزير الخزانة الأمريكي سكوت بيسنت إن الولايات المتحدة والصين اتفقتا على تمديد اتفاق بوسان التجاري لمدة ستة أشهر حتى 10 يوليو تموز.",
-          "src_ar": "رويترز",
-          "en": "US Treasury Secretary Scott Bessent said the United States and China had agreed to extend the Busan trade agreement for six months until 10 July.",
-          "src_en": "Reuters"
+          "ar": "وافقت شركة وودسايد إنرجي الأسترالية على بيع حصة تبلغ 10.67% في مشروع براوز المشترك إلى إحدى الشركات التابعة لإكس.آر.جي، الذراع الاستثمارية لشركة أدنوك، مقابل مبلغ أساسي قدره 225 مليون دولار.",
+          "src_ar": "سي إن بي سي عربية ورويترز",
+          "en": "Australian company Woodside Energy agreed to sell a 10.67% stake in the Browse joint project to a subsidiary of XRG, ADNOC's investment arm, for a base amount of 225 million dollars.",
+          "src_en": "CNBC Arabia and Reuters"
         },
         {
-          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الخميس على ارتفاع بنحو 0.76%، بدعم من اتفاق أميركا والصين على تمديد اتفاق بوسان التجاري لمدة 6 أشهر إضافية، وتراجع أسعار النفط.",
+          "ar": "أصدرت وزارة التجارة الصينية تقريراً حول وفاء الولايات المتحدة بالتزاماتها تجاه منظمة التجارة العالمية في عام 2026، يهدف إلى حث الولايات المتحدة على الوفاء بالتزاماتها والالتزام بالقواعد والعودة فعلياً إلى نظام تجاري متعدد الأطراف يتسم بالانفتاح ويقوم على القواعد، وقالت الوزارة إنها ستواصل مراقبة مدى امتثال الولايات المتحدة لالتزاماتها عن كثب.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's Nikkei index opened Thursday trading up about 0.76%, supported by the US-China agreement to extend the Busan trade agreement for a further 6 months and a decline in oil prices.",
+          "en": "China's commerce ministry issued a report on the United States' fulfilment of its commitments to the World Trade Organization in 2026, aimed at urging the United States to fulfil its commitments, abide by the rules and effectively return to an open, rules-based multilateral trading system, and the ministry said it would continue to closely monitor US compliance with its commitments.",
           "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+        },
         {
-          "ar": "قالت ثلاثة مصادر مطلعة إن منصة البث الرياضي الخاسرة دازون، التي يقودها الملياردير البريطاني الأمريكي لين بلافاتنيك، تستكشف خيارات استراتيجية قد تشمل بيع الشركة.",
-          "src_ar": "رويترز",
-          "en": "Three informed sources said the loss-making sports streaming platform DAZN, led by British-American billionaire Len Blavatnik, is exploring strategic options that could include selling the company.",
-          "src_en": "Reuters"
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن أكبر مشكلة لدى الولايات المتحدة ليست الصين، بل الاحتياطي الفيدرالي وزياداته في أسعار الفائدة التي وصفها بالسخيفة.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said the United States' biggest problem is not China, but the Federal Reserve and its interest-rate increases, which he described as ridiculous.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
