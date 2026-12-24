@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-25T02:00",
+  "id": "2026-12-25T03:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أدانت مصر حادث التفجير الذي وقع في حي المزة بالعاصمة السورية دمشق، وأسفر عن سقوط عدد من الضحايا والمصابين، وأكدت الخارجية المصرية رفض مصر الكامل لكافة أشكال العنف والإرهاب التي تستهدف زعزعة الأمن والاستقرار في سوريا، وجددت موقفها الثابت الداعم لوحدة سوريا.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt condemned the explosion in the Mezzeh district of the Syrian capital Damascus, which left a number of victims and injured, and the Egyptian foreign ministry affirmed Egypt's complete rejection of all forms of violence and terrorism aimed at undermining security and stability in Syria, renewing its firm position supporting Syria's unity.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أعلنت مؤسسة الإمارات للخدمات الصحية نظاماً جديداً لتوحيد صرف الأدوية المكررة في الصيدليات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Emirates Health Services announced a new system to unify the dispensing of repeat medicines in pharmacies.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "طالبت كييف وحلفاؤها بهدنة متواصلة بين روسيا وأوكرانيا خلال فترة الأعياد، فيما تتمسك موسكو بالهدن على دفعات.",
+          "ar": "قال الرئيس الأميركي دونالد ترامب إن على الإيرانيين أن يحسنوا التصرف وإلا فلن يبقوا طويلاً، مضيفاً أن الولايات المتحدة تسيطر على النفط في إيران وعلى مضيق هرمز وعلى كل شيء في إيران.",
           "src_ar": "الجزيرة",
-          "en": "Kyiv and its allies called for a continuous truce between Russia and Ukraine during the holiday period, while Moscow insists on truces in stages.",
+          "en": "US President Donald Trump said Iranians must behave well or they will not remain long, adding that the United States controls oil in Iran, the Strait of Hormuz and everything in Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلن رئيس حكومة الوحدة الوطنية الليبية عبد الحميد الدبيبة افتتاح مطار طرابلس الدولي واستئناف تشغيله بعد توقف دام 12 عاماً إثر اشتباكات مسلحة أدت إلى تدمير مرافقه.",
+          "ar": "قال المبعوث الأميركي إلى العراق إن واشنطن تدعم سيادة العراق لكن آخرين يعملون على إثارة الاضطراب والبلبلة، ودعا إلى النظر إلى أحداث اليوم قرب جرف النصر في سياق إثارة الاضطرابات.",
           "src_ar": "الجزيرة",
-          "en": "Libya's Government of National Unity prime minister Abdul Hamid Dbeibeh announced the opening of Tripoli International Airport and the resumption of its operations after a 12-year halt following armed clashes that destroyed its facilities.",
+          "en": "The US envoy to Iraq said Washington supports Iraq's sovereignty but others are working to stir unrest and confusion, and called for today's events near Jurf al-Nasr to be viewed in the context of stirring disturbances.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الإعلام الأمني العراقي إن ما يتم تداوله عن استهداف الجرف لا يعدو كونه مقاطع فيديو مجهولة المصدر وغير صحيحة.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "Iraqi security media said that what is being circulated about the targeting of Jurf is nothing more than video clips of unknown source and is untrue.",
-          "src_en": "Al Jazeera Breaking"
+          "ar": "سلّم خليفة حفتر في ليبيا القيادة رسمياً إلى ابنه، بما يعزز قبضة عائلته على السلطة.",
+          "src_ar": "رويترز",
+          "en": "Libya's Khalifa Haftar formally handed command to his son, consolidating his family's grip on power.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قالت الحكومة العراقية إن استهداف الناقلات النفطية في المياه الإقليمية العراقية انطلق من خارج البلاد وليس من داخلها.",
+          "ar": "أفاد تقرير رسمي بأن مرض الحصبة أودى بحياة 111 طفلاً وأصاب الآلاف في جنوب اليمن وشرقه خلال العام الجاري.",
+          "src_ar": "رويترز العربية",
+          "en": "An official report said measles killed 111 children and infected thousands in southern and eastern Yemen this year.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أكد الرئيس الجزائري عبد المجيد تبون أن الحوار مع الأحزاب يهدف إلى ترسيخ الديمقراطية التشاركية وتعزيز التشاور لتمكين جبهة وطنية قوية داخلياً وخارجياً.",
           "src_ar": "الجزيرة",
-          "en": "The Iraqi government said the targeting of oil tankers in Iraqi territorial waters was launched from outside the country, not from inside it.",
+          "en": "Algerian President Abdelmadjid Tebboune affirmed that dialogue with parties aims to entrench participatory democracy and strengthen consultation to enable a strong national front internally and externally.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حذّرت شركة فورد من أن تسرب غاز مرتبطاً بوفاة شخصين في سيارتي برونكو وإسكيب الرياضيتين متعددتي الاستخدامات يمكن أن يحدث أيضاً أثناء الحركة.",
+          "src_ar": "رويترز",
+          "en": "Ford warned that a gas leak tied to two deaths in Bronco and Escape SUVs can also occur while moving.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,10 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "طعن العشرات ممن رفعوا دعاوى قضائية في الولايات المتحدة على شركة باير، لتسبب مبيدها للأعشاب راوند أب في إصابتهم بالسرطان، على قرار محكمة بقبول تسوية قدمتها الشركة بقيمة 7.25 مليار دولار.",
-          "src_ar": "رويترز العربية",
-          "en": "Dozens of plaintiffs who sued Bayer in the United States, claiming its Roundup weedkiller caused their cancer, appealed a court decision accepting a settlement offered by the company worth 7.25 billion dollars.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال وزير السياحة والآثار المصري شريف فتحي إن مصر تمتلك مقومات لاستقبال أكثر من 30 مليون سائح سنوياً.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Minister of Tourism and Antiquities Sherif Fathy said Egypt has the potential to receive more than 30 million tourists annually.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "وافقت الهند على نموذج جديد لمعاهدات الاستثمار بفترة أقصر لتسوية المنازعات المحلية، وفقاً لمصدر.",
+          "src_ar": "رويترز",
+          "en": "India approved a new investment treaty model with a shorter local dispute resolution period, a source said.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "ستستحوذ شركة أريس على الوحدات العامة لشركة إكس بي إل آر إنفراستراكتشر مقابل نحو مليار دولار.",
+          "src_ar": "رويترز",
+          "en": "Ares will acquire XPLR Infrastructure's public units for about $1 billion.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -66,22 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "اعتذر سامي قمصان للجماهير عن النتيجة التي انتهت بها المباراة.",
+          "ar": "قال محمد بسام، تعليقاً على مشاجرته مع ياسر إبراهيم: «أتمنى أن تتم محاسبة الجميع، كل على قدر خطئه».",
           "src_ar": "في الجول",
-          "en": "Sami Qomsan apologised to the fans for the result the match ended with.",
+          "en": "Mohamed Bassam, commenting on his altercation with Yasser Ibrahim, said: \"I hope everyone is held accountable, each according to his mistake.\"",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "قال مدرب العين فلاديمير إن الحظ حالف فريقه بحصد نقاط الشارقة، وإن لاعبيه شعروا بالخوف دون مبرر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Al Ain coach Vladimir said luck was on his team's side in taking the points against Sharjah, and that his players felt unjustified fear.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال البريطاني جاك دريبر عبر وسائل التواصل الاجتماعي إنه سيغيب عن بطولة أستراليا المفتوحة للتنس، في ظل مواصلة تعافيه من مشكلات الإصابة التي يعاني منها منذ فترة طويلة، على أن يبدأ موسمه بدلاً من ذلك في أوروبا الشهر المقبل.",
-          "src_ar": "رويترز العربية",
-          "en": "Britain's Jack Draper said on social media he will miss the Australian Open tennis tournament as he continues recovering from long-standing injury problems, and will instead start his season in Europe next month.",
-          "src_en": "Reuters Arabic"
         }
       ]
     }
