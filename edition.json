@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-24T21:00",
+  "id": "2026-12-24T22:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الإيراني في اتصال مع الرئيس الفرنسي إيمانويل ماكرون إن إيران لا تسعى إلى الحرب، وتعتقد أنها لا تصب في مصلحة أي دولة في المنطقة، مؤكداً أنه لا يمكن إجراء حوار بنّاء في ظل حالة اللاحرب واللاسلم وأجواء الضغط وانعدام الثقة، ودعم بلاده كل المبادرات الرامية إلى تحقيق السلام والاستقرار في لبنان واليمن.",
-          "src_ar": "الجزيرة",
-          "en": "The Iranian president told French President Emmanuel Macron in a call that Iran does not seek war and believes it is not in the interest of any country in the region, saying constructive dialogue is impossible amid a state of neither war nor peace and an atmosphere of pressure and mistrust, and affirming his country's support for all initiatives aimed at achieving peace and stability in Lebanon and Yemen.",
-          "src_en": "Al Jazeera"
+          "ar": "قدّم رئيس مجلس الوزراء المصري مصطفى مدبولي، مساء الخميس، واجب العزاء في الفنان الراحل محمد منير، خلال مراسم العزاء التي أُقيمت بمسجد الشرطة بمدينة الشيخ زايد، بحضور أسرة الفقيد وعدد من رموز الفن والثقافة والإعلام.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Prime Minister Mostafa Madbouly offered his condolences on Thursday evening for the late artist Mohamed Mounir during the condolence ceremony held at the Police Mosque in Sheikh Zayed City, in the presence of the deceased's family and a number of figures from art, culture and media.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أصدر الشيخ محمد بن راشد قانوناً بشأن جامعة الإمام مالك في دبي، على أن يسري القانون من تاريخ صدوره ويُنشر في الجريدة الرسمية.",
+          "ar": "قال الجيش الكويتي إن الدفاعات الجوية تتصدى لهجمات طائرات مسيّرة معادية، مشيراً إلى أن دوي الانفجارات ناجم عن اعتراض منظومات الدفاع الجوي للهجمات، وذلك في ثاني بيان من نوعه يصدره الجيش هذا الأسبوع.",
+          "src_ar": "رويترز العربية والإمارات اليوم",
+          "en": "The Kuwaiti army said air defences were confronting hostile drone attacks, noting that the sound of explosions resulted from air defence systems intercepting the attacks, in the second statement of its kind issued by the army this week.",
+          "src_en": "Reuters Arabic and Emirates Today"
+        },
+        {
+          "ar": "أكد العراق استمرار حركة الملاحة البحرية رغم الهجوم على ناقلات النفط.",
+          "src_ar": "العربية Business",
+          "en": "Iraq confirmed that maritime navigation continues despite the attack on oil tankers.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "فتحت السعودية باب التسجيل للحجاج من داخل المملكة لموسم حج 2027 عبر تطبيق نسك.",
           "src_ar": "غلف نيوز",
-          "en": "Sheikh Mohammed bin Rashid issued a law on Imam Malik University in Dubai; the law is effective from the date of its issuance and will be published in the Official Gazette.",
+          "en": "Saudi Arabia opened registration for domestic pilgrims for the 2027 Hajj season via the Nusuk app.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قال الرئيس الروسي فلاديمير بوتين إن وقف إطلاق النار يُحترم على نحو كامل، وإن الانتهاكات البسيطة ليست ذات أهمية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Russian President Vladimir Putin said the ceasefire is being fully respected and that minor violations are insignificant.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "اعتقلت قوات الاحتلال 13 فلسطينياً على الأقل في الضفة الغربية، خلال حملات اقتحام ودهم في عدد من المحافظات.",
-          "src_ar": "الجزيرة",
-          "en": "Occupation forces arrested at least 13 Palestinians in the West Bank during raids and incursions in several governorates.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وصلت 3 وفيات و7 مصابين إلى مشفى المواساة في دمشق عقب انفجار سيارة أجرة في منطقة المزة.",
-          "src_ar": "الجزيرة والإمارات اليوم",
-          "en": "Three dead and seven injured arrived at Al-Mouwasat Hospital in Damascus following the explosion of a taxi in the Mezzeh area.",
-          "src_en": "Al Jazeera and Emirates Today"
+          "ar": "قالت منظمة الصحة العالمية إن السلطات الصينية أعلنت عدم وجود صلات وبائية بين ثلاث حالات إصابة مؤكدة بمتلازمة الشرق الأوسط التنفسية (ميرس)، لكن مصدر العدوى لا يزال قيد التحقيق.",
+          "src_ar": "مركز الأخبار",
+          "en": "The World Health Organization said Chinese authorities announced there were no epidemiological links between three confirmed cases of Middle East respiratory syndrome (MERS), but the source of infection remains under investigation.",
+          "src_en": "News Center"
         }
       ]
     },
@@ -48,21 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أعلن رئيس الوزراء المصري مستهدفات اقتصادية للبرنامج الوطني تشمل نمواً بنسبة 7% بحلول عام 2030، وزيادة نصيب القطاع الخاص إلى 67%، مع خفض البطالة إلى 5.5%.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's prime minister announced economic targets for the national programme including 7% growth by 2030, raising the private sector's share to 67%, and reducing unemployment to 5.5%.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أعلن البنك المركزي المصري طرح أذون خزانة مقومة بالدولار بقيمة 750 مليون دولار لأجل عام، يوم الاثنين 28 ديسمبر الجاري، على أن تتم تسوية الطرح يوم الثلاثاء، ويأتي الإصدار الجديد بديلاً لأذون خزانة بقيمة 817 مليون دولار ومتوسط عائد يبلغ 3.5%.",
-          "src_ar": "العربية مصر",
-          "en": "The Central Bank of Egypt announced an offering of one-year dollar-denominated treasury bills worth $750 million on Monday 28 December, with settlement on Tuesday; the new issue replaces treasury bills worth $817 million with an average yield of 3.5%.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "واصلت أسعار النفط تراجعها خلال تعاملات الخميس، بعد أن استبعد الرئيس الأميركي دونالد ترامب تنفيذ عمل عسكري فوري ضد إيران، لتنحسر المخاوف حيال حدوث مزيد من الاضطرابات في إمدادات النفط من الشرق الأوسط.",
+          "ar": "كشفت شرطة مكافحة الفساد في أوكرانيا عن تفاصيل جديدة في تحقيق بمخطط ذكرت أنه تضمن مسؤولين ورجال أعمال تربحوا من إنشاء هياكل واقية لمنشآت الطاقة، وقال مكتب مكافحة الفساد الأوكراني إن 24 عقداً بقيمة إجمالية وصلت إلى حوالي 33 مليون دولار مُنحت دون مناقصة تنافسية لبناء تلك الهياكل.",
           "src_ar": "CNBC عربية",
-          "en": "Oil prices continued to fall during Thursday's trading after US President Donald Trump ruled out immediate military action against Iran, easing fears of further disruption to Middle East oil supplies.",
+          "en": "Ukraine's anti-corruption police revealed new details in an investigation into a scheme it said involved officials and businessmen who profited from building protective structures for energy facilities; Ukraine's anti-corruption bureau said 24 contracts with a total value of about $33 million were awarded without competitive tender to build those structures.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "وافق مجلس النواب الأردني على رفع الحد الأدنى للأجور.",
+          "src_ar": "العربية Business",
+          "en": "Jordan's House of Representatives approved raising the minimum wage.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "تحولت أسعار الذهب نحو الارتفاع خلال تعاملات الخميس، مع توقف صعود الدولار، رغم أن استمرار التضخم في أميركا وتوقعات قيام الفدرالي الأميركي بمزيد من رفع الفائدة العام المقبل ألقيا بظلالهما على آفاق المعدن النفيس.",
+          "src_ar": "CNBC عربية",
+          "en": "Gold prices turned higher during Thursday's trading as the dollar's rise halted, although continued inflation in America and expectations that the US Federal Reserve will raise interest rates further next year cast a shadow over the precious metal's prospects.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يقود سفيان بن جديدة هجوم الأهلي في تشكيل الفريق لمواجهة سيراميكا كليوباترا في الدوري المصري.",
+          "ar": "فاز الاتحاد السكندري على زد بثنائية سجلها وحيد وتوني في الدوري المصري، في مباراة توقفت لحوالي 32 دقيقة.",
           "src_ar": "في الجول",
-          "en": "Sofiane Bendjida leads Al Ahly's attack in the team's lineup to face Ceramica Cleopatra in the Egyptian league.",
+          "en": "Al Ittihad of Alexandria beat ZED with two goals scored by Wahid and Tony in the Egyptian league, in a match that was stopped for about 32 minutes.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "مدّد نادي الريان القطري عقد لاعبه البرازيلي غابرييل بيريرا حتى عام 2030.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Qatar's Al Rayyan extended Brazilian player Gabriel Pereira's contract until 2030.",
-          "src_en": "beIN Sports"
+          "ar": "تغلّب النصر على خورفكان بثلاثة أهداف مقابل هدف، وفاز العين على الشارقة بهدفين مقابل هدف، ضمن منافسات دوري أدنوك للمحترفين.",
+          "src_ar": "وام",
+          "en": "Al Nasr beat Khorfakkan by three goals to one, and Al Ain beat Sharjah by two goals to one, in the ADNOC Pro League.",
+          "src_en": "WAM"
         }
       ]
     }
