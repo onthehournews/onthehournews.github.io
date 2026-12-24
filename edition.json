@@ -1,33 +1,45 @@
 {
-  "id": "2026-12-24T19:00",
+  "id": "2026-12-24T20:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ملأ الغبار والشوائب الهواء في القاهرة، مع انخفاض في مستوى الرؤية وحجب جزئي لأشعة الشمس.",
+          "ar": "قال رئيس مجلس الوزراء المصري مصطفى مدبولي إنه لا صحة لزيادة مرتقبة في أسعار الوقود خلال شهر يناير المقبل.",
           "src_ar": "العربية مصر",
-          "en": "Dust and impurities filled the air in Cairo, with reduced visibility and partial blocking of sunlight.",
+          "en": "Egyptian Prime Minister Mostafa Madbouly said there is no truth to a planned increase in fuel prices during next January.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت قوى الأمن الداخلي السورية إن انفجاراً وقع بسيارة أجرة في منطقة المزة بدمشق، وإن الجهات المختصة طوقت الموقع.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Syria's internal security forces said an explosion occurred in a taxi in the Mazzeh area of Damascus and that the competent authorities cordoned off the site.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "زار الشيخ محمد بن راشد حاكم الشارقة في قصر البديع للاطمئنان على صحته.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Sheikh Mohammed bin Rashid visited the Ruler of Sharjah at Al Badee Palace to check on his health.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "أكدت إثيوبيا دعمها للسلام والأمن والاستقرار في السودان والتزامها بصون سيادته ووحدته.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Ethiopia affirmed its support for peace, security and stability in Sudan and its commitment to preserving its sovereignty and unity.",
-          "src_en": "Sky News Arabia"
+          "ar": "قال الكرملين إن روسيا لم تتفق إلا على ثلاث هدن خلال فترة الأعياد مع أوكرانيا، رداً على اقتراح الرئيس فولوديمير زيلينسكي تمديد وقف إطلاق النار بمناسبة أعياد الميلاد والعام الجديد.",
+          "src_ar": "رويترز العربية",
+          "en": "The Kremlin said Russia had agreed to only three truces with Ukraine during the holiday period, in response to President Volodymyr Zelensky's proposal to extend the ceasefire for Christmas and the New Year.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "حذر مدير الإغاثة الطبية في غزة من إغلاق المراكز الصحية خلال أيام إذا لم يتم إدخال قطع الغيار، مؤكداً أن غياب الاستجابة لتحسين وضع المستشفيات يهدد حياة مرضى بالوفاة.",
+          "src_ar": "الجزيرة",
+          "en": "The director of medical relief in Gaza warned that health centres could close within days if spare parts are not brought in, saying the lack of response to improve hospitals' situation threatens patients' lives.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قُتل ما لا يقل عن 19 شخصاً في تفجير استهدف جنازة في شمال غرب باكستان، بحسب الشرطة.",
+          "src_ar": "رويترز",
+          "en": "A bombing at a funeral in northwest Pakistan killed at least 19 people, police said.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -36,40 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجل المستثمرون الأجانب صافي شراء بنحو 1.1 مليار دولار في أذون الخزانة المحلية المصرية بالسوق الثانوية خلال تعاملات الأسبوع الجاري، وفقاً للتقرير الأسبوعي.",
+          "ar": "تعتزم مصر طرح حصة لا تقل عن 25% من شركة «شل أوت» في البورصة المصرية قريباً، فيما تُوقَّع العقود المنظمة لإدارة وتشغيل شركة «وطنية» بعد غد السبت، عقب الإعلان عن بيع حصة حاكمة فيها لتحالف يضم «طاقة عربية» و«السويدي كابيتال» مقابل 1.8 مليار دولار، بحسب وزير الاستثمار والتجارة الخارجية محمد فريد.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Foreign investors recorded net purchases of about $1.1 billion in Egyptian local treasury bills on the secondary market during this week's trading, according to the weekly report.",
+          "en": "Egypt plans to offer a stake of at least 25% in Chill Out on the Egyptian stock exchange soon, while contracts regulating the management and operation of Wataniya will be signed the day after tomorrow, Saturday, after the announcement of the sale of a controlling stake in it to a consortium including TAQA Arabia and Elsewedy Capital for $1.8 billion, according to Investment and Foreign Trade Minister Mohamed Farid.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "ارتفع صافي أرباح بنوك مصر، باستثناء البنك المركزي المصري، بنحو 31% خلال أول 9 أشهر من العام الجاري، من يناير إلى سبتمبر 2026، إلى نحو 577.37 مليار جنيه، بدعم زيادة صافي الدخل من الإقراض والعمولات.",
+          "ar": "تخطط الحكومة المصرية لتحويل مطار العاصمة الإدارية الجديدة إلى مطار للشحن الجوي يديره القطاع الخاص، وإنشاء مدينة متطورة للخدمات اللوجستية بالعاصمة الإدارية بالشراكة الكاملة مع القطاع الخاص، كما تخطط لإنشاء مطار إضافي للشحن الجوي في مدينة السادات الصناعية بمحافظة المنوفية.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Net profits of Egypt's banks, excluding the Central Bank of Egypt, rose by about 31% during the first 9 months of this year, from January to September 2026, to about 577.37 billion pounds, supported by increased net income from lending and commissions.",
+          "en": "The Egyptian government plans to convert the New Administrative Capital airport into an air cargo airport managed by the private sector, and to establish an advanced logistics services city in the Administrative Capital in full partnership with the private sector. It also plans to establish an additional air cargo airport in Sadat Industrial City in Menoufia Governorate.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "واصل متوسط سعر الجنيه المصري الارتفاع بنحو 0.5%، ما يعادل نحو 27 قرشاً، خلال الأسبوع الثاني على التوالي، إلى نحو 53.83 جنيه للشراء و53.93 جنيه للبيع، وفق بيانات البنك المركزي المصري.",
+          "ar": "قفزت مبيعات السيارات في مصر 26.4% خلال أول 10 أشهر من 2026 إلى 175.9 ألف سيارة، إذ ارتفعت مبيعات سيارات الركوب 23% إلى 132.4 ألف سيارة، ومبيعات الأتوبيسات 76.4% إلى 15.7 ألف أتوبيس، ومبيعات الشاحنات 30.1% إلى 27.8 ألف شاحنة، وفق تقرير مجلس معلومات سوق السيارات «أميك».",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The average price of the Egyptian pound continued to rise by about 0.5%, equivalent to about 27 piastres, for the second consecutive week, to about 53.83 pounds for buying and 53.93 pounds for selling, according to Central Bank of Egypt data.",
+          "en": "Car sales in Egypt jumped 26.4% during the first 10 months of 2026 to 175.9 thousand cars, with passenger car sales up 23% to 132.4 thousand, bus sales up 76.4% to 15.7 thousand, and truck sales up 30.1% to 27.8 thousand, according to a report by the Automotive Market Information Council (AMIC).",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "انخفضت معاملات الإنتربنك بين البنوك العاملة في مصر بنحو 6% خلال الأسبوع الجاري إلى نحو 1.5 مليار دولار، مقابل نحو 1.6 مليار دولار الأسبوع الماضي.",
+          "ar": "تستهدف مصر خفض حصة فوائد الدين من الإيرادات العامة إلى 43.1% بحلول العام المالي 2030-2031، مقابل 67.9% بنهاية العام المالي 2025-2026.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Interbank transactions among banks operating in Egypt fell by about 6% this week to about $1.5 billion, compared with about $1.6 billion last week.",
+          "en": "Egypt targets reducing debt interest as a share of public revenues to 43.1% by fiscal year 2030-2031, compared with 67.9% by the end of fiscal year 2025-2026.",
           "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "وقعت السعودية اتفاقية تطوير وتشغيل مطار أبها الدولي الجديد لمدة 30 عاماً.",
-          "src_ar": "العربية Business",
-          "en": "Saudi Arabia signed an agreement to develop and operate the new Abha International Airport for 30 years.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "ارتفعت مؤشرات الأسهم الأميركية خلال تعاملات الخميس، إذ صعد مؤشر داو جونز الصناعي بنحو 0.56%، ومؤشر إس آند بي 500 بنحو 0.55%، ومؤشر ناسداك المركب بنحو 0.71%.",
-          "src_ar": "CNBC عربية",
-          "en": "US stock indices rose during Thursday's trading, with the Dow Jones Industrial Average up about 0.56%, the S&P 500 up about 0.55%, and the Nasdaq Composite up about 0.71%.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تعادل الإسماعيلي أمام تيم إف سي 1-1 في الجولة 18 من دوري المحترفين، ليرفع الإسماعيلي رصيده إلى 16 نقطة ويظل في المركز 18، فيما رفع تيم إف سي رصيده إلى 17 نقطة في المركز 17.",
+          "ar": "توقفت مباراة زد والاتحاد السكندري في الدوري بسبب عطل في كشافات الملعب.",
           "src_ar": "في الجول",
-          "en": "Ismaily drew 1-1 with Team FC in round 18 of the Professional League, raising Ismaily's tally to 16 points while remaining in 18th place, while Team FC raised its tally to 17 points in 17th place.",
+          "en": "The league match between ZED and Al Ittihad Alexandria was stopped due to a fault in the stadium floodlights.",
           "src_en": "FilGoal"
         }
       ]
