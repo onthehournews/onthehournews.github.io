@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-24T15:00",
+  "id": "2026-12-24T16:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حذّرت وزارة الصحة والسكان في مصر من احتمالات تراجع جودة الهواء اليوم نتيجة انخفاض معدلات التهوية الجوية، بما قد يؤدي إلى تراكم الملوثات قرب سطح الأرض خاصة في الصباح الباكر والمساء، وأوصت بارتداء الكمامات وتقليل الأنشطة الخارجية غير الضرورية وغلق النوافذ.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Ministry of Health and Population warned of a possible decline in air quality today due to lower atmospheric ventilation, which could lead to pollutants accumulating near ground level especially in the early morning and evening, and recommended wearing masks, reducing unnecessary outdoor activities and closing windows.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "ارتفعت حصيلة قتلى تفجير انتحاري استهدف جنازة في إقليم خيبر بختونخوا شمال غربي باكستان يوم الخميس إلى 27 قتيلاً، فيما قال حاكم الإقليم إن التحقيق جارٍ في الهجوم على موكب الجنازة قرب بيشاور.",
+          "src_ar": "الجزيرة وغلف نيوز",
+          "en": "The death toll from a suicide bombing targeting a funeral in Pakistan's northwestern Khyber Pakhtunkhwa province on Thursday rose to 27, while the provincial governor said an investigation was under way into the attack on the funeral procession near Peshawar.",
+          "src_en": "Al Jazeera and Gulf News"
         },
         {
-          "ar": "قالت هيئة بحرية بريطانية إن المقذوف الذي استهدف ناقلة قبالة شناص في عُمان أصاب سفينة القطر، فيما أُبلغ عن وقوع إصابات دون الكشف عن عددها أو طبيعتها، ولم يُبلّغ عن أي أثر بيئي.",
-          "src_ar": "سكاي نيوز عربية وغلف نيوز",
-          "en": "A British maritime authority said the projectile that targeted a tanker off Shinas in Oman hit the tug vessel, while casualties were reported without disclosing their number or nature, and no environmental impact was reported.",
-          "src_en": "Sky News Arabia and Gulf News"
+          "ar": "حذّر المدير العام لوزارة الصحة الفلسطينية في قطاع غزة الدكتور منير البرش من كارثة تهدد نحو 30 طفلاً في حاضنات مستشفى الرنتيسي، مع توقف الأكسجين.",
+          "src_ar": "الجزيرة",
+          "en": "The director general of the Palestinian health ministry in Gaza, Dr Mounir al-Bursh, warned of a disaster threatening about 30 children in incubators at Al-Rantisi Hospital, with oxygen supplies stopped.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "يرأس الشيخ خالد بن محمد مجلساً يشرف على التطوير العمراني في أبوظبي.",
+          "ar": "زار الشيخ محمد بن راشد آل مكتوم حاكم الشارقة في قصر البديع.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Sheikh Mohammed bin Rashid Al Maktoum visited the Ruler of Sharjah at Al Badee Palace.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "فُحص أكثر من 140 ألف شخص على مستوى الدولة ضمن حملة لاكتشاف ارتفاع ضغط الدم، متجاوزة هدفها بنسبة 56%، فيما تبيّن أن أكثر من نصف الحالات المكتشفة لم تكن مشخصة من قبل.",
           "src_ar": "غلف نيوز",
-          "en": "Sheikh Khaled bin Mohamed will chair a council overseeing Abu Dhabi's urban development.",
+          "en": "More than 140,000 people were screened nationwide in a hypertension detection campaign, exceeding its target by 56%, with more than half of the cases detected previously undiagnosed.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي يوم الخميس إن أوكرانيا اقترحت تمديد أول وقف لإطلاق النار، المقرر لمدة 48 ساعة، ليشمل فترة العطلات التي تمتد أسبوعين وتنتهي في الثامن من يناير، فيما قال الكرملين إنه لا توجد أي مناقشات بشأن إقرار هدنة طويلة في أوكرانيا بدلاً من الهدن القصيرة الثلاث.",
-          "src_ar": "رويترز والجزيرة",
-          "en": "Ukrainian President Volodymyr Zelensky said on Thursday that Ukraine had proposed extending the first ceasefire, scheduled for 48 hours, to cover the two-week holiday period ending on 8 January, while the Kremlin said there were no discussions on establishing a long truce in Ukraine instead of the three short truces.",
-          "src_en": "Reuters and Al Jazeera"
-        },
-        {
-          "ar": "أعلنت المنظمة الدولية للهجرة تسجيل 433 ألفاً و528 حالة نزوح في اليمن منذ بدء التصعيد العسكري في أغسطس الماضي.",
+          "ar": "التهم حريق أجزاء من مخيم للاجئي الروهينغيا في منطقة أوخيا بمقاطعة كوكس بازار جنوب شرقي بنغلاديش، وقالت وسائل إعلام محلية نقلاً عن مسؤول في جهاز الإطفاء إن 5 فرق تعمل على احتواء الحريق، مرجحة أن يكون ناجماً عن انفجار أسطوانة غاز، دون تسجيل إصابات وفق تقارير أولية.",
           "src_ar": "الجزيرة",
-          "en": "The International Organization for Migration announced it had recorded 433,528 cases of displacement in Yemen since the start of the military escalation last August.",
+          "en": "A fire engulfed parts of a Rohingya refugee camp in the Ukhiya area of Cox's Bazar district in southeastern Bangladesh, and local media quoted a fire official as saying five teams were working to contain the blaze, likely caused by a gas cylinder explosion, with no injuries recorded according to preliminary reports.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "كشف رئيس الوزراء المصري مصطفى مدبولي، خلال إطلاق برنامج التحول الاقتصادي الوطني ضمن رؤية مصر 2030، عن مستهدفات حتى 2030 تشمل رفع معدل النمو الاقتصادي الحقيقي إلى 6.8% في العام المالي 2029-2030 مقابل 5.1% في 2025-2026، وخفض معدل التضخم إلى 7% مقابل 13.3%، وخفض معدل البطالة إلى 5.5% مقابل 5.8%.",
+          "ar": "تستهدف مصر توفير 48 مليار جنيه سنوياً بخفض حصة الغاز المحلي الموجه لتوليد الكهرباء بنسبة تصل إلى 8% بحلول 2030، من مستواها الحالي البالغ نحو 60%، ورفع حصة الطاقة المتجددة والنظيفة في مزيج الطاقة إلى 50% بحلول 2030 مقابل 11.5% في 2024، مع خفض الانبعاثات بنحو 14 مليون طن، بحسب البرنامج الوطني للتحول الاقتصادي 2027-2030.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Prime Minister Mostafa Madbouly, during the launch of the national economic transformation programme under Egypt Vision 2030, revealed targets to 2030 including raising real economic growth to 6.8% in fiscal year 2029-2030 compared with 5.1% in 2025-2026, reducing inflation to 7% compared with 13.3%, and reducing unemployment to 5.5% compared with 5.8%.",
+          "en": "Egypt targets saving 48 billion pounds annually by reducing the share of domestic gas directed to electricity generation by up to 8% by 2030, from its current level of about 60%, and raising the share of renewable and clean energy in the energy mix to 50% by 2030 compared with 11.5% in 2024, while cutting emissions by about 14 million tonnes, according to the National Economic Transformation Programme 2027-2030.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قال وزير التخطيط والتنمية الاقتصادية المصري أحمد رستم إن الحكومة تستهدف إنشاء 400 ألف وحدة سكنية لمحدودي الدخل و700 ألف وحدة لمتوسطي وفوق متوسطي الدخل حتى 2030، مع إطلاق مرحلة جديدة من مشروع «بيت الوطن» المخصص للمصريين بالخارج.",
+          "ar": "قال محافظ البنك المركزي المصري حسن عبد الله إن تركيز البنك ينصب على استهداف التضخم وليس سعر الصرف، مستهدفاً خفض متوسط معدل التضخم إلى 7% في الربع الأخير من 2027، ثم إلى 5% لاحقاً.",
           "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egyptian Minister of Planning and Economic Development Ahmed Rostom said the government targets building 400,000 housing units for low-income earners and 700,000 units for middle and above-middle income earners by 2030, with a new phase of the Beit El Watan project for Egyptians abroad to be launched.",
+          "en": "Egyptian central bank governor Hassan Abdallah said the bank's focus is on inflation targeting, not the exchange rate, targeting a reduction in average inflation to 7% in the last quarter of 2027, then to 5% later.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تعتزم وزارة الخزانة الأميركية بيع سندات بقيمة 183 مليار دولار الأسبوع المقبل.",
-          "src_ar": "العربية أعمال",
-          "en": "The US Treasury intends to sell bonds worth $183 billion next week.",
-          "src_en": "Al Arabiya Business"
+          "ar": "وقّعت سلطنة عُمان 3 اتفاقيات تمويل بقيمة إجمالية تبلغ 82.5 مليون ريال عُماني، للمساهمة في تمويل إنشاء مستشفى الفلاح بمحافظة جنوب الشرقية، وتنفيذ طريق جبل شمس بمحافظة الداخلية، ودعم المشروعات الصغيرة والمتوسطة عبر بنك التنمية.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman signed three financing agreements with a total value of 82.5 million Omani rials, to help finance the construction of Al Falah Hospital in South Al Sharqiyah governorate, the implementation of the Jabal Shams road in Al Dakhiliyah governorate, and support for small and medium enterprises through the Development Bank.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "تعتزم الحكومة اليابانية إنفاق نحو 235 مليار دولار على مدى خمس سنوات بدءاً من أبريل 2027، ضمن تحرك استثماري مشترك بين القطاعين العام والخاص حجمه تريليون دولار، في إطار استراتيجية النمو الرئيسية التي تقودها رئيسة الوزراء ساناي تاكايتشي.",
+          "src_ar": "رويترز العربية والعربية أعمال",
+          "en": "The Japanese government intends to spend about $235 billion over five years starting in April 2027, as part of a joint public-private investment drive worth one trillion dollars, under the flagship growth strategy led by Prime Minister Sanae Takaichi.",
+          "src_en": "Reuters Arabic and Al Arabiya Business"
         }
       ]
     },
@@ -72,15 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "كشف مصدر من نادي الوحدات الأردني حقيقة التفاوض مع الأهلي لضم أقطاي، مؤكداً عدم وجود مفاوضات مع الأهلي بشأنه.",
-          "src_ar": "في الجول",
-          "en": "A source from Jordan's Al-Wehdat club revealed the truth about negotiations with Al Ahly to sign Aqtay, confirming there had been no negotiations with Al Ahly over him.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "مدّد نادي الريان القطري عقد لاعبه البرتغالي ديوغو أمارو حتى عام 2031.",
+          "ar": "مدّد نادي تشلسي عقد حارس مرماه البلجيكي مايك بندرز حتى عام 2033.",
           "src_ar": "بي إن سبورتس",
-          "en": "Qatar's Al Rayyan club extended the contract of its Portuguese player Diogo Amaro until 2031.",
+          "en": "Chelsea extended the contract of their Belgian goalkeeper Mike Penders until 2033.",
           "src_en": "beIN Sports"
         }
       ]
