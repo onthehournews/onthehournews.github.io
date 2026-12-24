@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-24T12:00",
+  "id": "2026-12-24T13:00",
   "date": {
     "ar": "الخميس 24 ديسمبر 2026",
     "en": "Thursday 24 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلن المتحدث باسم الجيش الإسرائيلي اغتيال مؤمن عبد الفتاح عبد الله أبو مهادي، قائد سرية في حركة حماس.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The Israeli army spokesman announced the assassination of Moamen Abdel Fattah Abdullah Abu Mahadi, a company commander in Hamas.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "توقعت هيئة الأرصاد الجوية في مصر استمرار ارتفاع درجات الحرارة اليوم الخميس، مع عظمى 28 درجة وصغرى 16 درجة في القاهرة، وحذّرت من شبورة مائية كثيفة غداً الجمعة على طرق مؤدية من شمال البلاد وإليه وحتى القاهرة الكبرى ووسط سيناء وشمال الصعيد.",
+          "ar": "قالت وزارة الخارجية المصرية إن المساس بأمن السودان يهدد المنطقة بأسرها.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Meteorological Authority forecast continued high temperatures on Thursday, with a high of 28 degrees and a low of 16 degrees in Cairo, and warned of dense water fog on Friday on roads to and from the north of the country, Greater Cairo, central Sinai and northern Upper Egypt.",
+          "en": "Egypt's foreign ministry said that undermining Sudan's security threatens the entire region.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أصدر رئيس الدولة، بصفته حاكماً لإمارة أبوظبي، مرسوماً أميرياً بإنشاء مجلس أبوظبي للتخطيط العمراني.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE President, in his capacity as Ruler of Abu Dhabi, issued an Emiri decree establishing the Abu Dhabi Urban Planning Council.",
-          "src_en": "Emirates Today"
+          "ar": "قالت السفارة اليمنية إنها تدرس مع القاهرة الضوابط الجديدة لدخول رعاياها إلى مصر.",
+          "src_ar": "العربية مصر",
+          "en": "The Yemeni embassy said it is studying with Cairo the new controls on its nationals entering Egypt.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلن حزب الله تعليق كل التحركات الشعبية بمناسبة الميلاد يومي الخميس والجمعة، على أن تُستأنف بعد المناسبة.",
+          "ar": "أُلقي القبض على طبيب مصري بتهمة سرقة أعضاء مرضاه خلال عمليات جراحية.",
+          "src_ar": "العربية مصر",
+          "en": "An Egyptian doctor was arrested on charges of stealing his patients' organs during surgical operations.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "ذكرت هيئة عمليات التجارة البحرية البريطانية أن ناقلة تعرضت لضربة من مقذوف مجهول بينما كانت راسية بالقرب من شناص، وهي بلدة ساحلية عمانية تقع على بحر عُمان قرب الحدود مع الإمارات.",
+          "src_ar": "رويترز والجزيرة وسكاي نيوز عربية",
+          "en": "The UK Maritime Trade Operations said a tanker was hit by an unknown projectile while anchored near Shinas, an Omani coastal town on the Gulf of Oman near the border with the UAE.",
+          "src_en": "Reuters, Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "دعا قادة أوروبيون إلى وقف شامل ومتواصل لإطلاق النار في أوكرانيا حتى 8 يناير.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "European leaders called for a comprehensive and sustained ceasefire in Ukraine until 8 January.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "قالت الشرطة الباكستانية إن 13 مدنياً قُتلوا وأُصيب 15 آخرون جراء تفجير استهدف صلاة جنازة في منطقة بار قمبر خيل التابعة لمديرية بارا بإقليم خيبر بختونخوا، وحمّلت جماعة «فتنة الخوارج» (طالبان باكستان) مسؤولية التفجير.",
           "src_ar": "الجزيرة",
-          "en": "Hezbollah announced it was suspending all popular movements for Christmas on Thursday and Friday, to resume after the occasion.",
+          "en": "Pakistani police said 13 civilians were killed and 15 others injured in a bombing targeting a funeral prayer in the Bar Qambar Khel area of Bara district in Khyber Pakhtunkhwa province, and blamed the \"Fitna al-Khawarij\" group (Pakistani Taliban) for the bombing.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أطلقت شرطة سنغافورة النار على سائق حافلة فقتلته، بعد إصابة 21 شخصاً بسبب قيادة خطرة.",
-          "src_ar": "رويترز",
-          "en": "Singapore police shot dead a bus driver after 21 people were injured by dangerous driving.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أمر ملك ماليزيا الوزراء الذين استقالوا من الحكومة بالبقاء في مناصبهم.",
-          "src_ar": "رويترز",
-          "en": "Malaysia's king ordered cabinet ministers who had quit to remain in government.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "توعدت الصين الولايات المتحدة بإجراءات مضادة بسبب قيود رقائق الذكاء الاصطناعي.",
-          "src_ar": "العربية Business",
-          "en": "China threatened the United States with countermeasures over AI chip restrictions.",
-          "src_en": "Al Arabiya Business"
+          "ar": "غيّرت الحكومة المصرية آلية توريد الأسمدة المدعمة، لتشتري الكميات المخصصة لمنظومة الدعم من المصانع بأسعار التصدير بدلاً من آلية التوريد السابقة.",
+          "src_ar": "العربية مصر",
+          "en": "The Egyptian government changed the mechanism for supplying subsidised fertilisers, buying the quantities allocated to the subsidy system from factories at export prices instead of the previous supply mechanism.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تخطط الولايات المتحدة لتوريد غاز مسال بقيمة 45 مليار دولار إلى أوروبا لتعويض الإمدادات الروسية.",
-          "src_ar": "العربية Business",
-          "en": "The United States plans to supply $45 billion worth of liquefied natural gas to Europe to replace Russian supplies.",
-          "src_en": "Al Arabiya Business"
+          "ar": "ارتفعت أسعار الذهب خلال تعاملات اليوم الخميس مع توقف صعود الدولار، إذ صعدت العقود الآجلة للذهب بنحو 1.4% إلى 3667.30 دولار للأونصة، وارتفع سعر الذهب في المعاملات الفورية 1.4% إلى 3655.59 دولار للأونصة.",
+          "src_ar": "CNBC عربية",
+          "en": "Gold prices rose in Thursday trading as the dollar's rise halted, with gold futures up about 1.4% to $3,667.30 an ounce and spot gold up 1.4% to $3,655.59 an ounce.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "انضم وزير التجارة والصناعة المصري الأسبق رشيد محمد رشيد إلى مجلس إدارة شركة «الدوحة للاستثمار»، الذراع الاستثمارية الجديدة لصندوق قطر السيادي والمملوكة لجهاز قطر للاستثمار.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Former Egyptian trade and industry minister Rachid Mohamed Rachid joined the board of Doha Investment, the new investment arm of Qatar's sovereign wealth fund, owned by the Qatar Investment Authority.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أصدرت الصين تقريراً يوم الخميس يفيد بأن الولايات المتحدة أساءت استخدام إجراءات الحماية التجارية ومراقبة الصادرات هذا العام، ولم تفِ بالتزاماتها تجاه منظمة التجارة العالمية، مما أعاق الانتعاش الاقتصادي العالمي.",
+          "src_ar": "رويترز",
+          "en": "China issued a report on Thursday saying the United States had abused trade protection measures and export controls this year and failed to meet its World Trade Organization commitments, hindering the global economic recovery.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "نُقل لاعب أوريغون ستيت أيه جيه نيوبيري إلى المستشفى بعد إخراجه على نقالة.",
-          "src_ar": "رويترز",
-          "en": "Oregon State running back AJ Newberry was carted off and taken to hospital.",
-          "src_en": "Reuters"
+          "ar": "توفي التونسي أنيس الونيفي، أول أفريقي يتوج بطلاً للعالم في الجودو.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Tunisian Anis Lounifi, the first African to be crowned world judo champion, has died.",
+          "src_en": "Emirates Today"
         }
       ]
     }
