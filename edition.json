@@ -1,63 +1,57 @@
 {
-  "id": "2026-12-26T01:00",
+  "id": "2026-12-26T02:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أسندت هيئة الثروة المعدنية والصناعات التعدينية في مصر 12 قطاعاً تعدينياً جديداً إلى شركات مصرية وعالمية، للبحث والاستكشاف عن الذهب والمعادن المصاحبة والفوسفات والكاولين، ضمن نتائج الدفعة الثالثة من طرح «Open Blocks».",
+          "ar": "أعلنت وزارة الخارجية المصرية نجاح جهودها في إعادة البحارة المصريين الذين كانوا على متن ناقلة النفط «أوفيليا 1»، التي تعرضت لهجوم بطائرة مسيّرة في مياه الخليج قرب سواحل البصرة العراقية، إلى أرض الوطن.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Mineral Resources and Mining Industries Authority awarded 12 new mining blocks to Egyptian and international companies to explore for gold, associated minerals, phosphate and kaolin, under the third round of the \"Open Blocks\" offering.",
+          "en": "Egypt's foreign ministry announced the success of its efforts to return home the Egyptian sailors who were aboard the oil tanker \"Ophelia 1\", which was attacked by a drone in Gulf waters near Iraq's Basra coast.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت وزارة الدفاع الفنلندية إن طائرة عسكرية روسية يُشتبه في أنها انتهكت المجال الجوي الفنلندي فوق خليج فنلندا.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Finland's defence ministry said a Russian military aircraft is suspected of violating Finnish airspace over the Gulf of Finland.",
-          "src_en": "Sky News Arabia"
+          "ar": "ربط وزير الخارجية الإيراني عباس عراقجي إعادة فتح مضيق هرمز بوقف الهجمات الأميركية على بلاده.",
+          "src_ar": "الشرق للأخبار",
+          "en": "Iranian Foreign Minister Abbas Araghchi linked reopening the Strait of Hormuz to a halt to US attacks on his country.",
+          "src_en": "Asharq News"
         },
         {
-          "ar": "رفض المتحدث باسم الكرملين ديمتري بيسكوف التعليق على سقوط جسم طائر في فنلندا، ودعا إلى انتظار نتائج التحقيقات في ملابسات الحادثة.",
+          "ar": "أكدت وزارة الخارجية السعودية أن أمن دولة الكويت جزء لا يتجزأ من أمن دول الخليج العربية، مجددة تضامن المملكة التام مع الكويت ودعمها كل ما من شأنه الحفاظ على أمنها واستقرارها وسيادتها.",
           "src_ar": "الجزيرة",
-          "en": "Kremlin spokesman Dmitry Peskov declined to comment on a flying object that fell in Finland and called for awaiting the results of investigations into the incident.",
+          "en": "Saudi Arabia's foreign ministry affirmed that Kuwait's security is an inseparable part of the security of the Arab Gulf states, renewing the Kingdom's full solidarity with Kuwait and its support for all measures to preserve its security, stability and sovereignty.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رفعت بلجيكا مستوى الإنذار بالخطر إثر تحذيرات استخباراتية من تهديدات لمصانع الدفاع في دول الاتحاد الأوروبي، وخاصة على أراضيها.",
+          "ar": "انتهى وقف إطلاق النار بين روسيا وأوكرانيا الذي كان سارياً من 24 إلى 26 ديسمبر، وسط اتهامات بخرق الهدنة.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية",
+          "en": "The ceasefire between Russia and Ukraine, which was in force from 24 to 26 December, has ended amid accusations of violations of the truce.",
+          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya"
+        },
+        {
+          "ar": "أدانت جامعة الدول العربية بشدة الاعتداءات التي شهدتها الحدود الشرقية والجنوبية الشرقية للسودان يومي 24 و25 ديسمبر، مشيرة إلى بيانات السلطات السودانية بشأن تعرض مواقع في ولاية القضارف وإقليم النيل الأزرق لهجمات عبر الحدود من جانب قوات الدعم السريع.",
+          "src_ar": "العربية مصر",
+          "en": "The Arab League strongly condemned the attacks on Sudan's eastern and southeastern borders on 24 and 25 December, citing Sudanese authorities' statements that sites in Gedaref state and the Blue Nile region were subjected to cross-border attacks by the Rapid Support Forces.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قال مستشار رئيس مجلس السيادة السوداني إن ما تقوم به إثيوبيا وقوات الدعم السريع خرق لميثاق الأمم المتحدة.",
           "src_ar": "الجزيرة",
-          "en": "Belgium raised its threat alert level following intelligence warnings of threats to defence factories in European Union countries, particularly on its own territory.",
+          "en": "An adviser to the head of Sudan's Sovereignty Council said what Ethiopia and the Rapid Support Forces are doing is a violation of the UN Charter.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال رئيس الوزراء العراقي: «وقّعت شهادة وفاة السلاح خارج إطار الدولة».",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Iraq's prime minister said: \"I have signed the death certificate of weapons outside the framework of the state.\"",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "ألقت وكالة الاستخبارات والتحقيقات الاتحادية في العراق القبض على متهمَين بإلقاء قنبلة على منزل في محافظة بابل، خلال 24 ساعة من وقوع الحادث.",
-          "src_ar": "الجزيرة",
-          "en": "Iraq's Federal Intelligence and Investigations Agency arrested two suspects accused of throwing a grenade at a house in Babil province, within 24 hours of the incident.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "لقي خمسة عمال على الأقل مصرعهم في انفجار بمنجم فحم في ولاية ميغالايا بالهند، بحسب وسائل إعلام محلية.",
-          "src_ar": "رويترز",
-          "en": "At least five workers were killed in a coal mine explosion in India's Meghalaya state, local media reported.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "شهد سعود بن صقر منافسات اليوم الثالث من مهرجان محمد بن زايد لسباقات الهجن ومزاينة الإبل في رأس الخيمة.",
-          "src_ar": "وام",
-          "en": "Saud bin Saqr attended the third day of competitions at the Mohammed bin Zayed Festival for Camel Racing and Mazayna in Ras Al Khaimah.",
-          "src_en": "WAM"
+          "ar": "سُحب تصريح قناة الجزيرة للعمل في باكستان، مع الإشارة إلى انتهاء الموافقة وتقارير مثيرة للجدل حول قضايا حساسة.",
+          "src_ar": "جلف نيوز",
+          "en": "Al Jazeera's permission to operate in Pakistan has been withdrawn, citing expired approval and controversial reporting on sensitive issues.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -66,10 +60,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قالت شركة «نكسي» الإيطالية في مدونتها إن قراصنة سرقوا بيانات دفع في حادث سيبراني تعرضت له الشركة.",
-          "src_ar": "رويترز",
-          "en": "Hackers stole payment data in a cyber incident at Italy's Nexi, the company said in its blog.",
-          "src_en": "Reuters"
+          "ar": "حذر رئيس بوركينا فاسو من أن تصعيد الضغوط على تحالف دول الساحل قد يؤدي إلى وقف استغلال الثروات المعدنية في القارة والإضرار بمصالحها.",
+          "src_ar": "الجزيرة",
+          "en": "Burkina Faso's president warned that escalating pressure on the Alliance of Sahel States could lead to a halt to exploitation of the continent's mineral wealth and harm its interests.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال مصدر من الزمالك إن عمر جابر وأحمد فتوح سيخضعان لفحص طبي غداً لتحديد موقفهما النهائي من المشاركة أمام بيراميدز.",
+          "ar": "يخضع حسين لبيب، رئيس نادي الزمالك، اليوم السبت لعملية جراحية دقيقة.",
           "src_ar": "في الجول",
-          "en": "A Zamalek source said Omar Gaber and Ahmed Fattouh will undergo a medical test tomorrow to determine their final availability to play against Pyramids.",
+          "en": "Zamalek club president Hussein Labib will undergo a delicate surgical operation today, Saturday.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "قال محمد عبد المنعم إنه قرر مع بداية الموسم الحالي عدم العودة إلى مصر حتى لا يُقال إنه فشل في تجربته الاحترافية.",
+          "src_ar": "في الجول",
+          "en": "Mohamed Abdelmonem said he decided at the start of the current season not to return to Egypt so that it would not be said he had failed in his professional experience abroad.",
           "src_en": "FilGoal"
         }
       ]
