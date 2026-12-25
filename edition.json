@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-25T13:00",
+  "id": "2026-12-25T14:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال قرقاش إنه يثمّن أداء الناقلات الجوية الوطنية لدول الخليج في خضم الأزمة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Gargash said he commends the performance of the Gulf states' national airlines amid the crisis.",
-          "src_en": "Emirates Today"
+          "ar": "أحبطت البحرية المصرية تهريب طنين من المخدرات عبر البحر الأحمر.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's navy thwarted the smuggling of two tons of drugs via the Red Sea.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلنت روسيا استئناف حركة مرور المركبات بشكل محدود عبر جسر القرم.",
-          "src_ar": "مركز الأخبار",
-          "en": "Russia announced the resumption of limited vehicle traffic across the Crimea bridge.",
-          "src_en": "News Center"
+          "ar": "نقلت وكالة إنترفاكس الروسية عن وزارة الدفاع قولها إن أوكرانيا انتهكت وقف إطلاق النار 3210 مرات خلال الساعات الأربع والعشرين الماضية، في حين التزمت القوات الروسية به بشكل صارم.",
+          "src_ar": "رويترز العربية",
+          "en": "Russia's Interfax news agency quoted the defence ministry as saying Ukraine violated the ceasefire 3,210 times over the past 24 hours, while Russian forces strictly adhered to it.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قال الجيش السوداني إن قوات الدعم السريع عبرت الحدود من إثيوبيا وإن القتال مستمر.",
+          "ar": "حثّت تايوان السفن التي تبحر في المياه المحيطة بالجزيرة على عدم الامتثال لأوامر الصين المتعلقة بالتحكم في حركة الملاحة البحرية، بعد أن أطلقت بكين عملية «إنفاذ قانون خاصة» وتدريبات إنقاذ شرقي تايوان.",
+          "src_ar": "رويترز العربية",
+          "en": "Taiwan urged ships sailing in waters around the island not to comply with China's orders on controlling maritime traffic, after Beijing launched a 'special law enforcement' operation and rescue drills east of Taiwan.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "دقّ البابا ليو ناقوس الخطر بشأن الذكاء الاصطناعي في عظة عيد الميلاد.",
           "src_ar": "رويترز",
-          "en": "Sudan's military said the Rapid Support Forces crossed the border from Ethiopia and fighting continues.",
+          "en": "Pope Leo sounded the alarm about AI in his Christmas sermon.",
           "src_en": "Reuters"
         },
         {
-          "ar": "ارتفع عدد ضحايا الفيضانات في الكونغو الديمقراطية خلال الأيام الأربعة الماضية إلى 115 وفاة و12 مفقوداً.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "The death toll from floods in the Democratic Republic of Congo over the past four days rose to 115 dead and 12 missing.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "قالت وكالة الجمارك في كوريا الجنوبية إن اختراقاً يُشتبه في أنه مدعوم بالذكاء الاصطناعي اخترق نظام الإقرار الإلكتروني للمسافرين، وكشف البيانات الشخصية لما يُقدَّر بنحو 860,000 شخص.",
+          "ar": "تريد رئيسة وزراء بنغلاديش السابقة الشيخة حسينة العودة إلى بلادها هذا الشهر من نيودلهي، حيث تعيش في المنفى منذ أطاحت انتفاضة قادها طلاب بحكومتها التي استمرت 15 عاماً في أغسطس 2024.",
           "src_ar": "رويترز",
-          "en": "South Korea's customs agency said a suspected AI-powered hack breached its online declaration system for travelers, exposing the personal data of an estimated 860,000 people.",
+          "en": "Former Bangladeshi Prime Minister Sheikh Hasina wants to return home this month from New Delhi, where she has been living in exile since a student-led uprising toppled her 15-year government in August 2024.",
           "src_en": "Reuters"
         }
       ]
@@ -48,27 +48,27 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجّل المستثمرون الأجانب والعرب صافي شراء بقيمة 701.8 مليون دولار في السوق الثانوي للدين الحكومي خلال الأسبوع الماضي، وفقاً لبيانات البورصة المصرية، إذ سجّل الأجانب صافي مشتريات بقيمة 1.1 مليار دولار مقابل صافي مبيعات للمستثمرين العرب بلغ 359.7 مليون دولار.",
-          "src_ar": "العربية مصر",
-          "en": "Foreign and Arab investors recorded net purchases worth 701.8 million dollars in the secondary government debt market during the past week, according to Egyptian Exchange data, with foreigners recording net purchases of 1.1 billion dollars against net sales by Arab investors of 359.7 million dollars.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أقرّت اليابان أكبر ميزانية في تاريخها بقيمة 937 مليار دولار.",
-          "src_ar": "العربية Business",
-          "en": "Japan approved the largest budget in its history, worth 937 billion dollars.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أنهى مؤشر نيكي الياباني تعاملات اليوم الجمعة منخفضاً 0.6% إلى 60245 نقطة، بضغط من تراجع أسهم شركات التكنولوجيا التي اقتفت أثر أسهم شركات الرقائق الأميركية.",
+          "ar": "أعلنت هيئة الثروة المعدنية والصناعات التعدينية في مصر إسناد 12 قطاعاً تعدينياً جديداً إلى عدد من الشركات والجهات الاستثمارية المصرية والعالمية، للبحث والاستكشاف عن خامات الذهب والمعادن المصاحبة والفوسفات والكاولين.",
           "src_ar": "CNBC عربية",
-          "en": "Japan's Nikkei index ended Friday's trading down 0.6% at 60245 points, pressured by a decline in technology stocks that tracked US chip stocks.",
+          "en": "Egypt's Mineral Resources and Mining Industries Authority announced the award of 12 new mining sectors to a number of Egyptian and international companies and investment entities, to search and explore for gold ores, associated minerals, phosphate and kaolin.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قيّدت قيرغيزستان النشاط الاقتصادي واستخدام الطاقة للتعامل مع «أزمة» الوقود.",
+          "ar": "سجّل المستثمرون العرب والأجانب صافي مبيعات بقيمة 356.8 مليون جنيه في البورصة المصرية خلال الأسبوع الماضي، وفقاً لبيانات التداول، إذ بلغ صافي مبيعات الأجانب 93.4 مليون جنيه مقابل 263.4 مليون جنيه للعرب.",
+          "src_ar": "العربية مصر",
+          "en": "Arab and foreign investors recorded net sales worth 356.8 million Egyptian pounds on the Egyptian Exchange over the past week, according to trading data, with foreign net sales of 93.4 million pounds against 263.4 million pounds for Arabs.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "تخطط اليابان لاستثمار 2.3 مليار دولار في دفع لاستخراج المعادن النادرة في جزيرة نائية بالمحيط الهادئ.",
           "src_ar": "رويترز",
-          "en": "Kyrgyzstan curbed economic activity and power use to tackle a fuel 'crisis'.",
+          "en": "Japan plans a $2.3 billion rare earth push at a remote Pacific island.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أجرت شركة إينيوس اليابانية إغلاقاً غير مخطط له لوحدة تقطير النفط الخام في نيغيشي.",
+          "src_ar": "رويترز",
+          "en": "Japan's Eneos conducted an unplanned shutdown of the Negishi crude distillation unit.",
           "src_en": "Reuters"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "خرج لاعب فيلادلفيا إيغلز جيريمايا تروتر جونيور بسبب إصابة في الركبة.",
-          "src_ar": "رويترز",
-          "en": "Philadelphia Eagles linebacker Jeremiah Trotter Jr. exited due to a knee injury.",
-          "src_en": "Reuters"
+          "ar": "قال وكيل اللاعب عمرو قلاوة إن إصابته كدمة في الأنف وإن اللاعب بحالة جيدة.",
+          "src_ar": "في الجول",
+          "en": "Player Amr Qalawa's agent said his injury is a bruise to the nose and the player is in good condition.",
+          "src_en": "FilGoal"
         }
       ]
     }
