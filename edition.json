@@ -1,51 +1,33 @@
 {
-  "id": "2026-12-25T08:00",
+  "id": "2026-12-25T09:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أكد رئيس مجلس القيادة الرئاسي اليمني رشاد العليمي، خلال لقائه السفير المصري لدى اليمن في الرياض، أن استعادة مؤسسات الدولة وتأمين الموانئ والسواحل مصلحة عربية مشتركة.",
-          "src_ar": "الجزيرة",
-          "en": "Yemeni Presidential Leadership Council chief Rashad al-Alimi affirmed during his meeting with Egypt's ambassador to Yemen in Riyadh that restoring state institutions and securing ports and coasts is a shared Arab interest.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "واصل الجيش الإسرائيلي أعمال الحفر وإقامة السواتر الترابية داخل الأراضي السورية بالقرب من الشريط الفاصل مع الجولان.",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli army continued excavation work and building earthen barriers inside Syrian territory near the buffer strip with the Golan.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أعادت السلطات الليبية فتح مطار طرابلس الدولي بعد إغلاق دام 12 عاماً.",
+          "ar": "منع قاضٍ أميركي سياسة للرئيس دونالد ترامب أزالت بيانات مواقع المهاجرين المحتجزين.",
           "src_ar": "رويترز",
-          "en": "Libyan authorities reopened Tripoli International Airport after 12 years of closure.",
+          "en": "A US judge blocked a policy of President Donald Trump that removed migrant detainees' location data.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أعلنت وزارة الخارجية الكوبية أن كوبا ترفض بشكل قاطع قرار حكومة ترينيداد وتوباغو قطع العلاقات الدبلوماسية، ووصفته بأنه قرار مشين وغير مبرر يعكس خضوعاً تاماً للسياسة الأميركية.",
+          "ar": "فرّقت الشرطة الإسرائيلية متظاهرين أغلقوا طرقاً في القدس المحتلة، وسط تواصل الاحتجاجات ضد حكومة غادي آيزنكوت.",
           "src_ar": "الجزيرة",
-          "en": "Cuba's foreign ministry said Cuba categorically rejects the Trinidad and Tobago government's decision to sever diplomatic relations, describing it as a shameful and unjustified decision reflecting complete submission to US policy.",
+          "en": "Israeli police dispersed protesters who had closed roads in occupied Jerusalem, amid continuing protests against Gadi Eisenkot's government.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ضربت عواصف نادرة في يوم عيد الميلاد الساحل الشرقي لأستراليا.",
-          "src_ar": "رويترز",
-          "en": "Australia's east coast was battered by rare Christmas Day storms.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قضت محكمة في الإمارات بتعويض قدره 10 آلاف درهم لعامل طالب زميله بـ50 ألف درهم تعويضاً عن صفعه في طابور الخروج من العمل، وذلك عن الإصابات ومصروفات العلاج والآلام النفسية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A UAE court awarded 10,000 dirhams to a worker who had sought 50,000 dirhams from a colleague for slapping him in the queue to leave work, covering injuries, treatment costs and psychological pain.",
-          "src_en": "Emirates Today"
+          "ar": "شاركت الصين نتائج مخبرية بشأن حالات الإصابة بمتلازمة الشرق الأوسط التنفسية (ميرس)، في أول إصابات مُبلَّغ عنها منذ عام 2015، فيما تراجع منظمة الصحة العالمية الأدلة لتقييم مخاطر الصحة العامة.",
+          "src_ar": "غلف نيوز",
+          "en": "China shared lab findings on MERS cases, marking the first reported infections since 2015, while the WHO reviews the evidence to assess public health risks.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -54,34 +36,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "حث مدعون عامون في ولايات أميركية الجهات التنظيمية على رفض طلب شركة ديف الحصول على ترخيص مصرفي.",
-          "src_ar": "رويترز",
-          "en": "US state attorneys general urged regulators to reject Dave's bank charter bid.",
-          "src_en": "Reuters"
+          "ar": "أعلنت بورصة قطر أن أول يوم لإدراج وتداول سندات البنك الأهلي سيكون في 25 يناير المقبل، وهي سندات لأجل ثلاث سنوات بقيمة 500 مليون ريال وبعائد سنوي ثابت 6%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Qatar Stock Exchange announced that the first day of listing and trading of Ahli Bank bonds will be 25 January, three-year bonds worth 500 million riyals with a fixed annual yield of 6%.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "بلغ التضخم الأساسي في العاصمة اليابانية أعلى مستوى له منذ عام ونصف، ما يعزز مبررات مزيد من رفع بنك اليابان أسعار الفائدة.",
-          "src_ar": "رويترز",
-          "en": "Core inflation in Japan's capital hit a 1-1/2 year high, cementing the case for more Bank of Japan rate hikes.",
-          "src_en": "Reuters"
+          "ar": "قالت بكين إن ضغوط واشنطن بشأن الرقائق ستدفع الصين إلى تحقيق اختراقات تقنية.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Beijing said Washington's pressure over chips will push China to achieve technological breakthroughs.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "ستبيع شركة سنام الإيطالية نشاط أغري بايوميثين إلى شركتي إف2آي وفيمو غاز مقابل 458 مليون دولار.",
-          "src_ar": "رويترز",
-          "en": "Italy's Snam will sell its Agri Biomethane business to F2i and Femo Gas for $458 million.",
-          "src_en": "Reuters"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "التقى لاعب نادي فنربهتشة التركي كريم أكتورك أوغلو أطفالاً فلسطينيين من قطاع غزة في القاهرة، ولعب معهم كرة القدم وأهداهم قمصاناً تحمل توقيعه ضمن برنامج تضامني مع الأطفال الفلسطينيين وعائلاتهم.",
-          "src_ar": "الجزيرة",
-          "en": "Fenerbahce player Kerem Akturkoglu met Palestinian children from the Gaza Strip in Cairo, played football with them and gave them signed shirts as part of a solidarity programme for Palestinian children and their families.",
-          "src_en": "Al Jazeera"
+          "ar": "تراجع اليوان الصيني أمام الدولار يوم الجمعة 25 ديسمبر، إذ تأثرت معنويات المستثمرين سلباً بتوقعات فرض قيود أميركية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The Chinese yuan fell against the dollar on Friday 25 December, as investor sentiment was hurt by expectations of stricter US restrictions limiting China's access to advanced AI chips.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
