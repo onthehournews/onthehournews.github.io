@@ -1,33 +1,51 @@
 {
-  "id": "2026-12-25T09:00",
+  "id": "2026-12-25T10:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "منع قاضٍ أميركي سياسة للرئيس دونالد ترامب أزالت بيانات مواقع المهاجرين المحتجزين.",
-          "src_ar": "رويترز",
-          "en": "A US judge blocked a policy of President Donald Trump that removed migrant detainees' location data.",
-          "src_en": "Reuters"
+          "ar": "هنّأ رئيس دولة الإمارات الشيخ محمد بن زايد آل نهيان المحتفلين بعيد الميلاد في دولة الإمارات والعالم، متمنياً لهم الخير والسعادة ولشعوب العالم أجمع الأمن والسلام والازدهار.",
+          "src_ar": "وام والإمارات اليوم",
+          "en": "UAE President Sheikh Mohamed bin Zayed Al Nahyan congratulated those celebrating Christmas in the UAE and around the world, wishing them goodness and happiness and the peoples of the world security, peace and prosperity.",
+          "src_en": "WAM and Emirates Today"
         },
         {
-          "ar": "فرّقت الشرطة الإسرائيلية متظاهرين أغلقوا طرقاً في القدس المحتلة، وسط تواصل الاحتجاجات ضد حكومة غادي آيزنكوت.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli police dispersed protesters who had closed roads in occupied Jerusalem, amid continuing protests against Gadi Eisenkot's government.",
-          "src_en": "Al Jazeera"
+          "ar": "هنّأ الشيخ منصور بن زايد آل نهيان المحتفلين بأعياد الميلاد في الإمارات والعالم، متمنياً لهم أياماً مليئة بالسعادة.",
+          "src_ar": "وام",
+          "en": "Sheikh Mansour bin Zayed Al Nahyan congratulated those celebrating Christmas in the UAE and around the world, wishing them days full of happiness.",
+          "src_en": "WAM"
         },
         {
-          "ar": "شاركت الصين نتائج مخبرية بشأن حالات الإصابة بمتلازمة الشرق الأوسط التنفسية (ميرس)، في أول إصابات مُبلَّغ عنها منذ عام 2015، فيما تراجع منظمة الصحة العالمية الأدلة لتقييم مخاطر الصحة العامة.",
+          "ar": "أعلنت مؤسسة الإمارات للخدمات الصحية نظاماً جديداً لتوحيد صرف الأدوية المكررة في الصيدليات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Emirates Health Services announced a new system to unify the dispensing of repeat medicines in pharmacies.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "غرّمت محكمة في دبي شخصين 10 آلاف درهم لكل منهما، بعدما اعتمدت توقيعات على اتفاق دين بقيمة 4.25 مليون درهم ورفضت ادعاءات التزوير، وأمرت برسوم قانونية إضافية.",
           "src_ar": "غلف نيوز",
-          "en": "China shared lab findings on MERS cases, marking the first reported infections since 2015, while the WHO reviews the evidence to assess public health risks.",
+          "en": "A Dubai court fined two people Dh10,000 each after validating signatures on a Dh4.25 million debt deal, rejecting forgery claims and ordering additional legal fees.",
           "src_en": "Gulf News"
+        },
+        {
+          "ar": "قال باحثون وسكان محليون إن البحيرات في غابات الأمازون المطيرة بالبرازيل تشهد جفافاً مستمراً وسط أجواء حارة، يرجع جزئياً إلى ما يسمى ظاهرة النينيو الخارقة، فيما قالت الأمم المتحدة إن ظاهرة النينيو الاستثنائية هذا العام ستبلغ ذروتها في يناير المقبل.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Researchers and local residents said lakes in Brazil's Amazon rainforest are experiencing continued drying amid hot weather, partly due to the so-called super El Nino, while the United Nations said this year's exceptional El Nino will peak next January.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تستعد القرية العالمية في دبي لاستقبال عام 2027 سبع مرات في ليلة واحدة، بالتزامن مع حلول منتصف الليل في عدد من دول العالم.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai's Global Village is preparing to welcome 2027 seven times in one night, coinciding with midnight in a number of countries around the world.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -36,22 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أعلنت بورصة قطر أن أول يوم لإدراج وتداول سندات البنك الأهلي سيكون في 25 يناير المقبل، وهي سندات لأجل ثلاث سنوات بقيمة 500 مليون ريال وبعائد سنوي ثابت 6%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Qatar Stock Exchange announced that the first day of listing and trading of Ahli Bank bonds will be 25 January, three-year bonds worth 500 million riyals with a fixed annual yield of 6%.",
-          "src_en": "CNBC Arabia"
+          "ar": "بلغت نسبة التوطين في الجهات الاتحادية 70%، فيما بلغت نسبة الدوران بين الموظفين 3%.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Emiratisation in federal entities reached 70%, while employee turnover stood at 3%.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قالت بكين إن ضغوط واشنطن بشأن الرقائق ستدفع الصين إلى تحقيق اختراقات تقنية.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Beijing said Washington's pressure over chips will push China to achieve technological breakthroughs.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أمر الرئيس الأميركي دونالد ترامب بمراجعة نقل الوظائف المكتبية إلى الخارج، مستهدفاً المتعاقدين الفيدراليين وتأثير ذلك على العمال والأجور الأميركية.",
+          "src_ar": "غلف نيوز",
+          "en": "US President Donald Trump ordered a review of white-collar job offshoring, targeting federal contractors and its impact on American workers and wages.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "تراجع اليوان الصيني أمام الدولار يوم الجمعة 25 ديسمبر، إذ تأثرت معنويات المستثمرين سلباً بتوقعات فرض قيود أميركية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة.",
+          "ar": "ارتفع إجمالي التجارة الخارجية غير النفطية لإمارة أبوظبي 9.3% في الأشهر التسعة الأولى من العام الجاري إلى 334.1 مليار درهم، مقابل 305.5 مليار درهم في الفترة نفسها من العام الماضي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The Chinese yuan fell against the dollar on Friday 25 December, as investor sentiment was hurt by expectations of stricter US restrictions limiting China's access to advanced AI chips.",
+          "en": "Abu Dhabi's total non-oil foreign trade rose 9.3% in the first nine months of this year to 334.1 billion dirhams, compared with 305.5 billion dirhams in the same period last year.",
           "src_en": "CNBC Arabia"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "تُقام اليوم مباريات ضمن الجولة الـ12 من دوري أدنوك للمحترفين، إذ يلتقي الجزيرة مع الظفرة في الساعة 16:50 على استاد محمد بن زايد، وشباب الأهلي مع الوحدة في الساعة 19:35 على استاد راشد.",
+          "src_ar": "وام",
+          "en": "Matches in round 12 of the ADNOC Pro League take place today, with Al Jazira facing Al Dhafra at 16:50 at Mohammed bin Zayed Stadium and Shabab Al Ahli facing Al Wahda at 19:35 at Rashid Stadium.",
+          "src_en": "WAM"
         }
       ]
     }
