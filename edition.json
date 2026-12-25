@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-25T16:00",
+  "id": "2026-12-25T17:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تعتزم الحكومة المصرية استحداث تأشيرة دراسية للطلاب الوافدين لتيسير إجراءات الإقامة والدراسة وتبسيط القبول بالجامعات المصرية، على أن تتولى وزارة التعليم العالي والبحث العلمي تنفيذ الإجراء من العام الدراسي 2026/2027 حتى 2029/2030.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's government plans to introduce a student visa for incoming students to ease residency and study procedures and simplify admission to Egyptian universities, with the Ministry of Higher Education and Scientific Research implementing it from the 2026/2027 academic year until 2029/2030.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "توفي المخرج المصري عبدالعزيز السكري، صاحب أعمال من أبرزها «ألف ليلة وليلة».",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian director Abdelaziz El-Sokkary, whose best-known works include \"One Thousand and One Nights\", has died.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تلقى أمير قطر اتصالاً من رئيس وزراء إثيوبيا، أكدا خلاله أهمية تغليب لغة الحوار والدبلوماسية وبحثا جهود تعزيز الأمن والاستقرار وترسيخ السلم والأمن الإقليمي.",
-          "src_ar": "الجزيرة",
-          "en": "The Emir of Qatar received a call from Ethiopia's prime minister, during which they stressed the importance of dialogue and diplomacy and discussed efforts to strengthen security, stability and regional peace.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "اعتباراً من 1 يناير، ستختفي المنتجات غير الصحية من مناطق الدفع بمتاجر أبوظبي.",
+          "ar": "أُلقي القبض على جراح مصري على خلفية اتهامات بسرقة أعضاء من أجساد مرضى.",
           "src_ar": "الإمارات اليوم",
-          "en": "From 1 January, unhealthy products will disappear from checkout areas in Abu Dhabi stores.",
+          "en": "An Egyptian surgeon has been arrested over allegations of stealing organs from patients' bodies.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "نقل بطريرك القدس للاتين الكاردينال بييرباتيستا بيتسابالا في قداس المهد رسائل غزة بوقف الحرب، وسط مشاركة فلسطينية ضئيلة في ظل الحواجز العسكرية وخشية انتهاكات المستوطنين.",
-          "src_ar": "الجزيرة",
-          "en": "Latin Patriarch of Jerusalem Cardinal Pierbattista Pizzaballa conveyed Gaza's calls to stop the war during the Nativity Mass, amid limited Palestinian participation due to military checkpoints and fears of settler violations.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلن الجيش السوداني صد هجوم لقوات الدعم السريع في القضارف وإغلاق معبر القلابات، وقال إن قوات الدعم السريع عبرت الحدود من إثيوبيا وإن القتال مستمر، فيما وصف مستشار رئيس الوزراء الإثيوبي الاتهامات السودانية بأنها غير منطقية.",
+          "src_ar": "الجزيرة ورويترز",
+          "en": "Sudan's army said it repelled an RSF attack in Al-Gedaref and closed the Qalabat crossing, and said the RSF crossed the border from Ethiopia and fighting continues, while an adviser to Ethiopia's prime minister described the Sudanese accusations as illogical.",
+          "src_en": "Al Jazeera and Reuters"
         },
         {
-          "ar": "أطلقت قوات الاحتلال قنابل الغاز والصوت باتجاه محتجين على سيطرة مستوطنين على أراضيهم في قرية دير ابزيع بالضفة الغربية، وحذرت رئيس مجلس القرية من تنظيم احتجاجات جديدة.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli occupation forces fired gas and sound grenades at protesters opposing settlers' takeover of their land in the West Bank village of Deir Ibzi, and warned the village council head against organising new protests.",
-          "src_en": "Al Jazeera"
+          "ar": "ألغت الاتحاد للطيران رحلاتها من أبوظبي إلى الدمام والرياض حتى 20 يناير 2027.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Etihad Airways has cancelled its Abu Dhabi flights to Dammam and Riyadh until 20 January 2027.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "حذر البابا ليو بابا الفاتيكان في عظته بمناسبة عيد الميلاد من المخاطر التي يشكلها الذكاء الاصطناعي، وندد بمصالح اقتصادية قال إنها تسعى للسيطرة على البشرية.",
+          "ar": "أطلق ائتلاف إمارات العطاء عيادات الذكاء الاصطناعي لخدمة 10 ملايين مستفيد وتأهيل وتمكين 100 ألف من الكوادر الطبية وخط الدفاع الأول.",
+          "src_ar": "وكالة أنباء الإمارات (وام)",
+          "en": "The Emirates Giving coalition launched AI clinics to serve 10 million beneficiaries and qualify and empower 100,000 medical staff and first-line responders.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "قال الكرملين إنه تم الاتفاق على ثلاث هدن وإنه لم يتم اتخاذ أي قرارات بخلاف ذلك، رداً على سؤال بشأن تصريحات الرئيس الأوكراني بأن كييف اقترحت تمديد وقف إطلاق النار المتفق عليه بمناسبة عطلات عيد الميلاد ورأس السنة الجديدة.",
           "src_ar": "رويترز العربية",
-          "en": "Pope Leo warned in his Christmas sermon of the risks posed by artificial intelligence and denounced economic interests he said seek to control humanity.",
+          "en": "The Kremlin said three truces had been agreed and no other decisions had been taken, in response to a question about the Ukrainian president's statements that Kyiv had proposed extending the agreed ceasefire for the Christmas and New Year holidays.",
           "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قال وزير خارجية فنلندا إن بلاده استدعت سفير روسيا وطلبت تفسيراً بشأن الانتهاك الخطير والاستثنائي لمجالها الجوي.",
+          "src_ar": "الجزيرة",
+          "en": "Finland's foreign minister said his country had summoned Russia's ambassador and requested an explanation over the serious and exceptional violation of its airspace.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أُطلق سراح القائد العسكري الأوغندي السابق وزعيم المعارضة المحتجز.",
+          "src_ar": "رويترز",
+          "en": "Uganda's detained former military chief and opposition leader has been released.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -60,16 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تخطط مصر لمنصة جديدة لخدمات الشركات تختصر المدة من 6 أشهر إلى أسبوعين.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt is planning a new corporate services platform that would cut the timeframe from 6 months to two weeks.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قالت وزارة التجارة الصينية إن الصين ستتخذ حتماً تدابير مضادة حازمة إذا تم إقرار مشروع قانون أميركي للرقابة على الصادرات ليصبح قانوناً نافذاً، وإن الولايات المتحدة ستتحمل المسؤولية الكاملة عن الصدمات الهائلة والفوضى في سلاسل التوريد والصناعة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "China's commerce ministry said China will inevitably take firm countermeasures if a US export-control bill is passed into law, and that the United States will bear full responsibility for the huge shocks and chaos in supply and industry chains.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تعهد البنك المركزي الصيني بالحفاظ على استقرار الأسواق المالية.",
-          "src_ar": "رويترز",
-          "en": "China's central bank vowed to maintain financial market stability.",
-          "src_en": "Reuters"
+          "ar": "تعتزم أوزبكستان طرح 3 بنوك كبرى للاكتتاب العام في 2027، وقال رئيسها شوكت ميرضيائيف إن بلاده ستتخارج من عدد من أكبر بنوكها العام المقبل، بما في ذلك من خلال طرح أسهمها للاكتتاب العام الأولي.",
+          "src_ar": "العربية Business وسي إن بي سي عربية",
+          "en": "Uzbekistan plans to offer 3 major banks for public subscription in 2027, and its president Shavkat Mirziyoyev said his country will exit a number of its largest banks next year, including through initial public offerings of their shares.",
+          "src_en": "Al Arabiya Business and CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فتح ريال مدريد الباب أمام رحيل فينيسيوس جونيور على سبيل الإعارة في يناير.",
+          "ar": "تولى أحمد الجارحي تدريب فريق سلة الأهلي حتى نهاية الموسم.",
           "src_ar": "في الجول",
-          "en": "Real Madrid have opened the door to Vinicius Junior leaving on loan in January.",
+          "en": "Ahmed El Garhy has taken over as coach of Al Ahly's basketball team until the end of the season.",
           "src_en": "FilGoal"
         }
       ]
