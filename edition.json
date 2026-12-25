@@ -1,56 +1,56 @@
 {
-  "id": "2026-12-25T04:00",
+  "id": "2026-12-25T05:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ارتفعت حصيلة ضحايا انهيار منزل مكون من 3 طوابق بمنطقة شرق مزلقان القرشية بمركز ديروط في أسيوط إلى وفاة شخص وإصابة 6 آخرين، فيما تواصل قوات الحماية المدنية أعمال رفع الأنقاض.",
-          "src_ar": "العربية مصر",
-          "en": "The toll from the collapse of a three-storey house in the area east of al-Qurshiya crossing in Dayrut centre in Assiut rose to one person dead and six others injured, while civil protection forces continue clearing the rubble.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال الرئيس الأميركي دونالد ترامب إن المدمرة الأميركية «يو إس إس رافائيل بيرالتا» تنتشر حالياً في شمال بحر العرب، وإنها لم تسمح لأي سفينة إيرانية بدخول موانئ إيران أو مغادرتها طوال أشهر الحصار، وإنها في الخطوط الأمامية لتنفيذ الحصار البحري على إيران.",
+          "ar": "قال الرئيس الأميركي دونالد ترامب إن الضربات الجوية الأميركية قضت على القدرات النووية الإيرانية بالكامل.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said the US destroyer USS Rafael Peralta is currently deployed in the northern Arabian Sea, that it has not allowed any Iranian ship to enter or leave Iran's ports throughout the months of the blockade, and that it is on the front lines of enforcing the naval blockade on Iran.",
+          "en": "US President Donald Trump said US airstrikes had completely eliminated Iran's nuclear capabilities.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال شخصان مطلعان، أحدهما مسؤول أميركي، إن تركيا تستعد لبدء نقل منظومات الدفاع الصاروخي «إس-400» روسية الصنع إلى إندونيسيا خلال الساعات المقبلة، في خطوة قد تمهد الطريق أمام أنقرة لشراء مقاتلات «إف-35» أميركية الصنع.",
-          "src_ar": "رويترز العربية",
-          "en": "Two informed sources, one of them a US official, said Turkey is preparing to begin transferring Russian-made S-400 missile defence systems to Indonesia in the coming hours, in a step that could pave the way for Ankara to buy US-made F-35 fighter jets.",
-          "src_en": "Reuters Arabic"
+          "ar": "قالت شرطة مكافحة الفساد في أوكرانيا إن مسؤولين يُشتبه في تحقيقهم أرباحاً من حماية منشآت الطاقة.",
+          "src_ar": "رويترز",
+          "en": "Ukraine's anti-graft police said officials are suspected of profiting from the protection of energy facilities.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترامب للصحفيين إن وزير الخارجية ماركو روبيو يجري محادثات مع كوبا، مشيراً إلى أن كوبا تمر بحالة من الضعف، ومحذراً من أنه لا يمكن السماح لها بامتلاك أي شيء قد يشكل تهديداً، وأجاب عن سؤال بشأن تغيير النظام في كوبا بقوله: «سنرى ما سيحدث مع كوبا».",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump told reporters that Secretary of State Marco Rubio is holding talks with Cuba, noting that Cuba is in a state of weakness and warning that it cannot be allowed to possess anything that could pose a threat, and he answered a question about regime change in Cuba by saying: \"We will see what happens with Cuba.\"",
-          "src_en": "CNBC Arabia"
+          "ar": "منع قاضٍ أميركي سياسة للرئيس دونالد ترامب أزالت بيانات مواقع المهاجرين المحتجزين.",
+          "src_ar": "رويترز",
+          "en": "A US judge blocked a policy of President Donald Trump that removed location data for detained migrants.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "أعربت حركة طالبان عن رغبتها في تسوية قضية حبيبي ومناقشة قضايا أخرى عالقة مع واشنطن، وفقاً لموقع أكسيوس.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Taliban expressed its desire to settle the Habibi case and discuss other outstanding issues with Washington, according to Axios.",
-          "src_en": "Sky News Arabia"
+          "ar": "أظهرت وثائق أن حالات الإصابة بالإيبولا في المناطق الخاضعة لسيطرة المتمردين في الكونغو تتجاوز الأرقام الرسمية.",
+          "src_ar": "رويترز",
+          "en": "Documents showed that Ebola cases in rebel-held areas of Congo exceed the official figures.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "نفى الناطق باسم الحكومة الموريتانية محمد ولد ببانة وجود أي قاعدة عسكرية أجنبية على أراضي بلاده أو أي اتفاقية لإنشائها.",
+          "ar": "ارتفعت حصيلة قتلى انهيار أرضي في جنوب بيرو إلى 64 قتيلاً.",
+          "src_ar": "رويترز",
+          "en": "The death toll from a landslide in southern Peru rose to 64.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أُصيب شرطي في إطلاق نار خلال مواجهة استمرت لساعات في منزل بولاية كارولاينا الشمالية الأميركية، وفقاً لوكالة أسوشيتد برس.",
           "src_ar": "الجزيرة",
-          "en": "Mauritanian government spokesman Mohamed Ould Bebana denied the existence of any foreign military base on his country's territory or any agreement to establish one.",
+          "en": "A police officer was injured in a shooting during an hours-long standoff at a house in the US state of North Carolina, according to the Associated Press.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلن المكتب الوطني لمكافحة الفساد في السنغال فتح تحقيق بشأن عرض مزعوم لأموال أعلن رئيس البرلمان أنه رفضه أثناء توليه رئاسة الوزراء.",
+          "ar": "قال رئيس مجلس الوزراء العراقي إن معركته الأولى هي مع الفساد، وإن مسألة السلاح المنفلت ستنتهي في غضون 6 أشهر، وإن فك ارتباط الفصائل عن الحشد سينتهي.",
           "src_ar": "الجزيرة",
-          "en": "Senegal's National Anti-Corruption Office announced the opening of an investigation into an alleged offer of money that the parliament speaker said he had rejected while serving as prime minister.",
+          "en": "Iraq's prime minister said his first battle is against corruption, that the issue of uncontrolled weapons will end within 6 months, and that the disengagement of factions from the Popular Mobilization Forces will end.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,16 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال الرئيس الأميركي دونالد ترامب إنه يعتزم توقيع تشريع يشدد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأميركية المتقدمة.",
-          "src_ar": "رويترز",
-          "en": "US President Donald Trump said he plans to sign legislation that tightens restrictions on China's access to advanced American AI chips.",
-          "src_en": "Reuters"
+          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الجمعة على تراجع بنحو 0.20%، وسط تنامي التوقعات بمواصلة بنك اليابان تشديد سياسته النقدية، بعدما تسارع التضخم الأساسي في طوكيو إلى 3.1% خلال ديسمبر.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Japan's Nikkei index opened Friday trading down about 0.20%, amid growing expectations that the Bank of Japan will continue tightening monetary policy after Tokyo core inflation accelerated to 3.1% in December.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال الرئيس الفرنسي إيمانويل ماكرون في منشور على منصة إكس إن فرنسا ستتخذ خطوات لتسريع طرح وإتاحة دواء «راسونك» لعلاج سرطان البنكرياس الذي تنتجه شركة ريفولوشن ميديسينز.",
-          "src_ar": "رويترز العربية",
-          "en": "French President Emmanuel Macron said in a post on X that France will take steps to accelerate the rollout and availability of the pancreatic cancer drug rasonk produced by Revolution Medicines.",
-          "src_en": "Reuters Arabic"
+          "ar": "ارتفعت التجارة الخارجية غير النفطية لأبوظبي بنسبة 9.3% إلى 334 مليار درهم خلال تسعة أشهر.",
+          "src_ar": "غلف نيوز",
+          "en": "Abu Dhabi's non-oil foreign trade surged 9.3% to AED 334 billion in nine months.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "انتقد سيدي لامب، لاعب دالاس كاوبويز في دوري كرة القدم الأميركية، الغرامات التي يفرضها الدوري.",
-          "src_ar": "رويترز",
-          "en": "Dallas Cowboys wide receiver CeeDee Lamb lashed out about NFL fines.",
-          "src_en": "Reuters"
+          "ar": "قال فيتوريا إنه يتفهم انتقادات جمهور الوصل، لكن كرة القدم قاسية أحياناً.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Vitoria said he understands criticism from Al Wasl fans, but football is sometimes cruel.",
+          "src_en": "Emirates Today"
         }
       ]
     }
