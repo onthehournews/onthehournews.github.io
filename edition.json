@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-25T21:00",
+  "id": "2026-12-25T22:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن واشنطن تسيطر على مضيق هرمز والنفط، مطالبًا الإيرانيين بإحسان التصرف.",
+          "ar": "قال مصدر خاص لسكاي نيوز عربية إن خليل الحية، رئيس المكتب السياسي لحركة حماس، التقى قبل أيام بكوشنر في إسطنبول، وبحث اللقاء الجدول الزمني والآليات لتسليم حماس سلاحها، فيما طالب الحية بقبول تحول حماس إلى حزب سياسي ومشاركتها في الانتخابات المقبلة.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "A special source told Sky News Arabia that Khalil al-Hayya, head of Hamas's political bureau, met Kushner in Istanbul days ago, that the meeting discussed the timeline and mechanisms for Hamas handing over its weapons, and that al-Hayya demanded acceptance of Hamas becoming a political party and taking part in the next elections.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "أكد رئيس الوزراء العراقي علي الزيدي أن حكومته ستنهي ملف السلاح المنفلت وتفك ارتباط الفصائل المسلحة بالحشد الشعبي خلال 6 أشهر.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said Washington controls the Strait of Hormuz and oil, calling on Iranians to behave well.",
+          "en": "Iraqi Prime Minister Ali al-Zaidi said his government would end the issue of uncontrolled weapons and sever armed factions' links to the Popular Mobilization Forces within 6 months.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أدانت وزارة الخارجية الكويتية الاعتداءات التي شنتها جماعات مسلحة من الأراضي العراقية على البلاد مساء أمس باستخدام طائرات مسيّرة، واصفة إياها بانتهاك صارخ لسيادة الكويت وتصعيد خطير يقوّض أمن المنطقة.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل ورويترز العربية",
-          "en": "Kuwait's foreign ministry condemned attacks launched by armed groups from Iraqi territory on the country yesterday evening using drones, describing them as a flagrant violation of Kuwait's sovereignty and a dangerous escalation undermining regional security.",
-          "src_en": "Al Jazeera, Sky News Arabia Breaking and Reuters Arabic"
-        },
-        {
-          "ar": "خصّص الشيخ حمدان منحة بقيمة 2.5 مليون درهم لإثراء مكتبات الظفرة ودعم النشر في الإمارات وتعزيز القراءة.",
-          "src_ar": "غلف نيوز",
-          "en": "Sheikh Hamdan allocated a Dh2.5 million grant to enrich Al Dhafra libraries, support publishing in the UAE and promote reading.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قالت شرطة أبوظبي إن مخالفة عدم إفساح الطريق في المسار الأيسر تبلغ 400 درهم.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Abu Dhabi Police said the fine for failing to give way in the left lane is 400 dirhams.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال آيزنكوت إنهم سيتعمقون في الأسابيع المقبلة في دراسة كل الجبهات والعودة إلى الأهداف التي حُددت فيها ولم تتحقق بعد، وسيعملون على تكييف الخطط بما يضمن تحقيق الأهداف.",
+          "ar": "قال دبلوماسي سوداني في الأمم المتحدة إن مجلس الأمن الدولي وافق على عقد جلسة طارئة بشأن السودان الاثنين المقبل.",
           "src_ar": "الجزيرة",
-          "en": "Eisenkot said they would delve in the coming weeks into studying all fronts and return to the goals set there that have not yet been achieved, and would adapt plans to ensure the goals are achieved.",
+          "en": "A Sudanese diplomat at the United Nations said the UN Security Council had agreed to hold an emergency session on Sudan next Monday.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حذّر ملك بريطانيا تشارلز الثالث، في خطابه السنوي بمناسبة عيد الميلاد، من تقدم الذكاء الاصطناعي، قائلًا إنه ينبغي ألا يُسمح أبدًا لضوء التكنولوجيا المتوهج بأن يتفوق في سطوعه على نور الإنسانية.",
-          "src_ar": "CNBC عربية",
-          "en": "Britain's King Charles III warned in his annual Christmas speech about the advance of artificial intelligence, saying the glowing light of technology should never be allowed to outshine the light of humanity.",
-          "src_en": "CNBC Arabia"
+          "ar": "ذكرت وسائل إعلام لبنانية أنه عُثر على حقيبة داخلها قنبلة في مكب للنفايات في منطقة الملا في بيروت.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Lebanese media reported that a bag containing a bomb was found at a waste dump in the al-Malla area of Beirut.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "استنكرت وزارة الخارجية الفلسطينية تصريحات الرئيس الأرجنتيني خافيير ميلي، ورفضت اتهامه الشعب الفلسطيني بالإرهاب والإيحاء بصلته بتفجيرات الأرجنتين في التسعينيات، مؤكدة أن تصريحاته تتعارض مع نتائج التحقيقات القضائية وتؤجج مشاعر العداء والتحريض ضد الفلسطينيين.",
+          "src_ar": "الجزيرة",
+          "en": "The Palestinian foreign ministry denounced statements by Argentine President Javier Milei, rejecting his accusation of the Palestinian people of terrorism and implication of a link to the Argentina bombings in the 1990s, saying his statements contradicted judicial investigation findings and fuelled hostility and incitement against Palestinians.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تخطط رئيسة وزراء بنغلادش المطاحة الشيخة حسينة للعودة يوم الاثنين رغم المخاطر.",
+          "src_ar": "رويترز",
+          "en": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return on Monday despite the risks.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "تسبب اصطدام ناقلتين قبالة جيندو، جنوب غربي كوريا الجنوبية، في تسرب نفطي لم تتحدد كميته حتى الآن، وتعمل السلطات على احتواء التلوث الناجم عن الحادث الذي وقع في 25 ديسمبر 2026، دون الإبلاغ عن إصابات.",
+          "src_ar": "الجزيرة",
+          "en": "A collision between two tankers off Jindo, southwestern South Korea, caused an oil spill whose quantity has not yet been determined, and authorities are working to contain the pollution from the incident, which occurred on 25 December 2026, with no injuries reported.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,16 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أكد الحرس الثوري الإيراني أن القيود التجارية لن تُخضع طهران، وأن أقل من 10% من اقتصادها يعتمد على صادرات النفط الخام.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's Revolutionary Guard said trade restrictions would not subdue Tehran and that less than 10% of its economy depends on crude oil exports.",
-          "src_en": "Al Jazeera"
+          "ar": "قالت الحكومة الروسية عقب اجتماع برئاسة نائب رئيس الوزراء ألكسندر نوفاك إنه تسنى تركيب وحدات إنتاج جديدة في بعض مصافي النفط، مما سيسهم في تحسين إمدادات الوقود.",
+          "src_ar": "رويترز العربية",
+          "en": "The Russian government said after a meeting chaired by Deputy Prime Minister Alexander Novak that new production units had been installed at some oil refineries, which would help improve fuel supplies.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "أقرت اليابان موازنة قياسية بقيمة 937 مليار دولار للسنة المالية المقبلة، مدفوعة بخطة لتوسيع الإنفاق وتحفيز النمو ورفع الإنفاق الدفاعي.",
-          "src_ar": "الجزيرة",
-          "en": "Japan approved a record budget of $937 billion for the next fiscal year, driven by a plan to expand spending, stimulate growth and raise defence spending.",
-          "src_en": "Al Jazeera"
+          "ar": "عيّنت الخطوط الجوية التايلاندية أول رئيسة تنفيذية في تاريخها.",
+          "src_ar": "رويترز",
+          "en": "Thai Airways appointed its first female chief executive.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تعاقد الزمالك في الكرة الطائرة مع طه أحمد محمد «تربو»، لاعب هليوبوليس.",
-          "src_ar": "في الجول",
-          "en": "Zamalek signed volleyball player Taha Ahmed Mohamed 'Turbo' from Heliopolis.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "قال مصدر من الأهلي إن فكرة قطع إعارة جراديشار وإعادته لم تُطرح حتى الآن.",
-          "src_ar": "في الجول",
-          "en": "An Al Ahly source said the idea of cutting Gradishar's loan and bringing him back has not been raised so far.",
-          "src_en": "FilGoal"
+          "ar": "فاز الجزيرة على الظفرة بهدفين دون رد، وتغلب الوحدة على شباب الأهلي بهدفين مقابل هدف، ضمن منافسات دوري أدنوك للمحترفين.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Al Jazira beat Al Dhafra 2-0 and Al Wahda beat Shabab Al Ahli 2-1 in the ADNOC Pro League.",
+          "src_en": "WAM"
         }
       ]
     }
