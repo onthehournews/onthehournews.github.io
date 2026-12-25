@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-25T17:00",
+  "id": "2026-12-25T18:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أُلقي القبض على جراح مصري على خلفية اتهامات بسرقة أعضاء من أجساد مرضى.",
+          "ar": "قال الرئيس الفنلندي إن الجسم الطائر المسيّر الذي أُسقط في المجال الجوي الفنلندي يوم الأربعاء الماضي كان صاروخ كروز روسياً يُعتقد أنه أُطلق من طائرة، فيما قال الأمين العام لحلف شمال الأطلسي مارك روته إن الحلف يتضامن مع فنلندا وسيواصل تعزيز دفاعاته الشرقية.",
+          "src_ar": "رويترز العربية وسي إن بي سي عربية",
+          "en": "Finland's president said the drone-like object shot down in Finnish airspace last Wednesday was a Russian cruise missile believed to have been launched from an aircraft, while NATO Secretary General Mark Rutte said the alliance stands in solidarity with Finland and will continue strengthening its eastern defences.",
+          "src_en": "Reuters Arabic and CNBC Arabia"
+        },
+        {
+          "ar": "دعا مجلس الأمن السيبراني إلى رفع حالة التأهب والجاهزية السيبرانية.",
           "src_ar": "الإمارات اليوم",
-          "en": "An Egyptian surgeon has been arrested over allegations of stealing organs from patients' bodies.",
+          "en": "The Cyber Security Council called for raising the level of cyber alert and readiness.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "أعلن الجيش السوداني صد هجوم لقوات الدعم السريع في القضارف وإغلاق معبر القلابات، وقال إن قوات الدعم السريع عبرت الحدود من إثيوبيا وإن القتال مستمر، فيما وصف مستشار رئيس الوزراء الإثيوبي الاتهامات السودانية بأنها غير منطقية.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "Sudan's army said it repelled an RSF attack in Al-Gedaref and closed the Qalabat crossing, and said the RSF crossed the border from Ethiopia and fighting continues, while an adviser to Ethiopia's prime minister described the Sudanese accusations as illogical.",
-          "src_en": "Al Jazeera and Reuters"
-        },
-        {
-          "ar": "ألغت الاتحاد للطيران رحلاتها من أبوظبي إلى الدمام والرياض حتى 20 يناير 2027.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Etihad Airways has cancelled its Abu Dhabi flights to Dammam and Riyadh until 20 January 2027.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "أطلق ائتلاف إمارات العطاء عيادات الذكاء الاصطناعي لخدمة 10 ملايين مستفيد وتأهيل وتمكين 100 ألف من الكوادر الطبية وخط الدفاع الأول.",
-          "src_ar": "وكالة أنباء الإمارات (وام)",
-          "en": "The Emirates Giving coalition launched AI clinics to serve 10 million beneficiaries and qualify and empower 100,000 medical staff and first-line responders.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "قال الكرملين إنه تم الاتفاق على ثلاث هدن وإنه لم يتم اتخاذ أي قرارات بخلاف ذلك، رداً على سؤال بشأن تصريحات الرئيس الأوكراني بأن كييف اقترحت تمديد وقف إطلاق النار المتفق عليه بمناسبة عطلات عيد الميلاد ورأس السنة الجديدة.",
-          "src_ar": "رويترز العربية",
-          "en": "The Kremlin said three truces had been agreed and no other decisions had been taken, in response to a question about the Ukrainian president's statements that Kyiv had proposed extending the agreed ceasefire for the Christmas and New Year holidays.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "قال وزير خارجية فنلندا إن بلاده استدعت سفير روسيا وطلبت تفسيراً بشأن الانتهاك الخطير والاستثنائي لمجالها الجوي.",
+          "ar": "أعرب نائب وزير الخارجية الروسي سيرغي ريابكوف عن قلق بلاده مما وصفه بتسلل النهج الأوروبي الهدام إلى الموقف الأمريكي بشأن أوكرانيا.",
           "src_ar": "الجزيرة",
-          "en": "Finland's foreign minister said his country had summoned Russia's ambassador and requested an explanation over the serious and exceptional violation of its airspace.",
+          "en": "Russian Deputy Foreign Minister Sergei Ryabkov expressed his country's concern over what he described as the infiltration of a destructive European approach into the US position on Ukraine.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أُطلق سراح القائد العسكري الأوغندي السابق وزعيم المعارضة المحتجز.",
-          "src_ar": "رويترز",
-          "en": "Uganda's detained former military chief and opposition leader has been released.",
-          "src_en": "Reuters"
+          "ar": "دعت بكين واشنطن إلى إنهاء التهديدات القسرية والعقوبات ضد كوبا، مؤكدة التزامها بمعارضة التدخل الخارجي.",
+          "src_ar": "غلف نيوز",
+          "en": "Beijing called on Washington to end forceful threats and sanctions against Cuba, reaffirming its commitment to opposing external interference.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "التهم حريق ما لا يقل عن 400 مأوى مؤقت داخل مخيم للاجئي الروهينغيا بمقاطعة كوكس بازار في بنغلاديش.",
+          "src_ar": "الجزيرة",
+          "en": "A fire consumed at least 400 temporary shelters inside a Rohingya refugee camp in Cox's Bazar district in Bangladesh.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال رئيس الوزراء العراقي إن أطرافاً بدأت تفكر باغتياله، وإن ذلك لن يضعفه بل سيزيده عزماً وإصراراً.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Iraq's prime minister said parties had begun thinking of assassinating him, and that this would not weaken him but would increase his determination and resolve.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -60,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قالت وزارة التجارة الصينية إن الصين ستتخذ حتماً تدابير مضادة حازمة إذا تم إقرار مشروع قانون أميركي للرقابة على الصادرات ليصبح قانوناً نافذاً، وإن الولايات المتحدة ستتحمل المسؤولية الكاملة عن الصدمات الهائلة والفوضى في سلاسل التوريد والصناعة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "China's commerce ministry said China will inevitably take firm countermeasures if a US export-control bill is passed into law, and that the United States will bear full responsibility for the huge shocks and chaos in supply and industry chains.",
-          "src_en": "CNBC Arabia"
+          "ar": "استثمرت أدنوك للإمداد والخدمات 1.93 مليار درهم للاستحواذ على أربع ناقلات غاز، لتعزيز قدرة نقل الغاز البترولي المسال.",
+          "src_ar": "غلف نيوز",
+          "en": "ADNOC Logistics & Services invested Dh1.93 billion to acquire four gas carriers, boosting LPG transport capacity.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "تعتزم أوزبكستان طرح 3 بنوك كبرى للاكتتاب العام في 2027، وقال رئيسها شوكت ميرضيائيف إن بلاده ستتخارج من عدد من أكبر بنوكها العام المقبل، بما في ذلك من خلال طرح أسهمها للاكتتاب العام الأولي.",
-          "src_ar": "العربية Business وسي إن بي سي عربية",
-          "en": "Uzbekistan plans to offer 3 major banks for public subscription in 2027, and its president Shavkat Mirziyoyev said his country will exit a number of its largest banks next year, including through initial public offerings of their shares.",
-          "src_en": "Al Arabiya Business and CNBC Arabia"
+          "ar": "تحقق اليابان في تسريب بيانات 300 ألف شخص إثر هجوم سيبراني.",
+          "src_ar": "العربية Business",
+          "en": "Japan is investigating a data leak affecting 300,000 people following a cyberattack.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أعلنت وزارة التجارة وتنمية الصادرات التونسية جولة جديدة من التخفيضات الدورية على أسعار الاستهلاك يومي السبت والأحد 26 و27 ديسمبر في الفضاءات التجارية بمختلف الولايات، بتخفيضات تتراوح بين 5% و50%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Tunisia's Ministry of Trade and Export Development announced a new round of periodic consumer-price reductions on Saturday and Sunday, 26 and 27 December, in commercial spaces across governorates, with reductions ranging from 5% to 50%.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تولى أحمد الجارحي تدريب فريق سلة الأهلي حتى نهاية الموسم.",
+          "ar": "خرج روبينيو من السجن لقضاء فترة أعياد الميلاد، وسيعود مجدداً بعدها.",
           "src_ar": "في الجول",
-          "en": "Ahmed El Garhy has taken over as coach of Al Ahly's basketball team until the end of the season.",
+          "en": "Robinho has left prison to spend the Christmas period and will return afterwards.",
           "src_en": "FilGoal"
         }
       ]
