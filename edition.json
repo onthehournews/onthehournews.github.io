@@ -1,57 +1,63 @@
 {
-  "id": "2026-12-25T23:00",
+  "id": "2026-12-26T00:00",
   "date": {
-    "ar": "الجمعة 25 ديسمبر 2026",
-    "en": "Friday 25 December 2026"
+    "ar": "السبت 26 ديسمبر 2026",
+    "en": "Saturday 26 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أدانت دولة الإمارات بشدة استهداف الكويت بطائرات مسيّرة قادمة من العراق.",
-          "src_ar": "سكاي نيوز عربية عاجل ووكالة أنباء الإمارات",
-          "en": "The UAE strongly condemned the targeting of Kuwait by drones coming from Iraq.",
-          "src_en": "Sky News Arabia Breaking and WAM"
+          "ar": "أعلنت قوى الأمن الداخلي السورية إلقاء القبض على الضابطين في عهد نظام بشار الأسد، طلال طلاس ونجله مصطفى طلاس.",
+          "src_ar": "الجزيرة",
+          "en": "Syria's internal security forces announced the arrest of two officers from the era of Bashar al-Assad's regime, Talal Tlass and his son Mustafa Tlass.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "استبدلت اللجنة المصرية الخيام التعليمية المتهالكة في غزة بأخرى جديدة وأكبر مساحة، لتوفير بيئة تعليمية أفضل.",
-          "src_ar": "العربية مصر",
-          "en": "The Egyptian committee replaced dilapidated educational tents in Gaza with new, larger ones to provide a better learning environment.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أعلن الجيش الإسرائيلي في 25 ديسمبر 2026 نتائج تحقيق ترجّح مقتل الجندي الأسير السابق تامير نمرودي بغارة إسرائيلية في 9 أكتوبر 2023، بعد يومين من أسره على يد حماس، أثناء احتجازه داخل مبنى شمالي قطاع غزة.",
+          "src_ar": "الجزيرة",
+          "en": "The Israeli army announced on 25 December 2026 investigation findings indicating that former captive soldier Tamir Nimrodi was likely killed in an Israeli strike on 9 October 2023, two days after Hamas captured him, while he was held in a building in northern Gaza.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قُتل 19 شخصاً في تدافع خلال تجمع في نيجيريا عقب تقرير كاذب عن توزيع طعام بمناسبة عيد الميلاد.",
+          "ar": "وصفت أديس أبابا الأزمة السودانية بأنها داخلية، وجدّدت طرح مبادرة لحوار سوداني شامل تستضيفه العاصمة الإثيوبية للوصول إلى تسوية سياسية.",
+          "src_ar": "الجزيرة",
+          "en": "Addis Ababa described the Sudanese crisis as internal and renewed a proposal for a comprehensive Sudanese dialogue hosted in the Ethiopian capital to reach a political settlement.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "نقلت القناة 13 الإسرائيلية عن مصدر أمني أن آيزنكوت وليبرمان يحددان 15 أبريل موعداً نهائياً لتفكيك حركة حماس.",
+          "src_ar": "الجزيرة",
+          "en": "Israel's Channel 13 reported, citing a security source, that Eisenkot and Lieberman are setting 15 April as a deadline for dismantling Hamas.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "لقي شخصان مصرعهما وأصيب أربعة آخرون إثر سقوط مركبة في منحدر بعمق 150 متراً غربي نيبال.",
+          "src_ar": "الجزيرة",
+          "en": "Two people were killed and four others injured after a vehicle fell into a 150-metre-deep ravine in western Nepal.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال رادومير سايتشيتش، أستاذ الكيمياء الصربي المرشح الأوفر حظاً للفوز برئاسة بلاده بعد يومين، إن سبب الانفجار القاتل في مصنع للمتفجرات لا يزال مجهولاً، وإنه من الخطأ إلقاء اللوم على روسيا مبكراً.",
           "src_ar": "رويترز",
-          "en": "A crowd crush killed 19 people in Nigeria after a false report of a Christmas food handout.",
+          "en": "Radomir Saicic, the Serbian chemistry professor widely favoured to be elected his country's president in two days, said the cause of a deadly blast at an explosives factory was still unknown and it was wrong to blame Russia too soon.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قُتل 115 شخصاً على الأقل جراء أمطار غزيرة ضربت العاصمة كينشاسا في جمهورية الكونغو الديمقراطية.",
-          "src_ar": "الجزيرة",
-          "en": "At least 115 people were killed by heavy rains that hit the capital Kinshasa in the Democratic Republic of Congo.",
-          "src_en": "Al Jazeera"
+          "ar": "غادر سكان من حي بانادو سور في أسونسيون منازلهم التي غمرتها المياه مستخدمين القوارب لنقل ممتلكاتهم، بعد أن بلغ نهر باراغواي مستوى قياسياً في العاصمة الباراغوانية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Residents of the Banado Sur neighbourhood in Asuncion left their flooded homes using boats to move their belongings, after the Paraguay River reached a record level in the Paraguayan capital.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "سلّط البابا ليو الرابع عشر، من ساحة القديس بطرس، الضوء على المعاناة في غزة والسودان وأوكرانيا، داعياً إلى الأمل والإنسانية في عيد الميلاد.",
+          "ar": "أطلقت إدارة الدفاع المدني في أبوظبي حملتها للسلامة الشتوية لموسم 2026-2027، محذّرة السكان من التسمم بأول أكسيد الكربون وأجهزة التدفئة ومخاطر التخييم.",
           "src_ar": "غلف نيوز",
-          "en": "From St. Peter's Square, Pope Leo XIV shone a light on the suffering in Gaza, Sudan and Ukraine, calling for hope and humanity this Christmas.",
+          "en": "Abu Dhabi Civil Defence launched its winter safety campaign for 2026-2027, warning residents about carbon monoxide poisoning, heating appliances and camping hazards.",
           "src_en": "Gulf News"
-        },
-        {
-          "ar": "أدانت شبكة الجزيرة الإعلامية بشدة قرار السلطات الباكستانية إغلاق مكتبها في إسلام آباد، ووصفت القرار بأنه تصعيد خطير يمس حرية الصحافة واستقلالية العمل الإعلامي.",
-          "src_ar": "الجزيرة",
-          "en": "Al Jazeera Media Network strongly condemned the Pakistani authorities' decision to close its Islamabad office, calling it a dangerous escalation affecting press freedom and media independence.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تعتزم لجان التخطيط الإسرائيلية بحث مخططات لإقامة 1047 وحدة استيطانية و30 مسكناً متنقلاً في القدس الشرقية وبيت لحم وسلفيت يومي 27 و30 ديسمبر الجاري، بينها مخطط لإنشاء المرحلة الأولى من مستوطنة جديدة شرقي بيت ساحور، وفق هيئة مقاومة الجدار والاستيطان الفلسطينية.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli planning committees plan to discuss plans for 1,047 settlement units and 30 mobile homes in East Jerusalem, Bethlehem and Salfit on 27 and 30 December, including a plan for the first phase of a new settlement east of Beit Sahour, according to the Palestinian Wall and Settlement Resistance Commission.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,15 +66,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بدأت وزارة الإسكان المصرية إعداد مخطط عام لتطوير الواجهة الشاطئية لمدينة السويس الجديدة، الممتدة بطول 14 كيلومتراً على ساحل خليج السويس، بهدف جذب استثمارات سياحية وعمرانية وتعظيم الاستفادة من الأراضي الساحلية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's housing ministry began preparing a master plan to develop the 14-kilometre beachfront of New Suez City on the Gulf of Suez coast, aiming to attract tourism and urban investment and maximise use of coastal land.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أعلنت شركة «نيكسي» الإيطالية للمدفوعات سرقة بيانات متعلقة بمعاملات دفع وتفاصيل بطاقات من متسللين إلكترونيين، في واقعة اكتشفتها في 10 ديسمبر.",
+          "ar": "تسرّع شركات السيارات الصينية توسّعها الصناعي خارج البلاد، مع خطط لزيادة طاقتها الإنتاجية في الأسواق الخارجية.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Italian payments company Nexi announced that data relating to payment transactions and card details was stolen by hackers, in an incident it discovered on 10 December.",
+          "en": "Chinese car companies are accelerating their industrial expansion abroad, with plans to increase their production capacity in overseas markets.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "بات مستقبل الملاكم جيك بول موضع شك بعد هزيمته أمام سيدريك دومبي، فيما تعهّد بول بالعودة قائلاً إنه لم يصل إلى هذا الحد ليدع ليلة واحدة تحدّد مسيرته.",
-          "src_ar": "رويترز وغلف نيوز",
-          "en": "Jake Paul's boxing future hangs in the balance after his defeat to Cedric Doumbe, while Paul vowed to return, saying he did not come this far to let one night define him.",
-          "src_en": "Reuters and Gulf News"
+          "ar": "فاز اتحاد الجزائر على جاره مولودية الجزائر 2 - 0 في لقاء مؤجل عن الجولة الـ11 من الدوري الجزائري.",
+          "src_ar": "بي إن سبورتس",
+          "en": "USM Alger beat neighbours MC Alger 2-0 in a postponed match from round 11 of the Algerian league.",
+          "src_en": "beIN Sports"
         }
       ]
     }
