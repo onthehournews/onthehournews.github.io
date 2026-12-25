@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-25T12:00",
+  "id": "2026-12-25T13:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انتشلت قوات الحماية المدنية جثمان الشاب زياد محمد جمال، الضحية الثانية في انهيار منزل مكوّن من 4 طوابق بمدينة ديروط في محافظة أسيوط، ونُقل الجثمان إلى مشرحة المستشفى تحت تصرف النيابة العامة، ليرتفع عدد ضحايا الحادث إلى حالتي وفاة و6 مصابين.",
-          "src_ar": "العربية مصر",
-          "en": "Civil Protection forces recovered the body of young man Ziad Mohamed Gamal, the second victim in the collapse of a 4-storey house in the city of Dairut in Assiut Governorate, and the body was transferred to the hospital morgue at the disposal of the Public Prosecution, raising the incident's toll to two deaths and 6 injured.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال قرقاش إنه يثمّن أداء الناقلات الجوية الوطنية لدول الخليج في خضم الأزمة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Gargash said he commends the performance of the Gulf states' national airlines amid the crisis.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قال مستشار المرشد الإيراني إن إيران تراقب بيقظة تحركات وتنسيق ترمب وآيزنكوت خلف الكواليس ولن تنخدع بمواقفهما المعلنة، وإن هناك استعداداً أمنياً وعسكرياً كاملاً للتعامل مع أي مغامرة عسكرية من جانب أمريكا وإسرائيل.",
-          "src_ar": "الجزيرة",
-          "en": "An adviser to Iran's Supreme Leader said Iran is vigilantly monitoring the movements and coordination of Trump and Eisenkot behind the scenes and will not be deceived by their declared positions, and that there is full security and military readiness to deal with any military adventure by America and Israel.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس اللبناني إنه لا رجعة عن قرارات الدولة، وإن ما يحصل في الشارع غير مقبول.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "The Lebanese president said there is no going back on the state's decisions and that what is happening in the street is unacceptable.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "اختتم الرئيس الفرنسي زيارة إلى لبنان التقى خلالها الرئيس جوزاف عون.",
+          "ar": "أعلنت روسيا استئناف حركة مرور المركبات بشكل محدود عبر جسر القرم.",
           "src_ar": "مركز الأخبار",
-          "en": "The French president concluded a visit to Lebanon during which he met President Joseph Aoun.",
+          "en": "Russia announced the resumption of limited vehicle traffic across the Crimea bridge.",
           "src_en": "News Center"
         },
         {
-          "ar": "دعت الصين الولايات المتحدة إلى الكف عن تهديداتها باستخدام القوة ضد كوبا.",
+          "ar": "قال الجيش السوداني إن قوات الدعم السريع عبرت الحدود من إثيوبيا وإن القتال مستمر.",
+          "src_ar": "رويترز",
+          "en": "Sudan's military said the Rapid Support Forces crossed the border from Ethiopia and fighting continues.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "ارتفع عدد ضحايا الفيضانات في الكونغو الديمقراطية خلال الأيام الأربعة الماضية إلى 115 وفاة و12 مفقوداً.",
           "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "China called on the United States to stop its threats to use force against Cuba.",
+          "en": "The death toll from floods in the Democratic Republic of Congo over the past four days rose to 115 dead and 12 missing.",
           "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "تسبب تصادم ناقلتين قبالة كوريا الجنوبية في تسرب نفطي وسط أمواج عاتية.",
-          "src_ar": "العربية Business",
-          "en": "A collision between two tankers off South Korea caused an oil leak amid rough waves.",
-          "src_en": "Al Arabiya Business"
+          "ar": "قالت وكالة الجمارك في كوريا الجنوبية إن اختراقاً يُشتبه في أنه مدعوم بالذكاء الاصطناعي اخترق نظام الإقرار الإلكتروني للمسافرين، وكشف البيانات الشخصية لما يُقدَّر بنحو 860,000 شخص.",
+          "src_ar": "رويترز",
+          "en": "South Korea's customs agency said a suspected AI-powered hack breached its online declaration system for travelers, exposing the personal data of an estimated 860,000 people.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اعترضت أوروبا وتوعدت الصين بالرد إزاء تشريع الرقائق الأمريكي، الذي يمنح هولندا واليابان 150 يوماً للامتثال، مع تراجع أسهم التكنولوجيا.",
-          "src_ar": "الجزيرة",
-          "en": "Europe objected and China vowed to respond to the American chip legislation, which grants the Netherlands and Japan 150 days to comply, amid a retreat in technology stocks.",
-          "src_en": "Al Jazeera"
+          "ar": "سجّل المستثمرون الأجانب والعرب صافي شراء بقيمة 701.8 مليون دولار في السوق الثانوي للدين الحكومي خلال الأسبوع الماضي، وفقاً لبيانات البورصة المصرية، إذ سجّل الأجانب صافي مشتريات بقيمة 1.1 مليار دولار مقابل صافي مبيعات للمستثمرين العرب بلغ 359.7 مليون دولار.",
+          "src_ar": "العربية مصر",
+          "en": "Foreign and Arab investors recorded net purchases worth 701.8 million dollars in the secondary government debt market during the past week, according to Egyptian Exchange data, with foreigners recording net purchases of 1.1 billion dollars against net sales by Arab investors of 359.7 million dollars.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تسارع التضخم في طوكيو إلى 3.1%، ما يعزز رهانات رفع الفائدة.",
+          "ar": "أقرّت اليابان أكبر ميزانية في تاريخها بقيمة 937 مليار دولار.",
           "src_ar": "العربية Business",
-          "en": "Inflation in Tokyo accelerated to 3.1%, boosting bets on an interest rate hike.",
+          "en": "Japan approved the largest budget in its history, worth 937 billion dollars.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أصدرت إسرائيل أوامر بمصادرة 53 محفظة عملات رقمية تضم أكثر من 6 ملايين دولار، بدعوى ارتباطها بشبكات تمويل الحرس الثوري الإيراني وحزب الله وحماس.",
-          "src_ar": "الجزيرة",
-          "en": "Israel issued orders to confiscate 53 cryptocurrency wallets containing more than 6 million dollars, claiming they are linked to financing networks of Iran's Revolutionary Guard, Hezbollah and Hamas.",
-          "src_en": "Al Jazeera"
+          "ar": "أنهى مؤشر نيكي الياباني تعاملات اليوم الجمعة منخفضاً 0.6% إلى 60245 نقطة، بضغط من تراجع أسهم شركات التكنولوجيا التي اقتفت أثر أسهم شركات الرقائق الأميركية.",
+          "src_ar": "CNBC عربية",
+          "en": "Japan's Nikkei index ended Friday's trading down 0.6% at 60245 points, pressured by a decline in technology stocks that tracked US chip stocks.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قيّدت قيرغيزستان النشاط الاقتصادي واستخدام الطاقة للتعامل مع «أزمة» الوقود.",
+          "src_ar": "رويترز",
+          "en": "Kyrgyzstan curbed economic activity and power use to tackle a fuel 'crisis'.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "خاض نجم برشلونة لامين يامال تدريبات مشتركة مع الحارس المغربي ياسين بونو في دبي، ونشر لقطات من التدريبات عبر حسابه الشخصي وعلّق مخاطباً بونو: «أنت رائع».",
-          "src_ar": "الإمارات اليوم",
-          "en": "Barcelona star Lamine Yamal underwent joint training with Moroccan goalkeeper Yassine Bounou in Dubai, and posted footage of the training on his personal account, commenting to Bounou: \"You are amazing\".",
-          "src_en": "Emirates Today"
+          "ar": "خرج لاعب فيلادلفيا إيغلز جيريمايا تروتر جونيور بسبب إصابة في الركبة.",
+          "src_ar": "رويترز",
+          "en": "Philadelphia Eagles linebacker Jeremiah Trotter Jr. exited due to a knee injury.",
+          "src_en": "Reuters"
         }
       ]
     }
