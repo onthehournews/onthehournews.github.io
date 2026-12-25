@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-26T02:00",
+  "id": "2026-12-26T03:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة الخارجية المصرية نجاح جهودها في إعادة البحارة المصريين الذين كانوا على متن ناقلة النفط «أوفيليا 1»، التي تعرضت لهجوم بطائرة مسيّرة في مياه الخليج قرب سواحل البصرة العراقية، إلى أرض الوطن.",
+          "ar": "أعربت مصر عن خالص تعازيها ومواساتها لحكومة وشعب جمهورية الكونغو الديمقراطية في ضحايا الفيضانات التي اجتاحت العاصمة كينشاسا، مؤكدة تضامنها الكامل مع الكونغو الديمقراطية في هذا المصاب.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's foreign ministry announced the success of its efforts to return home the Egyptian sailors who were aboard the oil tanker \"Ophelia 1\", which was attacked by a drone in Gulf waters near Iraq's Basra coast.",
+          "en": "Egypt expressed its sincere condolences and sympathy to the government and people of the Democratic Republic of Congo over the victims of the floods that swept the capital, Kinshasa, affirming its full solidarity with the Democratic Republic of Congo in this tragedy.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ربط وزير الخارجية الإيراني عباس عراقجي إعادة فتح مضيق هرمز بوقف الهجمات الأميركية على بلاده.",
-          "src_ar": "الشرق للأخبار",
-          "en": "Iranian Foreign Minister Abbas Araghchi linked reopening the Strait of Hormuz to a halt to US attacks on his country.",
-          "src_en": "Asharq News"
-        },
-        {
-          "ar": "أكدت وزارة الخارجية السعودية أن أمن دولة الكويت جزء لا يتجزأ من أمن دول الخليج العربية، مجددة تضامن المملكة التام مع الكويت ودعمها كل ما من شأنه الحفاظ على أمنها واستقرارها وسيادتها.",
+          "ar": "قال مجلس السلام إن الأنباء عن لقاء جاريد كوشنر برئيس المكتب السياسي لحركة حماس خليل الحية في إسطنبول غير صحيحة.",
           "src_ar": "الجزيرة",
-          "en": "Saudi Arabia's foreign ministry affirmed that Kuwait's security is an inseparable part of the security of the Arab Gulf states, renewing the Kingdom's full solidarity with Kuwait and its support for all measures to preserve its security, stability and sovereignty.",
+          "en": "The Board of Peace said reports of a meeting between Jared Kushner and Hamas political bureau chief Khalil al-Hayya in Istanbul are untrue.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "انتهى وقف إطلاق النار بين روسيا وأوكرانيا الذي كان سارياً من 24 إلى 26 ديسمبر، وسط اتهامات بخرق الهدنة.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية",
-          "en": "The ceasefire between Russia and Ukraine, which was in force from 24 to 26 December, has ended amid accusations of violations of the truce.",
-          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya"
+          "ar": "أفاد مراسل الجزيرة بأن مناصري حزب الله يطلقون المفرقعات النارية باتجاه القوى الأمنية في محيط السراي الحكومي في بيروت.",
+          "src_ar": "الجزيرة عاجل",
+          "en": "Al Jazeera's correspondent reported that Hezbollah supporters are firing fireworks towards security forces near the Grand Serail in Beirut.",
+          "src_en": "Al Jazeera Breaking"
         },
         {
-          "ar": "أدانت جامعة الدول العربية بشدة الاعتداءات التي شهدتها الحدود الشرقية والجنوبية الشرقية للسودان يومي 24 و25 ديسمبر، مشيرة إلى بيانات السلطات السودانية بشأن تعرض مواقع في ولاية القضارف وإقليم النيل الأزرق لهجمات عبر الحدود من جانب قوات الدعم السريع.",
-          "src_ar": "العربية مصر",
-          "en": "The Arab League strongly condemned the attacks on Sudan's eastern and southeastern borders on 24 and 25 December, citing Sudanese authorities' statements that sites in Gedaref state and the Blue Nile region were subjected to cross-border attacks by the Rapid Support Forces.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "سُمعت انفجارات في العاصمة الأوكرانية كييف عقب إنذار بوقوع هجوم صاروخي، وسط تقارير عن تعرض المدينة لهجوم صاروخي باليستي بعد انتهاء هدنة عيد الميلاد.",
+          "src_ar": "سكاي نيوز عربية عاجل والجزيرة عاجل",
+          "en": "Explosions were heard in the Ukrainian capital Kyiv following a missile-attack alert, amid reports that the city came under a ballistic missile attack after the Christmas truce ended.",
+          "src_en": "Sky News Arabia Breaking and Al Jazeera Breaking"
         },
         {
-          "ar": "قال مستشار رئيس مجلس السيادة السوداني إن ما تقوم به إثيوبيا وقوات الدعم السريع خرق لميثاق الأمم المتحدة.",
+          "ar": "ضرب زلزال بقوة 5.5 درجة منطقة ميناهاسا في جزيرة سولاويزي بإندونيسيا.",
+          "src_ar": "رويترز",
+          "en": "A magnitude 5.5 earthquake struck Minahasa, Sulawesi, in Indonesia.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "اندلع حريق في الجزء العلوي من مبنى سكني بحي الإسبلاناد في مدينة ستراسبورغ الفرنسية، وأُجلي نحو 50 شخصاً من المكان من دون تسجيل إصابات.",
           "src_ar": "الجزيرة",
-          "en": "An adviser to the head of Sudan's Sovereignty Council said what Ethiopia and the Rapid Support Forces are doing is a violation of the UN Charter.",
+          "en": "A fire broke out in the upper part of a residential building in the Esplanade district of Strasbourg, France, and about 50 people were evacuated from the site, with no injuries reported.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "سُحب تصريح قناة الجزيرة للعمل في باكستان، مع الإشارة إلى انتهاء الموافقة وتقارير مثيرة للجدل حول قضايا حساسة.",
-          "src_ar": "جلف نيوز",
-          "en": "Al Jazeera's permission to operate in Pakistan has been withdrawn, citing expired approval and controversial reporting on sensitive issues.",
-          "src_en": "Gulf News"
         }
       ]
     },
@@ -60,10 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "حذر رئيس بوركينا فاسو من أن تصعيد الضغوط على تحالف دول الساحل قد يؤدي إلى وقف استغلال الثروات المعدنية في القارة والإضرار بمصالحها.",
-          "src_ar": "الجزيرة",
-          "en": "Burkina Faso's president warned that escalating pressure on the Alliance of Sahel States could lead to a halt to exploitation of the continent's mineral wealth and harm its interests.",
-          "src_en": "Al Jazeera"
+          "ar": "انخفضت نسبة مؤشر «KBW» للبنوك الإقليمية إلى مؤشر «S&P 500» لتصل إلى 0.016، وهو أدنى مستوى مسجل على الإطلاق، وفق بيانات TradingView.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The ratio of the KBW regional banks index to the S&P 500 fell to 0.016, its lowest level ever recorded, according to TradingView data.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,16 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يخضع حسين لبيب، رئيس نادي الزمالك، اليوم السبت لعملية جراحية دقيقة.",
+          "ar": "قال محمد عبد المنعم إن محمد صلاح شعر بالاستياء من حسام حسن، لكن صلاح لم يكن سبباً في رحيله عن تدريب منتخب مصر.",
           "src_ar": "في الجول",
-          "en": "Zamalek club president Hussein Labib will undergo a delicate surgical operation today, Saturday.",
+          "en": "Mohamed Abdelmonem said Mohamed Salah felt upset with Hossam Hassan, but Salah was not the reason for his departure from coaching the Egypt national team.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "قال محمد عبد المنعم إنه قرر مع بداية الموسم الحالي عدم العودة إلى مصر حتى لا يُقال إنه فشل في تجربته الاحترافية.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Abdelmonem said he decided at the start of the current season not to return to Egypt so that it would not be said he had failed in his professional experience abroad.",
-          "src_en": "FilGoal"
+          "ar": "تعهد الملاكم جيك بول بالعودة إلى الحلبة، قائلاً إنه لم يصل إلى ما وصل إليه ليترك ليلة واحدة تحدد مسيرته.",
+          "src_ar": "رويترز",
+          "en": "Boxer Jake Paul vowed to return to the ring, saying he did not come this far to let one night define him.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال مدرب فيلادلفيا إيغلز نيك سيرياني إنه يأسف لقلة الكرات الموجهة إلى زاك إيرتز.",
+          "src_ar": "رويترز",
+          "en": "Philadelphia Eagles coach Nick Sirianni said he regrets the lack of targets for Zach Ertz.",
+          "src_en": "Reuters"
         }
       ]
     }
