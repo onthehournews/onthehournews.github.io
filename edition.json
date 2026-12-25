@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-25T18:00",
+  "id": "2026-12-25T19:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الفنلندي إن الجسم الطائر المسيّر الذي أُسقط في المجال الجوي الفنلندي يوم الأربعاء الماضي كان صاروخ كروز روسياً يُعتقد أنه أُطلق من طائرة، فيما قال الأمين العام لحلف شمال الأطلسي مارك روته إن الحلف يتضامن مع فنلندا وسيواصل تعزيز دفاعاته الشرقية.",
-          "src_ar": "رويترز العربية وسي إن بي سي عربية",
-          "en": "Finland's president said the drone-like object shot down in Finnish airspace last Wednesday was a Russian cruise missile believed to have been launched from an aircraft, while NATO Secretary General Mark Rutte said the alliance stands in solidarity with Finland and will continue strengthening its eastern defences.",
-          "src_en": "Reuters Arabic and CNBC Arabia"
+          "ar": "قالت الخارجية المصرية إن عبور مليشيات الدعم السريع إلى السودان عبر إثيوبيا تصعيد له تداعيات خطيرة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's foreign ministry said the crossing of Rapid Support Forces militias into Sudan via Ethiopia is an escalation with serious repercussions.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "دعا مجلس الأمن السيبراني إلى رفع حالة التأهب والجاهزية السيبرانية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The Cyber Security Council called for raising the level of cyber alert and readiness.",
-          "src_en": "Emirates Today"
+          "ar": "أحبطت القوات البحرية المصرية محاولة تهريب أكثر من طنين من المخدرات في البحر الأحمر، وضبطت زورقاً سريعاً وكميات من الحشيش والهيدرو والأفيون.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's naval forces foiled an attempt to smuggle more than two tonnes of drugs in the Red Sea, seizing a speedboat and quantities of hashish, hydro and opium.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعرب نائب وزير الخارجية الروسي سيرغي ريابكوف عن قلق بلاده مما وصفه بتسلل النهج الأوروبي الهدام إلى الموقف الأمريكي بشأن أوكرانيا.",
+          "ar": "قالت سفيرة الاتحاد الأوروبي لدى مصر أنجيلينا إيخهورست إن الرئيس السيسي لعب دوراً محورياً في تطوير العلاقات المصرية الأوروبية.",
+          "src_ar": "العربية مصر",
+          "en": "The European Union's ambassador to Egypt, Angelina Eichhorst, said President El-Sisi played a pivotal role in developing Egyptian-European relations.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "بحث رئيس الدولة ورئيس أذربيجان هاتفياً تعزيز التعاون بين البلدين.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "The UAE President and the President of Azerbaijan discussed by phone strengthening cooperation between the two countries.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "قال المكتب الإعلامي الحكومي في غزة إن إسرائيل لم تلتزم بإدخال 600 شاحنة يومياً بينها 50 شاحنة وقود وفق اتفاق وقف إطلاق النار.",
           "src_ar": "الجزيرة",
-          "en": "Russian Deputy Foreign Minister Sergei Ryabkov expressed his country's concern over what he described as the infiltration of a destructive European approach into the US position on Ukraine.",
+          "en": "Gaza's Government Media Office said Israel has not complied with allowing in 600 trucks daily, including 50 fuel trucks, under the ceasefire agreement.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "دعت بكين واشنطن إلى إنهاء التهديدات القسرية والعقوبات ضد كوبا، مؤكدة التزامها بمعارضة التدخل الخارجي.",
-          "src_ar": "غلف نيوز",
-          "en": "Beijing called on Washington to end forceful threats and sanctions against Cuba, reaffirming its commitment to opposing external interference.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "التهم حريق ما لا يقل عن 400 مأوى مؤقت داخل مخيم للاجئي الروهينغيا بمقاطعة كوكس بازار في بنغلاديش.",
-          "src_ar": "الجزيرة",
-          "en": "A fire consumed at least 400 temporary shelters inside a Rohingya refugee camp in Cox's Bazar district in Bangladesh.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال رئيس الوزراء العراقي إن أطرافاً بدأت تفكر باغتياله، وإن ذلك لن يضعفه بل سيزيده عزماً وإصراراً.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Iraq's prime minister said parties had begun thinking of assassinating him, and that this would not weaken him but would increase his determination and resolve.",
-          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استثمرت أدنوك للإمداد والخدمات 1.93 مليار درهم للاستحواذ على أربع ناقلات غاز، لتعزيز قدرة نقل الغاز البترولي المسال.",
-          "src_ar": "غلف نيوز",
-          "en": "ADNOC Logistics & Services invested Dh1.93 billion to acquire four gas carriers, boosting LPG transport capacity.",
-          "src_en": "Gulf News"
+          "ar": "بحث محافظ البنك المركزي الإيراني عبد الناصر همتي في موسكو مع نظيرته الروسية إلفيرا نابيولينا سبل تعزيز التعاون المصرفي والمالي.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's central bank governor Abdolnaser Hemmati discussed in Moscow with his Russian counterpart Elvira Nabiullina ways to strengthen banking and financial cooperation.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تحقق اليابان في تسريب بيانات 300 ألف شخص إثر هجوم سيبراني.",
+          "ar": "أصدر محمد بن راشد قانون تنظيم العلاقة بين مؤجري ومستأجري العقارات في دبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Mohammed bin Rashid issued the law regulating the relationship between landlords and tenants of properties in Dubai.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "حذر البنك المركزي الصيني من مخاطر السندات بعد هبوط العوائد إلى مستويات قياسية.",
           "src_ar": "العربية Business",
-          "en": "Japan is investigating a data leak affecting 300,000 people following a cyberattack.",
+          "en": "China's central bank warned of bond risks after yields fell to record levels.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أعلنت وزارة التجارة وتنمية الصادرات التونسية جولة جديدة من التخفيضات الدورية على أسعار الاستهلاك يومي السبت والأحد 26 و27 ديسمبر في الفضاءات التجارية بمختلف الولايات، بتخفيضات تتراوح بين 5% و50%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Tunisia's Ministry of Trade and Export Development announced a new round of periodic consumer-price reductions on Saturday and Sunday, 26 and 27 December, in commercial spaces across governorates, with reductions ranging from 5% to 50%.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "خرج روبينيو من السجن لقضاء فترة أعياد الميلاد، وسيعود مجدداً بعدها.",
+          "ar": "أعلن غزل المحلة حل أزمة إيقاف القيد بعد دفع حقوق رعاية موري توريه لناديه السابق.",
           "src_ar": "في الجول",
-          "en": "Robinho has left prison to spend the Christmas period and will return afterwards.",
+          "en": "Ghazl El Mahalla announced the resolution of its registration-ban crisis after paying the sponsorship rights of Mori Toure to his former club.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "عزز الجزيرة صدارته للدوري الإماراتي بفوزه على الظفرة 2 - 0.",
+          "src_ar": "بي إن سبورتس الإخبارية",
+          "en": "Al Jazira strengthened its lead in the UAE league with a 2-0 win over Al Dhafra.",
+          "src_en": "beIN Sports News"
         }
       ]
     }
