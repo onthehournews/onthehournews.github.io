@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-25T20:00",
+  "id": "2026-12-25T21:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "صدّق القائد العام للقوات المسلحة المصرية وزير الدفاع الفريق أشرف سالم زاهر على قبول دفعة جديدة من المجندين للمرحلة التجنيدية الثانية أبريل 2027، على أن تُستقبل بمكاتب التجنيد والتعبئة اعتبارًا من الأحد المقبل.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's armed forces commander and defence minister Lt Gen Ashraf Salem Zaher approved a new intake of conscripts for the second conscription phase in April 2027, to be received at conscription offices from next Sunday.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أكد المرشد الإيراني مجتبى خامنئي أن بلاده لن تستسلم للضغوط الأمريكية، مشيدًا بالعلاقات مع الصين وداعيًا إلى تعزيزها في ظل الحصار الاقتصادي المفروض على إيران.",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن واشنطن تسيطر على مضيق هرمز والنفط، مطالبًا الإيرانيين بإحسان التصرف.",
           "src_ar": "الجزيرة",
-          "en": "Iran's supreme leader Mojtaba Khamenei said his country would not surrender to US pressure, praising relations with China and calling for them to be strengthened amid the economic blockade on Iran.",
+          "en": "US President Donald Trump said Washington controls the Strait of Hormuz and oil, calling on Iranians to behave well.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال المتحدث باسم الحرس الثوري الإيراني حسين محبي إن حرب أمريكا على إيران وصلت اليوم إلى طريق مسدود تمامًا.",
+          "ar": "أدانت وزارة الخارجية الكويتية الاعتداءات التي شنتها جماعات مسلحة من الأراضي العراقية على البلاد مساء أمس باستخدام طائرات مسيّرة، واصفة إياها بانتهاك صارخ لسيادة الكويت وتصعيد خطير يقوّض أمن المنطقة.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل ورويترز العربية",
+          "en": "Kuwait's foreign ministry condemned attacks launched by armed groups from Iraqi territory on the country yesterday evening using drones, describing them as a flagrant violation of Kuwait's sovereignty and a dangerous escalation undermining regional security.",
+          "src_en": "Al Jazeera, Sky News Arabia Breaking and Reuters Arabic"
+        },
+        {
+          "ar": "خصّص الشيخ حمدان منحة بقيمة 2.5 مليون درهم لإثراء مكتبات الظفرة ودعم النشر في الإمارات وتعزيز القراءة.",
+          "src_ar": "غلف نيوز",
+          "en": "Sheikh Hamdan allocated a Dh2.5 million grant to enrich Al Dhafra libraries, support publishing in the UAE and promote reading.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قالت شرطة أبوظبي إن مخالفة عدم إفساح الطريق في المسار الأيسر تبلغ 400 درهم.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Abu Dhabi Police said the fine for failing to give way in the left lane is 400 dirhams.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال آيزنكوت إنهم سيتعمقون في الأسابيع المقبلة في دراسة كل الجبهات والعودة إلى الأهداف التي حُددت فيها ولم تتحقق بعد، وسيعملون على تكييف الخطط بما يضمن تحقيق الأهداف.",
           "src_ar": "الجزيرة",
-          "en": "Iranian Revolutionary Guard spokesman Hossein Mohebbi said America's war on Iran had today reached a complete dead end.",
+          "en": "Eisenkot said they would delve in the coming weeks into studying all fronts and return to the goals set there that have not yet been achieved, and would adapt plans to ensure the goals are achieved.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعربت الإمارات عن تضامنها مع الكونغو الديمقراطية وعزّت في ضحايا الأمطار الغزيرة والفيضانات.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE expressed solidarity with the Democratic Republic of Congo and offered condolences over victims of heavy rains and floods.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أكد الرئيس الأمريكي دونالد ترمب عزمه توقيع مشروع قانون يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي الأمريكية المتطورة.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump confirmed his intention to sign a bill restricting China's access to advanced American artificial intelligence chips.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أعلنت قوى الأمن الداخلي السورية إلقاء القبض على الضابطين السابقين في النظام المخلوع العماد طلال مصطفى طلاس ونجله مصطفى طلاس.",
-          "src_ar": "الجزيرة",
-          "en": "Syrian internal security forces announced the arrest of two former officers of the ousted regime, Lt Gen Talal Mustafa Tlass and his son Mustafa Tlass.",
-          "src_en": "Al Jazeera"
+          "ar": "حذّر ملك بريطانيا تشارلز الثالث، في خطابه السنوي بمناسبة عيد الميلاد، من تقدم الذكاء الاصطناعي، قائلًا إنه ينبغي ألا يُسمح أبدًا لضوء التكنولوجيا المتوهج بأن يتفوق في سطوعه على نور الإنسانية.",
+          "src_ar": "CNBC عربية",
+          "en": "Britain's King Charles III warned in his annual Christmas speech about the advance of artificial intelligence, saying the glowing light of technology should never be allowed to outshine the light of humanity.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -54,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تخطط مصر لتطوير 14 كيلومترًا على خليج السويس بمشروعات سياحية.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt plans to develop 14 kilometres on the Gulf of Suez with tourism projects.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أكد الحرس الثوري الإيراني أن القيود التجارية لن تُخضع طهران، وأن أقل من 10% من اقتصادها يعتمد على صادرات النفط الخام.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's Revolutionary Guard said trade restrictions would not subdue Tehran and that less than 10% of its economy depends on crude oil exports.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "أبلغ الرئيس الروسي فلاديمير بوتين الوزراء يوم الجمعة أن روسيا تغلبت على التحديات الرئيسية التي واجهتها في عام 2026، معتبرًا تحقيق الاستقرار الاقتصادي الإنجاز الأبرز للحكومة.",
-          "src_ar": "CNBC عربية",
-          "en": "Russian President Vladimir Putin told ministers on Friday that Russia had overcome the main challenges it faced in 2026, considering economic stability the government's most notable achievement.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "وسّعت السعودية إتاحة التأشيرة السياحية لجنسيات جديدة بشروط محددة.",
-          "src_ar": "العربية Business",
-          "en": "Saudi Arabia expanded tourist visa availability to new nationalities under specific conditions.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أقرت اليابان موازنة قياسية بقيمة 937 مليار دولار للسنة المالية المقبلة، مدفوعة بخطة لتوسيع الإنفاق وتحفيز النمو ورفع الإنفاق الدفاعي.",
+          "src_ar": "الجزيرة",
+          "en": "Japan approved a record budget of $937 billion for the next fiscal year, driven by a plan to expand spending, stimulate growth and raise defence spending.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال مصدر من الأهلي إن النادي جدد رفضه طلب نادي التعاون بشأن استعارة إمام عاشور.",
+          "ar": "تعاقد الزمالك في الكرة الطائرة مع طه أحمد محمد «تربو»، لاعب هليوبوليس.",
           "src_ar": "في الجول",
-          "en": "An Al Ahly source said the club renewed its rejection of Al Taawoun's request to loan Imam Ashour.",
+          "en": "Zamalek signed volleyball player Taha Ahmed Mohamed 'Turbo' from Heliopolis.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "قال مصدر من الأهلي إن فكرة قطع إعارة جراديشار وإعادته لم تُطرح حتى الآن.",
+          "src_ar": "في الجول",
+          "en": "An Al Ahly source said the idea of cutting Gradishar's loan and bringing him back has not been raised so far.",
           "src_en": "FilGoal"
         }
       ]
