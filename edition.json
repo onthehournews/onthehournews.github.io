@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-25T07:00",
+  "id": "2026-12-25T08:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "كشفت صحيفة الغارديان، نقلاً عن بيانات عسكرية إسرائيلية، أن إسرائيل تعمل منذ أشهر على خنق تدفق المساعدات إلى قطاع غزة، وتبقي حجم الشحنات عند مستويات أقل بكثير من المتفق عليه في خطة الرئيس الأميركي دونالد ترامب، إذ لم يصل حجم شحنات المساعدات إلى الرقم المستهدف في الخطة.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
-          "en": "The Guardian, citing Israeli military data, revealed that Israel has for months been choking the flow of aid into the Gaza Strip and keeping shipment volumes far below the levels agreed in US President Donald Trump's plan, with aid shipments not reaching the plan's target figure.",
-          "src_en": "Al Jazeera and Sky News Arabia Breaking"
-        },
-        {
-          "ar": "شنت قوات الاحتلال الإسرائيلي حملات اقتحام ودهم في عدد من محافظات الضفة الغربية واعتقلت 13 فلسطينياً على الأقل.",
+          "ar": "أكد رئيس مجلس القيادة الرئاسي اليمني رشاد العليمي، خلال لقائه السفير المصري لدى اليمن في الرياض، أن استعادة مؤسسات الدولة وتأمين الموانئ والسواحل مصلحة عربية مشتركة.",
           "src_ar": "الجزيرة",
-          "en": "Israeli occupation forces carried out raids and incursions in several West Bank governorates and arrested at least 13 Palestinians.",
+          "en": "Yemeni Presidential Leadership Council chief Rashad al-Alimi affirmed during his meeting with Egypt's ambassador to Yemen in Riyadh that restoring state institutions and securing ports and coasts is a shared Arab interest.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال كبير مستشاري مجلس السلام جوش غرينباوم إنه يتوقع بدء انتشار قوة الاستقرار في قطاع غزة خلال شهر فبراير المقبل.",
+          "ar": "واصل الجيش الإسرائيلي أعمال الحفر وإقامة السواتر الترابية داخل الأراضي السورية بالقرب من الشريط الفاصل مع الجولان.",
           "src_ar": "الجزيرة",
-          "en": "Josh Greenbaum, senior adviser to the Board of Peace, said he expects deployment of the stabilisation force in the Gaza Strip to begin during next February.",
+          "en": "The Israeli army continued excavation work and building earthen barriers inside Syrian territory near the buffer strip with the Golan.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال ممثل برنامج الأغذية العالمي، نقلاً عن صحيفة الغارديان، إن بوادر كارثة تتعلق بالأمن الغذائي تلوح في الأفق في قطاع غزة، وإن القطاع أمام كارثة تتعلق بالمأوى والمياه والصرف الصحي والصحة.",
-          "src_ar": "الجزيرة",
-          "en": "A World Food Programme representative, quoted by The Guardian, said signs of a food-security catastrophe are looming in the Gaza Strip, and that the Strip faces a catastrophe concerning shelter, water, sanitation and health.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أعلنت وزارة الصحة في غزة إعادة تشغيل المولد الرئيسي في مستشفى الرنتيسي عقب توريد منظمة الأمم المتحدة للطفولة (يونيسف) كمية من الوقود لإعادة تشغيله.",
-          "src_ar": "الجزيرة",
-          "en": "Gaza's health ministry announced the restart of the main generator at Al-Rantisi Hospital after the United Nations Children's Fund (UNICEF) supplied a quantity of fuel to restart it.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أظهر تقرير لوزارة الصحة في الكونغو أن الفيضانات قتلت 115 شخصاً في عاصمة البلاد خلال هذا الأسبوع.",
+          "ar": "أعادت السلطات الليبية فتح مطار طرابلس الدولي بعد إغلاق دام 12 عاماً.",
           "src_ar": "رويترز",
-          "en": "A report by Congo's health ministry showed that floods killed 115 people in the country's capital this week.",
+          "en": "Libyan authorities reopened Tripoli International Airport after 12 years of closure.",
           "src_en": "Reuters"
         },
         {
-          "ar": "حذرت شركة فورد من أن تسرب غاز مرتبطاً بوفاتين في سيارتي برونكو وإسكيب الرياضيتين متعددتي الاستخدامات يمكن أن يحدث أيضاً أثناء الحركة.",
+          "ar": "أعلنت وزارة الخارجية الكوبية أن كوبا ترفض بشكل قاطع قرار حكومة ترينيداد وتوباغو قطع العلاقات الدبلوماسية، ووصفته بأنه قرار مشين وغير مبرر يعكس خضوعاً تاماً للسياسة الأميركية.",
+          "src_ar": "الجزيرة",
+          "en": "Cuba's foreign ministry said Cuba categorically rejects the Trinidad and Tobago government's decision to sever diplomatic relations, describing it as a shameful and unjustified decision reflecting complete submission to US policy.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ضربت عواصف نادرة في يوم عيد الميلاد الساحل الشرقي لأستراليا.",
           "src_ar": "رويترز",
-          "en": "Ford warned that a gas leak tied to two deaths in Bronco and Escape SUVs can also occur while moving.",
+          "en": "Australia's east coast was battered by rare Christmas Day storms.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "قضت محكمة في الإمارات بتعويض قدره 10 آلاف درهم لعامل طالب زميله بـ50 ألف درهم تعويضاً عن صفعه في طابور الخروج من العمل، وذلك عن الإصابات ومصروفات العلاج والآلام النفسية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A UAE court awarded 10,000 dirhams to a worker who had sought 50,000 dirhams from a colleague for slapping him in the queue to leave work, covering injuries, treatment costs and psychological pain.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -60,15 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "انخفضت مبيعات المنازل الجديدة في الولايات المتحدة بنسبة 11.1% خلال نوفمبر لتصل إلى معدل سنوي قدره 562 ألف وحدة، وهو أدنى مستوى لها منذ سبتمبر 2022 وأكبر تراجع شهري منذ يناير 2016، وفق مكتب الإحصاء الأميركي، فيما عُدلت بيانات أكتوبر من انخفاض بنسبة 0.6% إلى زيادة بنسبة 0.1% عند 632 ألف وحدة بدلاً من 715 ألف وحدة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US new home sales fell 11.1% in November to an annual rate of 562,000 units, their lowest level since September 2022 and the biggest monthly drop since January 2016, according to the US Census Bureau, while October data were revised from a 0.6% fall to a 0.1% rise at 632,000 units instead of 715,000.",
-          "src_en": "CNBC Arabia"
+          "ar": "حث مدعون عامون في ولايات أميركية الجهات التنظيمية على رفض طلب شركة ديف الحصول على ترخيص مصرفي.",
+          "src_ar": "رويترز",
+          "en": "US state attorneys general urged regulators to reject Dave's bank charter bid.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "تحقق شركة نافينت الأميركية لقروض الطلاب في سرقة مزعومة طالت 1.1 مليون سجل.",
+          "ar": "بلغ التضخم الأساسي في العاصمة اليابانية أعلى مستوى له منذ عام ونصف، ما يعزز مبررات مزيد من رفع بنك اليابان أسعار الفائدة.",
           "src_ar": "رويترز",
-          "en": "US student loan firm Navient is investigating an alleged theft of 1.1 million records.",
+          "en": "Core inflation in Japan's capital hit a 1-1/2 year high, cementing the case for more Bank of Japan rate hikes.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "ستبيع شركة سنام الإيطالية نشاط أغري بايوميثين إلى شركتي إف2آي وفيمو غاز مقابل 458 مليون دولار.",
+          "src_ar": "رويترز",
+          "en": "Italy's Snam will sell its Agri Biomethane business to F2i and Femo Gas for $458 million.",
           "src_en": "Reuters"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ألحق دومبي ببول هزيمة أخرى قاسية بالضربة القاضية.",
-          "src_ar": "رويترز",
-          "en": "Doumbe handed Paul another devastating knockout loss.",
-          "src_en": "Reuters"
+          "ar": "التقى لاعب نادي فنربهتشة التركي كريم أكتورك أوغلو أطفالاً فلسطينيين من قطاع غزة في القاهرة، ولعب معهم كرة القدم وأهداهم قمصاناً تحمل توقيعه ضمن برنامج تضامني مع الأطفال الفلسطينيين وعائلاتهم.",
+          "src_ar": "الجزيرة",
+          "en": "Fenerbahce player Kerem Akturkoglu met Palestinian children from the Gaza Strip in Cairo, played football with them and gave them signed shirts as part of a solidarity programme for Palestinian children and their families.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
