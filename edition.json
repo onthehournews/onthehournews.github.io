@@ -1,63 +1,63 @@
 {
-  "id": "2026-12-26T00:00",
+  "id": "2026-12-26T01:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت قوى الأمن الداخلي السورية إلقاء القبض على الضابطين في عهد نظام بشار الأسد، طلال طلاس ونجله مصطفى طلاس.",
+          "ar": "أسندت هيئة الثروة المعدنية والصناعات التعدينية في مصر 12 قطاعاً تعدينياً جديداً إلى شركات مصرية وعالمية، للبحث والاستكشاف عن الذهب والمعادن المصاحبة والفوسفات والكاولين، ضمن نتائج الدفعة الثالثة من طرح «Open Blocks».",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Mineral Resources and Mining Industries Authority awarded 12 new mining blocks to Egyptian and international companies to explore for gold, associated minerals, phosphate and kaolin, under the third round of the \"Open Blocks\" offering.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قالت وزارة الدفاع الفنلندية إن طائرة عسكرية روسية يُشتبه في أنها انتهكت المجال الجوي الفنلندي فوق خليج فنلندا.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Finland's defence ministry said a Russian military aircraft is suspected of violating Finnish airspace over the Gulf of Finland.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "رفض المتحدث باسم الكرملين ديمتري بيسكوف التعليق على سقوط جسم طائر في فنلندا، ودعا إلى انتظار نتائج التحقيقات في ملابسات الحادثة.",
           "src_ar": "الجزيرة",
-          "en": "Syria's internal security forces announced the arrest of two officers from the era of Bashar al-Assad's regime, Talal Tlass and his son Mustafa Tlass.",
+          "en": "Kremlin spokesman Dmitry Peskov declined to comment on a flying object that fell in Finland and called for awaiting the results of investigations into the incident.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلن الجيش الإسرائيلي في 25 ديسمبر 2026 نتائج تحقيق ترجّح مقتل الجندي الأسير السابق تامير نمرودي بغارة إسرائيلية في 9 أكتوبر 2023، بعد يومين من أسره على يد حماس، أثناء احتجازه داخل مبنى شمالي قطاع غزة.",
+          "ar": "رفعت بلجيكا مستوى الإنذار بالخطر إثر تحذيرات استخباراتية من تهديدات لمصانع الدفاع في دول الاتحاد الأوروبي، وخاصة على أراضيها.",
           "src_ar": "الجزيرة",
-          "en": "The Israeli army announced on 25 December 2026 investigation findings indicating that former captive soldier Tamir Nimrodi was likely killed in an Israeli strike on 9 October 2023, two days after Hamas captured him, while he was held in a building in northern Gaza.",
+          "en": "Belgium raised its threat alert level following intelligence warnings of threats to defence factories in European Union countries, particularly on its own territory.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وصفت أديس أبابا الأزمة السودانية بأنها داخلية، وجدّدت طرح مبادرة لحوار سوداني شامل تستضيفه العاصمة الإثيوبية للوصول إلى تسوية سياسية.",
+          "ar": "قال رئيس الوزراء العراقي: «وقّعت شهادة وفاة السلاح خارج إطار الدولة».",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Iraq's prime minister said: \"I have signed the death certificate of weapons outside the framework of the state.\"",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "ألقت وكالة الاستخبارات والتحقيقات الاتحادية في العراق القبض على متهمَين بإلقاء قنبلة على منزل في محافظة بابل، خلال 24 ساعة من وقوع الحادث.",
           "src_ar": "الجزيرة",
-          "en": "Addis Ababa described the Sudanese crisis as internal and renewed a proposal for a comprehensive Sudanese dialogue hosted in the Ethiopian capital to reach a political settlement.",
+          "en": "Iraq's Federal Intelligence and Investigations Agency arrested two suspects accused of throwing a grenade at a house in Babil province, within 24 hours of the incident.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقلت القناة 13 الإسرائيلية عن مصدر أمني أن آيزنكوت وليبرمان يحددان 15 أبريل موعداً نهائياً لتفكيك حركة حماس.",
-          "src_ar": "الجزيرة",
-          "en": "Israel's Channel 13 reported, citing a security source, that Eisenkot and Lieberman are setting 15 April as a deadline for dismantling Hamas.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "لقي شخصان مصرعهما وأصيب أربعة آخرون إثر سقوط مركبة في منحدر بعمق 150 متراً غربي نيبال.",
-          "src_ar": "الجزيرة",
-          "en": "Two people were killed and four others injured after a vehicle fell into a 150-metre-deep ravine in western Nepal.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال رادومير سايتشيتش، أستاذ الكيمياء الصربي المرشح الأوفر حظاً للفوز برئاسة بلاده بعد يومين، إن سبب الانفجار القاتل في مصنع للمتفجرات لا يزال مجهولاً، وإنه من الخطأ إلقاء اللوم على روسيا مبكراً.",
+          "ar": "لقي خمسة عمال على الأقل مصرعهم في انفجار بمنجم فحم في ولاية ميغالايا بالهند، بحسب وسائل إعلام محلية.",
           "src_ar": "رويترز",
-          "en": "Radomir Saicic, the Serbian chemistry professor widely favoured to be elected his country's president in two days, said the cause of a deadly blast at an explosives factory was still unknown and it was wrong to blame Russia too soon.",
+          "en": "At least five workers were killed in a coal mine explosion in India's Meghalaya state, local media reported.",
           "src_en": "Reuters"
         },
         {
-          "ar": "غادر سكان من حي بانادو سور في أسونسيون منازلهم التي غمرتها المياه مستخدمين القوارب لنقل ممتلكاتهم، بعد أن بلغ نهر باراغواي مستوى قياسياً في العاصمة الباراغوانية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Residents of the Banado Sur neighbourhood in Asuncion left their flooded homes using boats to move their belongings, after the Paraguay River reached a record level in the Paraguayan capital.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أطلقت إدارة الدفاع المدني في أبوظبي حملتها للسلامة الشتوية لموسم 2026-2027، محذّرة السكان من التسمم بأول أكسيد الكربون وأجهزة التدفئة ومخاطر التخييم.",
-          "src_ar": "غلف نيوز",
-          "en": "Abu Dhabi Civil Defence launched its winter safety campaign for 2026-2027, warning residents about carbon monoxide poisoning, heating appliances and camping hazards.",
-          "src_en": "Gulf News"
+          "ar": "شهد سعود بن صقر منافسات اليوم الثالث من مهرجان محمد بن زايد لسباقات الهجن ومزاينة الإبل في رأس الخيمة.",
+          "src_ar": "وام",
+          "en": "Saud bin Saqr attended the third day of competitions at the Mohammed bin Zayed Festival for Camel Racing and Mazayna in Ras Al Khaimah.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -66,10 +66,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تسرّع شركات السيارات الصينية توسّعها الصناعي خارج البلاد، مع خطط لزيادة طاقتها الإنتاجية في الأسواق الخارجية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Chinese car companies are accelerating their industrial expansion abroad, with plans to increase their production capacity in overseas markets.",
-          "src_en": "CNBC Arabia"
+          "ar": "قالت شركة «نكسي» الإيطالية في مدونتها إن قراصنة سرقوا بيانات دفع في حادث سيبراني تعرضت له الشركة.",
+          "src_ar": "رويترز",
+          "en": "Hackers stole payment data in a cyber incident at Italy's Nexi, the company said in its blog.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز اتحاد الجزائر على جاره مولودية الجزائر 2 - 0 في لقاء مؤجل عن الجولة الـ11 من الدوري الجزائري.",
-          "src_ar": "بي إن سبورتس",
-          "en": "USM Alger beat neighbours MC Alger 2-0 in a postponed match from round 11 of the Algerian league.",
-          "src_en": "beIN Sports"
+          "ar": "قال مصدر من الزمالك إن عمر جابر وأحمد فتوح سيخضعان لفحص طبي غداً لتحديد موقفهما النهائي من المشاركة أمام بيراميدز.",
+          "src_ar": "في الجول",
+          "en": "A Zamalek source said Omar Gaber and Ahmed Fattouh will undergo a medical test tomorrow to determine their final availability to play against Pyramids.",
+          "src_en": "FilGoal"
         }
       ]
     }
