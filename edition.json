@@ -1,44 +1,50 @@
 {
-  "id": "2026-12-25T19:00",
+  "id": "2026-12-25T20:00",
   "date": {
     "ar": "الجمعة 25 ديسمبر 2026",
     "en": "Friday 25 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قالت الخارجية المصرية إن عبور مليشيات الدعم السريع إلى السودان عبر إثيوبيا تصعيد له تداعيات خطيرة.",
+          "ar": "صدّق القائد العام للقوات المسلحة المصرية وزير الدفاع الفريق أشرف سالم زاهر على قبول دفعة جديدة من المجندين للمرحلة التجنيدية الثانية أبريل 2027، على أن تُستقبل بمكاتب التجنيد والتعبئة اعتبارًا من الأحد المقبل.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's foreign ministry said the crossing of Rapid Support Forces militias into Sudan via Ethiopia is an escalation with serious repercussions.",
+          "en": "Egypt's armed forces commander and defence minister Lt Gen Ashraf Salem Zaher approved a new intake of conscripts for the second conscription phase in April 2027, to be received at conscription offices from next Sunday.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أحبطت القوات البحرية المصرية محاولة تهريب أكثر من طنين من المخدرات في البحر الأحمر، وضبطت زورقاً سريعاً وكميات من الحشيش والهيدرو والأفيون.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's naval forces foiled an attempt to smuggle more than two tonnes of drugs in the Red Sea, seizing a speedboat and quantities of hashish, hydro and opium.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أكد المرشد الإيراني مجتبى خامنئي أن بلاده لن تستسلم للضغوط الأمريكية، مشيدًا بالعلاقات مع الصين وداعيًا إلى تعزيزها في ظل الحصار الاقتصادي المفروض على إيران.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's supreme leader Mojtaba Khamenei said his country would not surrender to US pressure, praising relations with China and calling for them to be strengthened amid the economic blockade on Iran.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت سفيرة الاتحاد الأوروبي لدى مصر أنجيلينا إيخهورست إن الرئيس السيسي لعب دوراً محورياً في تطوير العلاقات المصرية الأوروبية.",
-          "src_ar": "العربية مصر",
-          "en": "The European Union's ambassador to Egypt, Angelina Eichhorst, said President El-Sisi played a pivotal role in developing Egyptian-European relations.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال المتحدث باسم الحرس الثوري الإيراني حسين محبي إن حرب أمريكا على إيران وصلت اليوم إلى طريق مسدود تمامًا.",
+          "src_ar": "الجزيرة",
+          "en": "Iranian Revolutionary Guard spokesman Hossein Mohebbi said America's war on Iran had today reached a complete dead end.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "بحث رئيس الدولة ورئيس أذربيجان هاتفياً تعزيز التعاون بين البلدين.",
+          "ar": "أعربت الإمارات عن تضامنها مع الكونغو الديمقراطية وعزّت في ضحايا الأمطار الغزيرة والفيضانات.",
           "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE President and the President of Azerbaijan discussed by phone strengthening cooperation between the two countries.",
+          "en": "The UAE expressed solidarity with the Democratic Republic of Congo and offered condolences over victims of heavy rains and floods.",
           "src_en": "WAM"
         },
         {
-          "ar": "قال المكتب الإعلامي الحكومي في غزة إن إسرائيل لم تلتزم بإدخال 600 شاحنة يومياً بينها 50 شاحنة وقود وفق اتفاق وقف إطلاق النار.",
+          "ar": "أكد الرئيس الأمريكي دونالد ترمب عزمه توقيع مشروع قانون يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي الأمريكية المتطورة.",
           "src_ar": "الجزيرة",
-          "en": "Gaza's Government Media Office said Israel has not complied with allowing in 600 trucks daily, including 50 fuel trucks, under the ceasefire agreement.",
+          "en": "US President Donald Trump confirmed his intention to sign a bill restricting China's access to advanced American artificial intelligence chips.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أعلنت قوى الأمن الداخلي السورية إلقاء القبض على الضابطين السابقين في النظام المخلوع العماد طلال مصطفى طلاس ونجله مصطفى طلاس.",
+          "src_ar": "الجزيرة",
+          "en": "Syrian internal security forces announced the arrest of two former officers of the ousted regime, Lt Gen Talal Mustafa Tlass and his son Mustafa Tlass.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,21 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بحث محافظ البنك المركزي الإيراني عبد الناصر همتي في موسكو مع نظيرته الروسية إلفيرا نابيولينا سبل تعزيز التعاون المصرفي والمالي.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's central bank governor Abdolnaser Hemmati discussed in Moscow with his Russian counterpart Elvira Nabiullina ways to strengthen banking and financial cooperation.",
-          "src_en": "Al Jazeera"
+          "ar": "تخطط مصر لتطوير 14 كيلومترًا على خليج السويس بمشروعات سياحية.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt plans to develop 14 kilometres on the Gulf of Suez with tourism projects.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "أصدر محمد بن راشد قانون تنظيم العلاقة بين مؤجري ومستأجري العقارات في دبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Mohammed bin Rashid issued the law regulating the relationship between landlords and tenants of properties in Dubai.",
-          "src_en": "Emirates Today"
+          "ar": "أبلغ الرئيس الروسي فلاديمير بوتين الوزراء يوم الجمعة أن روسيا تغلبت على التحديات الرئيسية التي واجهتها في عام 2026، معتبرًا تحقيق الاستقرار الاقتصادي الإنجاز الأبرز للحكومة.",
+          "src_ar": "CNBC عربية",
+          "en": "Russian President Vladimir Putin told ministers on Friday that Russia had overcome the main challenges it faced in 2026, considering economic stability the government's most notable achievement.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "حذر البنك المركزي الصيني من مخاطر السندات بعد هبوط العوائد إلى مستويات قياسية.",
+          "ar": "وسّعت السعودية إتاحة التأشيرة السياحية لجنسيات جديدة بشروط محددة.",
           "src_ar": "العربية Business",
-          "en": "China's central bank warned of bond risks after yields fell to record levels.",
+          "en": "Saudi Arabia expanded tourist visa availability to new nationalities under specific conditions.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن غزل المحلة حل أزمة إيقاف القيد بعد دفع حقوق رعاية موري توريه لناديه السابق.",
+          "ar": "قال مصدر من الأهلي إن النادي جدد رفضه طلب نادي التعاون بشأن استعارة إمام عاشور.",
           "src_ar": "في الجول",
-          "en": "Ghazl El Mahalla announced the resolution of its registration-ban crisis after paying the sponsorship rights of Mori Toure to his former club.",
+          "en": "An Al Ahly source said the club renewed its rejection of Al Taawoun's request to loan Imam Ashour.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "عزز الجزيرة صدارته للدوري الإماراتي بفوزه على الظفرة 2 - 0.",
-          "src_ar": "بي إن سبورتس الإخبارية",
-          "en": "Al Jazira strengthened its lead in the UAE league with a 2-0 win over Al Dhafra.",
-          "src_en": "beIN Sports News"
         }
       ]
     }
