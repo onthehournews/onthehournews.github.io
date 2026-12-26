@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-26T13:00",
+  "id": "2026-12-26T14:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مركز المناخ في مصر إن البلاد تشهد ليلة ثانية من كوالح الأربعينية، مع تحذير من الأرصاد.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Climate Center said the country is experiencing a second night of the Arba'in cold spell, with a warning from the meteorological authority.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال وزير الخارجية الإيراني عباس عراقجي إن طهران لا تجري حالياً مفاوضات جادة مع واشنطن للتوصل إلى هدنة.",
-          "src_ar": "الجزيرة",
-          "en": "Iranian Foreign Minister Abbas Araghchi said Tehran is not currently holding serious negotiations with Washington to reach a truce.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أدانت جامعة الدول العربية الاعتداءات التي استهدفت الكويت.",
+          "ar": "دعا مجلس التعاون الخليجي العراق إلى اتخاذ إجراءات حازمة لوقف الاعتداءات ضد الكويت.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The Arab League condemned the attacks that targeted Kuwait.",
+          "en": "The Gulf Cooperation Council called on Iraq to take firm measures to stop the attacks against Kuwait.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "تشهد 7 طرق في دبي إغلاقاً مؤقتاً وتأخيرات مرورية غداً الأحد.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Seven roads in Dubai will see temporary closures and traffic delays tomorrow, Sunday.",
-          "src_en": "Emirates Today"
+          "ar": "وصفت إثيوبيا النزاع على حدود السودان بالمقلق ونفت انطلاق هجمات من أراضيها.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Ethiopia described the conflict on Sudan's border as worrying and denied that attacks were launched from its territory.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "ذكرت إندونيسيا أنها لا تعتزم شراء منظومة الدفاع الجوي الروسية الصنع من طراز إس-400 من تركيا، نافية تقريراً لرويترز حول نقل المنظومة.",
-          "src_ar": "رويترز",
-          "en": "Indonesia said it does not intend to buy the Russian-made S-400 air defence system from Turkey, denying a Reuters report about transferring the system.",
-          "src_en": "Reuters"
+          "ar": "قالت هيئة البث الإسرائيلية إن إسرائيل تسعى للحصول على شرعية دولية قبل استئناف العمليات العسكرية في غزة، فيما ذكرت القناة 13 الإسرائيلية أن إسرائيل حددت 15 أبريل المقبل مهلة نهائية لنزع سلاح حماس وتفكيك قدراتها العسكرية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Israeli Broadcasting Authority said Israel is seeking international legitimacy before resuming military operations in Gaza, while Israel's Channel 13 said Israel set next 15 April as a final deadline for disarming Hamas and dismantling its military capabilities.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال وزير الخارجية السوداني إن سماح إثيوبيا لقوات الدعم السريع بشن هجمات على السودان من أراضيها هو إعلان حرب على السودان.",
+          "ar": "قال حزب الله إن القرار الاتهامي في انفجار مرفأ بيروت كشف عن استنسابية في الاتهام وتجاوز مشين للدستور، وإن السلطة تستسهل استخدام القضاء لتصفية حساباتها مع من لا يروق لها في خياراته.",
           "src_ar": "الجزيرة",
-          "en": "Sudan's foreign minister said Ethiopia allowing the Rapid Support Forces to launch attacks on Sudan from its territory is a declaration of war on Sudan.",
+          "en": "Hezbollah said the indictment decision in the Beirut port explosion revealed selectivity in the accusation and a shameful violation of the constitution, and that the authorities find it easy to use the judiciary to settle scores with those whose choices they dislike.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أفادت بيانات حكومية بأن عدد الوفيات الناتجة عن تفشي إيبولا في جمهورية الكونغو الديمقراطية تجاوز 7000.",
-          "src_ar": "رويترز وسكاي نيوز عربية ومركز الأخبار",
-          "en": "Government data showed deaths from the Ebola outbreak in the Democratic Republic of Congo have exceeded 7,000.",
-          "src_en": "Reuters, Sky News Arabia and News Center"
+          "ar": "حذرت وكالة الأونروا من أن النزوح الواسع ونقص المآوي الملائمة في قطاع غزة يزيدان من تعرض المواليد والرضّع لمخاطر البرد، في ظل الظروف الإنسانية القاسية التي يعيشها السكان.",
+          "src_ar": "الجزيرة",
+          "en": "UNRWA warned that widespread displacement and the lack of adequate shelter in the Gaza Strip increase newborns' and infants' exposure to the risks of cold, amid the harsh humanitarian conditions residents are living in.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "طارد مستوطنون جراراً زراعياً بالقرب من خربة الفخيت في مسافر يطا جنوبي الخليل بالضفة الغربية.",
+          "src_ar": "الجزيرة",
+          "en": "Settlers chased an agricultural tractor near Khirbet al-Fakhit in Masafer Yatta, south of Hebron in the West Bank.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,22 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استحوذت شركة كندية عالمية على ثلاث قطاعات للبحث والاستكشاف عن خامات الذهب والمعادن المصاحبة في مصر.",
-          "src_ar": "العربية مصر",
-          "en": "A global Canadian company acquired three sectors for exploration for gold ores and associated minerals in Egypt.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "توقع رئيس الأرجنتين «نهاية حتمية» للتضخم بعد تراجعه من 211% إلى 32%.",
+          "ar": "جذبت الصين 42 مليار دولار من الاستثمارات الأجنبية في التكنولوجيا المتقدمة.",
           "src_ar": "العربية Business",
-          "en": "Argentina's president predicted an \"inevitable end\" to inflation after it fell from 211% to 32%.",
+          "en": "China attracted 42 billion dollars in foreign investment in advanced technology.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "شغّلت روسيا وحدات جديدة بمصافي النفط لتعزيز إمدادات الوقود.",
+          "ar": "حققت سلطنة عُمان تقدماً في مؤشرات التنافسية الصناعية وتنويع الصادرات، إذ تقدمت 5 مراكز في مؤشر الأداء الصناعي التنافسي الصادر عن منظمة الأمم المتحدة للتنمية الصناعية «اليونيدو»، لتحتل المرتبة 58 عالمياً من بين 153 اقتصاداً.",
+          "src_ar": "CNBC عربية",
+          "en": "Oman made progress in industrial competitiveness and export diversification indicators, advancing 5 places in the Competitive Industrial Performance Index issued by the United Nations Industrial Development Organization (UNIDO), to rank 58th globally among 153 economies.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تتجه الصناعة الألمانية لخامس عام من الانكماش، مع اختفاء 15 ألف وظيفة شهرياً.",
           "src_ar": "العربية Business",
-          "en": "Russia put new units into operation at oil refineries to boost fuel supplies.",
+          "en": "German industry is heading for a fifth year of contraction, with 15 thousand jobs disappearing monthly.",
           "src_en": "Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "طلب أيمن الرمادي من إدارة البنك الأهلي تدعيم مركز الظهير الأيمن بالتعاقد مع كريم فؤاد.",
+          "src_ar": "في الجول",
+          "en": "Ayman El Ramadi asked National Bank of Egypt's management to strengthen the right-back position by signing Karim Fouad.",
+          "src_en": "FilGoal"
         }
       ]
     }
