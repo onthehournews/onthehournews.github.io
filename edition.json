@@ -1,62 +1,32 @@
 {
-  "id": "2026-12-26T04:00",
+  "id": "2026-12-26T05:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال البحارة المصريون العائدون من ناقلة النفط «أوفيليا 1»، التي أصابتها مسيرة في مياه الخليج، إنهم عائدون إلى أرض الوطن بسلام بجهود وزارة الخارجية والرئيس السيسي.",
-          "src_ar": "العربية مصر",
-          "en": "The Egyptian sailors returning from the oil tanker \"Ophelia 1\", which was hit by a drone in Gulf waters, said they are returning home safely thanks to the efforts of the foreign ministry and President Sisi.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "سُمعت انفجارات وانقطعت الكهرباء في العاصمة الأوكرانية كييف، وقال عمدة المدينة إن إحدى منشآت البنية التحتية تضررت إثر هجوم بصواريخ باليستية.",
+          "src_ar": "الجزيرة ورويترز",
+          "en": "Explosions were heard and power was cut in the Ukrainian capital Kyiv, and the city's mayor said an infrastructure facility was damaged in a ballistic missile attack.",
+          "src_en": "Al Jazeera and Reuters"
         },
         {
-          "ar": "نقلت وكالة أسوشيتد برس أن حكومة ترينيداد وتوباغو تسحب دبلوماسييها من كوبا في ظل تزايد المخاوف من احتمال حدوث تدخل عسكري أمريكي.",
+          "ar": "بحث قائد أركان الجيش الجزائري، في أول زيارة له إلى النيجر بعد توقيع بروتوكول التعاون، رفع فاعلية القوات ومواجهة التحديات الأمنية المشتركة.",
           "src_ar": "الجزيرة",
-          "en": "The Associated Press reported that the government of Trinidad and Tobago is withdrawing its diplomats from Cuba amid growing fears of possible US military intervention.",
+          "en": "Algeria's army chief of staff, on his first visit to Niger since a cooperation protocol was signed, discussed raising forces' effectiveness and facing shared security challenges.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعربت دولة الإمارات عن تضامنها الكامل مع الكويت بعد هجمات بطائرات مسيّرة من العراق، مؤكدة ضرورة حماية السيادة والاستقرار.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE expressed full solidarity with Kuwait after drone attacks from Iraq, emphasizing the need to protect sovereignty and stability.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "تسلّم المغرب 49 مهاجراً من الجزائر بعد فتح الحدود مؤقتاً.",
+          "ar": "أجلت مروحية عسكرية عائلة حاصرتها الفيضانات داخل منزلها بمدينة غواياكيل في الإكوادور، بعدما لجأت إلى الطابق الثاني إثر غمر المياه الطابق الأرضي.",
           "src_ar": "الجزيرة",
-          "en": "Morocco received 49 migrants from Algeria after the border was temporarily opened.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وصف زعيم كوريا الشمالية كيم جونغ أون افتتاح منتجع للتزلج بأنه نجاح «ثوري».",
-          "src_ar": "رويترز",
-          "en": "North Korea's Kim Jong Un described the opening of a ski resort as a \"revolutionary\" success.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "التهمت النيران محال تجارية وسط انفجار ألعاب نارية في مقاطعة جنوب ليتي بإقليم فيساياس الشرقية وسط الفلبين.",
-          "src_ar": "الجزيرة",
-          "en": "Fire engulfed shops amid fireworks explosions in Southern Leyte province in the Eastern Visayas region of the central Philippines.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "جسّد ناشطون قصة ميلاد المسيح في عرض تمثيلي بشوارع غلاسكو الإسكتلندية، ظهرت فيه حواجز إسرائيلية تعترض طريق مريم العذراء ودمية طفل ملفوفة بالكوفية الفلسطينية، لتسليط الضوء على قيود الاحتلال في فلسطين تزامناً مع عيد الميلاد.",
-          "src_ar": "الجزيرة",
-          "en": "Activists staged the Nativity story in a street performance in Glasgow, Scotland, featuring Israeli barriers blocking the Virgin Mary and a baby doll wrapped in a Palestinian keffiyeh, to highlight occupation restrictions in Palestine coinciding with Christmas.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "ذكرت إدارة مطار بغداد الدولي، في بيان تلقته وكالة الأنباء العراقية «واع»، أن حركة الطيران في المطار مستمرة بصورة طبيعية مع استمرار تقديم الخدمات للمسافرين وشركات الطيران.",
-          "src_ar": "الجزيرة",
-          "en": "Baghdad International Airport's administration said in a statement received by the Iraqi News Agency (INA) that air traffic at the airport continues normally, with services to passengers and airlines continuing.",
+          "en": "A military helicopter evacuated a family trapped by floods inside its home in Guayaquil, Ecuador, after it took refuge on the second floor when water flooded the ground floor.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -66,10 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجّلت أسعار الذهب انخفاضاً بنسبة 15.9% منذ بداية عام 2026، فيما انخفضت أسعار الفضة بنسبة 40.4% منذ مطلع العام، وفق بيانات TradingView.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Gold prices have fallen 15.9% since the start of 2026, while silver prices have fallen 40.4% since the start of the year, according to TradingView data.",
-          "src_en": "CNBC Arabia"
+          "ar": "أطلقت دولة الإمارات منصة «Punch-In» الرقمية لتحسين المشتريات العامة وتوحيد القوة الشرائية ودعم أجندة تصفير البيروقراطية.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE introduced Punch-In, a digital tool to improve public procurement, consolidate purchasing power, and support the nation's zero bureaucracy agenda.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قالت سفيرة الصين لدى المغرب إن التعاون المشترك أثبت قدرة على مواجهة التوترات، وإن تدابير الإعفاء الجمركي ستتيح للمنتجات الأفريقية دخول السوق الصينية.",
+          "src_ar": "الجزيرة",
+          "en": "China's ambassador to Morocco said joint cooperation has proven able to withstand tensions, and that customs-exemption measures will allow African products to enter China's market.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,10 +54,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال محمد عبد المنعم إن الأهلي تواصل معه مرتين، مرة عن طريق وكيله ومرة مباشرة، وكان التواصل الأول خلال كأس العالم للأندية من أجل الانضمام على سبيل الإعارة، والثاني في الصيف الماضي.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Abdelmonem said Al Ahly contacted him twice, once through his agent and once directly; the first contact was during the Club World Cup about joining on loan, and the second was last summer.",
-          "src_en": "FilGoal"
+          "ar": "أنهت بلدية يومرا في ولاية طرابزون التركية تطوير الشارع الذي يحمل اسم النجم المصري محمد صلاح، بعد تزيينه بجداريتين كبيرتين.",
+          "src_ar": "الجزيرة",
+          "en": "The Yomra municipality in Turkey's Trabzon province completed developing the street named after Egyptian star Mohamed Salah, after decorating it with two large murals.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أفادت تقارير بأن غاري ترينت جونيور يُتوقع أن ينضم إلى فريق بليزرز بعد رحيله عن باكس.",
+          "src_ar": "رويترز",
+          "en": "Reports say Gary Trent Jr. is expected to join the Blazers after his release from the Bucks.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أصيب كايل مونانغاي، لاعب بيرز، فيما نفى زائير فرانكلين، لاعب باكرز، أن يكون لعبه «قذراً».",
+          "src_ar": "رويترز",
+          "en": "Bears running back Kyle Monangai was hurt, while Packers linebacker Zaire Franklin denied playing 'dirty'.",
+          "src_en": "Reuters"
         }
       ]
     }
