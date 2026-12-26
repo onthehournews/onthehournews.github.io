@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-26T07:00",
+  "id": "2026-12-26T08:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "يحدد تشريع جديد مدد إشعارات الإخلاء وقواعد تسجيل عقود الإيجار والاستئناف.",
+          "ar": "أعلنت الولايات المتحدة تفعيل مجالها الجوي العسكري قبالة كوبا الليلة حتى ارتفاع 35000 قدم، وفق إشعار للطيارين، فيما تضاعفت تقريباً خلال الساعة الماضية احتمالات أن تصبح كوبا الولاية رقم 51 في عهد ترامب على منصة كالشي لأسواق التنبؤ، لتصل إلى 7%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The United States announced the activation of its military airspace off Cuba tonight up to 35,000 feet, according to a notice to pilots, while the odds on the Kalshi prediction-market platform that Cuba becomes the 51st state under Trump almost doubled over the past hour, reaching 7%.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قضت محكمة في دبي بتعويض قدره 50 ألف درهم لامرأة تعرضت لندوب دائمة في الوجه وإهمال طبي جراء إجراء تجميلي.",
           "src_ar": "غلف نيوز",
-          "en": "New legislation sets out eviction notice periods, tenancy registration and appeal rules.",
+          "en": "A Dubai court awarded Dh50,000 to a woman who suffered permanent facial scarring and medical negligence from a cosmetic procedure.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قالت هيئة الإطفاء المحلية إن جهاز الإطفاء العسكري في ولاية سانتا كاتارينا يتعامل مع حريق في دار للمسنين، وقد تأكدت حتى الآن وفاة 13 شخصاً في الموقع.",
-          "src_ar": "الجزيرة",
-          "en": "The local fire authority said the military fire service in Santa Catarina state is dealing with a fire at an elderly-care home, with 13 deaths confirmed at the scene so far.",
-          "src_en": "Al Jazeera"
+          "ar": "تتوقع تحديثات الطقس في الإمارات انخفاض درجات الحرارة إلى 6 درجات مئوية مع فرص لهطول أمطار خفيفة قبيل ليلة رأس السنة.",
+          "src_ar": "غلف نيوز",
+          "en": "UAE weather updates forecast temperatures dropping to 6°C with chances of light rain ahead of New Year's Eve.",
+          "src_en": "Gulf News"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "نما الطلب على سبائك الفضة في أسواق الدولة بنسبة 40% خلال النصف الثاني.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Demand for silver bars in UAE markets grew by 40% during the second half.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قتلت انهيارات أرضية ناجمة عن أمطار غزيرة في الإكوادور 17 شخصاً.",
-          "src_ar": "رويترز",
-          "en": "Landslides triggered by heavy rains in Ecuador killed 17 people.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "ضرب زلزال بقوة 5.5 درجات منطقة ميناهاسا في سولاويسي بإندونيسيا.",
-          "src_ar": "رويترز",
-          "en": "A magnitude 5.5 earthquake struck Minahasa, Sulawesi, in Indonesia.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "يزور زعيم ميانمار المدعوم من الجيش الصين قبيل مؤتمر للسلام.",
-          "src_ar": "رويترز",
-          "en": "Myanmar's military-backed leader is to visit China ahead of a peace conference.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قالت وكالة «فرونتكس» إن الهجرة غير النظامية من دول المغرب العربي إلى أوروبا ارتفعت بنسبة 18% في عام 2026، مقابل تراجعها لدى جنسيات أخرى بنحو الثلث.",
-          "src_ar": "الجزيرة",
-          "en": "Frontex said irregular migration from Maghreb countries to Europe rose by 18% in 2026, while it fell by about a third among other nationalities.",
-          "src_en": "Al Jazeera"
+          "ar": "تراجع الاعتماد على الشيكات مقابل زيادة التحويلات الرقمية، إذ انخفض عدد الشيكات بنحو 918 ألفاً و330 شيكاً في الأشهر العشرة الأولى مقارنة بالفترة نفسها من العام الماضي، في أول تراجع سنوي للفترة منذ عام 2020.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Reliance on cheques declined as digital transfers rose, with cheque numbers down by about 918,330 in the first 10 months compared with the same period last year, the first annual drop for the period since 2020.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,9 +54,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فعّل فريق كولتس لاعب الخط الخلفي أكيم ديفيس-غايثر، العائد من إصابة في الركبة، بعد خروجه من قائمة المصابين.",
+          "ar": "قال شوتنهايمر إن البطاقات التي عُثر عليها كانت للفريق الكشفي، لا لخطة لعب كاوبويز.",
           "src_ar": "رويترز",
-          "en": "The Colts activated linebacker Akeem Davis-Gaither (knee) off injured reserve.",
+          "en": "Schottenheimer said the cards that were found were for the scout team, not the Cowboys' game plan.",
           "src_en": "Reuters"
         }
       ]
