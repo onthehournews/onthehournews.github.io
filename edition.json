@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-27T01:00",
+  "id": "2026-12-27T02:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قدّم وزير النقل المصري الفريق كامل الوزير واجب العزاء لأسرة مزارع تصدى للصوص حاولوا سرقة قضبان قطار القصب في قنا.",
+          "ar": "قال وزير الخارجية المصري بدر عبد العاطي إنه تحدث مع نظيره الإيراني عباس عراقجي بشأن التطورات الإقليمية.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Transport Minister, Lieutenant General Kamel El-Wazir, offered condolences to the family of a farmer who confronted thieves trying to steal sugarcane train rails in Qena.",
+          "en": "Egyptian Foreign Minister Badr Abdelatty said he spoke with his Iranian counterpart Abbas Araghchi about regional developments.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الجيش الإسرائيلي إنه استهدف وقضى على رئيس أركان حزب الله، وذكر إعلام إسرائيلي أن تصفية بلال أبو عيسى تمت بموافقة القيادة السياسية وأنه تم إبلاغ الأمريكيين بالعملية.",
+          "ar": "هنأ حمدان بن محمد ناصر بن حمد آل خليفة بتعيينه نائباً أول لرئيس وزراء البحرين ومستشاراً للأمن الوطني.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Hamdan bin Mohammed congratulated Nasser bin Hamad Al Khalifa on his appointment as Bahrain's First Deputy Prime Minister and National Security Adviser.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "حذّر الرئيس الأوكراني فولوديمير زيلينسكي من ضربات روسية واسعة محتملة قبل رأس السنة، داعياً إلى خفض التصعيد وكاشفاً عن معلومات استخباراتية بشأن هجمات مرتقبة.",
+          "src_ar": "غلف نيوز",
+          "en": "Ukrainian President Volodymyr Zelensky warned of potential massive Russian strikes before New Year, urging de-escalation and revealing intelligence on upcoming attacks.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "ذكر إعلام لبناني أنه ستُعطى الأوامر لفوج المغاوير في الجيش اللبناني لفتح طريق المطار بالقوة.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The Israeli military said it targeted and killed Hezbollah's chief of staff, and Israeli media said Bilal Abu Issa's killing was approved by the political leadership and that the Americans were notified of the operation.",
+          "en": "Lebanese media reported that orders will be given to the Lebanese Army's Commando Regiment to open the airport road by force.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "أعلن مطار بيروت الدولي تعليق الرحلات الجوية الأحد لمدة 6 ساعات، من السادسة صباحاً حتى الثانية عشرة ظهراً بالتوقيت المحلي، عقب استئناف أنصار حزب الله احتجاجاتهم المناهضة للحكومة وقطع الطرق المؤدية إلى المطار.",
+          "ar": "قالت وزارة الصحة في قطاع غزة إن ثلث حالات الحمل في القطاع عالية الخطورة، وإن 74.4% من الحوامل يواجهن تهديدات بالمضاعفات الصحية.",
           "src_ar": "الجزيرة",
-          "en": "Beirut International Airport announced the suspension of flights on Sunday for 6 hours, from 6 a.m. to 12 noon local time, after Hezbollah supporters resumed their anti-government protests and blocked roads leading to the airport.",
+          "en": "Gaza's Health Ministry said a third of pregnancies in the Strip are high-risk and 74.4% of pregnant women face threats of health complications.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت القناة 12 الإسرائيلية إن القيادة الشمالية في حالة تأهب بعد عملية استهداف رئيس أركان حزب الله في جبل لبنان.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Israel's Channel 12 said the Northern Command is on alert after the operation targeting Hezbollah's chief of staff in Mount Lebanon.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال وزير العدل اللبناني عادل نصار إن الأدلة الواردة في القرار الاتهامي لا تشير إلى تملّك حزب الله مواد النيترات، وإن الحزب لديه مشكلة مع فكرة دولة القانون.",
-          "src_ar": "الجزيرة",
-          "en": "Lebanese Justice Minister Adel Nassar said the evidence in the indictment does not indicate that Hezbollah owned nitrate materials, and that the party has a problem with the idea of the rule of law.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "اعتدى مستوطنون على سائق حافلة فلسطيني قرب مستوطنة موديعين عيليت في الضفة الغربية المحتلة.",
-          "src_ar": "الجزيرة",
-          "en": "Settlers attacked a Palestinian bus driver near the Modi'in Illit settlement in the occupied West Bank.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أثار اعتداء على 3 أطفال في فرنسا، تخللته إهانات عنصرية وتهديد بالقتل والدهس، موجة إدانات واسعة.",
-          "src_ar": "الجزيرة",
-          "en": "An attack on 3 children in France, involving racist insults and threats of killing and running them over, sparked a wide wave of condemnation.",
-          "src_en": "Al Jazeera"
+          "ar": "اتفقت منظمة الأمن والتعاون في أوروبا على خطة لأربع سنوات لرؤسائها المقبلين، بحسب ما أعلنته سويسرا.",
+          "src_ar": "رويترز",
+          "en": "The OSCE agreed a four-year plan for its future chairs, Switzerland said.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -60,10 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا إنه سيشارك في الاجتماع السنوي للمنتدى الاقتصادي العالمي في دافوس بسويسرا للمرة الأولى منذ عقدين، حيث يعتزم الدعوة إلى التعددية.",
-          "src_ar": "رويترز",
-          "en": "Brazilian President Luiz Inacio Lula da Silva said he will take part in the World Economic Forum's annual meeting in Davos, Switzerland, for the first time in two decades, where he plans to advocate multilateralism.",
-          "src_en": "Reuters"
+          "ar": "ألغت شركة طيران الشرق الأوسط اللبنانية أكثر من 30 رحلة جوية كانت مقررة ليوم الأحد، بسبب احتجاجات تزامنت مع أطول اعتصام حتى الآن خارج المطار الرئيسي في البلاد.",
+          "src_ar": "CNBC عربية",
+          "en": "Lebanon's Middle East Airlines cancelled more than 30 flights scheduled for Sunday because of protests coinciding with the longest sit-in yet outside the country's main airport.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قال رئيس الوزراء العراقي علي فالح الزيدي إنه سيمنح كل عائلة 20 دونماً كاملة الخدمات لتحويلها إلى مزرعة، وإنه سيشغّل مليون أسرة، متوقعاً هجرة عكسية من المدينة إلى الريف.",
+          "src_ar": "CNBC عربية",
+          "en": "Iraqi Prime Minister Ali Falih al-Zaidi said he will give every family 20 fully serviced dunums to turn into a farm and will employ a million families, expecting reverse migration from city to countryside.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "وافق الأهلي مبدئياً على العرض المقدم من التعاون السعودي لاستعارة إمام عاشور، وشهدت الساعات الماضية تقارباً بين الطرفين حول القيمة المالية للصفقة، فيما لا تزال آلية السداد محل خلاف، إذ ترفض إدارة الأهلي جدولة المبلغ على دفعات.",
-          "src_ar": "في الجول نقلاً عن الرياضية السعودية",
-          "en": "Al Ahly have agreed in principle to Saudi club Al Taawoun's offer to loan Imam Ashour, and the past hours saw the two sides move closer on the deal's financial value, while the payment mechanism remains disputed, as Al Ahly's management refuses to schedule the amount in instalments.",
-          "src_en": "FilGoal, citing Saudi newspaper Al Riyadiya"
+          "ar": "أعلن الأهلي عدم وجود مفاوضات مع التعاون السعودي بشأن إعارة إمام عاشور، وإغلاق ملف رحيله بشكل نهائي.",
+          "src_ar": "في الجول",
+          "en": "Al Ahly announced there are no negotiations with Saudi club Al Taawoun over loaning Imam Ashour, and that the file of his departure is closed definitively.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "تقدّم مانشستر سيتي على نيوكاسل 2-1 عند الدقيقة 43، بعدما سجّل مورفي هدف التعادل لنيوكاسل ثم أعاد دوكو التقدم للسيتي بهدفين في دقيقتين.",
+          "ar": "ينضم شادي العبودي، محلل أداء الإسماعيلي والجونة السابق، إلى الجهاز الفني للأهلي، بحسب مصدر من النادي.",
           "src_ar": "في الجول",
-          "en": "Manchester City led Newcastle 2-1 in the 43rd minute, after Murphy scored the equaliser for Newcastle and Doku then restored City's lead, with two goals in two minutes.",
+          "en": "Shadi El-Aboudi, former performance analyst at Ismaily and El Gouna, is joining Al Ahly's coaching staff, according to a club source.",
           "src_en": "FilGoal"
         }
       ]
