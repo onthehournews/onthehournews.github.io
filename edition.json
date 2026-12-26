@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-26T12:00",
+  "id": "2026-12-26T13:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نجحت مصر في إعادة البحارة المصريين إلى أرض الوطن بعد استهداف ناقلة نفط بمسيرة.",
+          "ar": "قال مركز المناخ في مصر إن البلاد تشهد ليلة ثانية من كوالح الأربعينية، مع تحذير من الأرصاد.",
           "src_ar": "العربية مصر",
-          "en": "Egypt succeeded in returning Egyptian sailors home after an oil tanker was targeted by a drone.",
+          "en": "Egypt's Climate Center said the country is experiencing a second night of the Arba'in cold spell, with a warning from the meteorological authority.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وصل وفد عراقي رفيع إلى طهران لبحث استهداف ناقلات النفط العراقية، بحسب إعلام عراقي.",
+          "ar": "قال وزير الخارجية الإيراني عباس عراقجي إن طهران لا تجري حالياً مفاوضات جادة مع واشنطن للتوصل إلى هدنة.",
+          "src_ar": "الجزيرة",
+          "en": "Iranian Foreign Minister Abbas Araghchi said Tehran is not currently holding serious negotiations with Washington to reach a truce.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أدانت جامعة الدول العربية الاعتداءات التي استهدفت الكويت.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "A senior Iraqi delegation arrived in Tehran to discuss the targeting of Iraqi oil tankers, according to Iraqi media.",
+          "en": "The Arab League condemned the attacks that targeted Kuwait.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "أوقف القضاء الأمريكي مؤقتاً حجب بيانات آلاف المهاجرين المحتجزين.",
+          "ar": "تشهد 7 طرق في دبي إغلاقاً مؤقتاً وتأخيرات مرورية غداً الأحد.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Seven roads in Dubai will see temporary closures and traffic delays tomorrow, Sunday.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "ذكرت إندونيسيا أنها لا تعتزم شراء منظومة الدفاع الجوي الروسية الصنع من طراز إس-400 من تركيا، نافية تقريراً لرويترز حول نقل المنظومة.",
+          "src_ar": "رويترز",
+          "en": "Indonesia said it does not intend to buy the Russian-made S-400 air defence system from Turkey, denying a Reuters report about transferring the system.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال وزير الخارجية السوداني إن سماح إثيوبيا لقوات الدعم السريع بشن هجمات على السودان من أراضيها هو إعلان حرب على السودان.",
           "src_ar": "الجزيرة",
-          "en": "The US judiciary temporarily halted the withholding of data on thousands of detained migrants.",
+          "en": "Sudan's foreign minister said Ethiopia allowing the Rapid Support Forces to launch attacks on Sudan from its territory is a declaration of war on Sudan.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أوضحت وزارة الصحة الإماراتية إجراءات التصديق المجاني على الإجازات المرضية، مع موافقة فورية لمدة تصل إلى خمسة أيام وستة شروط للأهلية ومتطلبات إجازة المرافق.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE Ministry of Health clarified free sick leave attestation, with instant approval for up to five days, six eligibility conditions and companion leave requirements.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "يدلي الناخبون العمانيون غداً الأحد بأصواتهم عبر تطبيق «أنتخب» لاختيار ممثليهم في المجالس البلدية للفترة الرابعة.",
-          "src_ar": "مركز الأخبار",
-          "en": "Omani voters will cast their votes tomorrow, Sunday, via the 'Intakheb' app to choose their representatives in the municipal councils for the fourth term.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "أفادت هيئة مقاومة الجدار والاستيطان بأن سلطات الاحتلال الإسرائيلي أصدرت أمراً عسكرياً بالاستيلاء على 31 دونماً من أراضي طوباس شمال شرقي الضفة الغربية لأغراض عسكرية، على أن يستمر سريانه حتى 31 كانون الأول 2028.",
-          "src_ar": "الجزيرة",
-          "en": "The Wall and Settlement Resistance Commission said Israeli occupation authorities issued a military order seizing 31 dunums of land in Tubas, northeast of the West Bank, for military purposes, effective until 31 December 2028.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "لقي ما لا يقل عن 17 شخصاً حتفهم في انهيارات أرضية ناجمة عن أمطار غزيرة في شمال الإكوادور، بحسب وزير البنية التحتية الإكوادوري.",
-          "src_ar": "مركز الأخبار",
-          "en": "At least 17 people died in landslides caused by heavy rains in northern Ecuador, according to Ecuador's infrastructure minister.",
-          "src_en": "News Center"
+          "ar": "أفادت بيانات حكومية بأن عدد الوفيات الناتجة عن تفشي إيبولا في جمهورية الكونغو الديمقراطية تجاوز 7000.",
+          "src_ar": "رويترز وسكاي نيوز عربية ومركز الأخبار",
+          "en": "Government data showed deaths from the Ebola outbreak in the Democratic Republic of Congo have exceeded 7,000.",
+          "src_en": "Reuters, Sky News Arabia and News Center"
         }
       ]
     },
@@ -60,22 +60,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وقّع الرئيس الأمريكي دونالد ترمب قانوناً لتقييد وصول الصين إلى الرقائق الأمريكية المتقدمة، فيما حذرت الصين من فوضى عالمية بسبب قانون أمريكي لرقائق الذكاء الاصطناعي.",
-          "src_ar": "الجزيرة والعربية Business",
-          "en": "US President Donald Trump signed a law restricting China's access to advanced American chips, while China warned of global chaos over a US artificial intelligence chips law.",
-          "src_en": "Al Jazeera and Al Arabiya Business"
+          "ar": "استحوذت شركة كندية عالمية على ثلاث قطاعات للبحث والاستكشاف عن خامات الذهب والمعادن المصاحبة في مصر.",
+          "src_ar": "العربية مصر",
+          "en": "A global Canadian company acquired three sectors for exploration for gold ores and associated minerals in Egypt.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تصوّت الحكومة العراقية اليوم على مشروع موازنة 2027 وتبحث توحيد سعر البنزين.",
+          "ar": "توقع رئيس الأرجنتين «نهاية حتمية» للتضخم بعد تراجعه من 211% إلى 32%.",
           "src_ar": "العربية Business",
-          "en": "The Iraqi government votes today on the draft 2027 budget and discusses unifying the petrol price.",
+          "en": "Argentina's president predicted an \"inevitable end\" to inflation after it fell from 211% to 32%.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "استهدفت هجمات سيبرانية بالذكاء الاصطناعي أنظمة البطالة في 30 ولاية أمريكية، واستنفرت بنوك آسيا وأستراليا، فيما حث البنك المركزي الأوروبي على الاحتفاظ بالنقد.",
-          "src_ar": "الجزيرة",
-          "en": "Artificial intelligence cyberattacks targeted unemployment systems in 30 US states and put banks in Asia and Australia on alert, while the European Central Bank urged holding cash.",
-          "src_en": "Al Jazeera"
+          "ar": "شغّلت روسيا وحدات جديدة بمصافي النفط لتعزيز إمدادات الوقود.",
+          "src_ar": "العربية Business",
+          "en": "Russia put new units into operation at oil refineries to boost fuel supplies.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     }
