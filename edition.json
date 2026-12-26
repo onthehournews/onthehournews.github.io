@@ -1,50 +1,44 @@
 {
-  "id": "2026-12-26T15:00",
+  "id": "2026-12-26T16:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة الصحة والسكان في مصر فحص 25 مليونًا و960 ألفًا و144 مواطنًا على مستوى الجمهورية ضمن المبادرة الرئاسية لفحص وعلاج الأمراض المزمنة والكشف المبكر عن الاعتلال الكلوي، منذ إطلاقها في سبتمبر 2021 وحتى الآن.",
+          "ar": "قال المسؤول الأمني لكتائب حزب الله العراقية إن رئيس الوزراء علي الزيدي تجاوز خطوط الدم باعتقال إخوة لهم، ودعا القاطنين قرب سفارة واشنطن في بغداد إلى الابتعاد عنها بدءاً من الساعة 6 مساءً، والعاملين في شركات الزيدي إلى ترك الدوام خلال 3 أيام.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية ورويترز",
+          "en": "The security official of Iraq's Kataib Hezbollah said Prime Minister Ali al-Zaidi had crossed blood lines by arresting their brothers, and called on residents near the US embassy in Baghdad to stay away from it from 6 p.m., and on employees of al-Zaidi's companies to leave work within 3 days.",
+          "src_en": "Al Jazeera, Sky News Arabia and Reuters"
+        },
+        {
+          "ar": "قررت جهات التحقيق في الفيوم تجديد حبس طبيب جراح لمدة 15 يوماً على ذمة قضية أخرى، رغم صدور قرار بإخلاء سبيله بكفالة مالية قدرها 50 ألف جنيه في قضية منفصلة، فيما قال مصدر أمني إن الطبيب متهم في عدد من القضايا، بينها الإهمال الطبي وإحداث عاهة مستديمة ومزاولة المهنة بدون ترخيص وانتحال صفة أطباء آخرين.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Ministry of Health and Population announced that 25,960,144 citizens nationwide have been screened under the presidential initiative for screening and treating chronic diseases and early detection of kidney disease, since its launch in September 2021.",
+          "en": "Investigating authorities in Fayoum decided to renew the detention of a surgeon for 15 days in another case, despite a decision to release him on financial bail of 50,000 pounds in a separate case, while a security source said the doctor is accused in a number of cases, including medical negligence, causing permanent disability, practising the profession without a licence and impersonating other doctors.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أدانت مصر الهجوم الإرهابي الذي وقع في منطقة بحيرة تشاد وأسفر عن سقوط عدد من الضحايا والمصابين من أفراد القوات المسلحة التشادية، وأعربت عن تضامنها مع تشاد وخالص تعازيها.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt condemned the terrorist attack in the Lake Chad region that killed and injured a number of Chadian armed forces personnel, and expressed its solidarity with Chad and its sincere condolences.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال مصدر دبلوماسي مصري إن تصريحات رئيس الأرجنتين بشأن اتهام الفلسطينيين بالإرهاب مرفوضة.",
-          "src_ar": "العربية مصر",
-          "en": "An Egyptian diplomatic source said the Argentine president's remarks accusing Palestinians of terrorism are rejected.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "استشهد شخصان جراء استهداف إسرائيلي لبيت لاهيا شمالي قطاع غزة، فيما قال الجيش الإسرائيلي إنه قتل شخصين اجتازا الخط الأصفر شمال القطاع.",
+          "ar": "قال التحالف إن الدفاع الجوي اعترض ودمر صاروخ كروز أطلقته المليشيا الحوثية باتجاه منطقة الرياض.",
           "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Two people were killed in an Israeli strike on Beit Lahia in the northern Gaza Strip, while the Israeli army said it killed two people who crossed the yellow line in the north of the Strip.",
+          "en": "The coalition said air defence intercepted and destroyed a cruise missile launched by the Houthi militia toward the Riyadh region.",
           "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "أغلق مناصرو حزب الله أحد مسالك طريق مطار رفيق الحريري الدولي في بيروت.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Hezbollah supporters closed one of the access roads to Rafic Hariri International Airport in Beirut.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "قال رئيس مجلس إدارة ومدير عام مؤسسة مطار بيروت الدولي محمد شاتيلا إن جميع الطرقات المؤدية إلى المطار أصبحت مقفلة بسبب احتجاجات، وإنهم يجرون اتصالات مع الأجهزة الأمنية والمسؤولين لمحاولة التوصل إلى حل، فيما من المتوقع وصول ما يقارب 20 ألف وافد يومياً إلى المطار خلال فترة الأعياد.",
+          "src_ar": "CNBC عربية",
+          "en": "Mohamed Chatila, chairman and director general of Beirut International Airport, said all roads leading to the airport had become closed because of protests, and that they were in contact with security agencies and officials to try to reach a solution, while about 20,000 arrivals a day are expected at the airport during the holiday period.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أعلنت الجزائر والنيجر تفعيل بروتوكول التعاون العسكري لتعزيز التنسيق الأمني في الساحل الإفريقي.",
+          "ar": "اعتقلت قوات الاحتلال مسناً وابنه وحفيده في منطقة بيرين جنوب شرقي الخليل، بحسب وسائل إعلام فلسطينية.",
           "src_ar": "الجزيرة",
-          "en": "Algeria and Niger announced the activation of their military cooperation protocol to strengthen security coordination in the African Sahel.",
+          "en": "Occupation forces arrested an elderly man, his son and his grandson in the Birin area southeast of Hebron, according to Palestinian media.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تستعد مصر لطرح 6 مناطق جديدة للبحث عن النفط والغاز في جنوب مصر و3 مناطق بالبحر الأحمر خلال مؤتمر إيجبس في مارس المقبل، كما تستعد لتنفيذ مشروع جديد للمسح القاعي بالبحر الأحمر على مساحة 56 ألف كيلومتر مربع بالتعاون مع شركة فيجرو العالمية.",
-          "src_ar": "CNBC عربية",
-          "en": "Egypt is preparing to offer 6 new oil and gas exploration areas in southern Egypt and 3 areas in the Red Sea during the EGYPES conference next March, and to carry out a new seabed survey project in the Red Sea covering 56,000 square kilometres in cooperation with Fugro.",
-          "src_en": "CNBC Arabia"
+          "ar": "أعلنت وكالة الأنباء العراقية تأجيل جلسة التصويت على موازنة عام 2027 التي كان من المقرر انعقادها اليوم.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Iraqi News Agency announced the postponement of the voting session on the 2027 budget that had been scheduled for today.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال المتحدث باسم الحكومة العراقية حيدر العبودي إن مجلس الوزراء يعقد مساء اليوم السبت جلسة مخصصة لاستكمال المناقشة والتصويت على قانون الموازنة العامة الاتحادية لعام 2027 تمهيداً لإقراره وإحالته إلى مجلس النواب.",
-          "src_ar": "CNBC عربية",
-          "en": "Iraqi government spokesman Haider al-Aboudi said the cabinet will hold a session this Saturday evening dedicated to completing discussion and voting on the 2027 federal general budget law, ahead of approving it and referring it to parliament.",
-          "src_en": "CNBC Arabia"
+          "ar": "أعلنت روسيا تشغيل وحدات جديدة في مصافيها، وتتجه وارداتها البحرية من وقود المركبات للارتفاع 13% لتبلغ نحو 440 ألف طن في ديسمبر.",
+          "src_ar": "الجزيرة",
+          "en": "Russia announced the operation of new units at its refineries, and its seaborne imports of vehicle fuel are set to rise 13% to about 440,000 tonnes in December.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تواجه شركة فورد موتور الأميركية دعويين قضائيتين في ولاية أوهايو تتعلقان بوفاة طالبين جامعيين عُثر عليهما داخل سيارة من طراز «فورد برونكو سبورت» موديل 2021، فيما استدعت الشركة المصنعة 704,152 مركبة بسبب مخاطر تسرب غاز أول أكسيد الكربون.",
-          "src_ar": "CNBC عربية",
-          "en": "US automaker Ford Motor faces two lawsuits in Ohio over the deaths of two university students found inside a 2021 Ford Bronco Sport, while the manufacturer recalled 704,152 vehicles over carbon monoxide leak risks.",
-          "src_en": "CNBC Arabia"
+          "ar": "ألغت شركة رايان إير 365 ألف مقعد في النرويج بسبب رسوم المطارات.",
+          "src_ar": "العربية Business",
+          "en": "Ryanair cancelled 365,000 seats in Norway because of airport fees.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يستهدف نبيل الكوكي تدعيم المصري بـ3 صفقات في يناير: لاعب وسط ومدافع وصانع ألعاب.",
+          "ar": "يدير محمود بسيوني مباراة بيراميدز ضد الزمالك، وطارق مجدي على تقنية الفيديو.",
           "src_ar": "في الجول",
-          "en": "Nabil Kouki aims to strengthen Al Masry with 3 signings in January: a midfielder, a defender and a playmaker.",
+          "en": "Mahmoud Bassiouni will referee the Pyramids match against Zamalek, with Tarek Magdy on video technology.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "استفسر المصري وسيراميكا كليوباترا عن البنود الشخصية لأحمد رضا لضمه في يناير.",
+          "src_ar": "في الجول",
+          "en": "Al Masry and Ceramica Cleopatra enquired about Ahmed Reda's personal terms to sign him in January.",
           "src_en": "FilGoal"
         }
       ]
