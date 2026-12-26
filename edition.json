@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-27T02:00",
+  "id": "2026-12-27T03:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الخارجية المصري بدر عبد العاطي إنه تحدث مع نظيره الإيراني عباس عراقجي بشأن التطورات الإقليمية.",
+          "ar": "أعلنت وزارة الصحة والسكان المصرية الدفع بـ10 سيارات إسعاف إلى موقع تصادم قطارين من الخلف بمحطة الطويلة للسكة الحديد بمحافظة الدقهلية، مساء السبت، موضحة أن الحادث أسفر عن وفاة راكب وإصابة آخر نُقل إلى مستشفى المنصورة الدولي.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Minister Badr Abdelatty said he spoke with his Iranian counterpart Abbas Araghchi about regional developments.",
+          "en": "Egypt's Ministry of Health and Population said 10 ambulances were sent to the site of a rear-end collision between two trains at Al-Tawila railway station in Dakahlia Governorate on Saturday evening, adding that one passenger died and another was injured and taken to Mansoura International Hospital.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "هنأ حمدان بن محمد ناصر بن حمد آل خليفة بتعيينه نائباً أول لرئيس وزراء البحرين ومستشاراً للأمن الوطني.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Hamdan bin Mohammed congratulated Nasser bin Hamad Al Khalifa on his appointment as Bahrain's First Deputy Prime Minister and National Security Adviser.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "حذّر الرئيس الأوكراني فولوديمير زيلينسكي من ضربات روسية واسعة محتملة قبل رأس السنة، داعياً إلى خفض التصعيد وكاشفاً عن معلومات استخباراتية بشأن هجمات مرتقبة.",
+          "ar": "نقل الجيش الأمريكي 19 طائرة تزويد بالوقود إلى فلوريدا قرب كوبا، ما أثار تكهنات بشأن تحرك محتمل ضد الحكومة الشيوعية.",
           "src_ar": "غلف نيوز",
-          "en": "Ukrainian President Volodymyr Zelensky warned of potential massive Russian strikes before New Year, urging de-escalation and revealing intelligence on upcoming attacks.",
+          "en": "The US military moved 19 tanker planes to Florida near Cuba, fueling speculation of potential action against the communist government.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "ذكر إعلام لبناني أنه ستُعطى الأوامر لفوج المغاوير في الجيش اللبناني لفتح طريق المطار بالقوة.",
+          "ar": "وجّه المركز الوطني للأرصاد نصائح للاستعداد للأنشطة الخارجية في ليوا.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The National Center of Meteorology issued advice on preparing for outdoor activities in Liwa.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال الإسعاف الإسرائيلي إن 67 شخصاً، بينهم 16 شرطياً، أصيبوا خلال مظاهرات وأعمال شغب مناهضة للحكومة في تل أبيب.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Lebanese media reported that orders will be given to the Lebanese Army's Commando Regiment to open the airport road by force.",
+          "en": "Israeli ambulance services said 67 people, including 16 police officers, were injured during anti-government protests and riots in Tel Aviv.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قالت وزارة الصحة في قطاع غزة إن ثلث حالات الحمل في القطاع عالية الخطورة، وإن 74.4% من الحوامل يواجهن تهديدات بالمضاعفات الصحية.",
+          "ar": "اعتدى مستوطنون على سائق حافلة عربي قرب مستوطنة موديعين عيليت في الضفة الغربية المحتلة.",
           "src_ar": "الجزيرة",
-          "en": "Gaza's Health Ministry said a third of pregnancies in the Strip are high-risk and 74.4% of pregnant women face threats of health complications.",
+          "en": "Settlers assaulted an Arab bus driver near the Modi'in Illit settlement in the occupied West Bank.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "اتفقت منظمة الأمن والتعاون في أوروبا على خطة لأربع سنوات لرؤسائها المقبلين، بحسب ما أعلنته سويسرا.",
-          "src_ar": "رويترز",
-          "en": "The OSCE agreed a four-year plan for its future chairs, Switzerland said.",
-          "src_en": "Reuters"
+          "ar": "خطفت ابنة زعيم كوريا الشمالية الأنظار خلال افتتاح منتجع قرب الصين.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The daughter of North Korea's leader drew attention during the opening of a resort near China.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,16 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ألغت شركة طيران الشرق الأوسط اللبنانية أكثر من 30 رحلة جوية كانت مقررة ليوم الأحد، بسبب احتجاجات تزامنت مع أطول اعتصام حتى الآن خارج المطار الرئيسي في البلاد.",
-          "src_ar": "CNBC عربية",
-          "en": "Lebanon's Middle East Airlines cancelled more than 30 flights scheduled for Sunday because of protests coinciding with the longest sit-in yet outside the country's main airport.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قال رئيس الوزراء العراقي علي فالح الزيدي إنه سيمنح كل عائلة 20 دونماً كاملة الخدمات لتحويلها إلى مزرعة، وإنه سيشغّل مليون أسرة، متوقعاً هجرة عكسية من المدينة إلى الريف.",
-          "src_ar": "CNBC عربية",
-          "en": "Iraqi Prime Minister Ali Falih al-Zaidi said he will give every family 20 fully serviced dunums to turn into a farm and will employ a million families, expecting reverse migration from city to countryside.",
-          "src_en": "CNBC Arabia"
+          "ar": "تعرّضت منصة «كوين بيس» لاختراق، مع تقديرات بسحب 86 مليون دولار من أموالها.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Coinbase was hacked, with estimates that 86 million dollars were withdrawn from its funds.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -72,15 +66,21 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن الأهلي عدم وجود مفاوضات مع التعاون السعودي بشأن إعارة إمام عاشور، وإغلاق ملف رحيله بشكل نهائي.",
+          "ar": "تُقام بطولة السوبر المصري في الدوحة خلال الفترة من 26 إلى 30 يناير المقبل، ويبرز استاد أحمد بن علي واستاد الثمامة ضمن الملاعب المرشحة لاستضافة مباريات البطولة.",
           "src_ar": "في الجول",
-          "en": "Al Ahly announced there are no negotiations with Saudi club Al Taawoun over loaning Imam Ashour, and that the file of his departure is closed definitively.",
+          "en": "The Egyptian Super Cup will be held in Doha from 26 to 30 January, with Ahmad Bin Ali Stadium and Al Thumama Stadium among the venues nominated to host the tournament's matches.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "ينضم شادي العبودي، محلل أداء الإسماعيلي والجونة السابق، إلى الجهاز الفني للأهلي، بحسب مصدر من النادي.",
+          "ar": "قال محمد عبد المنعم إن محمد صلاح جاء إلى غرفته وقال له إنه ينبغي عليه البناء على ما حققه، لأنه لاعب جيد.",
           "src_ar": "في الجول",
-          "en": "Shadi El-Aboudi, former performance analyst at Ismaily and El Gouna, is joining Al Ahly's coaching staff, according to a club source.",
+          "en": "Mohamed Abdelmonem said Mohamed Salah came to his room and told him he should build on what he had achieved, because he is a good player.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "قال محمد عبد المنعم إنه كان متفقاً مع الأهلي على الرحيل حال التتويج بلقب دوري أبطال إفريقيا، وإن الخطيب طلب منه أن يجلس مع والده لأنه أهلاوي جداً.",
+          "src_ar": "في الجول",
+          "en": "Mohamed Abdelmonem said he had agreed with Al Ahly to leave if they won the CAF Champions League title, and that El Khatib asked to sit with his father because he is a devoted Ahly fan.",
           "src_en": "FilGoal"
         }
       ]
