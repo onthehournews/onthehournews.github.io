@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-26T17:00",
+  "id": "2026-12-26T18:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مسؤول عراقي إن القوات الأمنية تنفذ حملة اعتقالات في حق قيادات لكتائب حزب الله وحركة حقوق.",
+          "ar": "دعا وزير الخارجية الإيراني جميع الأطراف في العراق إلى ضبط النفس، بحسب ما نقلته رويترز.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Iran's foreign minister called on all parties in Iraq to exercise restraint, according to Reuters.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "أعلن الجيش الكويتي وفاة أحد منتسبيه إثر سكتة قلبية أثناء أداء واجبه.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Kuwait's army announced the death of one of its members from a heart attack while performing his duty.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قالت مصادر إن السلطات العراقية أغلقت المربع الرئاسي في المنطقة الخضراء ببغداد، الذي يضم المقر الرئاسي ومنازل مسؤولين بارزين، وإن أرتالاً عسكرية اتجهت إلى المنطقة الخضراء.",
           "src_ar": "الجزيرة",
-          "en": "An Iraqi official said security forces were carrying out an arrest campaign against leaders of Kataib Hezbollah and the Huquq movement.",
+          "en": "Sources said Iraqi authorities closed the presidential square in Baghdad's Green Zone, which houses the presidential headquarters and homes of senior officials, and that military convoys headed to the Green Zone.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقلت وكالة أنباء فارس عن مصادر أن هادي العامري قطع زيارته لطهران وعاد إلى العراق بعد صدور بيان كتائب حزب الله.",
+          "ar": "سيوقّع الرئيس الأمريكي دونالد ترمب قانوناً لتقييد وصول الصين إلى الرقائق الأمريكية المتقدمة.",
           "src_ar": "الجزيرة",
-          "en": "Fars News Agency quoted sources as saying Hadi al-Amiri cut short his visit to Tehran and returned to Iraq after the Kataib Hezbollah statement was issued.",
+          "en": "US President Donald Trump will sign a law restricting China's access to advanced American chips.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت وزارة الدفاع العراقية إن قواتها ستتصدى بحزم لأي اعتداء يمس سيادة العراق وسلامة أراضيه، وإنها ملتزمة بتنفيذ توجيهات القائد العام للقوات المسلحة لحماية المنشآت والمصالح الحيوية، ولن تسمح بتهديد أمن العراق أو ترويع مواطنيه والمقيمين على أرضه.",
-          "src_ar": "الجزيرة",
-          "en": "Iraq's Defence Ministry said its forces would firmly confront any aggression against Iraq's sovereignty and territorial integrity, that it was committed to implementing the commander-in-chief's directives to protect vital installations and interests, and that it would not allow Iraq's security to be threatened or its citizens and residents to be terrorised.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت وزارة الداخلية العراقية إنها عززت الإجراءات الأمنية في عموم مناطق العاصمة بغداد.",
-          "src_ar": "الجزيرة",
-          "en": "Iraq's Interior Ministry said it had reinforced security measures across all areas of the capital, Baghdad.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "حثت قناة الجزيرة باكستان على التراجع عن قرارها حظر الشبكة، مشيرة إلى مخاوف بشأن حرية الصحافة والرقابة.",
-          "src_ar": "غلف نيوز",
-          "en": "Al Jazeera urged Pakistan to reverse its decision to ban the network, citing concerns over press freedom and censorship.",
-          "src_en": "Gulf News"
+          "ar": "قالت حكومة باراغواي إنها أجلت 7500 شخص جراء فيضانات مرتبطة بظاهرة النينيو.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Paraguay's government said it evacuated 7,500 people due to flooding linked to the El Niño phenomenon.",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -48,22 +48,40 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رفعت هيئة قناة السويس الرسوم الإضافية المفروضة على الوحدات العائمة الخاصة العابرة للقناة في الاتجاهين لتصل إلى 31% من رسوم العبور العادية، مقابل 26% حالياً، على أن يدخل التعديل حيز التنفيذ اعتباراً من 15 مارس 2027، وتظل هذه الرسوم الإضافية مؤقتة وقابلة للتعديل أو الإلغاء.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The Suez Canal Authority raised the additional fees imposed on private floating units transiting the canal in both directions to 31% of normal transit fees, compared with 26% currently, with the amendment taking effect from 15 March 2027; the additional fees remain temporary and subject to amendment or cancellation.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "قال وزير المالية المصري أحمد كجوك إن الإيرادات الضريبية ارتفعت بأكثر من 70% خلال عامين دون فرض أعباء جديدة، بإيرادات إضافية تتجاوز تريليوناً و100 مليار جنيه.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Finance Minister Ahmed Kouchouk said tax revenues rose by more than 70% over two years without imposing new burdens, with additional revenues exceeding 1.1 trillion Egyptian pounds.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "جددت دول مجلس التعاون الخليجي قلقها من التداعيات العابرة للحدود لتشريعات الاتحاد الأوروبي المتعلقة بالاستدامة والمناخ، مع ارتفاع محتمل في تكاليف السفر والشحن نتيجة التوسع الأحادي في تطبيق نظام تداول الانبعاثات الأوروبي على الطيران المدني الدولي.",
+          "ar": "تستعد مصر لطرح 9 مناطق جديدة للبحث عن البترول والغاز في الصحراء الغربية، بعد مسح سيزمي غطى 100 ألف كيلومتر.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt is preparing to offer nine new areas for oil and gas exploration in the Western Desert, after a seismic survey covering 100,000 kilometres.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "منعت هولندا بيع نظارات ميتا وسط قلق أوروبي، فيما طالبت ست دول بإرشادات مشتركة بشأنها.",
           "src_ar": "CNBC عربية",
-          "en": "Gulf Cooperation Council states renewed their concern over the cross-border repercussions of European Union sustainability and climate legislation, with a possible rise in travel and shipping costs as a result of the unilateral expansion of the European emissions trading system to international civil aviation.",
+          "en": "The Netherlands banned the sale of Meta glasses amid European concern, while six countries called for common guidelines on them.",
           "src_en": "CNBC Arabia"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "سجل إليا غرويف هدفاً في مرمى فريقه ليدز يونايتد أمام أستون فيلا، ليتقدم أستون فيلا بنتيجة 1-0 في الدقيقة 27 من المباراة الجارية.",
+          "src_ar": "في الجول",
+          "en": "Ilia Gruev scored an own goal for his team Leeds United against Aston Villa, giving Aston Villa a 1-0 lead in the 27th minute of the ongoing match.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "هدد هجوم سيبراني على بنك سنابي اليوناني بيانات 20 ألف عميل.",
-          "src_ar": "العربية Business",
-          "en": "A cyberattack on Greece's Snappi bank threatened the data of 20,000 customers.",
-          "src_en": "Al Arabiya Business"
+          "ar": "تولى باسكال يانسن مهمة تدريب فينورد.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Pascal Jansen took over as Feyenoord coach.",
+          "src_en": "beIN Sports"
         }
       ]
     }
