@@ -1,57 +1,63 @@
 {
-  "id": "2026-12-26T23:00",
+  "id": "2026-12-27T00:00",
   "date": {
-    "ar": "السبت 26 ديسمبر 2026",
-    "en": "Saturday 26 December 2026"
+    "ar": "الأحد 27 ديسمبر 2026",
+    "en": "Sunday 27 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الدفاع الإثيوبي إن بلاده لن تستخدم قواتها أبداً ضد مصر، فيما قال وزير الدفاع المصري إن أمن السودان خط أحمر ولا يمكن تجاوز سد النهضة.",
+          "ar": "أعلنت هيئة قناة السويس رفع الرسوم الإضافية على 11 فئة من السفن العابرة للقناة بنسب تتراوح بين 5% و10% اعتباراً من 15 مارس، لترتفع على ناقلات المشتقات البترولية المحملة من 37% إلى 47% والفارغة من 27% إلى 37%.",
           "src_ar": "العربية مصر",
-          "en": "Ethiopia's defence minister said his country will never use its forces against Egypt, while Egypt's defence minister said Sudan's security is a red line and the Grand Ethiopian Renaissance Dam cannot be bypassed.",
+          "en": "The Suez Canal Authority announced raising additional fees on 11 categories of ships transiting the canal by between 5% and 10% from 15 March, with loaded petroleum product tankers rising from 37% to 47% and empty ones from 27% to 37%.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال السفير الأمريكي لدى إسرائيل مايك هاكابي إن واشنطن سترد بقوة على إيران إذا استهدفت إسرائيل بأي هجوم.",
+          "ar": "قال الجيش الإسرائيلي إنه استهدف قيادياً كبيراً في حزب الله، وذكرت القناة 14 الإسرائيلية أن المستهدف في غارة دوحة الحص بجبل لبنان هو رئيس أركان حزب الله، فيما أشارت إذاعة الجيش الإسرائيلي إلى مؤشرات أولية ترجح مقتل القيادي المستهدف.",
+          "src_ar": "رويترز وسكاي نيوز عربية والجزيرة",
+          "en": "The Israeli military said it struck a senior Hezbollah member, Israel's Channel 14 said the target in the Douhet al-Hoss raid in Mount Lebanon was Hezbollah's chief of staff, and Israeli army radio cited initial indications suggesting the targeted leader was killed.",
+          "src_en": "Reuters, Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "استأنف أنصار حزب الله احتجاجاتهم وأغلقوا طريق مطار بيروت بعد يومين من الهدوء، فيما دعا الرئيس جوزيف عون إلى الحوار ضمن المؤسسات الدستورية.",
           "src_ar": "الجزيرة",
-          "en": "US Ambassador to Israel Mike Huckabee said Washington will respond forcefully to Iran if it targets Israel with any attack.",
+          "en": "Hezbollah supporters resumed their protests and closed the Beirut airport road after two days of calm, while President Joseph Aoun called for dialogue within constitutional institutions.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال وزير الخارجية الإيراني إنه يثمّن دور العراق في منع تدخل أي طرف خارجي وإبعاد المنطقة عن التوتر والتصعيد.",
+          "ar": "عاد الوفد العراقي إلى بغداد بعد مباحثات مع المسؤولين الإيرانيين في طهران.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Iraqi delegation returned to Baghdad after talks with Iranian officials in Tehran.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "أغلقت السلطات الباكستانية مكتب الجزيرة في إسلام أباد بالقوة، وأدانت الشبكة القرار وطالبت بالتراجع عنه.",
           "src_ar": "الجزيرة",
-          "en": "Iran's foreign minister said he appreciates Iraq's role in preventing interference by any external party and keeping the region away from tension and escalation.",
+          "en": "Pakistani authorities forcibly closed Al Jazeera's office in Islamabad, and the network condemned the decision and demanded it be reversed.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أطلقت وزارة النقل والاتصالات وتقنية المعلومات في عُمان منصة «سند» الرقمية لخدمات النقل البري.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman's Ministry of Transport, Communications and Information Technology launched the digital «Sanad» platform for land transport services.",
-          "src_en": "News Center"
+          "ar": "قُتل ثلاثة أطفال وشخص بالغ في حادث طعن جماعي بولاية فلوريدا الأمريكية.",
+          "src_ar": "رويترز",
+          "en": "Three children and one adult were killed in a mass stabbing in Florida.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قال جيش التحرير الشعبي الصيني إنه سينظم تدريبات عسكرية مشتركة حول تايوان في الفترة من 27 إلى 31 ديسمبر.",
-          "src_ar": "الجزيرة",
-          "en": "China's People's Liberation Army said it will hold joint military exercises around Taiwan from 27 to 31 December.",
-          "src_en": "Al Jazeera"
+          "ar": "قال نقيب المهن الموسيقية في مصر مصطفى كامل إنه تقرر منع أصالة وجنات عن العمل ومزاولة المهنة في مصر لحين انتهاء التحقيقات في أزمة «فيديو منير».",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's head of the Musicians' Syndicate, Mostafa Kamel, said Assala and Jannat have been barred from working and practising the profession in Egypt pending the end of investigations into the 'Mounir video' crisis.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت منظمة البيدر الحقوقية إن المستوطنين نفذوا 22 اعتداءً في الضفة الغربية خلال 24 ساعة طالت التجمعات البدوية ومنازل الفلسطينيين.",
-          "src_ar": "الجزيرة",
-          "en": "The Al-Baydar human rights organisation said settlers carried out 22 attacks in the West Bank in 24 hours, targeting Bedouin communities and Palestinian homes.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "اندلع حريق في مخلفات نفطية قرب أنابيب النفط والغاز بقضاء بيجي في محافظة صلاح الدين شمالي العراق، إثر تسرب نفطي أثناء أعمال الصيانة.",
-          "src_ar": "الجزيرة",
-          "en": "A fire broke out in oil waste near oil and gas pipelines in Baiji district in Salahuddin province, northern Iraq, following an oil leak during maintenance work.",
-          "src_en": "Al Jazeera"
+          "ar": "ضربت ثلوج كثيفة مدينة سابورو اليابانية وتسببت في شلل واسع بحركة النقل، مع توقف قطارات السكك الحديدية اليابانية والرحلات الجوية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Heavy snow hit the Japanese city of Sapporo and caused widespread transport paralysis, with JR trains and flights halted.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -60,10 +66,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أعلنت السعودية اعتماد قواعد تنظيم نشاط تقديم خدمات توطين الأعمال، بهدف تمكين المنشآت الأجنبية من ممارسة أعمالها في المملكة بصورة منظمة وتوفير بيئة أعمال محفزة للاستثمار، وذلك اعتباراً من الربع الأول من عام 2027.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi Arabia announced the approval of rules regulating business localisation services, aimed at enabling foreign establishments to operate in the Kingdom in an organised manner and providing an investment-stimulating business environment, effective from the first quarter of 2027.",
-          "src_en": "CNBC Arabia"
+          "ar": "ارتفعت المساحة المعلنة للمنطقة الصناعية الروسية في مصر إلى مليون متر مربع، بما يعادل 100 هكتار، مقارنة بنحو 500 ألف متر مربع في بيانات رسمية سابقة، بالتزامن مع إعداد أكثر من 30 اتفاقية مع شركات روسية لإقامة مشروعات صناعية داخل المنطقة.",
+          "src_ar": "العربية مصر",
+          "en": "The announced area of the Russian industrial zone in Egypt rose to one million square metres, equivalent to 100 hectares, compared with about 500,000 square metres in previous official data, as more than 30 agreements are being prepared with Russian companies to set up industrial projects in the zone.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز برايتون على فولهام 4-صفر وصعد للمركز الثاني بالدوري الإنجليزي الممتاز لكرة القدم، وتغلب أستون فيلا على ليدز 2-صفر.",
-          "src_ar": "رويترز",
-          "en": "Brighton beat Fulham 4-0 and rose to second place in the English Premier League, and Aston Villa defeated Leeds 2-0.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أعلن الأهلي قائمته لمواجهة غزل المحلة في كأس الرابطة، بعودة شلبي بعد غياب طويل وقيادة طاهر للهجوم.",
-          "src_ar": "في الجول",
-          "en": "Al Ahly announced their squad to face Ghazl El Mahalla in the League Cup, with Shalaby returning after a long absence and Taher leading the attack.",
-          "src_en": "FilGoal"
+          "ar": "تعادل هال سيتي مع ضيفه ليفربول 1-1 في الدوري الإنجليزي الممتاز لكرة القدم.",
+          "src_ar": "بي إن سبورتس وفي الجول",
+          "en": "Hull City drew 1-1 with visitors Liverpool in the English Premier League.",
+          "src_en": "beIN Sports and FilGoal"
         }
       ]
     }
