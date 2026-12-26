@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-26T11:00",
+  "id": "2026-12-26T12:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أكد وزير الخارجية السوداني محيي الدين سالم أن «العدوان الإثيوبي» على الأراضي السودانية يُعدّ إعلان حرب.",
+          "ar": "نجحت مصر في إعادة البحارة المصريين إلى أرض الوطن بعد استهداف ناقلة نفط بمسيرة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt succeeded in returning Egyptian sailors home after an oil tanker was targeted by a drone.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "وصل وفد عراقي رفيع إلى طهران لبحث استهداف ناقلات النفط العراقية، بحسب إعلام عراقي.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "A senior Iraqi delegation arrived in Tehran to discuss the targeting of Iraqi oil tankers, according to Iraqi media.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "أوقف القضاء الأمريكي مؤقتاً حجب بيانات آلاف المهاجرين المحتجزين.",
           "src_ar": "الجزيرة",
-          "en": "Sudanese Foreign Minister Mohieddin Salem affirmed that the \"Ethiopian aggression\" against Sudanese territory amounts to a declaration of war.",
+          "en": "The US judiciary temporarily halted the withholding of data on thousands of detained migrants.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رفضت وزارة الخارجية الإثيوبية رفضاً قاطعاً محاولات نسب أفعال قوات الدعم السريع إلى إثيوبيا، مؤكدة التزامها بتأمين حدودها وضمان عدم استخدام أراضيها منطلقاً لأي من طرفي النزاع في السودان.",
+          "ar": "أوضحت وزارة الصحة الإماراتية إجراءات التصديق المجاني على الإجازات المرضية، مع موافقة فورية لمدة تصل إلى خمسة أيام وستة شروط للأهلية ومتطلبات إجازة المرافق.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE Ministry of Health clarified free sick leave attestation, with instant approval for up to five days, six eligibility conditions and companion leave requirements.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "يدلي الناخبون العمانيون غداً الأحد بأصواتهم عبر تطبيق «أنتخب» لاختيار ممثليهم في المجالس البلدية للفترة الرابعة.",
+          "src_ar": "مركز الأخبار",
+          "en": "Omani voters will cast their votes tomorrow, Sunday, via the 'Intakheb' app to choose their representatives in the municipal councils for the fourth term.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "أفادت هيئة مقاومة الجدار والاستيطان بأن سلطات الاحتلال الإسرائيلي أصدرت أمراً عسكرياً بالاستيلاء على 31 دونماً من أراضي طوباس شمال شرقي الضفة الغربية لأغراض عسكرية، على أن يستمر سريانه حتى 31 كانون الأول 2028.",
           "src_ar": "الجزيرة",
-          "en": "Ethiopia's Foreign Ministry categorically rejected attempts to attribute the Rapid Support Forces' actions to Ethiopia, affirming its commitment to securing its borders and ensuring its territory is not used as a launchpad by either party to the conflict in Sudan.",
+          "en": "The Wall and Settlement Resistance Commission said Israeli occupation authorities issued a military order seizing 31 dunums of land in Tubas, northeast of the West Bank, for military purposes, effective until 31 December 2028.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلن الجيش التشادي مقتل 56 من جنوده وإصابة 145 آخرين إثر هجوم لتنظيم «بوكو حرام» استهدف دورية عسكرية في منطقة بحيرة تشاد، مشيراً إلى مقتل أكثر من 200 مقاتل من التنظيم، بينهم أربعة قياديين.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "Chad's army announced 56 of its soldiers were killed and 145 others wounded in a Boko Haram attack targeting a military patrol in the Lake Chad region, saying more than 200 of the group's fighters, including four leaders, were killed.",
-          "src_en": "Al Jazeera and Reuters"
-        },
-        {
-          "ar": "دعا وزير الخارجية الإيراني عباس عراقجي إلى تشكيل نظام أمني إقليمي جديد خالٍ من الوجود العسكري الأجنبي، خلال مؤتمر صحفي في طشقند عاصمة أوزبكستان.",
-          "src_ar": "الجزيرة",
-          "en": "Iranian Foreign Minister Abbas Araghchi called for a new regional security system free of foreign military presence, during a press conference in Tashkent, the capital of Uzbekistan.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس الكوري الجنوبي لي جيه ميونج إن كوريا الجنوبية ستبدأ قريباً العمل على غواصة تعمل بالطاقة النووية، في وقت تواصل فيه سول محادثاتها مع واشنطن لتأمين الوقود النووي لهذه الغواصة.",
-          "src_ar": "رويترز العربية",
-          "en": "South Korean President Lee Jae Myung said South Korea will soon begin work on a nuclear-powered submarine, as Seoul continues talks with Washington to secure nuclear fuel for it.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "سجلت الصين 3 إصابات بفيروس «ميرس» بينها وفاة، في أول ظهور للفيروس في البلاد منذ عام 2015، وسط تحقيقات لمنظمة الصحة العالمية بشأن مصدر العدوى.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "China recorded 3 cases of the MERS virus, including one death, in the virus's first appearance in the country since 2015, amid World Health Organization investigations into the source of infection.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "خلّف حريق في دار للمسنين في البرازيل 14 قتيلاً.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A fire at a nursing home in Brazil left 14 people dead.",
-          "src_en": "Emirates Today"
+          "ar": "لقي ما لا يقل عن 17 شخصاً حتفهم في انهيارات أرضية ناجمة عن أمطار غزيرة في شمال الإكوادور، بحسب وزير البنية التحتية الإكوادوري.",
+          "src_ar": "مركز الأخبار",
+          "en": "At least 17 people died in landslides caused by heavy rains in northern Ecuador, according to Ecuador's infrastructure minister.",
+          "src_en": "News Center"
         }
       ]
     },
@@ -60,22 +60,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استحوذت شركة كندية على 3 قطاعات للتنقيب عن الذهب في مصر.",
-          "src_ar": "العربية مصر",
-          "en": "A Canadian company has acquired 3 gold exploration blocks in Egypt.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وقّع الرئيس الأمريكي دونالد ترمب قانوناً لتقييد وصول الصين إلى الرقائق الأمريكية المتقدمة، فيما حذرت الصين من فوضى عالمية بسبب قانون أمريكي لرقائق الذكاء الاصطناعي.",
+          "src_ar": "الجزيرة والعربية Business",
+          "en": "US President Donald Trump signed a law restricting China's access to advanced American chips, while China warned of global chaos over a US artificial intelligence chips law.",
+          "src_en": "Al Jazeera and Al Arabiya Business"
         },
         {
-          "ar": "تستهدف مصر دخول 5 مصانع جديدة لقطاع السيارات خلال عام 2027.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt is targeting the entry of 5 new factories into the automotive sector during 2027.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "تلقت أوكرانيا 1.4 مليار دولار من البنك الدولي بضمانات يابانية.",
+          "ar": "تصوّت الحكومة العراقية اليوم على مشروع موازنة 2027 وتبحث توحيد سعر البنزين.",
           "src_ar": "العربية Business",
-          "en": "Ukraine has received $1.4 billion from the World Bank with Japanese guarantees.",
+          "en": "The Iraqi government votes today on the draft 2027 budget and discusses unifying the petrol price.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "استهدفت هجمات سيبرانية بالذكاء الاصطناعي أنظمة البطالة في 30 ولاية أمريكية، واستنفرت بنوك آسيا وأستراليا، فيما حث البنك المركزي الأوروبي على الاحتفاظ بالنقد.",
+          "src_ar": "الجزيرة",
+          "en": "Artificial intelligence cyberattacks targeted unemployment systems in 30 US states and put banks in Asia and Australia on alert, while the European Central Bank urged holding cash.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
