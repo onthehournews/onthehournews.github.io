@@ -1,63 +1,57 @@
 {
-  "id": "2026-12-27T00:00",
+  "id": "2026-12-27T01:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت هيئة قناة السويس رفع الرسوم الإضافية على 11 فئة من السفن العابرة للقناة بنسب تتراوح بين 5% و10% اعتباراً من 15 مارس، لترتفع على ناقلات المشتقات البترولية المحملة من 37% إلى 47% والفارغة من 27% إلى 37%.",
+          "ar": "قدّم وزير النقل المصري الفريق كامل الوزير واجب العزاء لأسرة مزارع تصدى للصوص حاولوا سرقة قضبان قطار القصب في قنا.",
           "src_ar": "العربية مصر",
-          "en": "The Suez Canal Authority announced raising additional fees on 11 categories of ships transiting the canal by between 5% and 10% from 15 March, with loaded petroleum product tankers rising from 37% to 47% and empty ones from 27% to 37%.",
+          "en": "Egypt's Transport Minister, Lieutenant General Kamel El-Wazir, offered condolences to the family of a farmer who confronted thieves trying to steal sugarcane train rails in Qena.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الجيش الإسرائيلي إنه استهدف قيادياً كبيراً في حزب الله، وذكرت القناة 14 الإسرائيلية أن المستهدف في غارة دوحة الحص بجبل لبنان هو رئيس أركان حزب الله، فيما أشارت إذاعة الجيش الإسرائيلي إلى مؤشرات أولية ترجح مقتل القيادي المستهدف.",
-          "src_ar": "رويترز وسكاي نيوز عربية والجزيرة",
-          "en": "The Israeli military said it struck a senior Hezbollah member, Israel's Channel 14 said the target in the Douhet al-Hoss raid in Mount Lebanon was Hezbollah's chief of staff, and Israeli army radio cited initial indications suggesting the targeted leader was killed.",
-          "src_en": "Reuters, Sky News Arabia and Al Jazeera"
-        },
-        {
-          "ar": "استأنف أنصار حزب الله احتجاجاتهم وأغلقوا طريق مطار بيروت بعد يومين من الهدوء، فيما دعا الرئيس جوزيف عون إلى الحوار ضمن المؤسسات الدستورية.",
-          "src_ar": "الجزيرة",
-          "en": "Hezbollah supporters resumed their protests and closed the Beirut airport road after two days of calm, while President Joseph Aoun called for dialogue within constitutional institutions.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "عاد الوفد العراقي إلى بغداد بعد مباحثات مع المسؤولين الإيرانيين في طهران.",
+          "ar": "قال الجيش الإسرائيلي إنه استهدف وقضى على رئيس أركان حزب الله، وذكر إعلام إسرائيلي أن تصفية بلال أبو عيسى تمت بموافقة القيادة السياسية وأنه تم إبلاغ الأمريكيين بالعملية.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The Iraqi delegation returned to Baghdad after talks with Iranian officials in Tehran.",
+          "en": "The Israeli military said it targeted and killed Hezbollah's chief of staff, and Israeli media said Bilal Abu Issa's killing was approved by the political leadership and that the Americans were notified of the operation.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "أغلقت السلطات الباكستانية مكتب الجزيرة في إسلام أباد بالقوة، وأدانت الشبكة القرار وطالبت بالتراجع عنه.",
+          "ar": "أعلن مطار بيروت الدولي تعليق الرحلات الجوية الأحد لمدة 6 ساعات، من السادسة صباحاً حتى الثانية عشرة ظهراً بالتوقيت المحلي، عقب استئناف أنصار حزب الله احتجاجاتهم المناهضة للحكومة وقطع الطرق المؤدية إلى المطار.",
           "src_ar": "الجزيرة",
-          "en": "Pakistani authorities forcibly closed Al Jazeera's office in Islamabad, and the network condemned the decision and demanded it be reversed.",
+          "en": "Beirut International Airport announced the suspension of flights on Sunday for 6 hours, from 6 a.m. to 12 noon local time, after Hezbollah supporters resumed their anti-government protests and blocked roads leading to the airport.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قُتل ثلاثة أطفال وشخص بالغ في حادث طعن جماعي بولاية فلوريدا الأمريكية.",
-          "src_ar": "رويترز",
-          "en": "Three children and one adult were killed in a mass stabbing in Florida.",
-          "src_en": "Reuters"
+          "ar": "قالت القناة 12 الإسرائيلية إن القيادة الشمالية في حالة تأهب بعد عملية استهداف رئيس أركان حزب الله في جبل لبنان.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Israel's Channel 12 said the Northern Command is on alert after the operation targeting Hezbollah's chief of staff in Mount Lebanon.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال نقيب المهن الموسيقية في مصر مصطفى كامل إنه تقرر منع أصالة وجنات عن العمل ومزاولة المهنة في مصر لحين انتهاء التحقيقات في أزمة «فيديو منير».",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's head of the Musicians' Syndicate, Mostafa Kamel, said Assala and Jannat have been barred from working and practising the profession in Egypt pending the end of investigations into the 'Mounir video' crisis.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال وزير العدل اللبناني عادل نصار إن الأدلة الواردة في القرار الاتهامي لا تشير إلى تملّك حزب الله مواد النيترات، وإن الحزب لديه مشكلة مع فكرة دولة القانون.",
+          "src_ar": "الجزيرة",
+          "en": "Lebanese Justice Minister Adel Nassar said the evidence in the indictment does not indicate that Hezbollah owned nitrate materials, and that the party has a problem with the idea of the rule of law.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ضربت ثلوج كثيفة مدينة سابورو اليابانية وتسببت في شلل واسع بحركة النقل، مع توقف قطارات السكك الحديدية اليابانية والرحلات الجوية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Heavy snow hit the Japanese city of Sapporo and caused widespread transport paralysis, with JR trains and flights halted.",
-          "src_en": "CNBC Arabia"
+          "ar": "اعتدى مستوطنون على سائق حافلة فلسطيني قرب مستوطنة موديعين عيليت في الضفة الغربية المحتلة.",
+          "src_ar": "الجزيرة",
+          "en": "Settlers attacked a Palestinian bus driver near the Modi'in Illit settlement in the occupied West Bank.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أثار اعتداء على 3 أطفال في فرنسا، تخللته إهانات عنصرية وتهديد بالقتل والدهس، موجة إدانات واسعة.",
+          "src_ar": "الجزيرة",
+          "en": "An attack on 3 children in France, involving racist insults and threats of killing and running them over, sparked a wide wave of condemnation.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -66,10 +60,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفعت المساحة المعلنة للمنطقة الصناعية الروسية في مصر إلى مليون متر مربع، بما يعادل 100 هكتار، مقارنة بنحو 500 ألف متر مربع في بيانات رسمية سابقة، بالتزامن مع إعداد أكثر من 30 اتفاقية مع شركات روسية لإقامة مشروعات صناعية داخل المنطقة.",
-          "src_ar": "العربية مصر",
-          "en": "The announced area of the Russian industrial zone in Egypt rose to one million square metres, equivalent to 100 hectares, compared with about 500,000 square metres in previous official data, as more than 30 agreements are being prepared with Russian companies to set up industrial projects in the zone.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا إنه سيشارك في الاجتماع السنوي للمنتدى الاقتصادي العالمي في دافوس بسويسرا للمرة الأولى منذ عقدين، حيث يعتزم الدعوة إلى التعددية.",
+          "src_ar": "رويترز",
+          "en": "Brazilian President Luiz Inacio Lula da Silva said he will take part in the World Economic Forum's annual meeting in Davos, Switzerland, for the first time in two decades, where he plans to advocate multilateralism.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تعادل هال سيتي مع ضيفه ليفربول 1-1 في الدوري الإنجليزي الممتاز لكرة القدم.",
-          "src_ar": "بي إن سبورتس وفي الجول",
-          "en": "Hull City drew 1-1 with visitors Liverpool in the English Premier League.",
-          "src_en": "beIN Sports and FilGoal"
+          "ar": "وافق الأهلي مبدئياً على العرض المقدم من التعاون السعودي لاستعارة إمام عاشور، وشهدت الساعات الماضية تقارباً بين الطرفين حول القيمة المالية للصفقة، فيما لا تزال آلية السداد محل خلاف، إذ ترفض إدارة الأهلي جدولة المبلغ على دفعات.",
+          "src_ar": "في الجول نقلاً عن الرياضية السعودية",
+          "en": "Al Ahly have agreed in principle to Saudi club Al Taawoun's offer to loan Imam Ashour, and the past hours saw the two sides move closer on the deal's financial value, while the payment mechanism remains disputed, as Al Ahly's management refuses to schedule the amount in instalments.",
+          "src_en": "FilGoal, citing Saudi newspaper Al Riyadiya"
+        },
+        {
+          "ar": "تقدّم مانشستر سيتي على نيوكاسل 2-1 عند الدقيقة 43، بعدما سجّل مورفي هدف التعادل لنيوكاسل ثم أعاد دوكو التقدم للسيتي بهدفين في دقيقتين.",
+          "src_ar": "في الجول",
+          "en": "Manchester City led Newcastle 2-1 in the 43rd minute, after Murphy scored the equaliser for Newcastle and Doku then restored City's lead, with two goals in two minutes.",
+          "src_en": "FilGoal"
         }
       ]
     }
