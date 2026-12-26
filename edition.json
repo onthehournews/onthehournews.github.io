@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-26T14:00",
+  "id": "2026-12-26T15:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "دعا مجلس التعاون الخليجي العراق إلى اتخاذ إجراءات حازمة لوقف الاعتداءات ضد الكويت.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Gulf Cooperation Council called on Iraq to take firm measures to stop the attacks against Kuwait.",
-          "src_en": "Sky News Arabia"
+          "ar": "أعلنت وزارة الصحة والسكان في مصر فحص 25 مليونًا و960 ألفًا و144 مواطنًا على مستوى الجمهورية ضمن المبادرة الرئاسية لفحص وعلاج الأمراض المزمنة والكشف المبكر عن الاعتلال الكلوي، منذ إطلاقها في سبتمبر 2021 وحتى الآن.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Ministry of Health and Population announced that 25,960,144 citizens nationwide have been screened under the presidential initiative for screening and treating chronic diseases and early detection of kidney disease, since its launch in September 2021.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وصفت إثيوبيا النزاع على حدود السودان بالمقلق ونفت انطلاق هجمات من أراضيها.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Ethiopia described the conflict on Sudan's border as worrying and denied that attacks were launched from its territory.",
-          "src_en": "Sky News Arabia"
+          "ar": "أدانت مصر الهجوم الإرهابي الذي وقع في منطقة بحيرة تشاد وأسفر عن سقوط عدد من الضحايا والمصابين من أفراد القوات المسلحة التشادية، وأعربت عن تضامنها مع تشاد وخالص تعازيها.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt condemned the terrorist attack in the Lake Chad region that killed and injured a number of Chadian armed forces personnel, and expressed its solidarity with Chad and its sincere condolences.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت هيئة البث الإسرائيلية إن إسرائيل تسعى للحصول على شرعية دولية قبل استئناف العمليات العسكرية في غزة، فيما ذكرت القناة 13 الإسرائيلية أن إسرائيل حددت 15 أبريل المقبل مهلة نهائية لنزع سلاح حماس وتفكيك قدراتها العسكرية.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Israeli Broadcasting Authority said Israel is seeking international legitimacy before resuming military operations in Gaza, while Israel's Channel 13 said Israel set next 15 April as a final deadline for disarming Hamas and dismantling its military capabilities.",
-          "src_en": "Sky News Arabia"
+          "ar": "قال مصدر دبلوماسي مصري إن تصريحات رئيس الأرجنتين بشأن اتهام الفلسطينيين بالإرهاب مرفوضة.",
+          "src_ar": "العربية مصر",
+          "en": "An Egyptian diplomatic source said the Argentine president's remarks accusing Palestinians of terrorism are rejected.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال حزب الله إن القرار الاتهامي في انفجار مرفأ بيروت كشف عن استنسابية في الاتهام وتجاوز مشين للدستور، وإن السلطة تستسهل استخدام القضاء لتصفية حساباتها مع من لا يروق لها في خياراته.",
+          "ar": "استشهد شخصان جراء استهداف إسرائيلي لبيت لاهيا شمالي قطاع غزة، فيما قال الجيش الإسرائيلي إنه قتل شخصين اجتازا الخط الأصفر شمال القطاع.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Two people were killed in an Israeli strike on Beit Lahia in the northern Gaza Strip, while the Israeli army said it killed two people who crossed the yellow line in the north of the Strip.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "أغلق مناصرو حزب الله أحد مسالك طريق مطار رفيق الحريري الدولي في بيروت.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Hezbollah supporters closed one of the access roads to Rafic Hariri International Airport in Beirut.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "أعلنت الجزائر والنيجر تفعيل بروتوكول التعاون العسكري لتعزيز التنسيق الأمني في الساحل الإفريقي.",
           "src_ar": "الجزيرة",
-          "en": "Hezbollah said the indictment decision in the Beirut port explosion revealed selectivity in the accusation and a shameful violation of the constitution, and that the authorities find it easy to use the judiciary to settle scores with those whose choices they dislike.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "حذرت وكالة الأونروا من أن النزوح الواسع ونقص المآوي الملائمة في قطاع غزة يزيدان من تعرض المواليد والرضّع لمخاطر البرد، في ظل الظروف الإنسانية القاسية التي يعيشها السكان.",
-          "src_ar": "الجزيرة",
-          "en": "UNRWA warned that widespread displacement and the lack of adequate shelter in the Gaza Strip increase newborns' and infants' exposure to the risks of cold, amid the harsh humanitarian conditions residents are living in.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "طارد مستوطنون جراراً زراعياً بالقرب من خربة الفخيت في مسافر يطا جنوبي الخليل بالضفة الغربية.",
-          "src_ar": "الجزيرة",
-          "en": "Settlers chased an agricultural tractor near Khirbet al-Fakhit in Masafer Yatta, south of Hebron in the West Bank.",
+          "en": "Algeria and Niger announced the activation of their military cooperation protocol to strengthen security coordination in the African Sahel.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "جذبت الصين 42 مليار دولار من الاستثمارات الأجنبية في التكنولوجيا المتقدمة.",
-          "src_ar": "العربية Business",
-          "en": "China attracted 42 billion dollars in foreign investment in advanced technology.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "حققت سلطنة عُمان تقدماً في مؤشرات التنافسية الصناعية وتنويع الصادرات، إذ تقدمت 5 مراكز في مؤشر الأداء الصناعي التنافسي الصادر عن منظمة الأمم المتحدة للتنمية الصناعية «اليونيدو»، لتحتل المرتبة 58 عالمياً من بين 153 اقتصاداً.",
+          "ar": "تستعد مصر لطرح 6 مناطق جديدة للبحث عن النفط والغاز في جنوب مصر و3 مناطق بالبحر الأحمر خلال مؤتمر إيجبس في مارس المقبل، كما تستعد لتنفيذ مشروع جديد للمسح القاعي بالبحر الأحمر على مساحة 56 ألف كيلومتر مربع بالتعاون مع شركة فيجرو العالمية.",
           "src_ar": "CNBC عربية",
-          "en": "Oman made progress in industrial competitiveness and export diversification indicators, advancing 5 places in the Competitive Industrial Performance Index issued by the United Nations Industrial Development Organization (UNIDO), to rank 58th globally among 153 economies.",
+          "en": "Egypt is preparing to offer 6 new oil and gas exploration areas in southern Egypt and 3 areas in the Red Sea during the EGYPES conference next March, and to carry out a new seabed survey project in the Red Sea covering 56,000 square kilometres in cooperation with Fugro.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تتجه الصناعة الألمانية لخامس عام من الانكماش، مع اختفاء 15 ألف وظيفة شهرياً.",
-          "src_ar": "العربية Business",
-          "en": "German industry is heading for a fifth year of contraction, with 15 thousand jobs disappearing monthly.",
-          "src_en": "Al Arabiya Business"
+          "ar": "قال المتحدث باسم الحكومة العراقية حيدر العبودي إن مجلس الوزراء يعقد مساء اليوم السبت جلسة مخصصة لاستكمال المناقشة والتصويت على قانون الموازنة العامة الاتحادية لعام 2027 تمهيداً لإقراره وإحالته إلى مجلس النواب.",
+          "src_ar": "CNBC عربية",
+          "en": "Iraqi government spokesman Haider al-Aboudi said the cabinet will hold a session this Saturday evening dedicated to completing discussion and voting on the 2027 federal general budget law, ahead of approving it and referring it to parliament.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تواجه شركة فورد موتور الأميركية دعويين قضائيتين في ولاية أوهايو تتعلقان بوفاة طالبين جامعيين عُثر عليهما داخل سيارة من طراز «فورد برونكو سبورت» موديل 2021، فيما استدعت الشركة المصنعة 704,152 مركبة بسبب مخاطر تسرب غاز أول أكسيد الكربون.",
+          "src_ar": "CNBC عربية",
+          "en": "US automaker Ford Motor faces two lawsuits in Ohio over the deaths of two university students found inside a 2021 Ford Bronco Sport, while the manufacturer recalled 704,152 vehicles over carbon monoxide leak risks.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "طلب أيمن الرمادي من إدارة البنك الأهلي تدعيم مركز الظهير الأيمن بالتعاقد مع كريم فؤاد.",
+          "ar": "يستهدف نبيل الكوكي تدعيم المصري بـ3 صفقات في يناير: لاعب وسط ومدافع وصانع ألعاب.",
           "src_ar": "في الجول",
-          "en": "Ayman El Ramadi asked National Bank of Egypt's management to strengthen the right-back position by signing Karim Fouad.",
+          "en": "Nabil Kouki aims to strengthen Al Masry with 3 signings in January: a midfielder, a defender and a playmaker.",
           "src_en": "FilGoal"
         }
       ]
