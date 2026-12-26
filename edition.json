@@ -1,51 +1,63 @@
 {
-  "id": "2026-12-26T21:00",
+  "id": "2026-12-26T22:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شهدت جولة تفقدية لوزير النقل المصري كامل الوزير بمصنع الفلنكات في محافظة قنا مشادة كلامية بينه وبين النائب أحمد عبد السلام الشيخ، بدأت بسؤال الوزير: «أنت مين؟»، ورد النائب: «أنا نائب في البرلمان»، قبل أن يقول الوزير: «أنا مش بهزر، أنا بشتغل»، ويرد النائب: «وإحنا كمان مش بنهزر»، ثم قال الوزير: «أنت بتعمل شو وخلاص».",
+          "ar": "أعلنت وزارة الخارجية المصرية وفاة المواطنة رانيا محمد جاد عبد ربه، إثر إصابتها بشظايا صاروخ جراء الاعتداء الذي استهدف أحد المرافق المدنية بالعاصمة السعودية الرياض، وأعربت عن خالص تعازيها لأسرتها، متمنية الشفاء العاجل لزوجها الذي تلقى الرعاية الطبية اللازمة ولجميع المصابين، وقالت إن السفارة المصرية في الرياض تتابع مع السلطات السعودية إجراءات نقل جثمانها إلى أرض الوطن وتقديم الدعم لأسرتها.",
           "src_ar": "العربية مصر",
-          "en": "An inspection tour by Egyptian Transport Minister Kamel al-Wazir at the sleepers factory in Qena governorate saw a verbal altercation between him and MP Ahmed Abdel Salam al-Sheikh, beginning with the minister asking: “Who are you?”, the MP replying: “I am a member of parliament”, before the minister said: “I am not joking, I am working”, the MP replied: “And we are not joking either”, and the minister then said: “You are just putting on a show”.",
+          "en": "Egypt's foreign ministry announced the death of citizen Rania Mohamed Gad Abdel Rabbo from missile shrapnel in the attack that targeted a civilian facility in the Saudi capital Riyadh, expressed its sincere condolences to her family, wished a speedy recovery to her husband, who received the necessary medical care, and to all the wounded, and said the Egyptian embassy in Riyadh is following up with the Saudi authorities on procedures to transfer her body home and provide support to her family.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وضعت العراق قواتها الأمنية في عموم البلاد في أعلى درجات التأهب بعد تهديد من مليشيا.",
-          "src_ar": "رويترز",
-          "en": "Iraq put its nationwide security forces on the highest alert after a militia threat.",
-          "src_en": "Reuters"
+          "ar": "قرر مجلس نقابة المهن الموسيقية في مصر منع المطربتين أصالة وجنات من مزاولة المهنة والغناء في مصر، لحين انتهاء التحقيقات بشأن واقعة الإساءة للفنان محمد منير.",
+          "src_ar": "العربية مصر",
+          "en": "The board of Egypt's Musicians Syndicate decided to ban singers Assala and Jannat from practising the profession and singing in Egypt until investigations into the incident of insulting artist Mohamed Mounir are completed.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أدانت وزارة الخارجية الكويتية استمرار الاعتداءات الإرهابية التي تشنها مليشيا الحوثي على السعودية، وكان آخرها الاعتداء على العاصمة الرياض الذي أسفر عن وفاة شخصين وإصابة آخرين ووقوع أضرار مادية، مؤكدة تضامن الكويت الكامل مع المملكة.",
+          "ar": "أدانت دولة الإمارات بشدة استهداف جماعة الحوثي العاصمة السعودية الرياض، ما أسفر عن وفاة شخصين وإصابة عدد من المدنيين.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "The UAE strongly condemned the Houthi group's targeting of the Saudi capital Riyadh, which killed two people and wounded a number of civilians.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "أدانت دولة الإمارات الهجوم الإرهابي على دورية عسكرية في تشاد.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "The UAE condemned the terrorist attack on a military patrol in Chad.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "قال الجيش الإسرائيلي وجهاز الشاباك إنهما هاجما قيادياً بارزاً في حركة حماس في قطاع غزة، فيما قالت إذاعة الجيش الإسرائيلي إن الهدف من عملية الاغتيال في قطاع غزة هو رئيس هيئة الضفة الغربية في حركة حماس.",
           "src_ar": "الجزيرة",
-          "en": "Kuwait's foreign ministry condemned the continuing terrorist attacks by the Houthi militia on Saudi Arabia, the latest being the attack on the capital Riyadh that killed two people, wounded others and caused material damage, affirming Kuwait's full solidarity with the kingdom.",
+          "en": "The Israeli army and the Shin Bet said they attacked a senior Hamas leader in the Gaza Strip, while Israeli Army Radio said the target of the assassination operation in the Gaza Strip was the head of Hamas's West Bank apparatus.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي إن الاستخبارات العسكرية حصلت على معلومات واضحة تفيد بأن روسيا تستعد لشن ضربات جديدة.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Ukrainian President Volodymyr Zelensky said military intelligence had obtained clear information indicating that Russia is preparing to launch new strikes.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "نفت وزارة الدفاع الإندونيسية وجود اتفاق أو قرار لشراء منظومات الدفاع الجوي الروسية «إس-400» من تركيا، وأكدت عدم وجود عملية نقل جارية أو خطط حالية لاقتنائها، رداً على تقرير تحدث عن قرب نقلها إلى إندونيسيا.",
+          "ar": "أُلغيت رحلات في مطار رفيق الحريري الدولي في بيروت بسبب إغلاق الطريق من مناصري حزب الله.",
           "src_ar": "الجزيرة",
-          "en": "Indonesia's defence ministry denied any agreement or decision to buy Russian S-400 air defence systems from Turkey, and confirmed there is no transfer under way or current plans to acquire them, in response to a report that spoke of their imminent transfer to Indonesia.",
+          "en": "Flights were cancelled at Rafic Hariri International Airport in Beirut because of the road closure by Hezbollah supporters.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أكدت رئيسة وزراء بنغلادش المخلوعة الشيخة حسينة خطتها للعودة إلى البلاد، فيما رفضت الحكومة ذلك.",
-          "src_ar": "رويترز",
-          "en": "Ousted Bangladeshi Prime Minister Sheikh Hasina reaffirmed her plan to return to the country, while the government dismissed it.",
-          "src_en": "Reuters"
+          "ar": "نفت وزارة الخارجية الإثيوبية مسؤولية بلادها عن أنشطة قوات الدعم السريع، واتهمت الجيش السوداني بإيواء جماعات إثيوبية مسلحة ودعمها.",
+          "src_ar": "الجزيرة",
+          "en": "Ethiopia's foreign ministry denied its country's responsibility for the activities of the Rapid Support Forces, and accused the Sudanese army of harbouring and supporting Ethiopian armed groups.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قُتل 14 شخصاً على الأقل في حريق بدار للمسنين في جنوب البرازيل.",
+          "src_ar": "الإمارات اليوم",
+          "en": "At least 14 people were killed in a fire at a nursing home in southern Brazil.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,10 +66,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال وزير المالية المصري أحمد كجوك إن مجلس النواب سيناقش التسهيلات الجمركية الجديدة خلال أيام، بهدف خفض زمن وتكلفة الإفراج الجمركي وتشجيع الإنتاج والتصدير، موضحاً أن التسهيلات تتضمن 29 إجراءً وأن الحكومة تستهدف خفض زمن الإفراج الجمركي إلى يومين فقط.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Finance Minister Ahmed Kouchouk said parliament will discuss the new customs facilitations within days, aiming to cut customs clearance time and cost and encourage production and exports, explaining that the facilitations include 29 measures and that the government targets reducing customs clearance time to just two days.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قفزت المشتريات الأجنبية في بورصة مسقط بأكثر من 110% إلى 19.8 مليون ريال عُماني خلال الأسبوع الماضي، مقابل 9.3 مليون ريال في الأسبوع السابق، وبلغت قيمة التداول الأسبوعية 263.9 مليون ريال عُماني، فيما تراجعت الصفقات المنفذة إلى 23 ألف صفقة مقابل 25 ألفاً في الأسبوع السابق.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Foreign purchases on the Muscat Stock Exchange jumped by more than 110% to 19.8 million Omani rials last week, compared with 9.3 million rials the previous week, weekly trading value reached 263.9 million Omani rials, and executed deals fell to 23,000 compared with 25,000 the previous week.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -66,22 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن النادي الأهلي اعتذاره عن عدم المشاركة في النسخة المقبلة من بطولة كأس السوبر المصري، رغم تلقيه دعوة رسمية من الاتحاد المصري لكرة القدم بصفته حامل لقب النسخة الماضية، وقال إن مجلس الإدارة قرر بالإجماع خلال اجتماعه مساء اليوم الاعتذار لوجود أسباب عديدة.",
-          "src_ar": "العربية مصر وفي الجول",
-          "en": "Al Ahly announced it had apologised for not taking part in the next edition of the Egyptian Super Cup, despite receiving an official invitation from the Egyptian Football Association as holders of the last edition, saying the board unanimously decided at its meeting this evening to decline for numerous reasons.",
-          "src_en": "Al Arabiya Egypt and FilGoal"
-        },
-        {
-          "ar": "يضع النادي الأهلي التجديد لأشرف بنشرقي كأولوية في الفترة المقبلة.",
+          "ar": "يغيب ثنائي بيراميدز مهند لاشين ووليد الكرتي عن مباراة الزمالك للإصابة.",
           "src_ar": "في الجول",
-          "en": "Al Ahly is making renewing Ashraf Bencharki's contract a priority in the coming period.",
+          "en": "Pyramids duo Mohanad Lasheen and Walid El Karti will miss the Zamalek match due to injury.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "أعلنت القمة العالمية للرياضة انضمام 10 من كبرى الجهات الحكومية والمؤسسات والشركات المحلية والعالمية إلى قائمة شركاء نسختها الثانية، التي تُعقد يومي 28 و29 ديسمبر 2026 في أرينا مدينة جميرا بدبي.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "The World Sports Summit announced that 10 major government bodies, institutions and local and global companies have joined the list of partners for its second edition, to be held on 28 and 29 December 2026 at Madinat Jumeirah Arena in Dubai.",
-          "src_en": "Dubai Media Office"
         }
       ]
     }
