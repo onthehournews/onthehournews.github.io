@@ -1,63 +1,51 @@
 {
-  "id": "2026-12-26T06:00",
+  "id": "2026-12-26T07:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "رُصدت سفينة حربية أميركية قبالة سواحل كوبا، وسط تصاعد المخاوف من ضربة عسكرية.",
-          "src_ar": "رويترز",
-          "en": "A US warship was spotted off Cuba as fears of a military strike mount.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أطلقت دولة الإمارات عيادات طبية مدعومة بالذكاء الاصطناعي لتقديم الرعاية الصحية إلى 10 ملايين شخص وتدريب 100 ألف مهني بحلول عام 2031، تعزيزاً للمساعدات الطبية العالمية.",
+          "ar": "يحدد تشريع جديد مدد إشعارات الإخلاء وقواعد تسجيل عقود الإيجار والاستئناف.",
           "src_ar": "غلف نيوز",
-          "en": "The UAE launched AI-powered medical clinics to provide healthcare to 10 million people and train 100,000 professionals by 2031, enhancing global medical aid.",
+          "en": "New legislation sets out eviction notice periods, tenancy registration and appeal rules.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "اشتبهت فنلندا في انتهاك روسي جديد لأجوائها مساء عيد الميلاد.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Finland suspected a new Russian violation of its airspace on Christmas evening.",
-          "src_en": "Sky News Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "قال رئيس الشركة التونسية للكهرباء والغاز إن المساعي الجارية لن تمنع أزمة في صيف 2027، بسبب ارتفاع الحرارة وتقادم البنية التحتية.",
+          "ar": "قالت هيئة الإطفاء المحلية إن جهاز الإطفاء العسكري في ولاية سانتا كاتارينا يتعامل مع حريق في دار للمسنين، وقد تأكدت حتى الآن وفاة 13 شخصاً في الموقع.",
           "src_ar": "الجزيرة",
-          "en": "The head of Tunisia's electricity and gas company said current efforts will not prevent a crisis in the summer of 2027, due to rising temperatures and ageing infrastructure.",
+          "en": "The local fire authority said the military fire service in Santa Catarina state is dealing with a fire at an elderly-care home, with 13 deaths confirmed at the scene so far.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "علّقت شركة سوفت بنك اليابانية خطط طرح وحدتها «SB Energy»، وسط تحديات تمويل مشروع مراكز بيانات بقيمة 500 مليار دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's SoftBank suspended plans to list its SB Energy unit amid challenges in financing a $500 billion data-centre project.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "توقع غولدمان ساكس ارتفاع إصدارات سندات عمالقة الحوسبة السحابية إلى 440 مليار دولار في عام 2027، وسط تصاعد تكاليف الاقتراض عالمياً.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Goldman Sachs expects bond issuance by cloud-computing giants to rise to $440 billion in 2027, amid rising borrowing costs globally.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تعيد الصين تشكيل صناعة الألماس العالمية بإغراق السوق بأحجار أرخص مصنّعة مخبرياً، مع ضعف الطلب على الألماس الطبيعي، ما يضغط على صناعة قامت طويلاً على الندرة والفخامة.",
+          "ar": "قتلت انهيارات أرضية ناجمة عن أمطار غزيرة في الإكوادور 17 شخصاً.",
           "src_ar": "رويترز",
-          "en": "China is reshaping the global diamond industry, flooding the market with cheaper lab-grown stones as demand for natural diamonds weakens, putting pressure on an industry long built on rarity and luxury.",
+          "en": "Landslides triggered by heavy rains in Ecuador killed 17 people.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "ضرب زلزال بقوة 5.5 درجات منطقة ميناهاسا في سولاويسي بإندونيسيا.",
+          "src_ar": "رويترز",
+          "en": "A magnitude 5.5 earthquake struck Minahasa, Sulawesi, in Indonesia.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "يزور زعيم ميانمار المدعوم من الجيش الصين قبيل مؤتمر للسلام.",
+          "src_ar": "رويترز",
+          "en": "Myanmar's military-backed leader is to visit China ahead of a peace conference.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قالت وكالة «فرونتكس» إن الهجرة غير النظامية من دول المغرب العربي إلى أوروبا ارتفعت بنسبة 18% في عام 2026، مقابل تراجعها لدى جنسيات أخرى بنحو الثلث.",
+          "src_ar": "الجزيرة",
+          "en": "Frontex said irregular migration from Maghreb countries to Europe rose by 18% in 2026, while it fell by about a third among other nationalities.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -66,9 +54,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "فاز ليبرون جيمس بالمباراة، فيما حقق بروني لحظة خاصة في مواجهة عائلية خلال عيد الميلاد.",
+          "ar": "فعّل فريق كولتس لاعب الخط الخلفي أكيم ديفيس-غايثر، العائد من إصابة في الركبة، بعد خروجه من قائمة المصابين.",
           "src_ar": "رويترز",
-          "en": "LeBron James won the game, while Bronny won a moment in a Christmas family feud.",
+          "en": "The Colts activated linebacker Akeem Davis-Gaither (knee) off injured reserve.",
           "src_en": "Reuters"
         }
       ]
