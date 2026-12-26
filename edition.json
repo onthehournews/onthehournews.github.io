@@ -1,63 +1,69 @@
 {
-  "id": "2026-12-26T09:00",
+  "id": "2026-12-26T10:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "طالبت نقابة الموسيقيين الفنانة أصالة باعتذار رسمي لمحمد منير.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The Musicians Syndicate demanded that singer Assala issue a formal apology to Mohamed Mounir.",
-          "src_en": "Emirates Today"
+          "ar": "يتوجه وفد سياسي وأمني عراقي رفيع المستوى إلى طهران لنقل رسالة بشأن الهجمات على الموانئ العراقية وملف الفصائل المسلحة وحصر السلاح بيد الدولة.",
+          "src_ar": "العربية",
+          "en": "A high-level Iraqi political and security delegation is heading to Tehran to convey a message on attacks on Iraqi ports, the armed factions file and restricting weapons to the state.",
+          "src_en": "Al Arabiya"
         },
         {
-          "ar": "قال المتحدث باسم الحرس الثوري الإيراني إن القيود التجارية لن تُخضع إيران، وإن أقل من 10% من اقتصادها يعتمد على صادرات النفط الخام.",
+          "ar": "قال مسؤول بالقيادة الجنوبية الأمريكية إن قوات أمريكية تتوجه قريباً إلى قاعدة غوانتانامو في كوبا للمشاركة في تدريبات.",
+          "src_ar": "الجزيرة الآن نقلاً عن إي بي سي",
+          "en": "A US Southern Command official said US forces will soon head to the Guantanamo base in Cuba to take part in training exercises.",
+          "src_en": "Al Jazeera Now, citing ABC"
+        },
+        {
+          "ar": "وجّهت وزيرة الشؤون الكويتية أمثال الحويلة المسؤولين بتكثيف الرقابة والمتابعة الميدانية لأداء الشركات المتعاقدة بما يضمن جودة الخدمات ويحفظ المال العام، مؤكدة أنه لا تهاون مع أي تقصير أو إخلال بالالتزامات التعاقدية.",
+          "src_ar": "كونا",
+          "en": "Kuwait's Minister of Social Affairs, Amthal Al-Huwaila, directed officials to intensify oversight and field follow-up of contracted companies' performance to ensure service quality and safeguard public funds, stressing there will be no leniency toward any shortcomings or breaches of contractual obligations.",
+          "src_en": "KUNA"
+        },
+        {
+          "ar": "تقلّص مستشفيات غزة خدماتها إلى أقل من النصف، في ظل استمرار الحصار الإسرائيلي ومنع دخول المستلزمات الطبية والوقود، مما يهدد استمرار تقديم الرعاية الصحية للمرضى.",
           "src_ar": "الجزيرة",
-          "en": "The Iranian Revolutionary Guard spokesman said trade restrictions will not subdue Iran, and that less than 10% of its economy depends on crude oil exports.",
+          "en": "Gaza hospitals are reducing their services to less than half amid the continuing Israeli blockade and the prevention of medical supplies and fuel from entering, threatening the continued provision of healthcare to patients.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حثّ مجلس الأمن السيبراني في الإمارات الجهات الحكومية والخاصة على تعزيز إجراءات الأمن السيبراني ومراقبة الشبكات والإبلاغ الفوري عن أي نشاط مشبوه.",
+          "ar": "أُصيبت امرأة مسنة برصاص قوات الاحتلال شرقي مدينة دير البلح وسط قطاع غزة.",
+          "src_ar": "الجزيرة الآن نقلاً عن مستشفى شهداء الأقصى",
+          "en": "An elderly woman was wounded by occupation forces' fire east of Deir al-Balah in the central Gaza Strip.",
+          "src_en": "Al Jazeera Now, citing Al-Aqsa Martyrs Hospital"
+        },
+        {
+          "ar": "أفادت صحيفة معاريف الإسرائيلية بأن الرئيس الأمريكي استفسر من مستشاريه، قبل زيارة غادي آيزنكوت الأخيرة لفلوريدا، عن مدى احتمال أن يسقط بنيامين نتنياهو الحكومة الحالية.",
+          "src_ar": "الجزيرة نقلاً عن معاريف",
+          "en": "The Israeli newspaper Maariv reported that the US president asked his advisers, before Gadi Eisenkot's recent visit to Florida, how likely it was that Benjamin Netanyahu would bring down the current government.",
+          "src_en": "Al Jazeera, citing Maariv"
+        },
+        {
+          "ar": "حضر الزعيم الكوري الشمالي كيم جونغ أون حفل افتتاح منتجع سامجيون الجبلي للتزلج برفقة ابنته ومسؤولين كبار في الحزب والجيش، وأشاد بالمنتجع واصفاً إياه بأنه إنجاز يعكس نجاح سياسة البناء والتنمية التي يتبناها حزب العمال الحاكم.",
+          "src_ar": "سي إن بي سي عربية والجزيرة",
+          "en": "North Korean leader Kim Jong Un attended the opening ceremony of the Samjiyon mountain ski resort with his daughter and senior party and military officials, praising the resort as an achievement reflecting the success of the ruling Workers' Party's construction and development policy.",
+          "src_en": "CNBC Arabia and Al Jazeera"
+        },
+        {
+          "ar": "كشفت الشرطة في دلهي عن أصول بقيمة 200 مليون روبية مرتبطة بعصابة متهمة باستغلال 300 طفل عبر المخدرات والجريمة، والتحقيقات جارية.",
           "src_ar": "غلف نيوز",
-          "en": "The UAE Cybersecurity Council urged government and private entities to strengthen cybersecurity measures, monitor networks and immediately report suspicious activity.",
+          "en": "Police in Delhi uncovered Rs200 million in assets linked to a gang accused of exploiting 300 children through drugs and crime, with investigations ongoing.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "مدّدت السعودية مدة الإقامة بتأشيرة الزيارة السياحية ذات الدخول الواحد إلى 90 يوماً، وألغت قيود المهنة لمقيمي دول مجلس التعاون ووسّعت أهلية الحصول على التأشيرة.",
-          "src_ar": "غلف نيوز",
-          "en": "Saudi Arabia extended single-entry tourist visa stays to 90 days, removed profession restrictions for GCC residents and expanded visa eligibility.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "ستبدأ كوريا الجنوبية العمل على غواصة تعمل بالطاقة النووية، وتسعى للحصول على وقود من الولايات المتحدة.",
-          "src_ar": "رويترز",
-          "en": "South Korea will begin work on a nuclear-powered submarine and is seeking fuel from the United States.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "يمثل رجل متهم بإلقاء طفلين توأمين من نافذة شقة في باريس أمام قاضٍ، بعد مقتل أحد الطفلين وإصابة الآخر بجروح خطيرة، فيما يتواصل التحقيق.",
-          "src_ar": "غلف نيوز",
-          "en": "A man accused of throwing twin babies out of a Paris apartment window faces a judge, after one baby was killed and another critically injured, with an investigation under way.",
-          "src_en": "Gulf News"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "أُضيف 11 تريليون دولار إلى سوق الأسهم الأميركية منذ أدنى مستوياتها خلال الحرب الإيرانية، وفق «Bull Theory».",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "$11 trillion has been added to the US stock market since its lows during the Iran war, according to Bull Theory.",
-          "src_en": "CNBC Arabia"
+          "ar": "قال وزير البنية التحتية في الإكوادور روبرتو لوكي إن ما لا يقل عن 17 شخصاً لقوا حتفهم في انهيارات أرضية ناجمة عن أمطار غزيرة هطلت في شمال الإكوادور، في وقت تواجه فيه البلاد ظاهرة النينيو الجوية.",
+          "src_ar": "رويترز العربية",
+          "en": "Ecuador's Infrastructure Minister Roberto Luque said at least 17 people died in landslides caused by heavy rains in northern Ecuador, as the country faces the El Niño weather phenomenon.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -66,21 +72,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "وقّع غاري ترينت جونيور، الذي استغنى عنه فريق باكس، مع فريق تريل بليزرز.",
+          "ar": "تصدّر المرشح الأبرز «تريبيكا لويال» سباق سيدني إلى هوبارت لليخوت في انطلاقة متقلبة.",
           "src_ar": "رويترز",
-          "en": "Gary Trent Jr., released by the Bucks, signed with the Trail Blazers.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أفادت تقارير بأن مهاجم منتخب الولايات المتحدة فولارين بالوغون على رادار مانشستر يونايتد من أجل لمّ شمله مع بوتشيتينو.",
-          "src_ar": "رويترز",
-          "en": "Reports said USMNT forward Folarin Balogun is on Manchester United's radar for a reunion with Pochettino.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "استبعد فريق تايتنز لاعب الاستقبال الصاعد كارنيل تيت بسبب إصابة في الكاحل عن مواجهة رايدرز.",
-          "src_ar": "رويترز",
-          "en": "The Titans ruled out rookie wide receiver Carnell Tate, with an ankle injury, against the Raiders.",
+          "en": "Favourite Tribeca Loyal took the lead in a choppy start to the Sydney-to-Hobart yacht race.",
           "src_en": "Reuters"
         }
       ]
