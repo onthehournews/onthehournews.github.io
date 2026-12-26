@@ -1,57 +1,63 @@
 {
-  "id": "2026-12-26T20:00",
+  "id": "2026-12-26T21:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال التحالف إنه اعترض ودمّر سفناً حربية إيرانية استهدفت سفناً تجارية في الخليج العربي.",
-          "src_ar": "العربية عاجل وCNBC عربية",
-          "en": "The coalition said it intercepted and destroyed Iranian warships that had targeted commercial ships in the Arabian Gulf.",
-          "src_en": "Al Arabiya Breaking and CNBC Arabia"
+          "ar": "شهدت جولة تفقدية لوزير النقل المصري كامل الوزير بمصنع الفلنكات في محافظة قنا مشادة كلامية بينه وبين النائب أحمد عبد السلام الشيخ، بدأت بسؤال الوزير: «أنت مين؟»، ورد النائب: «أنا نائب في البرلمان»، قبل أن يقول الوزير: «أنا مش بهزر، أنا بشتغل»، ويرد النائب: «وإحنا كمان مش بنهزر»، ثم قال الوزير: «أنت بتعمل شو وخلاص».",
+          "src_ar": "العربية مصر",
+          "en": "An inspection tour by Egyptian Transport Minister Kamel al-Wazir at the sleepers factory in Qena governorate saw a verbal altercation between him and MP Ahmed Abdel Salam al-Sheikh, beginning with the minister asking: “Who are you?”, the MP replying: “I am a member of parliament”, before the minister said: “I am not joking, I am working”, the MP replied: “And we are not joking either”, and the minister then said: “You are just putting on a show”.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أغلق مناصرو حزب الله طريق مطار رفيق الحريري الدولي في بيروت وأشعلوا إطارات وسطه، احتجاجاً على ما وصفته الهيئة المنظمة للتحرك بتصعيد مواقف رئيسي الجمهورية والحكومة.",
-          "src_ar": "الجزيرة",
-          "en": "Hezbollah supporters closed the road to Beirut's Rafic Hariri International Airport and set tyres alight in the middle of it, protesting what the movement's organising body described as an escalation in the positions of the president and the prime minister.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال رئيس حزب القوات اللبنانية سمير جعجع إن على الأجهزة العسكرية والأمنية تحمّل مسؤولياتها وتحرير الطرقات من المشاغبين، معتبراً أن ما يحصل يضرب صورة الدولة ويضعف ثقة المواطن اللبناني بدولته.",
-          "src_ar": "الجزيرة",
-          "en": "Lebanese Forces leader Samir Geagea said the military and security agencies must shoulder their responsibilities and clear the roads of rioters, arguing that what is happening damages the state's image and weakens Lebanese citizens' trust in their state.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال ياسر العطا إن الجيش السوداني لن يقبل بأي هدنة تسمح لقوات الدعم السريع بإعادة التموضع.",
-          "src_ar": "الجزيرة",
-          "en": "Yasser al-Atta said the Sudanese army will not accept any truce that allows the Rapid Support Forces to reposition.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قُتل 17 شخصاً على الأقل جراء انهيارات أرضية ناجمة عن أمطار غزيرة في الإكوادور، فيما تواصلت الجهود الميدانية لإزالة الأوحال وإعادة فتح الطرق.",
-          "src_ar": "الجزيرة",
-          "en": "At least 17 people were killed in landslides caused by heavy rain in Ecuador, as field efforts continued to clear mud and reopen roads.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أغلقت باكستان عمليات قناة الجزيرة على خلفية تغطيتها لهجوم على منجم باريك.",
+          "ar": "وضعت العراق قواتها الأمنية في عموم البلاد في أعلى درجات التأهب بعد تهديد من مليشيا.",
           "src_ar": "رويترز",
-          "en": "Pakistan shut down Al Jazeera's operations over its coverage of an attack on a Barrick mine.",
+          "en": "Iraq put its nationwide security forces on the highest alert after a militia threat.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قُتل 20 شخصاً في تدافع خلال احتفالات عيد الميلاد في باوتشي بنيجيريا.",
+          "ar": "أدانت وزارة الخارجية الكويتية استمرار الاعتداءات الإرهابية التي تشنها مليشيا الحوثي على السعودية، وكان آخرها الاعتداء على العاصمة الرياض الذي أسفر عن وفاة شخصين وإصابة آخرين ووقوع أضرار مادية، مؤكدة تضامن الكويت الكامل مع المملكة.",
+          "src_ar": "الجزيرة",
+          "en": "Kuwait's foreign ministry condemned the continuing terrorist attacks by the Houthi militia on Saudi Arabia, the latest being the attack on the capital Riyadh that killed two people, wounded others and caused material damage, affirming Kuwait's full solidarity with the kingdom.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي إن الاستخبارات العسكرية حصلت على معلومات واضحة تفيد بأن روسيا تستعد لشن ضربات جديدة.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Ukrainian President Volodymyr Zelensky said military intelligence had obtained clear information indicating that Russia is preparing to launch new strikes.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "نفت وزارة الدفاع الإندونيسية وجود اتفاق أو قرار لشراء منظومات الدفاع الجوي الروسية «إس-400» من تركيا، وأكدت عدم وجود عملية نقل جارية أو خطط حالية لاقتنائها، رداً على تقرير تحدث عن قرب نقلها إلى إندونيسيا.",
+          "src_ar": "الجزيرة",
+          "en": "Indonesia's defence ministry denied any agreement or decision to buy Russian S-400 air defence systems from Turkey, and confirmed there is no transfer under way or current plans to acquire them, in response to a report that spoke of their imminent transfer to Indonesia.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أكدت رئيسة وزراء بنغلادش المخلوعة الشيخة حسينة خطتها للعودة إلى البلاد، فيما رفضت الحكومة ذلك.",
           "src_ar": "رويترز",
-          "en": "Twenty people were killed in a stampede during Christmas celebrations in Bauchi, Nigeria.",
+          "en": "Ousted Bangladeshi Prime Minister Sheikh Hasina reaffirmed her plan to return to the country, while the government dismissed it.",
           "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "قال وزير المالية المصري أحمد كجوك إن مجلس النواب سيناقش التسهيلات الجمركية الجديدة خلال أيام، بهدف خفض زمن وتكلفة الإفراج الجمركي وتشجيع الإنتاج والتصدير، موضحاً أن التسهيلات تتضمن 29 إجراءً وأن الحكومة تستهدف خفض زمن الإفراج الجمركي إلى يومين فقط.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Finance Minister Ahmed Kouchouk said parliament will discuss the new customs facilitations within days, aiming to cut customs clearance time and cost and encourage production and exports, explaining that the facilitations include 29 measures and that the government targets reducing customs clearance time to just two days.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -60,22 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلنت رابطة الأندية عقوبات مباراة المصري والأهلي، شملت إيقاف مدرب الزمالك معتمد جمال مباراتين وغرامة 20 ألف جنيه، وغرامة 100 ألف جنيه على كل من الأهلي وسيراميكا كليوباترا بسبب السباب الجماعي.",
-          "src_ar": "العربية مصر",
-          "en": "The Clubs Association announced sanctions over the Al Masry–Al Ahly match, including a two-match ban and a 20,000-pound fine for Zamalek coach Moatamed Gamal, and a 100,000-pound fine each for Al Ahly and Ceramica Cleopatra over collective chanting abuse.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أعلن النادي الأهلي اعتذاره عن عدم المشاركة في النسخة المقبلة من بطولة كأس السوبر المصري، رغم تلقيه دعوة رسمية من الاتحاد المصري لكرة القدم بصفته حامل لقب النسخة الماضية، وقال إن مجلس الإدارة قرر بالإجماع خلال اجتماعه مساء اليوم الاعتذار لوجود أسباب عديدة.",
+          "src_ar": "العربية مصر وفي الجول",
+          "en": "Al Ahly announced it had apologised for not taking part in the next edition of the Egyptian Super Cup, despite receiving an official invitation from the Egyptian Football Association as holders of the last edition, saying the board unanimously decided at its meeting this evening to decline for numerous reasons.",
+          "src_en": "Al Arabiya Egypt and FilGoal"
         },
         {
-          "ar": "قال عبد الناصر محمد إن الزمالك قرر التقدم بتظلم إلى رابطة الأندية اعتراضاً على العقوبات الصادرة اليوم بإيقاف معتمد جمال.",
+          "ar": "يضع النادي الأهلي التجديد لأشرف بنشرقي كأولوية في الفترة المقبلة.",
           "src_ar": "في الجول",
-          "en": "Abdel Nasser Mohamed said Zamalek had decided to appeal to the Clubs Association against today's sanctions suspending Moatamed Gamal.",
+          "en": "Al Ahly is making renewing Ashraf Bencharki's contract a priority in the coming period.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "استمتع نجم برشلونة لامين يامال بأجواء تل مرعب الحماسية وخطف الأنظار خلال جولته في قرية ليوا وسط حشد كبير من محبيه.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Barcelona star Lamine Yamal enjoyed the lively atmosphere of Tel Moreeb and drew attention during his tour of Liwa village amid a large crowd of his fans.",
-          "src_en": "Emirates Today"
+          "ar": "أعلنت القمة العالمية للرياضة انضمام 10 من كبرى الجهات الحكومية والمؤسسات والشركات المحلية والعالمية إلى قائمة شركاء نسختها الثانية، التي تُعقد يومي 28 و29 ديسمبر 2026 في أرينا مدينة جميرا بدبي.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "The World Sports Summit announced that 10 major government bodies, institutions and local and global companies have joined the list of partners for its second edition, to be held on 28 and 29 December 2026 at Madinat Jumeirah Arena in Dubai.",
+          "src_en": "Dubai Media Office"
         }
       ]
     }
