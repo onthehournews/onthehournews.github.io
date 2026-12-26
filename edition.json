@@ -1,69 +1,57 @@
 {
-  "id": "2026-12-26T19:00",
+  "id": "2026-12-26T20:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مصدر مصري مطلع إن التصريحات الأخيرة لمستشار رئيس وزراء إثيوبيا حول العلاقات المصرية السودانية تكشف مدى فداحة كذب واختلال المنطق الإثيوبي.",
-          "src_ar": "العربية مصر",
-          "en": "An informed Egyptian source said recent statements by the Ethiopian prime minister's adviser on Egyptian-Sudanese relations reveal the extent of Ethiopian falsehood and flawed logic.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال التحالف إنه اعترض ودمّر سفناً حربية إيرانية استهدفت سفناً تجارية في الخليج العربي.",
+          "src_ar": "العربية عاجل وCNBC عربية",
+          "en": "The coalition said it intercepted and destroyed Iranian warships that had targeted commercial ships in the Arabian Gulf.",
+          "src_en": "Al Arabiya Breaking and CNBC Arabia"
         },
         {
-          "ar": "كشفت وزارة الداخلية المصرية لغز هبوط كوبري طلخا وضبطت تشكيلاً عصابياً يضم 8 متهمين بسرقة أجزاء معدنية من الكوبري.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Interior Ministry solved the case of the subsidence of Talkha Bridge and arrested a gang of eight suspects over the theft of metal parts from the bridge.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال وزير الخارجية العراقي إن العراق يعوّل كثيراً على المباحثات التي يجريها الوفد العراقي في طهران، معرباً عن الأمل في أن تسهم في دعم التهدئة وتجنب التصعيد، فيما أعرب وزير الخارجية الإيراني عراقجي عن قلق إيران إزاء التطورات والوضع الراهن في بغداد.",
+          "ar": "أغلق مناصرو حزب الله طريق مطار رفيق الحريري الدولي في بيروت وأشعلوا إطارات وسطه، احتجاجاً على ما وصفته الهيئة المنظمة للتحرك بتصعيد مواقف رئيسي الجمهورية والحكومة.",
           "src_ar": "الجزيرة",
-          "en": "Iraq's foreign minister said Iraq is counting heavily on talks its delegation is holding in Tehran, hoping they will support de-escalation and avoid escalation, while Iranian Foreign Minister Araghchi expressed Iran's concern over developments and the current situation in Baghdad.",
+          "en": "Hezbollah supporters closed the road to Beirut's Rafic Hariri International Airport and set tyres alight in the middle of it, protesting what the movement's organising body described as an escalation in the positions of the president and the prime minister.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال توم براك إن الولايات المتحدة تدعم سيادة العراق، فيما تسعى أطراف أخرى إلى زعزعة استقراره وإثارة البلبلة.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Tom Barak said the United States supports Iraq's sovereignty, while other parties seek to destabilise it and stir up turmoil.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "حذّر الرئيس الأوكراني فولوديمير زيلينسكي من احتمال شن روسيا ضربات واسعة النطاق قبيل حلول العام الجديد.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Ukrainian President Volodymyr Zelensky warned that Russia could launch large-scale strikes ahead of the New Year.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "أعلن الجيش التشادي مقتل 56 جندياً وإصابة 145 في هجوم لجماعة بوكو حرام بمنطقة بحيرة تشاد، مؤكداً طرد المسلحين خارج البلاد.",
+          "ar": "قال رئيس حزب القوات اللبنانية سمير جعجع إن على الأجهزة العسكرية والأمنية تحمّل مسؤولياتها وتحرير الطرقات من المشاغبين، معتبراً أن ما يحصل يضرب صورة الدولة ويضعف ثقة المواطن اللبناني بدولته.",
           "src_ar": "الجزيرة",
-          "en": "Chad's army announced that 56 soldiers were killed and 145 wounded in a Boko Haram attack in the Lake Chad region, saying the militants had been driven out of the country.",
+          "en": "Lebanese Forces leader Samir Geagea said the military and security agencies must shoulder their responsibilities and clear the roads of rioters, arguing that what is happening damages the state's image and weakens Lebanese citizens' trust in their state.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "لقي ثلاثة أشخاص مصرعهم في انهيار ثلجي وأربعة آخرون في حادث سيارة في كشمير، فيما عطّل تساقط الثلوج الكثيف حركة السفر.",
-          "src_ar": "غلف نيوز",
-          "en": "Three people died in an avalanche and four in a car accident in Kashmir, as heavy snow disrupted travel.",
-          "src_en": "Gulf News"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "تجاوزت مبيعات موسم الأعياد في الولايات المتحدة تريليون دولار للمرة الأولى، لكن التضخم قلّص نموها الحقيقي إلى 1.7%.",
+          "ar": "قال ياسر العطا إن الجيش السوداني لن يقبل بأي هدنة تسمح لقوات الدعم السريع بإعادة التموضع.",
           "src_ar": "الجزيرة",
-          "en": "Holiday season sales in the United States exceeded one trillion dollars for the first time, but inflation reduced their real growth to 1.7%.",
+          "en": "Yasser al-Atta said the Sudanese army will not accept any truce that allows the Rapid Support Forces to reposition.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قُتل 17 شخصاً على الأقل جراء انهيارات أرضية ناجمة عن أمطار غزيرة في الإكوادور، فيما تواصلت الجهود الميدانية لإزالة الأوحال وإعادة فتح الطرق.",
+          "src_ar": "الجزيرة",
+          "en": "At least 17 people were killed in landslides caused by heavy rain in Ecuador, as field efforts continued to clear mud and reopen roads.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أغلقت باكستان عمليات قناة الجزيرة على خلفية تغطيتها لهجوم على منجم باريك.",
+          "src_ar": "رويترز",
+          "en": "Pakistan shut down Al Jazeera's operations over its coverage of an attack on a Barrick mine.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قُتل 20 شخصاً في تدافع خلال احتفالات عيد الميلاد في باوتشي بنيجيريا.",
+          "src_ar": "رويترز",
+          "en": "Twenty people were killed in a stampede during Christmas celebrations in Bauchi, Nigeria.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +60,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حافظ أستون فيلا على سجله الخالي من الهزيمة للمباراة الـ13 توالياً في الدوري الإنجليزي الممتاز بفوزه على ليدز يونايتد 2-0.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Aston Villa extended their unbeaten run to 13 matches in the English Premier League by beating Leeds United 2-0.",
-          "src_en": "beIN Sports"
+          "ar": "أعلنت رابطة الأندية عقوبات مباراة المصري والأهلي، شملت إيقاف مدرب الزمالك معتمد جمال مباراتين وغرامة 20 ألف جنيه، وغرامة 100 ألف جنيه على كل من الأهلي وسيراميكا كليوباترا بسبب السباب الجماعي.",
+          "src_ar": "العربية مصر",
+          "en": "The Clubs Association announced sanctions over the Al Masry–Al Ahly match, including a two-match ban and a 20,000-pound fine for Zamalek coach Moatamed Gamal, and a 100,000-pound fine each for Al Ahly and Ceramica Cleopatra over collective chanting abuse.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ألحق شيفيلد يونايتد الخسارة بميدلزبره، متصدر دوري الدرجة الأولى الإنجليزي، بفوزه عليه 1-0.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Sheffield United inflicted a defeat on Middlesbrough, leaders of the English Championship, beating them 1-0.",
-          "src_en": "beIN Sports"
+          "ar": "قال عبد الناصر محمد إن الزمالك قرر التقدم بتظلم إلى رابطة الأندية اعتراضاً على العقوبات الصادرة اليوم بإيقاف معتمد جمال.",
+          "src_ar": "في الجول",
+          "en": "Abdel Nasser Mohamed said Zamalek had decided to appeal to the Clubs Association against today's sanctions suspending Moatamed Gamal.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "استمتع نجم برشلونة لامين يامال بأجواء تل مرعب الحماسية وخطف الأنظار خلال جولته في قرية ليوا وسط حشد كبير من محبيه.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Barcelona star Lamine Yamal enjoyed the lively atmosphere of Tel Moreeb and drew attention during his tour of Liwa village amid a large crowd of his fans.",
+          "src_en": "Emirates Today"
         }
       ]
     }
