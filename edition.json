@@ -1,50 +1,62 @@
 {
-  "id": "2026-12-26T03:00",
+  "id": "2026-12-26T04:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعربت مصر عن خالص تعازيها ومواساتها لحكومة وشعب جمهورية الكونغو الديمقراطية في ضحايا الفيضانات التي اجتاحت العاصمة كينشاسا، مؤكدة تضامنها الكامل مع الكونغو الديمقراطية في هذا المصاب.",
+          "ar": "قال البحارة المصريون العائدون من ناقلة النفط «أوفيليا 1»، التي أصابتها مسيرة في مياه الخليج، إنهم عائدون إلى أرض الوطن بسلام بجهود وزارة الخارجية والرئيس السيسي.",
           "src_ar": "العربية مصر",
-          "en": "Egypt expressed its sincere condolences and sympathy to the government and people of the Democratic Republic of Congo over the victims of the floods that swept the capital, Kinshasa, affirming its full solidarity with the Democratic Republic of Congo in this tragedy.",
+          "en": "The Egyptian sailors returning from the oil tanker \"Ophelia 1\", which was hit by a drone in Gulf waters, said they are returning home safely thanks to the efforts of the foreign ministry and President Sisi.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال مجلس السلام إن الأنباء عن لقاء جاريد كوشنر برئيس المكتب السياسي لحركة حماس خليل الحية في إسطنبول غير صحيحة.",
+          "ar": "نقلت وكالة أسوشيتد برس أن حكومة ترينيداد وتوباغو تسحب دبلوماسييها من كوبا في ظل تزايد المخاوف من احتمال حدوث تدخل عسكري أمريكي.",
           "src_ar": "الجزيرة",
-          "en": "The Board of Peace said reports of a meeting between Jared Kushner and Hamas political bureau chief Khalil al-Hayya in Istanbul are untrue.",
+          "en": "The Associated Press reported that the government of Trinidad and Tobago is withdrawing its diplomats from Cuba amid growing fears of possible US military intervention.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أفاد مراسل الجزيرة بأن مناصري حزب الله يطلقون المفرقعات النارية باتجاه القوى الأمنية في محيط السراي الحكومي في بيروت.",
-          "src_ar": "الجزيرة عاجل",
-          "en": "Al Jazeera's correspondent reported that Hezbollah supporters are firing fireworks towards security forces near the Grand Serail in Beirut.",
-          "src_en": "Al Jazeera Breaking"
+          "ar": "أعربت دولة الإمارات عن تضامنها الكامل مع الكويت بعد هجمات بطائرات مسيّرة من العراق، مؤكدة ضرورة حماية السيادة والاستقرار.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE expressed full solidarity with Kuwait after drone attacks from Iraq, emphasizing the need to protect sovereignty and stability.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "سُمعت انفجارات في العاصمة الأوكرانية كييف عقب إنذار بوقوع هجوم صاروخي، وسط تقارير عن تعرض المدينة لهجوم صاروخي باليستي بعد انتهاء هدنة عيد الميلاد.",
-          "src_ar": "سكاي نيوز عربية عاجل والجزيرة عاجل",
-          "en": "Explosions were heard in the Ukrainian capital Kyiv following a missile-attack alert, amid reports that the city came under a ballistic missile attack after the Christmas truce ended.",
-          "src_en": "Sky News Arabia Breaking and Al Jazeera Breaking"
+          "ar": "تسلّم المغرب 49 مهاجراً من الجزائر بعد فتح الحدود مؤقتاً.",
+          "src_ar": "الجزيرة",
+          "en": "Morocco received 49 migrants from Algeria after the border was temporarily opened.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ضرب زلزال بقوة 5.5 درجة منطقة ميناهاسا في جزيرة سولاويزي بإندونيسيا.",
+          "ar": "وصف زعيم كوريا الشمالية كيم جونغ أون افتتاح منتجع للتزلج بأنه نجاح «ثوري».",
           "src_ar": "رويترز",
-          "en": "A magnitude 5.5 earthquake struck Minahasa, Sulawesi, in Indonesia.",
+          "en": "North Korea's Kim Jong Un described the opening of a ski resort as a \"revolutionary\" success.",
           "src_en": "Reuters"
         },
         {
-          "ar": "اندلع حريق في الجزء العلوي من مبنى سكني بحي الإسبلاناد في مدينة ستراسبورغ الفرنسية، وأُجلي نحو 50 شخصاً من المكان من دون تسجيل إصابات.",
+          "ar": "التهمت النيران محال تجارية وسط انفجار ألعاب نارية في مقاطعة جنوب ليتي بإقليم فيساياس الشرقية وسط الفلبين.",
           "src_ar": "الجزيرة",
-          "en": "A fire broke out in the upper part of a residential building in the Esplanade district of Strasbourg, France, and about 50 people were evacuated from the site, with no injuries reported.",
+          "en": "Fire engulfed shops amid fireworks explosions in Southern Leyte province in the Eastern Visayas region of the central Philippines.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "جسّد ناشطون قصة ميلاد المسيح في عرض تمثيلي بشوارع غلاسكو الإسكتلندية، ظهرت فيه حواجز إسرائيلية تعترض طريق مريم العذراء ودمية طفل ملفوفة بالكوفية الفلسطينية، لتسليط الضوء على قيود الاحتلال في فلسطين تزامناً مع عيد الميلاد.",
+          "src_ar": "الجزيرة",
+          "en": "Activists staged the Nativity story in a street performance in Glasgow, Scotland, featuring Israeli barriers blocking the Virgin Mary and a baby doll wrapped in a Palestinian keffiyeh, to highlight occupation restrictions in Palestine coinciding with Christmas.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ذكرت إدارة مطار بغداد الدولي، في بيان تلقته وكالة الأنباء العراقية «واع»، أن حركة الطيران في المطار مستمرة بصورة طبيعية مع استمرار تقديم الخدمات للمسافرين وشركات الطيران.",
+          "src_ar": "الجزيرة",
+          "en": "Baghdad International Airport's administration said in a statement received by the Iraqi News Agency (INA) that air traffic at the airport continues normally, with services to passengers and airlines continuing.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,9 +66,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "انخفضت نسبة مؤشر «KBW» للبنوك الإقليمية إلى مؤشر «S&P 500» لتصل إلى 0.016، وهو أدنى مستوى مسجل على الإطلاق، وفق بيانات TradingView.",
+          "ar": "سجّلت أسعار الذهب انخفاضاً بنسبة 15.9% منذ بداية عام 2026، فيما انخفضت أسعار الفضة بنسبة 40.4% منذ مطلع العام، وفق بيانات TradingView.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The ratio of the KBW regional banks index to the S&P 500 fell to 0.016, its lowest level ever recorded, according to TradingView data.",
+          "en": "Gold prices have fallen 15.9% since the start of 2026, while silver prices have fallen 40.4% since the start of the year, according to TradingView data.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -66,22 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال محمد عبد المنعم إن محمد صلاح شعر بالاستياء من حسام حسن، لكن صلاح لم يكن سبباً في رحيله عن تدريب منتخب مصر.",
+          "ar": "قال محمد عبد المنعم إن الأهلي تواصل معه مرتين، مرة عن طريق وكيله ومرة مباشرة، وكان التواصل الأول خلال كأس العالم للأندية من أجل الانضمام على سبيل الإعارة، والثاني في الصيف الماضي.",
           "src_ar": "في الجول",
-          "en": "Mohamed Abdelmonem said Mohamed Salah felt upset with Hossam Hassan, but Salah was not the reason for his departure from coaching the Egypt national team.",
+          "en": "Mohamed Abdelmonem said Al Ahly contacted him twice, once through his agent and once directly; the first contact was during the Club World Cup about joining on loan, and the second was last summer.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "تعهد الملاكم جيك بول بالعودة إلى الحلبة، قائلاً إنه لم يصل إلى ما وصل إليه ليترك ليلة واحدة تحدد مسيرته.",
-          "src_ar": "رويترز",
-          "en": "Boxer Jake Paul vowed to return to the ring, saying he did not come this far to let one night define him.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قال مدرب فيلادلفيا إيغلز نيك سيرياني إنه يأسف لقلة الكرات الموجهة إلى زاك إيرتز.",
-          "src_ar": "رويترز",
-          "en": "Philadelphia Eagles coach Nick Sirianni said he regrets the lack of targets for Zach Ertz.",
-          "src_en": "Reuters"
         }
       ]
     }
