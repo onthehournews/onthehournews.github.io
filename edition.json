@@ -1,33 +1,33 @@
 {
-  "id": "2026-12-26T05:00",
+  "id": "2026-12-26T06:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "سُمعت انفجارات وانقطعت الكهرباء في العاصمة الأوكرانية كييف، وقال عمدة المدينة إن إحدى منشآت البنية التحتية تضررت إثر هجوم بصواريخ باليستية.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "Explosions were heard and power was cut in the Ukrainian capital Kyiv, and the city's mayor said an infrastructure facility was damaged in a ballistic missile attack.",
-          "src_en": "Al Jazeera and Reuters"
+          "ar": "رُصدت سفينة حربية أميركية قبالة سواحل كوبا، وسط تصاعد المخاوف من ضربة عسكرية.",
+          "src_ar": "رويترز",
+          "en": "A US warship was spotted off Cuba as fears of a military strike mount.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "بحث قائد أركان الجيش الجزائري، في أول زيارة له إلى النيجر بعد توقيع بروتوكول التعاون، رفع فاعلية القوات ومواجهة التحديات الأمنية المشتركة.",
-          "src_ar": "الجزيرة",
-          "en": "Algeria's army chief of staff, on his first visit to Niger since a cooperation protocol was signed, discussed raising forces' effectiveness and facing shared security challenges.",
-          "src_en": "Al Jazeera"
+          "ar": "أطلقت دولة الإمارات عيادات طبية مدعومة بالذكاء الاصطناعي لتقديم الرعاية الصحية إلى 10 ملايين شخص وتدريب 100 ألف مهني بحلول عام 2031، تعزيزاً للمساعدات الطبية العالمية.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE launched AI-powered medical clinics to provide healthcare to 10 million people and train 100,000 professionals by 2031, enhancing global medical aid.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "أجلت مروحية عسكرية عائلة حاصرتها الفيضانات داخل منزلها بمدينة غواياكيل في الإكوادور، بعدما لجأت إلى الطابق الثاني إثر غمر المياه الطابق الأرضي.",
-          "src_ar": "الجزيرة",
-          "en": "A military helicopter evacuated a family trapped by floods inside its home in Guayaquil, Ecuador, after it took refuge on the second floor when water flooded the ground floor.",
-          "src_en": "Al Jazeera"
+          "ar": "اشتبهت فنلندا في انتهاك روسي جديد لأجوائها مساء عيد الميلاد.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Finland suspected a new Russian violation of its airspace on Christmas evening.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -36,16 +36,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أطلقت دولة الإمارات منصة «Punch-In» الرقمية لتحسين المشتريات العامة وتوحيد القوة الشرائية ودعم أجندة تصفير البيروقراطية.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE introduced Punch-In, a digital tool to improve public procurement, consolidate purchasing power, and support the nation's zero bureaucracy agenda.",
-          "src_en": "Gulf News"
+          "ar": "قال رئيس الشركة التونسية للكهرباء والغاز إن المساعي الجارية لن تمنع أزمة في صيف 2027، بسبب ارتفاع الحرارة وتقادم البنية التحتية.",
+          "src_ar": "الجزيرة",
+          "en": "The head of Tunisia's electricity and gas company said current efforts will not prevent a crisis in the summer of 2027, due to rising temperatures and ageing infrastructure.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت سفيرة الصين لدى المغرب إن التعاون المشترك أثبت قدرة على مواجهة التوترات، وإن تدابير الإعفاء الجمركي ستتيح للمنتجات الأفريقية دخول السوق الصينية.",
-          "src_ar": "الجزيرة",
-          "en": "China's ambassador to Morocco said joint cooperation has proven able to withstand tensions, and that customs-exemption measures will allow African products to enter China's market.",
-          "src_en": "Al Jazeera"
+          "ar": "علّقت شركة سوفت بنك اليابانية خطط طرح وحدتها «SB Energy»، وسط تحديات تمويل مشروع مراكز بيانات بقيمة 500 مليار دولار.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Japan's SoftBank suspended plans to list its SB Energy unit amid challenges in financing a $500 billion data-centre project.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "توقع غولدمان ساكس ارتفاع إصدارات سندات عمالقة الحوسبة السحابية إلى 440 مليار دولار في عام 2027، وسط تصاعد تكاليف الاقتراض عالمياً.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Goldman Sachs expects bond issuance by cloud-computing giants to rise to $440 billion in 2027, amid rising borrowing costs globally.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تعيد الصين تشكيل صناعة الألماس العالمية بإغراق السوق بأحجار أرخص مصنّعة مخبرياً، مع ضعف الطلب على الألماس الطبيعي، ما يضغط على صناعة قامت طويلاً على الندرة والفخامة.",
+          "src_ar": "رويترز",
+          "en": "China is reshaping the global diamond industry, flooding the market with cheaper lab-grown stones as demand for natural diamonds weakens, putting pressure on an industry long built on rarity and luxury.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -54,21 +66,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أنهت بلدية يومرا في ولاية طرابزون التركية تطوير الشارع الذي يحمل اسم النجم المصري محمد صلاح، بعد تزيينه بجداريتين كبيرتين.",
-          "src_ar": "الجزيرة",
-          "en": "The Yomra municipality in Turkey's Trabzon province completed developing the street named after Egyptian star Mohamed Salah, after decorating it with two large murals.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أفادت تقارير بأن غاري ترينت جونيور يُتوقع أن ينضم إلى فريق بليزرز بعد رحيله عن باكس.",
+          "ar": "فاز ليبرون جيمس بالمباراة، فيما حقق بروني لحظة خاصة في مواجهة عائلية خلال عيد الميلاد.",
           "src_ar": "رويترز",
-          "en": "Reports say Gary Trent Jr. is expected to join the Blazers after his release from the Bucks.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "أصيب كايل مونانغاي، لاعب بيرز، فيما نفى زائير فرانكلين، لاعب باكرز، أن يكون لعبه «قذراً».",
-          "src_ar": "رويترز",
-          "en": "Bears running back Kyle Monangai was hurt, while Packers linebacker Zaire Franklin denied playing 'dirty'.",
+          "en": "LeBron James won the game, while Bronny won a moment in a Christmas family feud.",
           "src_en": "Reuters"
         }
       ]
