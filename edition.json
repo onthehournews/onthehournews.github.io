@@ -1,32 +1,50 @@
 {
-  "id": "2026-12-26T08:00",
+  "id": "2026-12-26T09:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت الولايات المتحدة تفعيل مجالها الجوي العسكري قبالة كوبا الليلة حتى ارتفاع 35000 قدم، وفق إشعار للطيارين، فيما تضاعفت تقريباً خلال الساعة الماضية احتمالات أن تصبح كوبا الولاية رقم 51 في عهد ترامب على منصة كالشي لأسواق التنبؤ، لتصل إلى 7%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The United States announced the activation of its military airspace off Cuba tonight up to 35,000 feet, according to a notice to pilots, while the odds on the Kalshi prediction-market platform that Cuba becomes the 51st state under Trump almost doubled over the past hour, reaching 7%.",
-          "src_en": "CNBC Arabia"
+          "ar": "طالبت نقابة الموسيقيين الفنانة أصالة باعتذار رسمي لمحمد منير.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The Musicians Syndicate demanded that singer Assala issue a formal apology to Mohamed Mounir.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قضت محكمة في دبي بتعويض قدره 50 ألف درهم لامرأة تعرضت لندوب دائمة في الوجه وإهمال طبي جراء إجراء تجميلي.",
+          "ar": "قال المتحدث باسم الحرس الثوري الإيراني إن القيود التجارية لن تُخضع إيران، وإن أقل من 10% من اقتصادها يعتمد على صادرات النفط الخام.",
+          "src_ar": "الجزيرة",
+          "en": "The Iranian Revolutionary Guard spokesman said trade restrictions will not subdue Iran, and that less than 10% of its economy depends on crude oil exports.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حثّ مجلس الأمن السيبراني في الإمارات الجهات الحكومية والخاصة على تعزيز إجراءات الأمن السيبراني ومراقبة الشبكات والإبلاغ الفوري عن أي نشاط مشبوه.",
           "src_ar": "غلف نيوز",
-          "en": "A Dubai court awarded Dh50,000 to a woman who suffered permanent facial scarring and medical negligence from a cosmetic procedure.",
+          "en": "The UAE Cybersecurity Council urged government and private entities to strengthen cybersecurity measures, monitor networks and immediately report suspicious activity.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "تتوقع تحديثات الطقس في الإمارات انخفاض درجات الحرارة إلى 6 درجات مئوية مع فرص لهطول أمطار خفيفة قبيل ليلة رأس السنة.",
+          "ar": "مدّدت السعودية مدة الإقامة بتأشيرة الزيارة السياحية ذات الدخول الواحد إلى 90 يوماً، وألغت قيود المهنة لمقيمي دول مجلس التعاون ووسّعت أهلية الحصول على التأشيرة.",
           "src_ar": "غلف نيوز",
-          "en": "UAE weather updates forecast temperatures dropping to 6°C with chances of light rain ahead of New Year's Eve.",
+          "en": "Saudi Arabia extended single-entry tourist visa stays to 90 days, removed profession restrictions for GCC residents and expanded visa eligibility.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "ستبدأ كوريا الجنوبية العمل على غواصة تعمل بالطاقة النووية، وتسعى للحصول على وقود من الولايات المتحدة.",
+          "src_ar": "رويترز",
+          "en": "South Korea will begin work on a nuclear-powered submarine and is seeking fuel from the United States.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "يمثل رجل متهم بإلقاء طفلين توأمين من نافذة شقة في باريس أمام قاضٍ، بعد مقتل أحد الطفلين وإصابة الآخر بجروح خطيرة، فيما يتواصل التحقيق.",
+          "src_ar": "غلف نيوز",
+          "en": "A man accused of throwing twin babies out of a Paris apartment window faces a judge, after one baby was killed and another critically injured, with an investigation under way.",
           "src_en": "Gulf News"
         }
       ]
@@ -36,16 +54,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "نما الطلب على سبائك الفضة في أسواق الدولة بنسبة 40% خلال النصف الثاني.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Demand for silver bars in UAE markets grew by 40% during the second half.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "تراجع الاعتماد على الشيكات مقابل زيادة التحويلات الرقمية، إذ انخفض عدد الشيكات بنحو 918 ألفاً و330 شيكاً في الأشهر العشرة الأولى مقارنة بالفترة نفسها من العام الماضي، في أول تراجع سنوي للفترة منذ عام 2020.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Reliance on cheques declined as digital transfers rose, with cheque numbers down by about 918,330 in the first 10 months compared with the same period last year, the first annual drop for the period since 2020.",
-          "src_en": "Emirates Today"
+          "ar": "أُضيف 11 تريليون دولار إلى سوق الأسهم الأميركية منذ أدنى مستوياتها خلال الحرب الإيرانية، وفق «Bull Theory».",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "$11 trillion has been added to the US stock market since its lows during the Iran war, according to Bull Theory.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -54,9 +66,21 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال شوتنهايمر إن البطاقات التي عُثر عليها كانت للفريق الكشفي، لا لخطة لعب كاوبويز.",
+          "ar": "وقّع غاري ترينت جونيور، الذي استغنى عنه فريق باكس، مع فريق تريل بليزرز.",
           "src_ar": "رويترز",
-          "en": "Schottenheimer said the cards that were found were for the scout team, not the Cowboys' game plan.",
+          "en": "Gary Trent Jr., released by the Bucks, signed with the Trail Blazers.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أفادت تقارير بأن مهاجم منتخب الولايات المتحدة فولارين بالوغون على رادار مانشستر يونايتد من أجل لمّ شمله مع بوتشيتينو.",
+          "src_ar": "رويترز",
+          "en": "Reports said USMNT forward Folarin Balogun is on Manchester United's radar for a reunion with Pochettino.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "استبعد فريق تايتنز لاعب الاستقبال الصاعد كارنيل تيت بسبب إصابة في الكاحل عن مواجهة رايدرز.",
+          "src_ar": "رويترز",
+          "en": "The Titans ruled out rookie wide receiver Carnell Tate, with an ankle injury, against the Raiders.",
           "src_en": "Reuters"
         }
       ]
