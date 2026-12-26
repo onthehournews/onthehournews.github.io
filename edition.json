@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-26T18:00",
+  "id": "2026-12-26T19:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "دعا وزير الخارجية الإيراني جميع الأطراف في العراق إلى ضبط النفس، بحسب ما نقلته رويترز.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Iran's foreign minister called on all parties in Iraq to exercise restraint, according to Reuters.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "قال مصدر مصري مطلع إن التصريحات الأخيرة لمستشار رئيس وزراء إثيوبيا حول العلاقات المصرية السودانية تكشف مدى فداحة كذب واختلال المنطق الإثيوبي.",
+          "src_ar": "العربية مصر",
+          "en": "An informed Egyptian source said recent statements by the Ethiopian prime minister's adviser on Egyptian-Sudanese relations reveal the extent of Ethiopian falsehood and flawed logic.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلن الجيش الكويتي وفاة أحد منتسبيه إثر سكتة قلبية أثناء أداء واجبه.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Kuwait's army announced the death of one of its members from a heart attack while performing his duty.",
-          "src_en": "Emirates Today"
+          "ar": "كشفت وزارة الداخلية المصرية لغز هبوط كوبري طلخا وضبطت تشكيلاً عصابياً يضم 8 متهمين بسرقة أجزاء معدنية من الكوبري.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Interior Ministry solved the case of the subsidence of Talkha Bridge and arrested a gang of eight suspects over the theft of metal parts from the bridge.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت مصادر إن السلطات العراقية أغلقت المربع الرئاسي في المنطقة الخضراء ببغداد، الذي يضم المقر الرئاسي ومنازل مسؤولين بارزين، وإن أرتالاً عسكرية اتجهت إلى المنطقة الخضراء.",
+          "ar": "قال وزير الخارجية العراقي إن العراق يعوّل كثيراً على المباحثات التي يجريها الوفد العراقي في طهران، معرباً عن الأمل في أن تسهم في دعم التهدئة وتجنب التصعيد، فيما أعرب وزير الخارجية الإيراني عراقجي عن قلق إيران إزاء التطورات والوضع الراهن في بغداد.",
           "src_ar": "الجزيرة",
-          "en": "Sources said Iraqi authorities closed the presidential square in Baghdad's Green Zone, which houses the presidential headquarters and homes of senior officials, and that military convoys headed to the Green Zone.",
+          "en": "Iraq's foreign minister said Iraq is counting heavily on talks its delegation is holding in Tehran, hoping they will support de-escalation and avoid escalation, while Iranian Foreign Minister Araghchi expressed Iran's concern over developments and the current situation in Baghdad.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "سيوقّع الرئيس الأمريكي دونالد ترمب قانوناً لتقييد وصول الصين إلى الرقائق الأمريكية المتقدمة.",
+          "ar": "قال توم براك إن الولايات المتحدة تدعم سيادة العراق، فيما تسعى أطراف أخرى إلى زعزعة استقراره وإثارة البلبلة.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Tom Barak said the United States supports Iraq's sovereignty, while other parties seek to destabilise it and stir up turmoil.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "حذّر الرئيس الأوكراني فولوديمير زيلينسكي من احتمال شن روسيا ضربات واسعة النطاق قبيل حلول العام الجديد.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Ukrainian President Volodymyr Zelensky warned that Russia could launch large-scale strikes ahead of the New Year.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "أعلن الجيش التشادي مقتل 56 جندياً وإصابة 145 في هجوم لجماعة بوكو حرام بمنطقة بحيرة تشاد، مؤكداً طرد المسلحين خارج البلاد.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump will sign a law restricting China's access to advanced American chips.",
+          "en": "Chad's army announced that 56 soldiers were killed and 145 wounded in a Boko Haram attack in the Lake Chad region, saying the militants had been driven out of the country.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت حكومة باراغواي إنها أجلت 7500 شخص جراء فيضانات مرتبطة بظاهرة النينيو.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Paraguay's government said it evacuated 7,500 people due to flooding linked to the El Niño phenomenon.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "لقي ثلاثة أشخاص مصرعهم في انهيار ثلجي وأربعة آخرون في حادث سيارة في كشمير، فيما عطّل تساقط الثلوج الكثيف حركة السفر.",
+          "src_ar": "غلف نيوز",
+          "en": "Three people died in an avalanche and four in a car accident in Kashmir, as heavy snow disrupted travel.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -48,22 +60,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال وزير المالية المصري أحمد كجوك إن الإيرادات الضريبية ارتفعت بأكثر من 70% خلال عامين دون فرض أعباء جديدة، بإيرادات إضافية تتجاوز تريليوناً و100 مليار جنيه.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Finance Minister Ahmed Kouchouk said tax revenues rose by more than 70% over two years without imposing new burdens, with additional revenues exceeding 1.1 trillion Egyptian pounds.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تستعد مصر لطرح 9 مناطق جديدة للبحث عن البترول والغاز في الصحراء الغربية، بعد مسح سيزمي غطى 100 ألف كيلومتر.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt is preparing to offer nine new areas for oil and gas exploration in the Western Desert, after a seismic survey covering 100,000 kilometres.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "منعت هولندا بيع نظارات ميتا وسط قلق أوروبي، فيما طالبت ست دول بإرشادات مشتركة بشأنها.",
-          "src_ar": "CNBC عربية",
-          "en": "The Netherlands banned the sale of Meta glasses amid European concern, while six countries called for common guidelines on them.",
-          "src_en": "CNBC Arabia"
+          "ar": "تجاوزت مبيعات موسم الأعياد في الولايات المتحدة تريليون دولار للمرة الأولى، لكن التضخم قلّص نموها الحقيقي إلى 1.7%.",
+          "src_ar": "الجزيرة",
+          "en": "Holiday season sales in the United States exceeded one trillion dollars for the first time, but inflation reduced their real growth to 1.7%.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل إليا غرويف هدفاً في مرمى فريقه ليدز يونايتد أمام أستون فيلا، ليتقدم أستون فيلا بنتيجة 1-0 في الدقيقة 27 من المباراة الجارية.",
-          "src_ar": "في الجول",
-          "en": "Ilia Gruev scored an own goal for his team Leeds United against Aston Villa, giving Aston Villa a 1-0 lead in the 27th minute of the ongoing match.",
-          "src_en": "FilGoal"
+          "ar": "حافظ أستون فيلا على سجله الخالي من الهزيمة للمباراة الـ13 توالياً في الدوري الإنجليزي الممتاز بفوزه على ليدز يونايتد 2-0.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Aston Villa extended their unbeaten run to 13 matches in the English Premier League by beating Leeds United 2-0.",
+          "src_en": "beIN Sports"
         },
         {
-          "ar": "تولى باسكال يانسن مهمة تدريب فينورد.",
+          "ar": "ألحق شيفيلد يونايتد الخسارة بميدلزبره، متصدر دوري الدرجة الأولى الإنجليزي، بفوزه عليه 1-0.",
           "src_ar": "بي إن سبورتس",
-          "en": "Pascal Jansen took over as Feyenoord coach.",
+          "en": "Sheffield United inflicted a defeat on Middlesbrough, leaders of the English Championship, beating them 1-0.",
           "src_en": "beIN Sports"
         }
       ]
