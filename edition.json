@@ -1,63 +1,57 @@
 {
-  "id": "2026-12-26T22:00",
+  "id": "2026-12-26T23:00",
   "date": {
     "ar": "السبت 26 ديسمبر 2026",
     "en": "Saturday 26 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة الخارجية المصرية وفاة المواطنة رانيا محمد جاد عبد ربه، إثر إصابتها بشظايا صاروخ جراء الاعتداء الذي استهدف أحد المرافق المدنية بالعاصمة السعودية الرياض، وأعربت عن خالص تعازيها لأسرتها، متمنية الشفاء العاجل لزوجها الذي تلقى الرعاية الطبية اللازمة ولجميع المصابين، وقالت إن السفارة المصرية في الرياض تتابع مع السلطات السعودية إجراءات نقل جثمانها إلى أرض الوطن وتقديم الدعم لأسرتها.",
+          "ar": "قال وزير الدفاع الإثيوبي إن بلاده لن تستخدم قواتها أبداً ضد مصر، فيما قال وزير الدفاع المصري إن أمن السودان خط أحمر ولا يمكن تجاوز سد النهضة.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's foreign ministry announced the death of citizen Rania Mohamed Gad Abdel Rabbo from missile shrapnel in the attack that targeted a civilian facility in the Saudi capital Riyadh, expressed its sincere condolences to her family, wished a speedy recovery to her husband, who received the necessary medical care, and to all the wounded, and said the Egyptian embassy in Riyadh is following up with the Saudi authorities on procedures to transfer her body home and provide support to her family.",
+          "en": "Ethiopia's defence minister said his country will never use its forces against Egypt, while Egypt's defence minister said Sudan's security is a red line and the Grand Ethiopian Renaissance Dam cannot be bypassed.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قرر مجلس نقابة المهن الموسيقية في مصر منع المطربتين أصالة وجنات من مزاولة المهنة والغناء في مصر، لحين انتهاء التحقيقات بشأن واقعة الإساءة للفنان محمد منير.",
-          "src_ar": "العربية مصر",
-          "en": "The board of Egypt's Musicians Syndicate decided to ban singers Assala and Jannat from practising the profession and singing in Egypt until investigations into the incident of insulting artist Mohamed Mounir are completed.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أدانت دولة الإمارات بشدة استهداف جماعة الحوثي العاصمة السعودية الرياض، ما أسفر عن وفاة شخصين وإصابة عدد من المدنيين.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE strongly condemned the Houthi group's targeting of the Saudi capital Riyadh, which killed two people and wounded a number of civilians.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أدانت دولة الإمارات الهجوم الإرهابي على دورية عسكرية في تشاد.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE condemned the terrorist attack on a military patrol in Chad.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "قال الجيش الإسرائيلي وجهاز الشاباك إنهما هاجما قيادياً بارزاً في حركة حماس في قطاع غزة، فيما قالت إذاعة الجيش الإسرائيلي إن الهدف من عملية الاغتيال في قطاع غزة هو رئيس هيئة الضفة الغربية في حركة حماس.",
+          "ar": "قال السفير الأمريكي لدى إسرائيل مايك هاكابي إن واشنطن سترد بقوة على إيران إذا استهدفت إسرائيل بأي هجوم.",
           "src_ar": "الجزيرة",
-          "en": "The Israeli army and the Shin Bet said they attacked a senior Hamas leader in the Gaza Strip, while Israeli Army Radio said the target of the assassination operation in the Gaza Strip was the head of Hamas's West Bank apparatus.",
+          "en": "US Ambassador to Israel Mike Huckabee said Washington will respond forcefully to Iran if it targets Israel with any attack.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أُلغيت رحلات في مطار رفيق الحريري الدولي في بيروت بسبب إغلاق الطريق من مناصري حزب الله.",
+          "ar": "قال وزير الخارجية الإيراني إنه يثمّن دور العراق في منع تدخل أي طرف خارجي وإبعاد المنطقة عن التوتر والتصعيد.",
           "src_ar": "الجزيرة",
-          "en": "Flights were cancelled at Rafic Hariri International Airport in Beirut because of the road closure by Hezbollah supporters.",
+          "en": "Iran's foreign minister said he appreciates Iraq's role in preventing interference by any external party and keeping the region away from tension and escalation.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نفت وزارة الخارجية الإثيوبية مسؤولية بلادها عن أنشطة قوات الدعم السريع، واتهمت الجيش السوداني بإيواء جماعات إثيوبية مسلحة ودعمها.",
+          "ar": "أطلقت وزارة النقل والاتصالات وتقنية المعلومات في عُمان منصة «سند» الرقمية لخدمات النقل البري.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman's Ministry of Transport, Communications and Information Technology launched the digital «Sanad» platform for land transport services.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "قال جيش التحرير الشعبي الصيني إنه سينظم تدريبات عسكرية مشتركة حول تايوان في الفترة من 27 إلى 31 ديسمبر.",
           "src_ar": "الجزيرة",
-          "en": "Ethiopia's foreign ministry denied its country's responsibility for the activities of the Rapid Support Forces, and accused the Sudanese army of harbouring and supporting Ethiopian armed groups.",
+          "en": "China's People's Liberation Army said it will hold joint military exercises around Taiwan from 27 to 31 December.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قُتل 14 شخصاً على الأقل في حريق بدار للمسنين في جنوب البرازيل.",
-          "src_ar": "الإمارات اليوم",
-          "en": "At least 14 people were killed in a fire at a nursing home in southern Brazil.",
-          "src_en": "Emirates Today"
+          "ar": "قالت منظمة البيدر الحقوقية إن المستوطنين نفذوا 22 اعتداءً في الضفة الغربية خلال 24 ساعة طالت التجمعات البدوية ومنازل الفلسطينيين.",
+          "src_ar": "الجزيرة",
+          "en": "The Al-Baydar human rights organisation said settlers carried out 22 attacks in the West Bank in 24 hours, targeting Bedouin communities and Palestinian homes.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "اندلع حريق في مخلفات نفطية قرب أنابيب النفط والغاز بقضاء بيجي في محافظة صلاح الدين شمالي العراق، إثر تسرب نفطي أثناء أعمال الصيانة.",
+          "src_ar": "الجزيرة",
+          "en": "A fire broke out in oil waste near oil and gas pipelines in Baiji district in Salahuddin province, northern Iraq, following an oil leak during maintenance work.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -66,9 +60,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قفزت المشتريات الأجنبية في بورصة مسقط بأكثر من 110% إلى 19.8 مليون ريال عُماني خلال الأسبوع الماضي، مقابل 9.3 مليون ريال في الأسبوع السابق، وبلغت قيمة التداول الأسبوعية 263.9 مليون ريال عُماني، فيما تراجعت الصفقات المنفذة إلى 23 ألف صفقة مقابل 25 ألفاً في الأسبوع السابق.",
+          "ar": "أعلنت السعودية اعتماد قواعد تنظيم نشاط تقديم خدمات توطين الأعمال، بهدف تمكين المنشآت الأجنبية من ممارسة أعمالها في المملكة بصورة منظمة وتوفير بيئة أعمال محفزة للاستثمار، وذلك اعتباراً من الربع الأول من عام 2027.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Foreign purchases on the Muscat Stock Exchange jumped by more than 110% to 19.8 million Omani rials last week, compared with 9.3 million rials the previous week, weekly trading value reached 263.9 million Omani rials, and executed deals fell to 23,000 compared with 25,000 the previous week.",
+          "en": "Saudi Arabia announced the approval of rules regulating business localisation services, aimed at enabling foreign establishments to operate in the Kingdom in an organised manner and providing an investment-stimulating business environment, effective from the first quarter of 2027.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يغيب ثنائي بيراميدز مهند لاشين ووليد الكرتي عن مباراة الزمالك للإصابة.",
+          "ar": "فاز برايتون على فولهام 4-صفر وصعد للمركز الثاني بالدوري الإنجليزي الممتاز لكرة القدم، وتغلب أستون فيلا على ليدز 2-صفر.",
+          "src_ar": "رويترز",
+          "en": "Brighton beat Fulham 4-0 and rose to second place in the English Premier League, and Aston Villa defeated Leeds 2-0.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أعلن الأهلي قائمته لمواجهة غزل المحلة في كأس الرابطة، بعودة شلبي بعد غياب طويل وقيادة طاهر للهجوم.",
           "src_ar": "في الجول",
-          "en": "Pyramids duo Mohanad Lasheen and Walid El Karti will miss the Zamalek match due to injury.",
+          "en": "Al Ahly announced their squad to face Ghazl El Mahalla in the League Cup, with Shalaby returning after a long absence and Taher leading the attack.",
           "src_en": "FilGoal"
         }
       ]
