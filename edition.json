@@ -1,81 +1,39 @@
 {
-  "id": "2026-12-27T07:00",
+  "id": "2026-12-27T08:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قضت محكمة في دبي بتعويض رجل أعمال بمبلغ 1.7 مليون درهم بعد تعرضه للاحتيال في صفقة استيراد إطارات، ويواجه المتهمون أيضاً السجن والإبعاد.",
+          "ar": "بدأ الناخبون العُمانيون التصويت عبر تطبيق «أنتخب» لاختيار ممثليهم في المجالس البلدية للفترة الرابعة، ويستمر التصويت حتى الساعة السابعة مساءً، ويتنافس 763 مرشحاً بينهم 15 امرأة على 126 مقعداً، وبلغ عدد الناخبين 722 ألف ناخب وناخبة.",
+          "src_ar": "مركز الأخبار",
+          "en": "Omani voters began voting via the 'Intakhib' app to choose their representatives on municipal councils for the fourth term, with voting continuing until 7pm; 763 candidates, including 15 women, are competing for 126 seats, and the number of voters reached 722,000.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "قال وزير العدل اللبناني إن حزب الله يتمرد على الدولة، مؤكداً أنه لا سقف للتحقيق في ملف متفجرات ضهر البيدر.",
+          "src_ar": "الجزيرة",
+          "en": "Lebanon's justice minister said Hezbollah is rebelling against the state, stressing there is no ceiling on the investigation into the Dahr al-Baydar explosives file.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قالت الشرطة الإسرائيلية إن 31 ضابطاً أُصيبوا واعتُقل 29 شخصاً خلال احتجاج مناهض للحكومة في تل أبيب.",
           "src_ar": "غلف نيوز",
-          "en": "A Dubai court awarded Dh1.7 million to a businessman defrauded in a tyre import scam, with the defendants also facing jail and deportation.",
+          "en": "Israeli police said 31 officers were wounded and 29 people arrested during an antigovernment protest in Tel Aviv.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "يُتوقع هطول أمطار وانخفاض درجات الحرارة في الإمارات، مع تراجع الحرارة إلى 5 درجات مئوية في المناطق الجبلية مع اقتراب نهاية العام.",
-          "src_ar": "غلف نيوز",
-          "en": "Rain and cooler temperatures are expected in the UAE, with the mercury dropping to 5°C in mountainous areas towards year-end.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "نشر الجيش الإسرائيلي مشاهد قال إنها لاستهداف شخص أطلق النار نحو موقع عسكري تابع للجيش جنوبي سوريا، وقال إنه قضى على مطلق النار.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The Israeli army published footage it said showed the targeting of a person who fired towards an army military site in southern Syria, saying it had eliminated the shooter.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "قالت سويسرا، التي تتولى حالياً رئاسة منظمة الأمن والتعاون في أوروبا، إن المنظمة توصلت إلى اتفاق بشأن من سيتولى رئاستها خلال السنوات الأربع المقبلة، متجاوزة حالة الجمود التي كانت تهدد مستقبلها.",
+          "ar": "أفاد مكتب الأرصاد الجوية الأسترالي بأن من المتوقع أن يتشكل إعصار استوائي قبالة الساحل الشمالي الشرقي لأستراليا يوم الأحد، مما يؤدي إلى رياح مدمرة وأمطار غزيرة وفيضانات في أجزاء من ولاية كوينزلاند.",
           "src_ar": "رويترز العربية",
-          "en": "Switzerland, which currently chairs the Organization for Security and Co-operation in Europe, said the organization had reached agreement on who will chair it over the next four years, overcoming a deadlock that had threatened its future.",
+          "en": "Australia's Bureau of Meteorology said a tropical cyclone is expected to form off Australia's north-east coast on Sunday, bringing destructive winds, heavy rain and flooding to parts of Queensland.",
           "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "اعتُقل فارمان خان، زوج موناليزا التي اشتهرت في مهرجان ماها كومبه، في ولاية كيرالا الهندية إثر نزاع قانوني حول زواجهما وادعاءات تتعلق بزواج قاصر.",
-          "src_ar": "غلف نيوز",
-          "en": "Farman Khan, husband of viral Maha Kumbh girl Monalisa, was arrested in Kerala following a legal dispute over their marriage and allegations of child marriage.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "يقاضي رجل ذو ركبة اصطناعية جراحه لأن ركبته تستطيع إرسال معلومات عنه دون علمه.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A man with a prosthetic knee is suing his surgeon because his knee can send information about him without his knowledge.",
-          "src_en": "Emirates Today"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "يعتزم إيلون ماسك توزيع سهمين من «سبيس إكس» على كل طفل أميركي مؤهل فعّلت أسرته حسابه الاستثماري حديثاً، وقد وزعت المبادرة بالفعل أسهماً بقيمة 2.8 مليار دولار على 9.2 مليون طفل، وقد تتجاوز قيمتها 20 مليار دولار حال اكتمالها.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Elon Musk plans to give two SpaceX shares to every eligible American child whose family has newly activated their investment account; the initiative has already distributed shares worth $2.8 billion to 9.2 million children and could exceed $20 billion if completed.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تتجه بتكوين لتسجيل خسائر سنوية لعامين متتاليين للمرة الأولى في تاريخها، وسط تهديد الفائدة المرتفعة والتخارج المؤسسي ومخاطر الحوسبة الكمومية لتعافيها في 2027.",
-          "src_ar": "العربية Business",
-          "en": "Bitcoin is heading for annual losses for two consecutive years for the first time in its history, with high interest rates, institutional exits and quantum computing risks threatening its recovery in 2027.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "شهدت أسهم البنوك الإقليمية الأميركية انهياراً حاداً، لدرجة أن قوتها النسبية مقارنة بمؤشر S&P 500 تراجعت إلى مستويات لم تُسجَّل منذ 26 عاماً.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US regional bank stocks have seen a sharp collapse, with their relative strength compared with the S&P 500 falling to levels not recorded in 26 years.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "يتعين على الهنود غير المقيمين ممن يملكون عقارات في دبي التصرف قبل الموعد النهائي الضريبي الهندي في 31 ديسمبر للإفصاح عن الأصول الأجنبية بموجب مخطط FAST-DS.",
-          "src_ar": "غلف نيوز",
-          "en": "NRIs with property in Dubai must act before India's December 31 tax deadline to disclose foreign assets under the FAST-DS scheme.",
-          "src_en": "Gulf News"
         }
       ]
     }
