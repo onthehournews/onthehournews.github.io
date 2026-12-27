@@ -1,45 +1,33 @@
 {
-  "id": "2026-12-27T13:00",
+  "id": "2026-12-27T14:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت طيران الإمارات إلغاء 4 رحلات بين دبي وبيروت يومي 27 و28 ديسمبر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Emirates announced the cancellation of 4 flights between Dubai and Beirut on 27 and 28 December.",
-          "src_en": "Emarat Al Youm"
+          "ar": "قال اللواء طارق مرزوق، محافظ الدقهلية، إن تصادم قطاري محطة الطويلة حدث من الجانب.",
+          "src_ar": "العربية مصر",
+          "en": "Major General Tarek Marzouk, Governor of Dakahlia, said the collision between two trains at Al-Tawila station happened from the side.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "بلغ عدد المصوتين في انتخابات أعضاء المجالس البلدية في عُمان للفترة الرابعة 110 آلاف و187 ناخباً وناخبة حتى الساعة 11:40 صباحاً، بنسبة تصويت تجاوزت 15%.",
-          "src_ar": "مركز الأخبار",
-          "en": "The number of voters in Oman's fourth-term municipal council elections reached 110,187 by 11:40 AM, with turnout exceeding 15%.",
-          "src_en": "News Center"
+          "ar": "توفي الدكتور نصر فريد واصل، مفتي الديار المصرية الأسبق وعضو هيئة كبار العلماء بالأزهر الشريف.",
+          "src_ar": "العربية مصر",
+          "en": "Dr Nasr Farid Wasel, former Grand Mufti of Egypt and member of Al-Azhar's Council of Senior Scholars, has died.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "شنّت إسرائيل غارات جديدة على منطقة الشعرة في محيط بلدة النبي شيت شرقي لبنان، وسط تقارير عن سلسلة غارات في شرق لبنان خارج نطاق التحذيرات الإسرائيلية.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Israel carried out new airstrikes on the Al-Shaara area near the town of Nabi Sheet in eastern Lebanon, amid reports of a series of raids in eastern Lebanon outside the areas covered by Israeli warnings.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "ندد الرئيس اللبناني جوزاف عون بضربة إسرائيلية في جبل لبنان أسفرت عن مقتل القائد العسكري في حزب الله أبو عيسى قبل يوم، واصفاً إياها بأنها تجاوز غير مقبول.",
-          "src_ar": "رويترز العربية والجزيرة",
-          "en": "Lebanese President Joseph Aoun condemned an Israeli strike in Mount Lebanon that killed Hezbollah military commander Abu Issa a day earlier, describing it as an unacceptable transgression.",
-          "src_en": "Reuters Arabic and Al Jazeera"
-        },
-        {
-          "ar": "أعلنت وزارة الصحة اللبنانية مقتل 3 أشخاص في الغارة الإسرائيلية ليلة أمس على دوحة الحص.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Lebanese Health Ministry announced that 3 people were killed in last night's Israeli raid on Douhat al-Hoss.",
-          "src_en": "Sky News Arabia"
+          "ar": "قال رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي إن طهران ستواصل أنشطتها النووية بقوة أكبر من ذي قبل، مؤكداً عدم خفض وتيرة الأنشطة النووية أو نطاقها.",
+          "src_ar": "رويترز العربية",
+          "en": "The head of Iran's Atomic Energy Organization, Mohammad Eslami, said Tehran will continue its nuclear activities more strongly than before, stressing there is no reduction in the pace or scope of nuclear activities.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -48,28 +36,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قررت هيئة قناة السويس المصرية رفع الرسوم الإضافية على 11 فئة من السفن العابرة للقناة بنسب تتراوح بين 5% و10% اعتباراً من 15 مارس 2027، وشملت الزيادات ناقلات المشتقات البترولية المحملة من 37% إلى 47% من رسوم العبور العادية.",
+          "ar": "رُفع الحد الأدنى لأجور العاملين بالقطاع الخاص في مصر إلى 8500 جنيه اعتباراً من أول يناير المقبل، على أن يكون الحد الأدنى للعلاوة الدورية السنوية 3% من أجر الاشتراك التأميني وبما لا يقل عن 250 جنيهاً.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Suez Canal Authority decided to raise additional fees on 11 categories of vessels transiting the canal by between 5% and 10% from 15 March 2027, including loaded petroleum-product tankers from 37% to 47% of regular transit fees.",
+          "en": "Egypt's minimum wage for private-sector workers was raised to 8,500 pounds from the start of next January, with the minimum annual periodic bonus set at 3% of the insurance subscription wage and no less than 250 pounds.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وقّع جهاز مشروعات الخدمة الوطنية ومجموعة طاقة عربية الاتفاقيات النهائية لاستحواذ الأخيرة على 10% من أسهم شركة «كويك فيول» لتجارة وتوزيع المنتجات البترولية، التي تضم 172 محطة وقود في مصر، على أن يبقى الجهاز مالكاً للحصة المتبقية البالغة 90%.",
-          "src_ar": "العربية Business",
-          "en": "The National Service Projects Organization and TAQA Arabia signed final agreements for the latter to acquire 10% of Quick Fuel, a petroleum-products trading and distribution company with 172 fuel stations in Egypt, with the organization retaining the remaining 90%.",
-          "src_en": "Al Arabiya Business"
+          "ar": "واصل سعر الدولار في مصر التراجع.",
+          "src_ar": "العربية مصر",
+          "en": "The dollar price in Egypt continued to decline.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "استهلت المؤشرات المصرية جلسة اليوم على ارتفاعات، وارتفع المؤشر الثلاثيني هامشياً إلى مستوى 50817 نقطة.",
+          "ar": "تستعد محطات وقود «وطنية» للإدراج قريباً في بورصة مصر.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Egyptian indices opened today's session higher, with the EGX30 rising marginally to 50,817 points.",
+          "en": "Wataniya fuel stations are set to be listed soon on the Egyptian stock exchange.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تباطأ نمو أرباح الشركات الصناعية في الصين خلال نوفمبر إلى أدنى وتيرة في 3 أشهر.",
+          "ar": "فاز تحالف رؤية للاستثمار و«آسياد» و«DAA» الإيرلندية بمشروع مطار أبها، وقال رئيس الهيئة العامة للطيران المدني السعودي عبدالعزيز الدعيلج إن أكثر من 100 شركة أبدت اهتمامها بالمشاركة في المناقصة، على أن تُستكمل خطوات الترسية والتوقيع مع المطور الفائز خلال 6 أشهر.",
           "src_ar": "العربية Business",
-          "en": "Growth in Chinese industrial companies' profits slowed in November to its lowest pace in 3 months.",
+          "en": "A consortium of Vision Invest, Asyad and Ireland's DAA won the Abha airport project, and Saudi General Authority of Civil Aviation president Abdulaziz Al-Duailej said more than 100 companies had expressed interest in the tender, with award and signing steps with the winning developer to be completed within 6 months.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أعلن وزير الطاقة الأمريكي عن إمدادات من الغاز الطبيعي المسال بقيمة 45 مليار دولار من المقرر أن تصل إلى أوروبا عبر بلجيكا.",
+          "src_ar": "الجزيرة",
+          "en": "The US energy secretary announced liquefied natural gas supplies worth 45 billion dollars scheduled to reach Europe via Belgium.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يحاضر عصام الحضري في الدبلومة الآسيوية لمدربي حراس المرمى المستوى الأول C.",
+          "ar": "دخل نادي راسينج في مفاوضات مع ريال مدريد لاستعارة تياجو بيتارش حتى نهاية الموسم.",
           "src_ar": "في الجول",
-          "en": "Essam El Hadary is lecturing in the Asian diploma for goalkeeping coaches, Level C.",
+          "en": "Racing entered negotiations with Real Madrid to loan Thiago Pitarch until the end of the season.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "يلتقي الزمالك مع بيراميدز اليوم ضمن مباريات كأس الرابطة المصرية، إلى جانب مواجهات سيراميكا مع المصري والإسماعيلي مع وادي دجلة وغزل المحلة مع فاركو.",
+          "src_ar": "في الجول",
+          "en": "Zamalek meet Pyramids today in the Egyptian League Cup, alongside Ceramica against Al Masry, Ismaily against Wadi Degla, and Ghazl El Mahalla against Pharco.",
           "src_en": "FilGoal"
         }
       ]
