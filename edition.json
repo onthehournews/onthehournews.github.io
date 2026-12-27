@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-27T17:00",
+  "id": "2026-12-27T18:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أطلقت مصر البرنامج الوطني للتحول الاقتصادي حتى 2030، مستهدفة رفع الاستثمارات الخاصة إلى 36.6% من الناتج المحلي ونمو الاقتصاد إلى 6% بحلول 2030 من 4% حالياً.",
-          "src_ar": "العربية Business",
-          "en": "Egypt launched the National Economic Transformation Programme through 2030, targeting private investment of 36.6% of GDP and economic growth of 6% by 2030, up from 4% currently.",
-          "src_en": "Al Arabiya Business"
+          "ar": "تستهدف مصر إضافة 4.6 مليار قدم مكعبة يومياً إلى إنتاج الغاز، عبر تنفيذ 24 مشروعاً جديداً على 4 مراحل زمنية.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt aims to add 4.6 billion cubic feet per day to its gas production by implementing 24 new projects over 4 phases.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قُتل شخصان وأصيب تسعة في حادث تصادم عدة مركبات على طريق السالمي في الكويت، ودعت السلطات السائقين إلى الحذر في ظل أحوال جوية صعبة.",
-          "src_ar": "غلف نيوز",
-          "en": "Two people were killed and nine injured in a multi-vehicle crash on Al Salmi Road in Kuwait, with authorities urging motorists to drive cautiously amid challenging weather conditions.",
-          "src_en": "Gulf News"
+          "ar": "قال المتحدث باسم قوات التحالف في اليمن تركي المالكي إن محولاً كهربائياً بمحطة نقل كهرباء في جدة تعرض لاعتداء من جماعة الحوثي، وإن الاعتداءات على المدنيين والأعيان المدنية سيتم الرد عليها بحزم.",
+          "src_ar": "سي إن بي سي عربية وسكاي نيوز عربية والعربية Business",
+          "en": "Coalition forces spokesman in Yemen Turki Al-Maliki said an electricity transformer at a power transmission station in Jeddah was attacked by the Houthi group, and that attacks on civilians and civilian objects will be firmly responded to.",
+          "src_en": "CNBC Arabia, Sky News Arabia and Al Arabiya Business"
         },
         {
-          "ar": "توقف المولد الكهربائي الرئيسي بمستشفى شهداء الأقصى في غزة، بعد ساعات من توقف مولد رئيسي بمجمع ناصر.",
+          "ar": "قال وزير الدفاع الأوكراني إن بلاده تعمل على تعزيز منظومة الدفاع الجوي في مدينة زابوروجيا في ظل تعرضها لهجمات روسية متكررة.",
           "src_ar": "الجزيرة",
-          "en": "The main electricity generator at Al-Aqsa Martyrs Hospital in Gaza stopped, hours after a main generator at Nasser Complex stopped.",
+          "en": "Ukraine's defence minister said his country is working to strengthen the air defence system in the city of Zaporizhzhia amid repeated Russian attacks.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال وزير الخارجية الأفغاني إن بلاده لم تنسحب من المفاوضات مع باكستان، وإن مطالب باكستان غير مقبولة وغير قابلة للتنفيذ.",
+          "ar": "قالت وزارة الصحة الفلسطينية في غزة إن الوضع في مستشفيات القطاع حرج للغاية، وأطلقت نداء استغاثة عاجلاً للمجتمع الدولي بضرورة التدخل الفوري.",
           "src_ar": "الجزيرة",
-          "en": "Afghanistan's foreign minister said his country has not withdrawn from negotiations with Pakistan, and that Pakistan's demands are unacceptable and unimplementable.",
+          "en": "The Palestinian health ministry in Gaza said the situation in the Strip's hospitals is extremely critical and issued an urgent appeal to the international community for immediate intervention.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "توقفت محطة ضخ مياه الأصبح جنوب القنيطرة في سوريا مؤقتاً، إثر قصف مدفعي إسرائيلي أضر بمنشآتها ومنظومات الطاقة وانقطعت الكهرباء عن ثلاث قرى مجاورة.",
-          "src_ar": "الجزيرة ورويترز عربي",
-          "en": "The Al-Asbah water pumping station south of Quneitra in Syria temporarily stopped after Israeli artillery shelling damaged its facilities and power systems, cutting electricity to three nearby villages.",
-          "src_en": "Al Jazeera and Reuters Arabic"
-        },
-        {
-          "ar": "أدلى مرشح الرئاسة الصربية إيفيتسا داتشيتش بصوته في الانتخابات الرئاسية بالعاصمة بلغراد.",
-          "src_ar": "الجزيرة",
-          "en": "Serbian presidential candidate Ivica Dacic cast his vote in the presidential election in the capital, Belgrade.",
-          "src_en": "Al Jazeera"
+          "ar": "قال رئيس الوزراء اللبناني نواف سلام إن وحدة لبنان الداخلية لا تُحصَّن بالتصعيد في الشارع ولا بقطع الطرقات وتعطيل المؤسسات والمصالح.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Lebanese Prime Minister Nawaf Salam said Lebanon's internal unity is not protected by escalation in the street, blocking roads, or disrupting institutions and interests.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -54,21 +48,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وقعت «طاقة عربية» اتفاقيات الاستحواذ على 10% من «كويك فيول» المالكة لمحطات «وطنية».",
-          "src_ar": "العربية مصر",
-          "en": "TAQA Arabia signed agreements to acquire 10% of Quick Fuel, owner of Watanya petrol stations.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "استقال محافظ بنك إسرائيل أمير يارون يوم الأحد، بحسب رسالة نشرها البنك.",
+          "src_ar": "رويترز عربي",
+          "en": "Bank of Israel Governor Amir Yaron resigned on Sunday, according to a letter published by the bank.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "أغلقت البورصة المصرية على تراجع طفيف، وفقد مؤشر «EGX30» نسبة 0.09%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Egyptian stock exchange closed slightly lower, with the EGX30 index losing 0.09%.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أعلنت سوريا تفاصيل مشروع «بوابة دمشق» باستثمارات قدرها 26 مليار دولار.",
+          "ar": "تستدعي شركة رينو الفرنسية 2200 سيارة كهربائية بسبب مخاطر الحريق.",
           "src_ar": "العربية Business",
-          "en": "Syria announced details of the Damascus Gate project, with investments of $26 billion.",
+          "en": "France's Renault is recalling 2,200 electric cars due to fire risks.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "دعت هونغ كونغ البنوك إلى رفع التأهب السيبراني خلال العطلات.",
+          "src_ar": "العربية Business",
+          "en": "Hong Kong called on banks to raise their cyber alert level during the holidays.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال مسعود أوزيل إنه سيقاضي المواقع التي نشرت تصريحات مضللة بشأنه، في سياق الحديث عن الهجوم على محمد صلاح.",
+          "ar": "اقتربت إدارة بيراميدز من حسم التعاقد مع حسام عبد المجيد، مدافع لودوجوريتس البلغاري، لتعزيز الخط الدفاعي خلال الفترة المقبلة.",
+          "src_ar": "العربية مصر",
+          "en": "Pyramids' management is close to finalising the signing of Hossam Abdel Maguid, defender of Bulgaria's Ludogorets, to strengthen the defence in the coming period.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "عاد بالمر إلى تشكيل تشيلسي، ويقود جواو بيدرو هجوم الفريق في مواجهة كوفنتري.",
           "src_ar": "في الجول",
-          "en": "Mesut Ozil said he will sue websites that published misleading statements about him, in the context of talk about attacks on Mohamed Salah.",
+          "en": "Palmer returned to Chelsea's lineup, with Joao Pedro leading the team's attack against Coventry.",
           "src_en": "FilGoal"
         }
       ]
