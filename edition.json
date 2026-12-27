@@ -1,33 +1,51 @@
 {
-  "id": "2026-12-27T14:00",
+  "id": "2026-12-27T15:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال اللواء طارق مرزوق، محافظ الدقهلية، إن تصادم قطاري محطة الطويلة حدث من الجانب.",
+          "ar": "تستعد مصر لإعادة إحياء 100 بئر نفطي متوقف عن الإنتاج في خليج السويس والصحراء الشرقية خلال 3 سنوات.",
           "src_ar": "العربية مصر",
-          "en": "Major General Tarek Marzouk, Governor of Dakahlia, said the collision between two trains at Al-Tawila station happened from the side.",
+          "en": "Egypt is preparing to revive 100 oil wells that have stopped production in the Gulf of Suez and the Eastern Desert within 3 years.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "توفي الدكتور نصر فريد واصل، مفتي الديار المصرية الأسبق وعضو هيئة كبار العلماء بالأزهر الشريف.",
+          "ar": "أعلنت وزارة التضامن الاجتماعي بدء تسجيل حج الجمعيات الأهلية لموسم 1448هـ - 2027م اعتباراً من اليوم وحتى الخميس 22 يناير المقبل عبر بوابة الحج الموحدة.",
           "src_ar": "العربية مصر",
-          "en": "Dr Nasr Farid Wasel, former Grand Mufti of Egypt and member of Al-Azhar's Council of Senior Scholars, has died.",
+          "en": "The Ministry of Social Solidarity announced the start of registration for civil-society associations' Hajj for the 1448 AH - 2027 season, from today until Thursday 22 January, through the unified Hajj portal.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي إن طهران ستواصل أنشطتها النووية بقوة أكبر من ذي قبل، مؤكداً عدم خفض وتيرة الأنشطة النووية أو نطاقها.",
-          "src_ar": "رويترز العربية",
-          "en": "The head of Iran's Atomic Energy Organization, Mohammad Eslami, said Tehran will continue its nuclear activities more strongly than before, stressing there is no reduction in the pace or scope of nuclear activities.",
-          "src_en": "Reuters Arabic"
+          "ar": "علّقت فلاي دبي رحلاتها إلى بيروت حتى إشعار آخر.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "flydubai suspended its flights to Beirut until further notice.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "قالت الأمم المتحدة إن السودان يشهد أكبر أزمة نزوح في العالم بوجود 13.6 مليون نازح.",
+          "src_ar": "الجزيرة",
+          "en": "The United Nations said Sudan is witnessing the world's largest displacement crisis, with 13.6 million displaced people.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "استقبل الرئيس اللبناني جوزاف عون السفير الأميركي الجديد لدى لبنان ميشال عيسى.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Lebanese President Joseph Aoun received the new US ambassador to Lebanon, Michel Issa.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "تجاوزت نسبة التصويت في جنوب الشرقية بانتخابات المجالس البلدية في عُمان 40%، وتخطى عدد المصوتين 33 ألف ناخب حتى الآن.",
+          "src_ar": "مركز الأخبار",
+          "en": "Voter turnout in South Al Sharqiyah in Oman's municipal council elections exceeded 40%, with the number of voters surpassing 33,000 so far.",
+          "src_en": "News Center"
         }
       ]
     },
@@ -36,34 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رُفع الحد الأدنى لأجور العاملين بالقطاع الخاص في مصر إلى 8500 جنيه اعتباراً من أول يناير المقبل، على أن يكون الحد الأدنى للعلاوة الدورية السنوية 3% من أجر الاشتراك التأميني وبما لا يقل عن 250 جنيهاً.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's minimum wage for private-sector workers was raised to 8,500 pounds from the start of next January, with the minimum annual periodic bonus set at 3% of the insurance subscription wage and no less than 250 pounds.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "واصل سعر الدولار في مصر التراجع.",
-          "src_ar": "العربية مصر",
-          "en": "The dollar price in Egypt continued to decline.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تستعد محطات وقود «وطنية» للإدراج قريباً في بورصة مصر.",
+          "ar": "أغلق مؤشر بورصة قطر مرتفعاً 0.22% عند 10417 نقطة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Wataniya fuel stations are set to be listed soon on the Egyptian stock exchange.",
+          "en": "Qatar Stock Exchange's index closed up 0.22% at 10,417 points.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "فاز تحالف رؤية للاستثمار و«آسياد» و«DAA» الإيرلندية بمشروع مطار أبها، وقال رئيس الهيئة العامة للطيران المدني السعودي عبدالعزيز الدعيلج إن أكثر من 100 شركة أبدت اهتمامها بالمشاركة في المناقصة، على أن تُستكمل خطوات الترسية والتوقيع مع المطور الفائز خلال 6 أشهر.",
-          "src_ar": "العربية Business",
-          "en": "A consortium of Vision Invest, Asyad and Ireland's DAA won the Abha airport project, and Saudi General Authority of Civil Aviation president Abdulaziz Al-Duailej said more than 100 companies had expressed interest in the tender, with award and signing steps with the winning developer to be completed within 6 months.",
-          "src_en": "Al Arabiya Business"
+          "ar": "ارتفع إجمالي رصيد القروض والتمويل لدى البنوك التجارية في سلطنة عُمان 9.4% على أساس سنوي في نوفمبر 2026.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The total balance of loans and financing at commercial banks in Oman rose 9.4% year on year in November 2026.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أعلن وزير الطاقة الأمريكي عن إمدادات من الغاز الطبيعي المسال بقيمة 45 مليار دولار من المقرر أن تصل إلى أوروبا عبر بلجيكا.",
-          "src_ar": "الجزيرة",
-          "en": "The US energy secretary announced liquefied natural gas supplies worth 45 billion dollars scheduled to reach Europe via Belgium.",
-          "src_en": "Al Jazeera"
+          "ar": "رفعت شركة تالكو السعودية حصتها في شركة أركاد للهندسة والإنشاءات إلى 60%.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Saudi company Talco raised its stake in Arkad Engineering and Construction to 60%.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -72,15 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "دخل نادي راسينج في مفاوضات مع ريال مدريد لاستعارة تياجو بيتارش حتى نهاية الموسم.",
+          "ar": "طلب التعاون السعودي ضم إمام عاشور على سبيل الإعارة من الأهلي.",
           "src_ar": "في الجول",
-          "en": "Racing entered negotiations with Real Madrid to loan Thiago Pitarch until the end of the season.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "يلتقي الزمالك مع بيراميدز اليوم ضمن مباريات كأس الرابطة المصرية، إلى جانب مواجهات سيراميكا مع المصري والإسماعيلي مع وادي دجلة وغزل المحلة مع فاركو.",
-          "src_ar": "في الجول",
-          "en": "Zamalek meet Pyramids today in the Egyptian League Cup, alongside Ceramica against Al Masry, Ismaily against Wadi Degla, and Ghazl El Mahalla against Pharco.",
+          "en": "Saudi club Al-Taawoun requested to sign Emam Ashour on loan from Al Ahly.",
           "src_en": "FilGoal"
         }
       ]
