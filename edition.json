@@ -1,39 +1,87 @@
 {
-  "id": "2026-12-27T08:00",
+  "id": "2026-12-27T11:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "بدأ الناخبون العُمانيون التصويت عبر تطبيق «أنتخب» لاختيار ممثليهم في المجالس البلدية للفترة الرابعة، ويستمر التصويت حتى الساعة السابعة مساءً، ويتنافس 763 مرشحاً بينهم 15 امرأة على 126 مقعداً، وبلغ عدد الناخبين 722 ألف ناخب وناخبة.",
-          "src_ar": "مركز الأخبار",
-          "en": "Omani voters began voting via the 'Intakhib' app to choose their representatives on municipal councils for the fourth term, with voting continuing until 7pm; 763 candidates, including 15 women, are competing for 126 seats, and the number of voters reached 722,000.",
-          "src_en": "News Center"
+          "ar": "أصدر الجيش الإسرائيلي إنذاراً بالإخلاء لسكان مبنى في قرية النبي شيت في البقاع شرقي لبنان، قائلاً إنه سيستهدف بنية تحتية عسكرية تابعة لحزب الله في المنطقة.",
+          "src_ar": "الجزيرة ورويترز العربية وسكاي نيوز عربية",
+          "en": "The Israeli army issued an evacuation warning to residents of a building in the village of Nabi Sheet in the Bekaa, eastern Lebanon, saying it would target Hezbollah military infrastructure in the area.",
+          "src_en": "Al Jazeera, Reuters Arabic and Sky News Arabia"
         },
         {
-          "ar": "قال وزير العدل اللبناني إن حزب الله يتمرد على الدولة، مؤكداً أنه لا سقف للتحقيق في ملف متفجرات ضهر البيدر.",
+          "ar": "أفادت إذاعة الجيش الإسرائيلي بأن قصفاً مدفعياً يستهدف مناطق في جنوب لبنان لإزالة تهديدات محتملة.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Israeli army radio reported artillery shelling targeting areas in southern Lebanon to remove potential threats.",
+          "src_en": "Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "هنّأ حمدان بن محمد الشيخ ناصر بن حمد آل خليفة بثقة ملك البحرين بتعيينه نائباً أول لرئيس مجلس الوزراء ومستشاراً للأمن الوطني.",
+          "src_ar": "مكتب دبي الإعلامي",
+          "en": "Hamdan bin Mohammed congratulated Sheikh Nasser bin Hamad Al Khalifa on the King of Bahrain's confidence in appointing him First Deputy Prime Minister and National Security Adviser.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "حُددت السرعة القصوى لحافلات نقل العمال و«الميني باص» في دبي بـ80 كيلومتراً في الساعة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The maximum speed for labour transport buses and minibuses in Dubai has been set at 80 kilometres per hour.",
+          "src_en": "Emarat Al Youm"
+        },
+        {
+          "ar": "أكد المدعي العام في بنغلادش أن السلطات ستوقف الشيخة حسينة فور عودتها إلى البلاد.",
           "src_ar": "الجزيرة",
-          "en": "Lebanon's justice minister said Hezbollah is rebelling against the state, stressing there is no ceiling on the investigation into the Dahr al-Baydar explosives file.",
+          "en": "Bangladesh's public prosecutor confirmed that the authorities will arrest Sheikh Hasina immediately upon her return to the country.",
           "src_en": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "قررت هيئة قناة السويس المصرية زيادة الرسوم الإضافية على 12 فئة من السفن العابرة للقناة بنسب تتراوح بين 5% و10% من رسوم العبور العادية، اعتباراً من 15 مارس 2027، وشملت الزيادات ناقلات السيارات وسفن الدحرجة والبضائع العامة والحاويات والناقلات، مع إلغاء الرسوم الإضافية على سفن الصب الجاف بنسبة 42% وناقلات النفط الخام بنسبة 17% وناقلات المشتقات البترولية بنسبة 12% وناقلات الغاز المسال بنسبة 32% وناقلات الكيماويات بنسبة 31% وناقلات الغاز الطبيعي بنسبة 26%، وتخفيضها على سفن الحاويات بنسبة 6.4% اعتباراً من عام 2026.",
+          "src_ar": "العربية Business",
+          "en": "Egypt's Suez Canal Authority decided to raise the additional fees on 12 categories of vessels transiting the canal by between 5% and 10% of normal transit fees, effective 15 March 2027; the increases cover car carriers, roll-on/roll-off ships, general cargo, container ships and tankers, while cancelling the additional fees on dry bulk vessels by 42%, crude oil tankers by 17%, petroleum product tankers by 12%, liquefied gas carriers by 32%, chemical tankers by 31% and natural gas carriers by 26%, and reducing them on container ships by 6.4% from 2026.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "قالت الشرطة الإسرائيلية إن 31 ضابطاً أُصيبوا واعتُقل 29 شخصاً خلال احتجاج مناهض للحكومة في تل أبيب.",
-          "src_ar": "غلف نيوز",
-          "en": "Israeli police said 31 officers were wounded and 29 people arrested during an antigovernment protest in Tel Aviv.",
-          "src_en": "Gulf News"
+          "ar": "تستهدف مصر إضافة 4.6 مليار قدم مكعبة يومياً إلى إنتاج الغاز عبر 24 مشروعاً.",
+          "src_ar": "العربية Business",
+          "en": "Egypt aims to add 4.6 billion cubic feet per day to its gas production through 24 projects.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أفاد مكتب الأرصاد الجوية الأسترالي بأن من المتوقع أن يتشكل إعصار استوائي قبالة الساحل الشمالي الشرقي لأستراليا يوم الأحد، مما يؤدي إلى رياح مدمرة وأمطار غزيرة وفيضانات في أجزاء من ولاية كوينزلاند.",
-          "src_ar": "رويترز العربية",
-          "en": "Australia's Bureau of Meteorology said a tropical cyclone is expected to form off Australia's north-east coast on Sunday, bringing destructive winds, heavy rain and flooding to parts of Queensland.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال الرئيس الأميركي دونالد ترمب إنه يعتزم توقيع مشروع قانون يفرض قيوداً جديدة على وصول الصين إلى رقائق الذكاء الاصطناعي المتقدمة، وتتضمن الحزمة حظراً على شراء شركات صينية لشرائح متطورة من شركات أميركية وفرض رسوم جمركية على الواردات الصينية مع استثناءات لبعض المنتجات، ومنح الرئيس صلاحيات واسعة لفرض قيود إضافية على التجارة مع الصين.",
+          "src_ar": "العربية Business",
+          "en": "US President Donald Trump said he intends to sign a bill imposing new restrictions on China's access to advanced AI chips; the package includes a ban on Chinese companies buying advanced chips from US companies, tariffs on Chinese imports with exemptions for some products, and broad powers for the president to impose further restrictions on trade with China.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "رفعت «تخفيضات الـ12 ساعة» مبيعات متاجر في دبي حتى 35%.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The '12-hour sales' raised sales at stores in Dubai by up to 35%.",
+          "src_en": "Emarat Al Youm"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "دشّن «سباق الشيخ أحمد بن راشد آل مكتوم» النسخة الـ11 من بطولة السلم للدراجات الهوائية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The Sheikh Ahmed bin Rashid Al Maktoum Race launched the 11th edition of the Al Salam Cycling Championship.",
+          "src_en": "Emarat Al Youm"
         }
       ]
     }
