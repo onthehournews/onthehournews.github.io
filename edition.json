@@ -1,45 +1,45 @@
 {
-  "id": "2026-12-27T18:00",
+  "id": "2026-12-27T19:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تستهدف مصر إضافة 4.6 مليار قدم مكعبة يومياً إلى إنتاج الغاز، عبر تنفيذ 24 مشروعاً جديداً على 4 مراحل زمنية.",
+          "ar": "شُيّع جثمان مفتي الديار المصرية الأسبق نصر فريد واصل من الجامع الأزهر، بحضور وزير الأوقاف ومفتي الجمهورية وعدد من المسؤولين.",
           "src_ar": "العربية مصر",
-          "en": "Egypt aims to add 4.6 billion cubic feet per day to its gas production by implementing 24 new projects over 4 phases.",
+          "en": "The funeral of former Grand Mufti of Egypt Nasr Farid Wasel was held from Al-Azhar Mosque, attended by the Minister of Awqaf, the Grand Mufti and a number of officials.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال المتحدث باسم قوات التحالف في اليمن تركي المالكي إن محولاً كهربائياً بمحطة نقل كهرباء في جدة تعرض لاعتداء من جماعة الحوثي، وإن الاعتداءات على المدنيين والأعيان المدنية سيتم الرد عليها بحزم.",
-          "src_ar": "سي إن بي سي عربية وسكاي نيوز عربية والعربية Business",
-          "en": "Coalition forces spokesman in Yemen Turki Al-Maliki said an electricity transformer at a power transmission station in Jeddah was attacked by the Houthi group, and that attacks on civilians and civilian objects will be firmly responded to.",
-          "src_en": "CNBC Arabia, Sky News Arabia and Al Arabiya Business"
+          "ar": "قال الرئيس الإيراني مسعود بزشكيان إن طهران تعتزم تخصيص ما يقرب من 13 بالمئة من ميزانيتها العامة لتعزيز قدراتها العسكرية العام المقبل، رغم الضغوط المالية المتزايدة الناجمة عن الحرب مع الولايات المتحدة.",
+          "src_ar": "رويترز عربي",
+          "en": "Iranian President Masoud Pezeshkian said Tehran plans to allocate nearly 13 percent of its general budget to strengthening its military capabilities next year, despite growing financial pressures from the war with the United States.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قال وزير الدفاع الأوكراني إن بلاده تعمل على تعزيز منظومة الدفاع الجوي في مدينة زابوروجيا في ظل تعرضها لهجمات روسية متكررة.",
+          "ar": "حذّر حزب الله من أن اغتيال قائده العسكري محمد علي شرف، المعروف باسم «الحاج أبو عيسى»، ستكون له عواقب وخيمة على لبنان والمنطقة، عقب مقتله في غارة إسرائيلية استهدفت منطقة دوحة الحص جنوب بيروت مساء أمس السبت.",
           "src_ar": "الجزيرة",
-          "en": "Ukraine's defence minister said his country is working to strengthen the air defence system in the city of Zaporizhzhia amid repeated Russian attacks.",
+          "en": "Hezbollah warned that the assassination of its military commander Mohammad Ali Sharaf, known as \"Al-Haj Abu Issa\", will have dire consequences for Lebanon and the region, after he was killed in an Israeli strike on the Doha Al-Hoss area south of Beirut on Saturday evening.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت وزارة الصحة الفلسطينية في غزة إن الوضع في مستشفيات القطاع حرج للغاية، وأطلقت نداء استغاثة عاجلاً للمجتمع الدولي بضرورة التدخل الفوري.",
-          "src_ar": "الجزيرة",
-          "en": "The Palestinian health ministry in Gaza said the situation in the Strip's hospitals is extremely critical and issued an urgent appeal to the international community for immediate intervention.",
-          "src_en": "Al Jazeera"
+          "ar": "بلغت نسبة المشاركة في محافظة ظفار بسلطنة عُمان نحو 78% بتصويت أكثر من 67 ألف ناخب حتى الخامسة والنصف مساءً، لتتصدر ظفار محافظات السلطنة في عدد الأصوات في انتخابات أعضاء المجالس البلدية.",
+          "src_ar": "مركز الأخبار",
+          "en": "Voter turnout in Oman's Dhofar Governorate reached about 78%, with more than 67,000 voters casting ballots by 5:30 pm, putting Dhofar ahead of the Sultanate's governorates in vote numbers in the municipal council elections.",
+          "src_en": "News Center"
         },
         {
-          "ar": "قال رئيس الوزراء اللبناني نواف سلام إن وحدة لبنان الداخلية لا تُحصَّن بالتصعيد في الشارع ولا بقطع الطرقات وتعطيل المؤسسات والمصالح.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Lebanese Prime Minister Nawaf Salam said Lebanon's internal unity is not protected by escalation in the street, blocking roads, or disrupting institutions and interests.",
-          "src_en": "Sky News Arabia"
+          "ar": "نفت عائلة يمنية قبولها الدية مقابل الممرضة الهندية نيميشا بريا، ما يثير الشكوك حول إطلاق سراحها من حكم الإعدام في اليمن.",
+          "src_ar": "Gulf News",
+          "en": "A Yemeni family denied accepting blood money for Indian nurse Nimisha Priya, raising uncertainty over her release from death row in Yemen.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -48,22 +48,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استقال محافظ بنك إسرائيل أمير يارون يوم الأحد، بحسب رسالة نشرها البنك.",
-          "src_ar": "رويترز عربي",
-          "en": "Bank of Israel Governor Amir Yaron resigned on Sunday, according to a letter published by the bank.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "تستدعي شركة رينو الفرنسية 2200 سيارة كهربائية بسبب مخاطر الحريق.",
+          "ar": "تطرح مصر وثيقة السياسات الضريبية للنقاش في الربع الأول من عام 2027.",
           "src_ar": "العربية Business",
-          "en": "France's Renault is recalling 2,200 electric cars due to fire risks.",
+          "en": "Egypt will put its tax policy document up for discussion in the first quarter of 2027.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "دعت هونغ كونغ البنوك إلى رفع التأهب السيبراني خلال العطلات.",
-          "src_ar": "العربية Business",
-          "en": "Hong Kong called on banks to raise their cyber alert level during the holidays.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أعلنت وزارة النفط العراقية اعتماد سياسة تسويقية جديدة لضمان استمرار تصدير النفط الخام، رغم ظروف الحرب في المنطقة واستمرار إغلاق مضيق هرمز.",
+          "src_ar": "الجزيرة",
+          "en": "Iraq's oil ministry announced a new marketing policy to ensure continued crude oil exports, despite the war conditions in the region and the continued closure of the Strait of Hormuz.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال وزير الطاقة الأمريكي إن إمدادات الغاز المسال إلى أوروبا عبر بلجيكا تبلغ قيمتها 45 مليار دولار لتعزيز أمن الطاقة الأوروبي.",
+          "src_ar": "الجزيرة",
+          "en": "The US energy secretary said liquefied gas supplies to Europe via Belgium are worth 45 billion dollars to strengthen European energy security.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ذكرت بلومبرغ أن ناقلات الغاز الطبيعي الروسي تكثف رحلاتها إلى أوروبا قبل دخول حظر الإمدادات البحرية حيز التنفيذ مطلع يناير.",
+          "src_ar": "الجزيرة",
+          "en": "Bloomberg reported that Russian natural gas tankers are intensifying their voyages to Europe before the ban on seaborne supplies takes effect in early January.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -72,15 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "اقتربت إدارة بيراميدز من حسم التعاقد مع حسام عبد المجيد، مدافع لودوجوريتس البلغاري، لتعزيز الخط الدفاعي خلال الفترة المقبلة.",
-          "src_ar": "العربية مصر",
-          "en": "Pyramids' management is close to finalising the signing of Hossam Abdel Maguid, defender of Bulgaria's Ludogorets, to strengthen the defence in the coming period.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "عاد بالمر إلى تشكيل تشيلسي، ويقود جواو بيدرو هجوم الفريق في مواجهة كوفنتري.",
+          "ar": "انتهى الشوط الأول بتقدم تشيلسي على كوفنتري بهدف دون رد، سجله جواو بيدرو.",
           "src_ar": "في الجول",
-          "en": "Palmer returned to Chelsea's lineup, with Joao Pedro leading the team's attack against Coventry.",
+          "en": "Chelsea led Coventry 1-0 at half-time, with Joao Pedro scoring the goal.",
           "src_en": "FilGoal"
         }
       ]
