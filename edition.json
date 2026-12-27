@@ -1,63 +1,63 @@
 {
-  "id": "2026-12-28T02:00",
+  "id": "2026-12-28T03:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الدكتور حسام عبد الغفار، المتحدث باسم وزارة الصحة المصرية، إن وجود إصابات بالفيروسات التنفسية لا يعني بالضرورة وجود موجة جديدة من كورونا.",
+          "ar": "حذرت مصر من أن أي نوايا أو مخططات من جانب أطراف إقليمية لشن عدوان خارجي على الأراضي السودانية ستمثل اعتداءً مباشرًا عليها، مؤكدة أنها ستتخذ الإجراءات الكفيلة بردع أي تهديد من هذا النوع، وذلك خلال اجتماع عاجل عقدته وزارة الخارجية مع سفراء الدول الأعضاء بمجلس الأمن.",
+          "src_ar": "العربية مصر والجزيرة",
+          "en": "Egypt warned that any intentions or plans by regional parties to launch external aggression against Sudanese territory would represent a direct attack on it, affirming it would take measures to deter any such threat, during an urgent meeting held by the Foreign Ministry with ambassadors of Security Council member states.",
+          "src_en": "Al Arabiya Egypt and Al Jazeera"
+        },
+        {
+          "ar": "وزعت اللجنة المصرية الدقيق وعلب اللحوم على مخيمات النازحين في غزة ضمن جهودها الإغاثية.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Health Ministry spokesman Dr Hossam Abdel Ghaffar said the presence of respiratory virus infections does not necessarily mean a new wave of Covid.",
+          "en": "The Egyptian committee distributed flour and canned meat to displaced people's camps in Gaza as part of its relief efforts.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي إن طهران ستواصل أنشطتها النووية بقوة أكبر من ذي قبل، دون خفض وتيرتها أو نطاقها.",
+          "ar": "قال مسؤول إيراني كبير لرويترز إن نائب الرئيس الأميركي جيه. دي فانس اقترح في وقت سابق من هذا الشهر إجراء محادثات مباشرة مع إيران في محاولة لكسر الجمود الدبلوماسي وتجنب تجدد القتال، إلا أن طهران لم ترد بعد على هذا المقترح.",
+          "src_ar": "CNBC عربية",
+          "en": "A senior Iranian official told Reuters that US Vice President JD Vance proposed earlier this month holding direct talks with Iran in an attempt to break the diplomatic deadlock and avoid renewed fighting, but Tehran has not yet responded to the proposal.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "نقلت فوكس نيوز عن الرئيس الأميركي دونالد ترامب قوله إن الحصار البحري والبري يؤتيان أكلهما وإن المفاوضات غير المباشرة مستمرة، لكن لا يمكن الوثوق بالإيرانيين.",
           "src_ar": "الجزيرة",
-          "en": "Iranian Atomic Energy Organization chief Mohammad Eslami said Tehran will continue its nuclear activities more strongly than before, without reducing their pace or scope.",
+          "en": "Fox News quoted US President Donald Trump as saying the naval and land blockade are bearing fruit and indirect negotiations are continuing, but the Iranians cannot be trusted.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترامب إنه لاحظ تزايد نشاط إيران العسكري في الخليج وتهديداتها للقوات الأميركية وهجماتها على الناقلات، محذرًا الإيرانيين من المبالغة في تقدير أوراق القوة التي يمتلكونها.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "US President Donald Trump said he had noticed increased Iranian military activity in the Gulf, its threats to US forces and its attacks on tankers, warning Iranians against overestimating the cards of strength they hold.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "اعتمدت الكويت بطاقة مدنية بصفة «معيل نفسه» للمسحوبة جنسياتهن.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Kuwait approved a civil ID card with the status of \"self-provider\" for women whose citizenship was withdrawn.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قال ترامب إنه طلب من آيزنكوت تطبيع العلاقات مع سوريا خلال لقائهما الأسبوع الماضي في مارالاغو، وإن آيزنكوت يشبه إلى حد كبير سلفه نتنياهو في موقفه من إيران.",
+          "ar": "حذرت مفوضية اللاجئين من تداعيات أزمة السودان، مع وجود أكثر من مليوني لاجئ ونازح في تشاد.",
           "src_ar": "الجزيرة",
-          "en": "Trump said he had asked Eisenkot to normalize relations with Syria during their meeting last week at Mar-a-Lago, and that Eisenkot is very similar to his predecessor Netanyahu in his stance on Iran.",
+          "en": "The UN refugee agency warned of the repercussions of the Sudan crisis, with more than two million refugees and displaced people in Chad.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مجلس الأمن والدفاع السوداني إن إثيوبيا دولة معتدية، وإن السودان يملك الأدلة على توفيرها غطاء ودعمًا عسكريًا لقوات الدعم السريع لشن هجمات عبر أراضيها.",
+          "ar": "نشر موقع أكسيوس رسالة قال إنه حصل على نسخة منها، أُرسلت باسم الرئيس الأميركي دونالد ترامب إلى أعضاء جمهوريين في الكونغرس، وجاء فيها أن الجميع يعتبر تايوان جزءًا من الصين سواء أعجبكم ذلك أم لا.",
           "src_ar": "الجزيرة",
-          "en": "Sudan's Security and Defence Council said Ethiopia is an aggressor state and that Sudan has evidence it provided cover and military support to the Rapid Support Forces to launch attacks through its territory.",
+          "en": "Axios published a letter it said it had obtained, sent in the name of US President Donald Trump to Republican members of Congress, stating that everyone considers Taiwan part of China whether you like it or not.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت إثيوبيا في رسالة إلى مجلس الأمن إنها تحتفظ بحق الدفاع عن النفس، وإن قنوات الاتصال الدبلوماسية والأمنية مع السودان ما زالت مفتوحة للحل.",
-          "src_ar": "الجزيرة",
-          "en": "Ethiopia said in a letter to the Security Council that it reserves the right to self-defence and that diplomatic and security channels of communication with Sudan remain open for a solution.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس الكوبي إن بلاده لا تريد الحرب لكنها لا تخشاها، وستدافع عن سيادتها ووحدة أراضيها حتى النهاية، وإن كوبا لا تشكل تهديدًا للولايات المتحدة وإن أي هجوم عسكري عليها سيكون غير مبرر ويفتقر للشرعية وغير قانوني.",
-          "src_ar": "الجزيرة",
-          "en": "The Cuban president said his country does not want war but does not fear it and will defend its sovereignty and territorial unity to the end, that Cuba poses no threat to the United States, and that any military attack on it would be unjustified, lacking legitimacy and illegal.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال ترامب إنه كان على علم بضربة إسرائيل التي استهدفت رئيس أركان حزب الله، وإنها أعجبته ووافق عليها.",
-          "src_ar": "الجزيرة",
-          "en": "Trump said he was aware of Israel's strike that targeted Hezbollah's chief of staff, and that he liked it and approved it.",
-          "src_en": "Al Jazeera"
+          "ar": "طال اختراق إلكتروني بيانات 2.45 مليون مريض في أميركا.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A cyber breach affected the data of 2.45 million patients in America.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -66,10 +66,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال الرئيس الأميركي دونالد ترامب إنه لن يوقع على قانون تحديث ضوابط التصدير لعام 2026 لأنه ليس ضروريًا، وإن هذا القانون يلحق ضررًا جسيمًا بعلاقة الولايات المتحدة مع الصين، مضيفًا أنه سيسمح لهذا التشريع بالمضي قدمًا لكنه لن يوقع عليه.",
-          "src_ar": "CNBC عربية",
-          "en": "US President Donald Trump said he will not sign the Export Controls Modernization Act of 2026 because it is not necessary and seriously harms the United States' relationship with China, adding that he will allow the legislation to move forward but will not sign it.",
-          "src_en": "CNBC Arabia"
+          "ar": "تجاوزت فوائد الديون الأميركية الإنفاق الدفاعي بـ85 مليار دولار.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Interest on US debt exceeded defence spending by 85 billion dollars.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يفتقد الزمالك خدمات الثنائي عمر جابر ومحمد شحاتة أمام وادي دجلة.",
+          "ar": "صعد مانشستر يونايتد من منطقة الهبوط لأول مرة منذ 7 جولات بعد الفوز على نوتنغهام فورست في الجولة 17 من الدوري الإنجليزي الممتاز.",
           "src_ar": "في الجول",
-          "en": "Zamalek will be without the duo Omar Gaber and Mohamed Shehata against Wadi Degla.",
+          "en": "Manchester United climbed out of the relegation zone for the first time in 7 rounds after beating Nottingham Forest in round 17 of the English Premier League.",
           "src_en": "FilGoal"
         }
       ]
