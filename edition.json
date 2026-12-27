@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-27T20:00",
+  "id": "2026-12-27T21:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "اعترض أهالي على قرار إزالة عقار مائل منذ 10 سنوات في الإسكندرية، وقالوا إنهم خففوا أحماله بهدم 3 أدوار بمعرفة الحي.",
+          "ar": "قررت الدائرة الثانية إرهاب بمحكمة جنايات بدر تأجيل محاكمة 6 صحفيين بفريق تحرير منصة «متصدقش» إلى جلسة 25 يناير المقبل، لاستكمال سماع شهود الإثبات، مع استمرار حبس المتهمين المحبوسين على ذمة القضية.",
           "src_ar": "العربية مصر",
-          "en": "Residents objected to a decision to demolish a building that has been leaning for 10 years in Alexandria, saying they had reduced its loads by demolishing 3 floors through the district authorities.",
+          "en": "The Second Terrorism Circuit of the Badr Criminal Court decided to postpone the trial of 6 journalists from the Matasaddaqsh platform editorial team to a session on 25 January, to complete hearing prosecution witnesses, with defendants detained in the case remaining in custody.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "شيّع أهالي قرية جوجر بمحافظة الدقهلية جثمان مساعد السائق الذي توفي في حادث تصادم القطارين بمحطة الطويلة.",
-          "src_ar": "العربية مصر",
-          "en": "Residents of the village of Jogar in Dakahlia Governorate held the funeral of the assistant driver who died in the collision of two trains at Al-Tawila station.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "شنّت إسرائيل موجة غارات على شرق لبنان، دمّرت منزلًا وألحقت أضرارًا بمسجد في بلدة النبي شيت بالبقاع.",
-          "src_ar": "رويترز والجزيرة",
-          "en": "Israel launched a wave of strikes on eastern Lebanon, destroying a house and damaging a mosque in the town of Nabi Sheet in the Bekaa.",
-          "src_en": "Reuters and Al Jazeera"
-        },
-        {
-          "ar": "دعا رئيس الوزراء اللبناني نواف سلام إلى تحصين الوحدة الداخلية بالالتفاف حول الدولة ومؤسساتها، مشددًا على حصر السلاح وقرار الحرب والسلم بيد الدولة.",
+          "ar": "أعربت السعودية وقطر ومصر والكويت وباكستان وتركيا، في بيان مشترك، عن بالغ قلقها إزاء التطورات الأخيرة على الحدود الشرقية للسودان.",
           "src_ar": "الجزيرة",
-          "en": "Lebanese Prime Minister Nawaf Salam called for strengthening internal unity by rallying around the state and its institutions, stressing that weapons and the decision of war and peace must be in the state's hands.",
+          "en": "Saudi Arabia, Qatar, Egypt, Kuwait, Pakistan and Turkey expressed, in a joint statement, their deep concern over recent developments on Sudan's eastern border.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "انتهى التصويت في انتخابات أعضاء المجالس البلدية في سلطنة عُمان للفترة الرابعة.",
-          "src_ar": "مركز الأخبار",
-          "en": "Voting has ended in Oman's municipal council elections for the fourth term.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "عقدت اللجنة الأمنية البحرية العليا في العراق اجتماعًا طارئًا لبحث مستجدات الوضع الأمني في المياه الإقليمية، بحسب وزارة النقل العراقية.",
+          "ar": "أعلن مجلس الأمن والدفاع السوداني إثيوبيا دولة معتدية، مؤكدًا أنه سيتخذ كافة الإجراءات اللازمة لحماية مصالح السودان وسيادته وأراضيه.",
           "src_ar": "الجزيرة",
-          "en": "Iraq's Supreme Maritime Security Committee held an emergency meeting to discuss developments in the security situation in territorial waters, according to the Iraqi Transport Ministry.",
+          "en": "Sudan's Security and Defence Council declared Ethiopia an aggressor state, affirming it will take all necessary measures to protect Sudan's interests, sovereignty and territory.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي إن أوكرانيا قصفت الليلة الماضية مصنعًا روسيًا ينتج مكونات لصواريخ إسكندر وكينجال.",
-          "src_ar": "رويترز العربية",
-          "en": "Ukrainian President Volodymyr Zelenskyy said Ukraine struck a Russian plant producing components for Iskander and Kinzhal missiles last night.",
-          "src_en": "Reuters Arabic"
+          "ar": "حذرت وزارة الصحة في غزة من خطورة أزمة الكهرباء في مستشفيات القطاع، معلنة توقف مولدين للكهرباء في مستشفى شهداء الأقصى ومجمع ناصر.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza's Health Ministry warned of the danger of the electricity crisis in the Strip's hospitals, announcing that two generators had stopped at Al-Aqsa Martyrs Hospital and Nasser Medical Complex.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قطع مناصرو حزب الله طريق سليم سلام المؤدي إلى وسط العاصمة اللبنانية بيروت.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Hezbollah supporters cut the Salim Salam road leading to central Beirut, the Lebanese capital.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "رفع متظاهرون مشاعل في العاصمة البنغلاديشية دكا احتجاجًا على عودة رئيسة الوزراء المخلوعة الشيخة حسينة إلى البلاد يوم الاثنين، وفق إعلان حزبها.",
+          "src_ar": "الجزيرة",
+          "en": "Protesters raised torches in the Bangladeshi capital Dhaka in protest at the return of ousted Prime Minister Sheikh Hasina to the country on Monday, according to her party's announcement.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أبقت السلطات الإيرانية تقديرات صادراتها النفطية عند مستوى 1.77 مليون برميل يوميًا ضمن مشروع موازنة العام المقبل.",
-          "src_ar": "الجزيرة",
-          "en": "Iranian authorities kept their oil export estimates at 1.77 million barrels per day in next year's draft budget.",
-          "src_en": "Al Jazeera"
+          "ar": "اتفقت مصر والبحرين على توسيع التعاون التجاري والاستثماري وتعزيز الشراكة بين الصندوقين السياديين والقطاع الخاص في البلدين، خلال زيارة رئيس الوزراء المصري مصطفى مدبولي إلى المنامة، وشهدت الزيارة توقيع اتفاقيات ومذكرات تفاهم وإطلاق خدمة البريد الرقمي المشتركة «بريدي».",
+          "src_ar": "العربية مصر",
+          "en": "Egypt and Bahrain agreed to expand trade and investment cooperation and strengthen partnership between the two sovereign funds and the private sector during Egyptian Prime Minister Mostafa Madbouly's visit to Manama, which saw the signing of agreements and memoranda of understanding and the launch of the joint digital postal service \"Baridi\".",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ألغت شركة «عمان والإمارات للاستثمار» إدراج أسهمها في سوق أبوظبي.",
+          "ar": "وقّع الصندوق السعودي للتنمية 5 اتفاقيات تمويل بقيمة 20.4 مليون دولار في مصر.",
           "src_ar": "العربية Business",
-          "en": "Oman and Emirates Investment cancelled the listing of its shares on the Abu Dhabi market.",
+          "en": "The Saudi Fund for Development signed 5 financing agreements worth 20.4 million dollars in Egypt.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "حددت لائحة التأشيرة السياحية السعودية إقامة لمدة 90 يومًا ورسوم إصدار بـ300 ريال، مع تسهيلات لفئات من حاملي التأشيرات والإقامات الأجنبية والبطاقات الائتمانية وتذاكر الفعاليات.",
+          "src_ar": "CNBC عربية",
+          "en": "Saudi Arabia's tourist visa regulation sets a 90-day stay and issuance fees of 300 riyals, with facilitations for categories of holders of foreign visas and residencies, credit cards and event tickets.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن النادي الأهلي صدور حكم نهائي من المحكمة الإدارية العليا برفض الطعن المقدم من رئيس نادي الزمالك بشأن أحقية الأهلي في العلامة التجارية الخاصة بلقب «نادي القرن»، مع إلزام الطاعن بالمصروفات.",
-          "src_ar": "العربية مصر",
-          "en": "Al Ahly announced a final ruling by the Supreme Administrative Court rejecting the appeal filed by Zamalek's president over Al Ahly's right to the trademark for the \"Club of the Century\" title, with the appellant ordered to pay costs.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "سجل جواو بيدرو ثلاثية في ظهوره الأول أساسيًا مع تشيلسي منذ أكتوبر الماضي، في فوز فريقه 3-1 على مضيفه كوفنتري سيتي في الدوري الإنجليزي الممتاز لكرة القدم.",
+          "src_ar": "رويترز العربية",
+          "en": "Joao Pedro scored a hat-trick in his first start for Chelsea since last October, in his team's 3-1 win at Coventry City in the English Premier League.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
