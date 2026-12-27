@@ -1,44 +1,62 @@
 {
-  "id": "2026-12-28T01:00",
+  "id": "2026-12-28T02:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أُقيم عزاء شعبي للفنان محمد منير في الإسكندرية وسط حضور واسع لمحبيه وعدد من المسؤولين والشخصيات العامة.",
+          "ar": "قال الدكتور حسام عبد الغفار، المتحدث باسم وزارة الصحة المصرية، إن وجود إصابات بالفيروسات التنفسية لا يعني بالضرورة وجود موجة جديدة من كورونا.",
           "src_ar": "العربية مصر",
-          "en": "A public condolence gathering for artist Mohamed Mounir was held in Alexandria, attended by many of his fans and a number of officials and public figures.",
+          "en": "Egyptian Health Ministry spokesman Dr Hossam Abdel Ghaffar said the presence of respiratory virus infections does not necessarily mean a new wave of Covid.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال مستشار رئيس وزراء إثيوبيا إن التواصل مع الخرطوم عبر وساطة دول بينها السعودية لم يثمر بسبب مصر، ونفى استخدام قوات الدعم السريع الأراضي الإثيوبية منطلقًا لشن هجمات ضد السودان، متهمًا السلطات السودانية بمحاولة تسليح وتجهيز عناصر مناوئة لإثيوبيا.",
+          "ar": "قال رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي إن طهران ستواصل أنشطتها النووية بقوة أكبر من ذي قبل، دون خفض وتيرتها أو نطاقها.",
           "src_ar": "الجزيرة",
-          "en": "An adviser to Ethiopia's prime minister said contact with Khartoum through mediation by countries including Saudi Arabia had borne no fruit because of Egypt, denied that the Rapid Support Forces used Ethiopian territory as a base for attacks against Sudan, and accused the Sudanese authorities of trying to arm and equip elements hostile to Ethiopia.",
+          "en": "Iranian Atomic Energy Organization chief Mohammad Eslami said Tehran will continue its nuclear activities more strongly than before, without reducing their pace or scope.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مسؤول إيراني كبير إن الولايات المتحدة طلبت من طهران، عبر رسالة أرسلتها في وقت سابق من هذا الشهر، إجراء محادثات مباشرة، لكن إيران لم ترد بعد.",
-          "src_ar": "رويترز العربية",
-          "en": "A senior Iranian official said the United States had asked Tehran, in a message sent earlier this month, to hold direct talks, but Iran has not yet replied.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال الرئيس الأميركي دونالد ترامب إنه لاحظ تزايد نشاط إيران العسكري في الخليج وتهديداتها للقوات الأميركية وهجماتها على الناقلات، محذرًا الإيرانيين من المبالغة في تقدير أوراق القوة التي يمتلكونها.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "US President Donald Trump said he had noticed increased Iranian military activity in the Gulf, its threats to US forces and its attacks on tankers, warning Iranians against overestimating the cards of strength they hold.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "أعلنت قوى الأمن اللبناني إصابة 8 من عناصر مكافحة الشغب إثر إلقاء قنبلة عليهم من قبل محتجين من مناصري حزب الله في بيروت، وقالت إنه سيتم العمل على تحديد نوع القنبلة.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "Lebanese security forces said eight riot police officers were injured when protesters supporting Hezbollah threw a grenade at them in Beirut, and that work would be done to determine the type of grenade.",
-          "src_en": "Sky News Arabia and Al Jazeera"
-        },
-        {
-          "ar": "أعلنت الحركة الطلابية في صربيا فوز مرشحها رادومير سايتشيتش في الانتخابات الرئاسية بعد حصوله على 86% من الأصوات.",
+          "ar": "قال ترامب إنه طلب من آيزنكوت تطبيع العلاقات مع سوريا خلال لقائهما الأسبوع الماضي في مارالاغو، وإن آيزنكوت يشبه إلى حد كبير سلفه نتنياهو في موقفه من إيران.",
           "src_ar": "الجزيرة",
-          "en": "Serbia's student movement announced that its candidate Radomir Sajcic had won the presidential election after receiving 86% of the votes.",
+          "en": "Trump said he had asked Eisenkot to normalize relations with Syria during their meeting last week at Mar-a-Lago, and that Eisenkot is very similar to his predecessor Netanyahu in his stance on Iran.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال مجلس الأمن والدفاع السوداني إن إثيوبيا دولة معتدية، وإن السودان يملك الأدلة على توفيرها غطاء ودعمًا عسكريًا لقوات الدعم السريع لشن هجمات عبر أراضيها.",
+          "src_ar": "الجزيرة",
+          "en": "Sudan's Security and Defence Council said Ethiopia is an aggressor state and that Sudan has evidence it provided cover and military support to the Rapid Support Forces to launch attacks through its territory.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قالت إثيوبيا في رسالة إلى مجلس الأمن إنها تحتفظ بحق الدفاع عن النفس، وإن قنوات الاتصال الدبلوماسية والأمنية مع السودان ما زالت مفتوحة للحل.",
+          "src_ar": "الجزيرة",
+          "en": "Ethiopia said in a letter to the Security Council that it reserves the right to self-defence and that diplomatic and security channels of communication with Sudan remain open for a solution.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الكوبي إن بلاده لا تريد الحرب لكنها لا تخشاها، وستدافع عن سيادتها ووحدة أراضيها حتى النهاية، وإن كوبا لا تشكل تهديدًا للولايات المتحدة وإن أي هجوم عسكري عليها سيكون غير مبرر ويفتقر للشرعية وغير قانوني.",
+          "src_ar": "الجزيرة",
+          "en": "The Cuban president said his country does not want war but does not fear it and will defend its sovereignty and territorial unity to the end, that Cuba poses no threat to the United States, and that any military attack on it would be unjustified, lacking legitimacy and illegal.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال ترامب إنه كان على علم بضربة إسرائيل التي استهدفت رئيس أركان حزب الله، وإنها أعجبته ووافق عليها.",
+          "src_ar": "الجزيرة",
+          "en": "Trump said he was aware of Israel's strike that targeted Hezbollah's chief of staff, and that he liked it and approved it.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,21 +66,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بلغت حصة الإيرادات الضريبية 70.6% من تمويل الميزانية على مستوى الدولة في الإمارات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Tax revenues accounted for 70.6% of budget financing at the national level in the UAE.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "أعلنت شركة الاتصالات السعودية stc توقيع اتفاقية بيع وشراء مع شركة بيون البحرينية للاستحواذ على حصة تبلغ 96% من شركة أمنية للاتصالات في الأردن بقيمة 575 مليون دولار، ما يعادل نحو 2.2 مليار ريال، وتشمل الصفقة حصة أمنية البالغة 66.67% في شركة UWallet للمدفوعات الرقمية.",
-          "src_ar": "العربية Business",
-          "en": "Saudi Telecom Company stc announced signing a sale and purchase agreement with Bahrain's Beyon to acquire a 96% stake in Jordan's Umniah telecom company for 575 million dollars, equivalent to about 2.2 billion riyals, with the deal including Umniah's 66.67% stake in digital payments company UWallet.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "قال أمير يارون، محافظ بنك إسرائيل المركزي، إنه سيتنحى عن منصبه في مارس، أي قبل عامين تقريبًا من نهاية ولايته الحالية.",
+          "ar": "قال الرئيس الأميركي دونالد ترامب إنه لن يوقع على قانون تحديث ضوابط التصدير لعام 2026 لأنه ليس ضروريًا، وإن هذا القانون يلحق ضررًا جسيمًا بعلاقة الولايات المتحدة مع الصين، مضيفًا أنه سيسمح لهذا التشريع بالمضي قدمًا لكنه لن يوقع عليه.",
           "src_ar": "CNBC عربية",
-          "en": "Bank of Israel Governor Amir Yaron said he will step down in March, about two years before the end of his current term.",
+          "en": "US President Donald Trump said he will not sign the Export Controls Modernization Act of 2026 because it is not necessary and seriously harms the United States' relationship with China, adding that he will allow the legislation to move forward but will not sign it.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حسم بيراميدز، متصدر الدوري المصري، قمة الجولة الـ13 لمصلحته بفوزه على الزمالك 1-0 بهدف ناصر ماهر من ركلة جزاء في الدقيقة السادسة.",
-          "src_ar": "beIN Sports والعربية مصر",
-          "en": "Egyptian league leaders Pyramids won the round 13 summit match against Zamalek 1-0, through Nasser Maher's sixth-minute penalty.",
-          "src_en": "beIN Sports and Al Arabiya Egypt"
-        },
-        {
-          "ar": "فرض كريستال بالاس التعادل 1-1 على آرسنال، متصدر الدوري الإنجليزي الممتاز، في نهاية المباراة بينهما.",
-          "src_ar": "beIN Sports",
-          "en": "Crystal Palace held Premier League leaders Arsenal to a 1-1 draw at full time.",
-          "src_en": "beIN Sports"
+          "ar": "يفتقد الزمالك خدمات الثنائي عمر جابر ومحمد شحاتة أمام وادي دجلة.",
+          "src_ar": "في الجول",
+          "en": "Zamalek will be without the duo Omar Gaber and Mohamed Shehata against Wadi Degla.",
+          "src_en": "FilGoal"
         }
       ]
     }
