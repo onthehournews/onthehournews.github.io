@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-27T16:00",
+  "id": "2026-12-27T17:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "دفعت هيئة السكة الحديد بأوناش لرفع آثار حادث تصادم قطارين في الدقهلية لاستعادة حركة التشغيل.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Railway Authority deployed cranes to clear the aftermath of a collision between two trains in Dakahlia to restore operations.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أطلقت مصر البرنامج الوطني للتحول الاقتصادي حتى 2030، مستهدفة رفع الاستثمارات الخاصة إلى 36.6% من الناتج المحلي ونمو الاقتصاد إلى 6% بحلول 2030 من 4% حالياً.",
+          "src_ar": "العربية Business",
+          "en": "Egypt launched the National Economic Transformation Programme through 2030, targeting private investment of 36.6% of GDP and economic growth of 6% by 2030, up from 4% currently.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أكد رئيس الوزراء مصطفى مدبولي تضامن مصر الكامل مع البحرين في الحفاظ على أمنها واستقرارها، والرفض التام لأي تهديدات أو أعمال إرهابية تستهدف المملكة.",
-          "src_ar": "العربية مصر",
-          "en": "Prime Minister Mostafa Madbouly affirmed Egypt's full solidarity with Bahrain in preserving its security and stability, and total rejection of any threats or terrorist acts targeting the kingdom.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قُتل شخصان وأصيب تسعة في حادث تصادم عدة مركبات على طريق السالمي في الكويت، ودعت السلطات السائقين إلى الحذر في ظل أحوال جوية صعبة.",
+          "src_ar": "غلف نيوز",
+          "en": "Two people were killed and nine injured in a multi-vehicle crash on Al Salmi Road in Kuwait, with authorities urging motorists to drive cautiously amid challenging weather conditions.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "حذرت منسقة الأمم المتحدة المقيمة ومنسقة الشؤون الإنسانية في السودان، دينيس براون، من تعرض أكثر من 55 ألف لاجئ و150 ألف نازح في ولاية القضارف للخطر جراء استمرار القتال.",
+          "ar": "توقف المولد الكهربائي الرئيسي بمستشفى شهداء الأقصى في غزة، بعد ساعات من توقف مولد رئيسي بمجمع ناصر.",
           "src_ar": "الجزيرة",
-          "en": "The UN Resident and Humanitarian Coordinator in Sudan, Denise Brown, warned that more than 55,000 refugees and 150,000 displaced people in Gedaref State are at risk due to continued fighting.",
+          "en": "The main electricity generator at Al-Aqsa Martyrs Hospital in Gaza stopped, hours after a main generator at Nasser Complex stopped.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تجاوز إجمالي عدد الأصوات في محافظة مسقط 8,600 مصوّت في انتخابات المجالس البلدية في عُمان، مع استمرار عملية التصويت.",
-          "src_ar": "مركز الأخبار",
-          "en": "The total number of voters in Muscat Governorate exceeded 8,600 in Oman's municipal council elections, with voting still continuing.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "شُيّع جثمان القيادي في حركة حماس شكيب باهر العويوي، الذي قُتل إثر غارة إسرائيلية على حي الرمال في غزة.",
+          "ar": "قال وزير الخارجية الأفغاني إن بلاده لم تنسحب من المفاوضات مع باكستان، وإن مطالب باكستان غير مقبولة وغير قابلة للتنفيذ.",
           "src_ar": "الجزيرة",
-          "en": "The body of Hamas leader Shakib Baher Al-Awiwi, killed in an Israeli strike on the Al-Rimal neighbourhood in Gaza, was laid to rest.",
+          "en": "Afghanistan's foreign minister said his country has not withdrawn from negotiations with Pakistan, and that Pakistan's demands are unacceptable and unimplementable.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أطلقت الصين 12 قمراً صناعياً لمجموعة «جيلي» من منصة في البحر الأصفر بمقاطعة شاندونغ على متن صاروخ «سمارت دراغون-3».",
+          "ar": "توقفت محطة ضخ مياه الأصبح جنوب القنيطرة في سوريا مؤقتاً، إثر قصف مدفعي إسرائيلي أضر بمنشآتها ومنظومات الطاقة وانقطعت الكهرباء عن ثلاث قرى مجاورة.",
+          "src_ar": "الجزيرة ورويترز عربي",
+          "en": "The Al-Asbah water pumping station south of Quneitra in Syria temporarily stopped after Israeli artillery shelling damaged its facilities and power systems, cutting electricity to three nearby villages.",
+          "src_en": "Al Jazeera and Reuters Arabic"
+        },
+        {
+          "ar": "أدلى مرشح الرئاسة الصربية إيفيتسا داتشيتش بصوته في الانتخابات الرئاسية بالعاصمة بلغراد.",
           "src_ar": "الجزيرة",
-          "en": "China launched 12 satellites for the Geely constellation from a platform in the Yellow Sea off Shandong province aboard a Smart Dragon-3 rocket.",
+          "en": "Serbian presidential candidate Ivica Dacic cast his vote in the presidential election in the capital, Belgrade.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "توقعت مؤسسة BMI التابعة لفيتش سوليوشنز استئناف خفض الفائدة في مصر بنهاية الربع الأول أو بداية الثاني من 2027، وخفضها 5 نقاط مئوية لتصل إلى 15%-16% بنهاية العام، بافتراض اتفاق بين أميركا وإيران لإعادة فتح مضيق هرمز.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "BMI, a Fitch Solutions company, forecast that Egypt will resume cutting interest rates by late Q1 or early Q2 2027, cutting them by 5 percentage points to 15%-16% by year-end, assuming a US-Iran agreement to reopen the Strait of Hormuz.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "وقعت «طاقة عربية» اتفاقيات الاستحواذ على 10% من «كويك فيول» المالكة لمحطات «وطنية».",
+          "src_ar": "العربية مصر",
+          "en": "TAQA Arabia signed agreements to acquire 10% of Quick Fuel, owner of Watanya petrol stations.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلنت وزارة التجارة الصينية انتهاءها من تحقيقين بشأن الحواجز التجارية المتعلقة بالممارسات الأميركية، وإتمام تحقيقين تجاريين حول إجراءات الولايات المتحدة لحظر استيراد منتجات من منطقة شينجيانغ.",
+          "ar": "أغلقت البورصة المصرية على تراجع طفيف، وفقد مؤشر «EGX30» نسبة 0.09%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "China's Ministry of Commerce announced it had concluded two trade-barrier investigations into US practices, and completed two trade investigations into US measures banning imports of products from the Xinjiang region.",
+          "en": "The Egyptian stock exchange closed slightly lower, with the EGX30 index losing 0.09%.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال رئيس الوزراء الأردني جعفر حسان إن موازنة 2027 تتضمن أول زيادة مباشرة على رواتب العاملين والمتقاعدين المدنيين والعسكريين منذ موازنة عام 2011، يستفيد منها أكثر من 700 ألف أسرة أردنية أو نحو 4 ملايين مواطن.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Jordanian Prime Minister Jafar Hassan said the 2027 budget includes the first direct increase in salaries of civil and military employees and retirees since the 2011 budget, benefiting more than 700,000 Jordanian families, or about 4 million citizens.",
-          "src_en": "CNBC Arabia"
+          "ar": "أعلنت سوريا تفاصيل مشروع «بوابة دمشق» باستثمارات قدرها 26 مليار دولار.",
+          "src_ar": "العربية Business",
+          "en": "Syria announced details of the Damascus Gate project, with investments of $26 billion.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يريد غزل المحلة ضم أشرف الجابري من الترجي التونسي.",
+          "ar": "قال مسعود أوزيل إنه سيقاضي المواقع التي نشرت تصريحات مضللة بشأنه، في سياق الحديث عن الهجوم على محمد صلاح.",
           "src_ar": "في الجول",
-          "en": "Ghazl El Mahalla want to sign Achraf Jabri from Tunisia's Esperance.",
+          "en": "Mesut Ozil said he will sue websites that published misleading statements about him, in the context of talk about attacks on Mohamed Salah.",
           "src_en": "FilGoal"
         }
       ]
