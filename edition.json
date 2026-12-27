@@ -1,69 +1,63 @@
 {
-  "id": "2026-12-27T23:00",
+  "id": "2026-12-28T00:00",
   "date": {
-    "ar": "الأحد 27 ديسمبر 2026",
-    "en": "Sunday 27 December 2026"
+    "ar": "الاثنين 28 ديسمبر 2026",
+    "en": "Monday 28 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعربت مصر والسعودية والكويت وقطر وباكستان وتركيا عن بالغ قلقها إزاء التطورات الأخيرة على الحدود الشرقية للسودان، بعد تقارير عن عبور عناصر مسلحة تابعة لقوات الدعم السريع من إثيوبيا إلى السودان.",
+          "ar": "استقبل الهلال الأحمر المصري الدفعة الـ116 من المرضى والمصابين الفلسطينيين القادمين عبر معبر رفح لتلقي العلاج في مصر، ورافق المتعافين خلال مغادرتهم وعودتهم بعد استكمال رحلتهم العلاجية.",
+          "src_ar": "العربية مصر",
+          "en": "The Egyptian Red Crescent received the 116th batch of Palestinian patients and wounded arriving through the Rafah crossing for treatment in Egypt, and accompanied those who had recovered as they left and returned after completing their treatment.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "استدعت السودان سفيرها في أديس أبابا بإثيوبيا للتشاور، في أعقاب تصاعد حدة الصراع قرب الحدود مع إثيوبيا، وأغلقت معبر القلابات مع إثيوبيا لدواعٍ أمنية.",
+          "src_ar": "رويترز العربية والجزيرة",
+          "en": "Sudan recalled its ambassador in Addis Ababa, Ethiopia, for consultations following an escalation of the conflict near the border with Ethiopia, and closed the Gallabat crossing with Ethiopia for security reasons.",
+          "src_en": "Reuters Arabic and Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الأميركي إنه سيصدر قريبًا أمرًا تنفيذيًا لحظر تحويل الأموال من الولايات المتحدة إلى الصومال، معللًا ذلك بأن الأموال التي يرسلها مهاجرون صوماليون إلى بلادهم تصل في العادة إلى «مجرمين وإرهابيين وجهاديين متطرفين».",
           "src_ar": "رويترز العربية",
-          "en": "Egypt, Saudi Arabia, Kuwait, Qatar, Pakistan and Turkey expressed deep concern over recent developments on Sudan's eastern border, after reports that armed elements of the Rapid Support Forces crossed from Ethiopia into Sudan.",
+          "en": "The US president said he will soon issue an executive order banning money transfers from the United States to Somalia, arguing that money sent home by Somali immigrants usually reaches \"criminals, terrorists and extremist jihadists\".",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "ذكر موقع أكسيوس أن نائب الرئيس الأميركي فانس ووزير الخزانة بيسنت بعثا رسالة إلى إيران هذا الشهر تقترح محادثات مباشرة لتجنب التصعيد.",
+          "ar": "عقد مجلس التنسيق العُماني السعودي اجتماعه الرابع في الرياض لتعزيز الشراكة الثنائية والتكامل الاقتصادي والتشاور السياسي بين البلدين.",
+          "src_ar": "مركز الأخبار",
+          "en": "The Omani-Saudi Coordination Council held its fourth meeting in Riyadh to strengthen the bilateral partnership, economic integration and political consultation between the two countries.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "سُمع دوي إطلاق نار في محيط السرايا الحكومية في العاصمة اللبنانية بيروت، وعاود مناصرون لحزب الله قطع طرق رئيسية في العاصمة، من بينها سليم سلام وبشارة الخوري وجسر الرينغ، بالإطارات المشتعلة وحاويات النفايات، فيما أكد الجيش اللبناني إعادة فتح طريق المطار.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Gunfire was heard around the Grand Serail government headquarters in the Lebanese capital Beirut, and Hezbollah supporters again blocked main roads in the capital, including Salim Salam, Bechara El Khoury and the Ring bridge, with burning tyres and waste containers, while the Lebanese army confirmed the airport road had been reopened.",
+          "src_en": "Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "أضرم محتجون النيران في شوارع مدينة شيتاغونغ في بنغلاديش رفضًا للعودة المرتقبة لرئيسة الوزراء السابقة الشيخة حسينة.",
           "src_ar": "الجزيرة",
-          "en": "Axios reported that US Vice President Vance and Treasury Secretary Bessent sent a message to Iran this month proposing direct talks to avoid escalation.",
+          "en": "Protesters set fires in the streets of Chittagong in Bangladesh in rejection of the expected return of former prime minister Sheikh Hasina.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت إيران إنها ستواصل أنشطتها النووية «أقوى من قبل».",
-          "src_ar": "رويترز",
-          "en": "Iran said it will continue its nuclear activities \"stronger than before\".",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قال رئيس مجلس السيادة السوداني البرهان إنه سيتم طرد المتمردين من ولاية القضارف كما تم طردهم من مدن سودانية أخرى.",
+          "ar": "قال مسؤول عراقي رفيع إن عملية جهاز مكافحة الإرهاب يوم السبت أسفرت عن اعتقال 14 شخصية من كتائب حزب الله في بغداد، وإن المرجعية الشيعية في النجف تدخلت للتهدئة بعد التوترات بين الحكومة وكتائب حزب الله، وإن إيران أنكرت علاقتها بقصف ناقلات النفط في البصرة وطالبت بدليل على اتهامها.",
           "src_ar": "الجزيرة",
-          "en": "Sudanese Sovereign Council head Burhan said the rebels will be expelled from Gedaref state as they were expelled from other Sudanese cities.",
+          "en": "A senior Iraqi official said a Counter Terrorism Service operation on Saturday resulted in the arrest of 14 Kataib Hezbollah figures in Baghdad, that the Shiite religious authority in Najaf intervened to calm tensions between the government and Kataib Hezbollah, and that Iran denied any link to the shelling of oil tankers in Basra and demanded evidence for the accusation against it.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "عاد التيار الكهربائي إلى عدد من قرى ريف القنيطرة الجنوبي بعد استكمال أعمال الصيانة وإصلاح الشبكة المتضررة جراء قصف إسرائيلي استهدف مزرعة الفتيان ومحيط قرية الأصبح فجر اليوم.",
+          "ar": "أنقذت فرق الدفاع المدني في صلاح الدين العراقية طفلًا يبلغ من العمر 11 عامًا علق بين جدارين.",
           "src_ar": "الجزيرة",
-          "en": "Electricity returned to several villages in the southern Quneitra countryside after maintenance and repairs to the network damaged by Israeli shelling that targeted Al-Fityan farm and the area around Al-Asbah village at dawn today.",
+          "en": "Civil defence teams in Iraq's Salahuddin rescued an 11-year-old child who was stuck between two walls.",
           "src_en": "Al Jazeera"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "وقّع الصندوق السعودي للتنمية 5 اتفاقيات تمويل بقيمة نحو 20.4 مليون دولار، بما يعادل 1.1 مليار جنيه، للمساهمة في تمويل المشروعات الصغيرة والمتوسطة ومتناهية الصغر في مصر، ضمن منحة المملكة لمصر.",
-          "src_ar": "العربية مصر والإمارات اليوم",
-          "en": "The Saudi Fund for Development signed 5 financing agreements worth about $20.4 million, equivalent to 1.1 billion Egyptian pounds, to help finance small, medium and micro enterprises in Egypt, as part of the Kingdom's grant to Egypt.",
-          "src_en": "Al Arabiya Egypt and Emirates Today"
-        },
-        {
-          "ar": "تخطط مجموعة سوميتومو ميتسوي المالية اليابانية (SMFG) لشراء بنك يس الهندي، بحسب مصادر.",
-          "src_ar": "رويترز",
-          "en": "Japan's Sumitomo Mitsui Financial Group (SMFG) plans to buy India's Yes Bank, according to sources.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "سيتنحى محافظ البنك المركزي الإسرائيلي مبكرًا في مارس بعد ثماني سنوات في المنصب.",
-          "src_ar": "رويترز",
-          "en": "Israel's central bank governor will step down early in March after eight years in the post.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أهدر عدي الدباغ ركلة جزاء للزمالك أمام بيراميدز في الدوري المصري، وتصدى لها الشناوي، ليهدر الدباغ ركلة جزاء لأول مرة مع الزمالك، فيما وصل الشناوي إلى التصدي رقم 13 لركلة جزاء في مسيرته بجميع المسابقات، والعاشرة في الدوري المصري.",
+          "ar": "سيطر التعادل السلبي على الشوط الأول من مباراة كريستال بالاس وأرسنال في الدوري الإنجليزي، بنتيجة 0-0.",
           "src_ar": "في الجول",
-          "en": "Adai Al-Dabbagh missed a penalty for Zamalek against Pyramids in the Egyptian league, saved by El Shenawy, missing a penalty for the first time with Zamalek, while El Shenawy reached his 13th penalty save in all competitions and his tenth in the Egyptian league.",
+          "en": "Crystal Palace and Arsenal were level 0-0 at half-time in their Premier League match.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "فاز الوصل على النصر السعودي 2-1 في جدة، واقتحم المربع الذهبي لبطولة النخبة الآسيوية.",
-          "src_ar": "الإمارات اليوم ورويترز",
-          "en": "Al Wasl beat Saudi Arabia's Al-Nassr 2-1 in Jeddah and broke into the top four of the Asian Champions League Elite.",
-          "src_en": "Emirates Today and Reuters"
+          "ar": "يغيب محمد الشيبي، ظهير بيراميدز، عن مباراة المقاولون العرب في الجولة المقبلة لتراكم الإنذارات.",
+          "src_ar": "في الجول",
+          "en": "Pyramids full-back Mohamed El-Sheibi will miss the match against Al Mokawloon Al Arab in the next round due to accumulated yellow cards.",
+          "src_en": "FilGoal"
         }
       ]
     }
