@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-27T21:00",
+  "id": "2026-12-27T22:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قررت الدائرة الثانية إرهاب بمحكمة جنايات بدر تأجيل محاكمة 6 صحفيين بفريق تحرير منصة «متصدقش» إلى جلسة 25 يناير المقبل، لاستكمال سماع شهود الإثبات، مع استمرار حبس المتهمين المحبوسين على ذمة القضية.",
+          "ar": "انهار جزئيًا عقار قديم قرب محطة مصر في الإسكندرية، وتم إنقاذ أب ونجله من تحت الأنقاض.",
           "src_ar": "العربية مصر",
-          "en": "The Second Terrorism Circuit of the Badr Criminal Court decided to postpone the trial of 6 journalists from the Matasaddaqsh platform editorial team to a session on 25 January, to complete hearing prosecution witnesses, with defendants detained in the case remaining in custody.",
+          "en": "An old building partially collapsed near Misr Station in Alexandria, and a father and his son were rescued from under the rubble.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعربت السعودية وقطر ومصر والكويت وباكستان وتركيا، في بيان مشترك، عن بالغ قلقها إزاء التطورات الأخيرة على الحدود الشرقية للسودان.",
-          "src_ar": "الجزيرة",
-          "en": "Saudi Arabia, Qatar, Egypt, Kuwait, Pakistan and Turkey expressed, in a joint statement, their deep concern over recent developments on Sudan's eastern border.",
-          "src_en": "Al Jazeera"
+          "ar": "استهدفت غارات القصر الجمهوري في العاصمة اليمنية صنعاء، ونشر التحالف العربي بقيادة السعودية لقطات لغارات دمرت أصولًا حيوية قال إن ميليشيا الحوثي تستخدمها لدعم عملياتها العسكرية.",
+          "src_ar": "الجزيرة وGulf News",
+          "en": "Airstrikes targeted the presidential palace in the Yemeni capital Sanaa, and the Saudi-led Arab Coalition released footage of airstrikes destroying vital assets it said the Houthi militia used to support its military operations.",
+          "src_en": "Al Jazeera and Gulf News"
         },
         {
-          "ar": "أعلن مجلس الأمن والدفاع السوداني إثيوبيا دولة معتدية، مؤكدًا أنه سيتخذ كافة الإجراءات اللازمة لحماية مصالح السودان وسيادته وأراضيه.",
-          "src_ar": "الجزيرة",
-          "en": "Sudan's Security and Defence Council declared Ethiopia an aggressor state, affirming it will take all necessary measures to protect Sudan's interests, sovereignty and territory.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلنت الإمارات تضامنها مع الكاميرون، وقدمت التعازي في ضحايا حادث التدافع.",
+          "src_ar": "وام",
+          "en": "The UAE expressed solidarity with Cameroon and offered condolences over the victims of the stampede incident.",
+          "src_en": "WAM"
         },
         {
-          "ar": "حذرت وزارة الصحة في غزة من خطورة أزمة الكهرباء في مستشفيات القطاع، معلنة توقف مولدين للكهرباء في مستشفى شهداء الأقصى ومجمع ناصر.",
-          "src_ar": "الجزيرة",
-          "en": "Gaza's Health Ministry warned of the danger of the electricity crisis in the Strip's hospitals, announcing that two generators had stopped at Al-Aqsa Martyrs Hospital and Nasser Medical Complex.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قطع مناصرو حزب الله طريق سليم سلام المؤدي إلى وسط العاصمة اللبنانية بيروت.",
+          "ar": "أعلن الجيش اللبناني إعادة فتح طريق المطار بعدما قطعه مناصرو حزب الله بالإطارات المشتعلة.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Hezbollah supporters cut the Salim Salam road leading to central Beirut, the Lebanese capital.",
+          "en": "The Lebanese army announced the reopening of the airport road after Hezbollah supporters had cut it with burning tyres.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "رفع متظاهرون مشاعل في العاصمة البنغلاديشية دكا احتجاجًا على عودة رئيسة الوزراء المخلوعة الشيخة حسينة إلى البلاد يوم الاثنين، وفق إعلان حزبها.",
+          "ar": "قال الاتحاد الأوروبي إن تصاعد الأعمال العدائية على الحدود بين السودان وإثيوبيا يهدد استقرار المنطقة والمدنيين.",
           "src_ar": "الجزيرة",
-          "en": "Protesters raised torches in the Bangladeshi capital Dhaka in protest at the return of ousted Prime Minister Sheikh Hasina to the country on Monday, according to her party's announcement.",
+          "en": "The European Union said the escalation of hostilities on the border between Sudan and Ethiopia threatens regional stability and civilians.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قتل تسعة أشخاص في كشمير إثر تساقط كثيف للثلوج تسبب في انهيارات ثلجية وفيضانات مفاجئة وانزلاقات أرضية، مع انقطاع الخدمات.",
+          "src_ar": "Gulf News",
+          "en": "Nine people were killed in Kashmir after severe snowfall triggered avalanches, flash floods and landslides, with services disrupted.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -54,21 +54,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اتفقت مصر والبحرين على توسيع التعاون التجاري والاستثماري وتعزيز الشراكة بين الصندوقين السياديين والقطاع الخاص في البلدين، خلال زيارة رئيس الوزراء المصري مصطفى مدبولي إلى المنامة، وشهدت الزيارة توقيع اتفاقيات ومذكرات تفاهم وإطلاق خدمة البريد الرقمي المشتركة «بريدي».",
-          "src_ar": "العربية مصر",
-          "en": "Egypt and Bahrain agreed to expand trade and investment cooperation and strengthen partnership between the two sovereign funds and the private sector during Egyptian Prime Minister Mostafa Madbouly's visit to Manama, which saw the signing of agreements and memoranda of understanding and the launch of the joint digital postal service \"Baridi\".",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "وقّع الصندوق السعودي للتنمية 5 اتفاقيات تمويل بقيمة 20.4 مليون دولار في مصر.",
-          "src_ar": "العربية Business",
-          "en": "The Saudi Fund for Development signed 5 financing agreements worth 20.4 million dollars in Egypt.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "حددت لائحة التأشيرة السياحية السعودية إقامة لمدة 90 يومًا ورسوم إصدار بـ300 ريال، مع تسهيلات لفئات من حاملي التأشيرات والإقامات الأجنبية والبطاقات الائتمانية وتذاكر الفعاليات.",
+          "ar": "أعلن الرئيس الأميركي دونالد ترامب أنه سيصدر قريبًا أمرًا تنفيذيًا لحظر تحويلات الأموال من الولايات المتحدة إلى الصومال.",
           "src_ar": "CNBC عربية",
-          "en": "Saudi Arabia's tourist visa regulation sets a 90-day stay and issuance fees of 300 riyals, with facilitations for categories of holders of foreign visas and residencies, credit cards and event tickets.",
+          "en": "US President Donald Trump announced he will soon issue an executive order banning money transfers from the United States to Somalia.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أعلنت فودافون البريطانية تعرضها لهجوم إلكتروني في 22 ديسمبر أدى إلى وصول طرف غير مصرح له إلى معلومات محدودة تخص بعض العملاء، مؤكدة فصل الأنظمة المتضررة عن الشبكة وإبلاغ العملاء المتضررين.",
+          "src_ar": "CNBC عربية",
+          "en": "Britain's Vodafone announced it was hit by a cyberattack on 22 December that gave an unauthorised party access to limited information about some customers, confirming it isolated affected systems from the network and is notifying affected customers.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل جواو بيدرو ثلاثية في ظهوره الأول أساسيًا مع تشيلسي منذ أكتوبر الماضي، في فوز فريقه 3-1 على مضيفه كوفنتري سيتي في الدوري الإنجليزي الممتاز لكرة القدم.",
-          "src_ar": "رويترز العربية",
-          "en": "Joao Pedro scored a hat-trick in his first start for Chelsea since last October, in his team's 3-1 win at Coventry City in the English Premier League.",
-          "src_en": "Reuters Arabic"
+          "ar": "قاد الدباغ هجوم الزمالك في تشكيل الفريق لمواجهة بيراميدز في الدوري المصري.",
+          "src_ar": "في الجول",
+          "en": "Al-Dabbagh leads Zamalek's attack in the team's lineup to face Pyramids in the Egyptian league.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "ضاعف ماركوس راشفورد تقدم مانشستر يونايتد على نوتنجهام إلى 2-0 في الدقيقة 51 من مباراتهما في إنجلترا، مسجلًا لصالح يونايتد لأول مرة منذ 756 يومًا.",
+          "src_ar": "في الجول",
+          "en": "Marcus Rashford doubled Manchester United's lead over Nottingham to 2-0 in the 51st minute of their match in England, scoring for United for the first time in 756 days.",
+          "src_en": "FilGoal"
         }
       ]
     }
