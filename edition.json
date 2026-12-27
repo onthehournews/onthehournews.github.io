@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-27T22:00",
+  "id": "2026-12-27T23:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انهار جزئيًا عقار قديم قرب محطة مصر في الإسكندرية، وتم إنقاذ أب ونجله من تحت الأنقاض.",
-          "src_ar": "العربية مصر",
-          "en": "An old building partially collapsed near Misr Station in Alexandria, and a father and his son were rescued from under the rubble.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أعربت مصر والسعودية والكويت وقطر وباكستان وتركيا عن بالغ قلقها إزاء التطورات الأخيرة على الحدود الشرقية للسودان، بعد تقارير عن عبور عناصر مسلحة تابعة لقوات الدعم السريع من إثيوبيا إلى السودان.",
+          "src_ar": "رويترز العربية",
+          "en": "Egypt, Saudi Arabia, Kuwait, Qatar, Pakistan and Turkey expressed deep concern over recent developments on Sudan's eastern border, after reports that armed elements of the Rapid Support Forces crossed from Ethiopia into Sudan.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "استهدفت غارات القصر الجمهوري في العاصمة اليمنية صنعاء، ونشر التحالف العربي بقيادة السعودية لقطات لغارات دمرت أصولًا حيوية قال إن ميليشيا الحوثي تستخدمها لدعم عملياتها العسكرية.",
-          "src_ar": "الجزيرة وGulf News",
-          "en": "Airstrikes targeted the presidential palace in the Yemeni capital Sanaa, and the Saudi-led Arab Coalition released footage of airstrikes destroying vital assets it said the Houthi militia used to support its military operations.",
-          "src_en": "Al Jazeera and Gulf News"
-        },
-        {
-          "ar": "أعلنت الإمارات تضامنها مع الكاميرون، وقدمت التعازي في ضحايا حادث التدافع.",
-          "src_ar": "وام",
-          "en": "The UAE expressed solidarity with Cameroon and offered condolences over the victims of the stampede incident.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أعلن الجيش اللبناني إعادة فتح طريق المطار بعدما قطعه مناصرو حزب الله بالإطارات المشتعلة.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Lebanese army announced the reopening of the airport road after Hezbollah supporters had cut it with burning tyres.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال الاتحاد الأوروبي إن تصاعد الأعمال العدائية على الحدود بين السودان وإثيوبيا يهدد استقرار المنطقة والمدنيين.",
+          "ar": "ذكر موقع أكسيوس أن نائب الرئيس الأميركي فانس ووزير الخزانة بيسنت بعثا رسالة إلى إيران هذا الشهر تقترح محادثات مباشرة لتجنب التصعيد.",
           "src_ar": "الجزيرة",
-          "en": "The European Union said the escalation of hostilities on the border between Sudan and Ethiopia threatens regional stability and civilians.",
+          "en": "Axios reported that US Vice President Vance and Treasury Secretary Bessent sent a message to Iran this month proposing direct talks to avoid escalation.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قتل تسعة أشخاص في كشمير إثر تساقط كثيف للثلوج تسبب في انهيارات ثلجية وفيضانات مفاجئة وانزلاقات أرضية، مع انقطاع الخدمات.",
-          "src_ar": "Gulf News",
-          "en": "Nine people were killed in Kashmir after severe snowfall triggered avalanches, flash floods and landslides, with services disrupted.",
-          "src_en": "Gulf News"
+          "ar": "قالت إيران إنها ستواصل أنشطتها النووية «أقوى من قبل».",
+          "src_ar": "رويترز",
+          "en": "Iran said it will continue its nuclear activities \"stronger than before\".",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال رئيس مجلس السيادة السوداني البرهان إنه سيتم طرد المتمردين من ولاية القضارف كما تم طردهم من مدن سودانية أخرى.",
+          "src_ar": "الجزيرة",
+          "en": "Sudanese Sovereign Council head Burhan said the rebels will be expelled from Gedaref state as they were expelled from other Sudanese cities.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "عاد التيار الكهربائي إلى عدد من قرى ريف القنيطرة الجنوبي بعد استكمال أعمال الصيانة وإصلاح الشبكة المتضررة جراء قصف إسرائيلي استهدف مزرعة الفتيان ومحيط قرية الأصبح فجر اليوم.",
+          "src_ar": "الجزيرة",
+          "en": "Electricity returned to several villages in the southern Quneitra countryside after maintenance and repairs to the network damaged by Israeli shelling that targeted Al-Fityan farm and the area around Al-Asbah village at dawn today.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,16 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أعلن الرئيس الأميركي دونالد ترامب أنه سيصدر قريبًا أمرًا تنفيذيًا لحظر تحويلات الأموال من الولايات المتحدة إلى الصومال.",
-          "src_ar": "CNBC عربية",
-          "en": "US President Donald Trump announced he will soon issue an executive order banning money transfers from the United States to Somalia.",
-          "src_en": "CNBC Arabia"
+          "ar": "وقّع الصندوق السعودي للتنمية 5 اتفاقيات تمويل بقيمة نحو 20.4 مليون دولار، بما يعادل 1.1 مليار جنيه، للمساهمة في تمويل المشروعات الصغيرة والمتوسطة ومتناهية الصغر في مصر، ضمن منحة المملكة لمصر.",
+          "src_ar": "العربية مصر والإمارات اليوم",
+          "en": "The Saudi Fund for Development signed 5 financing agreements worth about $20.4 million, equivalent to 1.1 billion Egyptian pounds, to help finance small, medium and micro enterprises in Egypt, as part of the Kingdom's grant to Egypt.",
+          "src_en": "Al Arabiya Egypt and Emirates Today"
         },
         {
-          "ar": "أعلنت فودافون البريطانية تعرضها لهجوم إلكتروني في 22 ديسمبر أدى إلى وصول طرف غير مصرح له إلى معلومات محدودة تخص بعض العملاء، مؤكدة فصل الأنظمة المتضررة عن الشبكة وإبلاغ العملاء المتضررين.",
-          "src_ar": "CNBC عربية",
-          "en": "Britain's Vodafone announced it was hit by a cyberattack on 22 December that gave an unauthorised party access to limited information about some customers, confirming it isolated affected systems from the network and is notifying affected customers.",
-          "src_en": "CNBC Arabia"
+          "ar": "تخطط مجموعة سوميتومو ميتسوي المالية اليابانية (SMFG) لشراء بنك يس الهندي، بحسب مصادر.",
+          "src_ar": "رويترز",
+          "en": "Japan's Sumitomo Mitsui Financial Group (SMFG) plans to buy India's Yes Bank, according to sources.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "سيتنحى محافظ البنك المركزي الإسرائيلي مبكرًا في مارس بعد ثماني سنوات في المنصب.",
+          "src_ar": "رويترز",
+          "en": "Israel's central bank governor will step down early in March after eight years in the post.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قاد الدباغ هجوم الزمالك في تشكيل الفريق لمواجهة بيراميدز في الدوري المصري.",
+          "ar": "أهدر عدي الدباغ ركلة جزاء للزمالك أمام بيراميدز في الدوري المصري، وتصدى لها الشناوي، ليهدر الدباغ ركلة جزاء لأول مرة مع الزمالك، فيما وصل الشناوي إلى التصدي رقم 13 لركلة جزاء في مسيرته بجميع المسابقات، والعاشرة في الدوري المصري.",
           "src_ar": "في الجول",
-          "en": "Al-Dabbagh leads Zamalek's attack in the team's lineup to face Pyramids in the Egyptian league.",
+          "en": "Adai Al-Dabbagh missed a penalty for Zamalek against Pyramids in the Egyptian league, saved by El Shenawy, missing a penalty for the first time with Zamalek, while El Shenawy reached his 13th penalty save in all competitions and his tenth in the Egyptian league.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "ضاعف ماركوس راشفورد تقدم مانشستر يونايتد على نوتنجهام إلى 2-0 في الدقيقة 51 من مباراتهما في إنجلترا، مسجلًا لصالح يونايتد لأول مرة منذ 756 يومًا.",
-          "src_ar": "في الجول",
-          "en": "Marcus Rashford doubled Manchester United's lead over Nottingham to 2-0 in the 51st minute of their match in England, scoring for United for the first time in 756 days.",
-          "src_en": "FilGoal"
+          "ar": "فاز الوصل على النصر السعودي 2-1 في جدة، واقتحم المربع الذهبي لبطولة النخبة الآسيوية.",
+          "src_ar": "الإمارات اليوم ورويترز",
+          "en": "Al Wasl beat Saudi Arabia's Al-Nassr 2-1 in Jeddah and broke into the top four of the Asian Champions League Elite.",
+          "src_en": "Emirates Today and Reuters"
         }
       ]
     }
