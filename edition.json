@@ -1,51 +1,33 @@
 {
-  "id": "2026-12-27T03:00",
+  "id": "2026-12-27T04:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة الصحة والسكان المصرية الدفع بـ10 سيارات إسعاف إلى موقع تصادم قطارين من الخلف بمحطة الطويلة للسكة الحديد بمحافظة الدقهلية، مساء السبت، موضحة أن الحادث أسفر عن وفاة راكب وإصابة آخر نُقل إلى مستشفى المنصورة الدولي.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Ministry of Health and Population said 10 ambulances were sent to the site of a rear-end collision between two trains at Al-Tawila railway station in Dakahlia Governorate on Saturday evening, adding that one passenger died and another was injured and taken to Mansoura International Hospital.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "نقل الجيش الأمريكي 19 طائرة تزويد بالوقود إلى فلوريدا قرب كوبا، ما أثار تكهنات بشأن تحرك محتمل ضد الحكومة الشيوعية.",
-          "src_ar": "غلف نيوز",
-          "en": "The US military moved 19 tanker planes to Florida near Cuba, fueling speculation of potential action against the communist government.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "وجّه المركز الوطني للأرصاد نصائح للاستعداد للأنشطة الخارجية في ليوا.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The National Center of Meteorology issued advice on preparing for outdoor activities in Liwa.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال الإسعاف الإسرائيلي إن 67 شخصاً، بينهم 16 شرطياً، أصيبوا خلال مظاهرات وأعمال شغب مناهضة للحكومة في تل أبيب.",
+          "ar": "وقعت مواجهات متقطعة بين مناصري حزب الله وقوى الأمن بمحيط السراي الحكومي وسط بيروت.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Israeli ambulance services said 67 people, including 16 police officers, were injured during anti-government protests and riots in Tel Aviv.",
+          "en": "Intermittent clashes broke out between Hezbollah supporters and security forces near the Grand Serail in central Beirut.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "اعتدى مستوطنون على سائق حافلة عربي قرب مستوطنة موديعين عيليت في الضفة الغربية المحتلة.",
-          "src_ar": "الجزيرة",
-          "en": "Settlers assaulted an Arab bus driver near the Modi'in Illit settlement in the occupied West Bank.",
-          "src_en": "Al Jazeera"
+          "ar": "قالت الشرطة الإسرائيلية إن 31 شرطياً أُصيبوا واعتُقل 29 محتجاً خلال التظاهرات ضد الحكومة في تل أبيب.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Israeli police said 31 officers were injured and 29 protesters were detained during anti-government demonstrations in Tel Aviv.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "خطفت ابنة زعيم كوريا الشمالية الأنظار خلال افتتاح منتجع قرب الصين.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The daughter of North Korea's leader drew attention during the opening of a resort near China.",
-          "src_en": "Emirates Today"
+          "ar": "قال الناطق باسم القائد العام للقوات المسلحة العراقية إنهم لن يسمحوا بزعزعة الأمن، وإن القوات الأمنية قادرة على حماية استقرار البلاد ومؤسساتها.",
+          "src_ar": "الجزيرة",
+          "en": "The spokesman for the commander-in-chief of the Iraqi armed forces said they would not allow security to be destabilised and that the security forces are capable of protecting the country's stability and institutions.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,34 +36,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تعرّضت منصة «كوين بيس» لاختراق، مع تقديرات بسحب 86 مليون دولار من أموالها.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Coinbase was hacked, with estimates that 86 million dollars were withdrawn from its funds.",
-          "src_en": "Asharq Bloomberg Egypt"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "تُقام بطولة السوبر المصري في الدوحة خلال الفترة من 26 إلى 30 يناير المقبل، ويبرز استاد أحمد بن علي واستاد الثمامة ضمن الملاعب المرشحة لاستضافة مباريات البطولة.",
-          "src_ar": "في الجول",
-          "en": "The Egyptian Super Cup will be held in Doha from 26 to 30 January, with Ahmad Bin Ali Stadium and Al Thumama Stadium among the venues nominated to host the tournament's matches.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "قال محمد عبد المنعم إن محمد صلاح جاء إلى غرفته وقال له إنه ينبغي عليه البناء على ما حققه، لأنه لاعب جيد.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Abdelmonem said Mohamed Salah came to his room and told him he should build on what he had achieved, because he is a good player.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "قال محمد عبد المنعم إنه كان متفقاً مع الأهلي على الرحيل حال التتويج بلقب دوري أبطال إفريقيا، وإن الخطيب طلب منه أن يجلس مع والده لأنه أهلاوي جداً.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Abdelmonem said he had agreed with Al Ahly to leave if they won the CAF Champions League title, and that El Khatib asked to sit with his father because he is a devoted Ahly fan.",
-          "src_en": "FilGoal"
+          "ar": "ارتفع الدين الفدرالي الأميركي بمقدار 693 مليار دولار حتى الآن في الربع الرابع من عام 2026 ليصل إلى مستوى قياسي بلغ 40.87 تريليون دولار، بزيادة متوسطها نحو 8 مليارات دولار يومياً، وفقاً لبيانات وزارة الخزانة الأميركية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US federal debt has risen by 693 billion dollars so far in the fourth quarter of 2026 to a record 40.87 trillion dollars, an increase averaging about 8 billion dollars a day, according to US Treasury data.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
