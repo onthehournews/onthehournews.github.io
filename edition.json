@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-27T19:00",
+  "id": "2026-12-27T20:00",
   "date": {
     "ar": "الأحد 27 ديسمبر 2026",
     "en": "Sunday 27 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شُيّع جثمان مفتي الديار المصرية الأسبق نصر فريد واصل من الجامع الأزهر، بحضور وزير الأوقاف ومفتي الجمهورية وعدد من المسؤولين.",
+          "ar": "اعترض أهالي على قرار إزالة عقار مائل منذ 10 سنوات في الإسكندرية، وقالوا إنهم خففوا أحماله بهدم 3 أدوار بمعرفة الحي.",
           "src_ar": "العربية مصر",
-          "en": "The funeral of former Grand Mufti of Egypt Nasr Farid Wasel was held from Al-Azhar Mosque, attended by the Minister of Awqaf, the Grand Mufti and a number of officials.",
+          "en": "Residents objected to a decision to demolish a building that has been leaning for 10 years in Alexandria, saying they had reduced its loads by demolishing 3 floors through the district authorities.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الرئيس الإيراني مسعود بزشكيان إن طهران تعتزم تخصيص ما يقرب من 13 بالمئة من ميزانيتها العامة لتعزيز قدراتها العسكرية العام المقبل، رغم الضغوط المالية المتزايدة الناجمة عن الحرب مع الولايات المتحدة.",
-          "src_ar": "رويترز عربي",
-          "en": "Iranian President Masoud Pezeshkian said Tehran plans to allocate nearly 13 percent of its general budget to strengthening its military capabilities next year, despite growing financial pressures from the war with the United States.",
-          "src_en": "Reuters Arabic"
+          "ar": "شيّع أهالي قرية جوجر بمحافظة الدقهلية جثمان مساعد السائق الذي توفي في حادث تصادم القطارين بمحطة الطويلة.",
+          "src_ar": "العربية مصر",
+          "en": "Residents of the village of Jogar in Dakahlia Governorate held the funeral of the assistant driver who died in the collision of two trains at Al-Tawila station.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حذّر حزب الله من أن اغتيال قائده العسكري محمد علي شرف، المعروف باسم «الحاج أبو عيسى»، ستكون له عواقب وخيمة على لبنان والمنطقة، عقب مقتله في غارة إسرائيلية استهدفت منطقة دوحة الحص جنوب بيروت مساء أمس السبت.",
+          "ar": "شنّت إسرائيل موجة غارات على شرق لبنان، دمّرت منزلًا وألحقت أضرارًا بمسجد في بلدة النبي شيت بالبقاع.",
+          "src_ar": "رويترز والجزيرة",
+          "en": "Israel launched a wave of strikes on eastern Lebanon, destroying a house and damaging a mosque in the town of Nabi Sheet in the Bekaa.",
+          "src_en": "Reuters and Al Jazeera"
+        },
+        {
+          "ar": "دعا رئيس الوزراء اللبناني نواف سلام إلى تحصين الوحدة الداخلية بالالتفاف حول الدولة ومؤسساتها، مشددًا على حصر السلاح وقرار الحرب والسلم بيد الدولة.",
           "src_ar": "الجزيرة",
-          "en": "Hezbollah warned that the assassination of its military commander Mohammad Ali Sharaf, known as \"Al-Haj Abu Issa\", will have dire consequences for Lebanon and the region, after he was killed in an Israeli strike on the Doha Al-Hoss area south of Beirut on Saturday evening.",
+          "en": "Lebanese Prime Minister Nawaf Salam called for strengthening internal unity by rallying around the state and its institutions, stressing that weapons and the decision of war and peace must be in the state's hands.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "بلغت نسبة المشاركة في محافظة ظفار بسلطنة عُمان نحو 78% بتصويت أكثر من 67 ألف ناخب حتى الخامسة والنصف مساءً، لتتصدر ظفار محافظات السلطنة في عدد الأصوات في انتخابات أعضاء المجالس البلدية.",
+          "ar": "انتهى التصويت في انتخابات أعضاء المجالس البلدية في سلطنة عُمان للفترة الرابعة.",
           "src_ar": "مركز الأخبار",
-          "en": "Voter turnout in Oman's Dhofar Governorate reached about 78%, with more than 67,000 voters casting ballots by 5:30 pm, putting Dhofar ahead of the Sultanate's governorates in vote numbers in the municipal council elections.",
+          "en": "Voting has ended in Oman's municipal council elections for the fourth term.",
           "src_en": "News Center"
         },
         {
-          "ar": "نفت عائلة يمنية قبولها الدية مقابل الممرضة الهندية نيميشا بريا، ما يثير الشكوك حول إطلاق سراحها من حكم الإعدام في اليمن.",
-          "src_ar": "Gulf News",
-          "en": "A Yemeni family denied accepting blood money for Indian nurse Nimisha Priya, raising uncertainty over her release from death row in Yemen.",
-          "src_en": "Gulf News"
+          "ar": "عقدت اللجنة الأمنية البحرية العليا في العراق اجتماعًا طارئًا لبحث مستجدات الوضع الأمني في المياه الإقليمية، بحسب وزارة النقل العراقية.",
+          "src_ar": "الجزيرة",
+          "en": "Iraq's Supreme Maritime Security Committee held an emergency meeting to discuss developments in the security situation in territorial waters, according to the Iraqi Transport Ministry.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي إن أوكرانيا قصفت الليلة الماضية مصنعًا روسيًا ينتج مكونات لصواريخ إسكندر وكينجال.",
+          "src_ar": "رويترز العربية",
+          "en": "Ukrainian President Volodymyr Zelenskyy said Ukraine struck a Russian plant producing components for Iskander and Kinzhal missiles last night.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -48,28 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تطرح مصر وثيقة السياسات الضريبية للنقاش في الربع الأول من عام 2027.",
+          "ar": "أبقت السلطات الإيرانية تقديرات صادراتها النفطية عند مستوى 1.77 مليون برميل يوميًا ضمن مشروع موازنة العام المقبل.",
+          "src_ar": "الجزيرة",
+          "en": "Iranian authorities kept their oil export estimates at 1.77 million barrels per day in next year's draft budget.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ألغت شركة «عمان والإمارات للاستثمار» إدراج أسهمها في سوق أبوظبي.",
           "src_ar": "العربية Business",
-          "en": "Egypt will put its tax policy document up for discussion in the first quarter of 2027.",
+          "en": "Oman and Emirates Investment cancelled the listing of its shares on the Abu Dhabi market.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أعلنت وزارة النفط العراقية اعتماد سياسة تسويقية جديدة لضمان استمرار تصدير النفط الخام، رغم ظروف الحرب في المنطقة واستمرار إغلاق مضيق هرمز.",
-          "src_ar": "الجزيرة",
-          "en": "Iraq's oil ministry announced a new marketing policy to ensure continued crude oil exports, despite the war conditions in the region and the continued closure of the Strait of Hormuz.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال وزير الطاقة الأمريكي إن إمدادات الغاز المسال إلى أوروبا عبر بلجيكا تبلغ قيمتها 45 مليار دولار لتعزيز أمن الطاقة الأوروبي.",
-          "src_ar": "الجزيرة",
-          "en": "The US energy secretary said liquefied gas supplies to Europe via Belgium are worth 45 billion dollars to strengthen European energy security.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "ذكرت بلومبرغ أن ناقلات الغاز الطبيعي الروسي تكثف رحلاتها إلى أوروبا قبل دخول حظر الإمدادات البحرية حيز التنفيذ مطلع يناير.",
-          "src_ar": "الجزيرة",
-          "en": "Bloomberg reported that Russian natural gas tankers are intensifying their voyages to Europe before the ban on seaborne supplies takes effect in early January.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "انتهى الشوط الأول بتقدم تشيلسي على كوفنتري بهدف دون رد، سجله جواو بيدرو.",
-          "src_ar": "في الجول",
-          "en": "Chelsea led Coventry 1-0 at half-time, with Joao Pedro scoring the goal.",
-          "src_en": "FilGoal"
+          "ar": "أعلن النادي الأهلي صدور حكم نهائي من المحكمة الإدارية العليا برفض الطعن المقدم من رئيس نادي الزمالك بشأن أحقية الأهلي في العلامة التجارية الخاصة بلقب «نادي القرن»، مع إلزام الطاعن بالمصروفات.",
+          "src_ar": "العربية مصر",
+          "en": "Al Ahly announced a final ruling by the Supreme Administrative Court rejecting the appeal filed by Zamalek's president over Al Ahly's right to the trademark for the \"Club of the Century\" title, with the appellant ordered to pay costs.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
