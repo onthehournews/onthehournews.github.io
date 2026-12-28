@@ -1,56 +1,44 @@
 {
-  "id": "2026-12-28T22:00",
+  "id": "2026-12-28T23:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الخارجية المصري إن مصر تدين كل التوغلات الإسرائيلية في جنوب سوريا، مؤكداً موقف مصر الثابت الداعي إلى انسحاب قوات الاحتلال الإسرائيلية من الأراضي السورية.",
+          "ar": "قال رئيس مجلس الأعمال المصري السوري محمد سعدة إن سوريا يمكنها الاستفادة من الخبرات والشركات المصرية في البنية التحتية والتطوير العقاري، مشيراً إلى رغبة كبيرة من المصريين في الاستثمار في سوريا، وداعياً الجانب السوري إلى عرض المشاريع التي يحتاجها لجذب المستثمرين المصريين.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "The head of the Egyptian-Syrian Business Council, Mohamed Saada, said Syria can benefit from Egyptian expertise and companies in infrastructure and real-estate development, noting strong Egyptian desire to invest in Syria and calling on the Syrian side to present the projects it needs to attract Egyptian investors.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "قال رئيس الوزراء الإسرائيلي بنيامين نتنياهو إن على سوريا تطبيع علاقاتها مع إسرائيل، وإنه لا يمكن أن يكون نصف جيشها من الجهاديين.",
           "src_ar": "الجزيرة",
-          "en": "Egypt's foreign minister said Egypt condemns all Israeli incursions in southern Syria, affirming Egypt's firm position calling for the withdrawal of Israeli occupation forces from Syrian territory.",
+          "en": "Israeli Prime Minister Benjamin Netanyahu said Syria must normalise its relations with Israel and that half its army cannot be made up of jihadists.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال وزير الخارجية المصري بدر عبد العاطي إن مصر تدرس إنشاء خط بحري منتظم يربط الموانئ المصرية والسورية.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Minister Badr Abdelatty said Egypt is studying establishing a regular maritime line linking Egyptian and Syrian ports.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "بحث وزير الخارجية الإيراني عراقجي هاتفياً مع نظيره العماني آخر التطورات الإقليمية.",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن الهجوم على كوبا حظي بتأييد واسع داخل الولايات المتحدة، لا سيما في أوساط الجالية ذات الأصول اللاتينية.",
           "src_ar": "الجزيرة",
-          "en": "Iranian Foreign Minister Araghchi discussed the latest regional developments by phone with his Omani counterpart.",
+          "en": "US President Donald Trump said the attack on Cuba received wide support inside the United States, particularly among the Latino community.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أُعلن حظر مؤقت لطيران الطائرات المسيّرة في دبي خلال احتفالات رأس السنة.",
-          "src_ar": "غلف نيوز",
-          "en": "A temporary drone flight ban in Dubai during the New Year festivities has been announced.",
-          "src_en": "Gulf News"
+          "ar": "بحث وزيرا خارجية عُمان والأردن هاتفياً مستجدات الأوضاع الإقليمية والدولية، وتعزيز التنسيق والتشاور، ودعم المساعي الدبلوماسية لاحتواء التوترات بما يصون أمن المنطقة واستقرارها.",
+          "src_ar": "مركز الأخبار",
+          "en": "The foreign ministers of Oman and Jordan discussed by phone the latest regional and international developments, strengthening coordination and consultation, and supporting diplomatic efforts to contain tensions in a way that preserves the region's security and stability.",
+          "src_en": "News Center"
         },
         {
-          "ar": "قالت وكالة تاس نقلاً عن البعثة الروسية لدى الأمم المتحدة إن روسيا والصين طلبتا اجتماعاً طارئاً لمجلس الأمن بعد الضربة الأمريكية على كوبا.",
+          "ar": "أعلنت الحركة الطلابية في صربيا فوز مرشحها رادومير ساتشيتش في الانتخابات الرئاسية المبكرة، بعد حصوله على نحو 84% من الأصوات بفارق كبير عن منافسيه.",
           "src_ar": "الجزيرة",
-          "en": "TASS quoted the Russian mission to the United Nations as saying Russia and China requested an emergency Security Council meeting after the US strike on Cuba.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس الكوبي إن الحكومة الأمريكية تسعى للقضاء على كوبا، مؤكداً أنه لا شيء سيوقف الدفاع عن سيادة بلاده، وأنه من غير المقبول إقامة علاقات دبلوماسية مع دولة تهاجمها.",
-          "src_ar": "الجزيرة",
-          "en": "Cuba's president said the US government seeks to eliminate Cuba, affirming that nothing will stop the defence of his country's sovereignty and that it is unacceptable to establish diplomatic relations with a state attacking it.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "نفى مندوب كوبا لدى الأمم المتحدة إرنستو سوبرون تطوير بلاده معدات عسكرية هجومية تستهدف الولايات المتحدة، وطلب عقد اجتماع أممي طارئ لمناقشة الهجوم الأمريكي الذي وصفه بأنه انتهاك جسيم للقانون الدولي.",
-          "src_ar": "الجزيرة",
-          "en": "Cuba's UN envoy Ernesto Soberon denied his country is developing offensive military equipment targeting the United States and requested an emergency UN meeting to discuss the US attack, which he described as a grave violation of international law.",
+          "en": "Serbia's student movement announced its candidate Radomir Satchitch won the early presidential election, after obtaining about 84% of the vote by a large margin over his rivals.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,16 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفع عائد أذون الخزانة الدولارية المصرية إلى 4.8% في آخر عطاءات عام 2026، إذ باع البنك المركزي المصري، نيابة عن وزارة المالية، أذون خزانة دولارية لأجل عام (364 يوماً) بقيمة 791.6 مليون دولار في عطاء يوم الاثنين، ليصل إجمالي العطاءات الدولارية التي طرحها خلال العام إلى 6 عطاءات.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The yield on Egypt's dollar treasury bills rose to 4.8% in the last auctions of 2026, as the Central Bank of Egypt, on behalf of the Ministry of Finance, sold one-year (364-day) dollar treasury bills worth 791.6 million dollars in Monday's auction, bringing the total dollar auctions it offered during the year to 6.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "قال الرئيس الجزائري عبد المجيد تبون، في خطاب أمام البرلمان بغرفتيه، إن الدولة ستواصل رصد إمكانيات ضخمة ووضع برامج مكثفة لتعزيز البنية التحتية في قطاعات البناء والصحة والسكن، مشيراً إلى أن ميزانية قطاع التربية الوطنية ارتفعت لأول مرة منذ الاستقلال إلى ما يقارب 3.5% من الدخل القومي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Algerian President Abdelmadjid Tebboune said in a speech to both chambers of parliament that the state will continue allocating huge resources and intensive programmes to strengthen infrastructure in construction, health and housing, noting that the national education budget rose for the first time since independence to nearly 3.5% of national income.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قررت مصر استثناء نحو 120 دولة، أبرزها السعودية والإمارات والبرازيل والهند، من الرسوم الوقائية على واردات «البليت»، وفق وثيقة اطلعت عليها الشرق بلومبرغ.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt decided to exempt about 120 countries, most notably Saudi Arabia, the UAE, Brazil and India, from safeguard duties on billet imports, according to a document seen by Asharq Bloomberg.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "قفز مؤشر التصنيع الصادر عن بنك الاحتياطي الفدرالي في دالاس إلى 20.2 في ديسمبر، مسجلاً ارتفاعاً بنحو 16 نقطة وبأداء أفضل بكثير من توقعات داو جونز عند 7.5 نقطة، فيما تراجع مؤشر التوظيف إلى 8 نقاط.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The Dallas Federal Reserve manufacturing index jumped to 20.2 in December, rising by about 16 points and performing far better than Dow Jones expectations of 7.5 points, while the employment index fell to 8 points.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أظهرت بيانات حكومية نُشرت يوم الاثنين أن العجز التجاري الأمريكي في السلع قفز إلى مستوى غير مسبوق في نوفمبر، إذ أدى الاستثمار المحموم في قطاع الذكاء الاصطناعي مجدداً إلى ارتفاع واردات المواد والمعدات عالية التقنية المستخدمة في هذا التوسع.",
+          "src_ar": "رويترز العربية",
+          "en": "Government data published on Monday showed the US goods trade deficit jumped to an unprecedented level in November, as frenzied investment in artificial intelligence again drove up imports of high-tech materials and equipment used in that expansion.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تُوّج النادي الأهلي بجائزة أفضل نادٍ تاريخي خلال حفل جوائز «جلوب سوكر» في دبي، بعد منافسة ضمت 16 نادياً، واعتمد اختيار الفائز على تصويت الجماهير بنسبة 100% بمشاركة أكثر من مليوني شخص.",
-          "src_ar": "العربية مصر",
-          "en": "Al Ahly was crowned best historic club at the Globe Soccer Awards ceremony in Dubai, after a competition featuring 16 clubs, with the winner chosen by a 100% fan vote involving more than two million people.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "افتتح زيزو أهداف الأهلي في مرمى الاتحاد من ركلة جزاء في الدقيقة 45+2، مسجلاً الهدف رقم 300 في تاريخ مواجهات الفريقين، ليتقدم الأهلي 1-0 في الدوري.",
+          "src_ar": "في الجول",
+          "en": "Zizo opened Al Ahly's scoring against Al Ittihad from a penalty in the 45+2 minute, scoring the 300th goal in the history of meetings between the two teams, to put Al Ahly ahead 1-0 in the league.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "فاز كريستيانو رونالدو بجائزة اللاعب الأعظم في حفل جوائز غلوب سوكر في دبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Cristiano Ronaldo won the Greatest Player award at the Globe Soccer Awards ceremony in Dubai.",
+          "src_en": "Emirates Today"
         }
       ]
     }
