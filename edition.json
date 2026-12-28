@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-28T13:00",
+  "id": "2026-12-28T14:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعادت مصر توزيع مقررات الأسمدة المدعمة، مع إلغاء حصص البساتين والبنجر في الأراضي القديمة.",
+          "ar": "جدّد قاضي المعارضات حبس مدير جمرك مطار سوهاج و17 متهماً آخرين، بينهم مصريون وسوريون، لمدة 15 يوماً على ذمة التحقيقات في قضية تشكيل عصابي دولي لجلب وتصدير المواد المخدرة.",
           "src_ar": "العربية مصر",
-          "en": "Egypt redistributed subsidised fertiliser allocations, cancelling orchard and beet quotas on old lands.",
+          "en": "A remand judge renewed the detention of the Sohag Airport customs director and 17 other defendants, including Egyptians and Syrians, for 15 days pending investigations into an international gang accused of importing and exporting narcotics.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "تعتزم إيران تخصيص 12.9% من ميزانيتها المقبلة لتعزيز قدراتها الدفاعية رغم الضغوط الاقتصادية والحرب.",
+          "ar": "قال الكرملين إن الضربة الأمريكية على كوبا عمل عدواني غير مبرر.",
           "src_ar": "الجزيرة",
-          "en": "Iran plans to allocate 12.9% of its next budget to strengthening its defence capabilities despite economic pressures and war.",
+          "en": "The Kremlin said the US strike on Cuba was an unjustified act of aggression.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "سيّرت الإمارات سفينة «زايد الإنسانية» محمّلة بـ5848 طناً من المساعدات إلى غزة، على أن تُدشّن رسمياً في 7 يناير المقبل.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE dispatched the “Zayed Humanitarian” ship loaded with 5,848 tonnes of aid to Gaza, to be officially inaugurated on 7 January.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "صدر في دبي قانونان جديدان للإيجارات لمساعدة الملاك على تحصيل الإيجارات غير المدفوعة بشكل أسرع، ويغطيان متطلبات الإخطار والإخلاء الطارئ وحق الاستئناف.",
-          "src_ar": "غلف نيوز",
-          "en": "Two new rental laws in Dubai will help landlords recover unpaid rent faster, covering notice requirements, emergency evictions and the right to appeal.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن الولايات المتحدة لا تريد توجيه ضربات جديدة إلى كوبا.",
-          "src_ar": "سكاي نيوز عربية والعربية للأعمال",
-          "en": "US President Donald Trump said the United States does not want to launch new strikes on Cuba.",
-          "src_en": "Sky News Arabia and Al Arabiya Business"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه سيسمح لمشروع قانون يهدف إلى الحد من وصول الصين إلى رقائق الذكاء الاصطناعي المتقدمة بأن يصبح قانوناً دون توقيعه، محذراً من أنه سيضر بالعلاقات مع بكين.",
+          "ar": "نددت جنوب أفريقيا بالضربات العسكرية التي شنتها الولايات المتحدة في كوبا، ووصفتها بأنها تجاهل صارخ لميثاق الأمم المتحدة.",
           "src_ar": "رويترز",
-          "en": "US President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, warning it would harm relations with Beijing.",
+          "en": "South Africa condemned the military strikes launched by the United States in Cuba, describing them as a blatant disregard for the UN Charter.",
           "src_en": "Reuters"
         },
         {
-          "ar": "اعتقلت قوات الاحتلال أكثر من 30 فلسطينياً خلال اقتحامات في مناطق متفرقة بالضفة الغربية.",
+          "ar": "حذّرت إدارة الطيران الأمريكية الطيارين من التحليق في المجال الجوي الكوبي.",
+          "src_ar": "العربية للأعمال",
+          "en": "The US Federal Aviation Administration warned pilots against flying in Cuban airspace.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "اتُّهم ضابط إسرائيلي باستغلال معلومات سرية عن الضربات الإسرائيلية والأمريكية ضد طهران لتحقيق أكثر من 52 ألف دولار مقابل رهانين.",
           "src_ar": "الجزيرة",
-          "en": "Israeli occupation forces arrested more than 30 Palestinians during raids in various areas of the West Bank.",
+          "en": "An Israeli officer was accused of exploiting classified information about Israeli and US strikes against Tehran to make more than 52,000 dollars from two bets.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "يبدأ غداً تطبيق تخفيض السرعة على شارعي الوطن وخليفة بن زايد.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A speed reduction on Al Watan and Khalifa bin Zayed streets takes effect tomorrow.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -60,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجلت المؤشرات المصرية خسائر جماعية في مستهل تعاملات الاثنين، مع تراجع المؤشر الثلاثيني بشكل هامشي.",
+          "ar": "أعلنت وزارة البترول المصرية بدء تنفيذ أول عملية تكسير هيدروليكي بالشركة العامة للبترول بالتعاون مع بيكر هيوز، في البئر المغلقة GPO-1X بمنطقة أبو سنان في الصحراء الغربية، ضمن خطة تشمل 95 عملية خلال النصف الأول من 2027 وحفر 15 بئراً أفقياً في الربع الأول من العام المقبل.",
           "src_ar": "CNBC عربية",
-          "en": "Egyptian indices recorded collective losses at the start of Monday trading, with the EGX30 falling marginally.",
+          "en": "Egypt's Petroleum Ministry announced the start of the first hydraulic fracturing operation at the General Petroleum Company in cooperation with Baker Hughes, at the shut-in GPO-1X well in the Abu Sennan area of the Western Desert, under a plan including 95 operations in the first half of 2027 and drilling 15 horizontal wells in the first quarter of next year.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "حققت معظم أسواق الأسهم الخليجية مكاسب خلال تعاملات الاثنين بقيادة سوق دبي المالي، فيما استقرت أسعار النفط بعد مكاسب سابقة.",
-          "src_ar": "CNBC عربية",
-          "en": "Most Gulf stock markets gained during Monday trading, led by Dubai Financial Market, while oil prices stabilised after earlier gains.",
-          "src_en": "CNBC Arabia"
+          "ar": "أعلنت الصين التوصل إلى اتفاق مع الولايات المتحدة لتمديد الترتيبات التجارية 6 أشهر إضافية.",
+          "src_ar": "الجزيرة",
+          "en": "China announced it had reached an agreement with the United States to extend trade arrangements for an additional 6 months.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال نوفاك إن روسيا تواجه نقصاً محدوداً في البنزين تعوّضه الواردات.",
+          "src_ar": "العربية للأعمال",
+          "en": "Novak said Russia faces a limited gasoline shortage that imports are offsetting.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال بن سليم إنه يتطلع إلى ضم فريق صيني وتقليص سباقات «الفورمولا 1».",
-          "src_ar": "الإمارات اليوم",
-          "en": "Ben Sulayem said he looks forward to adding a Chinese team and reducing Formula 1 races.",
-          "src_en": "Emirates Today"
+          "ar": "يطير الأهلي إلى المغرب من الجونة استعداداً لمواجهة الرجاء.",
+          "src_ar": "في الجول",
+          "en": "Al Ahly fly to Morocco from El Gouna in preparation for facing Raja.",
+          "src_en": "FilGoal"
         }
       ]
     }
