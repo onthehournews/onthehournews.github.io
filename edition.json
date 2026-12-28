@@ -1,39 +1,21 @@
 {
-  "id": "2026-12-28T05:00",
+  "id": "2026-12-28T06:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مصدر أمني لبناني إن المعاينة الأولية للانفجار في الضاحية الجنوبية لبيروت تستبعد فرضية تنفيذ اغتيال.",
-          "src_ar": "الجزيرة",
-          "en": "A Lebanese security source said the initial inspection of the explosion in Beirut's southern suburbs excludes the hypothesis that an assassination was carried out.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أفاد مراسل سكاي نيوز عربية بنزوح عائلات من الضاحية الجنوبية لبيروت.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Sky News Arabia's correspondent reported families fleeing Beirut's southern suburbs.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "رفضت دول تحالف الساحل التحركات الأوروبية للحوار معها، واتهمت فرنسا بدعم زعزعة الاستقرار.",
-          "src_ar": "الجزيرة",
-          "en": "The Sahel Alliance states rejected European moves for dialogue with them and accused France of supporting destabilisation.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "افتتحت بلدية دبي «مجمع الخدمات البيطرية في حتا».",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai Municipality opened the Veterinary Services Complex in Hatta.",
-          "src_en": "Emirates Today"
+          "ar": "قال النائب عن حزب الله إبراهيم الموسوي إن تفاعل مواد كيميائية في معمل أدى إلى اندلاع النيران وحصول انفجارات في حي ماضي بالضاحية الجنوبية لبيروت، وإن ما حدث ليس ناجمًا عن غارات أو اعتداءات إسرائيلية.",
+          "src_ar": "الجزيرة - عاجل وسكاي نيوز عربية-عاجل",
+          "en": "Hezbollah MP Ibrahim Mousawi said a chemical reaction in a factory led to fires and explosions in the Hay Madi neighbourhood of Beirut's southern suburbs, and that what happened was not caused by Israeli raids or attacks.",
+          "src_en": "Al Jazeera Breaking and Sky News Arabia Breaking"
         }
       ]
     },
@@ -42,21 +24,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "انخفضت العقود الآجلة لخام برنت 0.9 دولار إلى 89.9 دولار للبرميل، وسط أنباء عن عودة مباحثات السلام بين الولايات المتحدة وإيران.",
+          "ar": "أضاف قطاع التصنيع الأميركي 13 ألف وظيفة في شهر نوفمبر، ليصل إجمالي عدد العاملين في القطاع إلى 12.69 مليون شخص، وهو أعلى مستوى له منذ نوفمبر 2024، وفق مكتب إحصاءات العمل الأميركي.",
           "src_ar": "CNBC عربية",
-          "en": "Brent crude futures fell by 0.9 dollars to 89.9 dollars per barrel, amid reports of a return of peace talks between the United States and Iran.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الاثنين على تراجع بنحو 0.31%.",
-          "src_ar": "CNBC عربية",
-          "en": "Japan's Nikkei index opened Monday trading down by about 0.31%.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تعرض بنك أكسيس، ثالث أكبر بنك خاص في الهند والذي يضم 54 مليون عميل، لحادثة تتعلق بالأمن السيبراني، وقال البنك إنه اتخذ تدابير احترازية فورية وإن الخدمات المصرفية الرقمية وخدمات الدفع لم تتأثر، فيما تجرى تحقيقات في الواقعة ولم يكشف البنك بعد عما إذا كانت بيانات العملاء قد تعرضت للاختراق.",
-          "src_ar": "CNBC عربية",
-          "en": "Axis Bank, India's third-largest private bank with 54 million customers, suffered a cybersecurity incident; the bank said it took immediate precautionary measures and that digital banking and payment services were unaffected, while investigations are under way and it has not yet disclosed whether customer data was breached.",
+          "en": "The US manufacturing sector added 13,000 jobs in November, bringing total employment in the sector to 12.69 million people, its highest level since November 2024, according to the US Bureau of Labor Statistics.",
           "src_en": "CNBC Arabia"
         }
       ]
