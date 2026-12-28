@@ -1,57 +1,39 @@
 {
-  "id": "2026-12-28T09:00",
+  "id": "2026-12-28T10:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعادت مصر توزيع مقررات الأسمدة المدعمة، مع إلغاء حصص البساتين والبنجر في الأراضي القديمة.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt redistributed subsidised fertiliser allocations, cancelling the orchard and beet quotas in the old lands.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "وصلت رئيسة وزراء بنغلاديش السابقة الشيخة حسينة إلى الحدود الهندية قبيل عودتها المقررة إلى بلادها، فيما تعهدت دكا باعتقالها إذا عبرت الحدود.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية ورويترز",
+          "en": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the Indian border ahead of her planned return home, while Dhaka vowed to arrest her if she crosses the border.",
+          "src_en": "Al Jazeera, Sky News Arabia and Reuters"
         },
         {
-          "ar": "أشار الرئيس الأميركي دونالد ترامب إلى تايوان بوصفها جزءًا من الصين في منشور على وسائل التواصل الاجتماعي، بما يتعارض مع السياسة الأميركية القائمة منذ وقت طويل بشأن الجزيرة وبكين، منتقدًا مشروع قانون يهدف إلى منع وصول رقائق الذكاء الاصطناعي.",
-          "src_ar": "CNBC عربية",
-          "en": "US President Donald Trump referred to Taiwan as part of China in a social media post, contrary to long-standing US policy on the island and Beijing, criticising a bill aimed at blocking access to AI chips.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قال أمين عام مجلس الأمن القومي في تايوان إن تايوان دولة ديمقراطية وتظل ملتزمة تمامًا بالدفاع عن نفسها، وإنها ستواصل العمل لتأمين سلاسل التوريد لضمان السلام على مستوى العالم.",
-          "src_ar": "الجزيرة",
-          "en": "Taiwan's National Security Council secretary-general said Taiwan is a democratic country and remains fully committed to defending itself, and will continue working to secure supply chains to ensure global peace.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "نفى الجيش الإسرائيلي تنفيذ ضربات تسببت في حريق كبير قرب بيروت.",
+          "ar": "قدّمت الصين مشروع قانون بشأن الذكاء الاصطناعي إلى أعلى هيئة تشريعية لمراجعته الأولى، وفق وكالة شينخوا.",
           "src_ar": "رويترز",
-          "en": "Israel's military denied carrying out strikes that caused a large fire near Beirut.",
+          "en": "China submitted a draft AI bill to its top legislature for a first review, Xinhua reported.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قال وزير الخارجية الروسي، وفق وكالة تاس، إن روسيا لن توافق على وقف إطلاق نار دائم.",
-          "src_ar": "الجزيرة",
-          "en": "Russia's foreign minister said, according to TASS, that Russia will not agree to a permanent ceasefire.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال رئيس الوزراء الماليزي أنور إبراهيم إنه سيلتقي بملك البلاد في خضم أزمة سياسية لا يزال من غير الواضح فيها مدى الدعم الذي يحظى به من أحد شركاء التحالف، حتى بعد تراجع هذه الجهة عن خططها لسحب وزرائها من الحكومة.",
-          "src_ar": "رويترز العربية",
-          "en": "Malaysian Prime Minister Anwar Ibrahim said he will meet the country's king amid a political crisis in which the extent of support he enjoys from a coalition partner remains unclear, even after that partner backed away from plans to withdraw its ministers from the government.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "احتُجز مشتبه به واحد فيما يحقق المحققون في ملابسات إطلاق نار أدى إلى نقل ستة أشخاص إلى المستشفى في معبد للسيخ في كاليفورنيا.",
+          "ar": "يزعم المدعون وجود مؤامرة في تحويل شركة ميغاسبيد رقائق ذكاء اصطناعي إلى الصين.",
           "src_ar": "غلف نيوز",
-          "en": "One suspect has been detained as investigators examine the circumstances of a shooting that left six people hospitalised at a Sikh temple in California.",
+          "en": "Prosecutors allege a conspiracy in Megaspeed's diversion of AI chips to China.",
           "src_en": "Gulf News"
+        },
+        {
+          "ar": "افتتحت بلدية دبي مجمع الخدمات البيطرية في حتا.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai Municipality opened the Veterinary Services Complex in Hatta.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -60,22 +42,40 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت أسعار الغاز في أوروبا واستقرت في آسيا قرب أدنى مستوياتها في 4 أشهر.",
-          "src_ar": "CNBC عربية",
-          "en": "Gas prices fell in Europe and were steady in Asia near their lowest levels in 4 months.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "يتجه اليورو نحو أسوأ عام له منذ 2015، فيما يخضع الين لمراقبة احتمال التدخل.",
+          "ar": "تراجعت أسعار النفط مع سعي الولايات المتحدة إلى محادثات مباشرة مع إيران، بما خفف التوترات في الشرق الأوسط.",
           "src_ar": "رويترز",
-          "en": "The euro is set for its worst year since 2015, while the yen is on intervention watch.",
+          "en": "Oil prices fell as a US push for direct talks with Iran reduced Middle East tensions.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قال نائب في البرلمان الكوري الجنوبي، نقلًا عن وكالة الأمن السيبراني الحكومية، إن اختراق أحد موردي شركة سامسونغ إلكترونيكس أدى إلى اختراق أنظمة الحوسبة السحابية لشركة تصنيع الرقائق وتسريب معلومات شخصية لموظفين.",
+          "ar": "قال الرئيس الأميركي دونالد ترمب إنه سيسمح بتمرير مشروع قانون يشدد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي المتقدمة، لكنه لن يوقّعه، معتبرًا أنه قد يضر بالعلاقات مع الصين ويؤثر سلبًا في الأمن القومي الأميركي.",
+          "src_ar": "العربية للأعمال",
+          "en": "US President Donald Trump said he would allow a bill tightening restrictions on China's access to advanced AI chips to pass but would not sign it, saying it could harm relations with China and negatively affect US national security.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "وافقت الجمعية العمومية لبنك دبي الإسلامي على استحواذ البنك على 100% من رأس مال مصرف الإمارات الإسلامي، أي 5.43 مليار سهم من بنك الإمارات دبي الوطني، مقابل إصدار أسهم جديدة في دبي الإسلامي.",
           "src_ar": "CNBC عربية",
-          "en": "A South Korean lawmaker said, citing the government cybersecurity agency, that a hack of a Samsung Electronics supplier breached the chipmaker's cloud computing systems and leaked employees' personal information.",
+          "en": "Dubai Islamic Bank's general assembly approved the bank's acquisition of 100% of Emirates Islamic Bank's capital, i.e. 5.43 billion shares from Emirates NBD, in exchange for issuing new shares in Dubai Islamic Bank.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تراجع الذهب بأكثر من 1% بفعل توقعات رفع الفائدة وقوة الدولار.",
+          "src_ar": "العربية للأعمال",
+          "en": "Gold fell by more than 1% on expectations of interest-rate hikes and a strong dollar.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "ناقش بنك اليابان الأثر التضخمي لضعف الين، بحسب ملخص اجتماع ديسمبر.",
+          "src_ar": "رويترز",
+          "en": "The Bank of Japan debated the inflationary impact of a weak yen, its December summary showed.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "حصلت شركة الأندلس العقارية على تمويل طويل الأجل بقيمة 80 مليون ريال من البنك الأهلي السعودي، بصيغة تيسير تجاري متوافقة مع الضوابط الشرعية، لمدة 10 سنوات تبدأ بعد فترة سماح تمتد إلى 6 أشهر، لتمويل الاستحواذ على عقار لوجستي قائم.",
+          "src_ar": "العربية للأعمال",
+          "en": "Alandalus Property obtained long-term financing of 80 million riyals from Saudi National Bank, in a Sharia-compliant commercial facilitation format, for 10 years starting after a 6-month grace period, to finance the acquisition of an existing logistics property.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     }
