@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-28T10:00",
+  "id": "2026-12-28T11:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وصلت رئيسة وزراء بنغلاديش السابقة الشيخة حسينة إلى الحدود الهندية قبيل عودتها المقررة إلى بلادها، فيما تعهدت دكا باعتقالها إذا عبرت الحدود.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية ورويترز",
-          "en": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the Indian border ahead of her planned return home, while Dhaka vowed to arrest her if she crosses the border.",
-          "src_en": "Al Jazeera, Sky News Arabia and Reuters"
+          "ar": "أصبحت الإمارات ثاني دولة عالمياً تعتمد دواء «ويلسردلي» لعلاج فئات محددة من مرضى سرطان الثدي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE became the second country globally to approve the drug «ويلسردلي» for treating specific groups of breast cancer patients.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "قدّمت الصين مشروع قانون بشأن الذكاء الاصطناعي إلى أعلى هيئة تشريعية لمراجعته الأولى، وفق وكالة شينخوا.",
+          "ar": "قال مكتب الرئاسة في كوريا الجنوبية، في بيان نقلته رويترز، إنه يجري حالياً السعي لتصدير تقنيات بلاده في مجال الذكاء الاصطناعي إلى الإمارات والسعودية.",
+          "src_ar": "CNBC عربية",
+          "en": "South Korea's presidential office said in a statement carried by Reuters that efforts are under way to export its artificial intelligence technologies to the UAE and Saudi Arabia.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قالت الحكومة الإثيوبية إنها تحترم سيادة دول الجوار وتدعم تسوية الخلافات عبر الحوار والمفاوضات، معتبرة أن أمن المنطقة يتحقق بالتعاون المشترك وأن سلام دول الجوار واستقرارها ضمانة أساسية للتنمية المشتركة.",
+          "src_ar": "الجزيرة",
+          "en": "The Ethiopian government said it respects the sovereignty of neighbouring countries and supports settling disputes through dialogue and negotiations, considering that regional security is achieved through joint cooperation and that neighbours' peace and stability are a fundamental guarantee of shared development.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال القصر الملكي في ماليزيا إن الملك السلطان إبراهيم سمح لجميع وزراء الحكومة بالعودة إلى مهامهم ووافق على اقتراح رئيس الوزراء أنور إبراهيم بإجراء تعديل وزاري محدود.",
           "src_ar": "رويترز",
-          "en": "China submitted a draft AI bill to its top legislature for a first review, Xinhua reported.",
+          "en": "Malaysia's royal palace said King Sultan Ibrahim allowed all government ministers to return to their duties and approved Prime Minister Anwar Ibrahim's proposal for a limited cabinet reshuffle.",
           "src_en": "Reuters"
         },
         {
-          "ar": "يزعم المدعون وجود مؤامرة في تحويل شركة ميغاسبيد رقائق ذكاء اصطناعي إلى الصين.",
-          "src_ar": "غلف نيوز",
-          "en": "Prosecutors allege a conspiracy in Megaspeed's diversion of AI chips to China.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "افتتحت بلدية دبي مجمع الخدمات البيطرية في حتا.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai Municipality opened the Veterinary Services Complex in Hatta.",
-          "src_en": "Emirates Today"
+          "ar": "قال نائب برلماني إن قراصنة اخترقوا أنظمة سامسونغ إلكترونيكس عبر التسلل إلى أحد الموردين.",
+          "src_ar": "رويترز",
+          "en": "An MP said hackers breached Samsung Electronics' systems by infiltrating a vendor.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -42,40 +48,40 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت أسعار النفط مع سعي الولايات المتحدة إلى محادثات مباشرة مع إيران، بما خفف التوترات في الشرق الأوسط.",
-          "src_ar": "رويترز",
-          "en": "Oil prices fell as a US push for direct talks with Iran reduced Middle East tensions.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إنه سيسمح بتمرير مشروع قانون يشدد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي المتقدمة، لكنه لن يوقّعه، معتبرًا أنه قد يضر بالعلاقات مع الصين ويؤثر سلبًا في الأمن القومي الأميركي.",
+          "ar": "بلغ تمويل الصندوق السعودي للتنمية للمشروعات الصغيرة والمتوسطة في مصر 1.1 مليار جنيه.",
           "src_ar": "العربية للأعمال",
-          "en": "US President Donald Trump said he would allow a bill tightening restrictions on China's access to advanced AI chips to pass but would not sign it, saying it could harm relations with China and negatively affect US national security.",
+          "en": "Saudi Fund for Development financing for small and medium-sized enterprises in Egypt amounted to 1.1 billion Egyptian pounds.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "وافقت الجمعية العمومية لبنك دبي الإسلامي على استحواذ البنك على 100% من رأس مال مصرف الإمارات الإسلامي، أي 5.43 مليار سهم من بنك الإمارات دبي الوطني، مقابل إصدار أسهم جديدة في دبي الإسلامي.",
+          "ar": "ارتفعت بورصة قطر في مستهل تعاملات جلسة الاثنين، ولامس المؤشر مستويات 10500 نقطة.",
           "src_ar": "CNBC عربية",
-          "en": "Dubai Islamic Bank's general assembly approved the bank's acquisition of 100% of Emirates Islamic Bank's capital, i.e. 5.43 billion shares from Emirates NBD, in exchange for issuing new shares in Dubai Islamic Bank.",
+          "en": "The Qatar Stock Exchange rose at the start of Monday's session, with the index touching the 10,500-point level.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تراجع الذهب بأكثر من 1% بفعل توقعات رفع الفائدة وقوة الدولار.",
-          "src_ar": "العربية للأعمال",
-          "en": "Gold fell by more than 1% on expectations of interest-rate hikes and a strong dollar.",
-          "src_en": "Al Arabiya Business"
+          "ar": "حققت المؤشرات الكويتية مكاسب طفيفة في مستهل تعاملات الاثنين، مع مواصلة المؤشر الأول التداول أدنى مستويات 9 آلاف نقطة، فيما استقرت الأسواق الإماراتية وسجل مؤشر سوق دبي 6840 نقطة.",
+          "src_ar": "CNBC عربية",
+          "en": "Kuwaiti indices made slight gains at the start of Monday trading, with the Premier index continuing to trade below the 9,000-point level, while UAE markets were stable and Dubai's market index recorded 6,840 points.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ناقش بنك اليابان الأثر التضخمي لضعف الين، بحسب ملخص اجتماع ديسمبر.",
+          "ar": "ارتفع إنتاج المصانع في اليابان في نوفمبر بنسبة 0.2% على أساس شهري.",
           "src_ar": "رويترز",
-          "en": "The Bank of Japan debated the inflationary impact of a weak yen, its December summary showed.",
+          "en": "Japan's factory output rose by 0.2% month-on-month in November.",
           "src_en": "Reuters"
-        },
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
         {
-          "ar": "حصلت شركة الأندلس العقارية على تمويل طويل الأجل بقيمة 80 مليون ريال من البنك الأهلي السعودي، بصيغة تيسير تجاري متوافقة مع الضوابط الشرعية، لمدة 10 سنوات تبدأ بعد فترة سماح تمتد إلى 6 أشهر، لتمويل الاستحواذ على عقار لوجستي قائم.",
-          "src_ar": "العربية للأعمال",
-          "en": "Alandalus Property obtained long-term financing of 80 million riyals from Saudi National Bank, in a Sharia-compliant commercial facilitation format, for 10 years starting after a 6-month grace period, to finance the acquisition of an existing logistics property.",
-          "src_en": "Al Arabiya Business"
+          "ar": "يغيب نجم سبيرز فيكتور ويمبانياما عن مواجهة هوكس بسبب إصابة في الكاحل.",
+          "src_ar": "رويترز",
+          "en": "Spurs star Victor Wembanyama is out of the game against the Hawks with an ankle injury.",
+          "src_en": "Reuters"
         }
       ]
     }
