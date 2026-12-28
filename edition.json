@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-29T02:00",
+  "id": "2026-12-29T03:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أكدت وزارة الخارجية المصرية دعم مصر لحق سوريا في الجولان وضرورة انسحاب إسرائيل منه وفقاً لاتفاق فض الاشتباك لعام 1974، مشيرة إلى أن زيارة وزير الخارجية بدر عبد العاطي إلى سوريا جاءت بطلب من الرئيس عبد الفتاح السيسي وأن الفترة المقبلة ستشهد زيادة في التعاون بين البلدين.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Foreign Ministry affirmed Egypt's support for Syria's right to the Golan and the need for Israel to withdraw from it in accordance with the 1974 disengagement agreement, noting that Foreign Minister Badr Abdelatty's visit to Syria came at the request of President Abdel Fattah El-Sisi and that cooperation between the two countries will increase in the coming period.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أُنقذ 9 أشخاص من أسفل أنقاض عقار منهار في أسيوط، فيما تتواصل جهود البحث عن آخرين.",
-          "src_ar": "العربية مصر",
-          "en": "Nine people were rescued from beneath the rubble of a collapsed building in Asyut, while efforts to search for others continue.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قررت نيابة طلخا الجزئية بمحافظة الدقهلية حبس سائق قطار الإسكندرية – دمياط 4 أيام على ذمة التحقيقات في حادث تصادم القطارين الذي وقع أول أمس وأسفر عن مصرع مساعد سائق وإصابة 8 آخرين، مع إخلاء سبيل سائق قطار دمياط – طنطا ومساعد سائق القطار الأول وعامل التحويلة بمحطة الطويلة.",
-          "src_ar": "العربية مصر",
-          "en": "The Talkha partial prosecution in Dakahlia governorate ordered the driver of the Alexandria–Damietta train detained for 4 days pending investigations into the two-train collision that occurred the day before yesterday and killed an assistant driver and injured 8 others, while releasing the driver of the Damietta–Tanta train, the first train's assistant driver and the switch worker at Al-Tawila station.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أفادت هيئة التجارة البحرية البريطانية بتلقي بلاغ عن تعرض ناقلة لضربة بمقذوف مجهول أثناء خروجها من مضيق هرمز.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "The UK Maritime Trade Operations reported receiving a report that a tanker was hit by an unknown projectile while exiting the Strait of Hormuz.",
-          "src_en": "Sky News Arabia and Al Jazeera"
-        },
-        {
-          "ar": "أعلنت وزارة الصحة الفلسطينية استشهاد فتى برصاص الجيش الإسرائيلي خلال اقتحام طوباس شمال الضفة الغربية واحتجاز جثمانه.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "The Palestinian Health Ministry announced that a boy was killed by Israeli army fire during a raid on Tubas in the northern West Bank and that his body was detained.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "استدعى السودان سفيره من إثيوبيا وأغلق معبر القلابات وسط تصعيد بين الخرطوم وأديس أبابا.",
+          "ar": "أعربت 26 دولة في الاتحاد الأوروبي، في بيان مشترك، عن قلقها إزاء العمل العسكري ضد كوبا.",
           "src_ar": "الجزيرة",
-          "en": "Sudan recalled its ambassador from Ethiopia and closed the Gallabat crossing amid escalation between Khartoum and Addis Ababa.",
+          "en": "26 European Union countries expressed, in a joint statement, their concern over the military action against Cuba.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "يتعين على المتاجر الكبرى في أبوظبي الالتزام بقواعد جديدة تحد من العروض البارزة للأطعمة والمشروبات غير الصحية اعتباراً من 1 يناير 2027.",
-          "src_ar": "جلف نيوز",
-          "en": "Abu Dhabi supermarkets must comply with new rules restricting prominent displays of unhealthy food and drinks from 1 January 2027.",
-          "src_en": "Gulf News"
+          "ar": "نقلت شبكة «سي إن إن» أن جلسة مجلس الأمن بشأن كوبا دُعي إلى عقدها بناءً على طلب الصين وروسيا، وفقاً للبعثة الدائمة لروسيا لدى الأمم المتحدة.",
+          "src_ar": "الجزيرة",
+          "en": "CNN reported that the UN Security Council session on Cuba was called at the request of China and Russia, according to Russia's permanent mission to the United Nations.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "استنكر الديمقراطيون الضربات الجوية الأمريكية على كوبا يوم الاثنين، وتعهدوا بكبح استخدام الرئيس دونالد ترمب القوة عندما يتولون السيطرة على الكونغرس الأسبوع المقبل، عبر التهديد بحجب تمويل العمليات العسكرية وإصدار قرارات لوقفها.",
+          "src_ar": "رويترز العربية",
+          "en": "Democrats condemned the US airstrikes on Cuba on Monday and pledged to curb President Donald Trump's use of force when they take control of Congress next week, by threatening to withhold funding for military operations and passing resolutions to stop them.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن الضربة الأمريكية على كوبا لاقت ترحيباً واسعاً بين المواطنين ذوي الأصول اللاتينية.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said the US strike on Cuba was widely welcomed among citizens of Latino origin.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي يوم الاثنين إن روسيا تستعد لشن هجمات واسعة جديدة على البنية التحتية باستخدام عشرات الصواريخ، قبيل الهدنة الثانية من بين ثلاث هدن اتُّفق عليها خلال الحرب المستمرة منذ ما يقرب من خمس سنوات.",
+          "src_ar": "رويترز العربية",
+          "en": "Ukrainian President Volodymyr Zelensky said on Monday that Russia is preparing to launch new large-scale attacks on infrastructure using dozens of missiles, ahead of the second of three truces agreed during the war that has lasted nearly five years.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أعلنت إدارة الطيران الفيدرالية الأمريكية وقف الرحلات مؤقتاً في مطار ميامي الدولي بسبب حادث أمني.",
+          "src_ar": "الجزيرة",
+          "en": "The US Federal Aviation Administration announced a temporary halt to flights at Miami International Airport due to a security incident.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "اشتكت إثيوبيا السودان إلى مجلس الأمن الدولي، واتهمته بدعم جبهة تيغراي بالسلاح والعتاد.",
+          "src_ar": "الجزيرة",
+          "en": "Ethiopia complained against Sudan to the UN Security Council, accusing it of supporting the Tigray front with weapons and equipment.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,16 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أغلقت مؤشرات وول ستريت على تراجعات جماعية في ختام جلسة الاثنين تحت ضغط أسهم شركات التكنولوجيا، إذ تراجع داو جونز بنحو 0.11% وناسداك بنحو 0.38% ومؤشر S&P 500 بنسبة 0.16%.",
+          "ar": "أوصت وزيرة الطاقة الإسرائيلية الجديدة أوريت فركاش هكوهين بإجراء مراجعة عاجلة لسياسة تصدير الغاز الطبيعي، وسط احتمالات تخصيص كميات أكبر للاستهلاك المحلي مع تنامي احتياجات مراكز بيانات الذكاء الاصطناعي للطاقة، وأكدت وزارة الطاقة أن الاتفاقية مع مصر لن تُلغى، لكنها قد تُعدَّل أو يُعاد التفاوض بشأنها.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Wall Street indices closed broadly lower at the end of Monday's session under pressure from technology stocks, with the Dow Jones falling by about 0.11%, the Nasdaq by about 0.38% and the S&P 500 by 0.16%.",
+          "en": "Israel's new Energy Minister Orit Farkash Hacohen recommended an urgent review of natural gas export policy, amid the possibility of allocating larger quantities for domestic consumption as AI data centres' energy needs grow, and the Energy Ministry confirmed that the agreement with Egypt will not be cancelled, but may be amended or renegotiated.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أظهرت بيانات «فيزا» أن 59% من تحويلات المقيمين في الإمارات تهدف إلى دعم الالتزامات الأسرية والاجتماعية.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Visa data showed that 59% of remittances by UAE residents are intended to support family and social obligations.",
-          "src_en": "Emirates Today"
+          "ar": "رُصدت قبل الضربات العسكرية الأمريكية على كوبا رهانات مثيرة للشبهات نفذها 61 حساباً حديث الإنشاء على منصة «بوليماركت»، بلغت قيمتها نحو 17 ألف دولار مقابل عوائد محتملة تقدر بنحو 143 ألف دولار، وفقاً لتقرير صادر عن شركة التحليلات «بيتينت».",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Suspicious bets were detected before the US military strikes on Cuba, placed by 61 newly created accounts on the Polymarket platform, worth about 17 thousand dollars against potential returns estimated at about 143 thousand dollars, according to a report by the analytics firm Beitent.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تأهل الصربي نوفاك دجوكوفيتش إلى نهائي بطولة الملوك الستة للتنس بفوزه على الألماني ألكسندر زفيريف 2-0، ليواجه الإيطالي لورينتسو موزيتي في النهائي.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Serbia's Novak Djokovic reached the final of the Six Kings Slam tennis tournament by beating Germany's Alexander Zverev 2-0, and will face Italy's Lorenzo Musetti in the final.",
-          "src_en": "beIN Sports"
+          "ar": "رفض المدرب البرتغالي ليوناردو جارديم تدريب شباب الأهلي دبي والأهلي المصري، وفقاً لتقرير صحفي.",
+          "src_ar": "في الجول",
+          "en": "Portuguese coach Leonardo Jardim refused to coach Shabab Al Ahli Dubai and Egypt's Al Ahly, according to a press report.",
+          "src_en": "FilGoal"
         }
       ]
     }
