@@ -1,50 +1,56 @@
 {
-  "id": "2026-12-28T08:00",
+  "id": "2026-12-28T09:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلن مجلس الأمن والدفاع السوداني إثيوبيا دولة معتدية، مؤكدًا امتلاكه الأدلة الكافية لإثبات ذلك.",
+          "ar": "أعادت مصر توزيع مقررات الأسمدة المدعمة، مع إلغاء حصص البساتين والبنجر في الأراضي القديمة.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt redistributed subsidised fertiliser allocations, cancelling the orchard and beet quotas in the old lands.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "أشار الرئيس الأميركي دونالد ترامب إلى تايوان بوصفها جزءًا من الصين في منشور على وسائل التواصل الاجتماعي، بما يتعارض مع السياسة الأميركية القائمة منذ وقت طويل بشأن الجزيرة وبكين، منتقدًا مشروع قانون يهدف إلى منع وصول رقائق الذكاء الاصطناعي.",
+          "src_ar": "CNBC عربية",
+          "en": "US President Donald Trump referred to Taiwan as part of China in a social media post, contrary to long-standing US policy on the island and Beijing, criticising a bill aimed at blocking access to AI chips.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قال أمين عام مجلس الأمن القومي في تايوان إن تايوان دولة ديمقراطية وتظل ملتزمة تمامًا بالدفاع عن نفسها، وإنها ستواصل العمل لتأمين سلاسل التوريد لضمان السلام على مستوى العالم.",
           "src_ar": "الجزيرة",
-          "en": "Sudan's Security and Defence Council declared Ethiopia an aggressor state, saying it has sufficient evidence to prove this.",
+          "en": "Taiwan's National Security Council secretary-general said Taiwan is a democratic country and remains fully committed to defending itself, and will continue working to secure supply chains to ensure global peace.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "اتهم السودان إثيوبيا بإسناد هجوم لقوات الدعم السريع على حدوده، متحدثًا عن 5 آلاف مقاتل.",
+          "ar": "نفى الجيش الإسرائيلي تنفيذ ضربات تسببت في حريق كبير قرب بيروت.",
+          "src_ar": "رويترز",
+          "en": "Israel's military denied carrying out strikes that caused a large fire near Beirut.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال وزير الخارجية الروسي، وفق وكالة تاس، إن روسيا لن توافق على وقف إطلاق نار دائم.",
           "src_ar": "الجزيرة",
-          "en": "Sudan accused Ethiopia of supporting a Rapid Support Forces attack on its border, speaking of 5,000 fighters.",
+          "en": "Russia's foreign minister said, according to TASS, that Russia will not agree to a permanent ceasefire.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت سلطات سنغافورة إنها وجهت اتهامات إلى 5 أشخاص و7 شركات، بينها شركة ميغاسبيد، بالتورط في تهريب رقائق إنفيديا المتطورة إلى الصين.",
-          "src_ar": "الجزيرة",
-          "en": "Singapore authorities said they charged 5 people and 7 companies, including Megaspeed, over involvement in smuggling advanced Nvidia chips to China.",
-          "src_en": "Al Jazeera"
+          "ar": "قال رئيس الوزراء الماليزي أنور إبراهيم إنه سيلتقي بملك البلاد في خضم أزمة سياسية لا يزال من غير الواضح فيها مدى الدعم الذي يحظى به من أحد شركاء التحالف، حتى بعد تراجع هذه الجهة عن خططها لسحب وزرائها من الحكومة.",
+          "src_ar": "رويترز العربية",
+          "en": "Malaysian Prime Minister Anwar Ibrahim said he will meet the country's king amid a political crisis in which the extent of support he enjoys from a coalition partner remains unclear, even after that partner backed away from plans to withdraw its ministers from the government.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "غادرت زعيمة رابطة عوامي الشيخة حسينة مدينة كولكاتا عائدة إلى بنغلاديش.",
+          "ar": "احتُجز مشتبه به واحد فيما يحقق المحققون في ملابسات إطلاق نار أدى إلى نقل ستة أشخاص إلى المستشفى في معبد للسيخ في كاليفورنيا.",
           "src_ar": "غلف نيوز",
-          "en": "Awami League leader Sheikh Hasina departed Kolkata to return to Bangladesh.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "شهدت مدينة كولكاتا الهندية على الحدود مع بنغلاديش استنفارًا أمنيًا قبيل عودة مرتقبة لرئيسة وزراء بنغلاديش المخلوعة الشيخة حسينة إلى بلادها.",
-          "src_ar": "الجزيرة",
-          "en": "The Indian city of Kolkata, on the border with Bangladesh, saw a security alert ahead of the expected return of ousted Bangladeshi prime minister Sheikh Hasina to her country.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "توقعت الأرصاد هطول أمطار وغبارًا مثارًا ورياحًا تصل سرعتها إلى 40 كيلومترًا في الساعة في يوم رأس السنة.",
-          "src_ar": "غلف نيوز",
-          "en": "Rain, blowing dust and winds of up to 40 km/h are forecast for New Year's Day.",
+          "en": "One suspect has been detained as investigators examine the circumstances of a shooting that left six people hospitalised at a Sikh temple in California.",
           "src_en": "Gulf News"
         }
       ]
@@ -54,34 +60,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفع إنتاج المصانع اليابانية 0.2% في نوفمبر مقارنة بالشهر السابق، مقابل متوسط توقعات السوق بارتفاع 1.2%، وفق بيانات حكومية، فيما توقعت الشركات الصناعية ارتفاع الإنتاج المعدل 2.4% في ديسمبر و13.6% في يناير.",
-          "src_ar": "CNBC عربية ورويترز العربية",
-          "en": "Japanese factory output rose 0.2% in November from the previous month, against market expectations of a 1.2% rise, according to government data, while industrial companies surveyed expected adjusted output to rise 2.4% in December and 13.6% in January.",
-          "src_en": "CNBC Arabia and Reuters Arabic"
-        },
-        {
-          "ar": "أظهر استطلاع لغرفة التجارة الأميركية شمل 751 مالكًا لشركات صغيرة أن 33% من الشركات الصغيرة الأميركية المستخدمة للذكاء الاصطناعي تخطط لزيادة التوظيف، وأن 23% منها زادت التوظيف خلال عام مقابل 9% من الشركات التي لا تستخدمه، فيما زاد 34% من مستخدمي الذكاء الاصطناعي أجور موظفيهم مقابل 19% من غير المستخدمين.",
+          "ar": "تراجعت أسعار الغاز في أوروبا واستقرت في آسيا قرب أدنى مستوياتها في 4 أشهر.",
           "src_ar": "CNBC عربية",
-          "en": "A US Chamber of Commerce survey of 751 small business owners showed 33% of US small businesses using AI plan to increase hiring, 23% of them increased hiring over a year compared with 9% of non-users, and 34% of AI users raised employee wages compared with 19% of non-users.",
+          "en": "Gas prices fell in Europe and were steady in Asia near their lowest levels in 4 months.",
           "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+        },
         {
-          "ar": "استُبعد ليبرون جيمس بسبب إصابة في الظهر، فيما يحل فيلادلفيا سفنتي سيكسرز ضيفًا على لوس أنجلوس كليبرز.",
+          "ar": "يتجه اليورو نحو أسوأ عام له منذ 2015، فيما يخضع الين لمراقبة احتمال التدخل.",
           "src_ar": "رويترز",
-          "en": "LeBron James was ruled out with a back injury as the 76ers visit the Clippers.",
+          "en": "The euro is set for its worst year since 2015, while the yen is on intervention watch.",
           "src_en": "Reuters"
         },
         {
-          "ar": "من المتوقع أن يبدأ دانيال جونز مجددًا أساسيًا مع أتلانتا فالكونز أمام نيو أورليانز سينتس.",
-          "src_ar": "رويترز",
-          "en": "Daniel Jones is expected to start again for the Falcons against the Saints.",
-          "src_en": "Reuters"
+          "ar": "قال نائب في البرلمان الكوري الجنوبي، نقلًا عن وكالة الأمن السيبراني الحكومية، إن اختراق أحد موردي شركة سامسونغ إلكترونيكس أدى إلى اختراق أنظمة الحوسبة السحابية لشركة تصنيع الرقائق وتسريب معلومات شخصية لموظفين.",
+          "src_ar": "CNBC عربية",
+          "en": "A South Korean lawmaker said, citing the government cybersecurity agency, that a hack of a Samsung Electronics supplier breached the chipmaker's cloud computing systems and leaked employees' personal information.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
