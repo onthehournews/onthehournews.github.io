@@ -1,44 +1,56 @@
 {
-  "id": "2026-12-28T11:00",
+  "id": "2026-12-28T12:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أصبحت الإمارات ثاني دولة عالمياً تعتمد دواء «ويلسردلي» لعلاج فئات محددة من مرضى سرطان الثدي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE became the second country globally to approve the drug «ويلسردلي» for treating specific groups of breast cancer patients.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال مكتب الرئاسة في كوريا الجنوبية، في بيان نقلته رويترز، إنه يجري حالياً السعي لتصدير تقنيات بلاده في مجال الذكاء الاصطناعي إلى الإمارات والسعودية.",
-          "src_ar": "CNBC عربية",
-          "en": "South Korea's presidential office said in a statement carried by Reuters that efforts are under way to export its artificial intelligence technologies to the UAE and Saudi Arabia.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قالت الحكومة الإثيوبية إنها تحترم سيادة دول الجوار وتدعم تسوية الخلافات عبر الحوار والمفاوضات، معتبرة أن أمن المنطقة يتحقق بالتعاون المشترك وأن سلام دول الجوار واستقرارها ضمانة أساسية للتنمية المشتركة.",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن الجيش الأمريكي شن بتوجيه منه هجوماً دقيقاً على كوبا للقضاء على برنامجها الهجومي للمسيرات والصواريخ، وإن الضربة كانت ناجحة تماماً ودمرت جميع الأسلحة الهجومية، مشيراً إلى أن النظام الكوبي حصل على أسلحة هجومية من روسيا وإيران والصين، وأن واشنطن ستنظر في تغيير النظام فيها.",
           "src_ar": "الجزيرة",
-          "en": "The Ethiopian government said it respects the sovereignty of neighbouring countries and supports settling disputes through dialogue and negotiations, considering that regional security is achieved through joint cooperation and that neighbours' peace and stability are a fundamental guarantee of shared development.",
+          "en": "US President Donald Trump said the US military, at his direction, launched a precise attack on Cuba to eliminate its offensive drone and missile programme, and that the strike was completely successful and destroyed all the offensive weapons, noting that the Cuban regime obtained offensive weapons from Russia, Iran and China, and that Washington will consider regime change there.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال القصر الملكي في ماليزيا إن الملك السلطان إبراهيم سمح لجميع وزراء الحكومة بالعودة إلى مهامهم ووافق على اقتراح رئيس الوزراء أنور إبراهيم بإجراء تعديل وزاري محدود.",
+          "ar": "قال وزير الحرب الأمريكي إن الضربات الدقيقة على حوض سفن تابع للبحرية في العاصمة الكوبية هافانا دمرت أسلحة هجومية كانت تهدد الولايات المتحدة، وإن واشنطن لن تتهاون مع وجود أسلحة قادرة على ضرب شواطئها وأراضيها.",
+          "src_ar": "الجزيرة",
+          "en": "The US Secretary of War said precise strikes on a naval shipyard in the Cuban capital Havana destroyed offensive weapons that threatened the United States, and that Washington will not tolerate weapons capable of hitting its shores and territory.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "توعد الرئيس الأمريكي دونالد ترمب كوبا بهجوم أقوى إذا ردت على الضربة الأمريكية الدقيقة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "US President Donald Trump threatened Cuba with a stronger attack if it responds to the precise US strike.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال هيغسيث إن كوبا كانت تعمل سراً للحصول على طائرات مسيرة هجومية وتجميعها وتخزينها واختبارها.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Hegseth said Cuba was secretly working to obtain, assemble, store and test offensive drones.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "ندد المتحدث باسم وزارة الخارجية الإيرانية إسماعيل بقائي بما وصفه بالعدوان العسكري الأمريكي على كوبا، بعد أن أعلنت الولايات المتحدة تنفيذ ضربة على كوبا حليفة إيران.",
           "src_ar": "رويترز",
-          "en": "Malaysia's royal palace said King Sultan Ibrahim allowed all government ministers to return to their duties and approved Prime Minister Anwar Ibrahim's proposal for a limited cabinet reshuffle.",
+          "en": "Iranian Foreign Ministry spokesman Esmail Baghaei condemned what he described as US military aggression against Cuba, after the United States announced it had carried out a strike on Cuba, an ally of Iran.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قال نائب برلماني إن قراصنة اخترقوا أنظمة سامسونغ إلكترونيكس عبر التسلل إلى أحد الموردين.",
+          "ar": "وصف الرئيس الأمريكي دونالد ترمب تايوان بأنها جزء من الصين في منشور على وسائل التواصل الاجتماعي.",
           "src_ar": "رويترز",
-          "en": "An MP said hackers breached Samsung Electronics' systems by infiltrating a vendor.",
+          "en": "US President Donald Trump called Taiwan part of China in a social media post.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال ممثل ادعاء في بنجلادش إن داكا ستنفذ حكم الإعدام الصادر بحق رئيسة الوزراء السابقة الشيخة حسينة إذا عبرت إلى بلادها من الهند المجاورة، عقب وصولها إلى الحدود بين البلدين.",
+          "src_ar": "رويترز",
+          "en": "A prosecutor in Bangladesh said Dhaka will carry out the death sentence against former Prime Minister Sheikh Hasina if she crosses into her country from neighbouring India, after her arrival at the border between the two countries.",
           "src_en": "Reuters"
         }
       ]
@@ -48,28 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بلغ تمويل الصندوق السعودي للتنمية للمشروعات الصغيرة والمتوسطة في مصر 1.1 مليار جنيه.",
+          "ar": "ارتفعت ملكية المستثمرين السعوديين في «تداول» بواقع 14.2 مليار دولار خلال أسبوع.",
           "src_ar": "العربية للأعمال",
-          "en": "Saudi Fund for Development financing for small and medium-sized enterprises in Egypt amounted to 1.1 billion Egyptian pounds.",
+          "en": "Saudi investors' ownership in Tadawul rose by 14.2 billion dollars over a week.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ارتفعت بورصة قطر في مستهل تعاملات جلسة الاثنين، ولامس المؤشر مستويات 10500 نقطة.",
-          "src_ar": "CNBC عربية",
-          "en": "The Qatar Stock Exchange rose at the start of Monday's session, with the index touching the 10,500-point level.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "حققت المؤشرات الكويتية مكاسب طفيفة في مستهل تعاملات الاثنين، مع مواصلة المؤشر الأول التداول أدنى مستويات 9 آلاف نقطة، فيما استقرت الأسواق الإماراتية وسجل مؤشر سوق دبي 6840 نقطة.",
-          "src_ar": "CNBC عربية",
-          "en": "Kuwaiti indices made slight gains at the start of Monday trading, with the Premier index continuing to trade below the 9,000-point level, while UAE markets were stable and Dubai's market index recorded 6,840 points.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "ارتفع إنتاج المصانع في اليابان في نوفمبر بنسبة 0.2% على أساس شهري.",
-          "src_ar": "رويترز",
-          "en": "Japan's factory output rose by 0.2% month-on-month in November.",
-          "src_en": "Reuters"
+          "ar": "تفاقمت خسائر بيتكوين إلى 4% قرب مستويات 48 ألف دولار.",
+          "src_ar": "العربية للأعمال",
+          "en": "Bitcoin losses deepened to 4% near the 48,000-dollar level.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يغيب نجم سبيرز فيكتور ويمبانياما عن مواجهة هوكس بسبب إصابة في الكاحل.",
+          "ar": "من المتوقع أن يبدأ دانيال جونز مجدداً مع فالكونز أمام سينتس.",
           "src_ar": "رويترز",
-          "en": "Spurs star Victor Wembanyama is out of the game against the Hawks with an ankle injury.",
+          "en": "Daniel Jones is expected to start again for the Falcons against the Saints.",
           "src_en": "Reuters"
         }
       ]
