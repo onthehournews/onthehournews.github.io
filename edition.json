@@ -1,21 +1,33 @@
 {
-  "id": "2026-12-28T06:00",
+  "id": "2026-12-28T07:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال النائب عن حزب الله إبراهيم الموسوي إن تفاعل مواد كيميائية في معمل أدى إلى اندلاع النيران وحصول انفجارات في حي ماضي بالضاحية الجنوبية لبيروت، وإن ما حدث ليس ناجمًا عن غارات أو اعتداءات إسرائيلية.",
-          "src_ar": "الجزيرة - عاجل وسكاي نيوز عربية-عاجل",
-          "en": "Hezbollah MP Ibrahim Mousawi said a chemical reaction in a factory led to fires and explosions in the Hay Madi neighbourhood of Beirut's southern suburbs, and that what happened was not caused by Israeli raids or attacks.",
-          "src_en": "Al Jazeera Breaking and Sky News Arabia Breaking"
+          "ar": "قال الدفاع المدني اللبناني إن إصابات بحالات اختناق وقعت جراء حريق شب أسفل مبنى بالضاحية الجنوبية لبيروت، وإن فرق الإطفاء تواصل عملها لتبريد الموقع.",
+          "src_ar": "الجزيرة",
+          "en": "Lebanon's Civil Defence said suffocation injuries occurred as a result of a fire that broke out beneath a building in Beirut's southern suburbs, and that firefighting teams are continuing their work to cool the site.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "استدعى السودان سفيره من إثيوبيا وأغلق معبر القلابات، في تصعيد بين الخرطوم وأديس أبابا.",
+          "src_ar": "الجزيرة",
+          "en": "Sudan recalled its ambassador from Ethiopia and closed the Gallabat crossing, in an escalation between Khartoum and Addis Ababa.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "استقال وزير التعليم الياباني يوشيهيرو سيكي، الذي تعرض لانتقادات شديدة على مدى أشهر بسبب أنشطته لجمع التبرعات السياسية، ليصبح ثاني وزير يغادر حكومة رئيسة الوزراء ساناي تاكايتشي.",
+          "src_ar": "CNBC عربية",
+          "en": "Japanese Education Minister Yoshihiro Seki, who faced severe criticism for months over his political fundraising activities, resigned, becoming the second minister to leave Prime Minister Sanae Takaichi's government.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -24,10 +36,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أضاف قطاع التصنيع الأميركي 13 ألف وظيفة في شهر نوفمبر، ليصل إجمالي عدد العاملين في القطاع إلى 12.69 مليون شخص، وهو أعلى مستوى له منذ نوفمبر 2024، وفق مكتب إحصاءات العمل الأميركي.",
+          "ar": "هبط الذهب بنحو 1% في المعاملات الفورية إلى 3604.13 دولار للأونصة.",
           "src_ar": "CNBC عربية",
-          "en": "The US manufacturing sector added 13,000 jobs in November, bringing total employment in the sector to 12.69 million people, its highest level since November 2024, according to the US Bureau of Labor Statistics.",
+          "en": "Gold fell by about 1% in spot trading to 3604.13 dollars per ounce.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أعلنت شركة جوجل ديبمايند المملوكة لألفابت أنها بدأت في تطبيق إجراءات وقائية على أحدث نماذجها من مساعد الذكاء الاصطناعي جيميناي، وهما كاربون ونيون، بهدف منع استخدام جيميناي في كسر أنظمة تشفير شائعة الاستخدام.",
+          "src_ar": "رويترز العربية",
+          "en": "Alphabet's Google DeepMind announced it has begun applying safeguards to its latest Gemini AI assistant models, Carbon and Neon, aimed at preventing Gemini from being used to break commonly used encryption systems.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
