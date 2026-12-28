@@ -1,33 +1,51 @@
 {
-  "id": "2026-12-28T07:00",
+  "id": "2026-12-28T08:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الدفاع المدني اللبناني إن إصابات بحالات اختناق وقعت جراء حريق شب أسفل مبنى بالضاحية الجنوبية لبيروت، وإن فرق الإطفاء تواصل عملها لتبريد الموقع.",
+          "ar": "أعلن مجلس الأمن والدفاع السوداني إثيوبيا دولة معتدية، مؤكدًا امتلاكه الأدلة الكافية لإثبات ذلك.",
           "src_ar": "الجزيرة",
-          "en": "Lebanon's Civil Defence said suffocation injuries occurred as a result of a fire that broke out beneath a building in Beirut's southern suburbs, and that firefighting teams are continuing their work to cool the site.",
+          "en": "Sudan's Security and Defence Council declared Ethiopia an aggressor state, saying it has sufficient evidence to prove this.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "استدعى السودان سفيره من إثيوبيا وأغلق معبر القلابات، في تصعيد بين الخرطوم وأديس أبابا.",
+          "ar": "اتهم السودان إثيوبيا بإسناد هجوم لقوات الدعم السريع على حدوده، متحدثًا عن 5 آلاف مقاتل.",
           "src_ar": "الجزيرة",
-          "en": "Sudan recalled its ambassador from Ethiopia and closed the Gallabat crossing, in an escalation between Khartoum and Addis Ababa.",
+          "en": "Sudan accused Ethiopia of supporting a Rapid Support Forces attack on its border, speaking of 5,000 fighters.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "استقال وزير التعليم الياباني يوشيهيرو سيكي، الذي تعرض لانتقادات شديدة على مدى أشهر بسبب أنشطته لجمع التبرعات السياسية، ليصبح ثاني وزير يغادر حكومة رئيسة الوزراء ساناي تاكايتشي.",
-          "src_ar": "CNBC عربية",
-          "en": "Japanese Education Minister Yoshihiro Seki, who faced severe criticism for months over his political fundraising activities, resigned, becoming the second minister to leave Prime Minister Sanae Takaichi's government.",
-          "src_en": "CNBC Arabia"
+          "ar": "قالت سلطات سنغافورة إنها وجهت اتهامات إلى 5 أشخاص و7 شركات، بينها شركة ميغاسبيد، بالتورط في تهريب رقائق إنفيديا المتطورة إلى الصين.",
+          "src_ar": "الجزيرة",
+          "en": "Singapore authorities said they charged 5 people and 7 companies, including Megaspeed, over involvement in smuggling advanced Nvidia chips to China.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "غادرت زعيمة رابطة عوامي الشيخة حسينة مدينة كولكاتا عائدة إلى بنغلاديش.",
+          "src_ar": "غلف نيوز",
+          "en": "Awami League leader Sheikh Hasina departed Kolkata to return to Bangladesh.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "شهدت مدينة كولكاتا الهندية على الحدود مع بنغلاديش استنفارًا أمنيًا قبيل عودة مرتقبة لرئيسة وزراء بنغلاديش المخلوعة الشيخة حسينة إلى بلادها.",
+          "src_ar": "الجزيرة",
+          "en": "The Indian city of Kolkata, on the border with Bangladesh, saw a security alert ahead of the expected return of ousted Bangladeshi prime minister Sheikh Hasina to her country.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "توقعت الأرصاد هطول أمطار وغبارًا مثارًا ورياحًا تصل سرعتها إلى 40 كيلومترًا في الساعة في يوم رأس السنة.",
+          "src_ar": "غلف نيوز",
+          "en": "Rain, blowing dust and winds of up to 40 km/h are forecast for New Year's Day.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -36,16 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "هبط الذهب بنحو 1% في المعاملات الفورية إلى 3604.13 دولار للأونصة.",
-          "src_ar": "CNBC عربية",
-          "en": "Gold fell by about 1% in spot trading to 3604.13 dollars per ounce.",
-          "src_en": "CNBC Arabia"
+          "ar": "ارتفع إنتاج المصانع اليابانية 0.2% في نوفمبر مقارنة بالشهر السابق، مقابل متوسط توقعات السوق بارتفاع 1.2%، وفق بيانات حكومية، فيما توقعت الشركات الصناعية ارتفاع الإنتاج المعدل 2.4% في ديسمبر و13.6% في يناير.",
+          "src_ar": "CNBC عربية ورويترز العربية",
+          "en": "Japanese factory output rose 0.2% in November from the previous month, against market expectations of a 1.2% rise, according to government data, while industrial companies surveyed expected adjusted output to rise 2.4% in December and 13.6% in January.",
+          "src_en": "CNBC Arabia and Reuters Arabic"
         },
         {
-          "ar": "أعلنت شركة جوجل ديبمايند المملوكة لألفابت أنها بدأت في تطبيق إجراءات وقائية على أحدث نماذجها من مساعد الذكاء الاصطناعي جيميناي، وهما كاربون ونيون، بهدف منع استخدام جيميناي في كسر أنظمة تشفير شائعة الاستخدام.",
-          "src_ar": "رويترز العربية",
-          "en": "Alphabet's Google DeepMind announced it has begun applying safeguards to its latest Gemini AI assistant models, Carbon and Neon, aimed at preventing Gemini from being used to break commonly used encryption systems.",
-          "src_en": "Reuters Arabic"
+          "ar": "أظهر استطلاع لغرفة التجارة الأميركية شمل 751 مالكًا لشركات صغيرة أن 33% من الشركات الصغيرة الأميركية المستخدمة للذكاء الاصطناعي تخطط لزيادة التوظيف، وأن 23% منها زادت التوظيف خلال عام مقابل 9% من الشركات التي لا تستخدمه، فيما زاد 34% من مستخدمي الذكاء الاصطناعي أجور موظفيهم مقابل 19% من غير المستخدمين.",
+          "src_ar": "CNBC عربية",
+          "en": "A US Chamber of Commerce survey of 751 small business owners showed 33% of US small businesses using AI plan to increase hiring, 23% of them increased hiring over a year compared with 9% of non-users, and 34% of AI users raised employee wages compared with 19% of non-users.",
+          "src_en": "CNBC Arabia"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "استُبعد ليبرون جيمس بسبب إصابة في الظهر، فيما يحل فيلادلفيا سفنتي سيكسرز ضيفًا على لوس أنجلوس كليبرز.",
+          "src_ar": "رويترز",
+          "en": "LeBron James was ruled out with a back injury as the 76ers visit the Clippers.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "من المتوقع أن يبدأ دانيال جونز مجددًا أساسيًا مع أتلانتا فالكونز أمام نيو أورليانز سينتس.",
+          "src_ar": "رويترز",
+          "en": "Daniel Jones is expected to start again for the Falcons against the Saints.",
+          "src_en": "Reuters"
         }
       ]
     }
