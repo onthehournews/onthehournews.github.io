@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-28T04:00",
+  "id": "2026-12-28T05:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أفادت ثلاثة مصادر بأن ثلاث غارات إسرائيلية استهدفت الضاحية الجنوبية لبيروت، معقل جماعة حزب الله.",
-          "src_ar": "سكاي نيوز عربية والجزيرة ورويترز العربية",
-          "en": "Three sources reported that three Israeli raids targeted Beirut's southern suburbs, the stronghold of Hezbollah.",
-          "src_en": "Sky News Arabia, Al Jazeera and Reuters Arabic"
+          "ar": "قال مصدر أمني لبناني إن المعاينة الأولية للانفجار في الضاحية الجنوبية لبيروت تستبعد فرضية تنفيذ اغتيال.",
+          "src_ar": "الجزيرة",
+          "en": "A Lebanese security source said the initial inspection of the explosion in Beirut's southern suburbs excludes the hypothesis that an assassination was carried out.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقلت القناة 12 الإسرائيلية عن مصدر بالجيش أن الجيش الإسرائيلي لم يشن أي غارة على بيروت الليلة.",
+          "ar": "أفاد مراسل سكاي نيوز عربية بنزوح عائلات من الضاحية الجنوبية لبيروت.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Israel's Channel 12 quoted an army source as saying the Israeli army had not launched any raid on Beirut tonight.",
+          "en": "Sky News Arabia's correspondent reported families fleeing Beirut's southern suburbs.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال وزير الصحة المصري الدكتور خالد عبد الغفار إنه لم يتم رصد دخول حالات إلى المستشفيات بسبب المتحور الجديد لكورونا.",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Health Minister Dr Khaled Abdel Ghaffar said no hospital admissions due to the new coronavirus variant had been recorded.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "رفضت دول تحالف الساحل التحركات الأوروبية للحوار معها، واتهمت فرنسا بدعم زعزعة الاستقرار.",
+          "src_ar": "الجزيرة",
+          "en": "The Sahel Alliance states rejected European moves for dialogue with them and accused France of supporting destabilisation.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تحدث الرئيس الأميركي دونالد ترامب عن فرصة لـ«تحرير كوبا»، وحذّر إيران من «مسار بالغ الخطورة».",
+          "ar": "افتتحت بلدية دبي «مجمع الخدمات البيطرية في حتا».",
           "src_ar": "الإمارات اليوم",
-          "en": "US President Donald Trump spoke of a chance to \"liberate Cuba\" and warned Iran of an \"extremely dangerous path\".",
+          "en": "Dubai Municipality opened the Veterinary Services Complex in Hatta.",
           "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال التحالف إن مزاعم الحوثيين بشأن استهداف القصر الجمهوري في صنعاء مضللة، مؤكدًا استمرار سياسته في تنفيذ الاستهدافات العسكرية المشروعة في اليمن.",
-          "src_ar": "الجزيرة",
-          "en": "The Coalition said Houthi claims about targeting the Republican Palace in Sanaa were misleading, affirming its continued policy of carrying out legitimate military targeting in Yemen.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال وزير خارجية كوبا برونو رودريغيز إن الولايات المتحدة تهدد بلاده باستمرار بمهاجمتها واغتيال قادتها وإلحاق المزيد من الأذى بشعبها.",
-          "src_ar": "الجزيرة",
-          "en": "Cuba's Foreign Minister Bruno Rodríguez said the United States constantly threatens to attack his country, assassinate its leaders and inflict more harm on its people.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,34 +42,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "لم تشهد العقود الآجلة لمؤشرات الأسهم الأميركية تغيرًا يُذكر خلال تعاملات مساء الأحد 27 ديسمبر، قبيل بدء أسبوع التداول الأخير في العام، إذ هبطت عقود داو جونز 50 نقطة أو بنحو 0.1%، وانخفضت عقود ستاندرد آند بورز 500 بنسبة 0.11%، وتراجعت عقود ناسداك 100 بنسبة 0.26%.",
+          "ar": "انخفضت العقود الآجلة لخام برنت 0.9 دولار إلى 89.9 دولار للبرميل، وسط أنباء عن عودة مباحثات السلام بين الولايات المتحدة وإيران.",
           "src_ar": "CNBC عربية",
-          "en": "US stock-index futures were little changed in Sunday evening trading on 27 December, ahead of the year's final trading week, with Dow Jones futures down 50 points or about 0.1%, S&P 500 futures down 0.11% and Nasdaq 100 futures down 0.26%.",
+          "en": "Brent crude futures fell by 0.9 dollars to 89.9 dollars per barrel, amid reports of a return of peace talks between the United States and Iran.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أوقفت دائرة الأراضي والأملاك في دبي 106 مكاتب عقارية لمخالفة اشتراطات الإعلانات، ووجّهت 1228 إنذارًا.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai's Land Department suspended 106 real-estate offices for violating advertising requirements and issued 1228 warnings.",
-          "src_en": "Emirates Today"
+          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الاثنين على تراجع بنحو 0.31%.",
+          "src_ar": "CNBC عربية",
+          "en": "Japan's Nikkei index opened Monday trading down by about 0.31%.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "طال هجوم سيبراني بيئات تشغيل لدى شركة «ميسترال» الفرنسية.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "A cyberattack hit operating environments at France's Mistral.",
-          "src_en": "Asharq Bloomberg Egypt"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "قال ميلسون، لاعب الجزيرة، إن فريقه لا ينشغل بالمنافسين ويريد الفوز بكل البطولات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Al Jazira's Milson said his team is not preoccupied with rivals and wants to win all championships.",
-          "src_en": "Emirates Today"
+          "ar": "تعرض بنك أكسيس، ثالث أكبر بنك خاص في الهند والذي يضم 54 مليون عميل، لحادثة تتعلق بالأمن السيبراني، وقال البنك إنه اتخذ تدابير احترازية فورية وإن الخدمات المصرفية الرقمية وخدمات الدفع لم تتأثر، فيما تجرى تحقيقات في الواقعة ولم يكشف البنك بعد عما إذا كانت بيانات العملاء قد تعرضت للاختراق.",
+          "src_ar": "CNBC عربية",
+          "en": "Axis Bank, India's third-largest private bank with 54 million customers, suffered a cybersecurity incident; the bank said it took immediate precautionary measures and that digital banking and payment services were unaffected, while investigations are under way and it has not yet disclosed whether customer data was breached.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
