@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-28T19:00",
+  "id": "2026-12-28T20:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلن وزير الخارجية الكوبي برونو رودريجيز قطع العلاقات الدبلوماسية مع حكومة الولايات المتحدة بعد ضربات أميركية لعدة أهداف في العاصمة الكوبية هافانا.",
+          "ar": "التقى وزير الخارجية المصري بدر عبد العاطي الرئيس السوري أحمد الشرع يوم الاثنين في دمشق خلال زيارة رسمية بتكليف من الرئيس عبد الفتاح السيسي، ونقل إليه تحيات السيسي مؤكداً حرص مصر على تطوير العلاقات الثنائية ودعمها لسيادة سوريا ووحدتها واستقرارها، مع إدانة الانتهاكات الإسرائيلية للسيادة السورية.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Foreign Minister Badr Abdel Aaty met Syrian President Ahmed al-Sharaa on Monday in Damascus during an official visit commissioned by President Abdel Fattah el-Sisi, conveying el-Sisi's greetings and affirming Egypt's keenness to develop bilateral relations and its support for Syria's sovereignty, unity and stability, while condemning Israeli violations of Syrian sovereignty.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "أُلغي كارت الجوازات الورقي للمسافرين المصريين في 13 مطاراً دولياً، في خطوة تستهدف تيسير الإجراءات ومنع التكدس.",
+          "src_ar": "العربية مصر",
+          "en": "The paper passport card for Egyptian travellers has been abolished at 13 international airports, in a move aimed at easing procedures and preventing congestion.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن وزير الخارجية ماركو روبيو لديه محادثات «هامة» مقررة يوم الاثنين وغداً الثلاثاء مع مسؤولين كوبيين كبار، محذراً من احتمال اتخاذ إجراءات عسكرية إضافية إذا لم تقدم هافانا «الإجابات الصحيحة».",
+          "src_ar": "رويترز العربية",
+          "en": "US President Donald Trump said Secretary of State Marco Rubio has \"important\" talks scheduled on Monday and Tuesday with senior Cuban officials, warning of possible additional military action if Havana does not provide the \"right answers\".",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "حث رئيس هيئة الأركان المشتركة الأمريكية الجيش الكوبي على عدم التصعيد، وقال إن القوات الأمريكية تواصل انتشارها تحسباً لأي اعتداء تقوم به كوبا، وإن هدف العملية تدمير قدرات كوبا في مجال المسيرات والدفاع عن قاعدة غوانتانامو.",
+          "src_ar": "الجزيرة",
+          "en": "The chairman of the US Joint Chiefs of Staff urged the Cuban army not to escalate, said US forces continue their deployment in anticipation of any Cuban attack, and said the operation's goal is to destroy Cuba's drone capabilities and defend the Guantanamo base.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حذر الرئيس الأمريكي دونالد ترامب كوبا من أن أي رد سيُقابل بهجوم لا مثيل له.",
           "src_ar": "CNBC عربية",
-          "en": "Cuban Foreign Minister Bruno Rodriguez announced the severing of diplomatic relations with the United States government after US strikes on several targets in the Cuban capital Havana.",
+          "en": "US President Donald Trump warned Cuba that any response would be met with an unprecedented attack.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب يوم الاثنين إن هناك احتمالاً للمزيد من الضربات على كوبا.",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب يوم الاثنين إن الولايات المتحدة لم ترصد أي نشاط في بيكاكس ماونتن بإيران، وهو موقع منشأة محصنة في أعماق الأرض بالقرب من أحد المواقع النووية الرئيسية في طهران.",
           "src_ar": "رويترز العربية",
-          "en": "US President Donald Trump said on Monday there is a possibility of more strikes on Cuba.",
+          "en": "US President Donald Trump said on Monday that the United States has not detected any activity at Pickaxe Mountain in Iran, the site of a deeply buried fortified facility near one of Tehran's main nuclear sites.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الهجمات على كوبا حققت نجاحاً كاملاً.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "US President Donald Trump said the attacks on Cuba achieved complete success.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "ذكر مكتب رئيسة الوزراء الإيطالية جورجا ميلوني يوم الاثنين أن روما تتابع عن كثب التطورات في كوبا، وستعمل مع شركائها الأوروبيين ودول مجموعة السبع لتجنب أي عمليات عسكرية إضافية أو تصعيد خطير.",
-          "src_ar": "رويترز العربية",
-          "en": "The office of Italian Prime Minister Giorgia Meloni said on Monday that Rome is closely following developments in Cuba and will work with its European partners and G7 countries to avoid any additional military operations or dangerous escalation.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "قال متحدث باسم حزب العدالة والتنمية الحاكم في تركيا بزعامة الرئيس رجب طيب أردوغان يوم الاثنين إن أنقرة تعارض الهجمات الأمريكية على كوبا، مؤكداً أنه لا ينبغي أن تتعرض أي دولة لهجوم من دولة أخرى بهدف تغيير نظام الحكم فيها.",
-          "src_ar": "رويترز العربية",
-          "en": "A spokesman for Turkey's ruling AK Party led by President Recep Tayyip Erdogan said on Monday that Ankara opposes the US attacks on Cuba, affirming that no country should be attacked by another country with the aim of changing its regime.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أصدر الشيخ محمد بن راشد آل مكتوم مرسوماً بشأن فض منازعات الكيانات العائلية في دبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Sheikh Mohammed bin Rashid Al Maktoum issued a decree on resolving disputes of family entities in Dubai.",
-          "src_en": "Emirates Today"
+          "ar": "أعربت الرئيسة المكسيكية كلوديا شينباوم عن رفض بلادها للضربات الأمريكية على كوبا، داعية إلى وقف أي عمل عسكري آخر ضد الجزيرة.",
+          "src_ar": "الجزيرة",
+          "en": "Mexican President Claudia Sheinbaum expressed her country's rejection of the US strikes on Cuba, calling for a halt to any further military action against the island.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +60,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استقرت أسعار الذهب في مصر خلال تعاملات اليوم الاثنين رغم تراجع أسعار المعدن الأصفر في الأسواق العالمية، وسجل سعر جرام الذهب عيار 21 نحو 5625 جنيهاً للبيع و5575 جنيهاً للشراء، وسجل سعر الجنيه الذهب نحو 45 ألف جنيه، فيما تراجع سعر أوقية الذهب في البورصة العالمية بنحو 50 دولاراً لتسجل نحو 4581 دولاراً.",
-          "src_ar": "العربية مصر",
-          "en": "Gold prices in Egypt were stable during Monday's trading despite a decline in global markets, with 21-carat gold at about 5,625 pounds for selling and 5,575 pounds for buying, the gold pound at about 45,000 pounds, and the global ounce down about 50 dollars to about 4,581 dollars.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "حققت البنوك الوطنية في الإمارات إنجازاً بتجاوز أصولها 6.2 تريليون درهم، مدفوعة بارتفاع الودائع ونمو الإقراض.",
-          "src_ar": "غلف نيوز",
-          "en": "UAE national banks achieved a milestone with assets surpassing Dh6.2 trillion, driven by rising deposits and lending growth.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "انخفضت مؤشرات الأسهم الأميركية مع افتتاح جلسة تداول الاثنين، في أعقاب شن الولايات المتحدة ضربة دقيقة ضد كوبا.",
-          "src_ar": "CNBC عربية",
-          "en": "US stock indices fell at the open of Monday's trading session following the United States launching a precise strike against Cuba.",
-          "src_en": "CNBC Arabia"
+          "ar": "تنطلق «زين سوريا» مطلع عام 2027 برأس مال يقارب مليار دولار.",
+          "src_ar": "العربية Business",
+          "en": "\"Zain Syria\" will launch at the start of 2027 with capital of nearly one billion dollars.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "طلب حمزة عبد الكريم نصيحة علي ماهر المدير الفني لمنتخب مصر بشأن انتقاله إلى أياكس الهولندي، وفقاً لصحيفة سبورت.",
-          "src_ar": "في الجول",
-          "en": "Hamza Abdel Karim sought the advice of Egypt national team coach Ali Maher regarding his move to Dutch club Ajax, according to Sport newspaper.",
-          "src_en": "FilGoal"
+          "ar": "أحرز عبدالله الجهوري لقب سباق العمالقة للقدرة ضمن فعاليات كأس صاحب السمو رئيس الدولة للقدرة والتحمل.",
+          "src_ar": "وام",
+          "en": "Abdullah Al Jahouri won the title of the Giants Endurance Race as part of the President's Cup for Endurance.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "احتشدت الجماهير أمام فندق أتلانتس في دبي انتظاراً لوصول النجمين كريستيانو رونالدو ولامين يامال قبيل انطلاق حفل توزيع جوائز «غلوب سوكر».",
+          "src_ar": "الإمارات اليوم",
+          "en": "Fans gathered outside the Atlantis hotel in Dubai awaiting the arrival of stars Cristiano Ronaldo and Lamine Yamal ahead of the Globe Soccer Awards ceremony.",
+          "src_en": "Emirates Today"
         }
       ]
     }
