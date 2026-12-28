@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-29T00:00",
+  "id": "2026-12-29T01:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انهار منزل مكون من 3 طوابق بمنطقة ميدان البدري في حي غرب مدينة أسيوط يوم الاثنين، فيما تواصل قوات الحماية المدنية جهودها للبحث عن سكان يُعتقد بوجودهم تحت الأنقاض، مع فرض كردون أمني بمحيط المنزل وإخطار النيابة العامة للتحقيق.",
+          "ar": "وافق مجلس النواب المصري على قرار رئيس الجمهورية بشأن منحة التعاون الاقتصادي والفني المقدمة من الحكومة الصينية إلى مصر، بقيمة 100 مليون يوان صيني، بما يعادل نحو 15 مليون دولار، وهي منحة غير مستردة تستهدف تمويل مشروعات يتفق الجانبان على تحديدها وتفاصيل تنفيذها لاحقاً.",
           "src_ar": "العربية مصر",
-          "en": "A three-storey house collapsed in the Midan al-Badri area in the west district of Assiut on Monday, as civil defence forces continued searching for residents believed to be under the rubble, with a security cordon imposed around the house and the public prosecution notified to investigate.",
+          "en": "Egypt's House of Representatives approved the presidential decree on the Chinese government's economic and technical cooperation grant to Egypt, worth 100 million Chinese yuan, equivalent to about 15 million dollars, a non-refundable grant to finance projects the two sides will agree on and detail later.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الرئيس الكوبي إنه ليس صحيحاً أن كوبا سعت إلى حوار مع الولايات المتحدة في أعقاب العدوان، مؤكداً أن بلاده لا تدخل في حوار تحت الإكراه أو الترهيب.",
+          "ar": "دعا النائب الديمقراطي في مجلس النواب الأمريكي رو خانا إلى مباشرة إجراءات عزل الرئيس دونالد ترمب فور أداء أعضاء الكونغرس الجديد اليمين الدستورية في الثالث من يناير المقبل، على خلفية الضربة العسكرية الأمريكية ضد كوبا.",
           "src_ar": "الجزيرة",
-          "en": "The Cuban president said it is not true that Cuba sought dialogue with the United States following the aggression, stressing that his country does not enter dialogue under coercion or intimidation.",
+          "en": "US Democratic Representative Ro Khanna called for impeachment proceedings against President Donald Trump to begin as soon as members of the new Congress are sworn in on 3 January, following the US military strike on Cuba.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أثار الهجوم الأمريكي على كوبا غضباً شعبياً ودفع جماهير للتحرك نحو السفارة الأمريكية، بالتزامن مع إعلان وزير الخارجية الكوبي قطع العلاقات الدبلوماسية مع واشنطن.",
+          "ar": "أغلق محتجون من أنصار حزب الله طريق سليم سلام في بيروت، ضمن حراك احتجاجي رافض لإحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
           "src_ar": "الجزيرة",
-          "en": "The US attack on Cuba sparked popular anger and prompted crowds to move towards the US embassy, coinciding with the Cuban foreign minister's announcement of severing diplomatic relations with Washington.",
+          "en": "Protesters supporting Hezbollah closed the Salim Salam road in Beirut, as part of protest action rejecting the referral of the Dahr al-Baidar explosives file to the Judicial Council.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مسؤول أوكراني كبير يوم الاثنين إن العملية المقبلة لتبادل الأسرى بين أوكرانيا وروسيا ستجري يوم الأربعاء وستشمل 700 أسير حرب أوكراني.",
-          "src_ar": "رويترز العربية",
-          "en": "A senior Ukrainian official said on Monday that the next prisoner exchange between Ukraine and Russia will take place on Wednesday and will include 700 Ukrainian prisoners of war.",
-          "src_en": "Reuters Arabic"
+          "ar": "اتهم رئيس الوزراء الإسرائيلي غادي آيزنكوت جهات خارجية باستغلال المظاهرات والانقسام داخل المجتمع الإسرائيلي.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli Prime Minister Gadi Eisenkot accused external parties of exploiting the protests and division within Israeli society.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "بلغت حصيلة قتلى النزاع في غزة 75,000 قتيل، بحسب وزارة الصحة، مع تصاعد الدمار والتحديات الإنسانية في المنطقة.",
-          "src_ar": "غلف نيوز",
-          "en": "The Gaza conflict has claimed 75,000 lives, according to the health ministry, as destruction and humanitarian challenges escalate in the region.",
-          "src_en": "Gulf News"
+          "ar": "مُنعت الشيخة حسينة من دخول بنغلاديش أثناء محاولتها العودة من منفاها في الهند.",
+          "src_ar": "الجزيرة",
+          "en": "Sheikh Hasina was prevented from entering Bangladesh while attempting to return from her exile in India.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الكوبي إن الادعاء بأن هافانا تمثل تهديداً للولايات المتحدة يخفي رغبة إمبريالية في السيطرة والهيمنة وتقليص قدرات بلاده الاقتصادية.",
+          "src_ar": "الجزيرة",
+          "en": "The Cuban president said the claim that Havana poses a threat to the United States conceals an imperialist desire for control and hegemony and to reduce his country's economic capabilities.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أعلن وزير البترول والثروة المعدنية كريم بدوي تجهيز 65 منطقة تعدينية لطرحها أمام المستثمرين مع إصدار التصاريح اللازمة، في إطار خطط جذب الاستثمارات إلى قطاع الثروة المعدنية، مؤكداً تشجيع التعدين الأهلي المنظم ورفض التنقيب العشوائي.",
+          "ar": "تخطط مصر لإنشاء مجمع مراكز بيانات باستثمارات 14 مليار دولار لدعم الذكاء الاصطناعي والحوسبة السحابية.",
           "src_ar": "العربية مصر",
-          "en": "Petroleum and Mineral Resources Minister Karim Badawi announced that 65 mining areas have been prepared to be offered to investors with the necessary permits issued, as part of plans to attract investment to the mineral resources sector, stressing encouragement of organised artisanal mining and rejection of random prospecting.",
+          "en": "Egypt plans to build a data centre complex with investments of 14 billion dollars to support artificial intelligence and cloud computing.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "انخفضت أسعار الذهب بأكثر من 1% خلال تعاملات الاثنين متأثرة بقوة الدولار وتوقعات رفع الاحتياطي الفدرالي الأمريكي معدلات الفائدة خلال العام المقبل، إذ تراجع السعر الفوري بنسبة 1.50% إلى 3585 دولاراً للأونصة، وانخفضت العقود الأمريكية الآجلة بنسبة 1.34% إلى 3598 دولاراً.",
+          "ar": "قفز عجز الميزان التجاري السلعي للولايات المتحدة إلى مستوى قياسي بلغ 162.7 مليار دولار خلال نوفمبر، بزيادة 8.7% على أساس شهري، مدفوعاً بارتفاع واردات المعدات والمواد التكنولوجية المستخدمة في مشروعات الذكاء الاصطناعي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Gold prices fell by more than 1% during Monday's trading, affected by dollar strength and expectations that the US Federal Reserve will raise interest rates next year, as spot gold retreated 1.50% to $3,585 an ounce and US gold futures fell 1.34% to $3,598.",
+          "en": "The US goods trade deficit jumped to a record 162.7 billion dollars in November, up 8.7% month on month, driven by higher imports of technological equipment and materials used in artificial intelligence projects.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "انخفضت العقود الآجلة للخام الأمريكي 1.04 دولار، أو 1.29%، إلى 79.89 دولار للبرميل عند التسوية، في ظل تقييم المستثمرين لاحتمالات حدوث تقدم دبلوماسي بين الولايات المتحدة وإيران، رغم الضربة العسكرية الأمريكية المفاجئة في كوبا.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US crude futures fell $1.04, or 1.29%, to $79.89 a barrel at settlement, as investors assessed the prospects of diplomatic progress between the United States and Iran, despite the surprise US military strike in Cuba.",
-          "src_en": "CNBC Arabia"
+          "ar": "أثارت الضربات الأمريكية وحظر كوبا استخدام مجالها الجوي مخاوف من تأخير رحلات الطيران في المنطقة.",
+          "src_ar": "رويترز",
+          "en": "US strikes and Cuba's airspace bans raised fears of regional flight delays.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجل زيزو هدفه الثاني في المباراة في الدقيقة 55 من تسديدة بباطن القدم من داخل منطقة الجزاء بتمريرة من بنشرقي، ليؤكد تقدم الأهلي على الاتحاد 2-0 في الدوري.",
+          "ar": "كشف زيزو إصابته بشد بسيط بسبب ثقل أرضية ملعب السلام.",
           "src_ar": "في الجول",
-          "en": "Zizo scored his second goal of the match in the 55th minute with a side-footed shot from inside the penalty area from a Bencharki pass, confirming Al Ahly's 2-0 lead over Al Ittihad in the league.",
+          "en": "Zizo revealed he suffered a minor strain because of the heavy pitch at Al Salam Stadium.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "سلّم كريستيانو رونالدو كيليان مبابي جائزة أفضل لاعب في العالم لعام 2026 خلال حفل جوائز غلوب سوكر في دبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Cristiano Ronaldo presented Kylian Mbappe with the Best Player in the World award for 2026 during the Globe Soccer Awards ceremony in Dubai.",
-          "src_en": "Emirates Today"
         }
       ]
     }
