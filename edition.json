@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-28T18:00",
+  "id": "2026-12-28T19:00",
   "date": {
     "ar": "الاثنين 28 ديسمبر 2026",
     "en": "Monday 28 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أدانت كوبا الهجوم الأمريكي على منطقة ميناء هافانا، مؤكدة عدم الرد عسكرياً والتوجه إلى الأمم المتحدة ومجلس الأمن.",
-          "src_ar": "الجزيرة",
-          "en": "Cuba condemned the US attack on the Havana port area, affirming it will not respond militarily and will turn to the United Nations and the Security Council.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلن وزير الخارجية الكوبي برونو رودريجيز قطع العلاقات الدبلوماسية مع حكومة الولايات المتحدة بعد ضربات أميركية لعدة أهداف في العاصمة الكوبية هافانا.",
+          "src_ar": "CNBC عربية",
+          "en": "Cuban Foreign Minister Bruno Rodriguez announced the severing of diplomatic relations with the United States government after US strikes on several targets in the Cuban capital Havana.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب لفوكس نيوز إن الضربة العسكرية الأمريكية لكوبا كانت محدودة، وإن الجانب الكوبي أبلغ وزير الخارجية ماركو روبيو أنه يريد السلام.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump told Fox News the US military strike on Cuba was limited and that the Cuban side had told Secretary of State Marco Rubio it wants peace.",
-          "src_en": "Al Jazeera"
+          "ar": "قال الرئيس الأمريكي دونالد ترامب يوم الاثنين إن هناك احتمالاً للمزيد من الضربات على كوبا.",
+          "src_ar": "رويترز العربية",
+          "en": "US President Donald Trump said on Monday there is a possibility of more strikes on Cuba.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "سيعقد الرئيس الأمريكي دونالد ترمب مؤتمراً صحفياً الليلة بشأن الهجوم على كوبا.",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الهجمات على كوبا حققت نجاحاً كاملاً.",
           "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "US President Donald Trump will hold a press conference tonight on the attack on Cuba.",
+          "en": "US President Donald Trump said the attacks on Cuba achieved complete success.",
           "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "قالت الرئاسة الفلسطينية إن حكومة آيزنكوت لم تسرع إدخال المساعدات الإنسانية إلى قطاع غزة، وأقرت وبحثت إنشاء حوالي 10483 وحدة استيطانية في الضفة الغربية، وإن تصعيد الحكومة الإسرائيلية الحالية ضد الفلسطينيين أسفر عن 110 شهداء في الضفة وغزة.",
-          "src_ar": "الجزيرة",
-          "en": "The Palestinian presidency said the Eisenkot government has not accelerated the entry of humanitarian aid into the Gaza Strip, approved and discussed building about 10,483 settlement units in the West Bank, and that the current Israeli government's escalation against Palestinians has resulted in 110 martyrs in the West Bank and Gaza.",
-          "src_en": "Al Jazeera"
+          "ar": "ذكر مكتب رئيسة الوزراء الإيطالية جورجا ميلوني يوم الاثنين أن روما تتابع عن كثب التطورات في كوبا، وستعمل مع شركائها الأوروبيين ودول مجموعة السبع لتجنب أي عمليات عسكرية إضافية أو تصعيد خطير.",
+          "src_ar": "رويترز العربية",
+          "en": "The office of Italian Prime Minister Giorgia Meloni said on Monday that Rome is closely following developments in Cuba and will work with its European partners and G7 countries to avoid any additional military operations or dangerous escalation.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قال زعيم الديمقراطيين بمجلس الشيوخ الأمريكي تشاك شومر إن مغامرات ترمب العسكرية أوصلت الولايات المتحدة إلى مهاجمة دولة مجاورة دون تقديم مبرر، وإنه لم تتم استشارته ولا استشارة الكونغرس قبل شن الضربات على كوبا، وإن الرئيس لم يقدم أي تفسير للشعب الأمريكي قبل مهاجمة كوبا.",
-          "src_ar": "الجزيرة",
-          "en": "US Senate Democratic leader Chuck Schumer said Trump's military adventures had led the United States to attack a neighbouring country without justification, that neither he nor Congress was consulted before the strikes on Cuba, and that the president offered the American people no explanation before attacking Cuba.",
-          "src_en": "Al Jazeera"
+          "ar": "قال متحدث باسم حزب العدالة والتنمية الحاكم في تركيا بزعامة الرئيس رجب طيب أردوغان يوم الاثنين إن أنقرة تعارض الهجمات الأمريكية على كوبا، مؤكداً أنه لا ينبغي أن تتعرض أي دولة لهجوم من دولة أخرى بهدف تغيير نظام الحكم فيها.",
+          "src_ar": "رويترز العربية",
+          "en": "A spokesman for Turkey's ruling AK Party led by President Recep Tayyip Erdogan said on Monday that Ankara opposes the US attacks on Cuba, affirming that no country should be attacked by another country with the aim of changing its regime.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أصدر الشيخ محمد بن راشد آل مكتوم مرسوماً بشأن فض منازعات الكيانات العائلية في دبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Sheikh Mohammed bin Rashid Al Maktoum issued a decree on resolving disputes of family entities in Dubai.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -48,28 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بدأ تطبيق تكنولوجيا التكسير الهيدروليكي في أبو سنان بالصحراء الغربية بحضور وزير البترول كريم بدوي، لزيادة إنتاج الزيت الخام وإحياء الآبار المغلقة.",
+          "ar": "استقرت أسعار الذهب في مصر خلال تعاملات اليوم الاثنين رغم تراجع أسعار المعدن الأصفر في الأسواق العالمية، وسجل سعر جرام الذهب عيار 21 نحو 5625 جنيهاً للبيع و5575 جنيهاً للشراء، وسجل سعر الجنيه الذهب نحو 45 ألف جنيه، فيما تراجع سعر أوقية الذهب في البورصة العالمية بنحو 50 دولاراً لتسجل نحو 4581 دولاراً.",
           "src_ar": "العربية مصر",
-          "en": "Hydraulic fracturing technology began to be applied in Abu Sannan in the Western Desert in the presence of Petroleum Minister Karim Badawi, to increase crude oil production and revive shut-in wells.",
+          "en": "Gold prices in Egypt were stable during Monday's trading despite a decline in global markets, with 21-carat gold at about 5,625 pounds for selling and 5,575 pounds for buying, the gold pound at about 45,000 pounds, and the global ounce down about 50 dollars to about 4,581 dollars.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أمرت وزيرة الطاقة الإسرائيلية الجديدة أوريت فركاش هكوهين يوم الاثنين بإجراء مراجعة عاجلة لسياسة بلادها الخاصة بتصدير الغاز الطبيعي، قائلة إن ثمة حاجة محتملة إلى تخصيص مزيد من الطاقة للأغراض المحلية مع تنامي الطلب من مراكز بيانات الذكاء الاصطناعي.",
-          "src_ar": "رويترز العربية",
-          "en": "Israel's new energy minister, Orit Farkash-Hacohen, on Monday ordered an urgent review of her country's natural gas export policy, saying there may be a need to allocate more energy for domestic purposes as demand from artificial-intelligence data centres grows.",
-          "src_en": "Reuters Arabic"
+          "ar": "حققت البنوك الوطنية في الإمارات إنجازاً بتجاوز أصولها 6.2 تريليون درهم، مدفوعة بارتفاع الودائع ونمو الإقراض.",
+          "src_ar": "غلف نيوز",
+          "en": "UAE national banks achieved a milestone with assets surpassing Dh6.2 trillion, driven by rising deposits and lending growth.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "بلغت مخزونات النفط الأميركية أدنى مستوى مسجل على الإطلاق.",
-          "src_ar": "العربية بزنس",
-          "en": "US oil inventories reached their lowest level ever recorded.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "قال متعاملون أوروبيون يوم الاثنين إن الديوان الحكومي للحبوب في تونس طرح مناقصة دولية لشراء نحو مئة ألف طن من القمح اللين و75 ألف طن من القمح الصلد و75 ألف طن من الشعير المخصص لتغذية الحيوانات.",
-          "src_ar": "رويترز العربية",
-          "en": "European traders said on Monday that Tunisia's state grains agency issued an international tender to buy about 100,000 tonnes of soft wheat, 75,000 tonnes of durum wheat and 75,000 tonnes of feed barley.",
-          "src_en": "Reuters Arabic"
+          "ar": "انخفضت مؤشرات الأسهم الأميركية مع افتتاح جلسة تداول الاثنين، في أعقاب شن الولايات المتحدة ضربة دقيقة ضد كوبا.",
+          "src_ar": "CNBC عربية",
+          "en": "US stock indices fell at the open of Monday's trading session following the United States launching a precise strike against Cuba.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تأكد حضور كريستيانو رونالدو ولامين يامال وكيليان مبابي اليوم في حفل جوائز جلوب سوكر.",
+          "ar": "طلب حمزة عبد الكريم نصيحة علي ماهر المدير الفني لمنتخب مصر بشأن انتقاله إلى أياكس الهولندي، وفقاً لصحيفة سبورت.",
           "src_ar": "في الجول",
-          "en": "Cristiano Ronaldo, Lamine Yamal and Kylian Mbappe are confirmed to attend today's Globe Soccer Awards ceremony.",
+          "en": "Hamza Abdel Karim sought the advice of Egypt national team coach Ali Maher regarding his move to Dutch club Ajax, according to Sport newspaper.",
           "src_en": "FilGoal"
         }
       ]
