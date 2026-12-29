@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-30T03:00",
+  "id": "2026-12-30T04:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال متحدث الخارجية المصرية السفير نادر زكي إن 90 رجل أعمال مصريًا رافقوا الوزير بدر عبدالعاطي في زيارته إلى سوريا، مؤكدًا أن مصر دائمًا حاضرة مع الشعب السوري.",
+          "ar": "أعربت مصر عن خالص تعازيها ومواساتها للكاميرون إثر حادث تدافع وقع بأحد الملاعب في العاصمة ياوندي وأسفر عن سقوط عدد من الضحايا والمصابين، مؤكدة تضامنها الكامل معها، بحسب بيان لوزارة الخارجية المصرية.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Ministry spokesman Ambassador Nader Zaki said 90 Egyptian businessmen accompanied Minister Badr Abdelatty on his visit to Syria, affirming that Egypt is always present with the Syrian people.",
+          "en": "Egypt expressed its sincere condolences to Cameroon after a stampede at a stadium in the capital Yaounde left a number of victims and injured, affirming its full solidarity, according to an Egyptian Foreign Ministry statement.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال وزير النقل المصري كامل الوزير إنه لو فُصل كل سائق قطار يخطئ أو يتعاطى مخدرات فلن يجدوا أحدًا، مضيفًا أن من يطلب العلاج من الإدمان سيُعالج مجانًا ويعود إلى العمل.",
+          "ar": "وافق برلمان كوريا الجنوبية على توسيع مهمة بحرية قرب مضيق هرمز.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "South Korea's parliament approved expanding a naval mission near the Strait of Hormuz.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "قال المتحدث باسم البنتاغون إن النظام في كوبا لديه أسلحة على بعد 90 ميلًا من السواحل الأمريكية تصل إلى بلدات ومدن أمريكية، وإن امتلاكه أسلحة قادرة على الوصول إلى مدن أمريكية هو ما جعل الضربات ضرورية.",
+          "src_ar": "الجزيرة",
+          "en": "The Pentagon spokesman said the regime in Cuba has weapons 90 miles from US coasts that reach American towns and cities, and that its possession of weapons capable of reaching US cities is what made the strikes necessary.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "نقلت وكالة الأنباء المركزية الكورية الرسمية عن زعيم كوريا الشمالية كيم جونج أون قوله في خطابه أمام مجلس الشعب الأعلى يوم الثلاثاء إنه لا يزال يحمل «مشاعر طيبة» تجاه الرئيس الأمريكي دونالد ترامب.",
+          "src_ar": "رويترز",
+          "en": "North Korea's official KCNA quoted leader Kim Jong Un as saying in his speech to the Supreme People's Assembly on Tuesday that he still holds “good feelings” toward US President Donald Trump.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أجلت ليبيا التصويت على الموازنة العامة إلى 11 يناير المقبل.",
+          "src_ar": "الجزيرة",
+          "en": "Libya postponed the vote on the general budget to 11 January.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أصدرت أسرة الفنان الراحل محمد منير بيانًا بشأن الزج باسمه في الجدل حول مقطع تلفزيوني قديم يجمع الفنانتين أصالة وجنات، مؤكدة أن المقطع يعود إلى نحو 14 عامًا ولم يرد فيه اسم «الكينج» صراحة أو أي إشارة مباشرة إليه.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Transport Minister Kamel El-Wazir said that if every train driver who errs or uses drugs were dismissed, none would be left, adding that anyone seeking addiction treatment will be treated free of charge and returned to work.",
+          "en": "The family of the late artist Mohamed Mounir issued a statement on his name being dragged into the controversy over an old television clip featuring singers Assala and Jannat, affirming the clip dates back about 14 years and contained no explicit mention of “the King” or any direct reference to him.",
           "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال وزير الخزانة الأمريكي إن الولايات المتحدة تعاونت مع تايلاند لتعليق رحلات جوية فتقطعت السبل بأفراد من الحرس الثوري الإيراني في جزيرة بوكيت، مضيفًا أن الحرس الثوري يستخدم طائرات ركاب مدنية لنقل الأسلحة والذهب وأفراد فيلق القدس.",
-          "src_ar": "الجزيرة",
-          "en": "The US Treasury Secretary said the United States cooperated with Thailand to suspend flights, stranding members of Iran's Revolutionary Guard on Phuket island, adding that the Revolutionary Guard uses civilian passenger planes to transport weapons, gold and Quds Force personnel.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن خطوة واحدة تفصل الولايات المتحدة عن النصر التام في حرب إيران، وإن إظهار إشارة صغيرة من الوحدة الأمريكية ينهيها فورًا.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said one step separates the United States from total victory in the Iran war, and that showing a small sign of American unity would end it immediately.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "دعت جماعة الحوثيين المتحالفة مع إيران، في إشعار صادر عن مركز تنسيق العمليات الإنسانية الذي تديره في اليمن، إلى الإخلاء الفوري لجميع الموانئ السعودية المطلة على البحر الأحمر.",
-          "src_ar": "رويترز",
-          "en": "The Iran-aligned Houthis, in a notice issued by the Humanitarian Operations Coordination Center they run in Yemen, called for the immediate evacuation of all Saudi ports on the Red Sea.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي إنه أمر «ساخر» و«عبثي» أن تعلن روسيا تضامنها مع كوبا في معارضة العمل العسكري الأمريكي بينما تحضر لشن ضربات مميتة على أوكرانيا.",
-          "src_ar": "رويترز",
-          "en": "Ukrainian President Volodymyr Zelensky said it was “sarcastic” and “absurd” for Russia to declare solidarity with Cuba in opposing US military action while preparing to launch deadly strikes on Ukraine.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "اندلع حريق في مقاتلتين من طراز إف 16 بعد اصطدامهما على مدرج مطار توسان بولاية أريزونا، وأصيب طيارا المقاتلتين في الحريق وأُخضعا للتقييم الطبي.",
-          "src_ar": "الجزيرة",
-          "en": "A fire broke out in two F-16 fighter jets after they collided on the runway at Tucson airport in Arizona, and both pilots were injured in the fire and underwent medical evaluation.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,16 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "فقدت أسهم Alphabet مبلغ 53 مليار دولار في يوم واحد، بينما عاكست أسهم الأمن السيبراني التيار.",
+          "ar": "قال جهاز الاستخبارات في سول إن كوريا الشمالية سرقت ما قيمته 7 مليارات دولار من العملات المشفرة من شركات أصول افتراضية أجنبية خلال عام 2026، بما في ذلك منصة «بينانس».",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "Seoul's intelligence agency said North Korea stole 7 billion dollars worth of cryptocurrency from foreign virtual-asset companies during 2026, including the Binance platform.",
+          "src_en": "Sky News Arabia and Al Jazeera"
+        },
+        {
+          "ar": "ارتفع مؤشر أسعار المستهلك في طوكيو بنسبة 3.1% على أساس سنوي في ديسمبر، وهو أعلى مستوى له منذ مايو 2025، وصعد المؤشر الأساسي بنسبة 3.1% أيضًا، بينما قفزت أسعار الطاقة بنسبة 11.6%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Alphabet shares lost 53 billion dollars in one day, while cybersecurity stocks moved against the trend.",
+          "en": "Tokyo's consumer price index rose 3.1% year-on-year in December, its highest level since May 2025, the core index also rose 3.1%, while energy prices jumped 11.6%.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تسدد شركات التأمين 74.7 مليون درهم يوميًا مقابل مطالبات العلاج في الإمارات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Insurance companies pay 74.7 million dirhams daily toward treatment claims in the UAE.",
-          "src_en": "Emirates Today"
+          "ar": "تراجعت العقود الآجلة للأسهم الأمريكية بشكل طفيف مساء الثلاثاء قبيل صدور محضر الفدرالي، إذ انخفضت عقود ستاندرد آند بورز 500 بنسبة 0.4% وناسداك 100 بنسبة 0.1%، بينما استقرت عقود داو جونز الصناعي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US stock futures edged lower on Tuesday evening ahead of the Federal Reserve minutes, with S&P 500 futures down 0.4% and Nasdaq 100 futures down 0.1%, while Dow Jones Industrial futures were steady.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أوقف إيفرتون صحوة ضيفه مانشستر سيتي في الدوري الإنجليزي الممتاز وفرض عليه التعادل 0-0.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Everton halted visitors Manchester City's resurgence in the English Premier League, holding them to a 0-0 draw.",
-          "src_en": "beIN Sports"
+          "ar": "كشف مايك فيرفاي، الصحفي بصحيفة «دي تيليغراف» الهولندية، أن أياكس أمستردام لا يسعى للتعاقد مع المصري حمزة عبدالكريم، مهاجم برشلونة الإسباني، خلال فترة الانتقالات الشتوية المقبلة.",
+          "src_ar": "العربية مصر",
+          "en": "Mike Verweij, a journalist at the Dutch newspaper De Telegraaf, revealed that Ajax Amsterdam is not seeking to sign Egyptian Hamza Abdelkarim, the Barcelona forward, during the upcoming winter transfer window.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
