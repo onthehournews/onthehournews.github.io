@@ -1,56 +1,50 @@
 {
-  "id": "2026-12-29T23:00",
+  "id": "2026-12-30T00:00",
   "date": {
-    "ar": "الثلاثاء 29 ديسمبر 2026",
-    "en": "Tuesday 29 December 2026"
+    "ar": "الأربعاء 30 ديسمبر 2026",
+    "en": "Wednesday 30 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال والي القضارف بالسودان إنه لا وجود لأي قوات أجنبية أو مصرية داخل حدود الولاية.",
+          "ar": "أعلنت وزارة البترول المصرية عن شواهد غازية واعدة في بئر استكشافية على عمق 6659 مترًا بأبو قير في البحر المتوسط، وقالت إن النتائج الأولية تفتح المجال أمام توسيع أنشطة البحث بالمنطقة.",
           "src_ar": "العربية مصر",
-          "en": "The governor of Sudan's Gedaref State said there are no foreign or Egyptian forces inside the state's borders.",
+          "en": "Egypt's Petroleum Ministry announced promising gas indications in an exploratory well at a depth of 6,659 metres off Abu Qir in the Mediterranean, saying initial results open the way to expanding exploration in the area.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "شُيّعت جثامين 6 ضحايا لانهيار عقار في أسيوط، بينهم عروسان، وسط حزن واسع بين الأهالي.",
-          "src_ar": "العربية مصر",
-          "en": "The bodies of 6 victims of a building collapse in Asyut, including a newlywed couple, were laid to rest amid widespread grief among residents.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "ذكرت القناة 12 الإسرائيلية أن الرئيس الأميركي دونالد ترمب يدرس استئناف عمليات عسكرية واسعة النطاق ضد إيران خلال أسابيع.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Israel's Channel 12 reported that US President Donald Trump is considering resuming large-scale military operations against Iran within weeks.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "تلقى وزير الخارجية الإماراتي عبدالله بن زايد اتصالًا هاتفيًا من وزير خارجية إيران بحثا خلاله تطورات الأوضاع في المنطقة، مؤكدًا دعم الإمارات لكافة الجهود الرامية إلى ترسيخ الأمن والسلام إقليميًا وعالميًا.",
-          "src_ar": "وام",
-          "en": "UAE Foreign Minister Abdullah bin Zayed received a phone call from Iran's foreign minister to discuss regional developments, affirming the UAE's support for all efforts to consolidate security and peace regionally and globally.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أشاد المستشار الدبلوماسي لرئيس دولة الإمارات أنور قرقاش بجهود العراق ولبنان لتعزيز سلطة الدولة وكبح الميليشيات وتعزيز السيادة الوطنية بما يدعم الاستقرار الإقليمي.",
-          "src_ar": "غلف نيوز",
-          "en": "Anwar Gargash, diplomatic adviser to the UAE president, praised efforts in Iraq and Lebanon to strengthen state authority, curb militias and promote national sovereignty in support of regional stability.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أعلنت دولة الإمارات يوم 1 يناير 2027 عطلة رسمية.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE announced January 1, 2027, as a public holiday.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أعلن مندوب كوبا لدى مجلس الأمن إرنستو سوبرون جوزمان رفع جاهزية القوات المسلحة إلى حالة التأهب القتالي الكامل، مؤكدًا تمسك بلاده بحق الدفاع عن النفس ورفض التهديدات الأميركية ومحاولات تغيير نظامها.",
+          "ar": "اتهم مندوب واشنطن لدى مجلس الأمن مايك والتز كوبا بانتهاك حظر الأسلحة المفروض على كوريا الشمالية وتهريب معدات عسكرية إليها، فضلًا عن تسليح جماعات مسلحة في عدد من دول أميركا اللاتينية.",
           "src_ar": "الجزيرة",
-          "en": "Cuba's UN Security Council delegate Ernesto Sobron Guzman announced raising the armed forces' readiness to full combat alert, affirming his country's right to self-defence and rejecting US threats and attempts to change its system.",
+          "en": "Washington's UN Security Council delegate Mike Waltz accused Cuba of violating the arms embargo on North Korea and smuggling military equipment to it, as well as arming armed groups in several Latin American countries.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "حذّر الأمين العام للأمم المتحدة أنطونيو غوتيريش أمام مجلس الأمن من أن أي عمل عسكري إضافي في كوبا قد يؤدي إلى مواجهة أوسع نطاقًا، داعيًا إلى ممارسة أقصى درجات ضبط النفس.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "UN Secretary-General Antonio Guterres warned the Security Council that any further military action in Cuba could lead to a wider confrontation, calling for maximum restraint.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "حثّ سفير الصين لدى الأمم المتحدة واشنطن على الوقف الفوري لعملياتها العسكرية ضد كوبا وتجنب التصعيد.",
+          "src_ar": "الجزيرة",
+          "en": "China's ambassador to the United Nations urged Washington to immediately halt its military operations against Cuba and avoid escalation.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "نشرت رأس الخيمة 1600 فرد أمن و300 دورية لضمان السلامة وانسيابية الحركة خلال احتفالات رأس السنة 2027، بما يشمل ألعابًا نارية قياسية.",
+          "src_ar": "غلف نيوز",
+          "en": "Ras Al Khaimah deployed 1,600 security staff and 300 patrols to ensure safety and smooth traffic during New Year 2027 celebrations, including record-breaking fireworks.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أفادت منظمة الأمم المتحدة للطفولة «يونيسف» بأن نحو 203 ملايين طفل دون سن 18 عامًا سيحتاجون إلى مساعدات إنسانية خلال عام 2027، مؤكدة أن الحروب والصراعات المسلحة تمثل المحرك الرئيسي لهذه الأزمة.",
+          "src_ar": "الجزيرة",
+          "en": "UNICEF said about 203 million children under 18 will need humanitarian aid during 2027, affirming that wars and armed conflicts are the main driver of the crisis.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,15 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "برزت أسهم شركات الأمن السيبراني في تعاملات الثلاثاء بوول ستريت، إذ ارتفع سهم أوكتا بنحو 4%، وصعد سهما كراود سترايك وفورتينت بأكثر من 1% وأكثر من 2% على التوالي، وزاد سهم بالو ألتو نتوركس بنحو 2.5%، بدعم من ترقيات مورغان ستانلي.",
+          "ar": "ارتفعت أسعار الذهب في مصر بينما تراجع الطلب مع استمرار الفجوة السعرية.",
+          "src_ar": "العربية مصر",
+          "en": "Gold prices rose in Egypt while demand fell as the price gap continued.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "انخفضت العقود الآجلة لخام برنت 78 سنتًا، أو 0.87%، لتبلغ عند التسوية 89.37 دولار للبرميل، بينما أعلنت طهران أنها لن تتفاوض مع أميركا ما لم تُستوفَ شروط محددة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Cybersecurity stocks stood out in Tuesday trading on Wall Street, with Okta up about 4%, CrowdStrike and Fortinet up more than 1% and more than 2% respectively, and Palo Alto Networks up about 2.5%, supported by Morgan Stanley upgrades.",
+          "en": "Brent crude futures fell 78 cents, or 0.87%, to settle at $89.37 a barrel, while Tehran announced it would not negotiate with America unless specific conditions are met.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تراجعت أسعار الذهب خلال تعاملات الثلاثاء متجهة نحو تسجيل خسارة سنوية، في ظل مؤشرات على أن الدولار الأميركي سينهي العام في وضع قوي، بينما يترقب المستثمرون محضر الاجتماع الأخير للسياسة النقدية لمجلس الاحتياطي الفدرالي الأميركي.",
+          "ar": "أظهر مشروع موازنة الكويت 2026-2027 مصروفات تقديرية عند نحو 36 مليار دينار مقابل إيرادات تتجاوز 16 مليار دينار.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Gold prices fell in Tuesday trading, heading for an annual loss, amid signs the US dollar will end the year strong, as investors await the minutes of the US Federal Reserve's latest monetary policy meeting.",
+          "en": "Kuwait's 2026-2027 draft budget showed estimated spending of about 36 billion dinars against revenues exceeding 16 billion dinars.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أطلقت بلدية يومرا التابعة لمدينة طرابزون التركية رسميًا اسم النجم المصري محمد صلاح على أحد شوارع المدينة، بعد موافقة المجلس البلدي بالإجماع على تغيير اسم شارع «سيلفي» إلى شارع محمد صلاح.",
-          "src_ar": "العربية مصر",
-          "en": "The municipality of Yomra, in Turkey's Trabzon, officially named a city street after Egyptian star Mohamed Salah, after the municipal council unanimously approved renaming Selvi Street to Mohamed Salah Street.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "يدرس نادي شباب الأهلي دبي عرضًا من النادي الأهلي المصري للحصول على خدمات جوان بيزيرا.",
+          "src_ar": "في الجول",
+          "en": "Dubai's Shabab Al Ahli club is studying an offer from Egypt's Al Ahly to sign Joan Bezerra.",
+          "src_en": "FilGoal"
         }
       ]
     }
