@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-30T02:00",
+  "id": "2026-12-30T03:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ضربت أمطار غزيرة شوارع الإسكندرية، وسط تحذيرات هيئة الأرصاد من استمرار الاضطرابات الجوية.",
+          "ar": "قال متحدث الخارجية المصرية السفير نادر زكي إن 90 رجل أعمال مصريًا رافقوا الوزير بدر عبدالعاطي في زيارته إلى سوريا، مؤكدًا أن مصر دائمًا حاضرة مع الشعب السوري.",
           "src_ar": "العربية مصر",
-          "en": "Heavy rain hit the streets of Alexandria, amid Meteorological Authority warnings of continued weather disturbances.",
+          "en": "Egyptian Foreign Ministry spokesman Ambassador Nader Zaki said 90 Egyptian businessmen accompanied Minister Badr Abdelatty on his visit to Syria, affirming that Egypt is always present with the Syrian people.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أفادت رويترز بأن المعلومات الإسرائيلية تشير إلى أن كوبا يمكن أن تستخدم المسيرات الإيرانية في مهاجمة الولايات المتحدة.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Reuters reported that Israeli information indicates Cuba could use Iranian drones to attack the United States.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "قال وزير النقل المصري كامل الوزير إنه لو فُصل كل سائق قطار يخطئ أو يتعاطى مخدرات فلن يجدوا أحدًا، مضيفًا أن من يطلب العلاج من الإدمان سيُعالج مجانًا ويعود إلى العمل.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Transport Minister Kamel El-Wazir said that if every train driver who errs or uses drugs were dismissed, none would be left, adding that anyone seeking addiction treatment will be treated free of charge and returned to work.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "دعت السفارة الأمريكية في الرياض الأمريكيين في الشرق الأوسط إلى توخي مزيد من الحيطة والحذر، نظرًا لتزايد خطر الهجمات المسلحة التي يشنها الحوثيون المدعومون من إيران، والجهود الإيرانية لاستهداف المسؤولين والمنشآت التابعة للحكومة الأمريكية في المنطقة.",
+          "ar": "قال وزير الخزانة الأمريكي إن الولايات المتحدة تعاونت مع تايلاند لتعليق رحلات جوية فتقطعت السبل بأفراد من الحرس الثوري الإيراني في جزيرة بوكيت، مضيفًا أن الحرس الثوري يستخدم طائرات ركاب مدنية لنقل الأسلحة والذهب وأفراد فيلق القدس.",
           "src_ar": "الجزيرة",
-          "en": "The US Embassy in Riyadh urged Americans in the Middle East to exercise greater caution, given the increased risk of armed attacks by the Iran-backed Houthis and Iranian efforts to target US government officials and facilities in the region.",
+          "en": "The US Treasury Secretary said the United States cooperated with Thailand to suspend flights, stranding members of Iran's Revolutionary Guard on Phuket island, adding that the Revolutionary Guard uses civilian passenger planes to transport weapons, gold and Quds Force personnel.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "كشفت الولايات المتحدة عن استراتيجية جديدة للأمن الفضائي تستهدف تعزيز الاستثمارات التجارية والصناعات التكنولوجية وتوسيع النشاط الاقتصادي خارج الأرض، وتتضمن إعادة رواد فضاء أميركيين إلى القمر بحلول 2028 والبدء في إنشاء قاعدة قمرية دائمة بحلول 2030.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The United States unveiled a new space security strategy aimed at boosting commercial investment and technology industries and expanding economic activity beyond Earth, including returning American astronauts to the Moon by 2028 and beginning to establish a permanent lunar base by 2030.",
-          "src_en": "CNBC Arabia"
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إن خطوة واحدة تفصل الولايات المتحدة عن النصر التام في حرب إيران، وإن إظهار إشارة صغيرة من الوحدة الأمريكية ينهيها فورًا.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said one step separates the United States from total victory in the Iran war, and that showing a small sign of American unity would end it immediately.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "سيدلي كبار قادة التكنولوجيا، ومنهم ماسك وزوكربيرغ، بشهاداتهم أمام الكونغرس بشأن تنظيم الذكاء الاصطناعي، مع دفع المشرعين نحو ضمانات ورقابة أقوى.",
-          "src_ar": "غلف نيوز",
-          "en": "Top tech leaders, including Musk and Zuckerberg, will testify before Congress on AI regulation as lawmakers push for stronger safeguards and oversight.",
-          "src_en": "Gulf News"
+          "ar": "دعت جماعة الحوثيين المتحالفة مع إيران، في إشعار صادر عن مركز تنسيق العمليات الإنسانية الذي تديره في اليمن، إلى الإخلاء الفوري لجميع الموانئ السعودية المطلة على البحر الأحمر.",
+          "src_ar": "رويترز",
+          "en": "The Iran-aligned Houthis, in a notice issued by the Humanitarian Operations Coordination Center they run in Yemen, called for the immediate evacuation of all Saudi ports on the Red Sea.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي إنه أمر «ساخر» و«عبثي» أن تعلن روسيا تضامنها مع كوبا في معارضة العمل العسكري الأمريكي بينما تحضر لشن ضربات مميتة على أوكرانيا.",
+          "src_ar": "رويترز",
+          "en": "Ukrainian President Volodymyr Zelensky said it was “sarcastic” and “absurd” for Russia to declare solidarity with Cuba in opposing US military action while preparing to launch deadly strikes on Ukraine.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "اندلع حريق في مقاتلتين من طراز إف 16 بعد اصطدامهما على مدرج مطار توسان بولاية أريزونا، وأصيب طيارا المقاتلتين في الحريق وأُخضعا للتقييم الطبي.",
+          "src_ar": "الجزيرة",
+          "en": "A fire broke out in two F-16 fighter jets after they collided on the runway at Tucson airport in Arizona, and both pilots were injured in the fire and underwent medical evaluation.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,21 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اشترت الصين أكثر من 700 ألف طن متري من فول الصويا الأميركي، في أول عملية شراء كبرى لها منذ المحادثات التي جرت بين قادة البلدين هذا الشهر، ما يقرب بكين من الوفاء بالتزامها السنوي بشراء 25 مليون طن.",
+          "ar": "فقدت أسهم Alphabet مبلغ 53 مليار دولار في يوم واحد، بينما عاكست أسهم الأمن السيبراني التيار.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "China bought more than 700,000 metric tons of US soybeans, in its first major purchase since talks between the two countries' leaders this month, bringing Beijing closer to meeting its annual commitment to buy 25 million tons.",
+          "en": "Alphabet shares lost 53 billion dollars in one day, while cybersecurity stocks moved against the trend.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أغلقت بورصة وول ستريت جلسة الثلاثاء على تراجعات جماعية مع ارتفاع عوائد سندات الخزانة، إذ أغلق مؤشر داو جونز مستقرًا، وانخفض مؤشر ناسداك بنحو 0.62%، وأغلق مؤشر S&P 500 على تراجع بنسبة 0.34%.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Wall Street closed Tuesday's session broadly lower as Treasury yields rose, with the Dow Jones closing flat, the Nasdaq down about 0.62%, and the S&P 500 closing down 0.34%.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "بدد «الذهب الافتراضي» مدخرات متعاملين عبر منصات خارجية غير مرخصة.",
+          "ar": "تسدد شركات التأمين 74.7 مليون درهم يوميًا مقابل مطالبات العلاج في الإمارات.",
           "src_ar": "الإمارات اليوم",
-          "en": "“Virtual gold” wiped out the savings of traders through unlicensed offshore platforms.",
+          "en": "Insurance companies pay 74.7 million dirhams daily toward treatment claims in the UAE.",
           "src_en": "Emirates Today"
         }
       ]
@@ -72,15 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أوقف توتنهام سلسلة انتصارات ضيفه برايتون بتعادلهما 1-1 في الدوري الإنجليزي الممتاز.",
+          "ar": "أوقف إيفرتون صحوة ضيفه مانشستر سيتي في الدوري الإنجليزي الممتاز وفرض عليه التعادل 0-0.",
           "src_ar": "بي إن سبورتس",
-          "en": "Tottenham halted visitors Brighton's winning run with a 1-1 draw in the Premier League.",
-          "src_en": "beIN Sports"
-        },
-        {
-          "ar": "أطاح ليدز يونايتد بمستضيفه هال سيتي 5-0، ملحقًا به الهزيمة الأولى على أرضه هذا الموسم في الدوري الإنجليزي الممتاز.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Leeds United thrashed hosts Hull City 5-0, inflicting their first home defeat of the season in the Premier League.",
+          "en": "Everton halted visitors Manchester City's resurgence in the English Premier League, holding them to a 0-0 draw.",
           "src_en": "beIN Sports"
         }
       ]
