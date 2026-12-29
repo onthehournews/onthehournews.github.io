@@ -1,44 +1,44 @@
 {
-  "id": "2026-12-29T13:00",
+  "id": "2026-12-29T14:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "لقي عاملان مصرعهما غرقًا داخل محطة مياه في الإسكندرية بعد كسر مفاجئ بسبب الأمطار.",
-          "src_ar": "العربية مصر",
-          "en": "Two workers drowned inside a water station in Alexandria after a sudden break caused by rain.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "ذكر الكرملين أن الرئيس الأمريكي لم يبلغ الرئيس الروسي مسبقًا بالضربات التي شنتها الولايات المتحدة على كوبا.",
+          "src_ar": "رويترز العربية",
+          "en": "The Kremlin said the US president did not notify the Russian president in advance of the strikes the United States launched on Cuba.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "أعربت البرازيل وكندا والمكسيك في بيان مشترك عن بالغ قلقها إزاء الوضع في كوبا عقب الضربات العسكرية الأمريكية، ودعت إلى ضبط النفس وخفض التصعيد وإفساح المجال للدبلوماسية، مؤكدة حق الشعب الكوبي في تقرير مستقبله بحرية ودون تدخل خارجي.",
+          "ar": "قال وزير الخارجية البريطاني إن حكومة بلاده لا يمكنها دعم الضربة التي شنتها الولايات المتحدة ضد كوبا، لأنها لم تر أدلة تبرر هذا العمل العسكري.",
+          "src_ar": "رويترز العربية",
+          "en": "The British foreign minister said his government cannot support the strike launched by the United States against Cuba, because it has not seen evidence justifying this military action.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "ذكرت وسائل إعلام رسمية إيرانية نقلًا عن وزير الخارجية أن هناك سوء تفاهم بين إيران والعراق، في وقت يضغط فيه رئيس الوزراء العراقي المدعوم من الولايات المتحدة على جماعة كتائب حزب الله المتحالفة مع إيران لتسليم أسلحتها إلى الدولة.",
+          "src_ar": "رويترز العربية",
+          "en": "Iranian state media reported, citing the foreign minister, that there is a misunderstanding between Iran and Iraq, at a time when the US-backed Iraqi prime minister is pressuring the Iran-allied Kataib Hezbollah group to hand its weapons over to the state.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أفادت وكالة يونهاب الكورية الجنوبية نقلًا عن مسؤول في وزارة الدفاع بأن البلاد تعتزم السعي سريعًا إلى اتفاق مع الولايات المتحدة لتأمين الوقود النووي لغواصاتها التي تخطط لتشغيلها بالطاقة النووية.",
+          "src_ar": "رويترز العربية",
+          "en": "South Korea's Yonhap news agency reported, citing a defence ministry official, that the country intends to move quickly toward an agreement with the United States to secure nuclear fuel for submarines it plans to operate with nuclear power.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "نشرت وكالة تاس الروسية مشاهد قالت إنها لاعتقال مدير شركة متخصصة في أمن المعلومات في موسكو بتهمة العمل لصالح جهاز الأمن الأوكراني.",
           "src_ar": "الجزيرة",
-          "en": "Brazil, Canada and Mexico expressed in a joint statement deep concern over the situation in Cuba following the US military strikes, and called for restraint, de-escalation and room for diplomacy, affirming the Cuban people's right to decide their future freely and without outside interference.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "دخلت 5 قوافل مساعدات إغاثية إماراتية تضم 43 شاحنة إلى غزة ضمن عملية «الفارس الشهم 3»، لتلبية الاحتياجات الإنسانية العاجلة للأسر الفلسطينية النازحة والمتضررة والتخفيف من معاناتها خلال فصل الشتاء.",
-          "src_ar": "وام",
-          "en": "5 UAE relief aid convoys comprising 43 trucks entered Gaza under Operation Chivalrous Knight 3, to meet the urgent humanitarian needs of displaced and affected Palestinian families and ease their suffering during winter.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "صدر مرسومان من محمد بن راشد بتشكيل مجلسي إدارة مؤسسة تنظيم الصناعة الأمنية ومؤسسة الاتصالات المتخصصة «نداء».",
-          "src_ar": "الإمارات اليوم",
-          "en": "Two decrees by Mohammed bin Rashid formed the boards of directors of the Security Industry Regulatory Agency and the Nedaa specialised communications corporation.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قالت شبكة أطباء السودان إن 69 معتقلًا توفوا خلال أسبوع في سجن دقريس الخاضع لسيطرة قوات الدعم السريع في نيالا.",
-          "src_ar": "الجزيرة",
-          "en": "The Sudan Doctors Network said 69 detainees died within a week at Dagris prison, controlled by the Rapid Support Forces, in Nyala.",
+          "en": "Russia's TASS agency published footage it said showed the arrest in Moscow of the director of an information-security company on charges of working for Ukraine's security service.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,28 +48,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قصر البنك الأهلي المصري استخدام تطبيقاته الإلكترونية على المتواجدين داخل مصر أو حاملي شرائح اتصالات محلية مفعّل بها التجوال، وأرجع ذلك إلى حماية حسابات العملاء من الاحتيال والهجمات السيبرانية.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "The National Bank of Egypt restricted use of its electronic applications to people inside Egypt or holders of local SIM cards with roaming enabled, attributing the move to protecting customer accounts from fraud and cyberattacks.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "قصر بنك مصر استخدام تطبيقاته الرقمية خارج البلاد على شرائح الاتصالات المصرية.",
+          "src_ar": "العربية مصر",
+          "en": "Banque Misr restricted use of its digital applications outside the country to Egyptian SIM cards.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "يسهّل «جي بي مورغان» تحويل 747 مليون دولار من زين الكويتية إلى الحكومة السورية.",
+          "ar": "استعاد بنك ستاندرد تشارترد خدماته المصرفية الرقمية بعد تعطلها في 3 أسواق آسيوية.",
           "src_ar": "العربية أعمال",
-          "en": "JPMorgan is facilitating the transfer of $747 million from Zain Kuwait to the Syrian government.",
+          "en": "Standard Chartered restored its digital banking services after an outage in 3 Asian markets.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "وسّع البلاديوم مكاسب الجلسة إلى 5% متجاوزًا 970 دولارًا.",
-          "src_ar": "العربية أعمال",
-          "en": "Palladium extended its session gains to 5%, exceeding $970.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "تراجعت قيمة الأموال المجمعة من الطروحات العامة الأولية في أوروبا بنسبة 16% إلى 14.9 مليار دولار منذ بداية 2026 وحتى منتصف ديسمبر، بحسب بيانات مجموعة بورصة لندن.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The value of funds raised from initial public offerings in Europe fell by 16% to $14.9 billion from the start of 2026 to mid-December, according to London Stock Exchange Group data.",
-          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +66,22 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يحدد اجتماع الثلاثاء موقف جمال الغندور وسمير عثمان من الاستمرار في لجنة الحكام.",
+          "ar": "يستهدف سيلتك الحصول على مبلغ يتراوح بين 4 و4.5 مليون جنيه إسترليني مقابل بيع هيثم حسن في يناير، بحسب موقع «سيلتس آر هير» الاسكتلندي.",
           "src_ar": "في الجول",
-          "en": "Tuesday's meeting will determine the position of Gamal El-Ghandour and Samir Osman regarding continuing on the referees committee.",
+          "en": "Celtic are targeting a fee of between £4 million and £4.5 million for selling Haitham Hassan in January, according to the Scottish site Celts Are Here.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "اختار «دوري أيقونات كرة القدم» دبي لاستضافة النسخة الأولى من منافساته العالمية خلال أبريل 2027 بمشاركة 16 ناديًا، في مواجهات بنظام كرة القدم السداسية تجمع أساطير كرة القدم ونجومها السابقين.",
+          "src_ar": "وام",
+          "en": "The Football Icons League has chosen Dubai to host the first edition of its global competition in April 2027 with 16 clubs taking part, in six-a-side matches bringing together football legends and former stars.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "أعلن غولدن ستيت ووريورز إصابة نجمه ستيفن كيري بكدمة في الركبة، دون تحديد موعد عودته إلى منافسات الدوري الأمريكي لكرة السلة.",
+          "src_ar": "بي إن سبورتس",
+          "en": "The Golden State Warriors announced that their star Stephen Curry has a knee bruise, without setting a date for his return to NBA action.",
+          "src_en": "beIN Sports"
         }
       ]
     }
