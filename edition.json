@@ -1,57 +1,45 @@
 {
-  "id": "2026-12-30T01:00",
+  "id": "2026-12-30T02:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الخارجية المصري إن القاهرة لن تسمح بانهيار السودان أو المساس بوحدة أراضيه.",
+          "ar": "ضربت أمطار غزيرة شوارع الإسكندرية، وسط تحذيرات هيئة الأرصاد من استمرار الاضطرابات الجوية.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's foreign minister said Cairo will not allow Sudan to collapse or its territorial unity to be undermined.",
+          "en": "Heavy rain hit the streets of Alexandria, amid Meteorological Authority warnings of continued weather disturbances.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "سقطت عصابة دولية تضم 21 متهمًا بينهم أجانب، جلبوا كميات كبيرة من الأقراص المخدرة من الخارج في هيئة بضائع غذائية، وبحوزتهم مضبوطات بقيمة نصف مليار جنيه.",
-          "src_ar": "العربية مصر",
-          "en": "An international gang of 21 suspects, including foreigners, was caught after bringing large quantities of narcotic pills from abroad disguised as food goods, with seizures worth half a billion pounds.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أفادت رويترز بأن المعلومات الإسرائيلية تشير إلى أن كوبا يمكن أن تستخدم المسيرات الإيرانية في مهاجمة الولايات المتحدة.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Reuters reported that Israeli information indicates Cuba could use Iranian drones to attack the United States.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "قال وزير الخارجية الإيراني إنه أكد لنظيره الكوري الجنوبي أن حرية الملاحة في مضيق هرمز تضمنها دول المنطقة.",
+          "ar": "دعت السفارة الأمريكية في الرياض الأمريكيين في الشرق الأوسط إلى توخي مزيد من الحيطة والحذر، نظرًا لتزايد خطر الهجمات المسلحة التي يشنها الحوثيون المدعومون من إيران، والجهود الإيرانية لاستهداف المسؤولين والمنشآت التابعة للحكومة الأمريكية في المنطقة.",
           "src_ar": "الجزيرة",
-          "en": "Iran's foreign minister said he assured his South Korean counterpart that freedom of navigation in the Strait of Hormuz is guaranteed by the region's countries.",
+          "en": "The US Embassy in Riyadh urged Americans in the Middle East to exercise greater caution, given the increased risk of armed attacks by the Iran-backed Houthis and Iranian efforts to target US government officials and facilities in the region.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "خصصت دبي 1475 دورية ورقيب سير لتأمين احتفالات رأس السنة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai allocated 1,475 patrols and traffic sergeants to secure New Year celebrations.",
-          "src_en": "Emirates Today"
+          "ar": "كشفت الولايات المتحدة عن استراتيجية جديدة للأمن الفضائي تستهدف تعزيز الاستثمارات التجارية والصناعات التكنولوجية وتوسيع النشاط الاقتصادي خارج الأرض، وتتضمن إعادة رواد فضاء أميركيين إلى القمر بحلول 2028 والبدء في إنشاء قاعدة قمرية دائمة بحلول 2030.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The United States unveiled a new space security strategy aimed at boosting commercial investment and technology industries and expanding economic activity beyond Earth, including returning American astronauts to the Moon by 2028 and beginning to establish a permanent lunar base by 2030.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قالت أوكرانيا إن 3 شركات أجنبية بدأت إنتاج صواريخ اعتراضية لصد الهجمات الروسية.",
-          "src_ar": "رويترز العربية",
-          "en": "Ukraine said 3 foreign companies have begun producing interceptor missiles to repel Russian attacks.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "دعا المندوب الروسي لدى مجلس الأمن إلى إدانة الهجوم الأمريكي على كوبا، مطالبًا واشنطن بوقف عدوانها.",
-          "src_ar": "الجزيرة",
-          "en": "Russia's delegate to the Security Council called for condemning the US attack on Cuba, demanding Washington halt its aggression.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "اجتمعت فصائل مسلحة عراقية بينها كتائب حزب الله لبحث ملف نزع السلاح وحصره بيد الدولة، بحضور رئيس هيئة الحشد الشعبي فالح الفياض.",
-          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
-          "en": "Iraqi armed factions, including Kataib Hezbollah, met to discuss disarmament and restricting weapons to the state, in the presence of Popular Mobilization Forces chief Faleh al-Fayyadh.",
-          "src_en": "Sky News Arabia Breaking and Al Jazeera"
+          "ar": "سيدلي كبار قادة التكنولوجيا، ومنهم ماسك وزوكربيرغ، بشهاداتهم أمام الكونغرس بشأن تنظيم الذكاء الاصطناعي، مع دفع المشرعين نحو ضمانات ورقابة أقوى.",
+          "src_ar": "غلف نيوز",
+          "en": "Top tech leaders, including Musk and Zuckerberg, will testify before Congress on AI regulation as lawmakers push for stronger safeguards and oversight.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -60,16 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت أسعار الفضة بقوة بعد بلوغها مستوى قياسيًا في الجلسة السابقة، إذ انخفضت الفضة في المعاملات الفورية بنسبة 9.5% إلى 72.12 دولار للأوقية.",
+          "ar": "اشترت الصين أكثر من 700 ألف طن متري من فول الصويا الأميركي، في أول عملية شراء كبرى لها منذ المحادثات التي جرت بين قادة البلدين هذا الشهر، ما يقرب بكين من الوفاء بالتزامها السنوي بشراء 25 مليون طن.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Silver prices fell sharply after reaching a record level in the previous session, with spot silver down 9.5% to $72.12 an ounce.",
+          "en": "China bought more than 700,000 metric tons of US soybeans, in its first major purchase since talks between the two countries' leaders this month, bringing Beijing closer to meeting its annual commitment to buy 25 million tons.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قالت شركة غوغل إن متسللًا إلكترونيًا سرق نسخًا من الترميز الخاص بنموذجي الذكاء الاصطناعي «جيميناي 4 هيدروجين» و«جيميناي 4 كربون»، بينما انخفضت أسهم ألفابت، المالكة لغوغل، بأكثر من 1%.",
+          "ar": "أغلقت بورصة وول ستريت جلسة الثلاثاء على تراجعات جماعية مع ارتفاع عوائد سندات الخزانة، إذ أغلق مؤشر داو جونز مستقرًا، وانخفض مؤشر ناسداك بنحو 0.62%، وأغلق مؤشر S&P 500 على تراجع بنسبة 0.34%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Google said a hacker stole copies of the code for the AI models Gemini 4 Hydrogen and Gemini 4 Carbon, while shares of Alphabet, Google's owner, fell by more than 1%.",
+          "en": "Wall Street closed Tuesday's session broadly lower as Treasury yields rose, with the Dow Jones closing flat, the Nasdaq down about 0.62%, and the S&P 500 closing down 0.34%.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "بدد «الذهب الافتراضي» مدخرات متعاملين عبر منصات خارجية غير مرخصة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "“Virtual gold” wiped out the savings of traders through unlicensed offshore platforms.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال مصدر من الأهلي إن أنباء اهتمام النادي بضم جوان بيزيرا غير صحيحة.",
-          "src_ar": "في الجول",
-          "en": "An Al Ahly source said reports of the club's interest in signing Joan Bezerra are untrue.",
-          "src_en": "FilGoal"
+          "ar": "أوقف توتنهام سلسلة انتصارات ضيفه برايتون بتعادلهما 1-1 في الدوري الإنجليزي الممتاز.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Tottenham halted visitors Brighton's winning run with a 1-1 draw in the Premier League.",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "أطاح ليدز يونايتد بمستضيفه هال سيتي 5-0، ملحقًا به الهزيمة الأولى على أرضه هذا الموسم في الدوري الإنجليزي الممتاز.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Leeds United thrashed hosts Hull City 5-0, inflicting their first home defeat of the season in the Premier League.",
+          "src_en": "beIN Sports"
         }
       ]
     }
