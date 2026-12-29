@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-29T08:00",
+  "id": "2026-12-29T09:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نقلت فوكس نيوز عن مسؤولين أمريكيين أن الدبلوماسيين الأمريكيين في هافانا قد يكون أمامهم 72 إلى 96 ساعة لإغلاق السفارة ومغادرة كوبا.",
-          "src_ar": "فوكس نيوز والجزيرة",
-          "en": "Fox News reported, citing US officials, that US diplomats in Havana may have 72 to 96 hours to close the embassy and leave Cuba.",
-          "src_en": "Fox News and Al Jazeera"
-        },
-        {
-          "ar": "قال السفير الأمريكي لدى الأمم المتحدة مايك والتز إن مسؤولي الاستخبارات كانوا يراقبون برنامج كوبا الهجومي للمسيّرات منذ أشهر، وإن النظام الكوبي واصل توسيعه رغم التحذيرات المباشرة.",
+          "ar": "قال الرئيس الأمريكي دونالد ترمب لنيويورك تايمز إنه كان سيعتبر نفسه مقصرًا في واجبه لو لم يتخذ قرار توجيه الضربات إلى كوبا.",
           "src_ar": "الجزيرة",
-          "en": "US Ambassador to the United Nations Mike Waltz said intelligence officials had been monitoring Cuba's offensive drone programme for months, and that the Cuban regime kept expanding it despite direct warnings.",
+          "en": "US President Donald Trump told The New York Times he would have considered himself remiss in his duty had he not taken the decision to strike Cuba.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "ذكرت نيويورك تايمز، وفقًا لبيانات الحركة الجوية، أن طائرات تجارية كانت قرب هافانا وقت الضربات الأمريكية، وأن الرحلات التجارية استمرت في المجال الجوي الكوبي قبل الضربات وبعدها، فيما لم يُفعَّل حظر المجال الجوي إلا بعد دقائق من الضربات.",
-          "src_ar": "نيويورك تايمز والجزيرة",
-          "en": "The New York Times reported, citing air-traffic data, that commercial aircraft were near Havana at the time of the US strikes, that commercial flights continued in Cuban airspace before and after the strikes, and that the airspace ban was only activated minutes after the strikes.",
-          "src_en": "The New York Times and Al Jazeera"
+          "ar": "نصحت الخارجية الأمريكية مواطنيها بإعادة النظر في السفر إلى كوبا بسبب الاضطرابات وعدم استقرار التيار الكهربائي.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "The US State Department advised its citizens to reconsider travel to Cuba because of unrest and electricity instability.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "نقلت مصادر رسمية عراقية أن هناك توصيات بنقل إدارة مطاري أربيل وجلال طالباني و4 منافذ حدودية إلى الحكومة الاتحادية.",
+          "ar": "طالب المتحدث باسم لجنة طوارئ الشتاء في غزة حسن النجار بفتح المعابر وإدخال الكرفانات ومواد الإعمار لمواجهة المنخفضات الجوية، مع دخول منخفض جوي قوي.",
           "src_ar": "الجزيرة",
-          "en": "Official Iraqi sources said there are recommendations to transfer the administration of Erbil and Jalal Talabani airports and 4 border crossings to the federal government.",
+          "en": "Hassan al-Najjar, spokesman for Gaza's winter emergency committee, called for opening the crossings and bringing in caravans and reconstruction materials to face the weather lows, as a strong low-pressure system moves in.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "شكّلت حكومة آيزنكوت لجنة لتنظيم تجنيد الحريديم وسط تحذيرات من خسائر بمليارات الشواكل.",
+          "ar": "غمرت الفيضانات شوارع وسيارات في مدينة باترسون بولاية نيوجيرسي الأمريكية عقب هطول أمطار غزيرة ناجمة عن سلسلة من العواصف.",
           "src_ar": "الجزيرة",
-          "en": "The Eisenkot government formed a committee to regulate Haredi conscription amid warnings of losses amounting to billions of shekels.",
+          "en": "Floods inundated streets and cars in the city of Paterson in the US state of New Jersey after heavy rain caused by a series of storms.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قُتل شخص وفُقد آخرون إثر تحطم طائرة قرب مطار في نيجيريا.",
-          "src_ar": "الجزيرة",
-          "en": "One person was killed and others went missing after a plane crashed near an airport in Nigeria.",
-          "src_en": "Al Jazeera"
+          "ar": "اقترضت امرأة 326.2 ألف درهم ورفضت ردّها معتبرة المبلغ مساعدة، بحسب ما أوردته الإمارات اليوم.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A woman borrowed 326.2 thousand dirhams and refused to repay it, considering the amount assistance, Emirates Today reported.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,9 +48,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "بلغت قيمة إصدارات البنوك القطرية من أدوات الدين المقومة بالدولار والريال نحو 21.85 مليار ريال قطري خلال عام 2026، وفق مسح خاص لسي إن بي سي عربية.",
+          "ar": "تعتزم مصر استيراد مليوني طن من منتجات الوقود في أول شهرين من عام 2027.",
+          "src_ar": "العربية مصر والعربية أعمال",
+          "en": "Egypt intends to import two million tons of fuel products in the first two months of 2027.",
+          "src_en": "Al Arabiya Egypt and Al Arabiya Business"
+        },
+        {
+          "ar": "توقع مصرف الإمارات العربية المتحدة المركزي نمو الناتج المحلي الإجمالي الحقيقي للدولة بنسبة 9.4% في عام 2027، مقارنة بنمو متوقع بنسبة 1.3% في عام 2026، بدعم من ارتفاع إنتاج النفط وتسارع نمو الأنشطة غير النفطية.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Qatari banks' issuances of dollar- and riyal-denominated debt instruments reached about 21.85 billion Qatari riyals during 2026, according to a special CNBC Arabia survey.",
+          "en": "The Central Bank of the UAE forecast the country's real GDP to grow by 9.4% in 2027, compared with expected growth of 1.3% in 2026, supported by higher oil production and faster growth in non-oil activities.",
           "src_en": "CNBC Arabia"
         }
       ]
