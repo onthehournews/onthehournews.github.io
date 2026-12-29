@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-29T05:00",
+  "id": "2026-12-29T06:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وجّهت شهادات ضحايا «طبيب الفيوم» اتهامات باستئصال الأرحام وإحداث عاهات مستديمة والتسبب في عدد من الوفيات، مطالبين بمحاسبته.",
-          "src_ar": "العربية مصر",
-          "en": "Testimonies by victims of the “Fayoum doctor” levelled accusations of removing uteruses, causing permanent disabilities and causing a number of deaths, demanding that he be held to account.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "نقلت إن بي سي عن مصدرين أن إدارة الرئيس الأمريكي دونالد ترمب لم تقدّم إفادات للكونغرس عن وجود مخاوف بشأن برنامج المسيرات في كوبا.",
+          "ar": "نقلت أكسيوس عن مصادر أن رؤساء لجان ديمقراطيين في الكونغرس الأمريكي يدرسون التصويت على وقف العمليات العسكرية ضد كوبا.",
           "src_ar": "الجزيرة",
-          "en": "NBC reported, citing two sources, that US President Donald Trump's administration did not provide briefings to Congress about concerns over the drone programme in Cuba.",
+          "en": "Axios reported, citing sources, that Democratic committee chairs in the US Congress are considering a vote to stop military operations against Cuba.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تجمّع متظاهرون أمام البيت الأبيض احتجاجًا على الضربات العسكرية الأمريكية على كوبا.",
+          "ar": "قال الرئيس البرازيلي لولا دا سيلفا إن الضربات الأمريكية تهدد وضع أمريكا اللاتينية والكاريبي كمنطقة سلام، وإن الأمم المتحدة تواجه أسوأ أزمة قيادة في تاريخها.",
           "src_ar": "الجزيرة",
-          "en": "Protesters gathered outside the White House in protest against the US military strikes on Cuba.",
+          "en": "Brazilian President Lula da Silva said the US strikes threaten the status of Latin America and the Caribbean as a zone of peace, and that the United Nations is facing the worst leadership crisis in its history.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال زعيم الديمقراطيين في مجلس النواب الأمريكي إنه لا دليل على أن كوبا شكّلت تهديدًا وشيكًا للأمن القومي الأمريكي.",
+          "ar": "قال رئيس الوزراء الأسترالي أنتوني ألبانيزي إن بلاده لا تؤيد الضربات الأمريكية على كوبا، وإنها تحث على اللجوء إلى الدبلوماسية بين واشنطن وهافانا.",
+          "src_ar": "رويترز العربية",
+          "en": "Australian Prime Minister Anthony Albanese said his country does not support the US strikes on Cuba and urges recourse to diplomacy between Washington and Havana.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أعلن السيناتور الديمقراطي كريس كونز دعوته وزير الخارجية الأمريكي ماركو روبيو إلى الإدلاء بشهادته أمام لجنة العلاقات الخارجية في مجلس الشيوخ يوم 27 يناير للرد على التساؤلات بشأن إخفاقات إدارة ترمب في السياسة الخارجية.",
           "src_ar": "الجزيرة",
-          "en": "The Democratic leader in the US House of Representatives said there was no evidence that Cuba had posed an imminent threat to US national security.",
+          "en": "Democratic Senator Chris Coons announced he had invited US Secretary of State Marco Rubio to testify before the Senate Foreign Relations Committee on 27 January to answer questions about the Trump administration's foreign policy failures.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقلت إيه بي سي عن شركة أمريكان إيرلاينز أنها ستعلّق الرحلات إلى كوبا حتى نهاية العام.",
-          "src_ar": "الجزيرة",
-          "en": "ABC reported, citing American Airlines, that it would suspend flights to Cuba until the end of the year.",
-          "src_en": "Al Jazeera"
+          "ar": "علّقت شركة أمريكان إيرلاينز رحلاتها إلى كوبا حتى الثاني من يناير على الأقل، في أعقاب حظر فرضته إدارة الطيران الفدرالية وإغلاقها المجال الجوي الكوبي أمام شركات الطيران والمشغلين الأمريكيين عقب الضربة الأمريكية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "American Airlines suspended its flights to Cuba until at least 2 January, following a ban imposed by the Federal Aviation Administration and its closure of Cuban airspace to US airlines and operators after the US strike.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أعلن الرئيس الجزائري عبد المجيد تبون إحباط محاولات اختطاف عمال شركة سوناطراك في النيجر، مؤكدًا استعداد بلاده لزيادة وجودها العسكري.",
+          "ar": "قال القائد العام لقوات شرق ليبيا صدام حفتر إن استقرار البلاد لا يتحقق إلا بتوحيد السلطة التنفيذية والذهاب نحو الانتخابات الرئاسية والبرلمانية.",
           "src_ar": "الجزيرة",
-          "en": "Algerian President Abdelmadjid Tebboune announced that attempts to kidnap Sonatrach company workers in Niger had been foiled, affirming his country's readiness to increase its military presence.",
+          "en": "The commander-in-chief of eastern Libya's forces, Saddam Haftar, said the country's stability can only be achieved by unifying the executive authority and moving towards presidential and parliamentary elections.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "ضربت ثلوج غزيرة وفيضانات الولايات المتحدة مع اشتداد عاصفة شمالية شرقية، ما أدى إلى تقطّع السبل بالسائقين وإلغاء رحلات وانقطاع الكهرباء عن الآلاف في 14 ولاية شرقية.",
-          "src_ar": "غلف نيوز",
-          "en": "Heavy snow and flooding hit the United States as a nor'easter intensified, stranding drivers, cancelling flights and leaving thousands without power across 14 Eastern states.",
-          "src_en": "Gulf News"
         }
       ]
     },
@@ -60,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الثلاثاء على ارتفاع بنحو 0.72%، في وقت تراجعت فيه مؤشرات الأسهم الأمريكية في مطلع الأسبوع الأخير من التداول في عام 2026.",
+          "ar": "ارتفعت أسعار النفط في التعاملات المبكرة يوم الثلاثاء وسط تصاعد التوترات بين أمريكا وكوبا، إذ صعدت العقود الآجلة لخام برنت بنحو 1% إلى 91.04 دولار للبرميل، والعقود الآجلة للخام الأمريكي بنحو 1% إلى 80.69 دولار للبرميل.",
+          "src_ar": "سي إن بي سي عربية والجزيرة",
+          "en": "Oil prices rose in early trading on Tuesday amid escalating tensions between the United States and Cuba, with Brent crude futures up by about 1% to 91.04 dollars a barrel and US crude futures up by about 1% to 80.69 dollars a barrel.",
+          "src_en": "CNBC Arabia and Al Jazeera"
+        },
+        {
+          "ar": "ارتفعت أسعار الذهب على نحو طفيف بعد تراجعها بأكثر من 1% في الجلسة السابقة، في وقت يترقب فيه المستثمرون محضر أحدث اجتماع للسياسة النقدية لمجلس الاحتياطي الفدرالي الأمريكي، إذ زاد الذهب في المعاملات الفورية 0.3% إلى 3601.08 دولار للأونصة، وصعدت العقود الأمريكية الآجلة للذهب 0.4% إلى 3608.30 دولار للأونصة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's Nikkei index opened Tuesday trading up by about 0.72%, while US stock indices fell at the start of the last trading week of 2026.",
+          "en": "Gold prices rose slightly after falling by more than 1% in the previous session, as investors awaited the minutes of the US Federal Reserve's latest monetary policy meeting, with spot gold up 0.3% to 3601.08 dollars an ounce and US gold futures up 0.4% to 3608.30 dollars an ounce.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أعلن الرئيس الجزائري عبد المجيد تبون ارتفاع مساهمة الصناعة في الدخل القومي إلى 10%، متوقعًا وصولها قريبًا إلى 12 أو 13 بالمئة.",
+          "ar": "سجّل سوق العمل في المغرب ارتفاع البطالة إلى 10.5% مقارنة بـ9.5% في الفصل السابق، وفق المندوبية السامية للتخطيط.",
           "src_ar": "الجزيرة",
-          "en": "Algerian President Abdelmadjid Tebboune announced that industry's contribution to national income had risen to 10%, expecting it to reach 12 or 13 percent soon.",
+          "en": "Morocco's labour market recorded unemployment rising to 10.5%, compared with 9.5% in the previous quarter, according to the High Commission for Planning.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "يتجه قطاع السلع الاستهلاكية الأساسية في الولايات المتحدة نحو أداء قوي في عام 2026 رغم المخاوف الصحية هذا العام، إذ أنهى مؤشر ستاندرد آند بورز 500 للقطاع جلسة الاثنين مرتفعًا بنسبة 0.2%، بدعم من سهمي دولار تري ودولار جنرال اللذين ارتفعا بنسبة 4% و3% على التوالي.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The US consumer staples sector is heading for a strong performance in 2026 despite health concerns this year, with the S&P 500 consumer staples index ending Monday's session up 0.2%, supported by Dollar Tree and Dollar General shares, which rose 4% and 3% respectively.",
-          "src_en": "CNBC Arabia"
         }
       ]
     }
