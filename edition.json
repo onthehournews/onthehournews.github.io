@@ -1,74 +1,50 @@
 {
-  "id": "2026-12-29T06:00",
+  "id": "2026-12-29T07:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نقلت أكسيوس عن مصادر أن رؤساء لجان ديمقراطيين في الكونغرس الأمريكي يدرسون التصويت على وقف العمليات العسكرية ضد كوبا.",
+          "ar": "ادّعت وسائل إعلام مرتبطة بالحرس الثوري الإيراني عقد اجتماع سري بين ويتكوف والزعيم الإصلاحي الإيراني مرعشي.",
+          "src_ar": "غلف نيوز",
+          "en": "IRGC-linked media claimed a secret meeting between Witkoff and Iranian reformist leader Marashi.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "طلبت روسيا والصين عقد اجتماع طارئ لمجلس الأمن الدولي بشأن الضربات الأمريكية على كوبا، وسط مخاوف من إجراءات غير قانونية وإدانة عالمية.",
+          "src_ar": "غلف نيوز",
+          "en": "Russia and China sought an emergency UN Security Council meeting over the US strikes on Cuba, amid concerns over illegal actions and global condemnation.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "نقلت إيه بي سي نيوز عن مصادر مطلعة أن مسؤولين في إدارة ترمب أبلغوا المشرعين بعدم وجود أدلة على هجوم وشيك من كوبا.",
           "src_ar": "الجزيرة",
-          "en": "Axios reported, citing sources, that Democratic committee chairs in the US Congress are considering a vote to stop military operations against Cuba.",
+          "en": "ABC News reported, citing informed sources, that Trump administration officials told lawmakers there is no evidence of an imminent attack from Cuba.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس البرازيلي لولا دا سيلفا إن الضربات الأمريكية تهدد وضع أمريكا اللاتينية والكاريبي كمنطقة سلام، وإن الأمم المتحدة تواجه أسوأ أزمة قيادة في تاريخها.",
+          "ar": "قال وزير الخارجية الصيني إن بلاده تعارض الاستخدام التعسفي للقوة من جانب الولايات المتحدة ضد كوبا.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "China's foreign minister said his country opposes the arbitrary use of force by the United States against Cuba.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "اتسع اضطراب الرحلات الجوية في الأمريكتين بعد الضربات الأمريكية على كوبا، مع تقطّع السبل بالمسافرين وسط إغلاق المجالات الجوية وفوضى سفر العطلات.",
+          "src_ar": "غلف نيوز",
+          "en": "Flight disruptions spread across the Americas after the US strikes on Cuba, leaving travellers stranded amid airspace closures and holiday travel chaos.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قال وزير الخارجية الليبي الطاهر الباعور إن طرابلس حريصة على إنهاء الأزمة ووقف التصعيد بما يحفظ وحدة السودان وسيادته.",
           "src_ar": "الجزيرة",
-          "en": "Brazilian President Lula da Silva said the US strikes threaten the status of Latin America and the Caribbean as a zone of peace, and that the United Nations is facing the worst leadership crisis in its history.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال رئيس الوزراء الأسترالي أنتوني ألبانيزي إن بلاده لا تؤيد الضربات الأمريكية على كوبا، وإنها تحث على اللجوء إلى الدبلوماسية بين واشنطن وهافانا.",
-          "src_ar": "رويترز العربية",
-          "en": "Australian Prime Minister Anthony Albanese said his country does not support the US strikes on Cuba and urges recourse to diplomacy between Washington and Havana.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أعلن السيناتور الديمقراطي كريس كونز دعوته وزير الخارجية الأمريكي ماركو روبيو إلى الإدلاء بشهادته أمام لجنة العلاقات الخارجية في مجلس الشيوخ يوم 27 يناير للرد على التساؤلات بشأن إخفاقات إدارة ترمب في السياسة الخارجية.",
-          "src_ar": "الجزيرة",
-          "en": "Democratic Senator Chris Coons announced he had invited US Secretary of State Marco Rubio to testify before the Senate Foreign Relations Committee on 27 January to answer questions about the Trump administration's foreign policy failures.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "علّقت شركة أمريكان إيرلاينز رحلاتها إلى كوبا حتى الثاني من يناير على الأقل، في أعقاب حظر فرضته إدارة الطيران الفدرالية وإغلاقها المجال الجوي الكوبي أمام شركات الطيران والمشغلين الأمريكيين عقب الضربة الأمريكية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "American Airlines suspended its flights to Cuba until at least 2 January, following a ban imposed by the Federal Aviation Administration and its closure of Cuban airspace to US airlines and operators after the US strike.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قال القائد العام لقوات شرق ليبيا صدام حفتر إن استقرار البلاد لا يتحقق إلا بتوحيد السلطة التنفيذية والذهاب نحو الانتخابات الرئاسية والبرلمانية.",
-          "src_ar": "الجزيرة",
-          "en": "The commander-in-chief of eastern Libya's forces, Saddam Haftar, said the country's stability can only be achieved by unifying the executive authority and moving towards presidential and parliamentary elections.",
-          "src_en": "Al Jazeera"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
-        {
-          "ar": "ارتفعت أسعار النفط في التعاملات المبكرة يوم الثلاثاء وسط تصاعد التوترات بين أمريكا وكوبا، إذ صعدت العقود الآجلة لخام برنت بنحو 1% إلى 91.04 دولار للبرميل، والعقود الآجلة للخام الأمريكي بنحو 1% إلى 80.69 دولار للبرميل.",
-          "src_ar": "سي إن بي سي عربية والجزيرة",
-          "en": "Oil prices rose in early trading on Tuesday amid escalating tensions between the United States and Cuba, with Brent crude futures up by about 1% to 91.04 dollars a barrel and US crude futures up by about 1% to 80.69 dollars a barrel.",
-          "src_en": "CNBC Arabia and Al Jazeera"
-        },
-        {
-          "ar": "ارتفعت أسعار الذهب على نحو طفيف بعد تراجعها بأكثر من 1% في الجلسة السابقة، في وقت يترقب فيه المستثمرون محضر أحدث اجتماع للسياسة النقدية لمجلس الاحتياطي الفدرالي الأمريكي، إذ زاد الذهب في المعاملات الفورية 0.3% إلى 3601.08 دولار للأونصة، وصعدت العقود الأمريكية الآجلة للذهب 0.4% إلى 3608.30 دولار للأونصة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Gold prices rose slightly after falling by more than 1% in the previous session, as investors awaited the minutes of the US Federal Reserve's latest monetary policy meeting, with spot gold up 0.3% to 3601.08 dollars an ounce and US gold futures up 0.4% to 3608.30 dollars an ounce.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "سجّل سوق العمل في المغرب ارتفاع البطالة إلى 10.5% مقارنة بـ9.5% في الفصل السابق، وفق المندوبية السامية للتخطيط.",
-          "src_ar": "الجزيرة",
-          "en": "Morocco's labour market recorded unemployment rising to 10.5%, compared with 9.5% in the previous quarter, according to the High Commission for Planning.",
+          "en": "Libyan Foreign Minister Taher al-Baour said Tripoli is keen to end the crisis and stop the escalation in a way that preserves Sudan's unity and sovereignty.",
           "src_en": "Al Jazeera"
         }
       ]
