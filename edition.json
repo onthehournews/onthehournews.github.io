@@ -1,33 +1,51 @@
 {
-  "id": "2026-12-29T10:00",
+  "id": "2026-12-29T11:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت شركة ناقلات القطرية أن ناقلتها للغاز الطبيعي المسال «بو سمرة» تعرضت للإصابة بأجسام مجهولة في مضيق هرمز أمس الاثنين، وأن السفينة تعرضت لأضرار يجري تقييم حجمها، دون إصابة أي من أفراد الطاقم.",
-          "src_ar": "الجزيرة وسي إن بي سي عربية والعربية أعمال والإمارات اليوم",
-          "en": "Qatar's Nakilat said its liquefied natural gas carrier Bu Samra was hit by unknown objects in the Strait of Hormuz yesterday, Monday, and sustained damage whose extent is being assessed, with no crew members injured.",
-          "src_en": "Al Jazeera, CNBC Arabia, Al Arabiya Business and Emirates Today"
+          "ar": "استقبل الرئيس السوري أحمد الشرع وزير الخارجية المصري في دمشق لأول مرة.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Syrian President Ahmed al-Sharaa received Egypt's foreign minister in Damascus for the first time.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تبادل وزير الخارجية العُماني ونظيره الإيراني، خلال اتصال هاتفي، الرؤى بشأن تطورات المشهد الإقليمي، واتفقا على أهمية تكثيف الاتصالات والتنسيق بين دول المنطقة لدعم أمنها واستقرارها عبر الحوار واحتواء التوترات.",
+          "ar": "قال وزير النقل المصري كامل الوزير إن المواطن المصري سيستقل القطار الكهربائي السريع من محطة السخنة إلى محافظة مطروح بحلول يوليو 2027، وإن الوزارة تنفذ خططًا عاجلة للقضاء على المزلقانات الأكثر خطورة، مشيرًا إلى وجود قرابة 1200 مزلقان في مصر، وإضافة 30 قطارًا على خطوط السكك الحديدية و30 قطارًا جديدًا أخرى خلال يناير المقبل.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Egypt's transport minister Kamel El-Wazir said Egyptians will ride the high-speed electric train from Sokhna station to Matrouh governorate by July 2027, and that the ministry is implementing urgent plans to eliminate the most dangerous level crossings, noting there are about 1,200 crossings in Egypt, with 30 trains added to railway lines and 30 more new trains coming next January.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "ترفض هافانا التهديدات الأميركية وسط تحرك دولي لاحتواء الأزمة، فيما رفعت وزارة الخارجية الأميركية تحذير السفر الخاص بكوبا إلى المستوى الثالث، داعية الأميركيين إلى إعادة النظر في خطط زيارة الجزيرة بسبب الاضطرابات والجريمة وعدم استقرار إمدادات الكهرباء.",
+          "src_ar": "سي إن بي سي عربية ورويترز العربية",
+          "en": "Havana is rejecting US threats amid an international move to contain the crisis, while the US State Department raised its Cuba travel warning to level three, urging Americans to reconsider plans to visit the island because of unrest, crime and unstable electricity supplies.",
+          "src_en": "CNBC Arabia and Reuters Arabic"
+        },
+        {
+          "ar": "توقعت سلطنة عُمان هطول أمطار متفرقة قد تكون رعدية أحيانًا اعتبارًا من مساء غد الأربعاء وحتى السبت على المحافظات الشمالية، مع أفضلية لمحافظات مسندم والبريمي وشمال الباطنة.",
           "src_ar": "مركز الأخبار",
-          "en": "Oman's foreign minister and his Iranian counterpart exchanged views on regional developments in a phone call and agreed on the importance of intensifying contacts and coordination among regional countries to support their security and stability through dialogue and containing tensions.",
+          "en": "Oman forecast scattered rain, at times thundery, from tomorrow Wednesday evening until Saturday over the northern governorates, favouring Musandam, Al Buraimi and North Al Batinah.",
           "src_en": "News Center"
         },
         {
-          "ar": "قد تشهد دولة الإمارات أمطارًا ليلة رأس السنة، تليها درجات حرارة أكثر برودة ورياح تصل سرعتها إلى 45 كيلومترًا في الساعة وبحر مضطرب، وفق المركز الوطني للأرصاد.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE could see rain on New Year's Eve, followed by colder temperatures, winds of up to 45km/h and rough seas, according to the National Centre of Meteorology.",
-          "src_en": "Gulf News"
+          "ar": "أمهلت قوات الاحتلال سكان بنايتين في بلدة عصيرة الشمالية شمالي نابلس 3 دقائق لإخلائهما قبل هدمهما، وشرّدت ساكنيهما دون السماح لهم بأخذ ممتلكاتهم.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli occupation forces gave residents of two buildings in the town of Asira al-Shamaliya, north of Nablus, 3 minutes to evacuate before demolishing them, displacing the residents without allowing them to take their belongings.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أعلنت الحركة الطلابية في صربيا فوز مرشحها أستاذ الكيمياء بجامعة بلغراد رادومير سايتشيتش برئاسة البلاد.",
+          "src_ar": "الجزيرة",
+          "en": "Serbia's student movement announced that its candidate, University of Belgrade chemistry professor Radomir Sajcic, had won the country's presidency.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,28 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أعلنت شركة المملكة القابضة بيع جزء من حصصها في 12 استثمارًا دوليًا بقيمة إجمالية بلغت 2.07 مليار دولار، ما يعادل نحو 7.8 مليار ريال، شملت أسهمًا في سيتي جروب وميتا وأوبر وعلي بابا وتينسنت وبايدو وريو تينتو وبي إتش بي وغيرها.",
-          "src_ar": "العربية أعمال",
-          "en": "Kingdom Holding announced the sale of part of its stakes in 12 international investments for a total of 2.07 billion dollars, equivalent to about 7.8 billion riyals, including shares in Citigroup, Meta, Uber, Alibaba, Tencent, Baidu, Rio Tinto, BHP and others.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "اعتمدت الشركة السعودية لخدمات السيارات والمعدات «ساسكو» مستهدفًا لخفض إجمالي قروضها البنكية بنسبة تتراوح بين 30% و50% بنهاية عام 2027، مقارنة بنحو 1.82 مليار ريال في 30 سبتمبر 2026.",
-          "src_ar": "العربية أعمال",
-          "en": "Saudi Automotive Services Company (SASCO) adopted a target to reduce its total bank loans by between 30% and 50% by the end of 2027, compared with about 1.82 billion riyals on 30 September 2026.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "فقدت أسهم قطاع الرعاية الصحية السعودي أكثر من 8 مليارات ريال في آخر 5 جلسات، وهوى مؤشر القطاع في تاسي إلى أدنى مستوياته في 5 سنوات، بعد تحديث السعودية الأسعار المرجعية للخدمات الصحية لأول مرة منذ عام 2017.",
+          "ar": "افتتحت الأسواق الإماراتية وبورصة الكويت على ارتفاع في مستهل تعاملات جلسة الثلاثاء، إذ صعد مؤشر سوق دبي 0.1% واقترب المؤشر الأول الكويتي من 9 آلاف نقطة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi healthcare sector shares lost more than 8 billion riyals in the last 5 sessions, and the sector index on Tadawul fell to its lowest levels in 5 years, after Saudi Arabia updated reference prices for healthcare services for the first time since 2017.",
+          "en": "UAE markets and Boursa Kuwait opened higher at the start of Tuesday's session, with Dubai's market index up 0.1% and Kuwait's Premier Market index approaching 9,000 points.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال بنك ستاندرد تشارترد إن خدماته المصرفية عبر الإنترنت والهاتف المحمول عادت في جميع الأسواق، بعدما تسببت صعوبات تقنية في تعطيل الوصول إلى خدماته الرقمية في مناطق من آسيا وأفريقيا.",
-          "src_ar": "رويترز العربية",
-          "en": "Standard Chartered said its online and mobile banking services were back in all markets after technical difficulties disrupted access to its digital services in parts of Asia and Africa.",
-          "src_en": "Reuters Arabic"
+          "ar": "تراجعت أسعار الذهب في دبي مع اقتراب سعر غرام عيار 22 من 400 درهم، وسط تحولات في الأسواق العالمية ومخاوف بشأن التضخم في الولايات المتحدة.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai gold rates dipped as 22K neared Dh400 per gram, amid global market shifts and US inflation concerns.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "ارتفعت أرباح شركة اليمامة للحديد 240% في السنة المالية المنتهية في سبتمبر الماضي.",
+          "src_ar": "العربية أعمال",
+          "en": "Yamama Iron's profits rose 240% in the financial year ended last September.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -66,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال كريستيانو رونالدو إن الوصول إلى 1000 هدف بالنسبة إليه أهم من أول دوري أبطال أوروبا وأول كرة ذهبية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Cristiano Ronaldo said reaching 1000 goals is more important to him than his first Champions League title and his first Ballon d'Or.",
-          "src_en": "CNBC Arabia"
+          "ar": "تستكمل أندية دوري المحترفين الإماراتي لكرة القدم منافسات الجولة السابعة المؤجلة بإقامة 3 مباريات اليوم ومثلها غدًا، وتتصدرها قمة الشارقة والنصر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "UAE Pro League clubs resume the postponed Round 7 fixtures with 3 matches today and the same number tomorrow, headlined by the Sharjah vs Al Nasr clash.",
+          "src_en": "Emirates Today"
         }
       ]
     }
