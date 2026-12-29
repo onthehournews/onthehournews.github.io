@@ -1,56 +1,68 @@
 {
-  "id": "2026-12-29T03:00",
+  "id": "2026-12-29T04:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعربت 26 دولة في الاتحاد الأوروبي، في بيان مشترك، عن قلقها إزاء العمل العسكري ضد كوبا.",
+          "ar": "وجّه الهلال الأحمر المصري فرق الاستجابة أثناء الطوارئ إلى موقع انهيار عقار مكوّن من 3 طوابق بشارع علي كاكولا بميدان البدري غرب مدينة أسيوط، لمساندة جهود الحماية المدنية والإسعاف وتقديم خدمات الإسعاف النفسي الأولي للمتضررين.",
+          "src_ar": "العربية مصر",
+          "en": "The Egyptian Red Crescent dispatched emergency response teams to the site of the collapse of a 3-storey building on Ali Kakoula Street in Al-Badri Square, west of Assiut, to support civil defence and ambulance efforts and provide first psychological aid to those affected.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قال وزير النقل المصري الفريق كامل الوزير إن طلب النائب أحمد عبد السلام هو السابع له ولم يرفض له شيئًا، وإنه ينفذ المطالب فور توافر الاعتمادات المالية ويدرج المشروعات الكبرى في الموازنة الجديدة.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Transport Minister Kamel El-Wazir said MP Ahmed Abdel Salam's request was his seventh and that he had not refused him anything, adding that he implements requests as soon as financial allocations are available and includes major projects in the new budget.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قالت القيادة المركزية الأمريكية إنها دمّرت زورقًا إيرانيًا مسيّرًا يُشتبه في أنه كان يحاول زرع ألغام في مضيق هرمز.",
           "src_ar": "الجزيرة",
-          "en": "26 European Union countries expressed, in a joint statement, their concern over the military action against Cuba.",
+          "en": "US Central Command said it destroyed an Iranian drone boat suspected of attempting to plant mines in the Strait of Hormuz.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقلت شبكة «سي إن إن» أن جلسة مجلس الأمن بشأن كوبا دُعي إلى عقدها بناءً على طلب الصين وروسيا، وفقاً للبعثة الدائمة لروسيا لدى الأمم المتحدة.",
+          "ar": "قال المتحدث المقبل باسم البيت الأبيض لفوكس نيوز إن الرئيس الأمريكي دونالد ترمب لن يسمح للنظام الكوبي بأن يتحول إلى حوثي منطقة الكاريبي.",
           "src_ar": "الجزيرة",
-          "en": "CNN reported that the UN Security Council session on Cuba was called at the request of China and Russia, according to Russia's permanent mission to the United Nations.",
+          "en": "The incoming White House spokesman told Fox News that US President Donald Trump will not allow the Cuban regime to become the Houthi of the Caribbean region.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "استنكر الديمقراطيون الضربات الجوية الأمريكية على كوبا يوم الاثنين، وتعهدوا بكبح استخدام الرئيس دونالد ترمب القوة عندما يتولون السيطرة على الكونغرس الأسبوع المقبل، عبر التهديد بحجب تمويل العمليات العسكرية وإصدار قرارات لوقفها.",
-          "src_ar": "رويترز العربية",
-          "en": "Democrats condemned the US airstrikes on Cuba on Monday and pledged to curb President Donald Trump's use of force when they take control of Congress next week, by threatening to withhold funding for military operations and passing resolutions to stop them.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إن الضربة الأمريكية على كوبا لاقت ترحيباً واسعاً بين المواطنين ذوي الأصول اللاتينية.",
+          "ar": "أعربت كندا والبرازيل والمكسيك، في بيان مشترك، عن قلقها إزاء الوضع في كوبا في أعقاب الضربات العسكرية الأمريكية، وأبدت استعدادها لدعم وتيسير الحوار بالتعاون مع شركائها الإقليميين والدوليين.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said the US strike on Cuba was widely welcomed among citizens of Latino origin.",
+          "en": "Canada, Brazil and Mexico expressed, in a joint statement, their concern over the situation in Cuba following the US military strikes, and said they were ready to support and facilitate dialogue in cooperation with their regional and international partners.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي يوم الاثنين إن روسيا تستعد لشن هجمات واسعة جديدة على البنية التحتية باستخدام عشرات الصواريخ، قبيل الهدنة الثانية من بين ثلاث هدن اتُّفق عليها خلال الحرب المستمرة منذ ما يقرب من خمس سنوات.",
-          "src_ar": "رويترز العربية",
-          "en": "Ukrainian President Volodymyr Zelensky said on Monday that Russia is preparing to launch new large-scale attacks on infrastructure using dozens of missiles, ahead of the second of three truces agreed during the war that has lasted nearly five years.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أعلنت إدارة الطيران الفيدرالية الأمريكية وقف الرحلات مؤقتاً في مطار ميامي الدولي بسبب حادث أمني.",
+          "ar": "مُدّد حظر مؤقت على شركات الطيران الأمريكية والطائرات المسجلة في الولايات المتحدة يمنعها من دخول المجال الجوي الكوبي حتى الساعة 9 من صباح يوم الثلاثاء بالتوقيت الشرقي، استنادًا إلى المخاطر المرتبطة بالنشاط العسكري المستمر.",
           "src_ar": "الجزيرة",
-          "en": "The US Federal Aviation Administration announced a temporary halt to flights at Miami International Airport due to a security incident.",
+          "en": "A temporary ban on US airlines and US-registered aircraft entering Cuban airspace was extended until 9 a.m. Eastern Time on Tuesday, based on risks associated with ongoing military activity.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "اشتكت إثيوبيا السودان إلى مجلس الأمن الدولي، واتهمته بدعم جبهة تيغراي بالسلاح والعتاد.",
+          "ar": "قالت وزارة الصحة الفلسطينية إن فتى استشهد برصاص الاحتلال خلال اقتحام طوباس شمالي الضفة الغربية، واحتُجز جثمانه.",
           "src_ar": "الجزيرة",
-          "en": "Ethiopia complained against Sudan to the UN Security Council, accusing it of supporting the Tigray front with weapons and equipment.",
+          "en": "The Palestinian Health Ministry said a boy was killed by occupation fire during a raid on Tubas in the northern West Bank, and his body was withheld.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قالت وزارة الصحة في غزة إن حصيلة الشهداء منذ بداية الحرب ارتفعت إلى 75 ألفًا.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza's Health Ministry said the death toll since the start of the war had risen to 75 thousand.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "اختار رئيس الوزراء الإسرائيلي غادي آيزنكوت المتحدث السابق باسم الجيش دانيال هاغاري متحدثًا وطنيًا لإسرائيل.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli Prime Minister Gadi Eisenkot chose former army spokesman Daniel Hagari as Israel's national spokesman.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,28 +72,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أوصت وزيرة الطاقة الإسرائيلية الجديدة أوريت فركاش هكوهين بإجراء مراجعة عاجلة لسياسة تصدير الغاز الطبيعي، وسط احتمالات تخصيص كميات أكبر للاستهلاك المحلي مع تنامي احتياجات مراكز بيانات الذكاء الاصطناعي للطاقة، وأكدت وزارة الطاقة أن الاتفاقية مع مصر لن تُلغى، لكنها قد تُعدَّل أو يُعاد التفاوض بشأنها.",
+          "ar": "تباينت العقود الآجلة لمؤشرات الأسهم الأمريكية خلال تعاملات مساء الاثنين 28 ديسمبر، قبيل أسبوع تداول قصير بسبب العطلات، إذ ارتفعت العقود الآجلة لمؤشر داو جونز الصناعي 16 نقطة، أي بنسبة 0.03%، فيما انخفضت العقود الآجلة لمؤشر ستاندرد آند بورز 500 بنسبة 0.2% والعقود الآجلة لمؤشر ناسداك 100 بنسبة 0.2%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Israel's new Energy Minister Orit Farkash Hacohen recommended an urgent review of natural gas export policy, amid the possibility of allocating larger quantities for domestic consumption as AI data centres' energy needs grow, and the Energy Ministry confirmed that the agreement with Egypt will not be cancelled, but may be amended or renegotiated.",
+          "en": "US stock index futures were mixed in Monday evening trading on 28 December, ahead of a short holiday trading week, with Dow Jones Industrial Average futures rising 16 points, or 0.03%, while S&P 500 futures fell 0.2% and Nasdaq 100 futures fell 0.2%.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "رُصدت قبل الضربات العسكرية الأمريكية على كوبا رهانات مثيرة للشبهات نفذها 61 حساباً حديث الإنشاء على منصة «بوليماركت»، بلغت قيمتها نحو 17 ألف دولار مقابل عوائد محتملة تقدر بنحو 143 ألف دولار، وفقاً لتقرير صادر عن شركة التحليلات «بيتينت».",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Suspicious bets were detected before the US military strikes on Cuba, placed by 61 newly created accounts on the Polymarket platform, worth about 17 thousand dollars against potential returns estimated at about 143 thousand dollars, according to a report by the analytics firm Beitent.",
-          "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "رفض المدرب البرتغالي ليوناردو جارديم تدريب شباب الأهلي دبي والأهلي المصري، وفقاً لتقرير صحفي.",
-          "src_ar": "في الجول",
-          "en": "Portuguese coach Leonardo Jardim refused to coach Shabab Al Ahli Dubai and Egypt's Al Ahly, according to a press report.",
-          "src_en": "FilGoal"
         }
       ]
     }
