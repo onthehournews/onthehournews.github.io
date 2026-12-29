@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-29T17:00",
+  "id": "2026-12-29T18:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انهارت أجزاء من عقار قديم خالٍ من السكان في منطقة اللبان بحي الجمرك في الإسكندرية بسبب سوء الأحوال الجوية، دون إصابات، وفرضت الأجهزة الأمنية كردونًا حول العقار مع فحص العقارات المجاورة للتأكد من سلامتها.",
+          "ar": "التقى الرئيس المصري عبد الفتاح السيسي في مدينة العلمين الملك حمد بن عيسى آل خليفة، ملك البحرين، في إطار زيارة خاصة إلى مصر، وتبادل الزعيمان الرؤى حول القضايا الإقليمية والدولية، مؤكدين ضرورة خفض التصعيد في المنطقة، وقال السيسي إن مصر تعتبر الأمن القومي العربي وحدة واحدة لا تتجزأ.",
           "src_ar": "العربية مصر",
-          "en": "Parts of an old unoccupied building collapsed in the Labban area of Gomrok district in Alexandria due to bad weather, with no injuries; security forces cordoned off the building while neighbouring properties are inspected for safety.",
+          "en": "Egyptian President Abdel Fattah El-Sisi met Bahrain's King Hamad bin Isa Al Khalifa in New Alamein during a private visit to Egypt; the two leaders exchanged views on regional and international issues, stressing the need for de-escalation in the region, and El-Sisi said Egypt considers Arab national security one indivisible whole.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أفادت هيئة عمليات التجارة البحرية البريطانية بتلقي بلاغ عن انفجار مقذوف مجهول قرب الجانب الأيمن لناقلة نفط، على بعد 42 ميلًا بحريًا جنوب منطقة الفاو في العراق.",
-          "src_ar": "سي إن بي سي عربية والجزيرة ورويترز العربية",
-          "en": "The UK Maritime Trade Operations authority said it received a report of an unknown projectile exploding near the starboard side of an oil tanker, 42 nautical miles south of al-Faw in Iraq.",
-          "src_en": "CNBC Arabia, Al Jazeera and Reuters Arabic"
+          "ar": "حظرت إدارة الطيران الفدرالية الأميركية على شركات الطيران والمشغلين الأميركيين التحليق في منطقة معلومات الطيران الخاصة بهافانا لمخاطر تتعلق بالسلامة ناجمة عن أنشطة عسكرية جارية في كوبا، وقالت إن الحظر يظل ساريًا حتى الساعة 19:00.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The US Federal Aviation Administration banned US airlines and operators from flying in Havana's flight information region over safety risks from ongoing military activities in Cuba, saying the ban remains in effect until 19:00.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أطلقت دار الإفتاء المصرية منصة «حصين» لإصدار الفتاوى الشرعية بالذكاء الاصطناعي بعدة لغات، اعتمادًا على قاعدة بيانات الفتاوى الموثقة الصادرة عن الدار مع مراجعة بشرية من علماء متخصصين قبل اعتماد أي فتوى.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Dar al-Ifta launched the 'Haseen' platform to issue religious fatwas using artificial intelligence in several languages, drawing on its database of documented fatwas with human review by specialist scholars before any fatwa is approved.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "بعث الشيخ محمد بن راشد آل مكتوم رسالة خطية إلى رئيس مجلس الوزراء الكويتي تتضمن دعوة لحضور القمة العالمية للحكومات المقرر عقدها في فبراير 2027.",
+          "src_ar": "وام",
+          "en": "Sheikh Mohammed bin Rashid Al Maktoum sent a written message to Kuwait's prime minister inviting him to attend the World Governments Summit scheduled for February 2027.",
+          "src_en": "WAM"
         },
         {
-          "ar": "أُصيب شاب برصاص قوات الاحتلال شرقي دير البلح وسط قطاع غزة، وأفادت منصات فلسطينية بأن إصابته خطيرة.",
+          "ar": "أعلنت هيئة الطرق والمواصلات في دبي مواعيد عمل جميع خدماتها خلال عطلة رأس السنة 2027، بما يشمل مراكز إسعاد المتعاملين والمواقف العامة مدفوعة الأجر والحافلات العامة ومترو دبي وترام دبي ووسائل النقل البحري ومراكز مزودي الخدمة لفحص المركبات وتسجيلها.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Dubai's Roads and Transport Authority announced operating hours for all its services during the 2027 New Year holiday, including Customer Happiness Centres, paid public parking, public buses, Dubai Metro and Dubai Tram, marine transport, and Service Provider Centres for vehicle testing and registration.",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "وجّه رئيس الوزراء العراقي علي الزيدي، القائد العام للقوات المسلحة، بفك ارتباط تشكيلين ودمجهما بالحشد الشعبي، فيما اعتبر وزير الخارجية الإيراني عباس عراقجي محادثات طهران داعمة للهدوء في العراق ودعا إلى الحوار بين الأطراف.",
           "src_ar": "الجزيرة",
-          "en": "A young man was wounded by Israeli occupation forces' fire east of Deir al-Balah in the central Gaza Strip, with Palestinian platforms reporting his injury as serious.",
+          "en": "Iraq's prime minister and commander-in-chief Ali al-Zaidi directed that two formations be detached and merged into the Popular Mobilization Forces, while Iranian Foreign Minister Abbas Araghchi considered the Tehran talks supportive of calm in Iraq and called for dialogue between the parties.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال رئيس الوزراء البولندي إن بلاده مستعدة لاستضافة قاعدة عسكرية أمريكية على أرضها في أي وقت، وإن الأمر يعود إلى واشنطن.",
-          "src_ar": "الجزيرة نقلًا عن وكالة الأنباء الألمانية",
-          "en": "Poland's prime minister said his country is ready to host a US military base on its soil at any time and that the matter is up to Washington.",
-          "src_en": "Al Jazeera citing dpa"
+          "ar": "يعتزم الاحتلال الإسرائيلي مناقشة مخططات لبناء وحدات استيطانية جديدة في مناطق متفرقة بالضفة الغربية.",
+          "src_ar": "الجزيرة",
+          "en": "The Israeli occupation intends to discuss plans to build new settlement units in various areas of the West Bank.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال مدير عام وزارة الصحة في غزة منير البرش إنه سُجلت نحو 6500 حالة إجهاض بين يناير وسبتمبر، فيما تواجه 74% من الحوامل مضاعفات الإجهاض والولادة المبكرة.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza health ministry director-general Munir al-Bursh said about 6,500 miscarriage cases were recorded between January and September, while 74% of pregnant women face complications of miscarriage and preterm birth.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -48,22 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سحب البنك المركزي المصري فائض سيولة بقيمة 587.85 مليار جنيه من 13 بنكًا في عطاء الوديعة الأسبوعية للعائد الثابت، آخر عطاء هذا العام، وتحصل البنوك على سعر فائدة 20.5% من الاستثمار في الوديعة.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "The Central Bank of Egypt withdrew surplus liquidity worth 587.85 billion pounds from 13 banks in the weekly fixed-rate deposit auction, the last auction this year; banks receive a 20.5% interest rate on the deposit.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "قصَر أكبر بنكين حكوميين في مصر التعامل عبر التطبيقات الإلكترونية على المستخدمين الموجودين داخل مصر، ضمن إجراءات احترازية لتأمين حسابات العملاء.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's two largest state-owned banks restricted transactions via electronic applications to users located inside Egypt, as part of precautionary measures to secure customer accounts.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "يستعد الاتحاد الأوروبي لوقف واردات الغاز الطبيعي المسال الروسي خلال ساعات.",
-          "src_ar": "العربية أعمال",
-          "en": "The European Union is preparing to halt imports of Russian liquefied natural gas within hours.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أعلنت ثلاثة بنوك في هولندا وقف الوصول إلى بعض خدماتها الإلكترونية بسبب تهديدات مرتبطة بالأمن السيبراني، وأوقف بنكا «إن.آي.بي.سي» و«آيفنس بنك» الوصول إلى منصات حسابات التوفير الخاصة بهما وسط تصاعد نشاط الهجمات الإلكترونية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Three banks in the Netherlands announced halting access to some of their electronic services over cybersecurity threats, with NIBC and Evens Bank suspending access to their savings account platforms amid rising cyberattack activity.",
-          "src_en": "CNBC Arabia"
+          "ar": "ارتفعت واردات أوكرانيا من الكهرباء خلال الأسبوع الممتد من 21 إلى 27 ديسمبر بنسبة 84.7%، بعد ضربة روسية واسعة النطاق استهدفت البنية التحتية للطاقة.",
+          "src_ar": "سي إن بي سي عربية نقلًا عن رويترز",
+          "en": "Ukraine's electricity imports rose by 84.7% during the week from 21 to 27 December, after a large-scale Russian strike targeted energy infrastructure.",
+          "src_en": "CNBC Arabia citing Reuters"
         }
       ]
     },
@@ -72,15 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يدير طاقم تحكيم مصري بقيادة أمين عمر مباراة نواذيبو وويليت إس سي في دوري أبطال إفريقيا، ويعاونه محمود أبو الرجال وأحمد حسام طه، ومحمد معروف حكمًا رابعًا، وأحمد الغندور حكمًا لتقنية الفيديو.",
+          "ar": "تُوّج الأهلي بلقب دوري مرتبط للكرة الطائرة للسيدات، ويلعب الأهلي ضد الزمالك ضمن منافسات الكبار مساء اليوم في مباراة تحصيل حاصل بعد حسم اللقب.",
           "src_ar": "في الجول",
-          "en": "An Egyptian refereeing crew led by Amin Omar will officiate the Nouadhibou vs Wiliete SC match in the CAF Champions League, assisted by Mahmoud Abou El Regal and Ahmed Hossam Taha, with Mohamed Maarouf as fourth official and Ahmed El Ghandour as video assistant referee.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "عاد جيرارد ديولوفيو، لاعب برشلونة السابق البالغ من العمر 32 عامًا، إلى التدرب مع أودينيزي بعد غياب قرابة 4 سنوات منذ آخر مباراة خاضها مع الفريق الإيطالي عام 2022، وسيحتاج إلى ما بين شهرين و4 أشهر من إعادة التأهيل.",
-          "src_ar": "في الجول",
-          "en": "Gerard Deulofeu, the 32-year-old former Barcelona player, returned to training with Udinese after an absence of nearly 4 years since his last match for the Italian team in 2022, and will need two to four months of rehabilitation.",
+          "en": "Al Ahly were crowned champions of the women's linked volleyball league, and Al Ahly play Zamalek in the senior competition this evening in a match with nothing at stake after the title was decided.",
           "src_en": "FilGoal"
         }
       ]
