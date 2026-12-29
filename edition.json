@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-30T00:00",
+  "id": "2026-12-30T01:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة البترول المصرية عن شواهد غازية واعدة في بئر استكشافية على عمق 6659 مترًا بأبو قير في البحر المتوسط، وقالت إن النتائج الأولية تفتح المجال أمام توسيع أنشطة البحث بالمنطقة.",
+          "ar": "قال وزير الخارجية المصري إن القاهرة لن تسمح بانهيار السودان أو المساس بوحدة أراضيه.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Petroleum Ministry announced promising gas indications in an exploratory well at a depth of 6,659 metres off Abu Qir in the Mediterranean, saying initial results open the way to expanding exploration in the area.",
+          "en": "Egypt's foreign minister said Cairo will not allow Sudan to collapse or its territorial unity to be undermined.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "اتهم مندوب واشنطن لدى مجلس الأمن مايك والتز كوبا بانتهاك حظر الأسلحة المفروض على كوريا الشمالية وتهريب معدات عسكرية إليها، فضلًا عن تسليح جماعات مسلحة في عدد من دول أميركا اللاتينية.",
+          "ar": "سقطت عصابة دولية تضم 21 متهمًا بينهم أجانب، جلبوا كميات كبيرة من الأقراص المخدرة من الخارج في هيئة بضائع غذائية، وبحوزتهم مضبوطات بقيمة نصف مليار جنيه.",
+          "src_ar": "العربية مصر",
+          "en": "An international gang of 21 suspects, including foreigners, was caught after bringing large quantities of narcotic pills from abroad disguised as food goods, with seizures worth half a billion pounds.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قال وزير الخارجية الإيراني إنه أكد لنظيره الكوري الجنوبي أن حرية الملاحة في مضيق هرمز تضمنها دول المنطقة.",
           "src_ar": "الجزيرة",
-          "en": "Washington's UN Security Council delegate Mike Waltz accused Cuba of violating the arms embargo on North Korea and smuggling military equipment to it, as well as arming armed groups in several Latin American countries.",
+          "en": "Iran's foreign minister said he assured his South Korean counterpart that freedom of navigation in the Strait of Hormuz is guaranteed by the region's countries.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حذّر الأمين العام للأمم المتحدة أنطونيو غوتيريش أمام مجلس الأمن من أن أي عمل عسكري إضافي في كوبا قد يؤدي إلى مواجهة أوسع نطاقًا، داعيًا إلى ممارسة أقصى درجات ضبط النفس.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "UN Secretary-General Antonio Guterres warned the Security Council that any further military action in Cuba could lead to a wider confrontation, calling for maximum restraint.",
-          "src_en": "CNBC Arabia"
+          "ar": "خصصت دبي 1475 دورية ورقيب سير لتأمين احتفالات رأس السنة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai allocated 1,475 patrols and traffic sergeants to secure New Year celebrations.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "حثّ سفير الصين لدى الأمم المتحدة واشنطن على الوقف الفوري لعملياتها العسكرية ضد كوبا وتجنب التصعيد.",
+          "ar": "قالت أوكرانيا إن 3 شركات أجنبية بدأت إنتاج صواريخ اعتراضية لصد الهجمات الروسية.",
+          "src_ar": "رويترز العربية",
+          "en": "Ukraine said 3 foreign companies have begun producing interceptor missiles to repel Russian attacks.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "دعا المندوب الروسي لدى مجلس الأمن إلى إدانة الهجوم الأمريكي على كوبا، مطالبًا واشنطن بوقف عدوانها.",
           "src_ar": "الجزيرة",
-          "en": "China's ambassador to the United Nations urged Washington to immediately halt its military operations against Cuba and avoid escalation.",
+          "en": "Russia's delegate to the Security Council called for condemning the US attack on Cuba, demanding Washington halt its aggression.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نشرت رأس الخيمة 1600 فرد أمن و300 دورية لضمان السلامة وانسيابية الحركة خلال احتفالات رأس السنة 2027، بما يشمل ألعابًا نارية قياسية.",
-          "src_ar": "غلف نيوز",
-          "en": "Ras Al Khaimah deployed 1,600 security staff and 300 patrols to ensure safety and smooth traffic during New Year 2027 celebrations, including record-breaking fireworks.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "أفادت منظمة الأمم المتحدة للطفولة «يونيسف» بأن نحو 203 ملايين طفل دون سن 18 عامًا سيحتاجون إلى مساعدات إنسانية خلال عام 2027، مؤكدة أن الحروب والصراعات المسلحة تمثل المحرك الرئيسي لهذه الأزمة.",
-          "src_ar": "الجزيرة",
-          "en": "UNICEF said about 203 million children under 18 will need humanitarian aid during 2027, affirming that wars and armed conflicts are the main driver of the crisis.",
-          "src_en": "Al Jazeera"
+          "ar": "اجتمعت فصائل مسلحة عراقية بينها كتائب حزب الله لبحث ملف نزع السلاح وحصره بيد الدولة، بحضور رئيس هيئة الحشد الشعبي فالح الفياض.",
+          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
+          "en": "Iraqi armed factions, including Kataib Hezbollah, met to discuss disarmament and restricting weapons to the state, in the presence of Popular Mobilization Forces chief Faleh al-Fayyadh.",
+          "src_en": "Sky News Arabia Breaking and Al Jazeera"
         }
       ]
     },
@@ -54,21 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفعت أسعار الذهب في مصر بينما تراجع الطلب مع استمرار الفجوة السعرية.",
-          "src_ar": "العربية مصر",
-          "en": "Gold prices rose in Egypt while demand fell as the price gap continued.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "انخفضت العقود الآجلة لخام برنت 78 سنتًا، أو 0.87%، لتبلغ عند التسوية 89.37 دولار للبرميل، بينما أعلنت طهران أنها لن تتفاوض مع أميركا ما لم تُستوفَ شروط محددة.",
+          "ar": "تراجعت أسعار الفضة بقوة بعد بلوغها مستوى قياسيًا في الجلسة السابقة، إذ انخفضت الفضة في المعاملات الفورية بنسبة 9.5% إلى 72.12 دولار للأوقية.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Brent crude futures fell 78 cents, or 0.87%, to settle at $89.37 a barrel, while Tehran announced it would not negotiate with America unless specific conditions are met.",
+          "en": "Silver prices fell sharply after reaching a record level in the previous session, with spot silver down 9.5% to $72.12 an ounce.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أظهر مشروع موازنة الكويت 2026-2027 مصروفات تقديرية عند نحو 36 مليار دينار مقابل إيرادات تتجاوز 16 مليار دينار.",
+          "ar": "قالت شركة غوغل إن متسللًا إلكترونيًا سرق نسخًا من الترميز الخاص بنموذجي الذكاء الاصطناعي «جيميناي 4 هيدروجين» و«جيميناي 4 كربون»، بينما انخفضت أسهم ألفابت، المالكة لغوغل، بأكثر من 1%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Kuwait's 2026-2027 draft budget showed estimated spending of about 36 billion dinars against revenues exceeding 16 billion dinars.",
+          "en": "Google said a hacker stole copies of the code for the AI models Gemini 4 Hydrogen and Gemini 4 Carbon, while shares of Alphabet, Google's owner, fell by more than 1%.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يدرس نادي شباب الأهلي دبي عرضًا من النادي الأهلي المصري للحصول على خدمات جوان بيزيرا.",
+          "ar": "قال مصدر من الأهلي إن أنباء اهتمام النادي بضم جوان بيزيرا غير صحيحة.",
           "src_ar": "في الجول",
-          "en": "Dubai's Shabab Al Ahli club is studying an offer from Egypt's Al Ahly to sign Joan Bezerra.",
+          "en": "An Al Ahly source said reports of the club's interest in signing Joan Bezerra are untrue.",
           "src_en": "FilGoal"
         }
       ]
