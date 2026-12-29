@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-29T21:00",
+  "id": "2026-12-29T22:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وقّعت هيئة المحطات النووية لتوليد الكهرباء في مصر مذكرة تفاهم مع شركة «روساتوم لحلول البنية التحتية» لدراسة إنشاء مجمع لتحلية مياه البحر بمنطقة الضبعة، بالتكامل مع البنية التحتية لمشروع المحطة النووية.",
+          "ar": "أحالت مصر 18 متهمًا، بينهم عمرو واكد وخالد أبو النجا، إلى المحاكمة الجنائية بتهم الانضمام إلى جماعة إرهابية وتمويلها.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Nuclear Power Plants Authority signed a memorandum of understanding with Rosatom Infrastructure Solutions to study building a seawater desalination complex in the Dabaa area, integrated with the nuclear plant project's infrastructure.",
+          "en": "Egypt referred 18 defendants, including Amr Waked and Khaled Abol Naga, to criminal trial on charges of joining and financing a terrorist group.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "اكتُشفت مقابر أثرية نادرة في الإسكندرية تضم توابيت وتماثيل من العصرين البطلمي والروماني.",
+          "ar": "أُلقي القبض في مصر على «طبيب مزيف» لا يحمل سوى الشهادة الإعدادية.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A \"fake doctor\" holding only a preparatory-school certificate was arrested in Egypt.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "ناقشت وزيرة التنمية المحلية والبيئة منال عوض مع لجنة الإدارة المحلية بمجلس النواب آليات تطبيق قانون تنظيم انتظار المركبات رقم 150 لسنة 2020 ولائحته التنفيذية، مؤكدة طرح مواقع الانتظار بالمحافظات وفق ضوابط تحمي حقوق المواطنين.",
           "src_ar": "العربية مصر",
-          "en": "Rare archaeological tombs containing sarcophagi and statues from the Ptolemaic and Roman eras were discovered in Alexandria.",
+          "en": "Local Development and Environment Minister Manal Awad discussed with parliament's local administration committee the mechanisms for implementing vehicle-parking law No. 150 of 2020 and its executive regulations, stressing that parking sites in the governorates would be offered under controls protecting citizens' rights.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال المندوب الأميركي لدى الأمم المتحدة إن كوبا تستضيف بعض أكبر قواعد الاستخبارات الصينية والروسية في العالم.",
+          "ar": "قال الرئيس الأميركي دونالد ترمب إن إيران تسعى بشدة للتوصل إلى اتفاق تاريخي مع الولايات المتحدة، لكنها تماطل مستفيدة من الانقسامات السياسية الأميركية.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said Iran keenly seeks a historic deal with the United States but is stalling, exploiting US political divisions.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أجرى رئيس الوزراء وزير الخارجية القطري اتصالًا بوزير الخارجية السعودي تناول جهود خفض التصعيد في المنطقة، مؤكدًا دعم حل يضمن حرية الملاحة ويمهد لاتفاق يحقق السلام.",
+          "src_ar": "الجزيرة",
+          "en": "Qatar's prime minister and foreign minister held a call with the Saudi foreign minister on de-escalation efforts in the region, affirming support for a solution that ensures freedom of navigation and paves the way for a peace agreement.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "اعتقلت السلطات الكويتية ثمانية مشتبه بهم بتهمة احتجاز 18 عاملة منزلية في قبو، في إطار جهود مكافحة الاتجار بالبشر.",
+          "src_ar": "غلف نيوز",
+          "en": "Kuwaiti authorities arrested eight suspects for allegedly holding 18 domestic workers captive in a basement, as part of efforts to combat human trafficking.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قطع مناصرو حزب الله جسر الرينغ وطريقي سليم سلام وبشارة الخوري في بيروت.",
           "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "The US representative to the United Nations said Cuba hosts some of the largest Chinese and Russian intelligence bases in the world.",
+          "en": "Hezbollah supporters blocked the Ring Bridge and the Salim Salam and Bechara El Khoury roads in Beirut.",
           "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "أعلنت رئيسة مجلس النواب الإسباني كايتانا ألفاريز دي توليدو أن الملك فيليبي رشّح زعيم الحزب الشعبي المحافظ ألبرتو نونييث فيخو لخوض تصويت برلماني لتولي منصب رئيس الوزراء.",
-          "src_ar": "رويترز العربية",
-          "en": "Spanish parliament speaker Cayetana Alvarez de Toledo announced that King Felipe nominated conservative People's Party leader Alberto Nunez Feijoo for a parliamentary vote to become prime minister.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أفادت غوغل بأن متسللًا حصل على شفرة اثنين من نماذج «جيميناي» للذكاء الاصطناعي.",
-          "src_ar": "مركز الأخبار",
-          "en": "Google said a hacker obtained the code of two of its Gemini artificial intelligence models.",
-          "src_en": "News Center"
         }
       ]
     },
@@ -48,21 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجّلت تدفقات الأموال الساخنة في مصر 610 ملايين دولار خلال يومين.",
-          "src_ar": "العربية مصر",
-          "en": "Hot-money flows in Egypt recorded 610 million dollars over two days.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "ارتفعت أرباح بنك مصر 20% إلى 82.3 مليار جنيه في أول 9 أشهر من 2026، وبلغ الربح قبل الضرائب 130.97 مليار جنيه، فيما ارتفع صافي قروض وتسهيلات العملاء 14% إلى 1.604 تريليون جنيه بنهاية سبتمبر 2026.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Banque Misr's profits rose 20% to 82.3 billion pounds in the first nine months of 2026, with pre-tax profit reaching 130.97 billion pounds, while net customer loans and facilities rose 14% to 1.604 trillion pounds by end-September 2026.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "توسّع «فلاي دبي» شبكتها بست وجهات جديدة وسبعة خطوط مستأنفة، مع وصول أسطولها إلى 100 طائرة.",
-          "src_ar": "غلف نيوز",
-          "en": "flydubai is expanding its network with six new destinations and seven resumed routes, as its fleet reaches 100 aircraft.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "ارتفع الدولار الأميركي خلال تعاملات الثلاثاء وسط ضعف أحجام التداول بسبب عطلات نهاية العام وغياب البيانات الاقتصادية المؤثرة في اتجاهات السوق.",
+          "ar": "تعرضت أسهم شركات تصنيع الرقائق لضغوط في تعاملات الثلاثاء بوول ستريت، إذ تراجع سهم ميكرون تكنولوجي بأكثر من 3%، وانخفض سهما إنتل ومارفيل تكنولوجي بنحو 1% لكل منهما، وهبط صندوق فان إيك لأشباه الموصلات بنحو 1.6%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The US dollar rose during Tuesday trading amid weak trading volumes due to year-end holidays and the absence of economic data influencing market direction.",
+          "en": "Chipmaker shares came under pressure in Tuesday trading on Wall Street, with Micron Technology down more than 3%, Intel and Marvell Technology each down about 1%, and the VanEck Semiconductor ETF down about 1.6%.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "صُرفت نسبة تصل إلى 35% من مستحقات لاعبي الزمالك.",
-          "src_ar": "في الجول",
-          "en": "A proportion of up to 35% of Zamalek players' dues was paid.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "تسلّم نادي الزمالك قطعة الأرض المخصصة لإنشاء فرع جديد للنادي بمدينة أسيوط الجديدة، بمساحة 20 فدانًا.",
-          "src_ar": "العربية مصر",
-          "en": "Zamalek club received the plot of land allocated for a new club branch in New Assiut City, covering 20 feddans.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "في دوري أدنوك للمحترفين، تغلب خورفكان على يونايتد 1-0، وفاز الشارقة على النصر 4-0، وتجاوز العين عجمان 3-0.",
+          "src_ar": "وام",
+          "en": "In the ADNOC Pro League, Khorfakkan beat United 1-0, Sharjah defeated Al Nasr 4-0, and Al Ain overcame Ajman 3-0.",
+          "src_en": "WAM"
         }
       ]
     }
