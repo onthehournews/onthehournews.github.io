@@ -1,56 +1,56 @@
 {
-  "id": "2026-12-29T18:00",
+  "id": "2026-12-29T19:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "التقى الرئيس المصري عبد الفتاح السيسي في مدينة العلمين الملك حمد بن عيسى آل خليفة، ملك البحرين، في إطار زيارة خاصة إلى مصر، وتبادل الزعيمان الرؤى حول القضايا الإقليمية والدولية، مؤكدين ضرورة خفض التصعيد في المنطقة، وقال السيسي إن مصر تعتبر الأمن القومي العربي وحدة واحدة لا تتجزأ.",
+          "ar": "تابع رئيس الوزراء المصري مصطفى مدبولي مستجدات الربط الكهربائي بين مصر واليونان لتصدير 3000 ميجاوات إلى أوروبا، مؤكدًا أهمية التوسع في مشروعات الطاقة المتجددة وزيادة الاعتماد على مصادر الطاقة النظيفة.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian President Abdel Fattah El-Sisi met Bahrain's King Hamad bin Isa Al Khalifa in New Alamein during a private visit to Egypt; the two leaders exchanged views on regional and international issues, stressing the need for de-escalation in the region, and El-Sisi said Egypt considers Arab national security one indivisible whole.",
+          "en": "Egyptian Prime Minister Mostafa Madbouly followed up on developments in the electricity interconnection between Egypt and Greece to export 3,000 megawatts to Europe, stressing the importance of expanding renewable energy projects and increasing reliance on clean energy sources.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حظرت إدارة الطيران الفدرالية الأميركية على شركات الطيران والمشغلين الأميركيين التحليق في منطقة معلومات الطيران الخاصة بهافانا لمخاطر تتعلق بالسلامة ناجمة عن أنشطة عسكرية جارية في كوبا، وقالت إن الحظر يظل ساريًا حتى الساعة 19:00.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The US Federal Aviation Administration banned US airlines and operators from flying in Havana's flight information region over safety risks from ongoing military activities in Cuba, saying the ban remains in effect until 19:00.",
-          "src_en": "CNBC Arabia"
+          "ar": "أكد وزير الخارجية المصري بدر عبد العاطي استعداد شركات بلاده للمشاركة في إعادة إعمار سوريا.",
+          "src_ar": "الجزيرة",
+          "en": "Egyptian Foreign Minister Badr Abdelatty affirmed his country's companies' readiness to take part in the reconstruction of Syria.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "بعث الشيخ محمد بن راشد آل مكتوم رسالة خطية إلى رئيس مجلس الوزراء الكويتي تتضمن دعوة لحضور القمة العالمية للحكومات المقرر عقدها في فبراير 2027.",
-          "src_ar": "وام",
-          "en": "Sheikh Mohammed bin Rashid Al Maktoum sent a written message to Kuwait's prime minister inviting him to attend the World Governments Summit scheduled for February 2027.",
+          "ar": "دخلت 5 قوافل مساعدات إغاثية إماراتية تضم 43 شاحنة إلى غزة عبر معبر رفح ضمن عملية «الفارس الشهم 3».",
+          "src_ar": "الإمارات اليوم",
+          "en": "Five UAE relief aid convoys comprising 43 trucks entered Gaza through the Rafah crossing as part of Operation Chivalrous Knight 3.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال الرئيس الأميركي دونالد ترمب إن بلاده على بعد خطوة واحدة من التوصل إلى اتفاق مع إيران.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
+          "en": "US President Donald Trump said his country is one step away from reaching a deal with Iran.",
+          "src_en": "Al Jazeera and Sky News Arabia Breaking"
+        },
+        {
+          "ar": "اعتمدت أبوظبي إطارًا جديدًا للزيادات الإيجارية عند تجديد العقود السكنية اعتبارًا من يناير 2027.",
+          "src_ar": "وكالة أنباء الإمارات",
+          "en": "Abu Dhabi approved a new framework for rent increases upon renewal of residential contracts starting in January 2027.",
           "src_en": "WAM"
         },
         {
-          "ar": "أعلنت هيئة الطرق والمواصلات في دبي مواعيد عمل جميع خدماتها خلال عطلة رأس السنة 2027، بما يشمل مراكز إسعاد المتعاملين والمواقف العامة مدفوعة الأجر والحافلات العامة ومترو دبي وترام دبي ووسائل النقل البحري ومراكز مزودي الخدمة لفحص المركبات وتسجيلها.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Dubai's Roads and Transport Authority announced operating hours for all its services during the 2027 New Year holiday, including Customer Happiness Centres, paid public parking, public buses, Dubai Metro and Dubai Tram, marine transport, and Service Provider Centres for vehicle testing and registration.",
-          "src_en": "Dubai Media Office"
+          "ar": "قال ترمب إن روسيا وأوكرانيا ستتبادلان 1400 أسير حرب في بيلاروسيا يومي 30 و31 ديسمبر، بواقع 700 أسير من كل جانب، وإن تبادل الدفعة الأخيرة سيستكمل أكبر عملية تبادل أسرى منذ اندلاع الحرب بين البلدين.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
+          "en": "Trump said Russia and Ukraine will exchange 1,400 prisoners of war in Belarus on 30 and 31 December, 700 prisoners from each side, and that exchanging the final batch will complete the largest prisoner exchange since the war between the two countries began.",
+          "src_en": "Al Jazeera and Sky News Arabia Breaking"
         },
         {
-          "ar": "وجّه رئيس الوزراء العراقي علي الزيدي، القائد العام للقوات المسلحة، بفك ارتباط تشكيلين ودمجهما بالحشد الشعبي، فيما اعتبر وزير الخارجية الإيراني عباس عراقجي محادثات طهران داعمة للهدوء في العراق ودعا إلى الحوار بين الأطراف.",
+          "ar": "عُقدت جلسة طارئة لمجلس الأمن بعد ضربة أميركية في هافانا، وسط نفي كوبي ومطالبات بالأدلة ورفض صيني وبريطاني لاستخدام القوة.",
           "src_ar": "الجزيرة",
-          "en": "Iraq's prime minister and commander-in-chief Ali al-Zaidi directed that two formations be detached and merged into the Popular Mobilization Forces, while Iranian Foreign Minister Abbas Araghchi considered the Tehran talks supportive of calm in Iraq and called for dialogue between the parties.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "يعتزم الاحتلال الإسرائيلي مناقشة مخططات لبناء وحدات استيطانية جديدة في مناطق متفرقة بالضفة الغربية.",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli occupation intends to discuss plans to build new settlement units in various areas of the West Bank.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال مدير عام وزارة الصحة في غزة منير البرش إنه سُجلت نحو 6500 حالة إجهاض بين يناير وسبتمبر، فيما تواجه 74% من الحوامل مضاعفات الإجهاض والولادة المبكرة.",
-          "src_ar": "الجزيرة",
-          "en": "Gaza health ministry director-general Munir al-Bursh said about 6,500 miscarriage cases were recorded between January and September, while 74% of pregnant women face complications of miscarriage and preterm birth.",
+          "en": "An emergency Security Council session was held after a US strike in Havana, amid a Cuban denial, demands for evidence, and Chinese and British rejection of the use of force.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,16 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قصَر أكبر بنكين حكوميين في مصر التعامل عبر التطبيقات الإلكترونية على المستخدمين الموجودين داخل مصر، ضمن إجراءات احترازية لتأمين حسابات العملاء.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's two largest state-owned banks restricted transactions via electronic applications to users located inside Egypt, as part of precautionary measures to secure customer accounts.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أقر مجلس الوزراء السعودي تعديلات على نظام السوق المالية لتعزيز المنافسة وجذب الاستثمارات، وقال رئيس مجلس هيئة السوق المالية مازن السديري إن التعديلات تمكّن من الاستجابة السريعة لمتغيرات السوق.",
+          "src_ar": "العربية أعمال",
+          "en": "Saudi Arabia's cabinet approved amendments to the Capital Market Law to enhance competition and attract investment, and Capital Market Authority chairman Mazen Al-Sudairi said the amendments enable a rapid response to market changes.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "ارتفعت واردات أوكرانيا من الكهرباء خلال الأسبوع الممتد من 21 إلى 27 ديسمبر بنسبة 84.7%، بعد ضربة روسية واسعة النطاق استهدفت البنية التحتية للطاقة.",
-          "src_ar": "سي إن بي سي عربية نقلًا عن رويترز",
-          "en": "Ukraine's electricity imports rose by 84.7% during the week from 21 to 27 December, after a large-scale Russian strike targeted energy infrastructure.",
-          "src_en": "CNBC Arabia citing Reuters"
+          "ar": "قال مستشار البنك المركزي العراقي محمود داغر إن المبلغ المخصص للمسافرين ارتفع من 2000 إلى 3000 دولار، وأصبح شهريًا بدلًا من كل شهرين.",
+          "src_ar": "سي إن بي سي عربية نقلًا عن وكالة الأنباء العراقية",
+          "en": "Central Bank of Iraq adviser Mahmoud Dagher said the amount allocated to travellers rose from 2,000 to 3,000 dollars and became monthly instead of every two months.",
+          "src_en": "CNBC Arabia citing the Iraqi News Agency"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تُوّج الأهلي بلقب دوري مرتبط للكرة الطائرة للسيدات، ويلعب الأهلي ضد الزمالك ضمن منافسات الكبار مساء اليوم في مباراة تحصيل حاصل بعد حسم اللقب.",
+          "ar": "حدد الأهلي شرط رحيل بقرار، فيما يجهز التعاون السعودي عرضًا لشراء عقد اللاعب ويهتم الريان القطري بضمه على سبيل الإعارة.",
           "src_ar": "في الجول",
-          "en": "Al Ahly were crowned champions of the women's linked volleyball league, and Al Ahly play Zamalek in the senior competition this evening in a match with nothing at stake after the title was decided.",
+          "en": "Al Ahly set a condition for Bekrar's departure, while Saudi club Al Taawoun are preparing an offer to buy the player's contract and Qatar's Al Rayyan are interested in signing him on loan.",
           "src_en": "FilGoal"
         }
       ]
