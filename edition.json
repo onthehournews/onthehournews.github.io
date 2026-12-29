@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-29T14:00",
+  "id": "2026-12-29T15:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "ذكر الكرملين أن الرئيس الأمريكي لم يبلغ الرئيس الروسي مسبقًا بالضربات التي شنتها الولايات المتحدة على كوبا.",
-          "src_ar": "رويترز العربية",
-          "en": "The Kremlin said the US president did not notify the Russian president in advance of the strikes the United States launched on Cuba.",
-          "src_en": "Reuters Arabic"
+          "ar": "لقي اثنان من العاملين مصرعهما إثر كسر بخط الطرد الرئيسي بمحطة صرف سموحة في الإسكندرية، بالتزامن مع موجة أمطار غزيرة تشهدها المحافظة.",
+          "src_ar": "العربية مصر",
+          "en": "Two workers died after a break in the main discharge line at the Smouha sewage station in Alexandria, coinciding with heavy rain in the governorate.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال وزير الخارجية البريطاني إن حكومة بلاده لا يمكنها دعم الضربة التي شنتها الولايات المتحدة ضد كوبا، لأنها لم تر أدلة تبرر هذا العمل العسكري.",
-          "src_ar": "رويترز العربية",
-          "en": "The British foreign minister said his government cannot support the strike launched by the United States against Cuba, because it has not seen evidence justifying this military action.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال وزير النقل المصري كامل الوزير إن الخط الرابع لمترو الأنفاق سيُفتتح في أكتوبر المقبل، مع الانتهاء من الأعمال في شارع الهرم وتسليمه أفضل مما كان.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's transport minister Kamel El-Wazir said Metro Line 4 will open next October, with work on Haram Street completed and the street handed back better than before.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ذكرت وسائل إعلام رسمية إيرانية نقلًا عن وزير الخارجية أن هناك سوء تفاهم بين إيران والعراق، في وقت يضغط فيه رئيس الوزراء العراقي المدعوم من الولايات المتحدة على جماعة كتائب حزب الله المتحالفة مع إيران لتسليم أسلحتها إلى الدولة.",
-          "src_ar": "رويترز العربية",
-          "en": "Iranian state media reported, citing the foreign minister, that there is a misunderstanding between Iran and Iraq, at a time when the US-backed Iraqi prime minister is pressuring the Iran-allied Kataib Hezbollah group to hand its weapons over to the state.",
-          "src_en": "Reuters Arabic"
+          "ar": "أصدرت إدارة الطيران الاتحادية الأميركية ووكالة سلامة الطيران التابعة للاتحاد الأوروبي توجيهات لشركات الطيران بتجنب التحليق في منطقة معلومات الطيران الخاصة بهافانا بعد ضربة عسكرية أميركية على كوبا، فصار المجال الجوي فوق كوبا خاليًا من الطائرات.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The US Federal Aviation Administration and the EU Aviation Safety Agency directed airlines to avoid Havana's flight information region after a US military strike on Cuba, leaving Cuban airspace empty of aircraft.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أفادت وكالة يونهاب الكورية الجنوبية نقلًا عن مسؤول في وزارة الدفاع بأن البلاد تعتزم السعي سريعًا إلى اتفاق مع الولايات المتحدة لتأمين الوقود النووي لغواصاتها التي تخطط لتشغيلها بالطاقة النووية.",
-          "src_ar": "رويترز العربية",
-          "en": "South Korea's Yonhap news agency reported, citing a defence ministry official, that the country intends to move quickly toward an agreement with the United States to secure nuclear fuel for submarines it plans to operate with nuclear power.",
-          "src_en": "Reuters Arabic"
+          "ar": "قال مجلس الوزراء السعودي برئاسة ولي العهد إن المملكة ستواصل الدفاع بكل حزم عن أمنها.",
+          "src_ar": "العربية أعمال",
+          "en": "The Saudi cabinet, chaired by the crown prince, said the kingdom will continue to defend its security firmly.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "نشرت وكالة تاس الروسية مشاهد قالت إنها لاعتقال مدير شركة متخصصة في أمن المعلومات في موسكو بتهمة العمل لصالح جهاز الأمن الأوكراني.",
+          "ar": "قال رئيس الوفد الروسي للمفاوضات مع أوكرانيا إن تبادل أسرى مع كييف سيجري يومي 30 و31 ديسمبر ويشمل 700 أسير من كل طرف.",
           "src_ar": "الجزيرة",
-          "en": "Russia's TASS agency published footage it said showed the arrest in Moscow of the director of an information-security company on charges of working for Ukraine's security service.",
+          "en": "The head of Russia's negotiating delegation with Ukraine said a prisoner exchange with Kyiv will take place on 30 and 31 December involving 700 prisoners from each side.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أعلن الدفاع المدني في غزة عجزه عن تلبية 350 ألف نداء استغاثة بسبب نقص الوقود.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza's civil defence said it is unable to respond to 350,000 distress calls because of fuel shortages.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أعلن المكتب الإعلامي لحكومة دبي إغلاق الشوارع المؤدية إلى برج خليفة خلال احتفالات رأس السنة، ابتداءً من الساعة 4:00 مساءً لشوارع الأصايل وبوليفارد الشيخ محمد بن راشد وبرج خليفة والمركز المالي السفلي والمستقبل، وابتداءً من الساعة 8:00 مساءً لشارع المركز المالي العلوي.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Dubai Media Office announced closures of roads leading to Burj Khalifa during New Year celebrations, from 4:00 PM for Al Asayel Street, Mohammed bin Rashid Boulevard, Burj Khalifa Street, Lower Financial Centre Street and Al Mustaqbal Street, and from 8:00 PM for Upper Financial Centre Street.",
+          "src_en": "Dubai Media Office"
         }
       ]
     },
@@ -48,16 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قصر بنك مصر استخدام تطبيقاته الرقمية خارج البلاد على شرائح الاتصالات المصرية.",
+          "ar": "سجل سعر الدولار في مصر تقلبات أعلى مستوى 53 جنيهًا.",
           "src_ar": "العربية مصر",
-          "en": "Banque Misr restricted use of its digital applications outside the country to Egyptian SIM cards.",
+          "en": "The dollar in Egypt recorded fluctuations above the 53-pound level.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "استعاد بنك ستاندرد تشارترد خدماته المصرفية الرقمية بعد تعطلها في 3 أسواق آسيوية.",
-          "src_ar": "العربية أعمال",
-          "en": "Standard Chartered restored its digital banking services after an outage in 3 Asian markets.",
-          "src_en": "Al Arabiya Business"
+          "ar": "أعلن البنك الأهلي المصري إجراءات احترازية جديدة لتنظيم استخدام تطبيقاته وخدماته المصرفية الإلكترونية لتعزيز الحماية من الاحتيال الإلكتروني.",
+          "src_ar": "العربية مصر",
+          "en": "National Bank of Egypt announced new precautionary measures regulating use of its applications and electronic banking services to strengthen protection against electronic fraud.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -66,22 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يستهدف سيلتك الحصول على مبلغ يتراوح بين 4 و4.5 مليون جنيه إسترليني مقابل بيع هيثم حسن في يناير، بحسب موقع «سيلتس آر هير» الاسكتلندي.",
+          "ar": "استحوذ ليونيل ميسي على نادي نويفا إلدا الإسباني لكرة الصالات ليصبح مالكه الجديد.",
           "src_ar": "في الجول",
-          "en": "Celtic are targeting a fee of between £4 million and £4.5 million for selling Haitham Hassan in January, according to the Scottish site Celts Are Here.",
+          "en": "Lionel Messi has acquired Spanish futsal club Nueva Elda, becoming its new owner.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "اختار «دوري أيقونات كرة القدم» دبي لاستضافة النسخة الأولى من منافساته العالمية خلال أبريل 2027 بمشاركة 16 ناديًا، في مواجهات بنظام كرة القدم السداسية تجمع أساطير كرة القدم ونجومها السابقين.",
-          "src_ar": "وام",
-          "en": "The Football Icons League has chosen Dubai to host the first edition of its global competition in April 2027 with 16 clubs taking part, in six-a-side matches bringing together football legends and former stars.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أعلن غولدن ستيت ووريورز إصابة نجمه ستيفن كيري بكدمة في الركبة، دون تحديد موعد عودته إلى منافسات الدوري الأمريكي لكرة السلة.",
-          "src_ar": "بي إن سبورتس",
-          "en": "The Golden State Warriors announced that their star Stephen Curry has a knee bruise, without setting a date for his return to NBA action.",
-          "src_en": "beIN Sports"
         }
       ]
     }
