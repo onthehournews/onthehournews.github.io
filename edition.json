@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-29T22:00",
+  "id": "2026-12-29T23:00",
   "date": {
     "ar": "الثلاثاء 29 ديسمبر 2026",
     "en": "Tuesday 29 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أحالت مصر 18 متهمًا، بينهم عمرو واكد وخالد أبو النجا، إلى المحاكمة الجنائية بتهم الانضمام إلى جماعة إرهابية وتمويلها.",
+          "ar": "قال والي القضارف بالسودان إنه لا وجود لأي قوات أجنبية أو مصرية داخل حدود الولاية.",
           "src_ar": "العربية مصر",
-          "en": "Egypt referred 18 defendants, including Amr Waked and Khaled Abol Naga, to criminal trial on charges of joining and financing a terrorist group.",
+          "en": "The governor of Sudan's Gedaref State said there are no foreign or Egyptian forces inside the state's borders.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أُلقي القبض في مصر على «طبيب مزيف» لا يحمل سوى الشهادة الإعدادية.",
+          "ar": "شُيّعت جثامين 6 ضحايا لانهيار عقار في أسيوط، بينهم عروسان، وسط حزن واسع بين الأهالي.",
+          "src_ar": "العربية مصر",
+          "en": "The bodies of 6 victims of a building collapse in Asyut, including a newlywed couple, were laid to rest amid widespread grief among residents.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "ذكرت القناة 12 الإسرائيلية أن الرئيس الأميركي دونالد ترمب يدرس استئناف عمليات عسكرية واسعة النطاق ضد إيران خلال أسابيع.",
           "src_ar": "الإمارات اليوم",
-          "en": "A \"fake doctor\" holding only a preparatory-school certificate was arrested in Egypt.",
+          "en": "Israel's Channel 12 reported that US President Donald Trump is considering resuming large-scale military operations against Iran within weeks.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "ناقشت وزيرة التنمية المحلية والبيئة منال عوض مع لجنة الإدارة المحلية بمجلس النواب آليات تطبيق قانون تنظيم انتظار المركبات رقم 150 لسنة 2020 ولائحته التنفيذية، مؤكدة طرح مواقع الانتظار بالمحافظات وفق ضوابط تحمي حقوق المواطنين.",
-          "src_ar": "العربية مصر",
-          "en": "Local Development and Environment Minister Manal Awad discussed with parliament's local administration committee the mechanisms for implementing vehicle-parking law No. 150 of 2020 and its executive regulations, stressing that parking sites in the governorates would be offered under controls protecting citizens' rights.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "تلقى وزير الخارجية الإماراتي عبدالله بن زايد اتصالًا هاتفيًا من وزير خارجية إيران بحثا خلاله تطورات الأوضاع في المنطقة، مؤكدًا دعم الإمارات لكافة الجهود الرامية إلى ترسيخ الأمن والسلام إقليميًا وعالميًا.",
+          "src_ar": "وام",
+          "en": "UAE Foreign Minister Abdullah bin Zayed received a phone call from Iran's foreign minister to discuss regional developments, affirming the UAE's support for all efforts to consolidate security and peace regionally and globally.",
+          "src_en": "WAM"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إن إيران تسعى بشدة للتوصل إلى اتفاق تاريخي مع الولايات المتحدة، لكنها تماطل مستفيدة من الانقسامات السياسية الأميركية.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said Iran keenly seeks a historic deal with the United States but is stalling, exploiting US political divisions.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أجرى رئيس الوزراء وزير الخارجية القطري اتصالًا بوزير الخارجية السعودي تناول جهود خفض التصعيد في المنطقة، مؤكدًا دعم حل يضمن حرية الملاحة ويمهد لاتفاق يحقق السلام.",
-          "src_ar": "الجزيرة",
-          "en": "Qatar's prime minister and foreign minister held a call with the Saudi foreign minister on de-escalation efforts in the region, affirming support for a solution that ensures freedom of navigation and paves the way for a peace agreement.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "اعتقلت السلطات الكويتية ثمانية مشتبه بهم بتهمة احتجاز 18 عاملة منزلية في قبو، في إطار جهود مكافحة الاتجار بالبشر.",
+          "ar": "أشاد المستشار الدبلوماسي لرئيس دولة الإمارات أنور قرقاش بجهود العراق ولبنان لتعزيز سلطة الدولة وكبح الميليشيات وتعزيز السيادة الوطنية بما يدعم الاستقرار الإقليمي.",
           "src_ar": "غلف نيوز",
-          "en": "Kuwaiti authorities arrested eight suspects for allegedly holding 18 domestic workers captive in a basement, as part of efforts to combat human trafficking.",
+          "en": "Anwar Gargash, diplomatic adviser to the UAE president, praised efforts in Iraq and Lebanon to strengthen state authority, curb militias and promote national sovereignty in support of regional stability.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قطع مناصرو حزب الله جسر الرينغ وطريقي سليم سلام وبشارة الخوري في بيروت.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Hezbollah supporters blocked the Ring Bridge and the Salim Salam and Bechara El Khoury roads in Beirut.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "أعلنت دولة الإمارات يوم 1 يناير 2027 عطلة رسمية.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE announced January 1, 2027, as a public holiday.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أعلن مندوب كوبا لدى مجلس الأمن إرنستو سوبرون جوزمان رفع جاهزية القوات المسلحة إلى حالة التأهب القتالي الكامل، مؤكدًا تمسك بلاده بحق الدفاع عن النفس ورفض التهديدات الأميركية ومحاولات تغيير نظامها.",
+          "src_ar": "الجزيرة",
+          "en": "Cuba's UN Security Council delegate Ernesto Sobron Guzman announced raising the armed forces' readiness to full combat alert, affirming his country's right to self-defence and rejecting US threats and attempts to change its system.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,15 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفعت أرباح بنك مصر 20% إلى 82.3 مليار جنيه في أول 9 أشهر من 2026، وبلغ الربح قبل الضرائب 130.97 مليار جنيه، فيما ارتفع صافي قروض وتسهيلات العملاء 14% إلى 1.604 تريليون جنيه بنهاية سبتمبر 2026.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Banque Misr's profits rose 20% to 82.3 billion pounds in the first nine months of 2026, with pre-tax profit reaching 130.97 billion pounds, while net customer loans and facilities rose 14% to 1.604 trillion pounds by end-September 2026.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "برزت أسهم شركات الأمن السيبراني في تعاملات الثلاثاء بوول ستريت، إذ ارتفع سهم أوكتا بنحو 4%، وصعد سهما كراود سترايك وفورتينت بأكثر من 1% وأكثر من 2% على التوالي، وزاد سهم بالو ألتو نتوركس بنحو 2.5%، بدعم من ترقيات مورغان ستانلي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Cybersecurity stocks stood out in Tuesday trading on Wall Street, with Okta up about 4%, CrowdStrike and Fortinet up more than 1% and more than 2% respectively, and Palo Alto Networks up about 2.5%, supported by Morgan Stanley upgrades.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تعرضت أسهم شركات تصنيع الرقائق لضغوط في تعاملات الثلاثاء بوول ستريت، إذ تراجع سهم ميكرون تكنولوجي بأكثر من 3%، وانخفض سهما إنتل ومارفيل تكنولوجي بنحو 1% لكل منهما، وهبط صندوق فان إيك لأشباه الموصلات بنحو 1.6%.",
+          "ar": "تراجعت أسعار الذهب خلال تعاملات الثلاثاء متجهة نحو تسجيل خسارة سنوية، في ظل مؤشرات على أن الدولار الأميركي سينهي العام في وضع قوي، بينما يترقب المستثمرون محضر الاجتماع الأخير للسياسة النقدية لمجلس الاحتياطي الفدرالي الأميركي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Chipmaker shares came under pressure in Tuesday trading on Wall Street, with Micron Technology down more than 3%, Intel and Marvell Technology each down about 1%, and the VanEck Semiconductor ETF down about 1.6%.",
+          "en": "Gold prices fell in Tuesday trading, heading for an annual loss, amid signs the US dollar will end the year strong, as investors await the minutes of the US Federal Reserve's latest monetary policy meeting.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "في دوري أدنوك للمحترفين، تغلب خورفكان على يونايتد 1-0، وفاز الشارقة على النصر 4-0، وتجاوز العين عجمان 3-0.",
-          "src_ar": "وام",
-          "en": "In the ADNOC Pro League, Khorfakkan beat United 1-0, Sharjah defeated Al Nasr 4-0, and Al Ain overcame Ajman 3-0.",
-          "src_en": "WAM"
+          "ar": "أطلقت بلدية يومرا التابعة لمدينة طرابزون التركية رسميًا اسم النجم المصري محمد صلاح على أحد شوارع المدينة، بعد موافقة المجلس البلدي بالإجماع على تغيير اسم شارع «سيلفي» إلى شارع محمد صلاح.",
+          "src_ar": "العربية مصر",
+          "en": "The municipality of Yomra, in Turkey's Trabzon, officially named a city street after Egyptian star Mohamed Salah, after the municipal council unanimously approved renaming Selvi Street to Mohamed Salah Street.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     }
