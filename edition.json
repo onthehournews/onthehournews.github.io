@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-31T00:00",
+  "id": "2026-12-31T01:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قالت وزارة البترول المصرية إنها وقّعت 8 اتفاقيات التزام للبحث عن البترول والغاز بحد أدنى للاستثمارات يزيد على 421 مليون دولار ومنح توقيع بقيمة 45 مليون دولار لحفر 54 بئرًا خلال عام 2026.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Petroleum Ministry said it signed 8 commitment agreements for oil and gas exploration with minimum investments exceeding 421 million dollars and signing grants worth 45 million dollars to drill 54 wells during 2026.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أعلن الرئيس التنفيذي للبنك الأهلي المصري محمد الأتربي التعاون مع شركتي «أورانج» و«فودافون» لإتاحة استخدام تطبيق «الأهلي موبايل» خارج مصر دون رسوم تجوال دولي خلال فترة الأعياد اعتبارًا من يوم الخميس.",
+          "ar": "أعلنت «مصر للطيران» أن السلطات الأميركية في مطار جون كينيدي الدولي تلقت بلاغًا كاذبًا بوجود عبوة ناسفة على متن إحدى طائراتها المتجهة إلى نيويورك، وهي من طراز «إيرباص A350-900» وعلى متنها 245 راكبًا، مشيرة إلى أن الطائرة وصلت بسلام ونزل الركاب جميعًا بشكل طبيعي وآمن، وأن التفتيش الشامل لم يكشف عن أي مواد خطرة.",
           "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "National Bank of Egypt CEO Mohamed El-Etreby announced cooperation with Orange and Vodafone to allow use of the Al Ahly Mobile app outside Egypt without international roaming fees during the holiday period starting Thursday.",
+          "en": "EgyptAir announced that US authorities at John F. Kennedy International Airport received a false report of an explosive device aboard one of its aircraft bound for New York, an Airbus A350-900 carrying 245 passengers, noting that the aircraft arrived safely, all passengers disembarked normally and safely, and a thorough inspection found no hazardous materials.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "قضت محكمة جنايات الإسكندرية، وبإجماع الآراء، بإعدام المحامية المتهمة بقتل والدتها داخل شقتها بالإسكندرية شنقًا، وإلزامها بالمصاريف الجنائية.",
+          "ar": "تستعد مصر لافتتاح الخط الرابع للمترو في أكتوبر المقبل، بطول 19 كيلومترًا ويضم 17 محطة في المرحلة الأولى، لنقل 2 مليون راكب يوميًا.",
           "src_ar": "العربية مصر",
-          "en": "Alexandria Criminal Court unanimously sentenced to death by hanging the lawyer accused of killing her mother inside her apartment in Alexandria, and ordered her to pay criminal costs.",
+          "en": "Egypt is preparing to open the fourth metro line next October, 19 kilometres long with 17 stations in its first phase, to carry 2 million passengers daily.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "دعا مجلس الأمن الدولي الولايات المتحدة إلى الامتناع عن شن أي هجوم جديد على كوبا.",
-          "src_ar": "مركز الأخبار",
-          "en": "The UN Security Council called on the United States to refrain from launching any new attack on Cuba.",
-          "src_en": "News Center"
+          "ar": "قال موقع «أكسيوس» نقلًا عن مسؤول أميركي كبير إن الرئيس الأميركي دونالد ترامب سيعقد الليلة اجتماعًا مع مستشاريه الكبار بشأن إيران.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Axios quoted a senior US official as saying US President Donald Trump will hold a meeting tonight with his senior advisers regarding Iran.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "قالت هيئة البث الإسرائيلية إن المؤسسة الأمنية تحافظ على حالة التأهب تحسبًا لهجوم من إيران أو حزب الله.",
+          "ar": "دعا زعيم المعارضة الإسرائيلية بنيامين نتنياهو من الكنيست إلى إسقاط النظام في إيران.",
           "src_ar": "الجزيرة",
-          "en": "The Israeli Broadcasting Authority said the security establishment is maintaining a state of alert in anticipation of an attack from Iran or Hezbollah.",
+          "en": "Israeli opposition leader Benjamin Netanyahu called from the Knesset for overthrowing the regime in Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تلقى حاكم الشارقة برقية تهنئة من أمير قطر بمناسبة نجاح العملية الجراحية.",
-          "src_ar": "وام",
-          "en": "The Ruler of Sharjah received a congratulatory telegram from the Emir of Qatar on the success of the surgical operation.",
-          "src_en": "WAM"
+          "ar": "تُرتقب هدنة بين روسيا وأوكرانيا لمدة 48 ساعة بوساطة أميركية تزامنًا مع حلول رأس السنة.",
+          "src_ar": "الجزيرة",
+          "en": "A 48-hour truce between Russia and Ukraine is expected, mediated by the United States, coinciding with the New Year.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت السلطات المحلية إن ما لا يقل عن 25 شخصًا لاقوا حتفهم بعد أسبوع شهد أشد تساقط للثلوج منذ عقود في الجزء الخاضع لسيطرة الهند من كشمير، وإنها أنقذت أكثر من 1000 شخص من السياح والسكان المحليين الذين تقطعت بهم السبل في المنطقة خلال آخر 24 ساعة.",
-          "src_ar": "رويترز العربية",
-          "en": "Local authorities said at least 25 people died after a week of the heaviest snowfall in decades in Indian-controlled Kashmir, and that they rescued more than 1,000 stranded tourists and local residents in the region over the past 24 hours.",
-          "src_en": "Reuters Arabic"
+          "ar": "قالت «رويترز» إن شركة «أنثروبيك» رصدت محاولات اختراق فاشلة بالتزامن مع اختراق نماذج «غوغل» للذكاء الاصطناعي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Reuters said Anthropic detected failed hacking attempts coinciding with the hacking of Google's artificial intelligence models.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -60,15 +54,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أظهر محضر مجلس الاحتياطي الفيدرالي الأميركي ميلًا قويًا نحو المزيد من رفع الفائدة.",
-          "src_ar": "العربية Business",
-          "en": "The minutes of the US Federal Reserve showed a strong inclination toward further interest rate hikes.",
-          "src_en": "Al Arabiya Business"
+          "ar": "استقبل ميناء دمياط أكبر حمولة بضائع عامة في تاريخه بـ154 ألف طن من خام السلاج عبر سفينة عملاقة قادمة من الصين.",
+          "src_ar": "العربية مصر",
+          "en": "Damietta Port received the largest general cargo load in its history, 154,000 tonnes of slag ore aboard a giant ship coming from China.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "هبطت العقود الآجلة لخام برنت 2.34 دولار، بما يعادل 2.62%، مسجلة 87.03 دولار للبرميل عند التسوية، فيما انخفض الخام الأميركي 2.57 دولار، بما يعادل 3.26%، مسجلًا 76.36 دولار للبرميل عند التسوية، بعد زيادة مفاجئة في مخزونات النفط الأميركية.",
+          "ar": "انخفضت مؤشرات الأسهم الأميركية خلال تعاملات الأربعاء، متأثرة بتراجع أسهم شركات التكنولوجيا الكبرى وبعد صدور محضر اجتماع مجلس الاحتياطي الفيدرالي لشهر ديسمبر الذي كشف عن استمرار المخاوف بشأن مسار التضخم، إذ تراجع مؤشر داو جونز الصناعي بنحو 1.06%، وهبط مؤشر إس آند بي 500 بنحو 1.09%، وانخفض مؤشر ناسداك المركب بنحو 1.18%.",
           "src_ar": "CNBC عربية",
-          "en": "Brent crude futures fell 2.34 dollars, or 2.62%, to settle at 87.03 dollars a barrel, while US crude fell 2.57 dollars, or 3.26%, to settle at 76.36 dollars a barrel, after a surprise rise in US oil inventories.",
+          "en": "US stock indices fell during Wednesday trading, affected by declines in major technology company shares and after the release of the Federal Reserve's December meeting minutes, which revealed continuing concerns about the inflation path; the Dow Jones Industrial Average fell by about 1.06%, the S&P 500 dropped by about 1.09%, and the Nasdaq Composite declined by about 1.18%.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "سجّل هينكابي هدف التعادل لأرسنال في مرمى فولهام، لتصبح النتيجة 1-1 بعدما تقدّم كالفن باسي لفولهام.",
+          "ar": "تعرّض عبد الحليم علي لحادث سير، وهو بخير عقب الحادث الذي أسفر عن تلفيات كبيرة بسيارته.",
           "src_ar": "في الجول",
-          "en": "Hincapie scored the equaliser for Arsenal against Fulham, making it 1-1 after Calvin Bassey had put Fulham ahead.",
+          "en": "Abdel Halim Ali was involved in a car accident and is well after the crash, which caused major damage to his car.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "سجّل جون مكجين الهدف الثاني لأستون فيلا في مرمى ليفربول من ركلة جزاء، لتصبح النتيجة 2-0.",
+          "src_ar": "في الجول",
+          "en": "John McGinn scored Aston Villa's second goal against Liverpool from a penalty, making the score 2-0.",
           "src_en": "FilGoal"
         }
       ]
