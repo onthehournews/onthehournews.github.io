@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-30T19:00",
+  "id": "2026-12-30T20:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "استقبلت مصر سفينتي التغويز «هوغ غاندريا» و«إنيرجوس وينتر».",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt received the two regasification vessels Hoegh Gandria and Energos Winter.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "استقبل وزير الخارجية بدر عبد العاطي رئيسة هيئة حقوق الإنسان السعودية هلا التويجري لبحث تعزيز التنسيق والتعاون بين البلدين في مجال حقوق الإنسان وتبادل الخبرات، واستعرض تطورات ملف حقوق الإنسان في مصر وإطلاق الاستراتيجية الوطنية الثانية لحقوق الإنسان.",
+          "src_ar": "العربية مصر",
+          "en": "Foreign Minister Badr Abdelatty received Saudi Human Rights Commission President Hala Al-Tuwaijri to discuss strengthening coordination and cooperation between the two countries on human rights and exchanging expertise, and reviewed developments in Egypt's human rights file and the launch of the second National Human Rights Strategy.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت وزارة الخزانة الأميركية إنها عطّلت أصولًا لإيران بالعملات المشفرة بمئات الملايين من الدولارات.",
-          "src_ar": "العربية Business",
-          "en": "The US Treasury said it had disrupted Iranian cryptocurrency assets worth hundreds of millions of dollars.",
-          "src_en": "Al Arabiya Business"
+          "ar": "هنّأ الشيخ عبدالله بن زايد آل نهيان هاتفيًا وزير الخارجية الكوري، وبحثا تعزيز الشراكة الاستراتيجية الخاصة بين البلدين.",
+          "src_ar": "وام",
+          "en": "Sheikh Abdullah bin Zayed Al Nahyan congratulated the Korean foreign minister by phone, and the two discussed strengthening the special strategic partnership between the two countries.",
+          "src_en": "WAM"
         },
         {
-          "ar": "نجحت وساطة إماراتية أميركية جديدة بين روسيا وأوكرانيا في إطلاق 700 أسير، وأعلنت وزارة الدفاع الروسية استكمال عملية تبادل شملت 700 عسكري من الجانبين، فيما قال كبير مفاوضي السلام الأوكرانيين إن البلدين اتفقا على تبادل 500 أسير حرب إضافي مطلع يناير.",
-          "src_ar": "وام والجزيرة وسكاي نيوز عربية",
-          "en": "A new Emirati-American mediation between Russia and Ukraine succeeded in releasing 700 prisoners, Russia's Defence Ministry announced the completion of an exchange involving 700 servicemen from both sides, and Ukraine's chief peace negotiator said the two countries had agreed to exchange an additional 500 prisoners of war in early January.",
-          "src_en": "WAM, Al Jazeera and Sky News Arabia"
+          "ar": "قال الكرملين إن ويتكوف وكوشنر سيعملان على تنظيم جولة محادثات جديدة في أبوظبي في وقت مبكر قد يكون في يناير.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Kremlin said Witkoff and Kushner would work on organising a new round of talks in Abu Dhabi at an early date that could be in January.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب عقب مكالمة مع نظيره الروسي فلاديمير بوتين إن لديه شعورًا قويًا برغبته في إنهاء الحرب وتحقيق السلام، مثل القادة الأوروبيين.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said after a call with his Russian counterpart Vladimir Putin that he had a strong feeling Putin wanted to end the war and achieve peace, like the European leaders.",
-          "src_en": "Al Jazeera"
+          "ar": "قال الكرملين إن هدف روسيا ليس وقفًا لإطلاق النار على المدى القصير بل التوصل إلى تسوية شاملة.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Kremlin said Russia's goal is not a short-term ceasefire but reaching a comprehensive settlement.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "أعلن الجيش الإسرائيلي أنه استهدف شحنة أسلحة في طرابلس شمالي لبنان كانت مخصصة لحزب الله، فيما قال مصدر أمني لبناني للجزيرة إنه يتم التحقق من استهداف مسيرة إسرائيلية حافلة في محيط المدينة.",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "The Israeli army announced it had targeted a weapons shipment in Tripoli, northern Lebanon, that was intended for Hezbollah, while a Lebanese security source told Al Jazeera that a reported Israeli drone strike on a bus near the city was being verified.",
-          "src_en": "Sky News Arabia and Al Jazeera"
-        },
-        {
-          "ar": "قال متحدث باسم الحكومة الألمانية إن ألمانيا لا ترى أي أساس في القانون الدولي للضربات الأميركية على كوبا.",
+          "ar": "من المتوقع أن تتخذ إسرائيل يوم الأربعاء قرارًا بشأن المضي قدمًا في خطط لبناء مئات الوحدات السكنية الجديدة في المستوطنات الواقعة في الضفة الغربية المحتلة.",
           "src_ar": "رويترز العربية",
-          "en": "A German government spokesman said Germany saw no basis in international law for the US strikes on Cuba.",
+          "en": "Israel is expected on Wednesday to decide on moving forward with plans to build hundreds of new housing units in settlements in the occupied West Bank.",
           "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "تتعرض فرنسا لهجمات سيبرانية وُصفت بأنها غير مسبوقة وسط تحذيرات حكومية.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "France is facing cyberattacks described as unprecedented amid government warnings.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "توقّع تقرير لمصرف لبنان المركزي انكماش الاقتصاد بنحو 8%، بعد أن أوقف انخراط لبنان في النزاع الإقليمي مسار التعافي وأضر بالسياحة والاستثمار والتجارة والطلب المحلي.",
-          "src_ar": "الجزيرة",
-          "en": "A report by Lebanon's central bank expected the economy to contract by about 8%, after Lebanon's involvement in the regional conflict halted the recovery path and harmed tourism, investment, trade and domestic demand.",
-          "src_en": "Al Jazeera"
+          "ar": "قفز فائض الميزان التجاري لمصر مع سوريا بنسبة 86.4% في أول 9 أشهر من 2026 إلى 388 مليون دولار، وصعد التبادل التجاري بنسبة 39.2% إلى 534.3 مليون دولار، إذ ارتفعت الصادرات المصرية إلى سوريا بنسبة 55.8% إلى 461.2 مليون دولار وتراجعت الواردات منها بنسبة 16.7% إلى 73.1 مليون دولار.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Egypt's trade surplus with Syria jumped 86.4% in the first nine months of 2026 to $388 million, and trade exchange rose 39.2% to $534.3 million, as Egyptian exports to Syria rose 55.8% to $461.2 million and imports from Syria fell 16.7% to $73.1 million.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "نما الاقتصاد العُماني بنسبة 4.2% في الأشهر التسعة الأولى من 2026.",
+          "ar": "تراجعت أسعار النفط بأكثر من 2% خلال تعاملات الأربعاء، في ظل ضغوط ناجمة عن ارتفاع غير متوقع في مخزونات الخام الأميركية عوّض تأثير استهداف منشآت للطاقة في الشرق الأوسط والتطورات العسكرية في كوبا.",
           "src_ar": "CNBC عربية",
-          "en": "Oman's economy grew by 4.2% in the first nine months of 2026.",
+          "en": "Oil prices fell by more than 2% during Wednesday trading, under pressure from an unexpected rise in US crude inventories that offset the impact of attacks on energy facilities in the Middle East and military developments in Cuba.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وقّعت شركة الخريّف لتقنية المياه والطاقة عقدين، أحدهما مع شركة إرواء للمياه بقيمة 213.4 مليون ريال، والآخر مع شركة «معادن للذهب ومعادن الأساس» بقيمة 1.17 مليار ريال.",
-          "src_ar": "العربية Business",
-          "en": "Alkhorayef Water and Power Technologies signed two contracts, one with Irwaa Water Company worth 213.4 million riyals and another with Maaden Gold and Base Metals Company worth 1.17 billion riyals.",
-          "src_en": "Al Arabiya Business"
+          "ar": "حافظ اقتصاد دبي على مسار نموه في الربع الثالث من 2026، إذ بلغ الناتج المحلي الإجمالي الحقيقي 239 مليار درهم والناتج بالأسعار الجارية 251 مليار درهم، وكانت الكهرباء والمياه الأسرع نموًا بنسبة 13.1% ثم الخدمات المالية بنسبة 9.4% والتشييد والبناء بنسبة 3.9%، وفق تقديرات أولية لمركز دبي للإحصاء والبيانات.",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Dubai's economy maintained its growth trajectory in the third quarter of 2026, with real GDP at AED 239 billion and GDP at current prices at AED 251 billion; electricity and water grew fastest at 13.1%, followed by financial services at 9.4% and construction at 3.9%, according to preliminary estimates from the Dubai Data and Statistics Establishment.",
+          "src_en": "Dubai Media Office"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يغيب زيكو عن قائمة بيراميدز لمواجهة البنك الأهلي، فيما يتواجد أوباما وبن بو علي في القائمة.",
+          "ar": "خسر الإسماعيلي بثلاثية خارج أرضه أمام مالية كفر الزيات، ليتجمد رصيده عند 15 نقطة في المركز الثامن عشر بدوري المحترفين، فيما وصل مالية كفر الزيات إلى 35 نقطة في المركز الرابع بفارق 4 نقاط عن مسار المتصدر.",
           "src_ar": "في الجول",
-          "en": "Zico is absent from Pyramids' squad to face National Bank, while Obama and Ben Bou Ali are in the squad.",
+          "en": "Ismaily lost by three goals away to Maleyat Kafr El Zayat, freezing their tally at 15 points in 18th place in the Professional League, while Maleyat Kafr El Zayat reached 35 points in fourth place, four points behind leaders Masar.",
           "src_en": "FilGoal"
         }
       ]
