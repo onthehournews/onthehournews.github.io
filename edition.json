@@ -1,57 +1,51 @@
 {
-  "id": "2026-12-30T12:00",
+  "id": "2026-12-30T13:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "انقلبت سيارة نقل محملة بنحو 50 طنًا من المخلفات البترولية على الطريق الإقليمي في نطاق محافظة القليوبية، في الاتجاه المؤدي إلى محافظة المنوفية قرب تقاطع الطريق الزراعي، ما أدى إلى توقف حركة المرور في المنطقة دون وقوع إصابات.",
-          "src_ar": "العربية مصر",
-          "en": "A truck carrying about 50 tonnes of petroleum waste overturned on the regional road in Qalyubia governorate, heading towards Menoufia near the agricultural road intersection, halting traffic in the area with no injuries.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أحال النائب العام في الإمارات المتهم في اختطاف طائرة فلاي دبي إلى المحاكمة بتهم ارتكاب جرائم إرهابية.",
+          "src_ar": "وام",
+          "en": "The UAE Attorney General referred the defendant in the flydubai plane hijacking to trial on charges of committing terrorist crimes.",
+          "src_en": "WAM"
         },
         {
-          "ar": "دافع الرئيس الأمريكي دونالد ترامب عن هجومه على كوبا في مواجهة تنديد عالمي، خلال اجتماع عقده مساء الثلاثاء مع حلفائه الداعمين من دول منطقة البحر الكاريبي وأمريكا اللاتينية، متعهدًا بالقضاء على الشيوعية في المنطقة.",
-          "src_ar": "رويترز",
-          "en": "US President Donald Trump defended his attack on Cuba in the face of global condemnation, during a meeting on Tuesday evening with his supportive allies from Caribbean and Latin American countries, pledging to eliminate communism in the region.",
-          "src_en": "Reuters"
+          "ar": "قال التحالف بقيادة السعودية إن الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقتهما مليشيا الحوثي باتجاه جنوب وغرب السعودية، وإنها اعترضت ودمرت أيضًا صاروخي كروز أطلقهما الحوثيون.",
+          "src_ar": "الجزيرة والخليج نيوز",
+          "en": "The Saudi-led coalition said air defences intercepted and destroyed two drones launched by the Houthi militia towards southern and western Saudi Arabia, and also intercepted and destroyed two cruise missiles launched by the Houthis.",
+          "src_en": "Al Jazeera and Gulf News"
         },
         {
-          "ar": "قالت الخارجية الصينية إن بكين تدعم كوبا في الحفاظ على استقلاليتها، وحثت واشنطن على الإصغاء لصوت المجتمع الدولي.",
+          "ar": "قال المتحدث باسم القوات المسلحة في العراق إن جهود القوات الأمنية مستمرة بمتابعة ملف التهريب والمطلوبين خارج البلاد، وإن العراق قطع شوطًا كبيرًا في ملف تنظيم السلاح ومراحل مهمة في ملف دمج كتائب حزب الله بهيئة الحشد الشعبي.",
           "src_ar": "الجزيرة",
-          "en": "China's foreign ministry said Beijing supports Cuba in preserving its independence and urged Washington to listen to the voice of the international community.",
+          "en": "Iraq's armed forces spokesman said security forces' efforts continue in pursuing smuggling and wanted persons abroad, and that Iraq has made great strides on regulating weapons and important stages in merging Kataib Hezbollah into the Popular Mobilization Forces.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت وزارة الدفاع التركية أن أنظمة إس-400 الروسية غادرت تركيا، وأنه تم إبلاغ وزير الحرب الأمريكي بخصوص نقلها.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Turkey's defence ministry announced that the Russian S-400 systems have left Turkey and that the US war secretary was informed about their transfer.",
-          "src_en": "Al Jazeera and Sky News Arabia"
-        },
-        {
-          "ar": "حذر البنتاجون من أن الصين تعزز قدراتها لغزو تايوان.",
+          "ar": "أعلنت وزارة التوطين في الإمارات 3 إجراءات لإصدار تصريح عمل جديد لعامل من خارج الدولة.",
           "src_ar": "الإمارات اليوم",
-          "en": "The Pentagon warned that China is boosting its capabilities to invade Taiwan.",
+          "en": "The UAE Ministry of Emiratisation announced 3 procedures for issuing a new work permit for a worker from outside the country.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "أعلنت قيادة المنطقة الجنوبية في جيش التحرير الشعبي الصيني أن بكين أجرت دوريات جوية وبحرية حول منطقة شعاب سكاربورو المتنازع عليها في بحر الصين الجنوبي يوم الأربعاء.",
+          "ar": "قالت السلطات الألمانية إن الانفجار الذي أدى إلى انهيار مبنى سكني في مدينة ليفركوزن غرب ألمانيا، وأودى بحياة 8 أشخاص على الأقل، ربما يكون أحد سكان المبنى تسبب فيه عمدًا.",
           "src_ar": "رويترز",
-          "en": "China's People's Liberation Army Southern Theater Command announced that Beijing conducted air and naval patrols around the disputed Scarborough Shoal area in the South China Sea on Wednesday.",
+          "en": "German authorities said the explosion that collapsed a residential building in Leverkusen, western Germany, killing at least 8 people, may have been deliberately caused by one of the building's residents.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قال نادي الأسير الفلسطيني إن قوات الاحتلال اعتقلت 20 فلسطينيًا في الضفة الغربية اليوم الأربعاء.",
-          "src_ar": "الجزيرة",
-          "en": "The Palestinian Prisoners Club said occupation forces arrested 20 Palestinians in the West Bank on Wednesday.",
-          "src_en": "Al Jazeera"
+          "ar": "تصاعدت المطالب في أستراليا بفتح تحقيق رسمي في أنشطة تنظيم الإخوان ودراسة تصنيفها كمنظمة إرهابية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Calls have grown in Australia to open an official investigation into the Muslim Brotherhood's activities and consider classifying it as a terrorist organisation.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -60,28 +54,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفعت أسعار الذهب خلال تعاملات الأربعاء بعدما تراجعت لأقل مستوى منذ أكثر من شهر في وقت سابق من الجلسة، إذ صعد سعر التسليم الفوري بنسبة 0.6% إلى 3562.32 دولار للأونصة.",
+          "ar": "وقعت شركة إس إن أوتوموتيف المصرية التابعة لشركة النصر للسيارات مذكرة تفاهم مع شركة دونغ فينغ الصينية لتوطين صناعة مكونات السيارات الكهربائية والتقليدية في مصر، تشمل التوريد المحلي لعدد من المكونات الرئيسية لسيارات دونغ فينغ ومن بينها حزم البطاريات وألواح هياكل السيارات.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Gold prices rose during Wednesday trading after falling to their lowest level in more than a month earlier in the session, with spot gold up 0.6% to $3,562.32 an ounce.",
+          "en": "Egypt's SN Automotive, a subsidiary of El Nasr Automotive, signed a memorandum of understanding with China's Dongfeng to localise manufacturing of electric and conventional car components in Egypt, including local supply of key Dongfeng components such as battery packs and car body panels.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "باعت شركة المملكة القابضة السعودية حصصًا في استثمارات دولية بقيمة 7.8 مليار ريال.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi Arabia's Kingdom Holding sold stakes in international investments worth 7.8 billion riyals.",
-          "src_en": "CNBC Arabia"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+          "ar": "تدفع ضغوط السيولة شركات عقارية مصرية للبيع بالجملة مع خصومات تصل إلى 30%.",
+          "src_ar": "العربية مصر",
+          "en": "Liquidity pressures are pushing Egyptian real estate companies into bulk sales with discounts of up to 30%.",
+          "src_en": "Al Arabiya Egypt"
+        },
         {
-          "ar": "أعلن نادي سانتوس المنافس في الدوري البرازيلي لكرة القدم اختفاء حارس مرماه ديوجينيس فينيسيوس إثر حادث زورق سريع.",
-          "src_ar": "رويترز",
-          "en": "Brazilian league club Santos announced that its goalkeeper Diogenes Vinicius has gone missing following a speedboat accident.",
-          "src_en": "Reuters"
+          "ar": "دشنت سلطنة عُمان 3 مشروعات للطاقة المتجددة بقدرة إجمالية تبلغ 327 ميجاواط.",
+          "src_ar": "مركز الأخبار",
+          "en": "Oman inaugurated 3 renewable energy projects with a total capacity of 327 megawatts.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "أنهى مؤشر نيكي الياباني عام 2026 بمكاسب سنوية تجاوزت 20%، محققًا ارتفاعًا للعام الرابع على التوالي، وأغلق عند 61,060 نقطة، فيما حقق مؤشر توبكس مكاسب سنوية بلغت 16.8% وتراجع الين بنحو 3.55% خلال العام.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Japan's Nikkei index ended 2026 with annual gains exceeding 20%, rising for the fourth consecutive year, and closed at 61,060 points, while the Topix index gained 16.8% annually and the yen fell by about 3.55% during the year.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
