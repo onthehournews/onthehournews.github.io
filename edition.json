@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-30T05:00",
+  "id": "2026-12-30T06:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قالت بعثة إيران لدى الأمم المتحدة إنه يجب على مجلس الأمن إدانة العدوان، والمطالبة بالوقف الفوري للأعمال العسكرية الأمريكية ضد كوبا، والدعوة إلى رفع الحصار.",
+          "ar": "قال وزير الخارجية الأمريكي ماركو روبيو إنه لن يكشف عن هوية الأشخاص الذين تتحدث إليهم الولايات المتحدة في كوبا.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "US Secretary of State Marco Rubio said he will not reveal the identity of the people the United States is talking to in Cuba.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن لديه فريقًا رائعًا مكلفًا بالتحدث مع كوبا، وإن الولايات المتحدة كانت تريد ذلك منذ سنوات.",
           "src_ar": "الجزيرة",
-          "en": "Iran's mission to the United Nations said the Security Council must condemn the aggression, demand an immediate halt to US military actions against Cuba, and call for lifting the blockade.",
+          "en": "US President Donald Trump said he has a great team tasked with talking to Cuba and that the United States had wanted that for years.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن صبر واشنطن تجاه كوبا ليس بلا حدود، وإن وزير الخارجية ماركو روبيو يتواصل مع مسؤولين كوبيين يوميًا وعلى مدار الساعة لإبلاغهم بشروط الولايات المتحدة، مضيفًا أنه لم يُقتل أحد في الهجوم على كوبا.",
-          "src_ar": "رويترز وسي إن بي سي عربية",
-          "en": "US President Donald Trump said Washington's patience toward Cuba is not unlimited and Secretary of State Marco Rubio is in contact with Cuban officials daily and around the clock to convey US conditions, adding that no one was killed in the attack on Cuba.",
-          "src_en": "Reuters Arabic and CNBC Arabia"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة لن تسمح للطائرات المسيرة الكوبية المعادية بالوصول إلى بلدها، ولا تريد أن يكون لديها أي أسلحة قرب حدودها.",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة تحتفظ بجميع الخيارات للدفاع عن بلادها وستستخدم كل الوسائل اللازمة لضمان خلو منطقتها من الأعداء والخصوم الأجانب.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said the United States will not allow hostile Cuban drones to reach its country and does not want them to have any weapons near its borders.",
+          "en": "US President Donald Trump said the United States retains all options to defend its country and will use all necessary means to ensure its region is free of foreign enemies and adversaries.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة قضت على المسيرات التي تمتلكها كوبا ولم تقتل أي شخص خلال الهجوم.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "US President Donald Trump said the United States eliminated the drones Cuba possesses and did not kill anyone during the attack.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال الرئيس الأرجنتيني إنه يؤيد بشكل تام العمليات العسكرية التي نفذها الرئيس الأمريكي دونالد ترامب في كوبا، مضيفًا أنه من غير المقبول أن تستمر هذه الديكتاتورية البغيضة في كوبا.",
+          "ar": "شكر الرئيس الكوبي، بالنيابة عن الشعب والحكومة، عبارات التضامن والدعم لشعب كوبا في مواجهة انتهاكات القانون الدولي وميثاق الأمم المتحدة وإعلان أمريكا اللاتينية ومنطقة الكاريبي منطقة سلام.",
           "src_ar": "الجزيرة",
-          "en": "Argentina's president said he fully supports the military operations carried out by US President Donald Trump in Cuba, adding that it is unacceptable for this hateful dictatorship in Cuba to continue.",
+          "en": "Cuba's president, on behalf of the people and government, thanked expressions of solidarity and support for Cuba's people in the face of violations of international law, the UN Charter and the declaration of Latin America and the Caribbean as a zone of peace.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "وجّه الأمين العام للأمم المتحدة رسالة إلى مجلس الأمن قال فيها: دعونا لا نسمح للخلافات بين الدول بالتصاعد إلى استخدام القوة، فهذا هو جوهر المسؤولية الملقاة على عاتق هذا المجلس.",
+          "ar": "حذّرت السعودية المخالفين لمدة التأشيرة من غرامة قدرها 50,000 ريال والسجن ستة أشهر والترحيل، بموجب أنظمة صارمة للإقامة وأمن الحدود.",
+          "src_ar": "غلف نيوز",
+          "en": "Saudi Arabia warned visa overstayers of a SR50,000 fine, six-month jail and deportation under strict residency and border security regulations.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "اتهم الرئيس الأوكراني فولوديمير زيلنسكي موسكو بازدواجية المعايير على خلفية إعلان تضامنها مع السلطات الكوبية، محذرًا من استعداد روسيا لشن هجوم جديد على بلاده قبيل المرحلة المقبلة من وقف إطلاق النار المتفق عليه بوساطة أمريكية.",
           "src_ar": "الجزيرة",
-          "en": "The UN Secretary-General, in a message to the Security Council, said let us not allow disagreements between states to escalate into the use of force, as this is the essence of the responsibility placed on this Council.",
+          "en": "Ukrainian President Volodymyr Zelenskyy accused Moscow of double standards over its declared solidarity with the Cuban authorities, warning of Russia's readiness to launch a new attack on his country ahead of the next phase of the US-mediated ceasefire.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت كتائب حزب الله العراقية إنها لا تزال ملتزمة باتفاق أُبرم في سبتمبر مع الحكومة يتعلق بتنظيم أسلحة الفصائل المسلحة، مما يشير إلى احتمال انحسار التوتر بعد أن وضع العراق قواته الأمنية في حالة تأهب قصوى بسبب تهديدات من الجماعة.",
-          "src_ar": "رويترز",
-          "en": "Iraq's Kataib Hezbollah said it remains committed to an agreement reached in September with the government on regulating armed factions' weapons, indicating tensions may ease after Iraq put its security forces on maximum alert over threats from the group.",
-          "src_en": "Reuters Arabic"
+          "ar": "شهدت قفصة في تونس مظاهرات لأصحاب شهادات عليا وتضامنًا مع مضربين عن الطعام في الحامة.",
+          "src_ar": "الجزيرة",
+          "en": "Gafsa in Tunisia saw protests by holders of advanced degrees and solidarity with hunger strikers in El Hamma.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,15 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجلت تدفقات الأموال الساخنة في مصر 610 ملايين دولار خلال يومين.",
-          "src_ar": "العربية مصر",
-          "en": "Hot-money flows in Egypt recorded 610 million dollars over two days.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن النفط الذي يصدر من منطقة الخليج الآن أكثر مما كان يتم تصديره قبل الحرب.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said oil now exported from the Gulf region is more than was exported before the war.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الأربعاء على انخفاض بنحو 0.22%، في وقت تراجعت فيه مؤشرات الأسهم الأمريكية في الأسبوع الأخير من التداول في عام 2026.",
+          "ar": "استقر الذهب في التعاملات المبكرة عند 3541.93 دولار للأونصة في المعاملات الفورية، بينما تراجعت العقود الأمريكية الآجلة للذهب 0.3% إلى 3553.50 دولار، مع ترقب المستثمرين محضر آخر اجتماع لمجلس الاحتياطي الفدرالي الأمريكي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's Nikkei index opened Wednesday trading down by about 0.22%, as US stock indices declined in the final trading week of 2026.",
+          "en": "Gold was steady in early trading at 3541.93 dollars an ounce spot, while US gold futures fell 0.3% to 3553.50 dollars, as investors awaited minutes of the latest US Federal Reserve meeting.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تفاضل دبي بين موعدين لاستضافة القمة العالمية للرياضة 2027.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai is weighing two dates to host the World Sports Summit 2027.",
-          "src_en": "Emirates Today"
+          "ar": "أدى اللاعب الدولي المغربي نصير مزراوي صلاة الفجر في مسجد ألترينشام ببريطانيا دعمًا لمبادرة «رجال الفجر».",
+          "src_ar": "الجزيرة",
+          "en": "Morocco international Noussair Mazraoui performed Fajr prayer at Altrincham mosque in Britain in support of the Fajr Men initiative.",
+          "src_en": "Al Jazeera"
         }
       ]
     }
