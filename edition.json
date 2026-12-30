@@ -1,45 +1,57 @@
 {
-  "id": "2026-12-30T23:00",
+  "id": "2026-12-31T00:00",
   "date": {
-    "ar": "الأربعاء 30 ديسمبر 2026",
-    "en": "Wednesday 30 December 2026"
+    "ar": "الخميس 31 ديسمبر 2026",
+    "en": "Thursday 31 December 2026"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تراجع سعر الدولار في مصر مقابل الجنيه خلال تعاملات اليوم الأربعاء، مع استفادة الجنيه من التدفقات القياسية للأموال الساخنة في أدوات الدين المصرية، وبلغ أعلى سعر للدولار في بنك «نكست» 53.60 جنيه للشراء و53.70 جنيه للبيع، فيما بلغ أقل سعر في بنك الكويت الوطني – مصر 53.33 جنيه للشراء و53.43 جنيه للبيع.",
+          "ar": "قالت وزارة البترول المصرية إنها وقّعت 8 اتفاقيات التزام للبحث عن البترول والغاز بحد أدنى للاستثمارات يزيد على 421 مليون دولار ومنح توقيع بقيمة 45 مليون دولار لحفر 54 بئرًا خلال عام 2026.",
           "src_ar": "العربية مصر",
-          "en": "The dollar fell against the Egyptian pound in Wednesday trading, as the pound benefited from record hot-money inflows into Egyptian debt instruments; the highest dollar rate was at Next Bank at 53.60 pounds for buying and 53.70 for selling, while the lowest was at National Bank of Kuwait – Egypt at 53.33 for buying and 53.43 for selling.",
+          "en": "Egypt's Petroleum Ministry said it signed 8 commitment agreements for oil and gas exploration with minimum investments exceeding 421 million dollars and signing grants worth 45 million dollars to drill 54 wells during 2026.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "حلّقت طائرتان تابعتان لشركة «أميركان إيرلاينز» عبر المجال الجوي الكوبي في طريقهما إلى جامايكا يوم الأربعاء، في أول رحلات جوية فوق كوبا تقوم بها شركة طيران أميركية عقب الضربات العسكرية الأميركية التي استهدفت هافانا يوم الاثنين.",
-          "src_ar": "رويترز العربية",
-          "en": "Two American Airlines aircraft flew through Cuban airspace on their way to Jamaica on Wednesday, in the first flights over Cuba by a US airline following the US military strikes that targeted Havana on Monday.",
-          "src_en": "Reuters Arabic"
+          "ar": "أعلن الرئيس التنفيذي للبنك الأهلي المصري محمد الأتربي التعاون مع شركتي «أورانج» و«فودافون» لإتاحة استخدام تطبيق «الأهلي موبايل» خارج مصر دون رسوم تجوال دولي خلال فترة الأعياد اعتبارًا من يوم الخميس.",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "National Bank of Egypt CEO Mohamed El-Etreby announced cooperation with Orange and Vodafone to allow use of the Al Ahly Mobile app outside Egypt without international roaming fees during the holiday period starting Thursday.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "من المتوقع أن تنخفض درجات الحرارة بشكل ملحوظ، مع رياح تصل سرعتها إلى 50 كيلومترًا في الساعة.",
-          "src_ar": "غلف نيوز",
-          "en": "Temperatures are set to drop significantly, with winds reaching speeds of up to 50km/h.",
-          "src_en": "Gulf News"
+          "ar": "قضت محكمة جنايات الإسكندرية، وبإجماع الآراء، بإعدام المحامية المتهمة بقتل والدتها داخل شقتها بالإسكندرية شنقًا، وإلزامها بالمصاريف الجنائية.",
+          "src_ar": "العربية مصر",
+          "en": "Alexandria Criminal Court unanimously sentenced to death by hanging the lawyer accused of killing her mother inside her apartment in Alexandria, and ordered her to pay criminal costs.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وصل أسرى حرب أوكرانيون إلى بلادهم عقب إفراج روسيا عنهم، ضمن المرحلة الثالثة من عملية تبادل شملت 350 أسيرًا.",
+          "ar": "دعا مجلس الأمن الدولي الولايات المتحدة إلى الامتناع عن شن أي هجوم جديد على كوبا.",
+          "src_ar": "مركز الأخبار",
+          "en": "The UN Security Council called on the United States to refrain from launching any new attack on Cuba.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "قالت هيئة البث الإسرائيلية إن المؤسسة الأمنية تحافظ على حالة التأهب تحسبًا لهجوم من إيران أو حزب الله.",
           "src_ar": "الجزيرة",
-          "en": "Ukrainian prisoners of war arrived home after Russia released them, as part of the third phase of an exchange process that included 350 prisoners.",
+          "en": "The Israeli Broadcasting Authority said the security establishment is maintaining a state of alert in anticipation of an attack from Iran or Hezbollah.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الجيش اللبناني إن الكشف الأولي للحافلة التي استهدفتها إسرائيل في طرابلس أظهر عدم وجود أسلحة بداخلها.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "The Lebanese army said an initial inspection of the bus targeted by Israel in Tripoli found no weapons inside it.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "تلقى حاكم الشارقة برقية تهنئة من أمير قطر بمناسبة نجاح العملية الجراحية.",
+          "src_ar": "وام",
+          "en": "The Ruler of Sharjah received a congratulatory telegram from the Emir of Qatar on the success of the surgical operation.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "قالت السلطات المحلية إن ما لا يقل عن 25 شخصًا لاقوا حتفهم بعد أسبوع شهد أشد تساقط للثلوج منذ عقود في الجزء الخاضع لسيطرة الهند من كشمير، وإنها أنقذت أكثر من 1000 شخص من السياح والسكان المحليين الذين تقطعت بهم السبل في المنطقة خلال آخر 24 ساعة.",
+          "src_ar": "رويترز العربية",
+          "en": "Local authorities said at least 25 people died after a week of the heaviest snowfall in decades in Indian-controlled Kashmir, and that they rescued more than 1,000 stranded tourists and local residents in the region over the past 24 hours.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -48,21 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قالت كبيرة محللي الغاز الطبيعي المسال في «ARGUS» آن ماري بيتيناتو إن معظم الغاز الطبيعي المسال الروسي سيتجه بعد بدء الحظر الأوروبي إلى دول خارج أوروبا، وقد يصل إلى تركيا ومصر.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Anne-Marie Bettinatto, senior LNG analyst at ARGUS, said most Russian liquefied natural gas will head to countries outside Europe after the European ban begins, and could reach Turkey and Egypt.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "تراجع النفط بأكثر من 2% رغم اتجاهه إلى تحقيق أكبر مكاسب سنوية منذ 2021.",
+          "ar": "أظهر محضر مجلس الاحتياطي الفيدرالي الأميركي ميلًا قويًا نحو المزيد من رفع الفائدة.",
           "src_ar": "العربية Business",
-          "en": "Oil fell by more than 2% despite heading for its biggest annual gains since 2021.",
+          "en": "The minutes of the US Federal Reserve showed a strong inclination toward further interest rate hikes.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "سجلت صناديق المؤشرات المتداولة للأمن السيبراني في وول ستريت مستويات قياسية جديدة خلال تداولات اليوم الأربعاء، إذ ارتفع صندوق «غلوبال إكس للأمن السيبراني» بأكثر من 6% وصعد صندوق «أمبليفاي للأمن السيبراني» بأكثر من 5% وحقق صندوق «فيرست تراست ناسداك للأمن السيبراني» مكاسب بلغت 4.5%، وذلك بعد إعلان «ألفابت» تعرضها لاختراق إلكتروني تمكن خلاله أحد القراصنة من اختراق بيئة الاختبار السحابية التابعة لشركة «غوغل».",
+          "ar": "هبطت العقود الآجلة لخام برنت 2.34 دولار، بما يعادل 2.62%، مسجلة 87.03 دولار للبرميل عند التسوية، فيما انخفض الخام الأميركي 2.57 دولار، بما يعادل 3.26%، مسجلًا 76.36 دولار للبرميل عند التسوية، بعد زيادة مفاجئة في مخزونات النفط الأميركية.",
           "src_ar": "CNBC عربية",
-          "en": "Cybersecurity exchange-traded funds on Wall Street recorded new record levels in Wednesday trading, with the Global X Cybersecurity ETF up more than 6%, the Amplify Cybersecurity ETF up more than 5% and the First Trust Nasdaq Cybersecurity ETF gaining 4.5%, after Alphabet announced a hack in which an attacker breached Google's cloud testing environment.",
+          "en": "Brent crude futures fell 2.34 dollars, or 2.62%, to settle at 87.03 dollars a barrel, while US crude fell 2.57 dollars, or 3.26%, to settle at 76.36 dollars a barrel, after a surprise rise in US oil inventories.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال اتحاد كرة السلة المصري إن أجوستي يعمل مع منتخب مصر بشكل جزئي.",
+          "ar": "سجّل هينكابي هدف التعادل لأرسنال في مرمى فولهام، لتصبح النتيجة 1-1 بعدما تقدّم كالفن باسي لفولهام.",
           "src_ar": "في الجول",
-          "en": "The Egyptian Basketball Federation said Augusti is working with Egypt's national team on a part-time basis.",
+          "en": "Hincapie scored the equaliser for Arsenal against Fulham, making it 1-1 after Calvin Bassey had put Fulham ahead.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "أنهى الجزيرة عام 2026 بطلًا للشتاء وحافظ على سجله بلا هزيمة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Al Jazira ended 2026 as winter champion and maintained its unbeaten record.",
-          "src_en": "Emirates Today"
         }
       ]
     }
