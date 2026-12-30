@@ -1,69 +1,51 @@
 {
-  "id": "2026-12-30T09:00",
+  "id": "2026-12-30T10:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مدير المخابرات الإثيوبية إنه يرفض اتهامات دعم قوات الدعم السريع، متهمًا الجيش السوداني بتسهيل التموضع العسكري المصري قرب حدود بلاده.",
+          "ar": "أقر قادة دول درع الأمريكتين بمخاوف واشنطن بشأن تقارير عن تطوير كوبا قدرات في مجال المسيرات والصواريخ، مؤكدين التزامهم بالتصدي لما يهدد السلام والأمن في نصف الكرة الغربي.",
           "src_ar": "الجزيرة",
-          "en": "Ethiopia's intelligence chief said he rejected accusations of supporting the Rapid Support Forces, accusing the Sudanese army of facilitating Egyptian military positioning near his country's borders.",
+          "en": "Leaders of the Shield of the Americas countries acknowledged Washington's concerns over reports that Cuba is developing drone and missile capabilities, affirming their commitment to confront threats to peace and security in the Western Hemisphere.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال البيت الأبيض إن الرئيس الأمريكي دونالد ترامب اتخذ إجراءات حاسمة ضد كوبا، وإن الضربات الدقيقة دمرت برنامج النظام الكوبي للطائرات المسيرة الهجومية والصواريخ.",
-          "src_ar": "الجزيرة",
-          "en": "The White House said US President Donald Trump had taken decisive action against Cuba and that precision strikes destroyed the Cuban regime's attack drone and missile programme.",
-          "src_en": "Al Jazeera"
+          "ar": "دعمت الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة جهود عملية «الفارس الشهم 3» في غزة بـ20 مليون درهم.",
+          "src_ar": "وام",
+          "en": "The General Authority of Islamic Affairs, Endowments and Zakat supported the efforts of Operation Chivalrous Knight 3 in Gaza with 20 million dirhams.",
+          "src_en": "WAM"
         },
         {
-          "ar": "اتهم الرئيس الأمريكي دونالد ترامب كوبا باستخدام تقنيات عسكرية مماثلة لتلك التي تسببت بدمار واسع في أوكرانيا، مشيرًا إلى أن إدارته تتحرى مصدر التقنيات الحديثة المستخدمة في الأسلحة الكوبية.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump accused Cuba of using military technologies similar to those that caused widespread destruction in Ukraine, noting his administration was investigating the source of the modern technologies used in Cuban weapons.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن أمريكا لن تطلب الإذن أبدًا للدفاع عن نفسها.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump said America would never ask permission to defend itself.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "دافع مندوب الولايات المتحدة لدى الأمم المتحدة مايك والتز عن الهجوم العسكري الأمريكي على كوبا، قائلًا إنه جاء لحماية بلاده مما وصفه بتهديد عسكري متزايد.",
-          "src_ar": "الجزيرة",
-          "en": "US Ambassador to the United Nations Mike Waltz defended the US military attack on Cuba, saying it came to protect his country from what he described as a growing military threat.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تعهد الزعيم الكوري الشمالي بمواصلة توسيع قوات بلاده النووية وترسيخ وضعها كدولة نووية بشكل دائم.",
-          "src_ar": "الجزيرة",
-          "en": "North Korea's leader pledged to continue expanding his country's nuclear forces and to entrench its status as a nuclear state permanently.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال رئيس مجلس السيادة السوداني إن الجيش قادر على التصدي لأي عدوان وحسم التمرد، وإن الأيام المقبلة ستشهد دحره في كردفان ودارفور وشرق السودان.",
-          "src_ar": "الجزيرة",
-          "en": "Sudan's Sovereignty Council chairman said the army was able to confront any aggression and end the rebellion, and that the coming days would see it defeated in Kordofan, Darfur and eastern Sudan.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "اصطدمت طائرتان من طراز إف-16 تابعتان للحرس الوطني الجوي الأمريكي في مطار توسون واشتعلت فيهما النيران، فيما نجا الطياران وتحقق إدارة الطيران الفيدرالية في سبب الحادث.",
+          "ar": "دعت السعودية الشركات الناشئة إلى الابتكار لموسم حج 2027، مع التركيز على الذكاء الاصطناعي والخدمات اللوجستية وإدارة الحشود لتحسين تجربة الحجاج.",
           "src_ar": "غلف نيوز",
-          "en": "Two US Air National Guard F-16 jets collided at Tucson airport and caught fire, while the pilots escaped safely and the Federal Aviation Administration investigates the cause.",
+          "en": "Saudi Arabia invited startups to innovate for the 2027 Hajj season, focusing on artificial intelligence, logistics and crowd management to enhance the pilgrimage experience.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "احتج متظاهرون في العاصمة الأرجنتينية بوينس آيرس ضد الضربات العسكرية الأمريكية على كوبا.",
-          "src_ar": "الجزيرة",
-          "en": "Protesters in Argentina's capital Buenos Aires demonstrated against the US military strikes on Cuba.",
-          "src_en": "Al Jazeera"
+          "ar": "دعت ألينا فرنانديز، ابنة فيدل كاسترو، إلى ضغط خارجي لتفكيك النظام الشيوعي القائم في كوبا منذ عقود، وسط الضربات العسكرية الأمريكية.",
+          "src_ar": "غلف نيوز",
+          "en": "Alina Fernandez, Fidel Castro's daughter, called for external pressure to dismantle Cuba's decades-long Communist regime amid US military strikes.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "واجه ركاب شركة ماهان إير فوضى بعد إلغاء رحلات في منتجع تايلاندي.",
+          "src_ar": "غلف نيوز",
+          "en": "Mahan Air passengers faced chaos after flight cancellations in a Thai resort.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "زار رئيس الهيئة الوطنية للإعلام مهرجان «ليالي المحرق» في البحرين واطلع على عدد من المعالم التاريخية والتراثية، أبرزها مسار اللؤلؤ المدرج على قائمة التراث العالمي لليونسكو.",
+          "src_ar": "وام",
+          "en": "The head of the National Media Authority visited the Layali Al Muharraq festival in Bahrain and toured historical and heritage landmarks, most notably the Pearl Path inscribed on UNESCO's World Heritage List.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -72,10 +54,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ألزمت محكمة دبي رجل أعمال بدفع 96 ألفًا و250 دولارًا بعد فشله في سداد قرض بالعملة الرقمية حصل عليه لمدة يوم، فيما طالبته الشركة برد 804 آلاف دولار بزعم تأخره عن السداد.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A Dubai court ordered a businessman to pay $96,250 after he failed to repay a one-day cryptocurrency loan, while the company demanded he return $804,000 alleging late repayment.",
-          "src_en": "Emirates Today"
+          "ar": "اعتمدت إمارة أبوظبي إطارًا تنظيميًا جديدًا لاحتساب الحد الأقصى للزيادات الإيجارية عند تجديد عقود العقارات السكنية بنسب تتراوح بين 0% و20% اعتبارًا من يناير 2027، ولا يسمح الإطار بأي زيادة إذا كان الإيجار الحالي مساويًا للمؤشر أو أعلى منه.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Abu Dhabi adopted a new regulatory framework for calculating maximum rent increases on renewal of residential property contracts, at rates ranging between 0% and 20% from January 2027, with no increase allowed if the current rent equals or exceeds the index.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تراجعت أسعار الألومنيوم إلى أدنى مستوياتها في 18 شهرًا، وانخفضت بنسبة تصل إلى 1.4% إلى 2515 دولارًا للطن في بورصة لندن للمعادن، مسجلة تراجعها للجلسة السادسة على التوالي وسط توقعات بزيادة المعروض العالمي ومخاوف من تباطؤ الطلب المرتبط باستثمارات الذكاء الاصطناعي.",
+          "src_ar": "العربية Business",
+          "en": "Aluminium prices fell to their lowest levels in 18 months, dropping by up to 1.4% to $2,515 per tonne on the London Metal Exchange, marking a sixth consecutive session of decline amid expectations of increased global supply and concerns over slowing demand linked to artificial intelligence investments.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أعلنت شركة الشرق الأوسط لصناعة وإنتاج الورق «مبكو» إقامة دعوى قضائية ضدها من شركة أجيال المشاعر العقارية أمام المحكمة العامة بجدة، تطالب بإثبات ملكيتها لأرض فضاء بمنطقة حدة وإلزام «مبكو» بإفراغها لصالحها، فيما أوضحت الشركة أن الأرض مسجلة باسمها وأنها حصلت على قرار رسو المزاد.",
+          "src_ar": "العربية Business",
+          "en": "Middle East Paper Company (MEPCO) announced a lawsuit filed against it by Ajyal Al Mashaer Real Estate before the General Court in Jeddah, seeking to establish ownership of vacant land in the Hadda area and oblige MEPCO to vacate it in its favour, while the company said the land is registered in its name and it obtained the auction award decision.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أعلنت شركة العرض المتقن للخدمات التجارية «توبي» تعيين ناصر البسام رئيسًا لمجلس الإدارة وطارق النعيم نائبًا للرئيس، ضمن تشكيل مجلس الإدارة الجديد لدورته الممتدة 4 سنوات حتى ديسمبر 2030.",
+          "src_ar": "العربية Business",
+          "en": "Alard Almutqan Commercial Services Company (Tobi) announced the appointment of Nasser Al Bassam as chairman of the board and Tariq Al Naeem as vice chairman, as part of the new board formation for a four-year term until December 2030.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     }
