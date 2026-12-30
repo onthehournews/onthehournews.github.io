@@ -1,57 +1,69 @@
 {
-  "id": "2026-12-30T08:00",
+  "id": "2026-12-30T09:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت بحرية الحرس الثوري الإيراني تعرض سفن لحرائق وانفجارات إثر اصطدامها بألغام بحرية غرب مضيق هرمز، فيما أصدرت هيئة عمليات التجارة البحرية البريطانية تحذيرات بشأن أمن الملاحة في المضيق.",
-          "src_ar": "الجزيرة وغلف نيوز",
-          "en": "Iran's Revolutionary Guard navy announced that ships caught fire and exploded after hitting naval mines west of the Strait of Hormuz, while the UK Maritime Trade Operations issued warnings over shipping security in the strait.",
-          "src_en": "Al Jazeera and Gulf News"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن بلاده تتحقق مما إذا كانت إيران قد زودت كوبا ببرنامج المسيرات الجوية والبحرية الذي استهدفته الضربة في ميناء هافانا.",
+          "ar": "قال مدير المخابرات الإثيوبية إنه يرفض اتهامات دعم قوات الدعم السريع، متهمًا الجيش السوداني بتسهيل التموضع العسكري المصري قرب حدود بلاده.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said his country was verifying whether Iran had supplied Cuba with the aerial and naval drone programme targeted by the strike at Havana port.",
+          "en": "Ethiopia's intelligence chief said he rejected accusations of supporting the Rapid Support Forces, accusing the Sudanese army of facilitating Egyptian military positioning near his country's borders.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حثت إيران كوبا على مقاومة الضربات الأمريكية مع تصاعد التوتر بشأن مزاعم وجود روابط عسكرية بين البلدين.",
-          "src_ar": "غلف نيوز",
-          "en": "Iran urged Cuba to resist US strikes as tensions rose over alleged military ties between the two countries.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "اقترحت جامعة الدول العربية وقفًا لإطلاق النار في اليمن خلال شهر رمضان لوقف الأعمال العدائية وتحسين وصول المساعدات الإنسانية ودفع محادثات السلام.",
-          "src_ar": "غلف نيوز",
-          "en": "The Arab League proposed a Ramadan ceasefire in Yemen to halt hostilities, improve humanitarian access and advance peace talks.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قالت وزارة الخارجية الأمريكية إن على الأمريكيين في كوبا الاستعداد لاحتمال إلغاء الرحلات الجوية أو اضطراب حركة السفر، مشيرة إلى أن إدارة الطيران أصدرت إشعارًا يقيد مؤقتًا تحليق الطائرات الأمريكية في المجال الجوي الكوبي وأن الوضع الأمني معقد وقد يتغير بسرعة.",
+          "ar": "قال البيت الأبيض إن الرئيس الأمريكي دونالد ترامب اتخذ إجراءات حاسمة ضد كوبا، وإن الضربات الدقيقة دمرت برنامج النظام الكوبي للطائرات المسيرة الهجومية والصواريخ.",
           "src_ar": "الجزيرة",
-          "en": "The US State Department said Americans in Cuba should prepare for possible flight cancellations or travel disruption, noting the aviation authority had issued a notice temporarily restricting US aircraft in Cuban airspace and that the security situation was complex and could change quickly.",
+          "en": "The White House said US President Donald Trump had taken decisive action against Cuba and that precision strikes destroyed the Cuban regime's attack drone and missile programme.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال وزير الخارجية الصيني إن بلاده تعارض استخدام الولايات المتحدة القوة بشكل تعسفي ضد كوبا.",
+          "ar": "اتهم الرئيس الأمريكي دونالد ترامب كوبا باستخدام تقنيات عسكرية مماثلة لتلك التي تسببت بدمار واسع في أوكرانيا، مشيرًا إلى أن إدارته تتحرى مصدر التقنيات الحديثة المستخدمة في الأسلحة الكوبية.",
           "src_ar": "الجزيرة",
-          "en": "China's foreign minister said his country opposed the United States' arbitrary use of force against Cuba.",
+          "en": "US President Donald Trump accused Cuba of using military technologies similar to those that caused widespread destruction in Ukraine, noting his administration was investigating the source of the modern technologies used in Cuban weapons.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "تستقبل الإمارات عام 2027 بأمطار وانخفاض حاد في درجات الحرارة إلى 4 درجات مئوية ورياح تصل سرعتها إلى 50 كيلومترًا في الساعة، مع طقس غير مستقر يؤثر في احتفالات ليلة رأس السنة.",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن أمريكا لن تطلب الإذن أبدًا للدفاع عن نفسها.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US President Donald Trump said America would never ask permission to defend itself.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "دافع مندوب الولايات المتحدة لدى الأمم المتحدة مايك والتز عن الهجوم العسكري الأمريكي على كوبا، قائلًا إنه جاء لحماية بلاده مما وصفه بتهديد عسكري متزايد.",
+          "src_ar": "الجزيرة",
+          "en": "US Ambassador to the United Nations Mike Waltz defended the US military attack on Cuba, saying it came to protect his country from what he described as a growing military threat.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تعهد الزعيم الكوري الشمالي بمواصلة توسيع قوات بلاده النووية وترسيخ وضعها كدولة نووية بشكل دائم.",
+          "src_ar": "الجزيرة",
+          "en": "North Korea's leader pledged to continue expanding his country's nuclear forces and to entrench its status as a nuclear state permanently.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال رئيس مجلس السيادة السوداني إن الجيش قادر على التصدي لأي عدوان وحسم التمرد، وإن الأيام المقبلة ستشهد دحره في كردفان ودارفور وشرق السودان.",
+          "src_ar": "الجزيرة",
+          "en": "Sudan's Sovereignty Council chairman said the army was able to confront any aggression and end the rebellion, and that the coming days would see it defeated in Kordofan, Darfur and eastern Sudan.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "اصطدمت طائرتان من طراز إف-16 تابعتان للحرس الوطني الجوي الأمريكي في مطار توسون واشتعلت فيهما النيران، فيما نجا الطياران وتحقق إدارة الطيران الفيدرالية في سبب الحادث.",
           "src_ar": "غلف نيوز",
-          "en": "The UAE will welcome 2027 with rain, a sharp temperature drop to 4°C and winds up to 50 km/h, as unstable weather affects New Year's Eve celebrations.",
+          "en": "Two US Air National Guard F-16 jets collided at Tucson airport and caught fire, while the pilots escaped safely and the Federal Aviation Administration investigates the cause.",
           "src_en": "Gulf News"
+        },
+        {
+          "ar": "احتج متظاهرون في العاصمة الأرجنتينية بوينس آيرس ضد الضربات العسكرية الأمريكية على كوبا.",
+          "src_ar": "الجزيرة",
+          "en": "Protesters in Argentina's capital Buenos Aires demonstrated against the US military strikes on Cuba.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,21 +72,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت أسعار النفط متجاهلة الضربات في هرمز والهجوم الأمريكي على كوبا، إذ انخفضت العقود الآجلة لخام برنت 75 سنتًا أو 0.84% إلى 88.62 دولار للبرميل، وخسر الخام الأمريكي 47 سنتًا أو 0.60% إلى 78.46 دولار.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices fell, ignoring the strikes in Hormuz and the US attack on Cuba, as Brent futures dropped 75 cents, or 0.84%, to $88.62 a barrel and US crude lost 47 cents, or 0.60%, to $78.46.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أفصحت الشركة القطرية للصناعات التحويلية عن صدور حكم من محكمة الاستثمار والتجارة بإلزامها بالتضامن مع شركة «ردكو للإنشاءات» بسداد 3.23 مليون ريال لصالح الشركة الفنية القطرية للألمنيوم، إضافة إلى 300 ألف ريال تعويضًا، مشيرة إلى أنها ستستأنف الحكم.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Qatar Industrial Manufacturing disclosed a ruling by the Investment and Trade Court ordering it, jointly with Redco Construction, to pay 3.23 million riyals to Qatar Technical Aluminium, plus 300,000 riyals in compensation, noting it would appeal.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أُطلقت شراكة لتدريب 100 مواطن للعمل في القطاع العقاري في دبي.",
+          "ar": "ألزمت محكمة دبي رجل أعمال بدفع 96 ألفًا و250 دولارًا بعد فشله في سداد قرض بالعملة الرقمية حصل عليه لمدة يوم، فيما طالبته الشركة برد 804 آلاف دولار بزعم تأخره عن السداد.",
           "src_ar": "الإمارات اليوم",
-          "en": "A partnership was launched to train 100 citizens to work in Dubai's real estate sector.",
+          "en": "A Dubai court ordered a businessman to pay $96,250 after he failed to repay a one-day cryptocurrency loan, while the company demanded he return $804,000 alleging late repayment.",
           "src_en": "Emirates Today"
         }
       ]
