@@ -1,51 +1,57 @@
 {
-  "id": "2026-12-30T04:00",
+  "id": "2026-12-30T05:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعربت مصر عن خالص تعازيها ومواساتها للكاميرون إثر حادث تدافع وقع بأحد الملاعب في العاصمة ياوندي وأسفر عن سقوط عدد من الضحايا والمصابين، مؤكدة تضامنها الكامل معها، بحسب بيان لوزارة الخارجية المصرية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt expressed its sincere condolences to Cameroon after a stampede at a stadium in the capital Yaounde left a number of victims and injured, affirming its full solidarity, according to an Egyptian Foreign Ministry statement.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قالت بعثة إيران لدى الأمم المتحدة إنه يجب على مجلس الأمن إدانة العدوان، والمطالبة بالوقف الفوري للأعمال العسكرية الأمريكية ضد كوبا، والدعوة إلى رفع الحصار.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's mission to the United Nations said the Security Council must condemn the aggression, demand an immediate halt to US military actions against Cuba, and call for lifting the blockade.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "وافق برلمان كوريا الجنوبية على توسيع مهمة بحرية قرب مضيق هرمز.",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن صبر واشنطن تجاه كوبا ليس بلا حدود، وإن وزير الخارجية ماركو روبيو يتواصل مع مسؤولين كوبيين يوميًا وعلى مدار الساعة لإبلاغهم بشروط الولايات المتحدة، مضيفًا أنه لم يُقتل أحد في الهجوم على كوبا.",
+          "src_ar": "رويترز وسي إن بي سي عربية",
+          "en": "US President Donald Trump said Washington's patience toward Cuba is not unlimited and Secretary of State Marco Rubio is in contact with Cuban officials daily and around the clock to convey US conditions, adding that no one was killed in the attack on Cuba.",
+          "src_en": "Reuters Arabic and CNBC Arabia"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة لن تسمح للطائرات المسيرة الكوبية المعادية بالوصول إلى بلدها، ولا تريد أن يكون لديها أي أسلحة قرب حدودها.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said the United States will not allow hostile Cuban drones to reach its country and does not want them to have any weapons near its borders.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة قضت على المسيرات التي تمتلكها كوبا ولم تقتل أي شخص خلال الهجوم.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "South Korea's parliament approved expanding a naval mission near the Strait of Hormuz.",
+          "en": "US President Donald Trump said the United States eliminated the drones Cuba possesses and did not kill anyone during the attack.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال المتحدث باسم البنتاغون إن النظام في كوبا لديه أسلحة على بعد 90 ميلًا من السواحل الأمريكية تصل إلى بلدات ومدن أمريكية، وإن امتلاكه أسلحة قادرة على الوصول إلى مدن أمريكية هو ما جعل الضربات ضرورية.",
+          "ar": "قال الرئيس الأرجنتيني إنه يؤيد بشكل تام العمليات العسكرية التي نفذها الرئيس الأمريكي دونالد ترامب في كوبا، مضيفًا أنه من غير المقبول أن تستمر هذه الديكتاتورية البغيضة في كوبا.",
           "src_ar": "الجزيرة",
-          "en": "The Pentagon spokesman said the regime in Cuba has weapons 90 miles from US coasts that reach American towns and cities, and that its possession of weapons capable of reaching US cities is what made the strikes necessary.",
+          "en": "Argentina's president said he fully supports the military operations carried out by US President Donald Trump in Cuba, adding that it is unacceptable for this hateful dictatorship in Cuba to continue.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "نقلت وكالة الأنباء المركزية الكورية الرسمية عن زعيم كوريا الشمالية كيم جونج أون قوله في خطابه أمام مجلس الشعب الأعلى يوم الثلاثاء إنه لا يزال يحمل «مشاعر طيبة» تجاه الرئيس الأمريكي دونالد ترامب.",
+          "ar": "وجّه الأمين العام للأمم المتحدة رسالة إلى مجلس الأمن قال فيها: دعونا لا نسمح للخلافات بين الدول بالتصاعد إلى استخدام القوة، فهذا هو جوهر المسؤولية الملقاة على عاتق هذا المجلس.",
+          "src_ar": "الجزيرة",
+          "en": "The UN Secretary-General, in a message to the Security Council, said let us not allow disagreements between states to escalate into the use of force, as this is the essence of the responsibility placed on this Council.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قالت كتائب حزب الله العراقية إنها لا تزال ملتزمة باتفاق أُبرم في سبتمبر مع الحكومة يتعلق بتنظيم أسلحة الفصائل المسلحة، مما يشير إلى احتمال انحسار التوتر بعد أن وضع العراق قواته الأمنية في حالة تأهب قصوى بسبب تهديدات من الجماعة.",
           "src_ar": "رويترز",
-          "en": "North Korea's official KCNA quoted leader Kim Jong Un as saying in his speech to the Supreme People's Assembly on Tuesday that he still holds “good feelings” toward US President Donald Trump.",
+          "en": "Iraq's Kataib Hezbollah said it remains committed to an agreement reached in September with the government on regulating armed factions' weapons, indicating tensions may ease after Iraq put its security forces on maximum alert over threats from the group.",
           "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أجلت ليبيا التصويت على الموازنة العامة إلى 11 يناير المقبل.",
-          "src_ar": "الجزيرة",
-          "en": "Libya postponed the vote on the general budget to 11 January.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أصدرت أسرة الفنان الراحل محمد منير بيانًا بشأن الزج باسمه في الجدل حول مقطع تلفزيوني قديم يجمع الفنانتين أصالة وجنات، مؤكدة أن المقطع يعود إلى نحو 14 عامًا ولم يرد فيه اسم «الكينج» صراحة أو أي إشارة مباشرة إليه.",
-          "src_ar": "العربية مصر",
-          "en": "The family of the late artist Mohamed Mounir issued a statement on his name being dragged into the controversy over an old television clip featuring singers Assala and Jannat, affirming the clip dates back about 14 years and contained no explicit mention of “the King” or any direct reference to him.",
-          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -54,21 +60,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال جهاز الاستخبارات في سول إن كوريا الشمالية سرقت ما قيمته 7 مليارات دولار من العملات المشفرة من شركات أصول افتراضية أجنبية خلال عام 2026، بما في ذلك منصة «بينانس».",
-          "src_ar": "سكاي نيوز عربية والجزيرة",
-          "en": "Seoul's intelligence agency said North Korea stole 7 billion dollars worth of cryptocurrency from foreign virtual-asset companies during 2026, including the Binance platform.",
-          "src_en": "Sky News Arabia and Al Jazeera"
+          "ar": "سجلت تدفقات الأموال الساخنة في مصر 610 ملايين دولار خلال يومين.",
+          "src_ar": "العربية مصر",
+          "en": "Hot-money flows in Egypt recorded 610 million dollars over two days.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ارتفع مؤشر أسعار المستهلك في طوكيو بنسبة 3.1% على أساس سنوي في ديسمبر، وهو أعلى مستوى له منذ مايو 2025، وصعد المؤشر الأساسي بنسبة 3.1% أيضًا، بينما قفزت أسعار الطاقة بنسبة 11.6%.",
+          "ar": "افتتح مؤشر نيكاي الياباني تعاملات الأربعاء على انخفاض بنحو 0.22%، في وقت تراجعت فيه مؤشرات الأسهم الأمريكية في الأسبوع الأخير من التداول في عام 2026.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Tokyo's consumer price index rose 3.1% year-on-year in December, its highest level since May 2025, the core index also rose 3.1%, while energy prices jumped 11.6%.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تراجعت العقود الآجلة للأسهم الأمريكية بشكل طفيف مساء الثلاثاء قبيل صدور محضر الفدرالي، إذ انخفضت عقود ستاندرد آند بورز 500 بنسبة 0.4% وناسداك 100 بنسبة 0.1%، بينما استقرت عقود داو جونز الصناعي.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US stock futures edged lower on Tuesday evening ahead of the Federal Reserve minutes, with S&P 500 futures down 0.4% and Nasdaq 100 futures down 0.1%, while Dow Jones Industrial futures were steady.",
+          "en": "Japan's Nikkei index opened Wednesday trading down by about 0.22%, as US stock indices declined in the final trading week of 2026.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "كشف مايك فيرفاي، الصحفي بصحيفة «دي تيليغراف» الهولندية، أن أياكس أمستردام لا يسعى للتعاقد مع المصري حمزة عبدالكريم، مهاجم برشلونة الإسباني، خلال فترة الانتقالات الشتوية المقبلة.",
-          "src_ar": "العربية مصر",
-          "en": "Mike Verweij, a journalist at the Dutch newspaper De Telegraaf, revealed that Ajax Amsterdam is not seeking to sign Egyptian Hamza Abdelkarim, the Barcelona forward, during the upcoming winter transfer window.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "تفاضل دبي بين موعدين لاستضافة القمة العالمية للرياضة 2027.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai is weighing two dates to host the World Sports Summit 2027.",
+          "src_en": "Emirates Today"
         }
       ]
     }
