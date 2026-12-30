@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-30T18:00",
+  "id": "2026-12-30T19:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "6:00 PM",
-  "cairo": "4:00 PM",
+  "uae": "7:00 PM",
+  "cairo": "5:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال كبير الديمقراطيين في لجنة الاستخبارات بمجلس الشيوخ الأميركي إن ما أطلعتهم عليه إدارة الرئيس دونالد ترمب لم يُظهر تهديدًا من كوبا يبرر هجومًا.",
+          "ar": "استقبلت مصر سفينتي التغويز «هوغ غاندريا» و«إنيرجوس وينتر».",
+          "src_ar": "الشرق بلومبرغ – مصر",
+          "en": "Egypt received the two regasification vessels Hoegh Gandria and Energos Winter.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "قالت وزارة الخزانة الأميركية إنها عطّلت أصولًا لإيران بالعملات المشفرة بمئات الملايين من الدولارات.",
+          "src_ar": "العربية Business",
+          "en": "The US Treasury said it had disrupted Iranian cryptocurrency assets worth hundreds of millions of dollars.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "نجحت وساطة إماراتية أميركية جديدة بين روسيا وأوكرانيا في إطلاق 700 أسير، وأعلنت وزارة الدفاع الروسية استكمال عملية تبادل شملت 700 عسكري من الجانبين، فيما قال كبير مفاوضي السلام الأوكرانيين إن البلدين اتفقا على تبادل 500 أسير حرب إضافي مطلع يناير.",
+          "src_ar": "وام والجزيرة وسكاي نيوز عربية",
+          "en": "A new Emirati-American mediation between Russia and Ukraine succeeded in releasing 700 prisoners, Russia's Defence Ministry announced the completion of an exchange involving 700 servicemen from both sides, and Ukraine's chief peace negotiator said the two countries had agreed to exchange an additional 500 prisoners of war in early January.",
+          "src_en": "WAM, Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "قال الرئيس الأميركي دونالد ترمب عقب مكالمة مع نظيره الروسي فلاديمير بوتين إن لديه شعورًا قويًا برغبته في إنهاء الحرب وتحقيق السلام، مثل القادة الأوروبيين.",
           "src_ar": "الجزيرة",
-          "en": "The top Democrat on the US Senate Intelligence Committee said what President Donald Trump's administration briefed them on did not show a threat from Cuba that would justify an attack.",
+          "en": "US President Donald Trump said after a call with his Russian counterpart Vladimir Putin that he had a strong feeling Putin wanted to end the war and achieve peace, like the European leaders.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت سلطات شرق ليبيا ترحيل 127 مهاجرًا من الجنسيتين التشادية والنيجرية، في عملية نفذها فرع جهاز مكافحة الهجرة غير الشرعية في بنغازي.",
-          "src_ar": "الجزيرة",
-          "en": "Authorities in eastern Libya announced the deportation of 127 migrants of Chadian and Nigerien nationality, in an operation carried out by the Benghazi branch of the anti-illegal-immigration agency.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلن الجيش الإسرائيلي أنه استهدف شحنة أسلحة في طرابلس شمالي لبنان كانت مخصصة لحزب الله، فيما قال مصدر أمني لبناني للجزيرة إنه يتم التحقق من استهداف مسيرة إسرائيلية حافلة في محيط المدينة.",
+          "src_ar": "سكاي نيوز عربية والجزيرة",
+          "en": "The Israeli army announced it had targeted a weapons shipment in Tripoli, northern Lebanon, that was intended for Hezbollah, while a Lebanese security source told Al Jazeera that a reported Israeli drone strike on a bus near the city was being verified.",
+          "src_en": "Sky News Arabia and Al Jazeera"
         },
         {
-          "ar": "صدر قرار من الشيخ محمد بن راشد آل مكتوم بتشكيل مجلس أمناء مؤسسة محمد بن راشد آل مكتوم الخيرية.",
-          "src_ar": "وام",
-          "en": "Sheikh Mohammed bin Rashid Al Maktoum issued a decision forming the board of trustees of the Mohammed bin Rashid Al Maktoum Charity Foundation.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أطلقت هيئة الطرق والمواصلات في دبي دليلًا تفاعليًا بخمس لغات يوضح خطة إدارة الحركة المرورية وترتيبات النقل لاحتفالات رأس السنة 2027، بما يشمل إغلاقات الطرق وساعات عمل وسائل النقل العام ومواقف بديلة.",
-          "src_ar": "مكتب دبي الإعلامي",
-          "en": "Dubai's Roads and Transport Authority launched an interactive guide in five languages outlining the traffic management plan and transport arrangements for the 2027 New Year celebrations, including road closures, public transport operating hours and alternative parking locations.",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "قبل البابا ليو، بابا الفاتيكان، استقالة أسقف الرباط الكاردينال كريستوبال لوبيز روميرو، بعد خمسة أشهر من تنحي الكاردينال الإسباني المولد عن مهام منصبه بسبب اتهامات بسوء سلوك جنسي بحق نساء.",
+          "ar": "قال متحدث باسم الحكومة الألمانية إن ألمانيا لا ترى أي أساس في القانون الدولي للضربات الأميركية على كوبا.",
           "src_ar": "رويترز العربية",
-          "en": "Pope Leo accepted the resignation of Rabat bishop Cardinal Cristóbal López Romero, five months after the Spanish-born cardinal stepped back from his duties over accusations of sexual misconduct toward women.",
+          "en": "A German government spokesman said Germany saw no basis in international law for the US strikes on Cuba.",
           "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "غمرت أمطار غزيرة وفيضانات شوارع ومحال تجارية في بلدتي سان أنسيلمو ونوفاتو في شمال ولاية كاليفورنيا الأميركية، إثر عاصفة شتوية تضرب الولاية.",
-          "src_ar": "الجزيرة",
-          "en": "Heavy rain and flooding inundated streets and shops in the towns of San Anselmo and Novato in northern California, following a winter storm hitting the state.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,21 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أظهرت وثيقة اطلعت عليها الشرق بلومبرغ أن مصر تسمح باستمرار تصدير السكر بشرط توافر فائض عن احتياجات السوق المحلية، على أن يكون استمرار التصدير مرهونًا بتقديرات وزارة التموين لاحتياجات السوق وموافقة وزير الاستثمار والتجارة الخارجية.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "A document seen by Asharq Bloomberg showed Egypt allows sugar exports to continue provided there is a surplus above local market needs, with continued exports subject to the Supply Ministry's estimates of market needs and the approval of the investment and foreign trade minister.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "توقّع تقرير لمصرف لبنان المركزي انكماش الاقتصاد بنحو 8%، بعد أن أوقف انخراط لبنان في النزاع الإقليمي مسار التعافي وأضر بالسياحة والاستثمار والتجارة والطلب المحلي.",
+          "src_ar": "الجزيرة",
+          "en": "A report by Lebanon's central bank expected the economy to contract by about 8%, after Lebanon's involvement in the regional conflict halted the recovery path and harmed tourism, investment, trade and domestic demand.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "أظهرت بيانات أولية صادرة عن مجموعة بورصات لندن يوم الأربعاء أن صادرات روسيا من الغاز الطبيعي المسال ارتفعت 12.5% في 2026 لتصل إلى نحو 34.1 مليون طن، قبل أيام من دخول حظر الاتحاد الأوروبي على واردات الغاز الطبيعي المسال الروسي حيز التنفيذ.",
-          "src_ar": "رويترز العربية",
-          "en": "Preliminary data from the London Stock Exchange Group on Wednesday showed Russia's liquefied natural gas exports rose 12.5% in 2026 to about 34.1 million tonnes, days before the European Union's ban on Russian LNG imports takes effect.",
-          "src_en": "Reuters Arabic"
+          "ar": "نما الاقتصاد العُماني بنسبة 4.2% في الأشهر التسعة الأولى من 2026.",
+          "src_ar": "CNBC عربية",
+          "en": "Oman's economy grew by 4.2% in the first nine months of 2026.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "بعد 170 عامًا من افتتاحه، أغلقت أزمة سيولة وديون أحد أشهر متاجر التجزئة الفرنسية.",
+          "ar": "وقّعت شركة الخريّف لتقنية المياه والطاقة عقدين، أحدهما مع شركة إرواء للمياه بقيمة 213.4 مليون ريال، والآخر مع شركة «معادن للذهب ومعادن الأساس» بقيمة 1.17 مليار ريال.",
           "src_ar": "العربية Business",
-          "en": "After 170 years since it opened, a liquidity crisis and debts have closed one of France's most famous retail stores.",
+          "en": "Alkhorayef Water and Power Technologies signed two contracts, one with Irwaa Water Company worth 213.4 million riyals and another with Maaden Gold and Base Metals Company worth 1.17 billion riyals.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "اختتم الزمالك تدريباته استعدادًا لمواجهة الشرقية إنبي، في مباراة تُقام في الساعة الثالثة مساءً.",
+          "ar": "يغيب زيكو عن قائمة بيراميدز لمواجهة البنك الأهلي، فيما يتواجد أوباما وبن بو علي في القائمة.",
           "src_ar": "في الجول",
-          "en": "Zamalek concluded their training in preparation for facing Al-Sharqia Enppi, in a match to be held at 3:00 PM.",
+          "en": "Zico is absent from Pyramids' squad to face National Bank, while Obama and Ben Bou Ali are in the squad.",
           "src_en": "FilGoal"
         }
       ]
