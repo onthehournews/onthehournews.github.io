@@ -1,27 +1,51 @@
 {
-  "id": "2026-12-30T21:00",
+  "id": "2026-12-30T22:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت السعودية سقوط مقذوف حوثي في جازان.",
+          "ar": "أعلنت وزارة النقل المصرية مد ساعات تشغيل مونوريل شرق النيل والقطار الكهربائي الخفيف (LRT) ليلة رأس السنة الميلادية، الخميس 31 ديسمبر 2026، لتسهيل وصول المواطنين وعودتهم.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Transport Ministry announced extended operating hours for the East Nile Monorail and the Light Rail Transit (LRT) on New Year's Eve, Thursday 31 December 2026, to ease citizens' travel and return.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "نقلت الجزيرة عن يديعوت أحرونوت عن مصادر أن الجيش الإسرائيلي يستعد لاحتمال تطوير إيران سلاحًا كيميائيًا، وأن الجبهة الداخلية تضع خططًا للوقاية.",
+          "src_ar": "الجزيرة",
+          "en": "Al Jazeera quoted Yedioth Ahronoth, citing sources, as saying the Israeli army is preparing for the possibility of Iran developing a chemical weapon, and the home front is drawing up protection plans.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أشادت إسرائيل بقرار الإمارات إحالة قضية إرهاب «فلاي دبي» إلى المحاكمة الجنائية.",
+          "src_ar": "غلف نيوز",
+          "en": "Israel applauded the UAE's decision to advance the flydubai terror case to criminal trial.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قال الرئيس الأميركي دونالد ترامب إن الرئيس الروسي فلاديمير بوتين يرغب في السلام وإنهاء الحرب في أوكرانيا.",
           "src_ar": "الإمارات اليوم",
-          "en": "Saudi Arabia announced that a Houthi projectile fell in Jazan.",
+          "en": "US President Donald Trump said Russian President Vladimir Putin wants peace and an end to the war in Ukraine.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "هطلت أمطار على خورفكان في الساحل الشرقي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Rain fell on Khorfakkan on the east coast.",
-          "src_en": "Emirates Today"
+          "ar": "قال ديفيد أراخاميا، أحد كبار مفاوضي السلام الأوكرانيين، إن أوكرانيا وروسيا اتفقتا على تبادل 500 شخص إضافي في أوائل يناير، في الدفعة الرابعة من عملية تبادل الأسرى بوساطة أميركية.",
+          "src_ar": "رويترز العربية",
+          "en": "David Arakhamia, a senior Ukrainian peace negotiator, said Ukraine and Russia agreed to exchange 500 more people in early January, in the fourth batch of a US-mediated prisoner exchange process.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "قال مصدر عسكري لبناني للجزيرة إن الجيش أوقف سوريين فرّا من حافلة مدنية قبيل استهدافها من مسيّرة إسرائيلية في طرابلس، وباشر التحقيق معهما.",
+          "src_ar": "الجزيرة",
+          "en": "A Lebanese military source told Al Jazeera the army detained two Syrians who fled a civilian bus shortly before it was targeted by an Israeli drone in Tripoli, and began interrogating them.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -30,46 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تلقت مصر 3.2 مليار دولار أموالًا ساخنة عبر السوق الثانوية للدين الحكومي اليوم، في تدفقات قياسية جاء منها 2.7 مليار دولار من العرب و550 مليون دولار من الأجانب.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt received $3.2 billion in hot money through the secondary government debt market today, in record inflows of which $2.7 billion came from Arabs and $550 million from foreigners.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "تراجع سعر الدولار بنحو 32 قرشًا أمام الجنيه المصري، ليسجل 53.41 جنيه للشراء و53.55 جنيه للبيع، وفقًا لبيانات البنك المركزي المصري.",
-          "src_ar": "العربية مصر",
-          "en": "The dollar fell by about 32 piasters against the Egyptian pound, to 53.41 pounds for buying and 53.55 pounds for selling, according to Central Bank of Egypt data.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "حجبت شركة «أنثروبيك» نماذجها عن «سبيس إكس» و«تسلا».",
+          "ar": "تدرس «فودافون» مصر إتاحة استخدام تطبيقات بنك «CIB» من الخارج مجانًا مع تحمّل الشركة رسوم خدمة «الرومينغ»، واتفق البنك الأهلي مع «فودافون» مصر على إتاحة تطبيقه خارج مصر مع تحمّل الشركة رسوم «الرومينغ».",
           "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Anthropic blocked its models from SpaceX and Tesla.",
+          "en": "Vodafone Egypt is studying allowing free use of CIB bank apps from abroad while bearing the roaming service fees, and the National Bank of Egypt agreed with Vodafone Egypt to make its app available outside Egypt with the company bearing the roaming fees.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "من المتوقع أن تسجل شركة تسلا أول زيادة سنوية في تسليمات السيارات منذ ثلاثة أعوام، مدعومة بتعافي الطلب في أوروبا.",
-          "src_ar": "CNBC عربية",
-          "en": "Tesla is expected to record its first annual increase in car deliveries in three years, supported by recovering demand in Europe.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تراجعت أسهم مجموعة «كيرينغ»، المالكة لعلامة «غوتشي»، بنحو 2% خلال تعاملات الأربعاء، تزامنًا مع محاولة الشركة احتواء تداعيات تسريب مقطع فيديو يظهر فيه الرئيس التنفيذي لوكا دي ميو وهو يسيء إلى أكثر عملاء المجموعة ثراءً.",
-          "src_ar": "CNBC عربية",
-          "en": "Shares of Kering Group, owner of the Gucci brand, fell by about 2% during Wednesday trading, as the company tried to contain the fallout from a leaked video showing CEO Luca de Meo insulting the group's wealthiest clients.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أعلن مكتب الإحصاء الوطني الإيطالي تراجع ثقة المستهلكين في إيطاليا على نحو غير متوقع في ديسمبر إلى أدنى مستوياتها منذ أكثر من أربع سنوات، في حين ارتفعت معنويات الشركات.",
-          "src_ar": "رويترز العربية",
-          "en": "Italy's national statistics office announced that consumer confidence in Italy fell unexpectedly in December to its lowest level in more than four years, while business morale rose.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "حذّر مصرف سوريا المركزي بشأن تداولات العملة الأجنبية.",
+          "ar": "تخطط «تسلا» لاستثمار 3.2 مليار دولار لتوسيع مصنعها في ألمانيا.",
           "src_ar": "العربية Business",
-          "en": "Syria's central bank issued a warning regarding foreign currency trading.",
+          "en": "Tesla plans to invest $3.2 billion to expand its factory in Germany.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "تشدد بنوك في أنحاء العالم إجراءات الأمن الإلكتروني بعد موجة من الهجمات التي عطلت الخدمات المالية خلال عطلة نهاية العام.",
+          "src_ar": "رويترز العربية",
+          "en": "Banks around the world are tightening cybersecurity measures after a wave of attacks that disrupted financial services during the year-end holiday.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلنت رابطة الأندية المصرية تعديلات الجولتين الرابعة والخامسة من كأس الرابطة.",
+          "ar": "يقترب مدافع برشلونة الدنماركي كريستنسن من العودة إلى التدريبات الجماعية، تمهيدًا للمشاركة أمام أوساسونا في الجولة الـ19 من الدوري الإسباني، بعد 577 يومًا من الغياب و13 إصابة منذ انضمامه إلى برشلونة.",
           "src_ar": "في الجول",
-          "en": "The Egyptian Clubs Association announced amendments to the fourth and fifth rounds of the League Cup.",
+          "en": "Barcelona's Danish defender Christensen is close to returning to group training, ahead of featuring against Osasuna in round 19 of La Liga, after 577 days of absence and 13 injuries since joining Barcelona.",
           "src_en": "FilGoal"
         }
       ]
