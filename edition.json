@@ -1,39 +1,51 @@
 {
-  "id": "2026-12-30T16:00",
+  "id": "2026-12-30T17:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال مسؤول حكومي عراقي إن اجتماع الزيدي وكتائب حزب الله ناقش تسليم الأسلحة الثقيلة والمتوسطة للحكومة.",
+          "ar": "أعلنت وزارة الاتصالات المصرية إتاحة حصول المصريين بالخارج على شرائح الهاتف المحمول المصرية الإلكترونية (eSIM) عبر التطبيقات الإلكترونية لشركات المحمول دون الحاجة إلى العودة إلى مصر، لتسهيل وصولهم إلى الخدمات المصرفية الرقمية وتلقي رسائل التحقق.",
+          "src_ar": "العربية Business والشرق بلومبرغ – مصر",
+          "en": "Egypt's Ministry of Communications announced that Egyptians abroad can obtain Egyptian mobile eSIMs through mobile operators' apps without returning to Egypt, to ease their access to digital banking services and verification messages.",
+          "src_en": "Al Arabiya Business and Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "قالت الحكومة الإثيوبية إن مصر والجيش السوداني يختلقان ذرائع للتغطية على نيتهما شن هجمات بمسيرات ضد إثيوبيا.",
+          "src_ar": "الجزيرة والعربية مصر",
+          "en": "The Ethiopian government said Egypt and the Sudanese army are fabricating pretexts to cover their intention to launch drone attacks against Ethiopia.",
+          "src_en": "Al Jazeera and Al Arabiya Egypt"
+        },
+        {
+          "ar": "استعرض وزير الصحة والسكان المصري خالد عبدالغفار، خلال اجتماع مجلس الوزراء، الموقف الوبائي للأمراض التنفسية الحادة ومتحور كورونا الجديد «بيريجوف»، موضحًا أن 55% من حالات الالتهاب الرئوي ترجع إلى فيروس الإنفلونزا (H1N1)، وأنه تم تطعيم 94% من الفئات المستهدفة بلقاح الإنفلونزا الموسمية.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian Health Minister Khaled Abdel Ghaffar reviewed at a cabinet meeting the epidemiological situation of acute respiratory diseases and the new coronavirus variant, noting that 55% of pneumonia cases are due to influenza (H1N1) and that 94% of target groups have been vaccinated with the seasonal influenza vaccine.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قال وزير الخارجية السوداني للجزيرة إن السودان يملك وثائق كاملة عن انطلاق المسيرات من إثيوبيا، وإن إثيوبيا أتاحت أرضها لمجموعات متمردة لغزو دولة أخرى جارة.",
           "src_ar": "الجزيرة",
-          "en": "An Iraqi government official said a meeting between al-Zaidi and Kataib Hezbollah discussed handing over heavy and medium weapons to the government.",
+          "en": "Sudan's foreign minister told Al Jazeera that Sudan has complete documents on drones launched from Ethiopia, and that Ethiopia made its territory available to rebel groups to invade another neighbouring state.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مسؤول حكومي عراقي إنه لم يعد لكتائب حزب الله وجود عسكري لتستهدف المصالح الأمريكية.",
-          "src_ar": "الجزيرة",
-          "en": "An Iraqi government official said Kataib Hezbollah no longer has a military presence with which to target American interests.",
-          "src_en": "Al Jazeera"
+          "ar": "أفاد إعلام روسي بأن روسيا وأوكرانيا تجريان عملية تبادل لأسرى الحرب.",
+          "src_ar": "سكاي نيوز عربية - عاجل",
+          "en": "Russian media reported that Russia and Ukraine are conducting a prisoner-of-war exchange.",
+          "src_en": "Sky News Arabia Breaking"
         },
         {
-          "ar": "جدد رئيس الوزراء الإسرائيلي الأسبق نفتالي بينيت دعوته لتصنيف قطر «دولة عدوًا»، مستعرضًا تداعيات إقرار مشروع قانونه على علاقات الإسرائيليين معها.",
-          "src_ar": "الجزيرة",
-          "en": "Former Israeli prime minister Naftali Bennett renewed his call to designate Qatar an \"enemy state\", outlining the implications of passing his bill for Israelis' relations with it.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تبدأ رسوم دخول جديدة للمركبات إلى جبل جيس اعتبارًا من 1 يناير 2027.",
-          "src_ar": "الإمارات اليوم",
-          "en": "New vehicle entry fees for Jebel Jais will take effect from 1 January 2027.",
-          "src_en": "Emirates Today"
+          "ar": "تحتفل السعودية من 22 فبراير المقبل حتى نهاية 2027 بمناسبة مرور 300 عام على تأسيسها.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Arabia will celebrate from 22 February until the end of 2027 the 300th anniversary of its founding.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -42,34 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال وزير المالية المصري أحمد كجوك إن التعديلات التي أقرها مجلس النواب على قانون الجمارك تستهدف تقليل زمن وتكلفة الإفراج الجمركي وتيسير التجارة، وتشمل زيادة مدة السماح المؤقت لمستلزمات الإنتاج إلى 4 سنوات بدلًا من سنتين ونصف، وإعفاء أجهزة الحاسب الآلي وملحقاتها من الرسوم الجمركية، وتقليل ضريبة القيمة المضافة إلى 5% لمدة 5 سنوات.",
+          "ar": "ارتفعت مؤشرات البورصة المصرية جماعيًا في نهاية تعاملات الأربعاء، وصعد المؤشر الثلاثيني بنحو 0.43%.",
           "src_ar": "CNBC عربية",
-          "en": "Egyptian Finance Minister Ahmed Kouchouk said parliament-approved customs law amendments aim to cut clearance time and cost and ease trade, including extending temporary admission for production inputs to 4 years from two and a half, exempting computers and accessories from customs duties, and cutting VAT to 5% for 5 years.",
+          "en": "Egyptian stock market indices rose collectively at the end of Wednesday's trading, with the EGX 30 up by about 0.43%.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قفزت أرباح فنادق دبي التشغيلية بنسبة 30.9% خلال 3 أشهر.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai hotels' operating profits jumped 30.9% over 3 months.",
-          "src_en": "Emirates Today"
+          "ar": "قال مصرف البحرين المركزي إن المعروض النقدي (ن2) في البحرين نما بنسبة 6.81% على أساس سنوي في نوفمبر، وزاد ائتمان القطاع الخاص بنسبة 6.83% على أساس سنوي في الشهر نفسه.",
+          "src_ar": "CNBC عربية",
+          "en": "The Central Bank of Bahrain said money supply (M2) in Bahrain grew 6.81% year-on-year in November, and private-sector credit rose 6.83% year-on-year in the same month.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تراجع مؤشر سوق الأسهم السعودية بنسبة 0.1% قبيل إغلاق جلسة اليوم، مع صفقات خاصة على سهم «أماك» بقيمة 120 مليون ريال.",
+          "ar": "أعلنت الإمارات العالمية للألمنيوم استكمال أعمال إعادة التأهيل في الطويلة بأبوظبي.",
           "src_ar": "العربية Business",
-          "en": "Saudi Arabia's stock market index fell 0.1% ahead of today's close, with special deals on Amak shares worth 120 million riyals.",
+          "en": "Emirates Global Aluminium announced the completion of rehabilitation works at Al Taweelah in Abu Dhabi.",
           "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أظهر تقرير الاقتصاد العربي الموحد نمو الناتج المحلي الحقيقي بنسبة 4% وتجاوز الاحتياطيات الخارجية تريليون دولار.",
-          "src_ar": "الجزيرة",
-          "en": "The Unified Arab Economic Report showed real GDP growth of 4% and external reserves exceeding one trillion dollars.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "خفض مجلس النواب الليبي موازنة 2027 إلى 28 مليار دولار تمهيدًا للتصويت عليها في يناير، وسط تحذيرات من ضغوط الدعم والرواتب.",
-          "src_ar": "الجزيرة",
-          "en": "Libya's parliament cut the 2027 budget to 28 billion dollars ahead of a vote in January, amid warnings over subsidy and salary pressures.",
-          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يقترب الاتحاد الجزائري لكرة القدم من التعاقد مع البرتغالي ليوناردو جارديم مدربًا للمنتخب.",
+          "ar": "أكدت الشرطة البرازيلية العثور على جثمان حارس مرمى نادي سانتوس ديوجينيس فينيسيوس إثر حادث بحري أودى بحياة والدته وطفله ومربية الطفل.",
           "src_ar": "beIN SPORTS الإخبارية",
-          "en": "The Algerian Football Federation is close to appointing Portuguese coach Leonardo Jardim as national team coach.",
+          "en": "Brazilian police confirmed finding the body of Santos goalkeeper Diogenes Vinicius after a maritime accident that killed his mother, his child and the child's nanny.",
           "src_en": "beIN SPORTS News"
         }
       ]
