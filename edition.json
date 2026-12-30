@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-30T15:00",
+  "id": "2026-12-30T16:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "شهدت منطقة عين شمس في القاهرة انفجار أسطوانة غاز داخل محل تجاري بالطابق الأرضي لعقار مكون من 5 طوابق، ما أسفر عن اندلاع حريق وانهيار شرفة بالطابق الأول وتصدع مداخل 3 عقارات مجاورة وإصابة 6 أشخاص نُقلوا إلى المستشفيات لتلقي العلاج، فيما انتقلت قوات الحماية المدنية وسيارات الإسعاف إلى موقع الحادث وبدأت الأجهزة المعنية إخلاء العقارات المجاورة لحين التأكد من سلامتها الإنشائية.",
-          "src_ar": "العربية مصر",
-          "en": "A gas cylinder exploded inside a ground-floor shop in a 5-storey building in Ain Shams, Cairo, causing a fire, the collapse of a first-floor balcony, cracks in the entrances of 3 neighbouring buildings and injuries to 6 people who were taken to hospital for treatment, while civil defence forces and ambulances went to the scene and the authorities began evacuating neighbouring buildings until their structural safety is confirmed.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "جدد مجلس الوزراء القطري إدانته لاعتداء إيران على ناقلة الغاز المسال «الشمال»، واعتبره انتهاكًا للقانون الدولي، وقال إن تكرار الاعتداءات تصعيد خطير يتنافى مع حسن الجوار ويقوض جهود خفض التصعيد في المنطقة، مطالبًا بوقف فوري لكل الأعمال العدائية الإيرانية التي تستهدف دول الجوار.",
+          "ar": "قال مسؤول حكومي عراقي إن اجتماع الزيدي وكتائب حزب الله ناقش تسليم الأسلحة الثقيلة والمتوسطة للحكومة.",
           "src_ar": "الجزيرة",
-          "en": "Qatar's cabinet renewed its condemnation of Iran's attack on the liquefied natural gas tanker Al Shamal, considering it a violation of international law, and said repeated attacks are a dangerous escalation incompatible with good neighbourliness that undermines de-escalation efforts in the region, demanding an immediate halt to all Iranian hostile acts targeting neighbouring countries.",
+          "en": "An Iraqi government official said a meeting between al-Zaidi and Kataib Hezbollah discussed handing over heavy and medium weapons to the government.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مكتب آيزنكوت إن رئيس الوزراء أبدى استعدادًا لدفع حوار أولي مع سوريا بناءً على طلب الرئيس ترامب.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Eisenkot's office said the prime minister expressed readiness to advance an initial dialogue with Syria at President Trump's request.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قالت وزارة الخارجية السويسرية إنها مستعدة للمساعدة في التوسط بين الولايات المتحدة وكوبا إذا طُلب منها ذلك، في أعقاب الغارات الجوية الأمريكية على منشآت عسكرية كوبية في هافانا، والتي أدت إلى تصعيد حاد في التوتر بين البلدين.",
-          "src_ar": "رويترز",
-          "en": "Switzerland's foreign ministry said it is ready to help mediate between the United States and Cuba if asked, following US airstrikes on Cuban military facilities in Havana that led to a sharp escalation in tension between the two countries.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "غمرت الأمطار خيام النازحين في غزة وأخرجت مواقع عن الخدمة، وسط عجز إنساني واتهامات للاحتلال الإسرائيلي بالمماطلة في إدخال المساعدات العاجلة إلى القطاع.",
+          "ar": "قال مسؤول حكومي عراقي إنه لم يعد لكتائب حزب الله وجود عسكري لتستهدف المصالح الأمريكية.",
           "src_ar": "الجزيرة",
-          "en": "Rain flooded displaced people's tents in Gaza and put sites out of service, amid a humanitarian shortfall and accusations that the Israeli occupation is stalling the entry of urgent aid into the Strip.",
+          "en": "An Iraqi government official said Kataib Hezbollah no longer has a military presence with which to target American interests.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أجرت الصين دوريات بحرية وجوية حول منطقة سكاربورو شول المتنازع عليها.",
-          "src_ar": "رويترز",
-          "en": "China held naval and air patrols around the disputed Scarborough Shoal.",
-          "src_en": "Reuters"
+          "ar": "جدد رئيس الوزراء الإسرائيلي الأسبق نفتالي بينيت دعوته لتصنيف قطر «دولة عدوًا»، مستعرضًا تداعيات إقرار مشروع قانونه على علاقات الإسرائيليين معها.",
+          "src_ar": "الجزيرة",
+          "en": "Former Israeli prime minister Naftali Bennett renewed his call to designate Qatar an \"enemy state\", outlining the implications of passing his bill for Israelis' relations with it.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تبدأ رسوم دخول جديدة للمركبات إلى جبل جيس اعتبارًا من 1 يناير 2027.",
+          "src_ar": "الإمارات اليوم",
+          "en": "New vehicle entry fees for Jebel Jais will take effect from 1 January 2027.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,22 +42,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وقعت المنطقة الاقتصادية لقناة السويس عقدًا باستثمارات تصل إلى 400 مليون دولار مع شركة ليانكي الصينية لإنشاء مصنع جديد لإنتاج الكربون الأسود في العين السخنة، بطاقة إنتاجية تبلغ نحو 100 ألف طن من الكربون الأسود و100 ألف طن من السيليكا، ويستهدف تصدير 70% من إنتاجه إلى الأسواق الأوروبية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Suez Canal Economic Zone signed a contract with investments of up to 400 million dollars with China's Lianke to build a new carbon black plant in Ain Sokhna, with production capacity of about 100,000 tonnes of carbon black and 100,000 tonnes of silica, targeting exports of 70% of its output to European markets.",
+          "ar": "قال وزير المالية المصري أحمد كجوك إن التعديلات التي أقرها مجلس النواب على قانون الجمارك تستهدف تقليل زمن وتكلفة الإفراج الجمركي وتيسير التجارة، وتشمل زيادة مدة السماح المؤقت لمستلزمات الإنتاج إلى 4 سنوات بدلًا من سنتين ونصف، وإعفاء أجهزة الحاسب الآلي وملحقاتها من الرسوم الجمركية، وتقليل ضريبة القيمة المضافة إلى 5% لمدة 5 سنوات.",
+          "src_ar": "CNBC عربية",
+          "en": "Egyptian Finance Minister Ahmed Kouchouk said parliament-approved customs law amendments aim to cut clearance time and cost and ease trade, including extending temporary admission for production inputs to 4 years from two and a half, exempting computers and accessories from customs duties, and cutting VAT to 5% for 5 years.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "زاد التبادل التجاري بين مصر والبحرين بنسبة 22.5% في أول 9 أشهر من 2026 على أساس سنوي ليسجل 285.2 مليون دولار، وقفزت الواردات المصرية من البحرين بنسبة 28.9% لتصل إلى 228 مليون دولار، وارتفعت الصادرات المصرية إلى البحرين بنسبة 2.3% لتسجل 57.3 مليون دولار، فيما ارتفع عجز الميزان التجاري المصري مع البحرين بنسبة 39.8% على أساس سنوي ليسجل 170.7 مليون دولار.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Trade between Egypt and Bahrain rose by 22.5% in the first 9 months of 2026 year on year to 285.2 million dollars, Egyptian imports from Bahrain jumped by 28.9% to 228 million dollars, and Egyptian exports to Bahrain rose by 2.3% to 57.3 million dollars, while Egypt's trade deficit with Bahrain rose by 39.8% year on year to 170.7 million dollars.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "قفزت أرباح فنادق دبي التشغيلية بنسبة 30.9% خلال 3 أشهر.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai hotels' operating profits jumped 30.9% over 3 months.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "تقترض شركة أوراكل ما يصل إلى 16 مليار دولار لشراء رقائق «هالابينيو» من شركة أوبن إيه آي.",
-          "src_ar": "رويترز",
-          "en": "Oracle is borrowing up to $16 billion to buy OpenAI's Jalapeño chips.",
-          "src_en": "Reuters"
+          "ar": "تراجع مؤشر سوق الأسهم السعودية بنسبة 0.1% قبيل إغلاق جلسة اليوم، مع صفقات خاصة على سهم «أماك» بقيمة 120 مليون ريال.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Arabia's stock market index fell 0.1% ahead of today's close, with special deals on Amak shares worth 120 million riyals.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أظهر تقرير الاقتصاد العربي الموحد نمو الناتج المحلي الحقيقي بنسبة 4% وتجاوز الاحتياطيات الخارجية تريليون دولار.",
+          "src_ar": "الجزيرة",
+          "en": "The Unified Arab Economic Report showed real GDP growth of 4% and external reserves exceeding one trillion dollars.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "خفض مجلس النواب الليبي موازنة 2027 إلى 28 مليار دولار تمهيدًا للتصويت عليها في يناير، وسط تحذيرات من ضغوط الدعم والرواتب.",
+          "src_ar": "الجزيرة",
+          "en": "Libya's parliament cut the 2027 budget to 28 billion dollars ahead of a vote in January, amid warnings over subsidy and salary pressures.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أخطر اتحاد الكرة نادي الزمالك برفض الشكوى المقدمة من حسام عبد المجيد ضد النادي.",
-          "src_ar": "في الجول",
-          "en": "The football association notified Zamalek that the complaint filed by Hossam Abdel Meguid against the club was rejected.",
-          "src_en": "FilGoal"
+          "ar": "يقترب الاتحاد الجزائري لكرة القدم من التعاقد مع البرتغالي ليوناردو جارديم مدربًا للمنتخب.",
+          "src_ar": "beIN SPORTS الإخبارية",
+          "en": "The Algerian Football Federation is close to appointing Portuguese coach Leonardo Jardim as national team coach.",
+          "src_en": "beIN SPORTS News"
         }
       ]
     }
