@@ -1,51 +1,33 @@
 {
-  "id": "2026-12-30T10:00",
+  "id": "2026-12-30T11:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أقر قادة دول درع الأمريكتين بمخاوف واشنطن بشأن تقارير عن تطوير كوبا قدرات في مجال المسيرات والصواريخ، مؤكدين التزامهم بالتصدي لما يهدد السلام والأمن في نصف الكرة الغربي.",
-          "src_ar": "الجزيرة",
-          "en": "Leaders of the Shield of the Americas countries acknowledged Washington's concerns over reports that Cuba is developing drone and missile capabilities, affirming their commitment to confront threats to peace and security in the Western Hemisphere.",
-          "src_en": "Al Jazeera"
+          "ar": "وقع أكثر من مئة من خبراء القانون الدولي المتمركزين في الولايات المتحدة، بينهم أساتذة في هارفارد وستانفورد وييل، رسالة قالوا فيها إن الضربات الأمريكية على كوبا يوم الاثنين انتهكت القانون الدولي.",
+          "src_ar": "رويترز",
+          "en": "More than one hundred US-based international law experts, including professors at Harvard, Stanford and Yale, signed a letter saying the US strikes on Cuba on Monday violated international law.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "دعمت الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة جهود عملية «الفارس الشهم 3» في غزة بـ20 مليون درهم.",
-          "src_ar": "وام",
-          "en": "The General Authority of Islamic Affairs, Endowments and Zakat supported the efforts of Operation Chivalrous Knight 3 in Gaza with 20 million dirhams.",
-          "src_en": "WAM"
+          "ar": "انتقد زعيم كوريا الشمالية الهجوم الأمريكي على كوبا، مؤكدًا أن علاقات بلاده مع واشنطن قد تتحسن إذا تخلت الأخيرة عن سياستها العدائية تجاه بيونغ يانغ، وتعهد بتوسيع الترسانة النووية لحماية بلاده.",
+          "src_ar": "الجزيرة وغلف نيوز",
+          "en": "North Korea's leader criticised the US attack on Cuba, saying his country's relations with Washington could improve if it abandoned its hostile policy towards Pyongyang, and pledged nuclear expansion to protect his country.",
+          "src_en": "Al Jazeera and Gulf News"
         },
         {
-          "ar": "دعت السعودية الشركات الناشئة إلى الابتكار لموسم حج 2027، مع التركيز على الذكاء الاصطناعي والخدمات اللوجستية وإدارة الحشود لتحسين تجربة الحجاج.",
-          "src_ar": "غلف نيوز",
-          "en": "Saudi Arabia invited startups to innovate for the 2027 Hajj season, focusing on artificial intelligence, logistics and crowd management to enhance the pilgrimage experience.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "دعت ألينا فرنانديز، ابنة فيدل كاسترو، إلى ضغط خارجي لتفكيك النظام الشيوعي القائم في كوبا منذ عقود، وسط الضربات العسكرية الأمريكية.",
-          "src_ar": "غلف نيوز",
-          "en": "Alina Fernandez, Fidel Castro's daughter, called for external pressure to dismantle Cuba's decades-long Communist regime amid US military strikes.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "واجه ركاب شركة ماهان إير فوضى بعد إلغاء رحلات في منتجع تايلاندي.",
-          "src_ar": "غلف نيوز",
-          "en": "Mahan Air passengers faced chaos after flight cancellations in a Thai resort.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "زار رئيس الهيئة الوطنية للإعلام مهرجان «ليالي المحرق» في البحرين واطلع على عدد من المعالم التاريخية والتراثية، أبرزها مسار اللؤلؤ المدرج على قائمة التراث العالمي لليونسكو.",
-          "src_ar": "وام",
-          "en": "The head of the National Media Authority visited the Layali Al Muharraq festival in Bahrain and toured historical and heritage landmarks, most notably the Pearl Path inscribed on UNESCO's World Heritage List.",
-          "src_en": "WAM"
+          "ar": "يُمنع دخول المركبات الثقيلة وحافلات العمال إلى جزيرة أبوظبي من الساعة 12 ظهر غد الخميس حتى الساعة 6 صباح الجمعة 1 يناير 2027، مع استثناء مركبات شركات الدعم اللوجستي والنظافة العامة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Heavy vehicles and workers' buses will be banned from entering Abu Dhabi Island from 12 noon tomorrow, Thursday, until 6am on Friday 1 January 2027, with logistics-support and public-cleaning company vehicles exempt.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,28 +36,52 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "اعتمدت إمارة أبوظبي إطارًا تنظيميًا جديدًا لاحتساب الحد الأقصى للزيادات الإيجارية عند تجديد عقود العقارات السكنية بنسب تتراوح بين 0% و20% اعتبارًا من يناير 2027، ولا يسمح الإطار بأي زيادة إذا كان الإيجار الحالي مساويًا للمؤشر أو أعلى منه.",
+          "ar": "تتوقع بنوك استثمار خفض الفائدة في مصر بما يصل إلى 4% خلال عام 2027.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Investment banks expect interest rates in Egypt to be cut by up to 4% during 2027.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "سجل مؤشر بورصة قطر مستويات 10600 نقطة مع بداية تعاملات جلسة الأربعاء.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Abu Dhabi adopted a new regulatory framework for calculating maximum rent increases on renewal of residential property contracts, at rates ranging between 0% and 20% from January 2027, with no increase allowed if the current rent equals or exceeds the index.",
+          "en": "Qatar's stock exchange index recorded levels of 10,600 points at the start of Wednesday's trading session.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تراجعت أسعار الألومنيوم إلى أدنى مستوياتها في 18 شهرًا، وانخفضت بنسبة تصل إلى 1.4% إلى 2515 دولارًا للطن في بورصة لندن للمعادن، مسجلة تراجعها للجلسة السادسة على التوالي وسط توقعات بزيادة المعروض العالمي ومخاوف من تباطؤ الطلب المرتبط باستثمارات الذكاء الاصطناعي.",
+          "ar": "حصلت بوبا العربية على عقد من الأهلي السعودي بقيمة 387 مليون ريال.",
           "src_ar": "العربية Business",
-          "en": "Aluminium prices fell to their lowest levels in 18 months, dropping by up to 1.4% to $2,515 per tonne on the London Metal Exchange, marking a sixth consecutive session of decline amid expectations of increased global supply and concerns over slowing demand linked to artificial intelligence investments.",
+          "en": "Bupa Arabia obtained a contract from Saudi National Bank (AlAhli) worth 387 million riyals.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أعلنت شركة الشرق الأوسط لصناعة وإنتاج الورق «مبكو» إقامة دعوى قضائية ضدها من شركة أجيال المشاعر العقارية أمام المحكمة العامة بجدة، تطالب بإثبات ملكيتها لأرض فضاء بمنطقة حدة وإلزام «مبكو» بإفراغها لصالحها، فيما أوضحت الشركة أن الأرض مسجلة باسمها وأنها حصلت على قرار رسو المزاد.",
+          "ar": "دفعت تهديدات سيبرانية ثلاثة بنوك هولندية إلى تعليق خدماتها الإلكترونية.",
           "src_ar": "العربية Business",
-          "en": "Middle East Paper Company (MEPCO) announced a lawsuit filed against it by Ajyal Al Mashaer Real Estate before the General Court in Jeddah, seeking to establish ownership of vacant land in the Hadda area and oblige MEPCO to vacate it in its favour, while the company said the land is registered in its name and it obtained the auction award decision.",
+          "en": "Cyber threats prompted three Dutch banks to suspend their electronic services.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أعلنت شركة العرض المتقن للخدمات التجارية «توبي» تعيين ناصر البسام رئيسًا لمجلس الإدارة وطارق النعيم نائبًا للرئيس، ضمن تشكيل مجلس الإدارة الجديد لدورته الممتدة 4 سنوات حتى ديسمبر 2030.",
+          "ar": "اتهمت الصين تايوان بالتخلي عن مصالحها الخاصة لصالح مشروع القانون الأمريكي لتقييد صادرات الرقائق.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "China accused Taiwan of abandoning its own interests in favour of the US bill to restrict chip exports.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تتجه أسهم سامسونغ إلكترونيكس لتسجيل أسوأ أداء فصلي منذ عام 2000، بعد تراجعها بنحو 34% خلال الأشهر الثلاثة الأخيرة، وهبوطها بأكثر من 2% في آخر جلسات التداول لعام 2026.",
           "src_ar": "العربية Business",
-          "en": "Alard Almutqan Commercial Services Company (Tobi) announced the appointment of Nasser Al Bassam as chairman of the board and Tariq Al Naeem as vice chairman, as part of the new board formation for a four-year term until December 2030.",
+          "en": "Samsung Electronics shares are heading for their worst quarterly performance since 2000, after falling by about 34% over the past three months and dropping by more than 2% in the last trading sessions of 2026.",
           "src_en": "Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "اختتمت دبي قمة الرياضة العالمية 2026 بمشاركة 2000 من الأيقونات العالمية، في حدث ركز على التعاون والابتكار ومستقبل الرياضة.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai wrapped up the World Sports Summit 2026 with 2,000 global icons, in an event focused on collaboration, innovation and the future of sports.",
+          "src_en": "Gulf News"
         }
       ]
     }
