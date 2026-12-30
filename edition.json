@@ -1,51 +1,51 @@
 {
-  "id": "2026-12-30T13:00",
+  "id": "2026-12-30T14:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أحال النائب العام في الإمارات المتهم في اختطاف طائرة فلاي دبي إلى المحاكمة بتهم ارتكاب جرائم إرهابية.",
-          "src_ar": "وام",
-          "en": "The UAE Attorney General referred the defendant in the flydubai plane hijacking to trial on charges of committing terrorist crimes.",
-          "src_en": "WAM"
+          "ar": "قال مصدر لسكاي نيوز عربية إن هناك إجماعًا فلسطينيًا رسميًا على ترشيح الأسير مروان البرغوثي لانتخابات رئيس السلطة الفلسطينية، وقال مصدر فلسطيني إن الرئيس الفلسطيني سيصدر مرسومًا بتقديم موعد الانتخابات التشريعية.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "A source told Sky News Arabia there is official Palestinian consensus on nominating prisoner Marwan Barghouti for the Palestinian Authority presidential election, and a Palestinian source said the Palestinian president will issue a decree bringing forward the legislative elections.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال التحالف بقيادة السعودية إن الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقتهما مليشيا الحوثي باتجاه جنوب وغرب السعودية، وإنها اعترضت ودمرت أيضًا صاروخي كروز أطلقهما الحوثيون.",
-          "src_ar": "الجزيرة والخليج نيوز",
-          "en": "The Saudi-led coalition said air defences intercepted and destroyed two drones launched by the Houthi militia towards southern and western Saudi Arabia, and also intercepted and destroyed two cruise missiles launched by the Houthis.",
-          "src_en": "Al Jazeera and Gulf News"
-        },
-        {
-          "ar": "قال المتحدث باسم القوات المسلحة في العراق إن جهود القوات الأمنية مستمرة بمتابعة ملف التهريب والمطلوبين خارج البلاد، وإن العراق قطع شوطًا كبيرًا في ملف تنظيم السلاح ومراحل مهمة في ملف دمج كتائب حزب الله بهيئة الحشد الشعبي.",
-          "src_ar": "الجزيرة",
-          "en": "Iraq's armed forces spokesman said security forces' efforts continue in pursuing smuggling and wanted persons abroad, and that Iraq has made great strides on regulating weapons and important stages in merging Kataib Hezbollah into the Popular Mobilization Forces.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أعلنت وزارة التوطين في الإمارات 3 إجراءات لإصدار تصريح عمل جديد لعامل من خارج الدولة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The UAE Ministry of Emiratisation announced 3 procedures for issuing a new work permit for a worker from outside the country.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قالت السلطات الألمانية إن الانفجار الذي أدى إلى انهيار مبنى سكني في مدينة ليفركوزن غرب ألمانيا، وأودى بحياة 8 أشخاص على الأقل، ربما يكون أحد سكان المبنى تسبب فيه عمدًا.",
+          "ar": "عبرت الصين عن دعمها كوبا في الحفاظ على استقلالها وسلامة أراضيها، وحثت الولايات المتحدة على الاستجابة للدعوات القوية الصادرة عن المجتمع الدولي وتجنب المزيد من التصعيد والعودة إلى طاولة المفاوضات.",
           "src_ar": "رويترز",
-          "en": "German authorities said the explosion that collapsed a residential building in Leverkusen, western Germany, killing at least 8 people, may have been deliberately caused by one of the building's residents.",
+          "en": "China expressed support for Cuba in preserving its independence and territorial integrity, and urged the United States to respond to the strong calls from the international community, avoid further escalation and return to the negotiating table.",
           "src_en": "Reuters"
         },
         {
-          "ar": "تصاعدت المطالب في أستراليا بفتح تحقيق رسمي في أنشطة تنظيم الإخوان ودراسة تصنيفها كمنظمة إرهابية.",
+          "ar": "دعا بابا الفاتيكان واشنطن وهافانا إلى إجراء محادثات جادة.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Calls have grown in Australia to open an official investigation into the Muslim Brotherhood's activities and consider classifying it as a terrorist organisation.",
+          "en": "The Pope called on Washington and Havana to hold serious talks.",
           "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "نفت وزارة الخارجية الإثيوبية وقوع أي هجمات على السودان، ردًا على بيان مجلس جامعة الدول العربية بشأن ما وصفها بالهجمات الإثيوبية على السودان، واتهمت المجلس بتبني خطاب الجيش السوداني وداعميه.",
+          "src_ar": "الجزيرة",
+          "en": "Ethiopia's foreign ministry denied any attacks on Sudan, in response to an Arab League Council statement on what it described as Ethiopian attacks on Sudan, and accused the council of adopting the narrative of the Sudanese army and its supporters.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "كشفت وول ستريت جورنال عن رفض إيلون ماسك توسيع تقديم خدمات ستارلينك لأوكرانيا، وسط اعتراض مسيرات وتحذير روسي من استهداف الشبكة الفضائية.",
+          "src_ar": "الجزيرة",
+          "en": "The Wall Street Journal revealed Elon Musk's refusal to expand Starlink services to Ukraine, amid drone interceptions and a Russian warning against targeting the satellite network.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "كلفت مطاردة على الطريق العام فتاة 20 ألف درهم ومصادرة مركبتها.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A chase on a public road cost a girl 20,000 dirhams and the confiscation of her vehicle.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,28 +54,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وقعت شركة إس إن أوتوموتيف المصرية التابعة لشركة النصر للسيارات مذكرة تفاهم مع شركة دونغ فينغ الصينية لتوطين صناعة مكونات السيارات الكهربائية والتقليدية في مصر، تشمل التوريد المحلي لعدد من المكونات الرئيسية لسيارات دونغ فينغ ومن بينها حزم البطاريات وألواح هياكل السيارات.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Egypt's SN Automotive, a subsidiary of El Nasr Automotive, signed a memorandum of understanding with China's Dongfeng to localise manufacturing of electric and conventional car components in Egypt, including local supply of key Dongfeng components such as battery packs and car body panels.",
-          "src_en": "CNBC Arabia"
+          "ar": "ارتفع سعر صرف الجنيه المصري بنحو 18 قرشًا مقابل الدولار خلال تعاملات اليوم الأربعاء إلى نحو 53.57 جنيه للشراء و53.67 جنيه للبيع لكل دولار، وفقًا لبيانات البنك الأهلي المصري.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "The Egyptian pound rose by about 18 piasters against the dollar in Wednesday's trading to about 53.57 pounds for buying and 53.67 pounds for selling per dollar, according to National Bank of Egypt data.",
+          "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تدفع ضغوط السيولة شركات عقارية مصرية للبيع بالجملة مع خصومات تصل إلى 30%.",
-          "src_ar": "العربية مصر",
-          "en": "Liquidity pressures are pushing Egyptian real estate companies into bulk sales with discounts of up to 30%.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "توقعت وكالة فيتش نمو الاقتصاد السعودي بنسبة 8.7% خلال عام 2027.",
+          "src_ar": "العربية بيزنس",
+          "en": "Fitch forecast Saudi economic growth of 8.7% in 2027.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "دشنت سلطنة عُمان 3 مشروعات للطاقة المتجددة بقدرة إجمالية تبلغ 327 ميجاواط.",
-          "src_ar": "مركز الأخبار",
-          "en": "Oman inaugurated 3 renewable energy projects with a total capacity of 327 megawatts.",
-          "src_en": "News Center"
-        },
+          "ar": "نما الناتج الصناعي في كوريا الجنوبية بنسبة 0.6% خلال نوفمبر بدعم من قطاع الخدمات.",
+          "src_ar": "العربية بيزنس",
+          "en": "South Korea's industrial output grew by 0.6% in November, supported by the services sector.",
+          "src_en": "Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
         {
-          "ar": "أنهى مؤشر نيكي الياباني عام 2026 بمكاسب سنوية تجاوزت 20%، محققًا ارتفاعًا للعام الرابع على التوالي، وأغلق عند 61,060 نقطة، فيما حقق مؤشر توبكس مكاسب سنوية بلغت 16.8% وتراجع الين بنحو 3.55% خلال العام.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Japan's Nikkei index ended 2026 with annual gains exceeding 20%, rising for the fourth consecutive year, and closed at 61,060 points, while the Topix index gained 16.8% annually and the yen fell by about 3.55% during the year.",
-          "src_en": "CNBC Arabia"
+          "ar": "يعقد اتحاد الكرة اجتماعًا مع الزمالك وبيراميدز والمصري لحسم شكل السوبر.",
+          "src_ar": "في الجول",
+          "en": "The football association is holding a meeting with Zamalek, Pyramids and Al Masry to decide the format of the Super Cup.",
+          "src_en": "FilGoal"
         }
       ]
     }
