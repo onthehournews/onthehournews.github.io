@@ -1,57 +1,63 @@
 {
-  "id": "2026-12-31T02:00",
+  "id": "2026-12-31T03:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نقل موقع «أكسيوس» عن مصادر أن الرئيس الأميركي دونالد ترامب يدرس خيار استئناف عمليات قتالية واسعة ضد إيران خلال الأيام المقبلة.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
-          "en": "Axios quoted sources as saying US President Donald Trump is considering the option of resuming large-scale combat operations against Iran in the coming days.",
-          "src_en": "Al Jazeera and Sky News Arabia Breaking"
-        },
-        {
-          "ar": "أثار ظهور تمساح في ترعة بسوهاج قلق الأهالي، فيما رفعت المحافظة درجة الاستعداد ونشرت فرقًا متخصصة لضبطه.",
-          "src_ar": "العربية مصر",
-          "en": "The appearance of a crocodile in a canal in Sohag raised residents' concern, while the governorate raised its state of readiness and deployed specialised teams to capture it.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "خصّصت دبي 320 حافلة مجانية لنقل المحتفلين برأس السنة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai allocated 320 free buses to transport New Year revellers.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "أعلنت وزارة الدفاع الأوكرانية بدء المرحلة الثانية من وقف إطلاق النار بمناسبة عيد الميلاد ورأس السنة، مؤكدة التزامها ببنوده المتفق عليها مع الشركاء الدوليين، فيما أكدت الدفاع الروسية أن قواتها ستلتزم بهدنة رأس السنة وتعهّدت بالرد «بشكل مناسب» في حال أي خروقات.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
-          "en": "Ukraine's Defence Ministry announced the start of the second phase of the Christmas and New Year ceasefire, affirming its commitment to its terms agreed with international partners, while Russia's Defence Ministry confirmed its forces will abide by the New Year truce and pledged to respond 'appropriately' to any violations.",
-          "src_en": "Al Jazeera and Sky News Arabia Breaking"
-        },
-        {
-          "ar": "قال وزير الخارجية السوداني محي الدين سالم إن الاتحاد الإفريقي ومنظمة «إيغاد» أصدرا بيانات ضعيفة تدعو إلى ضبط النفس وحسن الجوار دون تسمية الأشياء بأسمائها.",
+          "ar": "قال مسؤول أميركي إن وزير الدفاع ورئيس الأركان يشاركان في الاجتماع الذي يعقده الرئيس دونالد ترامب لبحث الخيارات بشأن إيران، فيما نقل مصدر مطلع أن من الخيارات المطروحة توجيه ضربات محدودة إلى إيران لحملها على التفاوض.",
           "src_ar": "الجزيرة",
-          "en": "Sudanese Foreign Minister Mohieddin Salem said the African Union and IGAD issued weak statements calling for restraint and good neighbourliness without calling things by their names.",
+          "en": "A US official said the defence secretary and the chairman of the joint chiefs are taking part in the meeting President Donald Trump is holding to discuss options on Iran, while an informed source said the options include limited strikes on Iran to push it to negotiate.",
           "src_en": "Al Jazeera"
-        }
-      ]
-    },
-    {
-      "ar": "اقتصاد",
-      "en": "Economy",
-      "items": [
+        },
         {
-          "ar": "استعادت شركة «الإمارات العالمية للألمنيوم» كامل الطاقة الإنتاجية لمنشآتها في الطويلة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Emirates Global Aluminium restored full production capacity at its Al Taweelah facilities.",
-          "src_en": "Emirates Today"
+          "ar": "قالت القيادة المركزية الأميركية إن وسائلها الجوية العسكرية ساهمت في حماية 4500 سفينة تجارية أثناء عبورها مضيق هرمز.",
+          "src_ar": "الجزيرة",
+          "en": "US Central Command said its military air assets helped protect 4,500 commercial ships while transiting the Strait of Hormuz.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال مراسل في القدس إن حالة التأهب والاستعداد داخل الجيش الإسرائيلي تعد مرتفعة جدا.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "A correspondent in Jerusalem said the state of alert and readiness within the Israeli army is considered very high.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "قال الجيش الإسرائيلي إنه استهدف نفقا لحزب الله وبنى تحتية له في منطقة زبقين جنوبي لبنان.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
+          "en": "The Israeli army said it targeted a Hezbollah tunnel and infrastructure in the Zibqin area of southern Lebanon.",
+          "src_en": "Al Jazeera and Sky News Arabia Breaking"
+        },
+        {
+          "ar": "قالت منظمة كاميناندو فرونتيراس الإسبانية إن أكثر من 5700 مهاجر لقوا حتفهم خلال محاولتهم الوصول إلى إسبانيا عام 2026، وسط اختفاء عشرات القوارب في البحر.",
+          "src_ar": "الجزيرة",
+          "en": "Spain's Caminando Fronteras organisation said more than 5,700 migrants died trying to reach Spain in 2026, amid the disappearance of dozens of boats at sea.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال نائب رئيس المجلس الرئاسي الليبي عبد الله اللافي إن اختصاص المجلس مجتمعا بمهام القائد الأعلى للجيش لا يقبل المصادرة أو التجزئة أو إعادة التوزيع بإرادة منفردة.",
+          "src_ar": "الجزيرة",
+          "en": "Libyan Presidential Council deputy head Abdullah al-Lafi said the council's collective competence over the army supreme commander's duties cannot be confiscated, split or redistributed by a unilateral will.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "ألغت مدينة لوس أنجليس بولاية كاليفورنيا الأميركية احتفالها الرئيسي بليلة رأس السنة، وأغلقت منتجعات التزلج في شمال الولاية أبوابها خوفا من حدوث انهيارات ثلجية، مع توقعات خبراء الأرصاد الجوية بطقس عاصف قوي.",
+          "src_ar": "رويترز العربية",
+          "en": "The US city of Los Angeles, California, cancelled its main New Year's Eve celebration, and ski resorts in the north of the state closed for fear of avalanches, with meteorologists forecasting severe stormy weather.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "سلّمت موريتانيا السنغال 500 رخصة صيد في مدينة سان لوي الحدودية، تتيح للصيادين السنغاليين ممارسة الصيد في المياه الإقليمية الموريتانية.",
+          "src_ar": "الجزيرة",
+          "en": "Mauritania handed Senegal 500 fishing licences in the border city of Saint-Louis, allowing Senegalese fishermen to fish in Mauritanian territorial waters.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -60,28 +66,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ابتعد آرسنال في صدارة الدوري الإنجليزي الممتاز بفوز مهم خارج الديار على فولهام 2-1.",
+          "ar": "عاد ليفربول بثلاث نقاط ثمينة من ميدان مضيفه أستون فيلا بالفوز عليه 5-2 في الدوري الإنجليزي الممتاز.",
           "src_ar": "بي إن سبورتس",
-          "en": "Arsenal moved clear at the top of the English Premier League with an important away win over Fulham, 2-1.",
+          "en": "Liverpool returned with three precious points from hosts Aston Villa, beating them 5-2 in the English Premier League.",
           "src_en": "beIN Sports"
         },
         {
-          "ar": "واصل مانشستر يونايتد صحوته بفوزه على سندرلاند 2-0 في الدوري الإنجليزي الممتاز، في انتصاره الثاني على التوالي، ليرفع رصيده إلى 17 نقطة في المركز الـ15.",
+          "ar": "حقق تشلسي فوزا كبيرا على مضيفه إبسويتش تاون 4-0 في الدوري الإنجليزي الممتاز.",
           "src_ar": "بي إن سبورتس",
-          "en": "Manchester United continued their revival with a 2-0 win over Sunderland in the English Premier League, their second consecutive victory, raising their tally to 17 points in 15th place.",
+          "en": "Chelsea achieved a big win over hosts Ipswich Town, 4-0, in the English Premier League.",
           "src_en": "beIN Sports"
-        },
-        {
-          "ar": "بمشاركة هيثم حسن في 20 دقيقة، فاز سيلتك على دندي يونايتد بهدفين لهدف في الدوري الاسكتلندي، ليحتل المركز الثاني برصيد 47 نقطة خلف المتصدر رينجرز بـ51 نقطة.",
-          "src_ar": "في الجول",
-          "en": "With Haitham Hassan playing 20 minutes, Celtic beat Dundee United 2-1 in the Scottish league to sit second with 47 points, behind leaders Rangers on 51 points.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "سجّل ماك أليستر هدف التعادل لليفربول في مرمى أستون فيلا، لتصبح النتيجة 2-2.",
-          "src_ar": "في الجول",
-          "en": "Mac Allister scored the equaliser for Liverpool against Aston Villa, making the score 2-2.",
-          "src_en": "FilGoal"
         }
       ]
     }
