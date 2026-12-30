@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-30T22:00",
+  "id": "2026-12-30T23:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة النقل المصرية مد ساعات تشغيل مونوريل شرق النيل والقطار الكهربائي الخفيف (LRT) ليلة رأس السنة الميلادية، الخميس 31 ديسمبر 2026، لتسهيل وصول المواطنين وعودتهم.",
+          "ar": "تراجع سعر الدولار في مصر مقابل الجنيه خلال تعاملات اليوم الأربعاء، مع استفادة الجنيه من التدفقات القياسية للأموال الساخنة في أدوات الدين المصرية، وبلغ أعلى سعر للدولار في بنك «نكست» 53.60 جنيه للشراء و53.70 جنيه للبيع، فيما بلغ أقل سعر في بنك الكويت الوطني – مصر 53.33 جنيه للشراء و53.43 جنيه للبيع.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Transport Ministry announced extended operating hours for the East Nile Monorail and the Light Rail Transit (LRT) on New Year's Eve, Thursday 31 December 2026, to ease citizens' travel and return.",
+          "en": "The dollar fell against the Egyptian pound in Wednesday trading, as the pound benefited from record hot-money inflows into Egyptian debt instruments; the highest dollar rate was at Next Bank at 53.60 pounds for buying and 53.70 for selling, while the lowest was at National Bank of Kuwait – Egypt at 53.33 for buying and 53.43 for selling.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "نقلت الجزيرة عن يديعوت أحرونوت عن مصادر أن الجيش الإسرائيلي يستعد لاحتمال تطوير إيران سلاحًا كيميائيًا، وأن الجبهة الداخلية تضع خططًا للوقاية.",
-          "src_ar": "الجزيرة",
-          "en": "Al Jazeera quoted Yedioth Ahronoth, citing sources, as saying the Israeli army is preparing for the possibility of Iran developing a chemical weapon, and the home front is drawing up protection plans.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أشادت إسرائيل بقرار الإمارات إحالة قضية إرهاب «فلاي دبي» إلى المحاكمة الجنائية.",
-          "src_ar": "غلف نيوز",
-          "en": "Israel applauded the UAE's decision to advance the flydubai terror case to criminal trial.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قال الرئيس الأميركي دونالد ترامب إن الرئيس الروسي فلاديمير بوتين يرغب في السلام وإنهاء الحرب في أوكرانيا.",
-          "src_ar": "الإمارات اليوم",
-          "en": "US President Donald Trump said Russian President Vladimir Putin wants peace and an end to the war in Ukraine.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال ديفيد أراخاميا، أحد كبار مفاوضي السلام الأوكرانيين، إن أوكرانيا وروسيا اتفقتا على تبادل 500 شخص إضافي في أوائل يناير، في الدفعة الرابعة من عملية تبادل الأسرى بوساطة أميركية.",
+          "ar": "حلّقت طائرتان تابعتان لشركة «أميركان إيرلاينز» عبر المجال الجوي الكوبي في طريقهما إلى جامايكا يوم الأربعاء، في أول رحلات جوية فوق كوبا تقوم بها شركة طيران أميركية عقب الضربات العسكرية الأميركية التي استهدفت هافانا يوم الاثنين.",
           "src_ar": "رويترز العربية",
-          "en": "David Arakhamia, a senior Ukrainian peace negotiator, said Ukraine and Russia agreed to exchange 500 more people in early January, in the fourth batch of a US-mediated prisoner exchange process.",
+          "en": "Two American Airlines aircraft flew through Cuban airspace on their way to Jamaica on Wednesday, in the first flights over Cuba by a US airline following the US military strikes that targeted Havana on Monday.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "قال مصدر عسكري لبناني للجزيرة إن الجيش أوقف سوريين فرّا من حافلة مدنية قبيل استهدافها من مسيّرة إسرائيلية في طرابلس، وباشر التحقيق معهما.",
+          "ar": "من المتوقع أن تنخفض درجات الحرارة بشكل ملحوظ، مع رياح تصل سرعتها إلى 50 كيلومترًا في الساعة.",
+          "src_ar": "غلف نيوز",
+          "en": "Temperatures are set to drop significantly, with winds reaching speeds of up to 50km/h.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "وصل أسرى حرب أوكرانيون إلى بلادهم عقب إفراج روسيا عنهم، ضمن المرحلة الثالثة من عملية تبادل شملت 350 أسيرًا.",
           "src_ar": "الجزيرة",
-          "en": "A Lebanese military source told Al Jazeera the army detained two Syrians who fled a civilian bus shortly before it was targeted by an Israeli drone in Tripoli, and began interrogating them.",
+          "en": "Ukrainian prisoners of war arrived home after Russia released them, as part of the third phase of an exchange process that included 350 prisoners.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الجيش اللبناني إن الكشف الأولي للحافلة التي استهدفتها إسرائيل في طرابلس أظهر عدم وجود أسلحة بداخلها.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "The Lebanese army said an initial inspection of the bus targeted by Israel in Tripoli found no weapons inside it.",
+          "src_en": "Sky News Arabia Breaking"
         }
       ]
     },
@@ -54,22 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تدرس «فودافون» مصر إتاحة استخدام تطبيقات بنك «CIB» من الخارج مجانًا مع تحمّل الشركة رسوم خدمة «الرومينغ»، واتفق البنك الأهلي مع «فودافون» مصر على إتاحة تطبيقه خارج مصر مع تحمّل الشركة رسوم «الرومينغ».",
+          "ar": "قالت كبيرة محللي الغاز الطبيعي المسال في «ARGUS» آن ماري بيتيناتو إن معظم الغاز الطبيعي المسال الروسي سيتجه بعد بدء الحظر الأوروبي إلى دول خارج أوروبا، وقد يصل إلى تركيا ومصر.",
           "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Vodafone Egypt is studying allowing free use of CIB bank apps from abroad while bearing the roaming service fees, and the National Bank of Egypt agreed with Vodafone Egypt to make its app available outside Egypt with the company bearing the roaming fees.",
+          "en": "Anne-Marie Bettinatto, senior LNG analyst at ARGUS, said most Russian liquefied natural gas will head to countries outside Europe after the European ban begins, and could reach Turkey and Egypt.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تخطط «تسلا» لاستثمار 3.2 مليار دولار لتوسيع مصنعها في ألمانيا.",
+          "ar": "تراجع النفط بأكثر من 2% رغم اتجاهه إلى تحقيق أكبر مكاسب سنوية منذ 2021.",
           "src_ar": "العربية Business",
-          "en": "Tesla plans to invest $3.2 billion to expand its factory in Germany.",
+          "en": "Oil fell by more than 2% despite heading for its biggest annual gains since 2021.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "تشدد بنوك في أنحاء العالم إجراءات الأمن الإلكتروني بعد موجة من الهجمات التي عطلت الخدمات المالية خلال عطلة نهاية العام.",
-          "src_ar": "رويترز العربية",
-          "en": "Banks around the world are tightening cybersecurity measures after a wave of attacks that disrupted financial services during the year-end holiday.",
-          "src_en": "Reuters Arabic"
+          "ar": "سجلت صناديق المؤشرات المتداولة للأمن السيبراني في وول ستريت مستويات قياسية جديدة خلال تداولات اليوم الأربعاء، إذ ارتفع صندوق «غلوبال إكس للأمن السيبراني» بأكثر من 6% وصعد صندوق «أمبليفاي للأمن السيبراني» بأكثر من 5% وحقق صندوق «فيرست تراست ناسداك للأمن السيبراني» مكاسب بلغت 4.5%، وذلك بعد إعلان «ألفابت» تعرضها لاختراق إلكتروني تمكن خلاله أحد القراصنة من اختراق بيئة الاختبار السحابية التابعة لشركة «غوغل».",
+          "src_ar": "CNBC عربية",
+          "en": "Cybersecurity exchange-traded funds on Wall Street recorded new record levels in Wednesday trading, with the Global X Cybersecurity ETF up more than 6%, the Amplify Cybersecurity ETF up more than 5% and the First Trust Nasdaq Cybersecurity ETF gaining 4.5%, after Alphabet announced a hack in which an attacker breached Google's cloud testing environment.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يقترب مدافع برشلونة الدنماركي كريستنسن من العودة إلى التدريبات الجماعية، تمهيدًا للمشاركة أمام أوساسونا في الجولة الـ19 من الدوري الإسباني، بعد 577 يومًا من الغياب و13 إصابة منذ انضمامه إلى برشلونة.",
+          "ar": "قال اتحاد كرة السلة المصري إن أجوستي يعمل مع منتخب مصر بشكل جزئي.",
           "src_ar": "في الجول",
-          "en": "Barcelona's Danish defender Christensen is close to returning to group training, ahead of featuring against Osasuna in round 19 of La Liga, after 577 days of absence and 13 injuries since joining Barcelona.",
+          "en": "The Egyptian Basketball Federation said Augusti is working with Egypt's national team on a part-time basis.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "أنهى الجزيرة عام 2026 بطلًا للشتاء وحافظ على سجله بلا هزيمة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Al Jazira ended 2026 as winter champion and maintained its unbeaten record.",
+          "src_en": "Emirates Today"
         }
       ]
     }
