@@ -1,33 +1,57 @@
 {
-  "id": "2026-12-30T11:00",
+  "id": "2026-12-30T12:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وقع أكثر من مئة من خبراء القانون الدولي المتمركزين في الولايات المتحدة، بينهم أساتذة في هارفارد وستانفورد وييل، رسالة قالوا فيها إن الضربات الأمريكية على كوبا يوم الاثنين انتهكت القانون الدولي.",
+          "ar": "انقلبت سيارة نقل محملة بنحو 50 طنًا من المخلفات البترولية على الطريق الإقليمي في نطاق محافظة القليوبية، في الاتجاه المؤدي إلى محافظة المنوفية قرب تقاطع الطريق الزراعي، ما أدى إلى توقف حركة المرور في المنطقة دون وقوع إصابات.",
+          "src_ar": "العربية مصر",
+          "en": "A truck carrying about 50 tonnes of petroleum waste overturned on the regional road in Qalyubia governorate, heading towards Menoufia near the agricultural road intersection, halting traffic in the area with no injuries.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "دافع الرئيس الأمريكي دونالد ترامب عن هجومه على كوبا في مواجهة تنديد عالمي، خلال اجتماع عقده مساء الثلاثاء مع حلفائه الداعمين من دول منطقة البحر الكاريبي وأمريكا اللاتينية، متعهدًا بالقضاء على الشيوعية في المنطقة.",
           "src_ar": "رويترز",
-          "en": "More than one hundred US-based international law experts, including professors at Harvard, Stanford and Yale, signed a letter saying the US strikes on Cuba on Monday violated international law.",
+          "en": "US President Donald Trump defended his attack on Cuba in the face of global condemnation, during a meeting on Tuesday evening with his supportive allies from Caribbean and Latin American countries, pledging to eliminate communism in the region.",
           "src_en": "Reuters"
         },
         {
-          "ar": "انتقد زعيم كوريا الشمالية الهجوم الأمريكي على كوبا، مؤكدًا أن علاقات بلاده مع واشنطن قد تتحسن إذا تخلت الأخيرة عن سياستها العدائية تجاه بيونغ يانغ، وتعهد بتوسيع الترسانة النووية لحماية بلاده.",
-          "src_ar": "الجزيرة وغلف نيوز",
-          "en": "North Korea's leader criticised the US attack on Cuba, saying his country's relations with Washington could improve if it abandoned its hostile policy towards Pyongyang, and pledged nuclear expansion to protect his country.",
-          "src_en": "Al Jazeera and Gulf News"
+          "ar": "قالت الخارجية الصينية إن بكين تدعم كوبا في الحفاظ على استقلاليتها، وحثت واشنطن على الإصغاء لصوت المجتمع الدولي.",
+          "src_ar": "الجزيرة",
+          "en": "China's foreign ministry said Beijing supports Cuba in preserving its independence and urged Washington to listen to the voice of the international community.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "يُمنع دخول المركبات الثقيلة وحافلات العمال إلى جزيرة أبوظبي من الساعة 12 ظهر غد الخميس حتى الساعة 6 صباح الجمعة 1 يناير 2027، مع استثناء مركبات شركات الدعم اللوجستي والنظافة العامة.",
+          "ar": "أعلنت وزارة الدفاع التركية أن أنظمة إس-400 الروسية غادرت تركيا، وأنه تم إبلاغ وزير الحرب الأمريكي بخصوص نقلها.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Turkey's defence ministry announced that the Russian S-400 systems have left Turkey and that the US war secretary was informed about their transfer.",
+          "src_en": "Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "حذر البنتاجون من أن الصين تعزز قدراتها لغزو تايوان.",
           "src_ar": "الإمارات اليوم",
-          "en": "Heavy vehicles and workers' buses will be banned from entering Abu Dhabi Island from 12 noon tomorrow, Thursday, until 6am on Friday 1 January 2027, with logistics-support and public-cleaning company vehicles exempt.",
+          "en": "The Pentagon warned that China is boosting its capabilities to invade Taiwan.",
           "src_en": "Emirates Today"
+        },
+        {
+          "ar": "أعلنت قيادة المنطقة الجنوبية في جيش التحرير الشعبي الصيني أن بكين أجرت دوريات جوية وبحرية حول منطقة شعاب سكاربورو المتنازع عليها في بحر الصين الجنوبي يوم الأربعاء.",
+          "src_ar": "رويترز",
+          "en": "China's People's Liberation Army Southern Theater Command announced that Beijing conducted air and naval patrols around the disputed Scarborough Shoal area in the South China Sea on Wednesday.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "قال نادي الأسير الفلسطيني إن قوات الاحتلال اعتقلت 20 فلسطينيًا في الضفة الغربية اليوم الأربعاء.",
+          "src_ar": "الجزيرة",
+          "en": "The Palestinian Prisoners Club said occupation forces arrested 20 Palestinians in the West Bank on Wednesday.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,40 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تتوقع بنوك استثمار خفض الفائدة في مصر بما يصل إلى 4% خلال عام 2027.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Investment banks expect interest rates in Egypt to be cut by up to 4% during 2027.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "سجل مؤشر بورصة قطر مستويات 10600 نقطة مع بداية تعاملات جلسة الأربعاء.",
+          "ar": "ارتفعت أسعار الذهب خلال تعاملات الأربعاء بعدما تراجعت لأقل مستوى منذ أكثر من شهر في وقت سابق من الجلسة، إذ صعد سعر التسليم الفوري بنسبة 0.6% إلى 3562.32 دولار للأونصة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Qatar's stock exchange index recorded levels of 10,600 points at the start of Wednesday's trading session.",
+          "en": "Gold prices rose during Wednesday trading after falling to their lowest level in more than a month earlier in the session, with spot gold up 0.6% to $3,562.32 an ounce.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "حصلت بوبا العربية على عقد من الأهلي السعودي بقيمة 387 مليون ريال.",
-          "src_ar": "العربية Business",
-          "en": "Bupa Arabia obtained a contract from Saudi National Bank (AlAhli) worth 387 million riyals.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "دفعت تهديدات سيبرانية ثلاثة بنوك هولندية إلى تعليق خدماتها الإلكترونية.",
-          "src_ar": "العربية Business",
-          "en": "Cyber threats prompted three Dutch banks to suspend their electronic services.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "اتهمت الصين تايوان بالتخلي عن مصالحها الخاصة لصالح مشروع القانون الأمريكي لتقييد صادرات الرقائق.",
+          "ar": "باعت شركة المملكة القابضة السعودية حصصًا في استثمارات دولية بقيمة 7.8 مليار ريال.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "China accused Taiwan of abandoning its own interests in favour of the US bill to restrict chip exports.",
+          "en": "Saudi Arabia's Kingdom Holding sold stakes in international investments worth 7.8 billion riyals.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تتجه أسهم سامسونغ إلكترونيكس لتسجيل أسوأ أداء فصلي منذ عام 2000، بعد تراجعها بنحو 34% خلال الأشهر الثلاثة الأخيرة، وهبوطها بأكثر من 2% في آخر جلسات التداول لعام 2026.",
-          "src_ar": "العربية Business",
-          "en": "Samsung Electronics shares are heading for their worst quarterly performance since 2000, after falling by about 34% over the past three months and dropping by more than 2% in the last trading sessions of 2026.",
-          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "اختتمت دبي قمة الرياضة العالمية 2026 بمشاركة 2000 من الأيقونات العالمية، في حدث ركز على التعاون والابتكار ومستقبل الرياضة.",
-          "src_ar": "غلف نيوز",
-          "en": "Dubai wrapped up the World Sports Summit 2026 with 2,000 global icons, in an event focused on collaboration, innovation and the future of sports.",
-          "src_en": "Gulf News"
+          "ar": "أعلن نادي سانتوس المنافس في الدوري البرازيلي لكرة القدم اختفاء حارس مرماه ديوجينيس فينيسيوس إثر حادث زورق سريع.",
+          "src_ar": "رويترز",
+          "en": "Brazilian league club Santos announced that its goalkeeper Diogenes Vinicius has gone missing following a speedboat accident.",
+          "src_en": "Reuters"
         }
       ]
     }
