@@ -1,75 +1,81 @@
 {
-  "id": "2026-12-30T07:00",
+  "id": "2026-12-30T08:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الحرب ضد إيران استمرت حوالي 8 أشهر وقتل خلالها 18 جنديًا أمريكيًا.",
+          "ar": "أعلنت بحرية الحرس الثوري الإيراني تعرض سفن لحرائق وانفجارات إثر اصطدامها بألغام بحرية غرب مضيق هرمز، فيما أصدرت هيئة عمليات التجارة البحرية البريطانية تحذيرات بشأن أمن الملاحة في المضيق.",
+          "src_ar": "الجزيرة وغلف نيوز",
+          "en": "Iran's Revolutionary Guard navy announced that ships caught fire and exploded after hitting naval mines west of the Strait of Hormuz, while the UK Maritime Trade Operations issued warnings over shipping security in the strait.",
+          "src_en": "Al Jazeera and Gulf News"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن بلاده تتحقق مما إذا كانت إيران قد زودت كوبا ببرنامج المسيرات الجوية والبحرية الذي استهدفته الضربة في ميناء هافانا.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said the war against Iran lasted about 8 months and 18 American soldiers were killed during it.",
+          "en": "US President Donald Trump said his country was verifying whether Iran had supplied Cuba with the aerial and naval drone programme targeted by the strike at Havana port.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال وزير الخزانة الأمريكي إن تايلاند أوقفت رحلات أفراد الحرس الثوري الإيراني وعائلاتهم والمتعاونين معهم إلى بلادها.",
+          "ar": "حثت إيران كوبا على مقاومة الضربات الأمريكية مع تصاعد التوتر بشأن مزاعم وجود روابط عسكرية بين البلدين.",
+          "src_ar": "غلف نيوز",
+          "en": "Iran urged Cuba to resist US strikes as tensions rose over alleged military ties between the two countries.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "اقترحت جامعة الدول العربية وقفًا لإطلاق النار في اليمن خلال شهر رمضان لوقف الأعمال العدائية وتحسين وصول المساعدات الإنسانية ودفع محادثات السلام.",
+          "src_ar": "غلف نيوز",
+          "en": "The Arab League proposed a Ramadan ceasefire in Yemen to halt hostilities, improve humanitarian access and advance peace talks.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قالت وزارة الخارجية الأمريكية إن على الأمريكيين في كوبا الاستعداد لاحتمال إلغاء الرحلات الجوية أو اضطراب حركة السفر، مشيرة إلى أن إدارة الطيران أصدرت إشعارًا يقيد مؤقتًا تحليق الطائرات الأمريكية في المجال الجوي الكوبي وأن الوضع الأمني معقد وقد يتغير بسرعة.",
           "src_ar": "الجزيرة",
-          "en": "The US Treasury Secretary said Thailand had stopped flights to the country by members of Iran's Revolutionary Guard, their families and their collaborators.",
+          "en": "The US State Department said Americans in Cuba should prepare for possible flight cancellations or travel disruption, noting the aviation authority had issued a notice temporarily restricting US aircraft in Cuban airspace and that the security situation was complex and could change quickly.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال زعيم كوريا الشمالية كيم جونغ أون في خطاب أمام مجلس الشعب الأعلى إن الضربة العسكرية الأمريكية على كوبا كانت «وحشية»، لكنه لا يزال يحمل «مشاعر طيبة» تجاه الرئيس الأمريكي دونالد ترامب، وفق وكالة الأنباء الكورية.",
+          "ar": "قال وزير الخارجية الصيني إن بلاده تعارض استخدام الولايات المتحدة القوة بشكل تعسفي ضد كوبا.",
+          "src_ar": "الجزيرة",
+          "en": "China's foreign minister said his country opposed the United States' arbitrary use of force against Cuba.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تستقبل الإمارات عام 2027 بأمطار وانخفاض حاد في درجات الحرارة إلى 4 درجات مئوية ورياح تصل سرعتها إلى 50 كيلومترًا في الساعة، مع طقس غير مستقر يؤثر في احتفالات ليلة رأس السنة.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE will welcome 2027 with rain, a sharp temperature drop to 4°C and winds up to 50 km/h, as unstable weather affects New Year's Eve celebrations.",
+          "src_en": "Gulf News"
+        }
+      ]
+    },
+    {
+      "ar": "اقتصاد",
+      "en": "Economy",
+      "items": [
+        {
+          "ar": "تراجعت أسعار النفط متجاهلة الضربات في هرمز والهجوم الأمريكي على كوبا، إذ انخفضت العقود الآجلة لخام برنت 75 سنتًا أو 0.84% إلى 88.62 دولار للبرميل، وخسر الخام الأمريكي 47 سنتًا أو 0.60% إلى 78.46 دولار.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "North Korean leader Kim Jong Un said in a speech to the Supreme People's Assembly that the US military strike on Cuba was \"brutal\", but he still held \"good feelings\" toward US President Donald Trump, according to the Korean news agency.",
+          "en": "Oil prices fell, ignoring the strikes in Hormuz and the US attack on Cuba, as Brent futures dropped 75 cents, or 0.84%, to $88.62 a barrel and US crude lost 47 cents, or 0.60%, to $78.46.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أعلنت مندوبة بريطانيا لدى الأمم المتحدة سارة ماكنتوش عدم تأييد بلادها الضربات الأمريكية على هافانا لعدم اطلاعها على أدلة تبررها بموجب القانون الدولي، قائلة إن مشكلات كوبا لن تحل بالوسائل العسكرية.",
-          "src_ar": "الجزيرة",
-          "en": "Britain's UN envoy Sarah McIntosh announced her country did not support the US strikes on Havana as it had seen no evidence justifying them under international law, saying Cuba's problems would not be solved by military means.",
-          "src_en": "Al Jazeera"
+          "ar": "أفصحت الشركة القطرية للصناعات التحويلية عن صدور حكم من محكمة الاستثمار والتجارة بإلزامها بالتضامن مع شركة «ردكو للإنشاءات» بسداد 3.23 مليون ريال لصالح الشركة الفنية القطرية للألمنيوم، إضافة إلى 300 ألف ريال تعويضًا، مشيرة إلى أنها ستستأنف الحكم.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Qatar Industrial Manufacturing disclosed a ruling by the Investment and Trade Court ordering it, jointly with Redco Construction, to pay 3.23 million riyals to Qatar Technical Aluminium, plus 300,000 riyals in compensation, noting it would appeal.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "استعرض الرئيس الأمريكي دونالد ترامب أهداف تحالف «درع الأمريكتين»، مشيرًا إلى حماية سلاسل الإمداد والبنية التحتية الحيوية والتصدي للتهديدات المشتركة.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump outlined the goals of the \"Shield of the Americas\" alliance, pointing to protecting supply chains and critical infrastructure and confronting shared threats.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رفع متظاهرون الأعلام الكوبية والأمريكية خلال تجمع في مدينة ميامي بولاية فلوريدا، مطالبين بتغيير سياسي في كوبا عقب الضربات العسكرية الأمريكية على الجزيرة.",
-          "src_ar": "الجزيرة",
-          "en": "Protesters raised Cuban and American flags during a gathering in Miami, Florida, demanding political change in Cuba following the US military strikes on the island.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وقعت اشتباكات بين متظاهرين من طرفين متعارضين خلال وقفة احتجاجية في مدينة غلاسكو الإسكتلندية نظمت تحت شعار «ارفعوا أيديكم عن كوبا» تنديدًا بالضربات العسكرية الأمريكية على الجزيرة.",
-          "src_ar": "الجزيرة",
-          "en": "Clashes broke out between protesters from opposing sides during a protest in Glasgow, Scotland, held under the slogan \"Hands off Cuba\" to denounce the US military strikes on the island.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "طالب السناتور الأمريكي كريس فان هولن والنائب رو خانا، وكلاهما من الحزب الديمقراطي، بالإفراج عن مواطن أمريكي فلسطيني الأصل قالت زوجته إن إسرائيل احتجزته يوم الأحد بينما كان عائدًا إلى الولايات المتحدة بعد زيارة عائلته لقضاء عطلة.",
-          "src_ar": "رويترز العربية",
-          "en": "US Senator Chris Van Hollen and Representative Ro Khanna, both Democrats, demanded the release of a Palestinian-American citizen whose wife said Israel detained him on Sunday while he was returning to the United States after a family holiday visit.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "شهد مطار لاغوارديا بمدينة نيويورك انتشارًا أمنيًا حول طائرة تابعة لشركة «فرونتير» للطيران وإجلاء ركابها إثر تهديد بوجود قنبلة، فيما أفادت هيئة موانئ نيويورك ونيوجيرسي بأن التهديد لا يبدو جديًا.",
-          "src_ar": "الجزيرة",
-          "en": "New York's LaGuardia Airport saw a security deployment around a Frontier Airlines plane and the evacuation of its passengers following a bomb threat, while the Port Authority of New York and New Jersey said the threat did not appear serious.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "استكمل رائدا الفضاء الأمريكي أنيل مينون والكندي جوشوا كوتريك عملية استبدال مضخة تبريد معطلة بمحطة الفضاء الدولية خلال مهمة خارج المحطة استغرقت أكثر من 6 ساعات، فيما أكدت وكالة ناسا أن المضخة الجديدة تعمل بشكل طبيعي.",
-          "src_ar": "الجزيرة",
-          "en": "American astronaut Anil Menon and Canadian astronaut Joshua Kutryk completed replacing a faulty cooling pump on the International Space Station during a mission outside the station lasting more than 6 hours, while NASA confirmed the new pump was working normally.",
-          "src_en": "Al Jazeera"
+          "ar": "أُطلقت شراكة لتدريب 100 مواطن للعمل في القطاع العقاري في دبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A partnership was launched to train 100 citizens to work in Dubai's real estate sector.",
+          "src_en": "Emirates Today"
         }
       ]
     }
