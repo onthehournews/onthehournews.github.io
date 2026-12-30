@@ -1,51 +1,45 @@
 {
-  "id": "2026-12-31T01:00",
+  "id": "2026-12-31T02:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلنت «مصر للطيران» أن السلطات الأميركية في مطار جون كينيدي الدولي تلقت بلاغًا كاذبًا بوجود عبوة ناسفة على متن إحدى طائراتها المتجهة إلى نيويورك، وهي من طراز «إيرباص A350-900» وعلى متنها 245 راكبًا، مشيرة إلى أن الطائرة وصلت بسلام ونزل الركاب جميعًا بشكل طبيعي وآمن، وأن التفتيش الشامل لم يكشف عن أي مواد خطرة.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "EgyptAir announced that US authorities at John F. Kennedy International Airport received a false report of an explosive device aboard one of its aircraft bound for New York, an Airbus A350-900 carrying 245 passengers, noting that the aircraft arrived safely, all passengers disembarked normally and safely, and a thorough inspection found no hazardous materials.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "نقل موقع «أكسيوس» عن مصادر أن الرئيس الأميركي دونالد ترامب يدرس خيار استئناف عمليات قتالية واسعة ضد إيران خلال الأيام المقبلة.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
+          "en": "Axios quoted sources as saying US President Donald Trump is considering the option of resuming large-scale combat operations against Iran in the coming days.",
+          "src_en": "Al Jazeera and Sky News Arabia Breaking"
         },
         {
-          "ar": "تستعد مصر لافتتاح الخط الرابع للمترو في أكتوبر المقبل، بطول 19 كيلومترًا ويضم 17 محطة في المرحلة الأولى، لنقل 2 مليون راكب يوميًا.",
+          "ar": "أثار ظهور تمساح في ترعة بسوهاج قلق الأهالي، فيما رفعت المحافظة درجة الاستعداد ونشرت فرقًا متخصصة لضبطه.",
           "src_ar": "العربية مصر",
-          "en": "Egypt is preparing to open the fourth metro line next October, 19 kilometres long with 17 stations in its first phase, to carry 2 million passengers daily.",
+          "en": "The appearance of a crocodile in a canal in Sohag raised residents' concern, while the governorate raised its state of readiness and deployed specialised teams to capture it.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال موقع «أكسيوس» نقلًا عن مسؤول أميركي كبير إن الرئيس الأميركي دونالد ترامب سيعقد الليلة اجتماعًا مع مستشاريه الكبار بشأن إيران.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Axios quoted a senior US official as saying US President Donald Trump will hold a meeting tonight with his senior advisers regarding Iran.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "دعا زعيم المعارضة الإسرائيلية بنيامين نتنياهو من الكنيست إلى إسقاط النظام في إيران.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli opposition leader Benjamin Netanyahu called from the Knesset for overthrowing the regime in Iran.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تُرتقب هدنة بين روسيا وأوكرانيا لمدة 48 ساعة بوساطة أميركية تزامنًا مع حلول رأس السنة.",
-          "src_ar": "الجزيرة",
-          "en": "A 48-hour truce between Russia and Ukraine is expected, mediated by the United States, coinciding with the New Year.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت «رويترز» إن شركة «أنثروبيك» رصدت محاولات اختراق فاشلة بالتزامن مع اختراق نماذج «غوغل» للذكاء الاصطناعي.",
+          "ar": "خصّصت دبي 320 حافلة مجانية لنقل المحتفلين برأس السنة.",
           "src_ar": "الإمارات اليوم",
-          "en": "Reuters said Anthropic detected failed hacking attempts coinciding with the hacking of Google's artificial intelligence models.",
+          "en": "Dubai allocated 320 free buses to transport New Year revellers.",
           "src_en": "Emirates Today"
+        },
+        {
+          "ar": "أعلنت وزارة الدفاع الأوكرانية بدء المرحلة الثانية من وقف إطلاق النار بمناسبة عيد الميلاد ورأس السنة، مؤكدة التزامها ببنوده المتفق عليها مع الشركاء الدوليين، فيما أكدت الدفاع الروسية أن قواتها ستلتزم بهدنة رأس السنة وتعهّدت بالرد «بشكل مناسب» في حال أي خروقات.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية عاجل",
+          "en": "Ukraine's Defence Ministry announced the start of the second phase of the Christmas and New Year ceasefire, affirming its commitment to its terms agreed with international partners, while Russia's Defence Ministry confirmed its forces will abide by the New Year truce and pledged to respond 'appropriately' to any violations.",
+          "src_en": "Al Jazeera and Sky News Arabia Breaking"
+        },
+        {
+          "ar": "قال وزير الخارجية السوداني محي الدين سالم إن الاتحاد الإفريقي ومنظمة «إيغاد» أصدرا بيانات ضعيفة تدعو إلى ضبط النفس وحسن الجوار دون تسمية الأشياء بأسمائها.",
+          "src_ar": "الجزيرة",
+          "en": "Sudanese Foreign Minister Mohieddin Salem said the African Union and IGAD issued weak statements calling for restraint and good neighbourliness without calling things by their names.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,16 +48,10 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استقبل ميناء دمياط أكبر حمولة بضائع عامة في تاريخه بـ154 ألف طن من خام السلاج عبر سفينة عملاقة قادمة من الصين.",
-          "src_ar": "العربية مصر",
-          "en": "Damietta Port received the largest general cargo load in its history, 154,000 tonnes of slag ore aboard a giant ship coming from China.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "انخفضت مؤشرات الأسهم الأميركية خلال تعاملات الأربعاء، متأثرة بتراجع أسهم شركات التكنولوجيا الكبرى وبعد صدور محضر اجتماع مجلس الاحتياطي الفيدرالي لشهر ديسمبر الذي كشف عن استمرار المخاوف بشأن مسار التضخم، إذ تراجع مؤشر داو جونز الصناعي بنحو 1.06%، وهبط مؤشر إس آند بي 500 بنحو 1.09%، وانخفض مؤشر ناسداك المركب بنحو 1.18%.",
-          "src_ar": "CNBC عربية",
-          "en": "US stock indices fell during Wednesday trading, affected by declines in major technology company shares and after the release of the Federal Reserve's December meeting minutes, which revealed continuing concerns about the inflation path; the Dow Jones Industrial Average fell by about 1.06%, the S&P 500 dropped by about 1.09%, and the Nasdaq Composite declined by about 1.18%.",
-          "src_en": "CNBC Arabia"
+          "ar": "استعادت شركة «الإمارات العالمية للألمنيوم» كامل الطاقة الإنتاجية لمنشآتها في الطويلة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Emirates Global Aluminium restored full production capacity at its Al Taweelah facilities.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -72,15 +60,27 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تعرّض عبد الحليم علي لحادث سير، وهو بخير عقب الحادث الذي أسفر عن تلفيات كبيرة بسيارته.",
+          "ar": "ابتعد آرسنال في صدارة الدوري الإنجليزي الممتاز بفوز مهم خارج الديار على فولهام 2-1.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Arsenal moved clear at the top of the English Premier League with an important away win over Fulham, 2-1.",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "واصل مانشستر يونايتد صحوته بفوزه على سندرلاند 2-0 في الدوري الإنجليزي الممتاز، في انتصاره الثاني على التوالي، ليرفع رصيده إلى 17 نقطة في المركز الـ15.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Manchester United continued their revival with a 2-0 win over Sunderland in the English Premier League, their second consecutive victory, raising their tally to 17 points in 15th place.",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "بمشاركة هيثم حسن في 20 دقيقة، فاز سيلتك على دندي يونايتد بهدفين لهدف في الدوري الاسكتلندي، ليحتل المركز الثاني برصيد 47 نقطة خلف المتصدر رينجرز بـ51 نقطة.",
           "src_ar": "في الجول",
-          "en": "Abdel Halim Ali was involved in a car accident and is well after the crash, which caused major damage to his car.",
+          "en": "With Haitham Hassan playing 20 minutes, Celtic beat Dundee United 2-1 in the Scottish league to sit second with 47 points, behind leaders Rangers on 51 points.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "سجّل جون مكجين الهدف الثاني لأستون فيلا في مرمى ليفربول من ركلة جزاء، لتصبح النتيجة 2-0.",
+          "ar": "سجّل ماك أليستر هدف التعادل لليفربول في مرمى أستون فيلا، لتصبح النتيجة 2-2.",
           "src_ar": "في الجول",
-          "en": "John McGinn scored Aston Villa's second goal against Liverpool from a penalty, making the score 2-0.",
+          "en": "Mac Allister scored the equaliser for Liverpool against Aston Villa, making the score 2-2.",
           "src_en": "FilGoal"
         }
       ]
