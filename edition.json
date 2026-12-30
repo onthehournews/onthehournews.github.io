@@ -1,51 +1,27 @@
 {
-  "id": "2026-12-30T20:00",
+  "id": "2026-12-30T21:00",
   "date": {
     "ar": "الأربعاء 30 ديسمبر 2026",
     "en": "Wednesday 30 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "استقبل وزير الخارجية بدر عبد العاطي رئيسة هيئة حقوق الإنسان السعودية هلا التويجري لبحث تعزيز التنسيق والتعاون بين البلدين في مجال حقوق الإنسان وتبادل الخبرات، واستعرض تطورات ملف حقوق الإنسان في مصر وإطلاق الاستراتيجية الوطنية الثانية لحقوق الإنسان.",
-          "src_ar": "العربية مصر",
-          "en": "Foreign Minister Badr Abdelatty received Saudi Human Rights Commission President Hala Al-Tuwaijri to discuss strengthening coordination and cooperation between the two countries on human rights and exchanging expertise, and reviewed developments in Egypt's human rights file and the launch of the second National Human Rights Strategy.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أعلنت السعودية سقوط مقذوف حوثي في جازان.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Saudi Arabia announced that a Houthi projectile fell in Jazan.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "هنّأ الشيخ عبدالله بن زايد آل نهيان هاتفيًا وزير الخارجية الكوري، وبحثا تعزيز الشراكة الاستراتيجية الخاصة بين البلدين.",
-          "src_ar": "وام",
-          "en": "Sheikh Abdullah bin Zayed Al Nahyan congratulated the Korean foreign minister by phone, and the two discussed strengthening the special strategic partnership between the two countries.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "قال الكرملين إن ويتكوف وكوشنر سيعملان على تنظيم جولة محادثات جديدة في أبوظبي في وقت مبكر قد يكون في يناير.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Kremlin said Witkoff and Kushner would work on organising a new round of talks in Abu Dhabi at an early date that could be in January.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال الكرملين إن هدف روسيا ليس وقفًا لإطلاق النار على المدى القصير بل التوصل إلى تسوية شاملة.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Kremlin said Russia's goal is not a short-term ceasefire but reaching a comprehensive settlement.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "من المتوقع أن تتخذ إسرائيل يوم الأربعاء قرارًا بشأن المضي قدمًا في خطط لبناء مئات الوحدات السكنية الجديدة في المستوطنات الواقعة في الضفة الغربية المحتلة.",
-          "src_ar": "رويترز العربية",
-          "en": "Israel is expected on Wednesday to decide on moving forward with plans to build hundreds of new housing units in settlements in the occupied West Bank.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "تتعرض فرنسا لهجمات سيبرانية وُصفت بأنها غير مسبوقة وسط تحذيرات حكومية.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "France is facing cyberattacks described as unprecedented amid government warnings.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "هطلت أمطار على خورفكان في الساحل الشرقي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Rain fell on Khorfakkan on the east coast.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,22 +30,46 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قفز فائض الميزان التجاري لمصر مع سوريا بنسبة 86.4% في أول 9 أشهر من 2026 إلى 388 مليون دولار، وصعد التبادل التجاري بنسبة 39.2% إلى 534.3 مليون دولار، إذ ارتفعت الصادرات المصرية إلى سوريا بنسبة 55.8% إلى 461.2 مليون دولار وتراجعت الواردات منها بنسبة 16.7% إلى 73.1 مليون دولار.",
+          "ar": "تلقت مصر 3.2 مليار دولار أموالًا ساخنة عبر السوق الثانوية للدين الحكومي اليوم، في تدفقات قياسية جاء منها 2.7 مليار دولار من العرب و550 مليون دولار من الأجانب.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt received $3.2 billion in hot money through the secondary government debt market today, in record inflows of which $2.7 billion came from Arabs and $550 million from foreigners.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "تراجع سعر الدولار بنحو 32 قرشًا أمام الجنيه المصري، ليسجل 53.41 جنيه للشراء و53.55 جنيه للبيع، وفقًا لبيانات البنك المركزي المصري.",
+          "src_ar": "العربية مصر",
+          "en": "The dollar fell by about 32 piasters against the Egyptian pound, to 53.41 pounds for buying and 53.55 pounds for selling, according to Central Bank of Egypt data.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "حجبت شركة «أنثروبيك» نماذجها عن «سبيس إكس» و«تسلا».",
           "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Egypt's trade surplus with Syria jumped 86.4% in the first nine months of 2026 to $388 million, and trade exchange rose 39.2% to $534.3 million, as Egyptian exports to Syria rose 55.8% to $461.2 million and imports from Syria fell 16.7% to $73.1 million.",
+          "en": "Anthropic blocked its models from SpaceX and Tesla.",
           "src_en": "Asharq Bloomberg Egypt"
         },
         {
-          "ar": "تراجعت أسعار النفط بأكثر من 2% خلال تعاملات الأربعاء، في ظل ضغوط ناجمة عن ارتفاع غير متوقع في مخزونات الخام الأميركية عوّض تأثير استهداف منشآت للطاقة في الشرق الأوسط والتطورات العسكرية في كوبا.",
+          "ar": "من المتوقع أن تسجل شركة تسلا أول زيادة سنوية في تسليمات السيارات منذ ثلاثة أعوام، مدعومة بتعافي الطلب في أوروبا.",
           "src_ar": "CNBC عربية",
-          "en": "Oil prices fell by more than 2% during Wednesday trading, under pressure from an unexpected rise in US crude inventories that offset the impact of attacks on energy facilities in the Middle East and military developments in Cuba.",
+          "en": "Tesla is expected to record its first annual increase in car deliveries in three years, supported by recovering demand in Europe.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "حافظ اقتصاد دبي على مسار نموه في الربع الثالث من 2026، إذ بلغ الناتج المحلي الإجمالي الحقيقي 239 مليار درهم والناتج بالأسعار الجارية 251 مليار درهم، وكانت الكهرباء والمياه الأسرع نموًا بنسبة 13.1% ثم الخدمات المالية بنسبة 9.4% والتشييد والبناء بنسبة 3.9%، وفق تقديرات أولية لمركز دبي للإحصاء والبيانات.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Dubai's economy maintained its growth trajectory in the third quarter of 2026, with real GDP at AED 239 billion and GDP at current prices at AED 251 billion; electricity and water grew fastest at 13.1%, followed by financial services at 9.4% and construction at 3.9%, according to preliminary estimates from the Dubai Data and Statistics Establishment.",
-          "src_en": "Dubai Media Office"
+          "ar": "تراجعت أسهم مجموعة «كيرينغ»، المالكة لعلامة «غوتشي»، بنحو 2% خلال تعاملات الأربعاء، تزامنًا مع محاولة الشركة احتواء تداعيات تسريب مقطع فيديو يظهر فيه الرئيس التنفيذي لوكا دي ميو وهو يسيء إلى أكثر عملاء المجموعة ثراءً.",
+          "src_ar": "CNBC عربية",
+          "en": "Shares of Kering Group, owner of the Gucci brand, fell by about 2% during Wednesday trading, as the company tried to contain the fallout from a leaked video showing CEO Luca de Meo insulting the group's wealthiest clients.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أعلن مكتب الإحصاء الوطني الإيطالي تراجع ثقة المستهلكين في إيطاليا على نحو غير متوقع في ديسمبر إلى أدنى مستوياتها منذ أكثر من أربع سنوات، في حين ارتفعت معنويات الشركات.",
+          "src_ar": "رويترز العربية",
+          "en": "Italy's national statistics office announced that consumer confidence in Italy fell unexpectedly in December to its lowest level in more than four years, while business morale rose.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "حذّر مصرف سوريا المركزي بشأن تداولات العملة الأجنبية.",
+          "src_ar": "العربية Business",
+          "en": "Syria's central bank issued a warning regarding foreign currency trading.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "خسر الإسماعيلي بثلاثية خارج أرضه أمام مالية كفر الزيات، ليتجمد رصيده عند 15 نقطة في المركز الثامن عشر بدوري المحترفين، فيما وصل مالية كفر الزيات إلى 35 نقطة في المركز الرابع بفارق 4 نقاط عن مسار المتصدر.",
+          "ar": "أعلنت رابطة الأندية المصرية تعديلات الجولتين الرابعة والخامسة من كأس الرابطة.",
           "src_ar": "في الجول",
-          "en": "Ismaily lost by three goals away to Maleyat Kafr El Zayat, freezing their tally at 15 points in 18th place in the Professional League, while Maleyat Kafr El Zayat reached 35 points in fourth place, four points behind leaders Masar.",
+          "en": "The Egyptian Clubs Association announced amendments to the fourth and fifth rounds of the League Cup.",
           "src_en": "FilGoal"
         }
       ]
