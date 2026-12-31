@@ -1,44 +1,50 @@
 {
-  "id": "2026-12-31T13:00",
+  "id": "2026-12-31T14:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حلت مصر أزمة استخدام التطبيقات المصرفية للمواطنين في الخارج.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt resolved the issue of citizens abroad using banking applications.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "تضرب نوة رأس السنة مصر، مع أمطار غزيرة تهدد 8 محافظات.",
+          "ar": "عقد رئيس مجلس الوزراء مصطفى مدبولي اجتماعا لاستعراض آليات استهداف عدد من السلع الرئيسية المؤثرة في معدلات التضخم، مؤكدا أهمية استمرار التنسيق بين الحكومة والبنك المركزي لدعم جهود خفض التضخم واستقرار أسعار السلع الأساسية.",
           "src_ar": "العربية مصر",
-          "en": "The New Year storm is hitting Egypt, with heavy rain threatening 8 governorates.",
+          "en": "Prime Minister Mostafa Madbouly held a meeting to review mechanisms for targeting a number of key goods affecting inflation rates, stressing the importance of continued coordination between the government and the central bank to support efforts to reduce inflation and stabilise basic-goods prices.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قفزت أسعار النفط بنحو 5% مع تصاعد التوترات الجيوسياسية، إذ أفاد تقرير لصحيفة نيويورك تايمز بأن الرئيس الأمريكي دونالد ترامب يدرس العودة إلى شن ضربات عسكرية واسعة على إيران، وارتفعت العقود الآجلة لخام برنت 5.4% إلى 88.62 دولارا للبرميل، والخام الأمريكي 5.5% إلى 82.14 دولارا للبرميل.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices jumped about 5% amid escalating geopolitical tensions, as a New York Times report said US President Donald Trump is considering returning to wide military strikes on Iran; Brent crude futures rose 5.4% to $88.62 a barrel and US crude 5.5% to $82.14 a barrel.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قال وزير الخارجية الإيراني عباس عراقجي إن طهران لا تلمس جدية من الجانب الأمريكي فيما يتعلق بالمحادثات الرامية إلى إنهاء الحرب، مضيفا أن أي هجوم أمريكي جديد على إيران سيهدد المنطقة بأسرها.",
-          "src_ar": "رويترز",
-          "en": "Iranian Foreign Minister Abbas Araghchi said Tehran sees no seriousness from the US side regarding talks aimed at ending the war, adding that any new US attack on Iran would threaten the entire region.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قال الناطق باسم وزارة الخارجية السودانية إن مصور الجزيرة الطيب حسن استشهد في القضارف بقصف مسيرة أطلقت من إثيوبيا، معتبرا أن الاستهداف الإجرامي للإعلاميين والصحفيين في السودان هدفه حجب الحقيقة.",
+          "ar": "بحث رئيس الوزراء وزير الخارجية القطري هاتفيا مع وزير خارجية سلطنة عمان جهود خفض التصعيد في المنطقة، وأكد دعم قطر الجهود الرامية إلى إيجاد حل يضمن حرية الملاحة في المنطقة.",
           "src_ar": "الجزيرة",
-          "en": "The Sudanese Foreign Ministry spokesman said Al Jazeera cameraman Al-Tayeb Hassan was killed in Gedaref by a drone strike launched from Ethiopia, saying the criminal targeting of media workers and journalists in Sudan aims to hide the truth.",
+          "en": "Qatar's prime minister and foreign minister discussed by phone with Oman's foreign minister efforts to de-escalate in the region, affirming Qatar's support for efforts to find a solution guaranteeing freedom of navigation in the region.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قالت وزارة الدفاع الروسية إنها تلتزم بوقف إطلاق النار في أوكرانيا، مضيفة أن كييف انتهكت الهدنة 420 مرة.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Russia's defence ministry said it is abiding by the ceasefire in Ukraine, adding that Kyiv violated the truce 420 times.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "قال والي أرضروم في شرق تركيا أيدن باروش إن 23 شخصا على الأقل لقوا حتفهم وأصيب 25 آخرون عندما خرجت حافلة سياحية عن الطريق في ظروف جليدية وهوت من جرف قرب الإقليم.",
+          "src_ar": "مركز الأخبار",
+          "en": "The governor of Erzurum in eastern Turkey, Aydin Barus, said at least 23 people were killed and 25 others injured when a tourist bus left the road in icy conditions and plunged off a cliff near the province.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "هدمت قوات الاحتلال منزلا في بلدة نحالين غربي مدينة بيت لحم بالضفة الغربية.",
+          "src_ar": "الجزيرة",
+          "en": "Occupation forces demolished a house in the town of Nahalin, west of Bethlehem in the West Bank.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "بدأ نقل جثمان مصور الجزيرة الطيب حسن من مدينة القضارف إلى أم درمان.",
+          "src_ar": "الجزيرة",
+          "en": "The transfer of the body of Al Jazeera cameraman Al-Tayeb Hassan from Gedaref to Omdurman has begun.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -48,21 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "افتتحت المؤشرات المصرية تعاملات اليوم الخميس على ارتفاع، وسجل المؤشر الثلاثيني مستويات أعلى من 51100 نقطة.",
+          "ar": "أظهرت بيانات معهد الإحصاء التركي أن عجز التجارة الخارجية لتركيا اتسع 30.1% على أساس سنوي إلى 10.42 مليار دولار في نوفمبر، مع ارتفاع الواردات بوتيرة أسرع من الصادرات.",
+          "src_ar": "رويترز",
+          "en": "Turkish statistics institute data showed Turkey's foreign trade deficit widened 30.1% year-on-year to $10.42 billion in November, as imports rose faster than exports.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "تدرس البرازيل اتخاذ تدابير مضادة ردا على قرار الاتحاد الأوروبي تعليق استيراد اللحوم والدواجن ومنتجات برازيلية أخرى، على أن تستند التدابير المؤقتة إلى قانون المعاملة بالمثل وتهدف إلى فرض قيود مماثلة على صادرات الاتحاد الأوروبي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Egyptian indices opened Thursday's trading higher, with the EGX30 recording levels above 51,100 points.",
+          "en": "Brazil is considering countermeasures in response to the European Union's decision to suspend imports of meat, poultry and other Brazilian products; the temporary measures would be based on the reciprocity law and aim to impose similar restrictions on EU exports.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "تراجعت صادرات قطر من الغاز المسال بأكثر من 60% في 2026.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Qatar's liquefied natural gas exports fell by more than 60% in 2026.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تزايدت مكاسب أسعار النفط إلى 5%، وبرنت فوق 88 دولارا للبرميل.",
+          "ar": "تراجعت العقود الآجلة للمؤشرات الأمريكية جماعيا بنحو 0.5%.",
           "src_ar": "العربية بزنس",
-          "en": "Oil price gains increased to 5%, with Brent above $88 a barrel.",
+          "en": "US index futures fell collectively by about 0.5%.",
           "src_en": "Al Arabiya Business"
         }
       ]
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "تقام اليوم مباريات دور الـ16 من كأس مصر، ومنها مواجهة بيراميدز مع البنك الأهلي ومباراة للزمالك.",
+          "ar": "طلب نادي الفتح التعاقد مع الهولندي جورجينيو فينالدوم على سبيل الإعارة.",
           "src_ar": "في الجول",
-          "en": "Egypt Cup round-of-16 matches are played today, including Pyramids against National Bank and a match for Zamalek.",
+          "en": "Al Fateh have requested to sign Dutch player Georginio Wijnaldum on loan.",
           "src_en": "FilGoal"
-        },
-        {
-          "ar": "ضمت قائمة الترشيحات لكأس أبوظبي الذهبي في نسخته الثانية، المقررة في 7 فبراير المقبل، 106 خيول من 10 دول.",
-          "src_ar": "وام",
-          "en": "The nominations list for the second Abu Dhabi Gold Cup, scheduled for 7 February, includes 106 horses from 10 countries.",
-          "src_en": "WAM"
         }
       ]
     }
