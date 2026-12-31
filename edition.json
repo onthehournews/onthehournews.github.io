@@ -1,45 +1,63 @@
 {
-  "id": "2026-12-31T11:00",
+  "id": "2026-12-31T12:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال التلفزيون الإيراني نقلا عن بحرية الجيش إن النيران اشتعلت في 7 ناقلات إثر اصطدامها بألغام شرقي مضيق هرمز منذ ليلة أمس، فيما ذكرت وسائل إعلام رسمية إيرانية أن ذلك حدث منذ الساعة 11:30 مساء أمس الأربعاء.",
-          "src_ar": "الجزيرة ورويترز",
-          "en": "Iranian television, citing the army navy, said seven tankers caught fire after hitting mines east of the Strait of Hormuz since last night, while Iranian official media said this happened since 11:30 PM on Wednesday.",
-          "src_en": "Al Jazeera and Reuters"
+          "ar": "توقعت هيئة الأرصاد الجوية المصرية طقسا معتدل الحرارة إلى مائل للبرودة نهارا اليوم الخميس على أغلب الأنحاء، وباردا إلى شديد البرودة ليلا وفي الصباح الباكر، مع فرص أمطار خفيفة قد تكون متوسطة على جنوب الصعيد والبحر الأحمر، وخفيفة على السواحل الشمالية وشمال الوجه البحري ومدن القناة وسيناء.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Meteorological Authority forecast mild to cool weather during the day on Thursday across most areas, cold to very cold at night and early morning, with chances of light, possibly moderate rain in southern Upper Egypt and the Red Sea, and light rain on the northern coasts, northern Delta, Canal cities and Sinai.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت السفارة الأمريكية في كوبا إن على الأمريكيين الموجودين في كوبا التفكير في مغادرة الجزيرة، في وقت قال فيه أعضاء بالحزب الديمقراطي إن قرار الرئيس الأمريكي دونالد ترامب بشن هجوم على كوبا يوم الاثنين تسبب في تقطع السبل بمواطنين أمريكيين هناك.",
+          "ar": "قال وزير الخارجية الإيراني عباس عراقجي إن إيران مستعدة للحرب أكثر من أي وقت مضى.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "Iranian Foreign Minister Abbas Araghchi said Iran is ready for war more than ever.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "عرضت وسائل إعلام رسمية إيرانية مقطع فيديو يهدد بإطلاق النار على الرئيس الأمريكي دونالد ترامب.",
           "src_ar": "رويترز",
-          "en": "The US Embassy in Cuba said Americans in Cuba should consider leaving the island, as Democratic Party members said US President Donald Trump's decision to attack Cuba on Monday had stranded US citizens there.",
+          "en": "Iranian state media carried a video threatening to shoot US President Donald Trump.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أضرم أنصار حزب الله النيران بالإطارات وأغلقوا شارع المصارف وسط بيروت بالتزامن مع تعزيزات أمنية للجيش اللبناني دون تسجيل صدامات.",
+          "ar": "فرضت دبي غرامات تصل إلى 20 ألف درهم على مخالفات المركبات ذاتية القيادة، بما فيها التشغيل دون ترخيص والتعديلات غير المصرح بها، بموجب لوائح جديدة.",
+          "src_ar": "غلف نيوز",
+          "en": "Dubai imposed fines of up to Dh20,000 for self-driving vehicle violations, including unlicensed operations and unauthorized modifications, under new regulations.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "دخلت هدنة ثانية مدتها يومان بين روسيا وأوكرانيا حيز التنفيذ في وقت مبكر اليوم الخميس، بعد يوم من تبادل للأسرى، وأكدت وزارة الدفاع الروسية التزامها بالاتفاق فيما حذرت كييف من أن موسكو قد تنتهك الهدنة.",
+          "src_ar": "مركز الأخبار",
+          "en": "A second two-day truce between Russia and Ukraine took effect early on Thursday, a day after a prisoner exchange; Russia's defence ministry affirmed its commitment to the agreement while Kyiv warned Moscow might violate the truce.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "أدانت شبكة الجزيرة الهجوم بمسيرة الذي استهدف فجر اليوم الخميس فندقا كان يقيم فيه فريقها بمدينة القضارف شرقي السودان.",
           "src_ar": "الجزيرة",
-          "en": "Hezbollah supporters set tyres ablaze and closed Banks Street in central Beirut amid Lebanese army security reinforcements, with no clashes recorded.",
+          "en": "Al Jazeera Network condemned the drone attack that targeted at dawn on Thursday a hotel housing its team in Gedaref, eastern Sudan.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "حددت وكالة الأمن القومي الأمريكية خوارزميات التشفير التي اعتبرتها عرضة لهجمات كسر التشفير المدعومة بالذكاء الاصطناعي، وحثت المؤسسات على التخلي عنها سريعا واستبدالها بأنظمة تشفير أحدث وأقوى.",
+          "ar": "يُخشى أن يكون ما لا يقل عن خمسة دزينات من الأشخاص مدفونين تحت انهيار جليدي في قرية غوريز بكشمير الهندية.",
           "src_ar": "رويترز",
-          "en": "The US National Security Agency identified encryption algorithms it considers vulnerable to AI-powered code-breaking attacks and urged institutions to abandon them quickly and replace them with newer, stronger encryption systems.",
+          "en": "At least five dozen people were feared buried under an avalanche in Gurez village in Indian Kashmir.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أوصت طيران الإمارات المسافرين بالحضور إلى المطار قبل 4 ساعات من موعد الرحلة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Emirates recommended that travellers arrive at the airport 4 hours before their flight time.",
-          "src_en": "Emirates Today"
+          "ar": "ضرب زلزال بقوة 6.1 درجة جنوب جزيرة جاوة الإندونيسية.",
+          "src_ar": "رويترز",
+          "en": "An earthquake of magnitude 6.1 struck south of Indonesia's Java.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,34 +66,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "انكمش اقتصاد قطر 11.6% في الربع الثالث سنويا، ونما 7.2% على أساس ربعي.",
+          "ar": "تعتزم وزارة البترول والثروة المعدنية المصرية زيادة واردات الغاز الطبيعي المسال إلى 10 شحنات خلال يناير 2027، مقابل 7 شحنات جرى استلامها خلال ديسمبر 2026.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Ministry of Petroleum and Mineral Resources intends to increase liquefied natural gas imports to 10 shipments during January 2027, compared with 7 shipments received during December 2026.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قفزت العقود الآجلة للنحاس في بورصة لندن بأكثر من 12% إلى نحو 13,484 دولارا للطن، وارتفع القصدير بنحو 3.68% إلى نحو 40,290 دولارا للطن والزنك بنحو 2.35% إلى نحو 3,709 دولارات للطن، بعد إعلان الرئيس الأمريكي دونالد ترامب تأجيل فرض رسوم جمركية على الواردات الأمريكية من المعادن المكررة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Qatar's economy contracted 11.6% year-on-year in the third quarter and grew 7.2% on a quarterly basis.",
+          "en": "London copper futures jumped more than 12% to about $13,484 a tonne, tin rose about 3.68% to about $40,290 a tonne and zinc about 2.35% to about $3,709 a tonne, after US President Donald Trump announced delaying tariffs on US imports of refined metals.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "سجل معدل البطالة في السعودية 3.1% في الربع الثالث من 2026 مقابل 3% في الربع الثاني و3.4% في نفس الفترة من العام الماضي.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Saudi Arabia's unemployment rate recorded 3.1% in the third quarter of 2026, compared with 3% in the second quarter and 3.4% in the same period last year.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "اقتربت مشاركة السعوديين في القوى العاملة من 50% في الربع الثالث من 2026.",
-          "src_ar": "العربية بزنس",
-          "en": "Saudi participation in the workforce approached 50% in the third quarter of 2026.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "توقعت مجموعة تداول السعودية 70 مليون ريال من تعديل رسوم الإدراج والحفظ.",
-          "src_ar": "العربية بزنس",
-          "en": "Saudi Tadawul Group expected 70 million riyals from amending listing and custody fees.",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "أوقفت شركة التصنيع الفرن الأول وعلقت إعادة تأهيل الفرن الثاني بمشروع صهر الإلمنيت.",
-          "src_ar": "العربية بزنس",
-          "en": "Tasnee stopped the first furnace and suspended rehabilitation of the second furnace at the ilmenite smelting project.",
-          "src_en": "Al Arabiya Business"
         }
       ]
     }
