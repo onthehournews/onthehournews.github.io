@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-31T14:00",
+  "id": "2026-12-31T15:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "عقد رئيس مجلس الوزراء مصطفى مدبولي اجتماعا لاستعراض آليات استهداف عدد من السلع الرئيسية المؤثرة في معدلات التضخم، مؤكدا أهمية استمرار التنسيق بين الحكومة والبنك المركزي لدعم جهود خفض التضخم واستقرار أسعار السلع الأساسية.",
+          "ar": "لقي شاب ومسنة مصرعهما في انهيار منزل بأسيوط، وهو الثالث خلال أسبوع.",
           "src_ar": "العربية مصر",
-          "en": "Prime Minister Mostafa Madbouly held a meeting to review mechanisms for targeting a number of key goods affecting inflation rates, stressing the importance of continued coordination between the government and the central bank to support efforts to reduce inflation and stabilise basic-goods prices.",
+          "en": "A young man and an elderly woman died in a house collapse in Asyut, the third in a week.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "بحث رئيس الوزراء وزير الخارجية القطري هاتفيا مع وزير خارجية سلطنة عمان جهود خفض التصعيد في المنطقة، وأكد دعم قطر الجهود الرامية إلى إيجاد حل يضمن حرية الملاحة في المنطقة.",
+          "ar": "أعربت وزارة الخارجية القطرية عن إدانة قطر الشديدة لتجدد الاعتداءات الإسرائيلية في ريفي درعا والقنيطرة بسوريا، وعدتها انتهاكا صارخا لسيادة البلاد وسلامة أراضيها وتهديدا خطيرا لأمن المنطقة واستقرارها، داعية المجتمع الدولي إلى التحرك العاجل لإلزام إسرائيل بوقف اعتداءاتها.",
           "src_ar": "الجزيرة",
-          "en": "Qatar's prime minister and foreign minister discussed by phone with Oman's foreign minister efforts to de-escalate in the region, affirming Qatar's support for efforts to find a solution guaranteeing freedom of navigation in the region.",
+          "en": "Qatar's foreign ministry expressed Qatar's strong condemnation of the renewed Israeli attacks in the Daraa and Quneitra countryside in Syria, calling them a flagrant violation of the country's sovereignty and territorial integrity and a grave threat to regional security and stability, and calling on the international community to act urgently to compel Israel to stop its attacks.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت وزارة الدفاع الروسية إنها تلتزم بوقف إطلاق النار في أوكرانيا، مضيفة أن كييف انتهكت الهدنة 420 مرة.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Russia's defence ministry said it is abiding by the ceasefire in Ukraine, adding that Kyiv violated the truce 420 times.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال والي أرضروم في شرق تركيا أيدن باروش إن 23 شخصا على الأقل لقوا حتفهم وأصيب 25 آخرون عندما خرجت حافلة سياحية عن الطريق في ظروف جليدية وهوت من جرف قرب الإقليم.",
-          "src_ar": "مركز الأخبار",
-          "en": "The governor of Erzurum in eastern Turkey, Aydin Barus, said at least 23 people were killed and 25 others injured when a tourist bus left the road in icy conditions and plunged off a cliff near the province.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "هدمت قوات الاحتلال منزلا في بلدة نحالين غربي مدينة بيت لحم بالضفة الغربية.",
+          "ar": "أدان اتحاد الصحفيين السودانيين بشدة الهجوم بمسيرة على فريق شبكة الجزيرة في فندق الربوة بمدينة القضارف.",
           "src_ar": "الجزيرة",
-          "en": "Occupation forces demolished a house in the town of Nahalin, west of Bethlehem in the West Bank.",
+          "en": "The Sudanese Journalists Union strongly condemned the drone attack on the Al Jazeera team at Al-Rabwa Hotel in Gedaref.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "بدأ نقل جثمان مصور الجزيرة الطيب حسن من مدينة القضارف إلى أم درمان.",
-          "src_ar": "الجزيرة",
-          "en": "The transfer of the body of Al Jazeera cameraman Al-Tayeb Hassan from Gedaref to Omdurman has begun.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلن برنامج نافس أن 194 ألف مواطن استفادوا من برامج الدعم خلال 2026، وأن النساء يشكلن 75%.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The Nafis programme announced that 194,000 citizens benefited from support programmes during 2026, and that women account for 75%.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أظهرت بيانات معهد الإحصاء التركي أن عجز التجارة الخارجية لتركيا اتسع 30.1% على أساس سنوي إلى 10.42 مليار دولار في نوفمبر، مع ارتفاع الواردات بوتيرة أسرع من الصادرات.",
-          "src_ar": "رويترز",
-          "en": "Turkish statistics institute data showed Turkey's foreign trade deficit widened 30.1% year-on-year to $10.42 billion in November, as imports rose faster than exports.",
-          "src_en": "Reuters"
+          "ar": "واصلت أسعار النفط مسارها الصعودي في آخر جلسات 2026 بعد تقارير بأن الرئيس الأميركي دونالد ترامب يدرس شن ضربات عسكرية على إيران، إذ ارتفعت العقود الآجلة لخام برنت 5.9% إلى 89.30 دولار للبرميل، وقفزت العقود الآجلة للخام الأميركي 5.9% مسجلة 80.87 دولار للبرميل.",
+          "src_ar": "سي إن بي سي عربية وسكاي نيوز عربية والعربية بزنس",
+          "en": "Oil prices continued rising in the last sessions of 2026 after reports that US President Donald Trump is considering military strikes on Iran, with Brent futures up 5.9% to $89.30 a barrel and US crude futures jumping 5.9% to $80.87 a barrel.",
+          "src_en": "CNBC Arabia, Sky News Arabia and Al Arabiya Business"
         },
         {
-          "ar": "تدرس البرازيل اتخاذ تدابير مضادة ردا على قرار الاتحاد الأوروبي تعليق استيراد اللحوم والدواجن ومنتجات برازيلية أخرى، على أن تستند التدابير المؤقتة إلى قانون المعاملة بالمثل وتهدف إلى فرض قيود مماثلة على صادرات الاتحاد الأوروبي.",
+          "ar": "تابع رئيس مجلس الوزراء مصطفى مدبولي مع وزير البترول والثروة المعدنية كريم بدوي جهود زيادة الإنتاج المحلي من البترول والغاز الطبيعي، حيث تستهدف الوزارة تنفيذ نحو 95 عملية تكسير هيدروليكي خلال النصف الأول من 2027، بواقع 82 عملية لآبار النفط الخام و13 لآبار الغاز الطبيعي.",
+          "src_ar": "العربية مصر",
+          "en": "Prime Minister Mostafa Madbouly followed up with Petroleum and Mineral Resources Minister Karim Badawi on efforts to increase local oil and natural gas production, with the ministry targeting about 95 hydraulic fracturing operations in the first half of 2027, comprising 82 for crude oil wells and 13 for natural gas wells.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "زادت صادرات مصر الرقمية 17.1% خلال 2026 إلى 8.67 مليار دولار، وجرى تصنيع 12 مليون هاتف محمول محليا لتغطية أكثر من 80% من حجم الاستهلاك خلال 2026، فيما بلغت صادرات قطاع التعهيد وحده نحو 6 مليارات دولار خلال العام.",
+          "src_ar": "الشرق بلومبرج مصر",
+          "en": "Egypt's digital exports rose 17.1% during 2026 to $8.67 billion, and 12 million mobile phones were manufactured locally, covering more than 80% of consumption during 2026, while outsourcing sector exports alone reached about $6 billion during the year.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "أبقى المركزي التونسي على معدل الفائدة المديرية دون تغيير عند 7%، وقرر رفع نسبة الاحتياطي الإجباري المفروض على البنوك من 3% إلى 10%.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Brazil is considering countermeasures in response to the European Union's decision to suspend imports of meat, poultry and other Brazilian products; the temporary measures would be based on the reciprocity law and aim to impose similar restrictions on EU exports.",
+          "en": "Tunisia's central bank kept its key interest rate unchanged at 7% and decided to raise the mandatory reserve ratio imposed on banks from 3% to 10%.",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تراجعت العقود الآجلة للمؤشرات الأمريكية جماعيا بنحو 0.5%.",
-          "src_ar": "العربية بزنس",
-          "en": "US index futures fell collectively by about 0.5%.",
-          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,9 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "طلب نادي الفتح التعاقد مع الهولندي جورجينيو فينالدوم على سبيل الإعارة.",
+          "ar": "قال أسامة حسني مطمئنا الجمهور على الحالة الصحية لمحمود الخطيب إنه نقل من الرعاية المركزة إلى غرفة عادية وحالته مستقرة.",
           "src_ar": "في الجول",
-          "en": "Al Fateh have requested to sign Dutch player Georginio Wijnaldum on loan.",
+          "en": "Osama Hosny, reassuring fans about Mahmoud El Khatib's health, said he had been moved from intensive care to a normal room and his condition is stable.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "قال مصدر من الأهلي إن ما يتردد عن طلب سيلتا فيجو الإسباني التعاقد مع منصف بقرار غير صحيح.",
+          "src_ar": "في الجول",
+          "en": "An Al Ahly source said reports that Spain's Celta Vigo had requested to sign Moncef Bakrar are incorrect.",
           "src_en": "FilGoal"
         }
       ]
