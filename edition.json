@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-31T10:00",
+  "id": "2026-12-31T11:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قتل 23 شخصا وأصيب 25 آخرون في حادث انقلاب حافلة سياحية بولاية أرضروم شرقي تركيا، وفقا لحصيلة أولية لوكالة الأناضول.",
+          "ar": "قال التلفزيون الإيراني نقلا عن بحرية الجيش إن النيران اشتعلت في 7 ناقلات إثر اصطدامها بألغام شرقي مضيق هرمز منذ ليلة أمس، فيما ذكرت وسائل إعلام رسمية إيرانية أن ذلك حدث منذ الساعة 11:30 مساء أمس الأربعاء.",
+          "src_ar": "الجزيرة ورويترز",
+          "en": "Iranian television, citing the army navy, said seven tankers caught fire after hitting mines east of the Strait of Hormuz since last night, while Iranian official media said this happened since 11:30 PM on Wednesday.",
+          "src_en": "Al Jazeera and Reuters"
+        },
+        {
+          "ar": "قالت السفارة الأمريكية في كوبا إن على الأمريكيين الموجودين في كوبا التفكير في مغادرة الجزيرة، في وقت قال فيه أعضاء بالحزب الديمقراطي إن قرار الرئيس الأمريكي دونالد ترامب بشن هجوم على كوبا يوم الاثنين تسبب في تقطع السبل بمواطنين أمريكيين هناك.",
+          "src_ar": "رويترز",
+          "en": "The US Embassy in Cuba said Americans in Cuba should consider leaving the island, as Democratic Party members said US President Donald Trump's decision to attack Cuba on Monday had stranded US citizens there.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أضرم أنصار حزب الله النيران بالإطارات وأغلقوا شارع المصارف وسط بيروت بالتزامن مع تعزيزات أمنية للجيش اللبناني دون تسجيل صدامات.",
           "src_ar": "الجزيرة",
-          "en": "23 people were killed and 25 others injured when a tourist bus overturned in Erzurum province in eastern Turkey, according to a preliminary toll from Anadolu Agency.",
+          "en": "Hezbollah supporters set tyres ablaze and closed Banks Street in central Beirut amid Lebanese army security reinforcements, with no clashes recorded.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أخطر الرئيس الأمريكي دونالد ترامب الكونغرس بالضربات الجوية على كوبا، مؤكدا الأمن القومي والاستعداد للتصعيد وسط محادثات دبلوماسية مع مسؤولين كوبيين.",
-          "src_ar": "غلف نيوز والجزيرة",
-          "en": "US President Donald Trump notified Congress of the airstrikes on Cuba, emphasizing national security and readiness for escalation amid diplomatic talks with Cuban officials.",
-          "src_en": "Gulf News and Al Jazeera"
+          "ar": "حددت وكالة الأمن القومي الأمريكية خوارزميات التشفير التي اعتبرتها عرضة لهجمات كسر التشفير المدعومة بالذكاء الاصطناعي، وحثت المؤسسات على التخلي عنها سريعا واستبدالها بأنظمة تشفير أحدث وأقوى.",
+          "src_ar": "رويترز",
+          "en": "The US National Security Agency identified encryption algorithms it considers vulnerable to AI-powered code-breaking attacks and urged institutions to abandon them quickly and replace them with newer, stronger encryption systems.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "خصصت دبي 320 حافلة مجانية لنقل المحتفلين برأس السنة، ضمن خطة متكاملة من هيئة الطرق لإدارة الحشود وتسهيل مغادرة مناطق الاحتفالات.",
+          "ar": "أوصت طيران الإمارات المسافرين بالحضور إلى المطار قبل 4 ساعات من موعد الرحلة.",
           "src_ar": "الإمارات اليوم",
-          "en": "Dubai allocated 320 free buses to transport New Year's Eve celebrants, as part of an integrated plan by the Roads and Transport Authority to manage crowds and ease departure from celebration areas.",
+          "en": "Emirates recommended that travellers arrive at the airport 4 hours before their flight time.",
           "src_en": "Emirates Today"
-        },
-        {
-          "ar": "كشفت الشرطة الهندية عن مسار عملات مشفرة بقيمة 80 مليار روبية، واعتقلت 23 مشتبها بهم في تحقيق كبير في احتيال عبر الإنترنت يشمل 10 ولايات.",
-          "src_ar": "غلف نيوز",
-          "en": "Indian police uncovered an Rs80 billion cryptocurrency trail and arrested 23 suspects in a major online fraud investigation spanning 10 states.",
-          "src_en": "Gulf News"
         }
       ]
     },
@@ -42,39 +48,33 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال مسؤول في البيت الأبيض إن الرئيس الأمريكي دونالد ترامب وقع قانونا يحظر السيارات الصينية حتى عام 2042 على الأقل.",
-          "src_ar": "رويترز",
-          "en": "A White House official said US President Donald Trump signed a law banning Chinese cars until at least 2042.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قفزت أسعار النحاس خلال تعاملات الخميس بعد فرض رسوم جمركية بنسبة 15% على واردات المعدن المكرر، إذ ارتفعت العقود الآجلة في بورصة لندن للمعادن بأكثر من 8% لتقترب من 13 ألف دولار للطن، وسجل سعر النحاس مستوى قياسيا بلغ نحو 15 ألف دولار للطن.",
+          "ar": "انكمش اقتصاد قطر 11.6% في الربع الثالث سنويا، ونما 7.2% على أساس ربعي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Copper prices jumped during Thursday trading after 15% tariffs were imposed on refined metal imports, with London Metal Exchange futures rising by more than 8% to approach $13,000 a tonne, and the copper price recording a record level of about $15,000 a tonne.",
+          "en": "Qatar's economy contracted 11.6% year-on-year in the third quarter and grew 7.2% on a quarterly basis.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "بلغ صافي تدفقات الاستثمار الأجنبي المباشر إلى السعودية 17.2 مليار ريال في الربع الثالث من عام 2026.",
+          "ar": "سجل معدل البطالة في السعودية 3.1% في الربع الثالث من 2026 مقابل 3% في الربع الثاني و3.4% في نفس الفترة من العام الماضي.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Saudi Arabia's unemployment rate recorded 3.1% in the third quarter of 2026, compared with 3% in the second quarter and 3.4% in the same period last year.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "اقتربت مشاركة السعوديين في القوى العاملة من 50% في الربع الثالث من 2026.",
           "src_ar": "العربية بزنس",
-          "en": "Net foreign direct investment inflows to Saudi Arabia reached 17.2 billion riyals in the third quarter of 2026.",
+          "en": "Saudi participation in the workforce approached 50% in the third quarter of 2026.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "تسارع التضخم في كوريا الجنوبية إلى 2.7% في عام 2026، ما يبقي على احتمال تشديد السياسة النقدية.",
-          "src_ar": "رويترز",
-          "en": "South Korea's inflation quickened to 2.7% in 2026, keeping a policy tightening bias alive.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "استمر تراجع المصانع في الصين خلال ديسمبر مع ضعف الطلب.",
-          "src_ar": "رويترز",
-          "en": "China's factory slump persisted in December as demand sagged.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "حصلت شركة العقارية على تمويل بقيمة 146.3 مليون دولار لتطوير مشروع بورتا جدة.",
+          "ar": "توقعت مجموعة تداول السعودية 70 مليون ريال من تعديل رسوم الإدراج والحفظ.",
           "src_ar": "العربية بزنس",
-          "en": "Al Akaria obtained financing of $146.3 million to develop the Porta Jeddah project.",
+          "en": "Saudi Tadawul Group expected 70 million riyals from amending listing and custody fees.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أوقفت شركة التصنيع الفرن الأول وعلقت إعادة تأهيل الفرن الثاني بمشروع صهر الإلمنيت.",
+          "src_ar": "العربية بزنس",
+          "en": "Tasnee stopped the first furnace and suspended rehabilitation of the second furnace at the ilmenite smelting project.",
           "src_en": "Al Arabiya Business"
         }
       ]
