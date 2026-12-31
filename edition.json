@@ -1,32 +1,44 @@
 {
-  "id": "2026-12-31T06:00",
+  "id": "2026-12-31T07:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "نشرت وسائل إعلام إيرانية رسمية مقطع فيديو يظهر رجلا يشبه أفراد الجيش الإيراني وهو يغتال الرئيس الأمريكي دونالد ترامب، في أحدث مقطع فيديو إيراني يهدد ترامب أو عائلته.",
-          "src_ar": "رويترز العربية",
-          "en": "Iranian state media published a video showing a man resembling Iranian army personnel assassinating US President Donald Trump, in the latest Iranian video threatening Trump or his family.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "وثقت كاميرات مراقبة لحظة هبوط اضطراري لطائرة على طريق مزدحم في بلدة كانتون بولاية ميشيغن الأمريكية، ما أسفر عن إصابة الطيار بجروح طفيفة دون اصطدام الطائرة بأي مركبة.",
+          "ar": "يدرس الرئيس الأمريكي دونالد ترامب بجدية توجيه ضربات جديدة على إيران، واستهداف مواقع جبل الفأس في إيران ضمن الأمور التي يدرسها بجدية، بحسب شبكة سي إن إن نقلا عن مسؤولين.",
           "src_ar": "الجزيرة",
-          "en": "Surveillance cameras documented the moment a plane made an emergency landing on a busy road in the town of Canton in the US state of Michigan, leaving the pilot with minor injuries and without the plane hitting any vehicle.",
+          "en": "US President Donald Trump is seriously considering launching new strikes on Iran, and targeting Pickaxe Mountain sites in Iran is among the matters he is seriously considering, according to CNN citing officials.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "اتهم مارتينيلي اللاجئ في كولومبيا بتسهيل عقود وغسل أموال ناجمة عن رشاوى وفق رويترز، كما تضمن الحكم سجن 10 أشخاص آخرين على صلة بالقضية من بينهم 3 وزراء سابقين، بأحكام تراوحت بين 4 و11 عاما.",
+          "ar": "أصدر الرئيس الأمريكي دونالد ترامب أمرا تنفيذيا يحظر التحويلات المالية إلى الصومال من الولايات المتحدة أو عبرها، بحسب البيت الأبيض.",
+          "src_ar": "رويترز العربية وسي إن بي سي عربية وسكاي نيوز عربية عاجل",
+          "en": "US President Donald Trump issued an executive order banning money transfers to Somalia from or through the United States, according to the White House.",
+          "src_en": "Reuters Arabic, CNBC Arabia and Sky News Arabia Breaking"
+        },
+        {
+          "ar": "أعلن مسؤولون في مدينة نيويورك تشديد إجراءات مكافحة الإرهاب تزامنا مع احتفالات ليلة رأس السنة في تايمز سكوير، مع توقعات بتجمع مئات الآلاف في منطقة ميدتاون مانهاتن.",
+          "src_ar": "رويترز العربية",
+          "en": "Officials in New York City announced tightened counter-terrorism measures coinciding with New Year's Eve celebrations in Times Square, with hundreds of thousands expected to gather in the Midtown Manhattan area.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أعلن نقيب الصحفيين السودانيين عبدالمنعم أبو إدريس ارتفاع عدد الصحفيين الذين قتلوا في الحرب إلى 35 صحفيا عقب مقتل مصور الجزيرة الطيب حسن.",
           "src_ar": "الجزيرة",
-          "en": "Martinelli, a refugee in Colombia, was accused of facilitating contracts and laundering money from bribes, according to Reuters, and the ruling also included prison sentences for 10 other people linked to the case, including 3 former ministers, with sentences ranging from 4 to 11 years.",
+          "en": "Sudanese Journalists Syndicate head Abdel Moneim Abu Idris announced that the number of journalists killed in the war had risen to 35 following the killing of Al Jazeera cameraman Al-Tayeb Hassan.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال مصدر بالجيش السوداني إن الجيش شرع في إجراء تحقيقات حول استهداف قوات الدعم السريع لفندق الربوة بمدينة القضارف، وإن هناك مؤشرات على أن فريق الجزيرة كان مستهدفا.",
+          "src_ar": "الجزيرة",
+          "en": "A Sudanese army source said the army had begun investigations into the Rapid Support Forces' targeting of the Rabwa Hotel in the city of Gedaref, and that there were indications the Al Jazeera team was targeted.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -36,9 +48,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "خسرت أكبر عشر شركات للسلع الفاخرة الأوروبية نحو 375 مليار دولار من قيمتها السوقية حتى 21 ديسمبر، بحسب رويترز.",
+          "ar": "كشفت وكالة الأمن القومي الأميركية عن خوارزميات تشفير معرضة لهجمات مدعومة بالذكاء الاصطناعي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Europe's ten largest luxury goods companies lost about 375 billion dollars of their market value up to 21 December, according to Reuters.",
+          "en": "The US National Security Agency revealed encryption algorithms vulnerable to AI-powered attacks.",
           "src_en": "CNBC Arabia"
         }
       ]
