@@ -1,39 +1,57 @@
 {
-  "id": "2027-01-01T02:00",
+  "id": "2027-01-01T03:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "توقّعت الهيئة العامة للأرصاد الجوية في مصر سقوط أمطار متفاوتة الشدة على عدد من المناطق يوم الجمعة 1 يناير 2027، مع تكوّن شبورة مائية ونشاط للرياح في بعض الأنحاء، وطقس معتدل إلى مائل للحرارة.",
+          "ar": "قال وزير الخارجية المصري بدر عبد العاطي: «نرفض استخدام أراضي أي دولة لشن اعتداءات على الدول المجاورة».",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Meteorological Authority forecast rain of varying intensity in a number of areas on Friday 1 January 2027, with water mist forming and wind activity in some areas, and mild to warm weather.",
+          "en": "Egyptian Foreign Minister Badr Abdel Aty said: \"We reject the use of any country's territory to launch attacks on neighbouring countries.\"",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أُصيب جنود في الجيش اللبناني إصابات بليغة إثر إلقاء قنبلة باتجاههم في محيط الجامعة الأميركية في بيروت، فيما قطع أنصار حزب الله طرقات في العاصمة اللبنانية.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية",
-          "en": "Lebanese army soldiers were seriously injured after a grenade was thrown towards them near the American University of Beirut, while Hezbollah supporters cut roads in the Lebanese capital.",
-          "src_en": "Al Jazeera and Sky News Arabia"
+          "ar": "قال الرئيس الأميركي دونالد ترمب للقناة 12 الإسرائيلية إنه لم يقرر بعد بشأن استئناف الضربات الواسعة على إيران.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump told Israel's Channel 12 he has not yet decided on resuming wide-scale strikes on Iran.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "أفرجت كوبا عن معارض اعتُقل بعد وقت قصير من الهجوم الأميركي، بحسب مجموعة ناشطة.",
+          "ar": "فتحت السعودية باب حجز باقات الحج للحجاج من داخل المملكة عبر تطبيق «نسك» لموسم 2027، مع إتمام المدفوعات إلكترونيًا.",
+          "src_ar": "غلف نيوز",
+          "en": "Saudi Arabia opened Hajj package bookings for domestic pilgrims via the Nusuk app for the 2027 season, with payments completed electronically.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أقال الرئيس الأوكراني فولوديمير زيلينسكي رسميًا يوم الخميس فاليري زالوجني، القائد السابق للقوات المسلحة، من منصب سفير بلاده لدى بريطانيا.",
           "src_ar": "رويترز",
-          "en": "Cuba released a dissident detained shortly after the US attack, according to an activist group.",
+          "en": "Ukrainian President Volodymyr Zelensky formally dismissed on Thursday Valerii Zaluzhnyi, the former armed forces commander, as his country's ambassador to Britain.",
           "src_en": "Reuters"
         },
         {
-          "ar": "تراجع وصول المهاجرين إلى المملكة المتحدة عبر القوارب الصغيرة إلى أدنى مستوى منذ ست سنوات، بحسب الحكومة البريطانية.",
-          "src_ar": "رويترز",
-          "en": "Small-boat migrant arrivals in the United Kingdom fell to a six-year low, according to the British government.",
-          "src_en": "Reuters"
+          "ar": "أعلنت حاكمة ولاية فرجينيا الأميركية حالة الطوارئ بسبب استمرار الهجمات الإلكترونية على هيئات حكومية في الولاية.",
+          "src_ar": "الجزيرة",
+          "en": "The governor of the US state of Virginia declared a state of emergency due to continued cyberattacks on government bodies in the state.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "منحت رئاسة النيجر عرب المحاميد مهلة إضافية لمدة أسبوع لمغادرة البلاد، استجابة لطلب الرئيس الجزائري، الذي دعا رئيسي تشاد والنيجر لزيارة الجزائر لبحث تسوية الخلافات بين البلدين.",
+          "src_ar": "الجزيرة",
+          "en": "Niger's presidency gave the Mahamid Arabs an additional one-week deadline to leave the country, in response to a request by the Algerian president, who invited the presidents of Chad and Niger to visit Algeria to discuss settling the disputes between the two countries.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تواصل وصول عرب المحاميد إلى الحدود التشادية مع النيجر، فيما أعلنت الحكومة التشادية استقبال نحو 10 آلاف شخص منهم منذ صدور قرار إبعادهم.",
+          "src_ar": "الجزيرة",
+          "en": "Mahamid Arabs continued arriving at Chad's border with Niger, while the Chadian government announced it had received about 10,000 of them since the expulsion decision was issued.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,34 +60,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تراجعت مؤشرات الأسهم الأميركية جماعيًا في ختام جلسة الخميس 31 ديسمبر في وول ستريت، إذ انخفض مؤشر داو جونز بنحو 0.88% وناسداك بنحو 0.96% وستاندرد آند بورز 500 بنسبة 0.90%، مسجلة خسائر للجلسة الرابعة على التوالي، فيما تتجه وول ستريت إلى إنهاء عام 2026 بمكاسب.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US stock indices fell across the board at the close of Thursday 31 December's Wall Street session, with the Dow Jones down about 0.88%, Nasdaq down about 0.96% and the S&P 500 closing down 0.90%, recording losses for the fourth straight session, while Wall Street heads to end 2026 with gains.",
-          "src_en": "CNBC Arabia"
+          "ar": "سجل الاقتصاد المغربي نموًا بنسبة 4.3% خلال الربع الثالث من عام 2026، مقابل 4.2% في الفترة نفسها من عام 2025.",
+          "src_ar": "الجزيرة",
+          "en": "Morocco's economy grew by 4.3% in the third quarter of 2026, compared with 4.2% in the same period of 2025.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تبدأ أوغندا إنتاج النفط الخام في 22 يناير، على أن تكون أول شحنة في أبريل.",
-          "src_ar": "رويترز",
-          "en": "Uganda will start crude oil production on January 22, with the first shipment in April.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "وقّعت شركة إكسل إنرجي اتفاقًا لتزويد مركز بيانات للذكاء الاصطناعي بالطاقة مع شركة حوسبة فائقة الحجم، وستستثمر 8 مليارات دولار.",
-          "src_ar": "رويترز",
-          "en": "Xcel Energy signed an AI data-center power deal with a hyperscaler and will invest $8 billion.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "مدّدت الهند إعفاء واردات القطن من الرسوم الجمركية حتى 30 يونيو 2027، في إطار جهود لزيادة توافر المادة الخام ودعم قطاع المنسوجات، بعدما كان الإعفاء السابق حتى 31 ديسمبر 2026.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "India extended the customs duty exemption on cotton imports until 30 June 2027, as part of efforts to increase raw material availability and support the textiles sector, after the previous exemption ran until 31 December 2026.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أصدر الرئيس السوري أحمد الشرع مرسومًا يقضي بتعديل بعض بنود جدول التعرفة الجمركية المتناسقة المعتمد بالمرسوم رقم 110 لعام 2026 وتعديلاته، من حيث التوصيف والترميز ومعدلات الرسوم والشروط التطبيقية.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Syrian President Ahmed al-Sharaa issued a decree amending some provisions of the harmonised customs tariff schedule adopted by Decree No. 110 of 2026 and its amendments, in terms of description, coding, duty rates and application conditions.",
-          "src_en": "CNBC Arabia"
+          "ar": "أُطلقت حملة لاستدعاء 110 مركبات من «كيا» في أسواق الإمارات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A recall campaign was launched for 110 Kia vehicles in UAE markets.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال محمد عبد الناصر إنه تلقى اهتمامًا من أكثر من نادٍ خلال الفترة الماضية، وإن فرصة للاحتراف في ريال بيتيس الإسباني أُتيحت له.",
-          "src_ar": "في الجول",
-          "en": "Mohamed Abdel Nasser said he had received interest from more than one club recently, and that an opportunity to play professionally for Spain's Real Betis had been available to him.",
-          "src_en": "FilGoal"
+          "ar": "عيّن نادي المريخ السوداني الجنوب أفريقي بينيديكت مكارثي مدربًا للفريق الأول.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Sudanese club Al Merrikh appointed South African Benedict McCarthy as first-team coach.",
+          "src_en": "beIN Sports"
         }
       ]
     }
