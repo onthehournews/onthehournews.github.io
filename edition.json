@@ -1,38 +1,38 @@
 {
-  "id": "2026-12-31T09:00",
+  "id": "2026-12-31T10:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "يدرس الرئيس الأمريكي دونالد ترامب العودة إلى شن ضربات عسكرية واسعة على إيران في ظل استمرار الهجمات على السفن في مضيق هرمز، وفقا لصحيفة نيويورك تايمز، ولم يتخذ قرارا نهائيا حتى الآن فيما لا يزال حجم أي هجوم محتمل وتوقيته غير واضحين.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump is considering a return to launching wide military strikes on Iran amid continued attacks on ships in the Strait of Hormuz, according to the New York Times, and has not yet taken a final decision, while the scale and timing of any potential attack remain unclear.",
-          "src_en": "CNBC Arabia"
+          "ar": "قتل 23 شخصا وأصيب 25 آخرون في حادث انقلاب حافلة سياحية بولاية أرضروم شرقي تركيا، وفقا لحصيلة أولية لوكالة الأناضول.",
+          "src_ar": "الجزيرة",
+          "en": "23 people were killed and 25 others injured when a tourist bus overturned in Erzurum province in eastern Turkey, according to a preliminary toll from Anadolu Agency.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ملأ الدخان مقصورة طائرة تابعة لشركة ساوث ويست إيرلاينز بعد حريق بطارية ليثيوم، ما استدعى استجابة للطوارئ وأسفر عن إصابات طفيفة بين الركاب.",
+          "ar": "أخطر الرئيس الأمريكي دونالد ترامب الكونغرس بالضربات الجوية على كوبا، مؤكدا الأمن القومي والاستعداد للتصعيد وسط محادثات دبلوماسية مع مسؤولين كوبيين.",
+          "src_ar": "غلف نيوز والجزيرة",
+          "en": "US President Donald Trump notified Congress of the airstrikes on Cuba, emphasizing national security and readiness for escalation amid diplomatic talks with Cuban officials.",
+          "src_en": "Gulf News and Al Jazeera"
+        },
+        {
+          "ar": "خصصت دبي 320 حافلة مجانية لنقل المحتفلين برأس السنة، ضمن خطة متكاملة من هيئة الطرق لإدارة الحشود وتسهيل مغادرة مناطق الاحتفالات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai allocated 320 free buses to transport New Year's Eve celebrants, as part of an integrated plan by the Roads and Transport Authority to manage crowds and ease departure from celebration areas.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "كشفت الشرطة الهندية عن مسار عملات مشفرة بقيمة 80 مليار روبية، واعتقلت 23 مشتبها بهم في تحقيق كبير في احتيال عبر الإنترنت يشمل 10 ولايات.",
           "src_ar": "غلف نيوز",
-          "en": "Smoke filled the cabin of a Southwest Airlines plane after a lithium-battery fire, prompting an emergency response and minor injuries to passengers.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قضت بنما بسجن الرئيس السابق مارتينيلي 10 سنوات في قضية أوديبريشت.",
-          "src_ar": "رويترز",
-          "en": "Panama sentenced former president Martinelli to 10 years in prison in the Odebrecht case.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "سجلت شبكة الإمارات الوطنية لرصد الزلازل هزة بقوة 2.4 درجات في غويفات بأبوظبي، وهي الثانية خلال أسبوع في منطقة الظفرة.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE's National Seismic Network recorded a 2.4-magnitude earthquake in Ghuwaifat, Abu Dhabi, the second tremor in a week in the Al Dhafra region.",
+          "en": "Indian police uncovered an Rs80 billion cryptocurrency trail and arrested 23 suspects in a major online fraud investigation spanning 10 states.",
           "src_en": "Gulf News"
         }
       ]
@@ -42,28 +42,40 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ترفع مصر وارداتها من الغاز المسال إلى 10 شحنات في يناير 2027.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt is raising its liquefied gas imports to 10 shipments in January 2027.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال مسؤول في البيت الأبيض إن الرئيس الأمريكي دونالد ترامب وقع قانونا يحظر السيارات الصينية حتى عام 2042 على الأقل.",
+          "src_ar": "رويترز",
+          "en": "A White House official said US President Donald Trump signed a law banning Chinese cars until at least 2042.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قفز النفط بأكثر من 3.5% بعد تقرير لصحيفة نيويورك تايمز أفاد بأن الرئيس الأمريكي دونالد ترامب يدرس العودة إلى شن ضربات عسكرية واسعة على إيران، إذ ارتفعت العقود الآجلة لخام برنت 3.6% إلى 87.36 دولارا للبرميل، والعقود الآجلة للخام الأمريكي 3.8% إلى 79.29 دولارا للبرميل.",
+          "ar": "قفزت أسعار النحاس خلال تعاملات الخميس بعد فرض رسوم جمركية بنسبة 15% على واردات المعدن المكرر، إذ ارتفعت العقود الآجلة في بورصة لندن للمعادن بأكثر من 8% لتقترب من 13 ألف دولار للطن، وسجل سعر النحاس مستوى قياسيا بلغ نحو 15 ألف دولار للطن.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Oil jumped by more than 3.5% after a New York Times report said US President Donald Trump is considering a return to launching wide military strikes on Iran, with Brent crude futures rising 3.6% to $87.36 a barrel and US crude futures rising 3.8% to $79.29 a barrel.",
+          "en": "Copper prices jumped during Thursday trading after 15% tariffs were imposed on refined metal imports, with London Metal Exchange futures rising by more than 8% to approach $13,000 a tonne, and the copper price recording a record level of about $15,000 a tonne.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "وقع الرئيس الأمريكي دونالد ترامب مرسوما يفرض رسوما جمركية بنسبة 15% على واردات النحاس المكرر اعتبارا من الأول من يناير 2027، على أن ترتفع النسبة إلى 30% بعد عام.",
-          "src_ar": "سي إن بي سي عربية والعربية بزنس",
-          "en": "US President Donald Trump signed a decree imposing 15% tariffs on refined copper imports from 1 January 2027, with the rate set to rise to 30% after a year.",
-          "src_en": "CNBC Arabia and Al Arabiya Business"
+          "ar": "بلغ صافي تدفقات الاستثمار الأجنبي المباشر إلى السعودية 17.2 مليار ريال في الربع الثالث من عام 2026.",
+          "src_ar": "العربية بزنس",
+          "en": "Net foreign direct investment inflows to Saudi Arabia reached 17.2 billion riyals in the third quarter of 2026.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "حثت شركات الطيران الأمريكية الرئيس دونالد ترامب على عدم فرض رسوم جمركية بنسبة 10% على واردات الطائرات البرازيلية.",
+          "ar": "تسارع التضخم في كوريا الجنوبية إلى 2.7% في عام 2026، ما يبقي على احتمال تشديد السياسة النقدية.",
           "src_ar": "رويترز",
-          "en": "US airlines urged President Donald Trump not to impose 10% tariffs on imports of Brazilian airplanes.",
+          "en": "South Korea's inflation quickened to 2.7% in 2026, keeping a policy tightening bias alive.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "استمر تراجع المصانع في الصين خلال ديسمبر مع ضعف الطلب.",
+          "src_ar": "رويترز",
+          "en": "China's factory slump persisted in December as demand sagged.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "حصلت شركة العقارية على تمويل بقيمة 146.3 مليون دولار لتطوير مشروع بورتا جدة.",
+          "src_ar": "العربية بزنس",
+          "en": "Al Akaria obtained financing of $146.3 million to develop the Porta Jeddah project.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     }
