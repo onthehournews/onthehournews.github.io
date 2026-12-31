@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-31T23:00",
+  "id": "2027-01-01T00:00",
   "date": {
-    "ar": "الخميس 31 ديسمبر 2026",
-    "en": "Thursday 31 December 2026"
+    "ar": "الجمعة 1 يناير 2027",
+    "en": "Friday 1 January 2027"
   },
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب للقناة 12 الإسرائيلية إنه لم يقرر بعد بشأن استئناف الضربات الواسعة على إيران.",
+          "ar": "قال التلفزيون الإيراني إنه جرى إحباط وتفكيك شبكة توزيع أسلحة تابعة للموساد قبل تنفيذ مهمة نقل وتوزيع أسلحة داخل البلاد.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump told Israel's Channel 12 he has not yet decided on resuming wide-scale strikes on Iran.",
+          "en": "Iranian television said a Mossad weapons-distribution network was thwarted and dismantled before carrying out a mission to transfer and distribute weapons inside the country.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "سهّلت الإمارات تبادل 700 أسير بين روسيا وأوكرانيا، في إطار دورها وسيطًا موثوقًا في دعم السلام والحلول الإنسانية.",
-          "src_ar": "غلف نيوز",
-          "en": "The UAE facilitated 700 Russia-Ukraine captive exchanges, showcasing its role as a trusted mediator in advancing peace and humanitarian solutions.",
-          "src_en": "Gulf News"
+          "ar": "قال زعيم حزب الصهيونية الدينية ووزير المالية الإسرائيلي السابق بتسلئيل سموتريتش إن شن هجوم على إيران أمر ضروري لبقاء إسرائيل وأمنها، وإن حزبه سيقدم دعمه الكامل له.",
+          "src_ar": "الجزيرة",
+          "en": "Religious Zionism leader and former Israeli finance minister Bezalel Smotrich said launching an attack on Iran is necessary for Israel's survival and security, and that his party would give it full support.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "زار حمدان بن محمد قاعدة الظفرة الجوية في أبوظبي.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Hamdan bin Mohammed visited Al Dhafra Air Base in Abu Dhabi.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "دعا الرئيس الكوبي إلى حوار قائم على «الاحترام» بعد القصف الأميركي لهافانا.",
+          "ar": "قال الرئيس الأميركي دونالد ترمب إنه تلقى إفادة حول معلومات استخباراتية إسرائيلية تشير إلى أن مسيّرات كوبية قد تستهدف منزله في فلوريدا.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Cuba's president called for dialogue based on \"respect\" after the US bombing of Havana.",
+          "en": "US President Donald Trump said he had been briefed on Israeli intelligence indicating Cuban drones could target his Florida home.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "اعتقلت قوات الاحتلال الإسرائيلي 24 فلسطينيًا على الأقل في حملات دهم بعدة محافظات بالضفة الغربية.",
+          "ar": "حذّر المتحدث باسم الأمين العام للأمم المتحدة من تصاعد الهجمات الإسرائيلية على قطاع غزة والقيود المفروضة على دخول المساعدات.",
           "src_ar": "الجزيرة",
-          "en": "Israeli occupation forces arrested at least 24 Palestinians in raids across several West Bank governorates.",
+          "en": "The UN Secretary-General's spokesman warned of escalating Israeli attacks on the Gaza Strip and restrictions on aid entry.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت منظمة الصحة العالمية إن أحد المخالطين المنزليين لمريض بمتلازمة الشرق الأوسط التنفسية (ميرس) في الصين جاءت نتيجته إيجابية.",
-          "src_ar": "رويترز",
-          "en": "The WHO said a household contact of a MERS patient in China has tested positive.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -54,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ارتفع عجز الحساب الجاري لمصر بنسبة 113.3% خلال الربع الأول من العام المالي 2026/2027 ليسجل 6.9 مليار دولار، مقابل 3.2 مليار دولار خلال الفترة المقابلة من العام المالي السابق، وفق بيانات وزارة التخطيط.",
+          "ar": "قرر وزير المالية المصري أحمد كجوك مد فترة تقديم إقرارات الضريبة العقارية لمدة 3 أشهر إضافية، حتى 31 مارس 2027 بدلًا من 31 ديسمبر 2026.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's current account deficit rose by 113.3% in the first quarter of fiscal year 2026/2027 to $6.9 billion, compared with $3.2 billion in the corresponding period of the previous fiscal year, according to Planning Ministry data.",
+          "en": "Egyptian Finance Minister Ahmed Kouchouk decided to extend the real-estate tax declaration filing period by an additional 3 months, until 31 March 2027 instead of 31 December 2026.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الرئيس الصيني شي جين بينغ إن الصين حققت أهدافها الاقتصادية الرئيسية لهذا العام، وتتوقع نموًا بنحو 4.6%.",
-          "src_ar": "رويترز",
-          "en": "Chinese President Xi Jinping said China has attained the year's major economic goals and expects growth of about 4.6%.",
-          "src_en": "Reuters"
+          "ar": "قالت القيادة المركزية الأميركية إنها صادرت، بالتنسيق مع وكالات حكومية وشركاء من القطاع الخاص، أصولًا من العملات المشفرة بقيمة تقارب 475 مليون دولار مرتبطة بإيران، بعد تجميد 350 مليون دولار من العملات المشفرة الإيرانية في أكتوبر.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US Central Command said it seized, in coordination with government agencies and private-sector partners, cryptocurrency assets worth nearly $475 million linked to Iran, after $350 million in Iranian cryptocurrency was frozen in October.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "حققت أسواق الأسهم الأوروبية مكاسب سنوية كبيرة خلال عام 2026، وارتفع مؤشر ستوكس 600 بنحو 11.90% خلال العام.",
+          "ar": "ارتفعت العقود الآجلة لخام برنت 6.01 دولار، أو 7.13%، لتبلغ عند التسوية 90.33 دولار للبرميل، بعد تقرير لصحيفة نيويورك تايمز أفاد بأن الرئيس الأميركي دونالد ترمب يبحث شن جولة جديدة من الهجمات على إيران.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "European stock markets posted large annual gains during 2026, with the Stoxx 600 index rising by about 11.90% over the year.",
+          "en": "Brent crude futures rose $6.01, or 7.13%, to settle at $90.33 a barrel, after a New York Times report said US President Donald Trump was considering a new round of attacks on Iran.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "انخفضت أسعار الجازولين والديزل في الإمارات.",
+          "src_ar": "وام",
+          "en": "Gasoline and diesel prices fell in the UAE.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "حطّم المغربي عبد الرزاق حمد الله الرقم القياسي المسجل باسم السوري عمر السومة، وأصبح الهداف التاريخي للدوري السعودي بـ162 هدفًا.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Morocco's Abderrazak Hamdallah broke the record held by Syria's Omar Al Somah to become the Saudi league's all-time top scorer with 162 goals.",
-          "src_en": "beIN Sports"
+          "ar": "قرر نادي الزمالك عودة بدر حامد لتولي رئاسة قطاعات الكرة بالنادي.",
+          "src_ar": "في الجول",
+          "en": "Zamalek decided on the return of Badr Hamed to head the club's football sectors.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "تعرض حارس مرمى ريال مدريد تيبو كورتوا لإصابة في الكاحل خلال التدريبات قبل استضافة خيتافي في دوري الدرجة الأولى الإسباني يوم الأحد.",
+          "src_ar": "رويترز",
+          "en": "Real Madrid goalkeeper Thibaut Courtois suffered an ankle injury in training before hosting Getafe in La Liga on Sunday.",
+          "src_en": "Reuters"
         }
       ]
     }
