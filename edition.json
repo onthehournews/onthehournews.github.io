@@ -1,45 +1,39 @@
 {
-  "id": "2027-01-01T01:00",
+  "id": "2027-01-01T02:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "1:00 AM",
-  "cairo": "11:00 PM",
+  "uae": "2:00 AM",
+  "cairo": "12:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وقّعت مصر وفرنسا، يوم الخميس 31 ديسمبر 2026، اتفاقًا للإعفاء المتبادل من تأشيرات الإقامة قصيرة الأجل لحاملي جوازات السفر الدبلوماسية، تنفيذًا لإعلان النوايا للتعاون في مجال الهجرة الموقّع بين البلدين في 6 يوليو 2026.",
+          "ar": "توقّعت الهيئة العامة للأرصاد الجوية في مصر سقوط أمطار متفاوتة الشدة على عدد من المناطق يوم الجمعة 1 يناير 2027، مع تكوّن شبورة مائية ونشاط للرياح في بعض الأنحاء، وطقس معتدل إلى مائل للحرارة.",
           "src_ar": "العربية مصر",
-          "en": "Egypt and France signed on Thursday 31 December 2026 an agreement on mutual exemption from short-stay residence visas for holders of diplomatic passports, implementing the declaration of intent on migration cooperation signed by the two countries on 6 July 2026.",
+          "en": "Egypt's Meteorological Authority forecast rain of varying intensity in a number of areas on Friday 1 January 2027, with water mist forming and wind activity in some areas, and mild to warm weather.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال الديوان الأميري في قطر إن أمير البلاد الشيخ تميم بن حمد آل ثاني ناقش في اتصال هاتفي يوم الخميس مع الرئيس الأميركي دونالد ترمب الجهود الدبلوماسية الرامية إلى خفض التوتر ومنع توسع الصراع الإقليمي وضمان حرية الملاحة البحرية، وتناولا أوضاع غزة وسوريا.",
-          "src_ar": "رويترز والجزيرة",
-          "en": "Qatar's Amiri Diwan said Emir Sheikh Tamim bin Hamad Al Thani discussed by phone on Thursday with US President Donald Trump diplomatic efforts to reduce tension, prevent the regional conflict from expanding and ensure freedom of maritime navigation, and they addressed the situations in Gaza and Syria.",
-          "src_en": "Reuters and Al Jazeera"
+          "ar": "أُصيب جنود في الجيش اللبناني إصابات بليغة إثر إلقاء قنبلة باتجاههم في محيط الجامعة الأميركية في بيروت، فيما قطع أنصار حزب الله طرقات في العاصمة اللبنانية.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Lebanese army soldiers were seriously injured after a grenade was thrown towards them near the American University of Beirut, while Hezbollah supporters cut roads in the Lebanese capital.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "قال المتحدث باسم وزارة الخارجية الإيرانية إن بلاده تشعر بأسف بالغ لأنها وجدت نفسها في مواجهة دول مجاورة لكنها دافعت عن نفسها، وإنها تعتزم عقد اجتماع متعدد الأطراف مع دول المنطقة خلال الأيام المقبلة.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's Foreign Ministry spokesman said his country deeply regretted finding itself in confrontation with neighbouring countries but had defended itself, and that it intended to hold a multilateral meeting with regional countries in the coming days.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال أكبر قائد عسكري في أوكرانيا إن بلاده استعادت في 2026 أكبر مساحة من الأراضي التي احتلتها روسيا خلال أربع سنوات، فيما تباهت كييف بفشل موسكو في إحراز تقدم في ساحة المعركة هذا العام.",
+          "ar": "أفرجت كوبا عن معارض اعتُقل بعد وقت قصير من الهجوم الأميركي، بحسب مجموعة ناشطة.",
           "src_ar": "رويترز",
-          "en": "Ukraine's top military commander said his country regained in 2026 the largest area of land occupied by Russia in four years, as Kyiv boasted of Moscow's failure to make battlefield progress this year.",
+          "en": "Cuba released a dissident detained shortly after the US attack, according to an activist group.",
           "src_en": "Reuters"
         },
         {
-          "ar": "قالت النيابة العامة الفرنسية إنها تشتبه في وقوف شخص واحد وراء هجمات سيبرانية استهدفت الجمعية الوطنية والسجل العقاري ووكالة إصدار الوثائق الرسمية.",
-          "src_ar": "الجزيرة",
-          "en": "The French public prosecutor's office said it suspected one person was behind cyberattacks targeting the National Assembly, the land registry and the agency that issues official documents.",
-          "src_en": "Al Jazeera"
+          "ar": "تراجع وصول المهاجرين إلى المملكة المتحدة عبر القوارب الصغيرة إلى أدنى مستوى منذ ست سنوات، بحسب الحكومة البريطانية.",
+          "src_ar": "رويترز",
+          "en": "Small-boat migrant arrivals in the United Kingdom fell to a six-year low, according to the British government.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -48,34 +42,46 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجّلت تدفقات الأموال الساخنة في مصر 18.3 مليار دولار خلال 2026.",
-          "src_ar": "العربية مصر",
-          "en": "Hot-money flows into Egypt recorded $18.3 billion during 2026.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "سجّلت أسعار النفط أكبر مكاسب سنوية منذ عام 2021، وارتفعت العقود الآجلة لخام برنت بنحو 48% في 2026، والعقود الآجلة للخام الأميركي بنحو 41% في 2026.",
+          "ar": "تراجعت مؤشرات الأسهم الأميركية جماعيًا في ختام جلسة الخميس 31 ديسمبر في وول ستريت، إذ انخفض مؤشر داو جونز بنحو 0.88% وناسداك بنحو 0.96% وستاندرد آند بورز 500 بنسبة 0.90%، مسجلة خسائر للجلسة الرابعة على التوالي، فيما تتجه وول ستريت إلى إنهاء عام 2026 بمكاسب.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices recorded their biggest annual gains since 2021, with Brent crude futures rising by about 48% in 2026 and US crude futures by about 41% in 2026.",
+          "en": "US stock indices fell across the board at the close of Thursday 31 December's Wall Street session, with the Dow Jones down about 0.88%, Nasdaq down about 0.96% and the S&P 500 closing down 0.90%, recording losses for the fourth straight session, while Wall Street heads to end 2026 with gains.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ألغت «المعاشات» الحد الأدنى لأقساط ضم الخدمة، وأتاحت تأجيل قسطين سنويًا.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The pensions authority abolished the minimum instalments for adding service periods and allowed deferring two instalments annually.",
-          "src_en": "Emirates Today"
+          "ar": "تبدأ أوغندا إنتاج النفط الخام في 22 يناير، على أن تكون أول شحنة في أبريل.",
+          "src_ar": "رويترز",
+          "en": "Uganda will start crude oil production on January 22, with the first shipment in April.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قال مدير المجلس الاقتصادي الوطني كيفن هاسيت إن الرئيس الأميركي دونالد ترمب لا يزال يثق في رئيس الاحتياطي الفدرالي كيفن وارش وقدرته على تجنب الإضرار بالاقتصاد الأميركي، وإن ترمب ووارش يتفقان على أن أسعار الفائدة في الولايات المتحدة مرتفعة للغاية.",
+          "ar": "وقّعت شركة إكسل إنرجي اتفاقًا لتزويد مركز بيانات للذكاء الاصطناعي بالطاقة مع شركة حوسبة فائقة الحجم، وستستثمر 8 مليارات دولار.",
+          "src_ar": "رويترز",
+          "en": "Xcel Energy signed an AI data-center power deal with a hyperscaler and will invest $8 billion.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "مدّدت الهند إعفاء واردات القطن من الرسوم الجمركية حتى 30 يونيو 2027، في إطار جهود لزيادة توافر المادة الخام ودعم قطاع المنسوجات، بعدما كان الإعفاء السابق حتى 31 ديسمبر 2026.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "National Economic Council director Kevin Hassett said US President Donald Trump still trusts Federal Reserve chair Kevin Warsh and his ability to avoid harming the US economy, and that Trump and Warsh agree US interest rates are far too high.",
+          "en": "India extended the customs duty exemption on cotton imports until 30 June 2027, as part of efforts to increase raw material availability and support the textiles sector, after the previous exemption ran until 31 December 2026.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال السفير التركي في القاهرة صالح موتلو شن إن أنقرة تستهدف وصول عدد السياح الأتراك إلى مصر إلى مليون سائح خلال 5 سنوات، وإن أكثر من 300 ألف سائح مصري زاروا تركيا في 2026، مع الطموح إلى رفع العدد إلى 500 ألف خلال 5 سنوات.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Turkey's ambassador in Cairo, Salih Mutlu Sen, said Ankara targets one million Turkish tourists visiting Egypt within 5 years, and that more than 300,000 Egyptian tourists visited Turkey in 2026, with an ambition to raise the number to 500,000 within 5 years.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "أصدر الرئيس السوري أحمد الشرع مرسومًا يقضي بتعديل بعض بنود جدول التعرفة الجمركية المتناسقة المعتمد بالمرسوم رقم 110 لعام 2026 وتعديلاته، من حيث التوصيف والترميز ومعدلات الرسوم والشروط التطبيقية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Syrian President Ahmed al-Sharaa issued a decree amending some provisions of the harmonised customs tariff schedule adopted by Decree No. 110 of 2026 and its amendments, in terms of description, coding, duty rates and application conditions.",
+          "src_en": "CNBC Arabia"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "قال محمد عبد الناصر إنه تلقى اهتمامًا من أكثر من نادٍ خلال الفترة الماضية، وإن فرصة للاحتراف في ريال بيتيس الإسباني أُتيحت له.",
+          "src_ar": "في الجول",
+          "en": "Mohamed Abdel Nasser said he had received interest from more than one club recently, and that an opportunity to play professionally for Spain's Real Betis had been available to him.",
+          "src_en": "FilGoal"
         }
       ]
     }
