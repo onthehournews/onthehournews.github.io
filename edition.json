@@ -1,51 +1,39 @@
 {
-  "id": "2026-12-31T08:00",
+  "id": "2026-12-31T09:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "تلقت تل أبيب تحديثات تشير إلى أن واشنطن قد تشن هجوما كبيرا على إيران، فيما قوات الأمن الإسرائيلية في حالة تأهب تحسبا لاتخاذ الرئيس الأمريكي دونالد ترامب قرارا بشأن إيران، بحسب نيويورك تايمز وسي إن إن نقلا عن مصادر ومسؤولين إسرائيليين.",
-          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
-          "en": "Tel Aviv received updates indicating Washington may launch a large attack on Iran, while Israeli security forces are on alert in anticipation of US President Donald Trump taking a decision on Iran, according to the New York Times and CNN citing sources and Israeli officials.",
-          "src_en": "Sky News Arabia Breaking and Al Jazeera"
+          "ar": "يدرس الرئيس الأمريكي دونالد ترامب العودة إلى شن ضربات عسكرية واسعة على إيران في ظل استمرار الهجمات على السفن في مضيق هرمز، وفقا لصحيفة نيويورك تايمز، ولم يتخذ قرارا نهائيا حتى الآن فيما لا يزال حجم أي هجوم محتمل وتوقيته غير واضحين.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US President Donald Trump is considering a return to launching wide military strikes on Iran amid continued attacks on ships in the Strait of Hormuz, according to the New York Times, and has not yet taken a final decision, while the scale and timing of any potential attack remain unclear.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أكدت مصادر استهداف فندق الربوة بمدينة القضارف بخمس مسيرات انقضاضية تابعة لقوات الدعم السريع، أولها أصابت غرفة مصور الجزيرة الطيب حسن مما أدى إلى مقتله.",
-          "src_ar": "الجزيرة",
-          "en": "Sources confirmed that the Rabwa Hotel in the city of Gedaref was targeted by five suicide drones belonging to the Rapid Support Forces, the first of which hit the room of Al Jazeera cameraman Al-Tayeb Hassan, killing him.",
-          "src_en": "Al Jazeera"
+          "ar": "ملأ الدخان مقصورة طائرة تابعة لشركة ساوث ويست إيرلاينز بعد حريق بطارية ليثيوم، ما استدعى استجابة للطوارئ وأسفر عن إصابات طفيفة بين الركاب.",
+          "src_ar": "غلف نيوز",
+          "en": "Smoke filled the cabin of a Southwest Airlines plane after a lithium-battery fire, prompting an emergency response and minor injuries to passengers.",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "دعا الأمين العام للأمم المتحدة إلى وقف الأعمال العدائية وانسحاب إسرائيل من المناطق اللبنانية شمال الخط الأزرق.",
-          "src_ar": "الجزيرة",
-          "en": "The UN Secretary-General called for a cessation of hostilities and Israel's withdrawal from Lebanese areas north of the Blue Line.",
-          "src_en": "Al Jazeera"
+          "ar": "قضت بنما بسجن الرئيس السابق مارتينيلي 10 سنوات في قضية أوديبريشت.",
+          "src_ar": "رويترز",
+          "en": "Panama sentenced former president Martinelli to 10 years in prison in the Odebrecht case.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "ضرب زلزال بقوة 6.1 درجات منطقة جنوب جزيرة جاوة الإندونيسية، بحسب مركز ألماني.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "An earthquake measuring 6.1 struck the area south of Indonesia's Java island, according to a German centre.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "نفى الرئيس البرازيلي لولا دا سيلفا صحة الادعاءات بشأن امتلاك كوبا مسيرات لشن هجمات على مدينتي نيويورك وميامي، قائلا إن كوبا لم تفكر قط في غزو ميامي.",
-          "src_ar": "الجزيرة",
-          "en": "Brazilian President Lula da Silva denied claims that Cuba possesses drones to launch attacks on New York and Miami, saying Cuba never thought of invading Miami.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "تستقبل الإمارات عام 2027 بأمطار ودرجات حرارة قد تنخفض إلى 4 درجات مئوية ورياح تصل سرعتها إلى 55 كيلومترا في الساعة، فيما سجلت أقل درجة حرارة أمس 6.6 درجات مئوية على جبل جيس مع أمطار متفرقة وانخفاض ملحوظ في درجات الحرارة.",
-          "src_ar": "الإمارات اليوم وغلف نيوز",
-          "en": "The UAE will welcome 2027 with rain, temperatures as low as 4 degrees Celsius and winds of up to 55 km/h, while the lowest temperature recorded yesterday was 6.6 degrees Celsius on Jebel Jais, with scattered rain and a notable drop in temperatures.",
-          "src_en": "Emirates Today and Gulf News"
+          "ar": "سجلت شبكة الإمارات الوطنية لرصد الزلازل هزة بقوة 2.4 درجات في غويفات بأبوظبي، وهي الثانية خلال أسبوع في منطقة الظفرة.",
+          "src_ar": "غلف نيوز",
+          "en": "The UAE's National Seismic Network recorded a 2.4-magnitude earthquake in Ghuwaifat, Abu Dhabi, the second tremor in a week in the Al Dhafra region.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -54,22 +42,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "وقع الرئيس الأمريكي دونالد ترامب تشريعا يحظر السيارات الصينية حتى عام 2042 على الأقل، وسيشمل الحظر أيضا الشاحنات الثقيلة والحافلات الصينية بحلول عام 2032، بحسب مسؤول في البيت الأبيض نقلت عنه رويترز.",
-          "src_ar": "سي إن بي سي عربية وسكاي نيوز عربية عاجل",
-          "en": "US President Donald Trump signed legislation banning Chinese cars until at least 2042, and the ban will also include Chinese heavy trucks and buses by 2032, according to a White House official cited by Reuters.",
-          "src_en": "CNBC Arabia and Sky News Arabia Breaking"
+          "ar": "ترفع مصر وارداتها من الغاز المسال إلى 10 شحنات في يناير 2027.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt is raising its liquefied gas imports to 10 shipments in January 2027.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "مددت الصين إعفاء بعض الواردات الكندية من الرسوم الجمركية الإضافية حتى نهاية ديسمبر 2028، وفقا لرويترز.",
+          "ar": "قفز النفط بأكثر من 3.5% بعد تقرير لصحيفة نيويورك تايمز أفاد بأن الرئيس الأمريكي دونالد ترامب يدرس العودة إلى شن ضربات عسكرية واسعة على إيران، إذ ارتفعت العقود الآجلة لخام برنت 3.6% إلى 87.36 دولارا للبرميل، والعقود الآجلة للخام الأمريكي 3.8% إلى 79.29 دولارا للبرميل.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "China extended the exemption of some Canadian imports from additional customs duties until the end of December 2028, according to Reuters.",
+          "en": "Oil jumped by more than 3.5% after a New York Times report said US President Donald Trump is considering a return to launching wide military strikes on Iran, with Brent crude futures rising 3.6% to $87.36 a barrel and US crude futures rising 3.8% to $79.29 a barrel.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "يتجه الذهب لتسجيل أكبر انخفاض سنوي منذ عام 2013، بعدما فقد أكثر من 18% من قيمته خلال عام 2026، وفقا لرويترز.",
-          "src_ar": "سي إن بي سي عربية ورويترز العربية",
-          "en": "Gold is heading for its biggest annual fall since 2013, after losing more than 18% of its value during 2026, according to Reuters.",
-          "src_en": "CNBC Arabia and Reuters Arabic"
+          "ar": "وقع الرئيس الأمريكي دونالد ترامب مرسوما يفرض رسوما جمركية بنسبة 15% على واردات النحاس المكرر اعتبارا من الأول من يناير 2027، على أن ترتفع النسبة إلى 30% بعد عام.",
+          "src_ar": "سي إن بي سي عربية والعربية بزنس",
+          "en": "US President Donald Trump signed a decree imposing 15% tariffs on refined copper imports from 1 January 2027, with the rate set to rise to 30% after a year.",
+          "src_en": "CNBC Arabia and Al Arabiya Business"
+        },
+        {
+          "ar": "حثت شركات الطيران الأمريكية الرئيس دونالد ترامب على عدم فرض رسوم جمركية بنسبة 10% على واردات الطائرات البرازيلية.",
+          "src_ar": "رويترز",
+          "en": "US airlines urged President Donald Trump not to impose 10% tariffs on imports of Brazilian airplanes.",
+          "src_en": "Reuters"
         }
       ]
     }
