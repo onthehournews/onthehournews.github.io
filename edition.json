@@ -1,63 +1,45 @@
 {
-  "id": "2026-12-31T12:00",
+  "id": "2026-12-31T13:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "توقعت هيئة الأرصاد الجوية المصرية طقسا معتدل الحرارة إلى مائل للبرودة نهارا اليوم الخميس على أغلب الأنحاء، وباردا إلى شديد البرودة ليلا وفي الصباح الباكر، مع فرص أمطار خفيفة قد تكون متوسطة على جنوب الصعيد والبحر الأحمر، وخفيفة على السواحل الشمالية وشمال الوجه البحري ومدن القناة وسيناء.",
+          "ar": "حلت مصر أزمة استخدام التطبيقات المصرفية للمواطنين في الخارج.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt resolved the issue of citizens abroad using banking applications.",
+          "src_en": "Asharq Bloomberg Egypt"
+        },
+        {
+          "ar": "تضرب نوة رأس السنة مصر، مع أمطار غزيرة تهدد 8 محافظات.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Meteorological Authority forecast mild to cool weather during the day on Thursday across most areas, cold to very cold at night and early morning, with chances of light, possibly moderate rain in southern Upper Egypt and the Red Sea, and light rain on the northern coasts, northern Delta, Canal cities and Sinai.",
+          "en": "The New Year storm is hitting Egypt, with heavy rain threatening 8 governorates.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قال وزير الخارجية الإيراني عباس عراقجي إن إيران مستعدة للحرب أكثر من أي وقت مضى.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Iranian Foreign Minister Abbas Araghchi said Iran is ready for war more than ever.",
-          "src_en": "Sky News Arabia Breaking"
+          "ar": "قفزت أسعار النفط بنحو 5% مع تصاعد التوترات الجيوسياسية، إذ أفاد تقرير لصحيفة نيويورك تايمز بأن الرئيس الأمريكي دونالد ترامب يدرس العودة إلى شن ضربات عسكرية واسعة على إيران، وارتفعت العقود الآجلة لخام برنت 5.4% إلى 88.62 دولارا للبرميل، والخام الأمريكي 5.5% إلى 82.14 دولارا للبرميل.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Oil prices jumped about 5% amid escalating geopolitical tensions, as a New York Times report said US President Donald Trump is considering returning to wide military strikes on Iran; Brent crude futures rose 5.4% to $88.62 a barrel and US crude 5.5% to $82.14 a barrel.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "عرضت وسائل إعلام رسمية إيرانية مقطع فيديو يهدد بإطلاق النار على الرئيس الأمريكي دونالد ترامب.",
+          "ar": "قال وزير الخارجية الإيراني عباس عراقجي إن طهران لا تلمس جدية من الجانب الأمريكي فيما يتعلق بالمحادثات الرامية إلى إنهاء الحرب، مضيفا أن أي هجوم أمريكي جديد على إيران سيهدد المنطقة بأسرها.",
           "src_ar": "رويترز",
-          "en": "Iranian state media carried a video threatening to shoot US President Donald Trump.",
+          "en": "Iranian Foreign Minister Abbas Araghchi said Tehran sees no seriousness from the US side regarding talks aimed at ending the war, adding that any new US attack on Iran would threaten the entire region.",
           "src_en": "Reuters"
         },
         {
-          "ar": "فرضت دبي غرامات تصل إلى 20 ألف درهم على مخالفات المركبات ذاتية القيادة، بما فيها التشغيل دون ترخيص والتعديلات غير المصرح بها، بموجب لوائح جديدة.",
-          "src_ar": "غلف نيوز",
-          "en": "Dubai imposed fines of up to Dh20,000 for self-driving vehicle violations, including unlicensed operations and unauthorized modifications, under new regulations.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "دخلت هدنة ثانية مدتها يومان بين روسيا وأوكرانيا حيز التنفيذ في وقت مبكر اليوم الخميس، بعد يوم من تبادل للأسرى، وأكدت وزارة الدفاع الروسية التزامها بالاتفاق فيما حذرت كييف من أن موسكو قد تنتهك الهدنة.",
-          "src_ar": "مركز الأخبار",
-          "en": "A second two-day truce between Russia and Ukraine took effect early on Thursday, a day after a prisoner exchange; Russia's defence ministry affirmed its commitment to the agreement while Kyiv warned Moscow might violate the truce.",
-          "src_en": "News Center"
-        },
-        {
-          "ar": "أدانت شبكة الجزيرة الهجوم بمسيرة الذي استهدف فجر اليوم الخميس فندقا كان يقيم فيه فريقها بمدينة القضارف شرقي السودان.",
+          "ar": "قال الناطق باسم وزارة الخارجية السودانية إن مصور الجزيرة الطيب حسن استشهد في القضارف بقصف مسيرة أطلقت من إثيوبيا، معتبرا أن الاستهداف الإجرامي للإعلاميين والصحفيين في السودان هدفه حجب الحقيقة.",
           "src_ar": "الجزيرة",
-          "en": "Al Jazeera Network condemned the drone attack that targeted at dawn on Thursday a hotel housing its team in Gedaref, eastern Sudan.",
+          "en": "The Sudanese Foreign Ministry spokesman said Al Jazeera cameraman Al-Tayeb Hassan was killed in Gedaref by a drone strike launched from Ethiopia, saying the criminal targeting of media workers and journalists in Sudan aims to hide the truth.",
           "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "يُخشى أن يكون ما لا يقل عن خمسة دزينات من الأشخاص مدفونين تحت انهيار جليدي في قرية غوريز بكشمير الهندية.",
-          "src_ar": "رويترز",
-          "en": "At least five dozen people were feared buried under an avalanche in Gurez village in Indian Kashmir.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "ضرب زلزال بقوة 6.1 درجة جنوب جزيرة جاوة الإندونيسية.",
-          "src_ar": "رويترز",
-          "en": "An earthquake of magnitude 6.1 struck south of Indonesia's Java.",
-          "src_en": "Reuters"
         }
       ]
     },
@@ -66,16 +48,40 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تعتزم وزارة البترول والثروة المعدنية المصرية زيادة واردات الغاز الطبيعي المسال إلى 10 شحنات خلال يناير 2027، مقابل 7 شحنات جرى استلامها خلال ديسمبر 2026.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Ministry of Petroleum and Mineral Resources intends to increase liquefied natural gas imports to 10 shipments during January 2027, compared with 7 shipments received during December 2026.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "افتتحت المؤشرات المصرية تعاملات اليوم الخميس على ارتفاع، وسجل المؤشر الثلاثيني مستويات أعلى من 51100 نقطة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Egyptian indices opened Thursday's trading higher, with the EGX30 recording levels above 51,100 points.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قفزت العقود الآجلة للنحاس في بورصة لندن بأكثر من 12% إلى نحو 13,484 دولارا للطن، وارتفع القصدير بنحو 3.68% إلى نحو 40,290 دولارا للطن والزنك بنحو 2.35% إلى نحو 3,709 دولارات للطن، بعد إعلان الرئيس الأمريكي دونالد ترامب تأجيل فرض رسوم جمركية على الواردات الأمريكية من المعادن المكررة.",
+          "ar": "تراجعت صادرات قطر من الغاز المسال بأكثر من 60% في 2026.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "London copper futures jumped more than 12% to about $13,484 a tonne, tin rose about 3.68% to about $40,290 a tonne and zinc about 2.35% to about $3,709 a tonne, after US President Donald Trump announced delaying tariffs on US imports of refined metals.",
+          "en": "Qatar's liquefied natural gas exports fell by more than 60% in 2026.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "تزايدت مكاسب أسعار النفط إلى 5%، وبرنت فوق 88 دولارا للبرميل.",
+          "src_ar": "العربية بزنس",
+          "en": "Oil price gains increased to 5%, with Brent above $88 a barrel.",
+          "src_en": "Al Arabiya Business"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "تقام اليوم مباريات دور الـ16 من كأس مصر، ومنها مواجهة بيراميدز مع البنك الأهلي ومباراة للزمالك.",
+          "src_ar": "في الجول",
+          "en": "Egypt Cup round-of-16 matches are played today, including Pyramids against National Bank and a match for Zamalek.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "ضمت قائمة الترشيحات لكأس أبوظبي الذهبي في نسخته الثانية، المقررة في 7 فبراير المقبل، 106 خيول من 10 دول.",
+          "src_ar": "وام",
+          "en": "The nominations list for the second Abu Dhabi Gold Cup, scheduled for 7 February, includes 106 horses from 10 countries.",
+          "src_en": "WAM"
         }
       ]
     }
