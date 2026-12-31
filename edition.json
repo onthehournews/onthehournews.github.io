@@ -1,39 +1,45 @@
 {
-  "id": "2026-12-31T15:00",
+  "id": "2026-12-31T16:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "لقي شاب ومسنة مصرعهما في انهيار منزل بأسيوط، وهو الثالث خلال أسبوع.",
+          "ar": "بعث الرئيس عبد الفتاح السيسي برقية تهنئة إلى الرئيس الكوبي ميجيل دياز كانيل بيرموديز بمناسبة الاحتفال بذكرى عيد الثورة، موفدا محمد عادل مختار، الأمين برئاسة الجمهورية، إلى سفارة كوبا بالقاهرة للتهنئة بهذه المناسبة.",
           "src_ar": "العربية مصر",
-          "en": "A young man and an elderly woman died in a house collapse in Asyut, the third in a week.",
+          "en": "President Abdel Fattah El-Sisi sent a congratulatory telegram to Cuban President Miguel Diaz-Canel Bermudez on the anniversary of Revolution Day, dispatching Mohamed Adel Mokhtar, Secretary at the Presidency, to the Cuban embassy in Cairo to offer congratulations on the occasion.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعربت وزارة الخارجية القطرية عن إدانة قطر الشديدة لتجدد الاعتداءات الإسرائيلية في ريفي درعا والقنيطرة بسوريا، وعدتها انتهاكا صارخا لسيادة البلاد وسلامة أراضيها وتهديدا خطيرا لأمن المنطقة واستقرارها، داعية المجتمع الدولي إلى التحرك العاجل لإلزام إسرائيل بوقف اعتداءاتها.",
+          "ar": "ذكرت صحيفة معاريف أن بلديتي رامات غان وهرتسليا أعلنتا فتح الملاجئ العامة طوال عطلة نهاية الأسبوع، في ظل تقارير عن احتمال تجدد الضربات الأمريكية على إيران.",
           "src_ar": "الجزيرة",
-          "en": "Qatar's foreign ministry expressed Qatar's strong condemnation of the renewed Israeli attacks in the Daraa and Quneitra countryside in Syria, calling them a flagrant violation of the country's sovereignty and territorial integrity and a grave threat to regional security and stability, and calling on the international community to act urgently to compel Israel to stop its attacks.",
+          "en": "Maariv reported that the municipalities of Ramat Gan and Herzliya announced the opening of public shelters throughout the weekend, amid reports of possible renewed US strikes on Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أدان اتحاد الصحفيين السودانيين بشدة الهجوم بمسيرة على فريق شبكة الجزيرة في فندق الربوة بمدينة القضارف.",
+          "ar": "استقبل سلطان عمان في قصر البركة العامر عضو المجلس الأعلى لدولة الإمارات العربية المتحدة حاكم إمارة رأس الخيمة، مرحبا به في بلده الثاني سلطنة عمان ومعربا عن سروره بهذه الزيارة.",
+          "src_ar": "مركز الأخبار",
+          "en": "The Sultan of Oman received at Al Baraka Palace the member of the UAE Supreme Council and Ruler of Ras Al Khaimah, welcoming him to his second country, the Sultanate of Oman, and expressing his pleasure at the visit.",
+          "src_en": "News Center"
+        },
+        {
+          "ar": "قال مكتب الأمم المتحدة لحقوق الإنسان في فلسطين إن الهجمات الإسرائيلية الموثقة في غزة قد تشكل جرائم حرب، مضيفا أنه وثق حتى نهاية ديسمبر نمطا من هجمات إسرائيل في غزة استهدف مدنيين، وأن الغارات على غزة اشتدت في النصف الثاني من ديسمبر وأصابت خيام نازحين.",
           "src_ar": "الجزيرة",
-          "en": "The Sudanese Journalists Union strongly condemned the drone attack on the Al Jazeera team at Al-Rabwa Hotel in Gedaref.",
+          "en": "The UN Human Rights Office in Palestine said documented Israeli attacks in Gaza may constitute war crimes, adding that it had documented through the end of December a pattern of Israeli attacks in Gaza targeting civilians, and that raids on Gaza intensified in the second half of December and hit displaced people's tents.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلن برنامج نافس أن 194 ألف مواطن استفادوا من برامج الدعم خلال 2026، وأن النساء يشكلن 75%.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The Nafis programme announced that 194,000 citizens benefited from support programmes during 2026, and that women account for 75%.",
-          "src_en": "Emirates Today"
+          "ar": "لقي 28 شخصا مصرعهم وأنقذ 36 آخرون وفقا لحصيلة أولية لمصادر محلية، فيما لا يزال 63 شخصا في عداد المفقودين، وأجلت طائرة هندية عشرات الأشخاص إثر انهيار ثلجي في وادي غوريز بمنطقة سونارواين في جامو وكشمير.",
+          "src_ar": "الجزيرة",
+          "en": "Twenty-eight people were killed and 36 others rescued according to a preliminary toll from local sources, while 63 people remain missing, and an Indian aircraft evacuated dozens of people after an avalanche in the Gurez Valley in the Sonarwain area of Jammu and Kashmir.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -42,28 +48,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "واصلت أسعار النفط مسارها الصعودي في آخر جلسات 2026 بعد تقارير بأن الرئيس الأميركي دونالد ترامب يدرس شن ضربات عسكرية على إيران، إذ ارتفعت العقود الآجلة لخام برنت 5.9% إلى 89.30 دولار للبرميل، وقفزت العقود الآجلة للخام الأميركي 5.9% مسجلة 80.87 دولار للبرميل.",
-          "src_ar": "سي إن بي سي عربية وسكاي نيوز عربية والعربية بزنس",
-          "en": "Oil prices continued rising in the last sessions of 2026 after reports that US President Donald Trump is considering military strikes on Iran, with Brent futures up 5.9% to $89.30 a barrel and US crude futures jumping 5.9% to $80.87 a barrel.",
-          "src_en": "CNBC Arabia, Sky News Arabia and Al Arabiya Business"
-        },
-        {
-          "ar": "تابع رئيس مجلس الوزراء مصطفى مدبولي مع وزير البترول والثروة المعدنية كريم بدوي جهود زيادة الإنتاج المحلي من البترول والغاز الطبيعي، حيث تستهدف الوزارة تنفيذ نحو 95 عملية تكسير هيدروليكي خلال النصف الأول من 2027، بواقع 82 عملية لآبار النفط الخام و13 لآبار الغاز الطبيعي.",
-          "src_ar": "العربية مصر",
-          "en": "Prime Minister Mostafa Madbouly followed up with Petroleum and Mineral Resources Minister Karim Badawi on efforts to increase local oil and natural gas production, with the ministry targeting about 95 hydraulic fracturing operations in the first half of 2027, comprising 82 for crude oil wells and 13 for natural gas wells.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "زادت صادرات مصر الرقمية 17.1% خلال 2026 إلى 8.67 مليار دولار، وجرى تصنيع 12 مليون هاتف محمول محليا لتغطية أكثر من 80% من حجم الاستهلاك خلال 2026، فيما بلغت صادرات قطاع التعهيد وحده نحو 6 مليارات دولار خلال العام.",
-          "src_ar": "الشرق بلومبرج مصر",
-          "en": "Egypt's digital exports rose 17.1% during 2026 to $8.67 billion, and 12 million mobile phones were manufactured locally, covering more than 80% of consumption during 2026, while outsourcing sector exports alone reached about $6 billion during the year.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "أبقى المركزي التونسي على معدل الفائدة المديرية دون تغيير عند 7%، وقرر رفع نسبة الاحتياطي الإجباري المفروض على البنوك من 3% إلى 10%.",
+          "ar": "أغلقت الأسواق الإماراتية على ارتفاع في آخر جلسات 2026، وسجل مؤشر سوق دبي 6949 نقطة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Tunisia's central bank kept its key interest rate unchanged at 7% and decided to raise the mandatory reserve ratio imposed on banks from 3% to 10%.",
+          "en": "UAE markets closed higher in the last sessions of 2026, with the Dubai market index recording 6,949 points.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "حذرت جهة تنظيمية إماراتية المستثمرين من ثمانية كيانات غير مرخصة، من بينها كيانان في دبي، للحماية من الأنشطة المالية غير المصرح بها.",
+          "src_ar": "جلف نيوز",
+          "en": "A UAE regulator warned investors against eight unlicensed entities, including two in Dubai, to protect against unauthorised financial activities.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "وقع الرئيس الأمريكي دونالد ترمب حزمة قرارات تجارية تضمنت رسوما على النحاس المكرر، مما رفع أسعاره 17% وسط انتقادات حادة من بيجين.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump signed a package of trade decisions that included tariffs on refined copper, raising its prices by 17% amid sharp criticism from Beijing.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قال أسامة حسني مطمئنا الجمهور على الحالة الصحية لمحمود الخطيب إنه نقل من الرعاية المركزة إلى غرفة عادية وحالته مستقرة.",
+          "ar": "ذكرت صحيفة آس الإسبانية أن تيبو كورتوا، حارس مرمى ريال مدريد، تعرض لإصابة في الكاحل الأيمن خلال مران اليوم إثر ارتكاز خاطئ على قدمه اليمنى، وغادر المران وهو يعاني من العرج ويواجه صعوبة في تحميل وزن جسمه.",
           "src_ar": "في الجول",
-          "en": "Osama Hosny, reassuring fans about Mahmoud El Khatib's health, said he had been moved from intensive care to a normal room and his condition is stable.",
+          "en": "Spanish newspaper AS reported that Real Madrid goalkeeper Thibaut Courtois suffered a right ankle injury during today's training after landing awkwardly on his right foot, and left training limping and struggling to bear his body weight.",
           "src_en": "FilGoal"
         },
         {
-          "ar": "قال مصدر من الأهلي إن ما يتردد عن طلب سيلتا فيجو الإسباني التعاقد مع منصف بقرار غير صحيح.",
-          "src_ar": "في الجول",
-          "en": "An Al Ahly source said reports that Spain's Celta Vigo had requested to sign Moncef Bakrar are incorrect.",
-          "src_en": "FilGoal"
+          "ar": "أعلن ميدلزبره انتقال مهاجمه الدولي السلوفاكي دافيد ستريليتس إلى فكتوريا بلزن التشيكي اعتبارا من منتصف يناير.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Middlesbrough announced the transfer of its Slovak international striker David Strelec to Czech side Viktoria Plzen effective from mid-January.",
+          "src_en": "beIN Sports"
         }
       ]
     }
