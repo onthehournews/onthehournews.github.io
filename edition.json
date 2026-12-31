@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-31T07:00",
+  "id": "2026-12-31T08:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "يدرس الرئيس الأمريكي دونالد ترامب بجدية توجيه ضربات جديدة على إيران، واستهداف مواقع جبل الفأس في إيران ضمن الأمور التي يدرسها بجدية، بحسب شبكة سي إن إن نقلا عن مسؤولين.",
+          "ar": "تلقت تل أبيب تحديثات تشير إلى أن واشنطن قد تشن هجوما كبيرا على إيران، فيما قوات الأمن الإسرائيلية في حالة تأهب تحسبا لاتخاذ الرئيس الأمريكي دونالد ترامب قرارا بشأن إيران، بحسب نيويورك تايمز وسي إن إن نقلا عن مصادر ومسؤولين إسرائيليين.",
+          "src_ar": "سكاي نيوز عربية عاجل والجزيرة",
+          "en": "Tel Aviv received updates indicating Washington may launch a large attack on Iran, while Israeli security forces are on alert in anticipation of US President Donald Trump taking a decision on Iran, according to the New York Times and CNN citing sources and Israeli officials.",
+          "src_en": "Sky News Arabia Breaking and Al Jazeera"
+        },
+        {
+          "ar": "أكدت مصادر استهداف فندق الربوة بمدينة القضارف بخمس مسيرات انقضاضية تابعة لقوات الدعم السريع، أولها أصابت غرفة مصور الجزيرة الطيب حسن مما أدى إلى مقتله.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump is seriously considering launching new strikes on Iran, and targeting Pickaxe Mountain sites in Iran is among the matters he is seriously considering, according to CNN citing officials.",
+          "en": "Sources confirmed that the Rabwa Hotel in the city of Gedaref was targeted by five suicide drones belonging to the Rapid Support Forces, the first of which hit the room of Al Jazeera cameraman Al-Tayeb Hassan, killing him.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أصدر الرئيس الأمريكي دونالد ترامب أمرا تنفيذيا يحظر التحويلات المالية إلى الصومال من الولايات المتحدة أو عبرها، بحسب البيت الأبيض.",
-          "src_ar": "رويترز العربية وسي إن بي سي عربية وسكاي نيوز عربية عاجل",
-          "en": "US President Donald Trump issued an executive order banning money transfers to Somalia from or through the United States, according to the White House.",
-          "src_en": "Reuters Arabic, CNBC Arabia and Sky News Arabia Breaking"
-        },
-        {
-          "ar": "أعلن مسؤولون في مدينة نيويورك تشديد إجراءات مكافحة الإرهاب تزامنا مع احتفالات ليلة رأس السنة في تايمز سكوير، مع توقعات بتجمع مئات الآلاف في منطقة ميدتاون مانهاتن.",
-          "src_ar": "رويترز العربية",
-          "en": "Officials in New York City announced tightened counter-terrorism measures coinciding with New Year's Eve celebrations in Times Square, with hundreds of thousands expected to gather in the Midtown Manhattan area.",
-          "src_en": "Reuters Arabic"
-        },
-        {
-          "ar": "أعلن نقيب الصحفيين السودانيين عبدالمنعم أبو إدريس ارتفاع عدد الصحفيين الذين قتلوا في الحرب إلى 35 صحفيا عقب مقتل مصور الجزيرة الطيب حسن.",
+          "ar": "دعا الأمين العام للأمم المتحدة إلى وقف الأعمال العدائية وانسحاب إسرائيل من المناطق اللبنانية شمال الخط الأزرق.",
           "src_ar": "الجزيرة",
-          "en": "Sudanese Journalists Syndicate head Abdel Moneim Abu Idris announced that the number of journalists killed in the war had risen to 35 following the killing of Al Jazeera cameraman Al-Tayeb Hassan.",
+          "en": "The UN Secretary-General called for a cessation of hostilities and Israel's withdrawal from Lebanese areas north of the Blue Line.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال مصدر بالجيش السوداني إن الجيش شرع في إجراء تحقيقات حول استهداف قوات الدعم السريع لفندق الربوة بمدينة القضارف، وإن هناك مؤشرات على أن فريق الجزيرة كان مستهدفا.",
+          "ar": "ضرب زلزال بقوة 6.1 درجات منطقة جنوب جزيرة جاوة الإندونيسية، بحسب مركز ألماني.",
+          "src_ar": "سكاي نيوز عربية عاجل",
+          "en": "An earthquake measuring 6.1 struck the area south of Indonesia's Java island, according to a German centre.",
+          "src_en": "Sky News Arabia Breaking"
+        },
+        {
+          "ar": "نفى الرئيس البرازيلي لولا دا سيلفا صحة الادعاءات بشأن امتلاك كوبا مسيرات لشن هجمات على مدينتي نيويورك وميامي، قائلا إن كوبا لم تفكر قط في غزو ميامي.",
           "src_ar": "الجزيرة",
-          "en": "A Sudanese army source said the army had begun investigations into the Rapid Support Forces' targeting of the Rabwa Hotel in the city of Gedaref, and that there were indications the Al Jazeera team was targeted.",
+          "en": "Brazilian President Lula da Silva denied claims that Cuba possesses drones to launch attacks on New York and Miami, saying Cuba never thought of invading Miami.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "تستقبل الإمارات عام 2027 بأمطار ودرجات حرارة قد تنخفض إلى 4 درجات مئوية ورياح تصل سرعتها إلى 55 كيلومترا في الساعة، فيما سجلت أقل درجة حرارة أمس 6.6 درجات مئوية على جبل جيس مع أمطار متفرقة وانخفاض ملحوظ في درجات الحرارة.",
+          "src_ar": "الإمارات اليوم وغلف نيوز",
+          "en": "The UAE will welcome 2027 with rain, temperatures as low as 4 degrees Celsius and winds of up to 55 km/h, while the lowest temperature recorded yesterday was 6.6 degrees Celsius on Jebel Jais, with scattered rain and a notable drop in temperatures.",
+          "src_en": "Emirates Today and Gulf News"
         }
       ]
     },
@@ -48,10 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "كشفت وكالة الأمن القومي الأميركية عن خوارزميات تشفير معرضة لهجمات مدعومة بالذكاء الاصطناعي.",
+          "ar": "وقع الرئيس الأمريكي دونالد ترامب تشريعا يحظر السيارات الصينية حتى عام 2042 على الأقل، وسيشمل الحظر أيضا الشاحنات الثقيلة والحافلات الصينية بحلول عام 2032، بحسب مسؤول في البيت الأبيض نقلت عنه رويترز.",
+          "src_ar": "سي إن بي سي عربية وسكاي نيوز عربية عاجل",
+          "en": "US President Donald Trump signed legislation banning Chinese cars until at least 2042, and the ban will also include Chinese heavy trucks and buses by 2032, according to a White House official cited by Reuters.",
+          "src_en": "CNBC Arabia and Sky News Arabia Breaking"
+        },
+        {
+          "ar": "مددت الصين إعفاء بعض الواردات الكندية من الرسوم الجمركية الإضافية حتى نهاية ديسمبر 2028، وفقا لرويترز.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The US National Security Agency revealed encryption algorithms vulnerable to AI-powered attacks.",
+          "en": "China extended the exemption of some Canadian imports from additional customs duties until the end of December 2028, according to Reuters.",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "يتجه الذهب لتسجيل أكبر انخفاض سنوي منذ عام 2013، بعدما فقد أكثر من 18% من قيمته خلال عام 2026، وفقا لرويترز.",
+          "src_ar": "سي إن بي سي عربية ورويترز العربية",
+          "en": "Gold is heading for its biggest annual fall since 2013, after losing more than 18% of its value during 2026, according to Reuters.",
+          "src_en": "CNBC Arabia and Reuters Arabic"
         }
       ]
     }
