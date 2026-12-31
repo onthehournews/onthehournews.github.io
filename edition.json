@@ -1,45 +1,51 @@
 {
-  "id": "2026-12-31T20:00",
+  "id": "2026-12-31T21:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلن المتحدث العسكري مواصلة إدارة التجنيد والتعبئة بالقوات المسلحة جهودها لتقديم التيسيرات لأبناء المناطق النائية والحدودية، من خلال دفع لجان تجنيدية وقضائية إلى حلايب وشلاتين وأبو رماد ووادي العلاقي، لتسوية المواقف التجنيدية وتسليم شهادات المعاملة بالمجان.",
-          "src_ar": "العربية مصر",
-          "en": "The military spokesman announced that the Armed Forces' Recruitment and Mobilisation Administration is continuing its efforts to provide facilitations for people in remote and border areas, by dispatching recruitment and judicial committees to Halayeb, Shalateen, Abu Ramad and Wadi El Allaqi to settle recruitment status and hand over treatment certificates free of charge.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "هنّأ الرئيس المصري عبد الفتاح السيسي الشعب المصري وكافة الشعوب المحبة للسلام بمناسبة حلول العام الميلادي الجديد 2027.",
+          "src_ar": "رئاسة جمهورية مصر العربية",
+          "en": "Egyptian President Abdel Fattah El-Sisi congratulated the Egyptian people and all peace-loving peoples on the advent of the new Gregorian year 2027.",
+          "src_en": "Egyptian Presidency"
         },
         {
-          "ar": "قالت القيادة المركزية الأمريكية إنها نسقت مع وكالات حكومية وتجارية لمصادرة أصول بعملات رقمية لإيران بقيمة 475 مليون دولار.",
-          "src_ar": "الجزيرة والعربية بزنس",
-          "en": "US Central Command said it coordinated with government and commercial agencies to seize Iranian crypto assets worth 475 million dollars.",
-          "src_en": "Al Jazeera and Al Arabiya Business"
-        },
-        {
-          "ar": "زار مطر الطاير، المدير العام ورئيس مجلس المديرين في هيئة الطرق والمواصلات بدبي، مركز التحكم الموحّد واطّلع على استعدادات الهيئة لإدارة الحركة المرورية وأنظمة النقل خلال احتفالات رأس السنة الميلادية 2027، وعلى جاهزية فرق العمل لتنفيذ الخطط التشغيلية المعتمدة.",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Mattar Al Tayer, Director General and Chairman of the Board of Executive Directors of Dubai's Roads and Transport Authority, visited the unified control centre and reviewed the authority's preparations to manage traffic and transport systems during the 2027 New Year celebrations, and work teams' readiness to implement the approved operational plans.",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "أعربت الخارجية الصومالية عن استيائها إزاء الأمر التنفيذي الأمريكي الذي يحظر التحويلات المالية للصومال، وحثت الولايات المتحدة على إعادة النظر في قرار حظر التحويلات المالية وبدء مشاورات فورية.",
+          "ar": "قال المتحدث باسم الجيش الإيراني إن الحرب المحدودة تُعد من بين الحسابات الخاطئة للعدو ولن تقبل بها إيران، مؤكدًا أن بلاده ستواجه أي عدوان برد فوري وغير محدود، وأنها من سيحدد النطاق الزمني والجغرافي للحرب.",
           "src_ar": "الجزيرة",
-          "en": "Somalia's Foreign Ministry expressed dismay at the US executive order banning money transfers to Somalia, and urged the United States to reconsider the remittance ban decision and start immediate consultations.",
+          "en": "The Iranian army spokesman said a limited war is among the enemy's miscalculations and Iran will not accept it, stressing his country will face any aggression with an immediate and unlimited response, and that it will determine the war's time and geographic scope.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال شاهد من رويترز إن مركبات عسكرية مسلحة وجنودًا شوهدوا متمركزين في عدة مواقع استراتيجية بأنحاء العاصمة الكوبية هافانا يوم الخميس، مع تعزيز الجيش وجوده العسكري عقب هجوم أمريكي يوم الاثنين.",
-          "src_ar": "رويترز العربية",
-          "en": "A Reuters witness said armed military vehicles and soldiers were seen stationed at several strategic locations across the Cuban capital Havana on Thursday, as the army reinforced its military presence following a US attack on Monday.",
-          "src_en": "Reuters Arabic"
+          "ar": "نجحت وساطة إماراتية أميركية جديدة بين روسيا وأوكرانيا في إطلاق 700 أسير لليوم الثاني على التوالي.",
+          "src_ar": "الإمارات اليوم وسكاي نيوز عربية",
+          "en": "A new Emirati-American mediation between Russia and Ukraine succeeded in releasing 700 prisoners for the second consecutive day.",
+          "src_en": "Emirates Today and Sky News Arabia"
+        },
+        {
+          "ar": "استقبل سلطان عُمان حاكم رأس الخيمة في قصر البركة العامر بمسقط، خلال زيارة أخوية إلى السلطنة، حيث نقل سموّه تحيات رئيس الدولة إلى جلالته.",
+          "src_ar": "وكالة أنباء الإمارات (وام)",
+          "en": "The Sultan of Oman received the Ruler of Ras Al Khaimah at Al Baraka Palace in Muscat, during a fraternal visit to the Sultanate, where His Highness conveyed the UAE President's greetings to His Majesty.",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "قال مكتب الإعلام الحكومي بغزة إن 1.4 مليون نازح يستقبلون العام بخيام متهالكة ومراكز تفتقر لأدنى مقومات العيش الكريم.",
+          "src_ar": "الجزيرة",
+          "en": "Gaza's Government Media Office said 1.4 million displaced people are receiving the new year in dilapidated tents and centres lacking the minimum requirements for a dignified life.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قطع مناصرو حزب الله الطريق عند مستديرة الطيونة في بيروت.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Hezbollah supporters blocked the road at the Tayouneh roundabout in Beirut.",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -48,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجل المستثمرون الأجانب والعرب صافي شراء بقيمة 5.42 مليار دولار في أذون الخزانة المحلية المصرية بالسوق الثانوية خلال تعاملات ديسمبر الجاري، وفقًا للتقرير الشهري للبورصة، وارتفع الجنيه بنحو 1.1% إلى 53.36 مقابل الدولار، وبنحو 2% خلال ديسمبر.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Foreign and Arab investors recorded net purchases of 5.42 billion dollars in Egyptian local treasury bills in the secondary market during December trading, according to the stock exchange's monthly report, and the pound rose about 1.1% to 53.36 against the dollar, and about 2% during December.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "كشفت بيانات البنك المركزي المصري عن زيادة المعروض النقدي (ن2) بنسبة 18.18% على أساس سنوي في نوفمبر، ليرتفع المعروض النقدي إلى 16.37 تريليون جنيه (305.75 مليار دولار)، مقابل 13.85 تريليون جنيه (258.69 مليار دولار) في نوفمبر 2025.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Central Bank of Egypt data showed money supply (M2) increased 18.18% year on year in November, with money supply rising to 16.37 trillion pounds (305.75 billion dollars), compared with 13.85 trillion pounds (258.69 billion dollars) in November 2025.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أتمت السعودية ترتيب قرض دولي مجمع بقيمة 5.3 مليار دولار.",
+          "ar": "قفزت صادرات مصر الرقمية بأكثر من 17% في عام 2026.",
           "src_ar": "العربية بزنس",
-          "en": "Saudi Arabia completed arranging an international syndicated loan worth 5.3 billion dollars.",
+          "en": "Egypt's digital exports jumped by more than 17% in 2026.",
           "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "بلغ أسطول طيران الاتحاد 150 طائرة مع تسلّم أحدث طائرة إيرباص A350.",
+          "src_ar": "غلف نيوز",
+          "en": "Etihad Airways' fleet reached 150 aircraft with the delivery of its latest Airbus A350.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "ودّع الزمالك كأس مصر من دور الـ16 بخسارته أمام الشرقية إنبي بهدف دون رد، للمرة الثانية، بعدما خسر الموسم الماضي أمام سيراميكا كليوباترا.",
-          "src_ar": "في الجول والعربية مصر",
-          "en": "Zamalek exited the Egypt Cup in the round of 16 with a 1-0 loss to Al Sharqia ENPPI, for the second time, after losing last season to Ceramica Cleopatra.",
-          "src_en": "FilGoal and Al Arabiya Egypt"
+          "ar": "شهدت قناة السويس أول عبور سباحي موثق بين قارتي آسيا وأفريقيا، بمشاركة السباحة السعودية الدكتورة مريم صالح بن لادن، التي قطعت مسافة 7.3 كيلومترات عبر المجرى الملاحي للقناة في 3 ساعات متواصلة، في فعالية نظمها النادي العام التابع لهيئة قناة السويس.",
+          "src_ar": "العربية مصر",
+          "en": "The Suez Canal witnessed the first documented swimming crossing between Asia and Africa, by Saudi swimmer Dr Maryam Saleh bin Laden, who covered 7.3 kilometres across the canal's navigation channel in 3 continuous hours, in an event organised by the Suez Canal Authority's general club.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "ضمن هدف أحمد عبد القادر لبيراميدز مقعدًا في دور الـ8 بكأس مصر، ليضرب بيراميدز موعدًا مع المصري في دور الـ8.",
+          "ar": "قال سيف الخشاب بعد هدفه في شباك الزمالك إن الفوز أهم بالنسبة له من هدفه.",
           "src_ar": "في الجول",
-          "en": "Ahmed Abdel Kader's goal secured Pyramids a place in the Egypt Cup quarter-finals, setting up a meeting with Al Masry in the last eight.",
+          "en": "Seif El Khashab said after his goal against Zamalek that the win matters more to him than his goal.",
           "src_en": "FilGoal"
         }
       ]
