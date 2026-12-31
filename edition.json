@@ -1,38 +1,44 @@
 {
-  "id": "2027-01-01T00:00",
+  "id": "2027-01-01T01:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال التلفزيون الإيراني إنه جرى إحباط وتفكيك شبكة توزيع أسلحة تابعة للموساد قبل تنفيذ مهمة نقل وتوزيع أسلحة داخل البلاد.",
+          "ar": "وقّعت مصر وفرنسا، يوم الخميس 31 ديسمبر 2026، اتفاقًا للإعفاء المتبادل من تأشيرات الإقامة قصيرة الأجل لحاملي جوازات السفر الدبلوماسية، تنفيذًا لإعلان النوايا للتعاون في مجال الهجرة الموقّع بين البلدين في 6 يوليو 2026.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt and France signed on Thursday 31 December 2026 an agreement on mutual exemption from short-stay residence visas for holders of diplomatic passports, implementing the declaration of intent on migration cooperation signed by the two countries on 6 July 2026.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قال الديوان الأميري في قطر إن أمير البلاد الشيخ تميم بن حمد آل ثاني ناقش في اتصال هاتفي يوم الخميس مع الرئيس الأميركي دونالد ترمب الجهود الدبلوماسية الرامية إلى خفض التوتر ومنع توسع الصراع الإقليمي وضمان حرية الملاحة البحرية، وتناولا أوضاع غزة وسوريا.",
+          "src_ar": "رويترز والجزيرة",
+          "en": "Qatar's Amiri Diwan said Emir Sheikh Tamim bin Hamad Al Thani discussed by phone on Thursday with US President Donald Trump diplomatic efforts to reduce tension, prevent the regional conflict from expanding and ensure freedom of maritime navigation, and they addressed the situations in Gaza and Syria.",
+          "src_en": "Reuters and Al Jazeera"
+        },
+        {
+          "ar": "قال المتحدث باسم وزارة الخارجية الإيرانية إن بلاده تشعر بأسف بالغ لأنها وجدت نفسها في مواجهة دول مجاورة لكنها دافعت عن نفسها، وإنها تعتزم عقد اجتماع متعدد الأطراف مع دول المنطقة خلال الأيام المقبلة.",
           "src_ar": "الجزيرة",
-          "en": "Iranian television said a Mossad weapons-distribution network was thwarted and dismantled before carrying out a mission to transfer and distribute weapons inside the country.",
+          "en": "Iran's Foreign Ministry spokesman said his country deeply regretted finding itself in confrontation with neighbouring countries but had defended itself, and that it intended to hold a multilateral meeting with regional countries in the coming days.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال زعيم حزب الصهيونية الدينية ووزير المالية الإسرائيلي السابق بتسلئيل سموتريتش إن شن هجوم على إيران أمر ضروري لبقاء إسرائيل وأمنها، وإن حزبه سيقدم دعمه الكامل له.",
-          "src_ar": "الجزيرة",
-          "en": "Religious Zionism leader and former Israeli finance minister Bezalel Smotrich said launching an attack on Iran is necessary for Israel's survival and security, and that his party would give it full support.",
-          "src_en": "Al Jazeera"
+          "ar": "قال أكبر قائد عسكري في أوكرانيا إن بلاده استعادت في 2026 أكبر مساحة من الأراضي التي احتلتها روسيا خلال أربع سنوات، فيما تباهت كييف بفشل موسكو في إحراز تقدم في ساحة المعركة هذا العام.",
+          "src_ar": "رويترز",
+          "en": "Ukraine's top military commander said his country regained in 2026 the largest area of land occupied by Russia in four years, as Kyiv boasted of Moscow's failure to make battlefield progress this year.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إنه تلقى إفادة حول معلومات استخباراتية إسرائيلية تشير إلى أن مسيّرات كوبية قد تستهدف منزله في فلوريدا.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "US President Donald Trump said he had been briefed on Israeli intelligence indicating Cuban drones could target his Florida home.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "حذّر المتحدث باسم الأمين العام للأمم المتحدة من تصاعد الهجمات الإسرائيلية على قطاع غزة والقيود المفروضة على دخول المساعدات.",
+          "ar": "قالت النيابة العامة الفرنسية إنها تشتبه في وقوف شخص واحد وراء هجمات سيبرانية استهدفت الجمعية الوطنية والسجل العقاري ووكالة إصدار الوثائق الرسمية.",
           "src_ar": "الجزيرة",
-          "en": "The UN Secretary-General's spokesman warned of escalating Israeli attacks on the Gaza Strip and restrictions on aid entry.",
+          "en": "The French public prosecutor's office said it suspected one person was behind cyberattacks targeting the National Assembly, the land registry and the agency that issues official documents.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -42,46 +48,34 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قرر وزير المالية المصري أحمد كجوك مد فترة تقديم إقرارات الضريبة العقارية لمدة 3 أشهر إضافية، حتى 31 مارس 2027 بدلًا من 31 ديسمبر 2026.",
+          "ar": "سجّلت تدفقات الأموال الساخنة في مصر 18.3 مليار دولار خلال 2026.",
           "src_ar": "العربية مصر",
-          "en": "Egyptian Finance Minister Ahmed Kouchouk decided to extend the real-estate tax declaration filing period by an additional 3 months, until 31 March 2027 instead of 31 December 2026.",
+          "en": "Hot-money flows into Egypt recorded $18.3 billion during 2026.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "قالت القيادة المركزية الأميركية إنها صادرت، بالتنسيق مع وكالات حكومية وشركاء من القطاع الخاص، أصولًا من العملات المشفرة بقيمة تقارب 475 مليون دولار مرتبطة بإيران، بعد تجميد 350 مليون دولار من العملات المشفرة الإيرانية في أكتوبر.",
+          "ar": "سجّلت أسعار النفط أكبر مكاسب سنوية منذ عام 2021، وارتفعت العقود الآجلة لخام برنت بنحو 48% في 2026، والعقود الآجلة للخام الأميركي بنحو 41% في 2026.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "US Central Command said it seized, in coordination with government agencies and private-sector partners, cryptocurrency assets worth nearly $475 million linked to Iran, after $350 million in Iranian cryptocurrency was frozen in October.",
+          "en": "Oil prices recorded their biggest annual gains since 2021, with Brent crude futures rising by about 48% in 2026 and US crude futures by about 41% in 2026.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "ارتفعت العقود الآجلة لخام برنت 6.01 دولار، أو 7.13%، لتبلغ عند التسوية 90.33 دولار للبرميل، بعد تقرير لصحيفة نيويورك تايمز أفاد بأن الرئيس الأميركي دونالد ترمب يبحث شن جولة جديدة من الهجمات على إيران.",
+          "ar": "ألغت «المعاشات» الحد الأدنى لأقساط ضم الخدمة، وأتاحت تأجيل قسطين سنويًا.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The pensions authority abolished the minimum instalments for adding service periods and allowed deferring two instalments annually.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "قال مدير المجلس الاقتصادي الوطني كيفن هاسيت إن الرئيس الأميركي دونالد ترمب لا يزال يثق في رئيس الاحتياطي الفدرالي كيفن وارش وقدرته على تجنب الإضرار بالاقتصاد الأميركي، وإن ترمب ووارش يتفقان على أن أسعار الفائدة في الولايات المتحدة مرتفعة للغاية.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Brent crude futures rose $6.01, or 7.13%, to settle at $90.33 a barrel, after a New York Times report said US President Donald Trump was considering a new round of attacks on Iran.",
+          "en": "National Economic Council director Kevin Hassett said US President Donald Trump still trusts Federal Reserve chair Kevin Warsh and his ability to avoid harming the US economy, and that Trump and Warsh agree US interest rates are far too high.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "انخفضت أسعار الجازولين والديزل في الإمارات.",
-          "src_ar": "وام",
-          "en": "Gasoline and diesel prices fell in the UAE.",
-          "src_en": "WAM"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "قرر نادي الزمالك عودة بدر حامد لتولي رئاسة قطاعات الكرة بالنادي.",
-          "src_ar": "في الجول",
-          "en": "Zamalek decided on the return of Badr Hamed to head the club's football sectors.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "تعرض حارس مرمى ريال مدريد تيبو كورتوا لإصابة في الكاحل خلال التدريبات قبل استضافة خيتافي في دوري الدرجة الأولى الإسباني يوم الأحد.",
-          "src_ar": "رويترز",
-          "en": "Real Madrid goalkeeper Thibaut Courtois suffered an ankle injury in training before hosting Getafe in La Liga on Sunday.",
-          "src_en": "Reuters"
+          "ar": "قال السفير التركي في القاهرة صالح موتلو شن إن أنقرة تستهدف وصول عدد السياح الأتراك إلى مصر إلى مليون سائح خلال 5 سنوات، وإن أكثر من 300 ألف سائح مصري زاروا تركيا في 2026، مع الطموح إلى رفع العدد إلى 500 ألف خلال 5 سنوات.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Turkey's ambassador in Cairo, Salih Mutlu Sen, said Ankara targets one million Turkish tourists visiting Egypt within 5 years, and that more than 300,000 Egyptian tourists visited Turkey in 2026, with an ambition to raise the number to 500,000 within 5 years.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     }
