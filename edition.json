@@ -1,50 +1,50 @@
 {
-  "id": "2026-12-31T22:00",
+  "id": "2026-12-31T23:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أدانت مصر الاعتداءات الإسرائيلية على عدد من المناطق في ريفي درعا والقنيطرة بسوريا، والتي أسفرت عن إصابة عدد من المدنيين واعتقال آخرين، وأكدت الخارجية المصرية رفض مصر الكامل للانتهاكات الإسرائيلية المتكررة للأراضي السورية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt condemned the Israeli attacks on a number of areas in the Daraa and Quneitra countrysides in Syria, which injured a number of civilians and led to the arrest of others, and Egypt's foreign ministry stressed Egypt's complete rejection of the repeated Israeli violations of Syrian territory.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "قال الرئيس الأميركي دونالد ترمب للقناة 12 الإسرائيلية إنه لم يقرر بعد بشأن استئناف الضربات الواسعة على إيران.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump told Israel's Channel 12 he has not yet decided on resuming wide-scale strikes on Iran.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "استقبل الهلال الأحمر المصري الدفعة رقم 118 من المرضى والمصابين الفلسطينيين القادمين عبر معبر رفح البري لتلقي الرعاية الطبية، ورافق المتعافين خلال مغادرتهم وعودتهم إلى قطاع غزة عقب انتهاء رحلتهم العلاجية.",
-          "src_ar": "العربية مصر",
-          "en": "The Egyptian Red Crescent received the 118th batch of Palestinian patients and wounded arriving through the Rafah land crossing to receive medical care, and accompanied those who had recovered as they left and returned to the Gaza Strip after completing their treatment.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أعلنت سلطات دبي إغلاقًا مروريًا مؤقتًا في شارع الشيخ محمد بن راشد، ودعت السائقين إلى استخدام طرق بديلة واتباع التعليمات المرورية.",
+          "ar": "سهّلت الإمارات تبادل 700 أسير بين روسيا وأوكرانيا، في إطار دورها وسيطًا موثوقًا في دعم السلام والحلول الإنسانية.",
           "src_ar": "غلف نيوز",
-          "en": "Dubai authorities announced a temporary traffic closure on Sheikh Mohammed bin Rashid Boulevard and advised motorists to use alternative routes and follow traffic instructions.",
+          "en": "The UAE facilitated 700 Russia-Ukraine captive exchanges, showcasing its role as a trusted mediator in advancing peace and humanitarian solutions.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قالت الخارجية الإثيوبية إن قيادة الجيش السوداني باتت أداة لقوى خارجية تسعى إلى توسيع نطاق الحرب خارج حدود السودان، وإنها تتجاهل الدعوات المتكررة للحل وتسهم في توسيع نطاق الصراع إقليميًا.",
+          "ar": "زار حمدان بن محمد قاعدة الظفرة الجوية في أبوظبي.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Hamdan bin Mohammed visited Al Dhafra Air Base in Abu Dhabi.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "دعا الرئيس الكوبي إلى حوار قائم على «الاحترام» بعد القصف الأميركي لهافانا.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Cuba's president called for dialogue based on \"respect\" after the US bombing of Havana.",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "اعتقلت قوات الاحتلال الإسرائيلي 24 فلسطينيًا على الأقل في حملات دهم بعدة محافظات بالضفة الغربية.",
           "src_ar": "الجزيرة",
-          "en": "Ethiopia's foreign ministry said the Sudanese army leadership has become a tool of external forces seeking to expand the war beyond Sudan's borders, and that it ignores repeated calls for a solution and contributes to widening the conflict regionally.",
+          "en": "Israeli occupation forces arrested at least 24 Palestinians in raids across several West Bank governorates.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعرب المتحدث باسم الأمين العام للأمم المتحدة عن تعازيه لقناة الجزيرة وزملاء المصور الطيب حسن، وأدان الهجوم على الفندق في القضارف ودعا إلى إجراء تحقيق سريع ومستقل.",
-          "src_ar": "الجزيرة",
-          "en": "The spokesman for the UN Secretary-General offered condolences to Al Jazeera and the colleagues of cameraman Al-Tayeb Hassan, condemned the attack on the hotel in Gedaref and called for a swift, independent investigation.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت الحكومة البريطانية إن وصول المهاجرين عبر القوارب الصغيرة إلى المملكة المتحدة تراجع إلى أدنى مستوى له منذ ست سنوات.",
+          "ar": "قالت منظمة الصحة العالمية إن أحد المخالطين المنزليين لمريض بمتلازمة الشرق الأوسط التنفسية (ميرس) في الصين جاءت نتيجته إيجابية.",
           "src_ar": "رويترز",
-          "en": "The British government said small-boat migrant arrivals in the United Kingdom have fallen to a six-year low.",
+          "en": "The WHO said a household contact of a MERS patient in China has tested positive.",
           "src_en": "Reuters"
         }
       ]
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال سفير تركيا في القاهرة صالح موتلو شن إن عام 2026 عام قياسي للتجارة مع مصر، وإن التبادل التجاري قد يبلغ 9.5 إلى 10 مليارات دولار، وإن نحو 50 شركة تركية أسست أو بدأت إجراءات تأسيس استثمارات في مصر خلال 2026.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Turkey's ambassador in Cairo, Salih Mutlu Sen, said 2026 is a record year for trade with Egypt, that trade may reach $9.5 billion to $10 billion, and that about 50 Turkish companies established or began procedures to establish investments in Egypt during 2026.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "ارتفع عجز الحساب الجاري لمصر بنسبة 113.3% خلال الربع الأول من العام المالي 2026/2027 ليسجل 6.9 مليار دولار، مقابل 3.2 مليار دولار خلال الفترة المقابلة من العام المالي السابق، وفق بيانات وزارة التخطيط.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's current account deficit rose by 113.3% in the first quarter of fiscal year 2026/2027 to $6.9 billion, compared with $3.2 billion in the corresponding period of the previous fiscal year, according to Planning Ministry data.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "وقّعت شركة إكسل إنرجي اتفاقية لتزويد مركز بيانات للذكاء الاصطناعي بالطاقة مع إحدى شركات الحوسبة فائقة الحجم، على أن تستثمر 8 مليارات دولار.",
+          "ar": "قال الرئيس الصيني شي جين بينغ إن الصين حققت أهدافها الاقتصادية الرئيسية لهذا العام، وتتوقع نموًا بنحو 4.6%.",
           "src_ar": "رويترز",
-          "en": "Xcel Energy signed an AI data-centre power deal with a hyperscaler, under which it will invest $8 billion.",
+          "en": "Chinese President Xi Jinping said China has attained the year's major economic goals and expects growth of about 4.6%.",
           "src_en": "Reuters"
         },
         {
-          "ar": "اقترضت المدارس الخاصة في أميركا 620 مليون دولار من سوق السندات خلال عام 2026.",
-          "src_ar": "العربية بزنس",
-          "en": "Private schools in the United States borrowed $620 million from the bond market during 2026.",
-          "src_en": "Al Arabiya Business"
+          "ar": "حققت أسواق الأسهم الأوروبية مكاسب سنوية كبيرة خلال عام 2026، وارتفع مؤشر ستوكس 600 بنحو 11.90% خلال العام.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "European stock markets posted large annual gains during 2026, with the Stoxx 600 index rising by about 11.90% over the year.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,9 +78,9 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "أعلن ريال مدريد إصابة لاعبه إندريك بكسر في القدم اليسرى.",
+          "ar": "حطّم المغربي عبد الرزاق حمد الله الرقم القياسي المسجل باسم السوري عمر السومة، وأصبح الهداف التاريخي للدوري السعودي بـ162 هدفًا.",
           "src_ar": "بي إن سبورتس",
-          "en": "Real Madrid announced that its player Endrick has suffered a fracture in his left foot.",
+          "en": "Morocco's Abderrazak Hamdallah broke the record held by Syria's Omar Al Somah to become the Saudi league's all-time top scorer with 162 goals.",
           "src_en": "beIN Sports"
         }
       ]
