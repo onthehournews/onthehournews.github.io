@@ -1,68 +1,50 @@
 {
-  "id": "2026-12-31T04:00",
+  "id": "2026-12-31T05:00",
   "date": {
     "ar": "الخميس 31 ديسمبر 2026",
     "en": "Thursday 31 December 2026"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "توقعت هيئة الأرصاد الجوية في مصر شبورة مائية كثيفة أحيانا من الساعة 3 إلى 9 صباحا على مناطق من شمال البلاد حتى القاهرة الكبرى ومدن القناة ووسط سيناء وشمال الصعيد، مع فرص أمطار ونشاط للرياح.",
+          "ar": "روت أسرة العروسين في انهيار عقار أسيوط مأساة مصرعهما بعد زفافهما بـ8 أيام.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Meteorological Authority forecast sometimes dense water fog from 3 to 9 in the morning over areas from the north of the country to Greater Cairo, the Canal cities, central Sinai and northern Upper Egypt, with chances of rain and active winds.",
+          "en": "The family of the newlyweds in the Assiut building collapse recounted the tragedy of their deaths 8 days after their wedding.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "نقلت مصادر لشبكة «سي إن إن» أن طهران تستخدم كوبا منصة لها في نصف الكرة الغربي، على غرار ما فعلته مع فنزويلا.",
-          "src_ar": "سكاي نيوز عربية عاجل",
-          "en": "Sources told CNN that Tehran is using Cuba as its platform in the Western Hemisphere, similar to what it did with Venezuela.",
-          "src_en": "Sky News Arabia Breaking"
-        },
-        {
-          "ar": "قالت شبكة «سي إن إن» إن شركة «أمريكان إيرلاينز» للطيران استأنفت اليوم رحلاتها عبر المجال الجوي الكوبي.",
+          "ar": "احتشد متظاهرون أمام السفارة الأمريكية في العاصمة البرتغالية لشبونة تنديدا بالضربات العسكرية الأمريكية على كوبا.",
           "src_ar": "الجزيرة",
-          "en": "CNN said American Airlines resumed its flights through Cuban airspace today.",
+          "en": "Protesters gathered outside the US embassy in the Portuguese capital Lisbon to denounce US military strikes on Cuba.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال المتحدث باسم الأمين العام للأمم المتحدة إن قوة «اليونيفيل» تختتم اليوم ولايتها وستبدأ عملية انسحاب منظمة من لبنان تكتمل خلال عام.",
+          "ar": "قال المتحدث باسم الأمين العام للأمم المتحدة ستيفان دوجاريك إن الأمين العام يشيد بالقوات المسلحة اللبنانية على جهودها في دعم أمن لبنان واستقراره وسيادته، ويحث على تقديم دعم دولي متواصل لها.",
           "src_ar": "الجزيرة",
-          "en": "The spokesman for the UN secretary-general said UNIFIL concludes its mandate today and will begin an orderly withdrawal from Lebanon to be completed within a year.",
+          "en": "UN secretary-general spokesman Stephane Dujarric said the secretary-general praised the Lebanese Armed Forces for their efforts in supporting Lebanon's security, stability and sovereignty, and urged continued international support for them.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "انتقد وزير الخارجية السوداني إغلاق جلسة مجلس الأمن بشأن الهجوم على الحدود الشرقية لبلاده، مشيرا إلى أن بلاده نبهت قبل أشهر إلى وجود حشود على حدودها الشرقية من الطرف الإثيوبي.",
+          "ar": "أظهرت بيانات نشرتها مفوضية الأمم المتحدة لشؤون اللاجئين أن حوالي 90 شخصا كانوا يلقون حتفهم أو يصبحون في عداد المفقودين كل أسبوع أثناء محاولات محفوفة بالمخاطر لعبور البحر في عام 2026، مع ارتفاع ملحوظ في عدد الحالات على طول المسارات في البحر المتوسط.",
+          "src_ar": "رويترز العربية",
+          "en": "Data published by the UN refugee agency showed that about 90 people died or went missing each week during risky sea-crossing attempts in 2026, with a marked rise in cases along Mediterranean routes.",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "تستعد الأمم المتحدة لنقل مركبات من بعثتها في الصحراء الغربية، بعد انتهاء مهامها، إلى كل من جمهورية الكونغو الديمقراطية وجنوب السودان.",
           "src_ar": "الجزيرة",
-          "en": "Sudan's foreign minister criticised the closing of the Security Council session on the attack on his country's eastern border, noting his country had warned months ago of build-ups on its eastern border from the Ethiopian side.",
+          "en": "The United Nations is preparing to transfer vehicles from its Western Sahara mission, after the end of its mandate, to the Democratic Republic of Congo and South Sudan.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "صادق مجلس المستشارين المغربي على مشروع قانون لإحداث الوكالة المغربية لصناعة الدفاع والأمن.",
+          "ar": "أعرب الأمين العام للأمم المتحدة أنطونيو غوتيريش في كلمته الوداعية عن امتنانه لموظفي المنظمة، مشيدا بتفانيهم ومهنيتهم في ظل الظروف الصعبة، ومستذكرا من فقدوا حياتهم أثناء أداء واجبهم.",
           "src_ar": "الجزيرة",
-          "en": "Morocco's House of Councillors approved a draft law to create the Moroccan agency for defence and security industry.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت وكالة الأنباء النيجرية إن النيجر والجزائر وقعتا اتفاقيتين لتمويل تعبيد الطريق الرابط بين أرليت وأسمقا شمالي النيجر.",
-          "src_ar": "الجزيرة",
-          "en": "Niger's news agency said Niger and Algeria signed two agreements to finance paving the road linking Arlit and Assamaka in northern Niger.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أفادت وسائل إعلام مغربية بأن الفاتيكان أنهى مهام الكاردينال الإسباني كريستوبال لوبيز روميرو برئاسة أسقفية الرباط، على خلفية اتهامات بالاعتداء الجنسي وسلوكيات وصفت بغير المقبولة، وفق وكالة فرانس برس.",
-          "src_ar": "الجزيرة",
-          "en": "Moroccan media reported that the Vatican ended Spanish Cardinal Cristóbal López Romero's tenure heading the Archdiocese of Rabat, amid sexual abuse allegations and conduct described as unacceptable, according to AFP.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "وثقت كاميرا مراقبة لحظة تحطم طائرة عسكرية واصطدامها بمبان قرب مطار ماريسكال لا مار بمدينة كوينكا في الإكوادور.",
-          "src_ar": "الجزيرة",
-          "en": "A surveillance camera documented the moment a military plane crashed and hit buildings near Mariscal La Mar Airport in Cuenca, Ecuador.",
+          "en": "UN Secretary-General Antonio Guterres expressed gratitude to the organisation's staff in his farewell speech, praising their dedication and professionalism in difficult circumstances and remembering those who lost their lives in the line of duty.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -72,9 +54,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "فقدت أسهم «سبيس إكس» 48 مليار دولار في يوم واحد، وسجل مؤشر «إس آند بي 500» ثالث خسارة يومية على التوالي، وتكبد مؤشر «داو جونز» أكبر خسارة يومية في أسبوعين، فيما قفز مؤشر الخوف بأعلى وتيرة ارتفاع يومية في نحو 3 أسابيع.",
+          "ar": "لم تشهد العقود الآجلة لمؤشرات الأسهم الأمريكية تغيرا يذكر خلال تعاملات مساء الأربعاء 30 ديسمبر، بعد أن سجلت «وول ستريت» تراجعا للجلسة الثالثة على التوالي، قبيل يوم التداول الأخير لهذا العام.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "SpaceX shares lost 48 billion dollars in one day, the S&P 500 recorded its third consecutive daily loss, the Dow Jones suffered its biggest daily loss in two weeks, and the fear index jumped at its fastest daily rise in about 3 weeks.",
+          "en": "US stock index futures saw little change during Wednesday 30 December evening trading, after Wall Street recorded a decline for the third consecutive session, ahead of the last trading day of the year.",
           "src_en": "CNBC Arabia"
         }
       ]
