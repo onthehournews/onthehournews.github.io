@@ -1,51 +1,51 @@
 {
-  "id": "2027-01-01T19:00",
+  "id": "2027-01-01T20:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "7:00 PM",
-  "cairo": "5:00 PM",
+  "uae": "8:00 PM",
+  "cairo": "6:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الديوان الأميري القطري إن أمير قطر الشيخ تميم بن حمد آل ثاني بحث مع الرئيس الأمريكي دونالد ترمب جهود خفض التصعيد، وإن ترمب لم يحسم استئناف الضربات على إيران، فيما وافقت طهران على عقد اجتماع إقليمي.",
+          "ar": "قال رئيس الوزراء الإثيوبي آبي أحمد إن زمن الاستعمار انتهى ولن تسمح بلاده بإعادة إنتاجه بفرض اتفاقيات جائرة بشأن سد النهضة، معتبرا أن جوهر الخلاف مع مصر إصرار القاهرة على التعامل باستعلاء، ومؤكدا أن إثيوبيا لا تريد الإضرار بدول حوض النيل.",
+          "src_ar": "العربية مصر والجزيرة وسكاي نيوز عربية",
+          "en": "Ethiopian Prime Minister Abiy Ahmed said the colonial era has ended and his country will not allow it to be reproduced through unjust agreements over the Grand Ethiopian Renaissance Dam, considering that the core of the dispute with Egypt is Cairo's insistence on dealing with superiority, and affirming that Ethiopia does not want to harm Nile Basin countries.",
+          "src_en": "Al Arabiya Egypt, Al Jazeera and Sky News Arabia"
+        },
+        {
+          "ar": "أكد وزير الخارجية المصري بدر عبد العاطي، في اتصال هاتفي مع نظيره السوداني، دعم مصر سيادة السودان ووحدة أراضيه وحرصها على استقراره.",
           "src_ar": "الجزيرة",
-          "en": "Qatar's Amiri Diwan said Emir Sheikh Tamim bin Hamad Al Thani discussed de-escalation efforts with US President Donald Trump, that Trump had not decided on resuming strikes on Iran, and that Tehran had agreed to a regional meeting.",
+          "en": "Egyptian Foreign Minister Badr Abdelatty affirmed, in a phone call with his Sudanese counterpart, Egypt's support for Sudan's sovereignty and territorial integrity and its keenness on its stability.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت القيادة المركزية الأمريكية أن أكثر من 20 سفينة حربية تدعم مهام القوات الأمريكية، بينها فرض الحصار البحري على إيران، مشيرة إلى إعادة توجيه 323 سفينة وتعطيل 17 سفينة منذ بدء الحصار في 2026.",
-          "src_ar": "الإمارات اليوم",
-          "en": "US Central Command said more than 20 warships are supporting US forces' missions, including enforcing the naval blockade on Iran, noting 323 ships rerouted and 17 disabled since the blockade began in 2026.",
-          "src_en": "Emarat Al Youm"
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه توصل إلى اتفاق مع إيران وإن مفاوضات ستبدأ قريبا، مشيرا إلى خطة لرفع العقوبات، فيما قال رئيس الوزراء الإسرائيلي بنيامين نتنياهو إنه سيلتقي ترمب قريبا لبحث الملف الإيراني.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية عاجل",
+          "en": "US President Donald Trump said he had reached an agreement with Iran and that negotiations would begin soon, pointing to a plan to lift sanctions, while Israeli Prime Minister Benjamin Netanyahu said he would meet Trump soon to discuss the Iranian file.",
+          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya Breaking"
         },
         {
-          "ar": "ارتفع عدد قتلى الغارات الإسرائيلية على مناطق متفرقة من قطاع غزة اليوم إلى 19.",
+          "ar": "سيطرت فرق الدفاع المدني على حريق في مدينة دبي الرياضية من دون وقوع إصابات.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Civil defence teams brought a fire in Dubai Sports City under control with no injuries.",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "أبدى الرئيس الأوكراني فولوديمير زيلينسكي استعداده للقاء مباشر مع الرئيس الروسي فلاديمير بوتين إذا كانت موسكو جادة في إنهاء الحرب.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The death toll from Israeli strikes across the Gaza Strip today has risen to 19.",
+          "en": "Ukrainian President Volodymyr Zelensky expressed readiness for a direct meeting with Russian President Vladimir Putin if Moscow is serious about ending the war.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال المتحدث باسم الخارجية الإثيوبية إن الجيش السوداني يخدم مصالح خارجية على حساب الشعب السوداني، محذرا من أن تصرفاته تهدد بتحويل المنطقة إلى ساحة أوسع للصراع وعدم الاستقرار.",
-          "src_ar": "الشرق بلومبرغ – مصر",
-          "en": "Ethiopia's foreign ministry spokesman said the Sudanese army serves foreign interests at the expense of the Sudanese people, warning its actions threaten to turn the region into a wider arena of conflict and instability.",
-          "src_en": "Asharq Bloomberg Egypt"
-        },
-        {
-          "ar": "نبهت شرطة دبي السائقين إلى تجنب شارع الشيخ محمد بن زايد قرب القرية العالمية بسبب حادث، ودعتهم إلى استخدام طرق بديلة والقيادة بحذر.",
-          "src_ar": "غلف نيوز",
-          "en": "Dubai Police alerted motorists to avoid Sheikh Mohammed bin Zayed Road near Global Village due to an accident, urging alternate routes and cautious driving.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "قال مسؤول بالجيش الهندي إن الثلوج الكثيفة ودرجات الحرارة دون الصفر تعرقل جهود الإنقاذ في قرية نائية ضربها انهيار ثلجي في الشطر الهندي من كشمير.",
-          "src_ar": "رويترز العربية",
-          "en": "An Indian army official said heavy snow and sub-zero temperatures are hampering rescue efforts in a remote village hit by an avalanche in Indian-administered Kashmir.",
-          "src_en": "Reuters Arabic"
+          "ar": "هنأت مصر السودان بذكرى استقلاله.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt congratulated Sudan on its independence anniversary.",
+          "src_en": "Al Arabiya Egypt"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "استأنفت فلاي دبي رحلاتها المنتظمة بين دبي والرياض اعتبارا من 1 يناير 2027.",
-          "src_ar": "الإمارات اليوم",
-          "en": "flydubai resumed its scheduled flights between Dubai and Riyadh from 1 January 2027.",
-          "src_en": "Emarat Al Youm"
+          "ar": "منحت مصر شركة «سيبا» تراخيص 4 مناطق للتنقيب عن الذهب.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt granted Seba licences for 4 gold exploration areas.",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلن الرئيس الأمريكي دونالد ترمب رفع الرسوم الجمركية على السيارات وقطع الغيار الكندية من 25% إلى 35%، ووصفت كندا الخطوة بأنها انتهاك مباشر.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump announced raising tariffs on Canadian cars and parts from 25% to 35%, and Canada described the move as a direct violation.",
-          "src_en": "Al Jazeera"
+          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه سيفرض رسوما جمركية بنسبة 10% على الدول التي تتعامل تجاريا مع إيران.",
+          "src_ar": "الجزيرة والعربية عاجل وسي إن بي سي عربية",
+          "en": "US President Donald Trump said he would impose 10% tariffs on countries that trade with Iran.",
+          "src_en": "Al Jazeera, Al Arabiya Breaking and CNBC Arabia"
         },
         {
-          "ar": "أعلنت محكمة صينية إفلاس شركة هنغدا، الذراع الرئيسية لمجموعة إيفرغراند العقارية.",
-          "src_ar": "الجزيرة",
-          "en": "A Chinese court declared Hengda, the main arm of property group Evergrande, bankrupt.",
-          "src_en": "Al Jazeera"
+          "ar": "بلغ إجمالي الأصول الاحتياطية للسعودية 1.721 تريليون ريال بنهاية نوفمبر 2026، بنمو 2.6% على أساس شهري.",
+          "src_ar": "العربية Business",
+          "en": "Saudi Arabia's total reserve assets reached 1.721 trillion riyals at the end of November 2026, growing 2.6% month on month.",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "قالت لجنة الحكام إن قرار عدم احتساب هدف عدي الدباغ لاعب الزمالك أمام بيراميدز في الجولة 13 من الدوري صحيح، وإن حكم الفيديو فحص الحالة بصورة سليمة.",
-          "src_ar": "العربية مصر",
-          "en": "The referees committee said the decision to disallow Zamalek player Oday Dabbagh's goal against Pyramids in league round 13 was correct, and that the video referee checked the incident properly.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "حقق أبها فوزه الأول في الدوري السعودي بعد تغلبه على ضيفه الفتح 2 - 0.",
+          "src_ar": "beIN Sports",
+          "en": "Abha recorded their first win in the Saudi league after beating visitors Al-Fateh 2-0.",
+          "src_en": "beIN Sports"
         }
       ]
     }
