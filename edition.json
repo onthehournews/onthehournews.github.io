@@ -1,51 +1,33 @@
 {
-  "id": "2027-01-01T09:00",
+  "id": "2027-01-01T10:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أعلن المتحدث باسم الخارجية الإيرانية الموافقة على اجتماع لوزراء خارجية 6 دول إقليمية في طهران لتوطيد الثقة ومواجهة التهديدات، على أن يركز على الأمن الإقليمي وتعزيز الثقة بين دول المنطقة، مع لقاءات ثنائية على هامشه.",
-          "src_ar": "الجزيرة",
-          "en": "Iran's Foreign Ministry spokesman announced agreement to a meeting of foreign ministers of 6 regional countries in Tehran to strengthen confidence and confront threats, focusing on regional security and confidence among regional states, with bilateral meetings on its sidelines.",
-          "src_en": "Al Jazeera"
+          "ar": "بدأ الاتحاد الأوروبي تنفيذ حظر واردات الغاز الطبيعي المسال الروسي اعتبارًا من منتصف ليل الخميس، في إطار مساعيه لإنهاء اعتماده على الطاقة الروسية وتقليص الموارد المالية التي تحصل عليها موسكو منذ اندلاع الحرب في أوكرانيا عام 2022.",
+          "src_ar": "مركز الأخبار",
+          "en": "The European Union began implementing a ban on Russian liquefied natural gas imports from midnight on Thursday, as part of its efforts to end its dependence on Russian energy and reduce the financial resources Moscow has received since the war in Ukraine broke out in 2022.",
+          "src_en": "News Center"
         },
         {
-          "ar": "سجل المركز الوطني للأرصاد هزة بقوة 2.2 درجة في الغويفات.",
+          "ar": "ألزمت المحكمة شركة بسداد 96.7 ألف درهم لعامل ترك العمل لديها إثر تأخر صرف مستحقاته، بعد تهرب الشركة من سدادها.",
           "src_ar": "الإمارات اليوم",
-          "en": "The National Center of Meteorology recorded a 2.2-magnitude tremor in Al Ghuwaifat.",
+          "en": "A court ordered a company to pay Dh96.7 thousand to a worker who had left his job after delayed payment of his entitlements, which the company had evaded paying.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "استهلت رأس الخيمة عام 2027 بتسجيل رقم قياسي جديد في موسوعة غينيس عبر إطلاق أكبر قذيفة ألعاب نارية في العالم.",
-          "src_ar": "وام",
-          "en": "Ras Al Khaimah began 2027 by setting a new Guinness World Record with the launch of the world's largest fireworks shell.",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "أعلن حاكم ولاية فرجينيا الأميركية حالة الطوارئ استجابة لتصاعد التهديدات والهجمات السيبرانية.",
-          "src_ar": "رويترز",
-          "en": "The governor of the US state of Virginia declared a state of emergency in response to escalating cyber threats and attacks.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "رفض رئيس تايوان لاي تشينغ-تي وصف الرئيس الأميركي دونالد ترامب للجزيرة وصناعة أشباه الموصلات فيها بأنها صينية بالأساس، قائلًا إن هذا الطرح غير دقيق.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Taiwan President Lai Ching-te rejected US President Donald Trump's description of the island and its semiconductor industry as essentially Chinese, saying the claim was inaccurate.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أدينت منصة كالشي بازدراء المحكمة لانتهاكها أمرًا قضائيًا يتعلق بقانون المقامرة في ولاية واشنطن.",
-          "src_ar": "رويترز",
-          "en": "Kalshi was held in contempt for violating an injunction under Washington state gambling law.",
-          "src_en": "Reuters"
+          "ar": "رفض شاب سداد 253.6 ألف درهم بعد استئجاره مركبة لمدة 19 شهرًا.",
+          "src_ar": "الإمارات اليوم",
+          "en": "A young man refused to pay Dh253.6 thousand after renting a vehicle for 19 months.",
+          "src_en": "Emirates Today"
         }
       ]
     },
@@ -54,27 +36,9 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "انخفضت أسعار الوقود في الإمارات مجددًا في يناير، بما يوفر للسائقين ما يصل إلى 56 درهمًا للخزان، إذ بلغ سعر سوبر 98 مبلغ 3.07 درهم للتر، وخصوصي 95 مبلغ 2.95 درهم، وإي-بلس 91 مبلغ 2.88 درهم، والديزل 3.54 درهم.",
-          "src_ar": "جلف نيوز",
-          "en": "UAE fuel prices dropped again in January, saving motorists up to Dh56 per tank, with Super 98 at DH 3.07 per litre, Special 95 at DH 2.95, E-Plus 91 at DH 2.88 and diesel at DH 3.54.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "صادرت الولايات المتحدة ما يقرب من 475 مليون دولار من العملات المشفرة المرتبطة بإيران، وحولت الأموال إلى ضحايا الإرهاب.",
-          "src_ar": "جلف نيوز",
-          "en": "The United States seized nearly $475 million in Iran-linked crypto and redirected the funds to terror victims.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "ارتفع عائد سندات الخزانة الأميركية لأجل 10 سنوات إلى 5.21%، وهو أعلى مستوى له منذ أوائل أكتوبر، فيما يقدر إجمالي إصدارات أدوات الخزانة الأميركية بنحو 33.5 تريليون دولار خلال 2026 شاملة إعادة تمويل الديون المستحقة.",
+          "ar": "يستعد الكونغرس الأميركي لاستدعاء عدد من أبرز قادة شركات التكنولوجيا في العالم، من بينهم إيلون ماسك ومارك زوكربيرغ وسام ألتمان، للإدلاء بشهاداتهم في جلسة مرتقبة خلال فبراير، لمناقشة مستقبل تنظيم الذكاء الاصطناعي.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The yield on 10-year US Treasury bonds rose to 5.21%, its highest level since early October, while total US Treasury issuance is estimated at about $33.5 trillion during 2026 including refinancing of maturing debt.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أعلنت بكين أنها سترد على التشريع الأميركي الذي وقعه الرئيس دونالد ترامب هذا الأسبوع ويحظر بيع السيارات الصينية حتى عام 2042 على الأقل، مؤكدة معارضتها الشديدة واتخاذها تدابير مضادة حازمة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Beijing said it will respond to US legislation signed by President Donald Trump this week banning sales of Chinese cars until at least 2042, affirming its strong opposition and firm countermeasures.",
+          "en": "The US Congress is preparing to summon several of the world's leading technology company chiefs, including Elon Musk, Mark Zuckerberg and Sam Altman, to testify at a session expected in February to discuss the future of artificial intelligence regulation.",
           "src_en": "CNBC Arabia"
         }
       ]
