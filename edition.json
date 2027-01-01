@@ -1,87 +1,73 @@
 {
-  "id": "2027-01-01T20:00",
-  "date": {
-    "ar": "الجمعة 1 يناير 2027",
-    "en": "Friday 1 January 2027"
-  },
-  "uae": "8:00 PM",
-  "cairo": "6:00 PM",
+  "id": "2027-01-01T21:00",
+  "date_ar": "الجمعة 1 يناير 2027",
+  "date_en": "Friday, 1 January 2027",
+  "uae": "9:00 PM",
+  "cairo": "7:00 PM",
   "sections": [
     {
-      "ar": "",
-      "en": "",
+      "title_ar": "",
+      "title_en": "",
       "items": [
         {
-          "ar": "قال رئيس الوزراء الإثيوبي آبي أحمد إن زمن الاستعمار انتهى ولن تسمح بلاده بإعادة إنتاجه بفرض اتفاقيات جائرة بشأن سد النهضة، معتبرا أن جوهر الخلاف مع مصر إصرار القاهرة على التعامل باستعلاء، ومؤكدا أن إثيوبيا لا تريد الإضرار بدول حوض النيل.",
-          "src_ar": "العربية مصر والجزيرة وسكاي نيوز عربية",
-          "en": "Ethiopian Prime Minister Abiy Ahmed said the colonial era has ended and his country will not allow it to be reproduced through unjust agreements over the Grand Ethiopian Renaissance Dam, considering that the core of the dispute with Egypt is Cairo's insistence on dealing with superiority, and affirming that Ethiopia does not want to harm Nile Basin countries.",
-          "src_en": "Al Arabiya Egypt, Al Jazeera and Sky News Arabia"
+          "ar": "أعلنت وزارة الداخلية المصرية ضبط 3 طلاب على خلفية فيديو متداول لفتاة تتعرض للتحرش في أحد شوارع القاهرة خلال احتفالات رأس السنة، بعد بلاغ من شقيقها البالغة من العمر 15 عامًا لقسم شرطة مصر الجديدة",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Interior Ministry announced the arrest of 3 students over a circulated video of a girl being harassed in a Cairo street during New Year celebrations, after a complaint by the brother of the 15-year-old to Heliopolis police",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أكد وزير الخارجية المصري بدر عبد العاطي، في اتصال هاتفي مع نظيره السوداني، دعم مصر سيادة السودان ووحدة أراضيه وحرصها على استقراره.",
-          "src_ar": "الجزيرة",
-          "en": "Egyptian Foreign Minister Badr Abdelatty affirmed, in a phone call with his Sudanese counterpart, Egypt's support for Sudan's sovereignty and territorial integrity and its keenness on its stability.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه توصل إلى اتفاق مع إيران وإن مفاوضات ستبدأ قريبا، مشيرا إلى خطة لرفع العقوبات، فيما قال رئيس الوزراء الإسرائيلي بنيامين نتنياهو إنه سيلتقي ترمب قريبا لبحث الملف الإيراني.",
-          "src_ar": "الجزيرة وسكاي نيوز عربية والعربية عاجل",
-          "en": "US President Donald Trump said he had reached an agreement with Iran and that negotiations would begin soon, pointing to a plan to lift sanctions, while Israeli Prime Minister Benjamin Netanyahu said he would meet Trump soon to discuss the Iranian file.",
-          "src_en": "Al Jazeera, Sky News Arabia and Al Arabiya Breaking"
-        },
-        {
-          "ar": "سيطرت فرق الدفاع المدني على حريق في مدينة دبي الرياضية من دون وقوع إصابات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Civil defence teams brought a fire in Dubai Sports City under control with no injuries.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "أبدى الرئيس الأوكراني فولوديمير زيلينسكي استعداده للقاء مباشر مع الرئيس الروسي فلاديمير بوتين إذا كانت موسكو جادة في إنهاء الحرب.",
+          "ar": "قال رئيس الوزراء الإثيوبي إن إثيوبيا ستظل تمد يدها للسلام والحوار وتعمل لإنهاء الحرب في السودان",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Ukrainian President Volodymyr Zelensky expressed readiness for a direct meeting with Russian President Vladimir Putin if Moscow is serious about ending the war.",
+          "en": "Ethiopia's prime minister said Ethiopia will keep extending its hand for peace and dialogue and work to end the war in Sudan",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "هنأت مصر السودان بذكرى استقلاله.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt congratulated Sudan on its independence anniversary.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أدانت نائبية الرئاسة الفلسطينية استمرار العدوان الإسرائيلي على قطاع غزة، مطالبة حكومة آيزنكوت بالالتزام باتفاق وقف إطلاق النار",
+          "src_ar": "الجزيرة",
+          "en": "The Palestinian vice-presidency condemned the continued Israeli aggression on Gaza, demanding the Eisenkot government abide by the ceasefire agreement",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أعلن جهاز المخابرات العراقي استرداد 3 من قادة تنظيم داعش بعد عمليات تعقب نوعية في دول إقليمية",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Iraqi intelligence announced it had recovered 3 ISIS leaders after specialised tracking operations in regional countries",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "أعربت الإمارات عن تضامنها مع إندونيسيا وعزت في ضحايا فيضانات مقاطعة سولاويسي الوسطى",
+          "src_ar": "وام",
+          "en": "The UAE expressed solidarity with Indonesia and offered condolences for the victims of the Central Sulawesi floods",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "قدم منصور بن زايد واجب العزاء في وفاة عمهي حميد عمهي المنصوري",
+          "src_ar": "وام",
+          "en": "Mansour bin Zayed offered condolences on the death of Amhi Humaid Amhi Al Mansoori",
+          "src_en": "WAM"
         }
       ]
     },
     {
-      "ar": "اقتصاد",
-      "en": "Economy",
+      "title_ar": "رياضة",
+      "title_en": "Sport",
       "items": [
         {
-          "ar": "منحت مصر شركة «سيبا» تراخيص 4 مناطق للتنقيب عن الذهب.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt granted Seba licences for 4 gold exploration areas.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترمب إنه سيفرض رسوما جمركية بنسبة 10% على الدول التي تتعامل تجاريا مع إيران.",
-          "src_ar": "الجزيرة والعربية عاجل وسي إن بي سي عربية",
-          "en": "US President Donald Trump said he would impose 10% tariffs on countries that trade with Iran.",
-          "src_en": "Al Jazeera, Al Arabiya Breaking and CNBC Arabia"
-        },
-        {
-          "ar": "بلغ إجمالي الأصول الاحتياطية للسعودية 1.721 تريليون ريال بنهاية نوفمبر 2026، بنمو 2.6% على أساس شهري.",
-          "src_ar": "العربية Business",
-          "en": "Saudi Arabia's total reserve assets reached 1.721 trillion riyals at the end of November 2026, growing 2.6% month on month.",
-          "src_en": "Al Arabiya Business"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "حقق أبها فوزه الأول في الدوري السعودي بعد تغلبه على ضيفه الفتح 2 - 0.",
+          "ar": "تعادل الأهلي مع نيوم 2-2 ضمن الدوري السعودي",
           "src_ar": "beIN Sports",
-          "en": "Abha recorded their first win in the Saudi league after beating visitors Al-Fateh 2-0.",
+          "en": "Al-Ahli drew 2-2 with Neom in the Saudi league",
           "src_en": "beIN Sports"
+        },
+        {
+          "ar": "وفاة مهاجم ماميلودي صنداونز البرازيلي آرثر ساليس عن عمر 24 عامًا متأثرًا بإصابة في الرأس تعرض لها خلال حصة تدريبية قبل 11 يومًا",
+          "src_ar": "beIN Sports",
+          "en": "Mamelodi Sundowns' Brazilian striker Arthur Sales died aged 24 from a head injury sustained in training 11 days ago",
+          "src_en": "beIN Sports"
+        },
+        {
+          "ar": "اتجهت مباراة الأهلي وبتروجت في الكأس إلى الأشواط الإضافية بعد التعادل السلبي",
+          "src_ar": "في الجول",
+          "en": "Al Ahly's cup match against Petrojet went to extra time after a goalless draw",
+          "src_en": "FilGoal"
         }
       ]
     }
