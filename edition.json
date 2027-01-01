@@ -1,56 +1,62 @@
 {
-  "id": "2027-01-01T03:00",
+  "id": "2027-01-01T04:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "3:00 AM",
-  "cairo": "1:00 AM",
+  "uae": "4:00 AM",
+  "cairo": "2:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال وزير الخارجية المصري بدر عبد العاطي: «نرفض استخدام أراضي أي دولة لشن اعتداءات على الدول المجاورة».",
-          "src_ar": "العربية مصر",
-          "en": "Egyptian Foreign Minister Badr Abdel Aty said: \"We reject the use of any country's territory to launch attacks on neighbouring countries.\"",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال الرئيس الأميركي دونالد ترمب للقناة 12 الإسرائيلية إنه لم يقرر بعد بشأن استئناف الضربات الواسعة على إيران.",
+          "ar": "وقّع الرئيس الأميركي دونالد ترمب إعلانًا رئاسيًا يحث فيه على إجراء تحقيقات فيدرالية واتخاذ إجراءات إنفاذ قانون، بموجب قانون يعود إلى حقبة الحرب الباردة، ضد المتهمين بوجود صلات لهم بالحكومة الكوبية.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump told Israel's Channel 12 he has not yet decided on resuming wide-scale strikes on Iran.",
+          "en": "US President Donald Trump signed a presidential proclamation urging federal investigations and law-enforcement action, under a Cold War-era law, against those accused of having ties to the Cuban government.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "فتحت السعودية باب حجز باقات الحج للحجاج من داخل المملكة عبر تطبيق «نسك» لموسم 2027، مع إتمام المدفوعات إلكترونيًا.",
-          "src_ar": "غلف نيوز",
-          "en": "Saudi Arabia opened Hajj package bookings for domestic pilgrims via the Nusuk app for the 2027 season, with payments completed electronically.",
-          "src_en": "Gulf News"
+          "ar": "قال الرئيس الأميركي دونالد ترمب لشبكة «إن بي سي نيوز» إنه تلقى إحاطة حول معلومات استخباراتية إسرائيلية تشير إلى إمكانية استهداف عقاره في جنوب فلوريدا بطائرات مسيرة قادمة من كوبا.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US President Donald Trump told NBC News he had received a briefing on Israeli intelligence indicating his property in South Florida could be targeted by drones coming from Cuba.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "أقال الرئيس الأوكراني فولوديمير زيلينسكي رسميًا يوم الخميس فاليري زالوجني، القائد السابق للقوات المسلحة، من منصب سفير بلاده لدى بريطانيا.",
+          "ar": "حثّ الزعيم الكوري الشمالي كيم جونغ أون الرئيس الكوبي ميغيل دياز كانيل على الدفاع عن سيادة بلاده وحماية أمنها القومي في مواجهة «التهديدات والضغوط من الأعداء»، بحسب وكالة يونهاب للأنباء.",
           "src_ar": "رويترز",
-          "en": "Ukrainian President Volodymyr Zelensky formally dismissed on Thursday Valerii Zaluzhnyi, the former armed forces commander, as his country's ambassador to Britain.",
+          "en": "North Korean leader Kim Jong Un urged Cuban President Miguel Diaz-Canel to defend his country's sovereignty and protect its national security against \"threats and pressure from enemies\", according to Yonhap news agency.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أعلنت حاكمة ولاية فرجينيا الأميركية حالة الطوارئ بسبب استمرار الهجمات الإلكترونية على هيئات حكومية في الولاية.",
-          "src_ar": "الجزيرة",
-          "en": "The governor of the US state of Virginia declared a state of emergency due to continued cyberattacks on government bodies in the state.",
-          "src_en": "Al Jazeera"
+          "ar": "قال الرئيس الأميركي دونالد ترمب إن لي زيلدين سيتولى منصب السفير الأميركي بالإنابة لدى الأمم المتحدة، على أن يسري ذلك فورًا، إلى جانب منصبه مديرًا لوكالة حماية البيئة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "US President Donald Trump said Lee Zeldin will serve as acting US ambassador to the United Nations, effective immediately, alongside his post as administrator of the Environmental Protection Agency.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "منحت رئاسة النيجر عرب المحاميد مهلة إضافية لمدة أسبوع لمغادرة البلاد، استجابة لطلب الرئيس الجزائري، الذي دعا رئيسي تشاد والنيجر لزيارة الجزائر لبحث تسوية الخلافات بين البلدين.",
-          "src_ar": "الجزيرة",
-          "en": "Niger's presidency gave the Mahamid Arabs an additional one-week deadline to leave the country, in response to a request by the Algerian president, who invited the presidents of Chad and Niger to visit Algeria to discuss settling the disputes between the two countries.",
-          "src_en": "Al Jazeera"
+          "ar": "أعلنت شرطة دبي عودة الحركة المرورية إلى طبيعتها عقب احتفالات رأس السنة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai Police announced traffic had returned to normal after the New Year celebrations.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "تواصل وصول عرب المحاميد إلى الحدود التشادية مع النيجر، فيما أعلنت الحكومة التشادية استقبال نحو 10 آلاف شخص منهم منذ صدور قرار إبعادهم.",
+          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي لمواطني بلاده إن عليهم أن يفخروا بالإنجازات التي حققتها البلاد خلال الحرب، بما في ذلك تطوير تقنيات الطائرات المسيرة والصواريخ الباليستية وتنفيذ ضربات بعيدة المدى على أهداف للبنية التحتية الروسية.",
+          "src_ar": "رويترز",
+          "en": "Ukrainian President Volodymyr Zelensky told his citizens they should be proud of the country's achievements during the war, including developing drone and ballistic missile technologies and carrying out long-range strikes on Russian infrastructure targets.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "شهدت سماء العاصمة الجديدة في مصر عروضًا للبرج الأيقوني والألعاب النارية احتفالًا برأس السنة.",
+          "src_ar": "العربية مصر",
+          "en": "The sky of Egypt's New Capital saw Iconic Tower shows and fireworks celebrating the New Year.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "قال قيادي في حزب باستيف السنغالي إن المكتب الوطني لمكافحة الفساد استمع إلى رئيس البرلمان عثمان صونكو في إطار التحقيق بشأن عرض رشوة قال إنه تلقاه عندما كان رئيسًا للحكومة مقابل تمرير قانون.",
           "src_ar": "الجزيرة",
-          "en": "Mahamid Arabs continued arriving at Chad's border with Niger, while the Chadian government announced it had received about 10,000 of them since the expulsion decision was issued.",
+          "en": "A leader in Senegal's Pastef party said the national anti-corruption office heard parliament speaker Ousmane Sonko as part of the investigation into a bribe offer he said he received when he was prime minister in exchange for passing a law.",
           "src_en": "Al Jazeera"
         }
       ]
@@ -60,28 +66,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجل الاقتصاد المغربي نموًا بنسبة 4.3% خلال الربع الثالث من عام 2026، مقابل 4.2% في الفترة نفسها من عام 2025.",
+          "ar": "قال رئيس الوزراء الكندي إن كندا الآن أقوى وأكثر وحدة وتصميمًا وطموحًا مما كانت عليه عندما بدأت الولايات المتحدة في اتخاذ إجراءات تجارية قبل ما يقرب من عامين.",
           "src_ar": "الجزيرة",
-          "en": "Morocco's economy grew by 4.3% in the third quarter of 2026, compared with 4.2% in the same period of 2025.",
+          "en": "Canada's prime minister said Canada is now stronger, more united, determined and ambitious than it was when the United States began taking trade measures nearly two years ago.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أُطلقت حملة لاستدعاء 110 مركبات من «كيا» في أسواق الإمارات.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A recall campaign was launched for 110 Kia vehicles in UAE markets.",
-          "src_en": "Emirates Today"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
-        {
-          "ar": "عيّن نادي المريخ السوداني الجنوب أفريقي بينيديكت مكارثي مدربًا للفريق الأول.",
-          "src_ar": "بي إن سبورتس",
-          "en": "Sudanese club Al Merrikh appointed South African Benedict McCarthy as first-team coach.",
-          "src_en": "beIN Sports"
+          "ar": "سجل مؤشر داو جونز أضعف نمو سنوي منذ عام 1994، وسجل مؤشر S&P 500 سلسلة تراجعات شهرية هي الأولى من نوعها منذ عام 1941، فيما سجل مؤشر الخوف أعلى إغلاق سنوي منذ عام 2022.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The Dow Jones index recorded its weakest annual growth since 1994, the S&P 500 recorded a streak of monthly declines that is the first of its kind since 1941, and the fear index recorded its highest annual close since 2022.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
