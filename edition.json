@@ -1,49 +1,37 @@
 {
-  "id": "2027-01-01T23:00",
-  "date_ar": "الجمعة 1 يناير 2027",
-  "date_en": "Friday, 1 January 2027",
-  "uae": "11:00 PM",
-  "cairo": "9:00 PM",
+  "id": "2027-01-02T00:00",
+  "date_ar": "السبت 2 يناير 2027",
+  "date_en": "Saturday, 2 January 2027",
+  "uae": "12:00 AM",
+  "cairo": "10:00 PM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "قال رئيس مجلس السيادة السوداني إن هجومًا عبر الحدود الشرقية انطلق من داخل إثيوبيا وإن السودان لديه أدلة، مطالبًا النظام الإثيوبي بوقف دعم المليشيا والتدخل والعدوان",
+          "ar": "أعلنت قوات اليونيفيل بدء انسحابها من جنوب لبنان بعد نحو نصف قرن، عقب انتهاء ولايتها، على أن يتم الانسحاب بشكل آمن ومنظم",
           "src_ar": "الجزيرة",
-          "en": "Sudan's Sovereignty Council head said an attack across the eastern border was launched from inside Ethiopia and Sudan has evidence, demanding the Ethiopian regime stop supporting the militia and stop intervention and aggression",
+          "en": "UNIFIL announced the start of its withdrawal from south Lebanon after nearly half a century, after its mandate ended, with a safe and organised drawdown",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "مددت النيجر أسبوعًا إضافيًا مهلة أفراد قبيلة المحاميد البدو لمغادرة أراضيها، بطلب من الرئيس الجزائري عبد المجيد تبون",
-          "src_ar": "الجزيرة",
-          "en": "Niger extended by one additional week the deadline for Mahamid Bedouin tribe members to leave its territory, at the request of Algerian President Abdelmadjid Tebboune",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أعربت الإمارات عن تضامنها مع تركيا وعزت في ضحايا حادث انقلاب حافلة في ولاية أرضروم",
-          "src_ar": "وام",
-          "en": "The UAE expressed solidarity with Türkiye and offered condolences for the victims of a bus overturning accident in Erzurum province",
-          "src_en": "WAM"
+          "ar": "أعربت الإمارات عن تعازيها وتضامنها مع الهند بعد انهيار جليدي مميت في جامو وكشمير",
+          "src_ar": "جلف نيوز",
+          "en": "The UAE extended condolences and solidarity to India after a deadly avalanche in Jammu and Kashmir",
+          "src_en": "Gulf News"
         }
       ]
     },
     {
-      "title_ar": "رياضة",
-      "title_en": "Sport",
+      "title_ar": "اقتصاد",
+      "title_en": "Economy",
       "items": [
         {
-          "ar": "تلقى مجلس إدارة الزمالك برئاسة حسين لبيب اعتذارًا رسميًا من عضو المجلس حسين السيد عن الإشراف على ملف الكرة، بعد ساعات من اعتذار بدر حامد عن رئاسة قطاعات الكرة",
-          "src_ar": "العربية مصر",
-          "en": "Zamalek's board, chaired by Hussein Labib, received an official apology from board member Hussein El-Sayed from supervising the football file, hours after Badr Hamed declined heading the football sectors",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "فاز الهلال على النصر 1-0 وعزز صدارته للدوري موسعًا الفارق إلى 6 نقاط",
-          "src_ar": "في الجول",
-          "en": "Al-Hilal beat Al-Nassr 1-0, strengthened their league lead and widened the gap to 6 points",
-          "src_en": "FilGoal"
+          "ar": "كشفت شركة المرافق الإيطالية A2A عن هجوم سيبراني مدعوم بالذكاء الاصطناعي في 24 ديسمبر سرب أسماء بعض العملاء وأرقامهم الضريبية وبيانات الاتصال بهم، محذرة من احتمال استخدام البيانات المسروقة",
+          "src_ar": "CNBC عربية",
+          "en": "Italian utility A2A disclosed an AI-supported cyberattack on 24 December that leaked some customers' names, tax IDs and contact details, warning the stolen data may be used",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
