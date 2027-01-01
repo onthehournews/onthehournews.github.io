@@ -1,25 +1,25 @@
 {
-  "id": "2027-01-02T02:00",
+  "id": "2027-01-02T03:00",
   "date_ar": "السبت 2 يناير 2027",
   "date_en": "Saturday, 2 January 2027",
-  "uae": "2:00 AM",
-  "cairo": "12:00 AM",
+  "uae": "3:00 AM",
+  "cairo": "1:00 AM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "أطلقت وزارة السياحة والآثار المصرية حملة إعلامية وترويجية لحث المصريين على ترشيح المتحف المصري الكبير في مبادرة المجلس العالمي للسفر والسياحة لاختيار عجائب الدنيا السبع المعاصرة",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Tourism and Antiquities Ministry launched a media and promotional campaign urging Egyptians to nominate the Grand Egyptian Museum in the World Travel & Tourism Council initiative to choose the Contemporary Seven Wonders",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "أفاد التلفزيون الإيراني بتفعيل الدفاعات الجوية في مناطق متفرقة من طهران، فيما تحدثت مصادر للجزيرة عن انفجارات قوية في العاصمة قبل دقائق",
+          "src_ar": "الجزيرة",
+          "en": "Iranian TV reported air defences activated in scattered areas of Tehran, while Al Jazeera sources reported strong explosions in the capital minutes earlier",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال عمدة نيويورك زهران ممداني إن المعلومات الأولية تشير إلى أن انفجار شاحنة في إيست فيليج بمانهاتن كان عرضيًا ويرجح أنه بسبب أسطوانة بروبان داخل الشاحنة، مع إصابة 8 أشخاص بينهم اثنان بجروح خطيرة",
-          "src_ar": "الجزيرة",
-          "en": "New York Mayor Zohran Mamdani said preliminary information indicates the truck explosion in Manhattan's East Village was accidental, likely due to a propane cylinder inside the truck, with 8 injured including 2 seriously",
-          "src_en": "Al Jazeera"
+          "ar": "نقلت سكاي نيوز عربية عن أكسيوس أن انفجارات مشهد كانت محاولة إسرائيلية لاغتيال قائد إيراني بارز",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Sky News Arabia cited Axios that the Mashhad explosions were an Israeli attempt to assassinate a prominent Iranian leader",
+          "src_en": "Sky News Arabia"
         }
       ]
     }
