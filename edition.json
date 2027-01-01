@@ -1,56 +1,56 @@
 {
-  "id": "2027-01-01T06:00",
+  "id": "2027-01-01T07:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "6:00 AM",
-  "cairo": "4:00 AM",
+  "uae": "7:00 AM",
+  "cairo": "5:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إنه لا يوجد شيء وشيك بخصوص إيران.",
+          "ar": "قال الرئيس الأميركي دونالد ترمب إنه لن يخبر وسائل الإعلام ما إذا كانت الولايات المتحدة ستستأنف الضربات على إيران.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said he would not tell the media whether the United States would resume strikes on Iran.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "فرضت دبي غرامات تصل إلى 20 ألف درهم على مخالفات المركبات ذاتية القيادة، بما في ذلك التشغيل دون ترخيص والتعديلات غير المصرح بها، بموجب لوائح جديدة.",
+          "src_ar": "جلف نيوز",
+          "en": "Dubai imposed fines of up to Dh20,000 for self-driving vehicle violations, including unlicensed operations and unauthorized modifications, under new regulations.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "قال الرئيس الأميركي دونالد ترمب إن الولايات المتحدة منفتحة على جميع الخيارات بخصوص كوبا.",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump said the United States was open to all options regarding Cuba.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قال الرئيس الأميركي دونالد ترمب إنه يعتقد أن عائلة كاسترو ستغادر كوبا.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "US President Donald Trump said there is nothing imminent regarding Iran.",
+          "en": "US President Donald Trump said he believed the Castro family would leave Cuba.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "نقلت قناة «فوكس نيوز» عن مسؤولين أن إدارة الرئيس الأميركي دونالد ترمب تعكف حاليًا على التحضير لعمليات قتالية محتملة ضد إيران.",
+          "ar": "قال الرئيس الأميركي دونالد ترمب إنه لا أحد أكثر منه صرامة مع الصين، وإن علاقة جيدة تربط بلاده بها.",
           "src_ar": "الجزيرة",
-          "en": "Fox News quoted officials as saying US President Donald Trump's administration is currently preparing for possible combat operations against Iran.",
+          "en": "US President Donald Trump said no one was tougher than him on China and that his country had a good relationship with it.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "استدعت نيجيريا سفيرها لدى الأمم المتحدة على خلفية تصريحات منسوبة إليه بشأن ضربات أميركية على كوبا.",
+          "ar": "أفرجت كوبا عن معارض اعتُقل بعد وقت قصير من هجوم أميركي، بحسب جماعة ناشطة.",
           "src_ar": "رويترز",
-          "en": "Nigeria recalled its UN ambassador over reported remarks on US strikes on Cuba.",
+          "en": "Cuba released a dissident detained shortly after a US attack, an activist group said.",
           "src_en": "Reuters"
         },
         {
-          "ar": "عُيّن لي زيلدين سفيرًا أميركيًا بالإنابة لدى الأمم المتحدة.",
+          "ar": "حثّ الرئيس الأميركي دونالد ترمب على إجراء تحقيقات اتحادية باستخدام قانون من حقبة الحرب الباردة حظر الحزب الشيوعي.",
           "src_ar": "رويترز",
-          "en": "Lee Zeldin was appointed acting US ambassador to the UN.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "اعتقلت قوات الاحتلال الإسرائيلي فتى فلسطينيًا خلال اقتحام قرية مادما جنوبي نابلس بالضفة الغربية المحتلة.",
-          "src_ar": "الجزيرة",
-          "en": "Israeli occupation forces arrested a Palestinian boy during a raid on the village of Madama, south of Nablus in the occupied West Bank.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قاطع متظاهرون في العاصمة السويدية ستوكهولم احتفالات رأس السنة الميلادية وشاركوا في مسيرة تضامنية مع الفلسطينيين، مطالبين بوقف الاعتداءات الإسرائيلية على قطاع غزة وإنهاء الاحتلال.",
-          "src_ar": "الجزيرة",
-          "en": "Protesters in the Swedish capital Stockholm boycotted New Year celebrations and took part in a march in solidarity with Palestinians, demanding an end to Israeli attacks on the Gaza Strip and to the occupation.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "رُفعت دعوى قضائية ضد ولاية نيويورك الأميركية بشأن قانون سلامة الأطفال على الإنترنت.",
-          "src_ar": "رويترز",
-          "en": "New York was sued over its children's online safety law.",
+          "en": "US President Donald Trump urged federal probes using a Cold War-era law that outlawed the Communist Party.",
           "src_en": "Reuters"
         }
       ]
@@ -60,27 +60,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "أرجأت شركة «سبايس جيت» الهندية إعلان نتائجها المتأخرة للربع المنتهي في يونيو وسط أزمة تمويل.",
-          "src_ar": "رويترز",
-          "en": "India's SpiceJet delayed its overdue June-quarter results amid a funding crisis.",
-          "src_en": "Reuters"
+          "ar": "رفعت الولايات المتحدة الرسوم الجمركية على سيارات الركاب وقطع غيار السيارات الكندية من 25% إلى 35%.",
+          "src_ar": "جلف نيوز وسي إن بي سي عربية",
+          "en": "The United States raised tariffs on Canadian passenger vehicles and auto parts from 25% to 35%.",
+          "src_en": "Gulf News and CNBC Arabia"
         },
         {
-          "ar": "أنهت الأسهم الأميركية عام 2026 على تراجع للجلسة الرابعة على التوالي، مختتمة عامًا متقلبًا اتسم بعدم اليقين بشأن الذكاء الاصطناعي وتشديد السياسة النقدية.",
-          "src_ar": "رويترز",
-          "en": "US stocks ended 2026 lower for a fourth straight session, capping a volatile year marked by AI uncertainty and tighter monetary policy.",
-          "src_en": "Reuters"
-        }
-      ]
-    },
-    {
-      "ar": "رياضة",
-      "en": "Sport",
-      "items": [
+          "ar": "تضاعفت صادرات كوريا الجنوبية مقارنة بما كانت عليه قبل عام لتصل إلى مستوى قياسي بلغ 141.3 مليار دولار في ديسمبر.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "South Korea's exports doubled compared with a year earlier to a record $141.3 billion in December.",
+          "src_en": "CNBC Arabia"
+        },
         {
-          "ar": "وقّع جوش كوشنر وبوب آيغر اتفاقية لشراء فريق ليكرز.",
+          "ar": "يتوقع المتداولون ثلاث زيادات في أسعار فائدة مجلس الاحتياطي الاتحادي الأميركي بحلول يونيو مع تصاعد مخاطر التضخم.",
           "src_ar": "رويترز",
-          "en": "Josh Kushner and Bob Iger signed a purchase agreement for the Lakers.",
+          "en": "Traders expect three US Federal Reserve rate hikes by June as inflation risks rise.",
           "src_en": "Reuters"
         }
       ]
