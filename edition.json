@@ -1,49 +1,31 @@
 {
-  "id": "2027-01-01T22:00",
+  "id": "2027-01-01T23:00",
   "date_ar": "الجمعة 1 يناير 2027",
   "date_en": "Friday, 1 January 2027",
-  "uae": "10:00 PM",
-  "cairo": "8:00 PM",
+  "uae": "11:00 PM",
+  "cairo": "9:00 PM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة الخارجية البريطانية سحب موظفيها مؤقتًا من إيران بسبب الوضع الأمني، مع استمرار عمل السفارة عن بعد",
+          "ar": "قال رئيس مجلس السيادة السوداني إن هجومًا عبر الحدود الشرقية انطلق من داخل إثيوبيا وإن السودان لديه أدلة، مطالبًا النظام الإثيوبي بوقف دعم المليشيا والتدخل والعدوان",
           "src_ar": "الجزيرة",
-          "en": "Britain's Foreign Office announced the temporary withdrawal of its staff from Iran due to the security situation, with the embassy continuing to operate remotely",
+          "en": "Sudan's Sovereignty Council head said an attack across the eastern border was launched from inside Ethiopia and Sudan has evidence, demanding the Ethiopian regime stop supporting the militia and stop intervention and aggression",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال تقييم استخباراتي أمريكي رفعت عنه السرية وصدر الجمعة إن كوبا ونيكاراجوا تعتمدان بشكل كبير على الصين لتطوير أنظمة مسيرات عسكرية",
-          "src_ar": "رويترز",
-          "en": "A declassified US intelligence assessment issued Friday said Cuba and Nicaragua rely heavily on China to develop military drone systems",
-          "src_en": "Reuters"
+          "ar": "مددت النيجر أسبوعًا إضافيًا مهلة أفراد قبيلة المحاميد البدو لمغادرة أراضيها، بطلب من الرئيس الجزائري عبد المجيد تبون",
+          "src_ar": "الجزيرة",
+          "en": "Niger extended by one additional week the deadline for Mahamid Bedouin tribe members to leave its territory, at the request of Algerian President Abdelmadjid Tebboune",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تتواصل عروض الطائرات المسيرة في القرية العالمية بدبي الليلة",
-          "src_ar": "جلف نيوز",
-          "en": "Drone shows continue at Global Village in Dubai tonight",
-          "src_en": "Gulf News"
-        }
-      ]
-    },
-    {
-      "title_ar": "اقتصاد",
-      "title_en": "Economy",
-      "items": [
-        {
-          "ar": "أكد وزير النفط العراقي باسم محمد خضير العبادي اكتمال المسح الزلزالي ثنائي الأبعاد وحفر بئرين تقييميتين في حقل أبو خيمة بالمثنى، مع توقع إعلان الاكتشاف نهاية 2027 وبدء الإنتاج نهاية 2028 بطاقة 30 ألف برميل يوميًا",
-          "src_ar": "CNBC عربية",
-          "en": "Iraqi Oil Minister Basim Mohammed Khudair al-Abadi confirmed completion of the 2D seismic survey and two appraisal wells at Abu Khaima field in Muthanna, with a discovery announcement expected end-2027 and production start end-2028 at 30,000 barrels per day",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "علقت محفظة بينانس خدمات بروتوكول Relay بعد حادث أمني أصاب خدمات العملات المشفرة",
-          "src_ar": "CNBC عربية",
-          "en": "Binance Wallet suspended Relay Protocol services after a security incident hit crypto services",
-          "src_en": "CNBC Arabia"
+          "ar": "أعربت الإمارات عن تضامنها مع تركيا وعزت في ضحايا حادث انقلاب حافلة في ولاية أرضروم",
+          "src_ar": "وام",
+          "en": "The UAE expressed solidarity with Türkiye and offered condolences for the victims of a bus overturning accident in Erzurum province",
+          "src_en": "WAM"
         }
       ]
     },
@@ -52,9 +34,15 @@
       "title_en": "Sport",
       "items": [
         {
-          "ar": "حجز الأهلي مقعده في ربع نهائي كأس مصر بفوز صعب بهدفين على بتروجت، ليواجه المقاولون العرب في الدور المقبل",
+          "ar": "تلقى مجلس إدارة الزمالك برئاسة حسين لبيب اعتذارًا رسميًا من عضو المجلس حسين السيد عن الإشراف على ملف الكرة، بعد ساعات من اعتذار بدر حامد عن رئاسة قطاعات الكرة",
+          "src_ar": "العربية مصر",
+          "en": "Zamalek's board, chaired by Hussein Labib, received an official apology from board member Hussein El-Sayed from supervising the football file, hours after Badr Hamed declined heading the football sectors",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "فاز الهلال على النصر 1-0 وعزز صدارته للدوري موسعًا الفارق إلى 6 نقاط",
           "src_ar": "في الجول",
-          "en": "Al Ahly booked their Egypt Cup quarter-final place with a hard-fought two-goal win over Petrojet, to face Arab Contractors next",
+          "en": "Al-Hilal beat Al-Nassr 1-0, strengthened their league lead and widened the gap to 6 points",
           "src_en": "FilGoal"
         }
       ]
