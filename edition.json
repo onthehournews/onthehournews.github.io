@@ -1,50 +1,56 @@
 {
-  "id": "2027-01-01T05:00",
+  "id": "2027-01-01T06:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "6:00 AM",
+  "cairo": "4:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أبلغت ناقلة عن وقوع انفجار ناجم عن مقذوف لم تتحدد طبيعته على جانبها الأيسر، على بعد تسعة أميال بحرية إلى الشمال من صحار في عُمان، بحسب هيئة عمليات التجارة البحرية البريطانية نقلًا عن رويترز.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "A tanker reported an explosion caused by a projectile of undetermined nature on its port side, nine nautical miles north of Sohar in Oman, according to the UK Maritime Trade Operations, via Reuters.",
-          "src_en": "CNBC Arabia"
+          "ar": "قال الرئيس الأميركي دونالد ترمب إنه لا يوجد شيء وشيك بخصوص إيران.",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "US President Donald Trump said there is nothing imminent regarding Iran.",
+          "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال وزير الخارجية الإيراني إن طهران مستعدة للحرب أكثر من أي وقت مضى، وإن الهدف الرئيسي لمن يسعون إلى التصعيد هو تقويض المبادرات الإقليمية الراهنة.",
+          "ar": "نقلت قناة «فوكس نيوز» عن مسؤولين أن إدارة الرئيس الأميركي دونالد ترمب تعكف حاليًا على التحضير لعمليات قتالية محتملة ضد إيران.",
           "src_ar": "الجزيرة",
-          "en": "Iran's foreign minister said Tehran is more ready for war than ever, and that the main aim of those seeking escalation is to undermine current regional initiatives.",
+          "en": "Fox News quoted officials as saying US President Donald Trump's administration is currently preparing for possible combat operations against Iran.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت الكونغو والمتمردون المدعومون من رواندا وقفًا للقتال في شرق البلاد لمدة شهر واحد.",
+          "ar": "استدعت نيجيريا سفيرها لدى الأمم المتحدة على خلفية تصريحات منسوبة إليه بشأن ضربات أميركية على كوبا.",
           "src_ar": "رويترز",
-          "en": "Congo and Rwanda-backed rebels announced a one-month pause in fighting in the east of the country.",
+          "en": "Nigeria recalled its UN ambassador over reported remarks on US strikes on Cuba.",
           "src_en": "Reuters"
         },
         {
-          "ar": "دعا الرئيس الصيني شي جينبينغ سكان تايوان إلى تعزيز العلاقات السلمية و«إعادة التوحيد» مع الصين في خطابه بمناسبة رأس السنة، بنبرة أكثر ليونة من السنوات السابقة.",
+          "ar": "عُيّن لي زيلدين سفيرًا أميركيًا بالإنابة لدى الأمم المتحدة.",
           "src_ar": "رويترز",
-          "en": "Chinese President Xi Jinping called on the people of Taiwan to promote peaceful relations and \"reunification\" with China in his New Year's Eve address, striking a softer tone than in previous years.",
+          "en": "Lee Zeldin was appointed acting US ambassador to the UN.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أعلن حاكم ولاية فرجينيا الأميركية حالة الطوارئ استجابة لتصاعد التهديدات والهجمات السيبرانية.",
-          "src_ar": "رويترز",
-          "en": "The governor of the US state of Virginia declared a state of emergency in response to escalating cyber threats and attacks.",
-          "src_en": "Reuters"
+          "ar": "اعتقلت قوات الاحتلال الإسرائيلي فتى فلسطينيًا خلال اقتحام قرية مادما جنوبي نابلس بالضفة الغربية المحتلة.",
+          "src_ar": "الجزيرة",
+          "en": "Israeli occupation forces arrested a Palestinian boy during a raid on the village of Madama, south of Nablus in the occupied West Bank.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ألغى الرئيس الجديد لهيئة حماية المستهلك في إدارة الرئيس الأميركي دونالد ترمب خطة لخفض عدد موظفي الوكالة، بحسب رسالة بالبريد الإلكتروني.",
+          "ar": "قاطع متظاهرون في العاصمة السويدية ستوكهولم احتفالات رأس السنة الميلادية وشاركوا في مسيرة تضامنية مع الفلسطينيين، مطالبين بوقف الاعتداءات الإسرائيلية على قطاع غزة وإنهاء الاحتلال.",
+          "src_ar": "الجزيرة",
+          "en": "Protesters in the Swedish capital Stockholm boycotted New Year celebrations and took part in a march in solidarity with Palestinians, demanding an end to Israeli attacks on the Gaza Strip and to the occupation.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رُفعت دعوى قضائية ضد ولاية نيويورك الأميركية بشأن قانون سلامة الأطفال على الإنترنت.",
           "src_ar": "رويترز",
-          "en": "The new chief of the consumer watchdog under US President Donald Trump rescinded a plan to cut agency staff, according to an email.",
+          "en": "New York was sued over its children's online safety law.",
           "src_en": "Reuters"
         }
       ]
@@ -54,28 +60,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رفعت الولايات المتحدة الرسوم الجمركية على السيارات الكندية، في تصعيد للحرب التجارية بين البلدين.",
+          "ar": "أرجأت شركة «سبايس جيت» الهندية إعلان نتائجها المتأخرة للربع المنتهي في يونيو وسط أزمة تمويل.",
           "src_ar": "رويترز",
-          "en": "The United States raised tariffs on Canadian autos, intensifying the trade war between the two countries.",
+          "en": "India's SpiceJet delayed its overdue June-quarter results amid a funding crisis.",
           "src_en": "Reuters"
         },
         {
-          "ar": "أنهت إدارة الطيران الفيدرالية الأميركية اتفاقًا للحصول على حصة محتملة في شركة «إير سبيس إنتليجنس» الناشئة في مجال الذكاء الاصطناعي.",
+          "ar": "أنهت الأسهم الأميركية عام 2026 على تراجع للجلسة الرابعة على التوالي، مختتمة عامًا متقلبًا اتسم بعدم اليقين بشأن الذكاء الاصطناعي وتشديد السياسة النقدية.",
           "src_ar": "رويترز",
-          "en": "The US Federal Aviation Administration finalized a deal for a potential stake in AI startup Air Space Intelligence.",
+          "en": "US stocks ended 2026 lower for a fourth straight session, capping a volatile year marked by AI uncertainty and tighter monetary policy.",
           "src_en": "Reuters"
-        },
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
         {
-          "ar": "رفض قاضٍ أميركي طلب شبكة «نيوزماكس» وقف اندماج «فوكس» مع «روكو».",
+          "ar": "وقّع جوش كوشنر وبوب آيغر اتفاقية لشراء فريق ليكرز.",
           "src_ar": "رويترز",
-          "en": "A US judge rejected Newsmax's bid to halt Fox's integration with Roku.",
+          "en": "Josh Kushner and Bob Iger signed a purchase agreement for the Lakers.",
           "src_en": "Reuters"
-        },
-        {
-          "ar": "دعت السعودية الشركات الناشئة إلى الابتكار لموسم حج 2027، مع التركيز على الذكاء الاصطناعي والخدمات اللوجستية وإدارة الحشود لتعزيز تجربة الحج.",
-          "src_ar": "غلف نيوز",
-          "en": "Saudi Arabia invited startups to innovate for the 2027 Hajj season, focusing on AI, logistics and crowd management to enhance the pilgrimage experience.",
-          "src_en": "Gulf News"
         }
       ]
     }
