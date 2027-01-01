@@ -1,63 +1,51 @@
 {
-  "id": "2027-01-01T04:00",
+  "id": "2027-01-01T05:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "وقّع الرئيس الأميركي دونالد ترمب إعلانًا رئاسيًا يحث فيه على إجراء تحقيقات فيدرالية واتخاذ إجراءات إنفاذ قانون، بموجب قانون يعود إلى حقبة الحرب الباردة، ضد المتهمين بوجود صلات لهم بالحكومة الكوبية.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump signed a presidential proclamation urging federal investigations and law-enforcement action, under a Cold War-era law, against those accused of having ties to the Cuban government.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قال الرئيس الأميركي دونالد ترمب لشبكة «إن بي سي نيوز» إنه تلقى إحاطة حول معلومات استخباراتية إسرائيلية تشير إلى إمكانية استهداف عقاره في جنوب فلوريدا بطائرات مسيرة قادمة من كوبا.",
+          "ar": "أبلغت ناقلة عن وقوع انفجار ناجم عن مقذوف لم تتحدد طبيعته على جانبها الأيسر، على بعد تسعة أميال بحرية إلى الشمال من صحار في عُمان، بحسب هيئة عمليات التجارة البحرية البريطانية نقلًا عن رويترز.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump told NBC News he had received a briefing on Israeli intelligence indicating his property in South Florida could be targeted by drones coming from Cuba.",
+          "en": "A tanker reported an explosion caused by a projectile of undetermined nature on its port side, nine nautical miles north of Sohar in Oman, according to the UK Maritime Trade Operations, via Reuters.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "حثّ الزعيم الكوري الشمالي كيم جونغ أون الرئيس الكوبي ميغيل دياز كانيل على الدفاع عن سيادة بلاده وحماية أمنها القومي في مواجهة «التهديدات والضغوط من الأعداء»، بحسب وكالة يونهاب للأنباء.",
-          "src_ar": "رويترز",
-          "en": "North Korean leader Kim Jong Un urged Cuban President Miguel Diaz-Canel to defend his country's sovereignty and protect its national security against \"threats and pressure from enemies\", according to Yonhap news agency.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إن لي زيلدين سيتولى منصب السفير الأميركي بالإنابة لدى الأمم المتحدة، على أن يسري ذلك فورًا، إلى جانب منصبه مديرًا لوكالة حماية البيئة.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "US President Donald Trump said Lee Zeldin will serve as acting US ambassador to the United Nations, effective immediately, alongside his post as administrator of the Environmental Protection Agency.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أعلنت شرطة دبي عودة الحركة المرورية إلى طبيعتها عقب احتفالات رأس السنة.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai Police announced traffic had returned to normal after the New Year celebrations.",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال الرئيس الأوكراني فولوديمير زيلينسكي لمواطني بلاده إن عليهم أن يفخروا بالإنجازات التي حققتها البلاد خلال الحرب، بما في ذلك تطوير تقنيات الطائرات المسيرة والصواريخ الباليستية وتنفيذ ضربات بعيدة المدى على أهداف للبنية التحتية الروسية.",
-          "src_ar": "رويترز",
-          "en": "Ukrainian President Volodymyr Zelensky told his citizens they should be proud of the country's achievements during the war, including developing drone and ballistic missile technologies and carrying out long-range strikes on Russian infrastructure targets.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "شهدت سماء العاصمة الجديدة في مصر عروضًا للبرج الأيقوني والألعاب النارية احتفالًا برأس السنة.",
-          "src_ar": "العربية مصر",
-          "en": "The sky of Egypt's New Capital saw Iconic Tower shows and fireworks celebrating the New Year.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال قيادي في حزب باستيف السنغالي إن المكتب الوطني لمكافحة الفساد استمع إلى رئيس البرلمان عثمان صونكو في إطار التحقيق بشأن عرض رشوة قال إنه تلقاه عندما كان رئيسًا للحكومة مقابل تمرير قانون.",
+          "ar": "قال وزير الخارجية الإيراني إن طهران مستعدة للحرب أكثر من أي وقت مضى، وإن الهدف الرئيسي لمن يسعون إلى التصعيد هو تقويض المبادرات الإقليمية الراهنة.",
           "src_ar": "الجزيرة",
-          "en": "A leader in Senegal's Pastef party said the national anti-corruption office heard parliament speaker Ousmane Sonko as part of the investigation into a bribe offer he said he received when he was prime minister in exchange for passing a law.",
+          "en": "Iran's foreign minister said Tehran is more ready for war than ever, and that the main aim of those seeking escalation is to undermine current regional initiatives.",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أعلنت الكونغو والمتمردون المدعومون من رواندا وقفًا للقتال في شرق البلاد لمدة شهر واحد.",
+          "src_ar": "رويترز",
+          "en": "Congo and Rwanda-backed rebels announced a one-month pause in fighting in the east of the country.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "دعا الرئيس الصيني شي جينبينغ سكان تايوان إلى تعزيز العلاقات السلمية و«إعادة التوحيد» مع الصين في خطابه بمناسبة رأس السنة، بنبرة أكثر ليونة من السنوات السابقة.",
+          "src_ar": "رويترز",
+          "en": "Chinese President Xi Jinping called on the people of Taiwan to promote peaceful relations and \"reunification\" with China in his New Year's Eve address, striking a softer tone than in previous years.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "أعلن حاكم ولاية فرجينيا الأميركية حالة الطوارئ استجابة لتصاعد التهديدات والهجمات السيبرانية.",
+          "src_ar": "رويترز",
+          "en": "The governor of the US state of Virginia declared a state of emergency in response to escalating cyber threats and attacks.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "ألغى الرئيس الجديد لهيئة حماية المستهلك في إدارة الرئيس الأميركي دونالد ترمب خطة لخفض عدد موظفي الوكالة، بحسب رسالة بالبريد الإلكتروني.",
+          "src_ar": "رويترز",
+          "en": "The new chief of the consumer watchdog under US President Donald Trump rescinded a plan to cut agency staff, according to an email.",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -66,16 +54,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قال رئيس الوزراء الكندي إن كندا الآن أقوى وأكثر وحدة وتصميمًا وطموحًا مما كانت عليه عندما بدأت الولايات المتحدة في اتخاذ إجراءات تجارية قبل ما يقرب من عامين.",
-          "src_ar": "الجزيرة",
-          "en": "Canada's prime minister said Canada is now stronger, more united, determined and ambitious than it was when the United States began taking trade measures nearly two years ago.",
-          "src_en": "Al Jazeera"
+          "ar": "رفعت الولايات المتحدة الرسوم الجمركية على السيارات الكندية، في تصعيد للحرب التجارية بين البلدين.",
+          "src_ar": "رويترز",
+          "en": "The United States raised tariffs on Canadian autos, intensifying the trade war between the two countries.",
+          "src_en": "Reuters"
         },
         {
-          "ar": "سجل مؤشر داو جونز أضعف نمو سنوي منذ عام 1994، وسجل مؤشر S&P 500 سلسلة تراجعات شهرية هي الأولى من نوعها منذ عام 1941، فيما سجل مؤشر الخوف أعلى إغلاق سنوي منذ عام 2022.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The Dow Jones index recorded its weakest annual growth since 1994, the S&P 500 recorded a streak of monthly declines that is the first of its kind since 1941, and the fear index recorded its highest annual close since 2022.",
-          "src_en": "CNBC Arabia"
+          "ar": "أنهت إدارة الطيران الفيدرالية الأميركية اتفاقًا للحصول على حصة محتملة في شركة «إير سبيس إنتليجنس» الناشئة في مجال الذكاء الاصطناعي.",
+          "src_ar": "رويترز",
+          "en": "The US Federal Aviation Administration finalized a deal for a potential stake in AI startup Air Space Intelligence.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "رفض قاضٍ أميركي طلب شبكة «نيوزماكس» وقف اندماج «فوكس» مع «روكو».",
+          "src_ar": "رويترز",
+          "en": "A US judge rejected Newsmax's bid to halt Fox's integration with Roku.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "دعت السعودية الشركات الناشئة إلى الابتكار لموسم حج 2027، مع التركيز على الذكاء الاصطناعي والخدمات اللوجستية وإدارة الحشود لتعزيز تجربة الحج.",
+          "src_ar": "غلف نيوز",
+          "en": "Saudi Arabia invited startups to innovate for the 2027 Hajj season, focusing on AI, logistics and crowd management to enhance the pilgrimage experience.",
+          "src_en": "Gulf News"
         }
       ]
     }
