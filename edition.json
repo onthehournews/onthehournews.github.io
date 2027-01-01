@@ -1,51 +1,51 @@
 {
-  "id": "2027-01-01T16:00",
+  "id": "2027-01-01T17:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "دخلت قواعد جديدة لاستخدام السكوتر الكهربائي في الإمارات حيز التنفيذ اليوم، وتحدد من يحتاج إلى تصريح والحد الأدنى لسن التقديم.",
+          "ar": "أوضحت وزارة الموارد المائية والري المصرية أن انخفاض مناسيب المياه في مجرى النيل وشبكة الترع إجراء طبيعي ومخطط ضمن دورة التشغيل السنوية المعتادة للمنظومة المائية والسد العالي.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Ministry of Water Resources and Irrigation said the drop in water levels in the Nile and canal network is a natural, planned measure within the usual annual operating cycle of the water system and the High Dam.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "انتهت مداهمة أمنية في مصر بمقتل 5 من تجار المخدرات وسيدة.",
+          "src_ar": "العربية مصر",
+          "en": "A security raid in Egypt ended with five drug dealers and a woman killed.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "حذرت وزارة العمل المصرية الشباب الراغب في فرص عمل بالخارج من أشخاص وصفحات وأرقام وهمية تنتحل صفة الوزارة وتدعي توفير فرص عمل مقابل مبالغ مالية.",
+          "src_ar": "العربية مصر",
+          "en": "Egypt's Ministry of Labour warned young people seeking jobs abroad against fake persons, pages and phone numbers impersonating the ministry and claiming to provide jobs for money.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "تجتاح أمطار ورياح قوية الإمارات، مع دعوة السلطات إلى الحذر بسبب طقس غير مستقر وعواصف رعدية وانخفاض درجات الحرارة واضطراب البحر.",
           "src_ar": "غلف نيوز",
-          "en": "New UAE e-scooter rules take effect today, setting out who needs a permit and the minimum application age.",
+          "en": "Rain and strong winds are sweeping across the UAE, with authorities urging caution as unstable weather brings thunderstorms, low temperatures and rough seas.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "هنّأ رئيس الدولة ونائباه رئيس مجلس السيادة الانتقالي في السودان بذكرى استقلال بلاده.",
-          "src_ar": "وكالة أنباء الإمارات",
-          "en": "The UAE President and his two deputies congratulated the Chairman of Sudan's Transitional Sovereignty Council on his country's independence anniversary.",
-          "src_en": "WAM"
+          "ar": "دخل حظر بريطانيا بيع التبغ لأي شخص وُلد في 1 يناير 2009 أو بعده حيز التنفيذ، لتصبح أول دولة في أوروبا تطبق قيودًا تهدف إلى منع الأجيال المتعاقبة من شراء السجائر قانونيًا.",
+          "src_ar": "رويترز العربية",
+          "en": "Britain's ban on selling tobacco to anyone born on or after 1 January 2009 has entered into force, making it the first country in Europe to apply restrictions aimed at preventing successive generations from legally buying cigarettes.",
+          "src_en": "Reuters Arabic"
         },
         {
-          "ar": "خرجت مظاهرة في ستوكهولم تضامنًا مع غزة، نددت بالانتهاكات الإسرائيلية ودعت إلى وقف استهداف المدنيين والصحفيين.",
-          "src_ar": "الجزيرة",
-          "en": "A demonstration in Stockholm in solidarity with Gaza condemned Israeli violations and called for an end to targeting civilians and journalists.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "نعى الجيش اللبناني أحد عناصره الذي توفي متأثرًا بإصابته خلال مشاركته في مهمة حفظ أمن في 25 كانون الأول الماضي في منطقة البقاع.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Lebanese army mourned one of its members who died from injuries sustained during a security mission on 25 December in the Bekaa region.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "لقي أربعة أشخاص حتفهم وفُقد أربعة عشر آخرون بعد أن غمرت سيول قرى بمقاطعة سولاويسي الوسطى في إندونيسيا.",
-          "src_ar": "رويترز",
-          "en": "Four people died and fourteen others are missing after floods inundated villages in Indonesia's Central Sulawesi province.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "توفي عالم الآثار الألماني روديغر فيلتين، مكتشف موقع الفاو الأثري بالسعودية، عن 76 عامًا.",
-          "src_ar": "الجزيرة",
-          "en": "German archaeologist Rudiger Velten, discoverer of the Al-Faw archaeological site in Saudi Arabia, has died aged 76.",
-          "src_en": "Al Jazeera"
+          "ar": "حذر البابا ليو، بابا الفاتيكان، من «عبادة القوة» في عظته بمناسبة العام الجديد، قائلًا إن الهيمنة والتقدم التكنولوجي لا يمكن أن يلبيا تطلعات البشرية إلى السلام والحرية.",
+          "src_ar": "رويترز العربية",
+          "en": "Pope Leo warned against the \"worship of power\" in his New Year sermon, saying neither domination nor technological progress can meet humanity's aspirations for peace and freedom.",
+          "src_en": "Reuters Arabic"
         }
       ]
     },
@@ -54,15 +54,21 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "سجّل برنامج الأغذية العالمي قفزة في كلفة السلة الغذائية بالسودان بنسبة 288%، وسط صعود الدولار إلى 19 ضعفًا أمام الجنيه مقارنة بفترة ما قبل الحرب.",
-          "src_ar": "الجزيرة",
-          "en": "The World Food Programme recorded a 288% jump in the cost of the food basket in Sudan, as the dollar rose to 19 times its pre-war level against the pound.",
-          "src_en": "Al Jazeera"
+          "ar": "مددت السعودية مبادرة إعفاء المكلفين من الغرامات الضريبية 6 أشهر.",
+          "src_ar": "العربية بيزنس",
+          "en": "Saudi Arabia has extended its initiative exempting taxpayers from tax fines by six months.",
+          "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أعلنت المفوضية الأوروبية بدء التطبيق المبدئي لاتفاقيتي التجارة الحرة وحماية الاستثمارات بين الاتحاد الأوروبي وإندونيسيا اعتبارًا من اليوم، على أن يؤدي الاتفاق إلى إلغاء 80% من بنود الرسوم الجمركية الإندونيسية.",
+          "ar": "يفرض قانون جديد في نيويورك رقابة أكثر صرامة على شركات الذكاء الاصطناعي الكبرى، وتخضع له 6 شركات أبرزها أوبن إيه آي وغوغل وميتا ومايكروسوفت وأنثروبيك وسبيس إكس.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The European Commission announced the provisional application of the EU-Indonesia free trade and investment protection agreements from today, with the deal set to eliminate 80% of Indonesian tariff lines.",
+          "en": "A new New York law imposes stricter oversight on major artificial intelligence companies, covering six firms including OpenAI, Google, Meta, Microsoft, Anthropic and SpaceX.",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "سجلت شركة BYD أبطأ نمو لمبيعاتها في 6 سنوات، إذ باعت 4.6 مليون سيارة خلال 2026، وتراجع نمو صادراتها إلى 76.5% مقابل 150.7% في العام السابق.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "BYD recorded its slowest sales growth in six years, selling 4.6 million cars during 2026, while export growth fell to 76.5% from 150.7% the previous year.",
           "src_en": "CNBC Arabia"
         }
       ]
@@ -72,16 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "عيّن المريخ السوداني بيني ماكارثي مديرًا فنيًا للفريق.",
-          "src_ar": "في الجول",
-          "en": "Sudanese club Al Merrikh have appointed Benni McCarthy as head coach.",
-          "src_en": "FilGoal"
-        },
-        {
-          "ar": "يُقام تحدي تسلق التلال في ليوا ضمن مهرجان تل مرعب، وهو سباق قدرة يجمع بين الإثارة والتحمل.",
-          "src_ar": "الإمارات اليوم",
-          "en": "The hill-climb challenge is being held in Liwa as part of the Moreeb Dune Festival, an endurance race combining excitement and stamina.",
-          "src_en": "Emirates Today"
+          "ar": "انطلقت فترة الانتقالات الشتوية في مصر اليوم وتستمر حتى 18 فبراير، وأعلن الأهلي أولى صفقاته.",
+          "src_ar": "الشرق بلومبرغ مصر",
+          "en": "Egypt's winter transfer window opened today and runs until 18 February, with Al Ahly announcing their first signing.",
+          "src_en": "Asharq Bloomberg Egypt"
         }
       ]
     }
