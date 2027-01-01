@@ -1,56 +1,62 @@
 {
-  "id": "2027-01-01T07:00",
+  "id": "2027-01-01T08:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "7:00 AM",
-  "cairo": "5:00 AM",
+  "uae": "8:00 AM",
+  "cairo": "6:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إنه لن يخبر وسائل الإعلام ما إذا كانت الولايات المتحدة ستستأنف الضربات على إيران.",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said he would not tell the media whether the United States would resume strikes on Iran.",
-          "src_en": "Al Jazeera"
+          "ar": "يبدأ الفصل الدراسي الثاني لطلبة الصفوف من الأول إلى الثاني عشر يوم الاثنين المقبل، بواقع 60 يوم تمدرس موزعة على 12 أسبوعًا.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The second term for students in grades 1 to 12 begins next Monday, with 60 school days spread over 12 weeks.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "فرضت دبي غرامات تصل إلى 20 ألف درهم على مخالفات المركبات ذاتية القيادة، بما في ذلك التشغيل دون ترخيص والتعديلات غير المصرح بها، بموجب لوائح جديدة.",
+          "ar": "تبدأ الإمارات عام 2027 بأمطار متفرقة، ودرجات حرارة تنخفض إلى 4 درجات مئوية، ورياح تصل سرعتها إلى 55 كيلومترًا في الساعة، مع احتمال مزيد من الأمطار خلال الأيام المقبلة.",
           "src_ar": "جلف نيوز",
-          "en": "Dubai imposed fines of up to Dh20,000 for self-driving vehicle violations, including unlicensed operations and unauthorized modifications, under new regulations.",
+          "en": "The UAE starts 2027 with scattered rainfall, temperatures as low as 4°C and winds reaching 55km/h, with more rain possible over the coming days.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إن الولايات المتحدة منفتحة على جميع الخيارات بخصوص كوبا.",
+          "ar": "شكر الرئيس الروسي فلاديمير بوتين مواطنيه على دعمهم للمشاركين في الحرب بأوكرانيا، ووجه رسالة إلى الجنود الروس خلال كلمته بمناسبة حلول عام 2027، قائلًا: «نعلم أننا سننتصر معًا».",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said the United States was open to all options regarding Cuba.",
+          "en": "Russian President Vladimir Putin thanked his citizens for supporting participants in the war in Ukraine and addressed Russian soldiers in his speech marking the arrival of 2027, saying: \"We know we will win together.\"",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إنه يعتقد أن عائلة كاسترو ستغادر كوبا.",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "US President Donald Trump said he believed the Castro family would leave Cuba.",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال الرئيس الأميركي دونالد ترمب إنه لا أحد أكثر منه صرامة مع الصين، وإن علاقة جيدة تربط بلاده بها.",
+          "ar": "يرفض نتنياهو إخلاء مقر إقامة رئيس الحكومة الإسرائيلية لصالح خلفه آيزنكوت الذي يقيم في فندق.",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said no one was tougher than him on China and that his country had a good relationship with it.",
+          "en": "Netanyahu refuses to vacate the Israeli prime minister's residence for his successor Eisenkot, who is staying in a hotel.",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أفرجت كوبا عن معارض اعتُقل بعد وقت قصير من هجوم أميركي، بحسب جماعة ناشطة.",
+          "ar": "زار الزعيم الكوري الشمالي كيم جونغ أون مصنعًا للذخائر، بحسب وكالة الأنباء المركزية الكورية.",
           "src_ar": "رويترز",
-          "en": "Cuba released a dissident detained shortly after a US attack, an activist group said.",
+          "en": "North Korean leader Kim Jong Un visited a munitions factory, KCNA reported.",
           "src_en": "Reuters"
         },
         {
-          "ar": "حثّ الرئيس الأميركي دونالد ترمب على إجراء تحقيقات اتحادية باستخدام قانون من حقبة الحرب الباردة حظر الحزب الشيوعي.",
+          "ar": "حث رئيس المحكمة العليا الأميركية جون روبرتس على «الاحترام المتبادل» بين فروع الحكومة الأميركية.",
           "src_ar": "رويترز",
-          "en": "US President Donald Trump urged federal probes using a Cold War-era law that outlawed the Communist Party.",
+          "en": "US Chief Justice John Roberts urged 'mutual respect' among branches of the US government.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "سوّى هانتر بايدن دعوى قضائية بشأن ملايين الدولارات من الأتعاب القانونية.",
+          "src_ar": "رويترز",
+          "en": "Hunter Biden resolved a lawsuit over millions of dollars in legal fees.",
+          "src_en": "Reuters"
+        },
+        {
+          "ar": "توفيت ماري بيل، القاتلة البريطانية سيئة السمعة للأطفال، بحسب ما أفادت هيئة الإذاعة البريطانية.",
+          "src_ar": "رويترز",
+          "en": "Mary Bell, the notorious British child killer, has died, the BBC reported.",
           "src_en": "Reuters"
         }
       ]
@@ -60,21 +66,15 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "رفعت الولايات المتحدة الرسوم الجمركية على سيارات الركاب وقطع غيار السيارات الكندية من 25% إلى 35%.",
-          "src_ar": "جلف نيوز وسي إن بي سي عربية",
-          "en": "The United States raised tariffs on Canadian passenger vehicles and auto parts from 25% to 35%.",
-          "src_en": "Gulf News and CNBC Arabia"
-        },
-        {
-          "ar": "تضاعفت صادرات كوريا الجنوبية مقارنة بما كانت عليه قبل عام لتصل إلى مستوى قياسي بلغ 141.3 مليار دولار في ديسمبر.",
+          "ar": "ضخ الاحتياطي الفدرالي الأميركي 20.5 مليار دولار من السيولة عبر تسهيل إعادة الشراء الدائم خلال تعاملات الخميس، مع سعي البنوك والمستثمرين إلى تأمين احتياجاتهم التمويلية قبيل نهاية العام، وفقًا لبيانات بنك الاحتياطي الفدرالي في نيويورك.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "South Korea's exports doubled compared with a year earlier to a record $141.3 billion in December.",
+          "en": "The US Federal Reserve injected $20.5 billion of liquidity through its standing repo facility during Thursday's trading, as banks and investors sought to secure their funding needs before year-end, according to New York Fed data.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "يتوقع المتداولون ثلاث زيادات في أسعار فائدة مجلس الاحتياطي الاتحادي الأميركي بحلول يونيو مع تصاعد مخاطر التضخم.",
+          "ar": "يخشى مستهلكو السكر في الولايات المتحدة ارتفاع الأسعار بسبب زيادة مقترحة في الرسوم الجمركية.",
           "src_ar": "رويترز",
-          "en": "Traders expect three US Federal Reserve rate hikes by June as inflation risks rise.",
+          "en": "US sugar consumers worry about higher prices from a proposed tariff increase.",
           "src_en": "Reuters"
         }
       ]
