@@ -1,51 +1,51 @@
 {
-  "id": "2027-01-01T15:00",
+  "id": "2027-01-01T16:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "3:00 PM",
-  "cairo": "1:00 PM",
+  "uae": "4:00 PM",
+  "cairo": "2:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حذّرت مصر من مافيا «التسفير» التي تروّج لوظائف وهمية في الخارج.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt warned against a smuggling mafia promoting fake jobs abroad.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "أصدرت الإمارات تحذيرًا من الطقس حتى منتصف الليل، مع توقعات بأمطار ورعد وبرق ورياح قوية، وانخفضت الحرارة إلى 8.8 درجة مئوية في جبل جيس.",
+          "ar": "دخلت قواعد جديدة لاستخدام السكوتر الكهربائي في الإمارات حيز التنفيذ اليوم، وتحدد من يحتاج إلى تصريح والحد الأدنى لسن التقديم.",
           "src_ar": "غلف نيوز",
-          "en": "The UAE issued a weather alert until midnight, with rain, thunder, lightning and strong winds forecast, and temperatures fell to 8.8°C on Jebel Jais.",
+          "en": "New UAE e-scooter rules take effect today, setting out who needs a permit and the minimum application age.",
           "src_en": "Gulf News"
         },
         {
-          "ar": "استقطبت احتفالات العام الجديد في مهرجان الشيخ زايد أكثر من 170 ألف زائر، وحطمت 7 أرقام قياسية عالمية في «غينيس».",
+          "ar": "هنّأ رئيس الدولة ونائباه رئيس مجلس السيادة الانتقالي في السودان بذكرى استقلال بلاده.",
           "src_ar": "وكالة أنباء الإمارات",
-          "en": "New Year celebrations at the Sheikh Zayed Festival attracted more than 170,000 visitors and broke 7 Guinness world records.",
+          "en": "The UAE President and his two deputies congratulated the Chairman of Sudan's Transitional Sovereignty Council on his country's independence anniversary.",
           "src_en": "WAM"
         },
         {
-          "ar": "أضافت دبي 43,500 موقف سيارات في عام 2026، ووسّعت الخدمات إلى 70 منطقة سكنية و11 مركز تسوق.",
-          "src_ar": "غلف نيوز",
-          "en": "Dubai added 43,500 parking spaces in 2026, expanding services to 70 residential communities and 11 shopping centres.",
-          "src_en": "Gulf News"
+          "ar": "خرجت مظاهرة في ستوكهولم تضامنًا مع غزة، نددت بالانتهاكات الإسرائيلية ودعت إلى وقف استهداف المدنيين والصحفيين.",
+          "src_ar": "الجزيرة",
+          "en": "A demonstration in Stockholm in solidarity with Gaza condemned Israeli violations and called for an end to targeting civilians and journalists.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "نفى الجيش اللبناني في بيان مقتل أحد عناصره خلال مواجهة احتجاجات في بيروت أمس.",
+          "ar": "نعى الجيش اللبناني أحد عناصره الذي توفي متأثرًا بإصابته خلال مشاركته في مهمة حفظ أمن في 25 كانون الأول الماضي في منطقة البقاع.",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The Lebanese army denied in a statement that one of its members was killed during protest confrontations in Beirut yesterday.",
+          "en": "The Lebanese army mourned one of its members who died from injuries sustained during a security mission on 25 December in the Bekaa region.",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال باحثون إن متسللين إلكترونيين يعملون بوتيرة متسارعة على تطوير أدوات استغلال قد تهدد أمن مئات الملايين من هواتف آيفون.",
+          "ar": "لقي أربعة أشخاص حتفهم وفُقد أربعة عشر آخرون بعد أن غمرت سيول قرى بمقاطعة سولاويسي الوسطى في إندونيسيا.",
           "src_ar": "رويترز",
-          "en": "Researchers said hackers are working at an accelerating pace to develop exploit tools that could threaten the security of hundreds of millions of iPhones.",
+          "en": "Four people died and fourteen others are missing after floods inundated villages in Indonesia's Central Sulawesi province.",
           "src_en": "Reuters"
+        },
+        {
+          "ar": "توفي عالم الآثار الألماني روديغر فيلتين، مكتشف موقع الفاو الأثري بالسعودية، عن 76 عامًا.",
+          "src_ar": "الجزيرة",
+          "en": "German archaeologist Rudiger Velten, discoverer of the Al-Faw archaeological site in Saudi Arabia, has died aged 76.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +54,16 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "تواصل مصر خفض واردات الغاز المسال في يناير تحت ضغط ارتفاع الأسعار.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt continues to cut liquefied natural gas imports in January under pressure from rising prices.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "سجّل برنامج الأغذية العالمي قفزة في كلفة السلة الغذائية بالسودان بنسبة 288%، وسط صعود الدولار إلى 19 ضعفًا أمام الجنيه مقارنة بفترة ما قبل الحرب.",
+          "src_ar": "الجزيرة",
+          "en": "The World Food Programme recorded a 288% jump in the cost of the food basket in Sudan, as the dollar rose to 19 times its pre-war level against the pound.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "ارتفعت مخصصات دعم الكهرباء في مصر خلال أول 4 أشهر من العام المالي 2026-2027 بنسبة 66.1% لتبلغ 51.5 مليار جنيه، مقابل 31 مليار جنيه خلال الفترة نفسها من العام المالي السابق.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's electricity subsidy allocations rose by 66.1% in the first 4 months of fiscal year 2026-2027 to 51.5 billion pounds, compared with 31 billion pounds in the same period of the previous fiscal year.",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "اختتمت عقارات دبي عام 2026 بتصرفات تتجاوز 736 مليار درهم، استحوذت المبيعات على 64.7% منها.",
-          "src_ar": "الإمارات اليوم",
-          "en": "Dubai real estate closed 2026 with transactions exceeding 736 billion dirhams, of which sales accounted for 64.7%.",
-          "src_en": "Emirates Today"
+          "ar": "أعلنت المفوضية الأوروبية بدء التطبيق المبدئي لاتفاقيتي التجارة الحرة وحماية الاستثمارات بين الاتحاد الأوروبي وإندونيسيا اعتبارًا من اليوم، على أن يؤدي الاتفاق إلى إلغاء 80% من بنود الرسوم الجمركية الإندونيسية.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "The European Commission announced the provisional application of the EU-Indonesia free trade and investment protection agreements from today, with the deal set to eliminate 80% of Indonesian tariff lines.",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -78,10 +72,16 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "يستأنف أستون فيلا على قرار إيقاف تايرون مينجز 3 مباريات بعد طرده ضد ليفربول.",
+          "ar": "عيّن المريخ السوداني بيني ماكارثي مديرًا فنيًا للفريق.",
           "src_ar": "في الجول",
-          "en": "Aston Villa are appealing the decision to ban Tyrone Mings for 3 matches after his sending-off against Liverpool.",
+          "en": "Sudanese club Al Merrikh have appointed Benni McCarthy as head coach.",
           "src_en": "FilGoal"
+        },
+        {
+          "ar": "يُقام تحدي تسلق التلال في ليوا ضمن مهرجان تل مرعب، وهو سباق قدرة يجمع بين الإثارة والتحمل.",
+          "src_ar": "الإمارات اليوم",
+          "en": "The hill-climb challenge is being held in Liwa as part of the Moreeb Dune Festival, an endurance race combining excitement and stamina.",
+          "src_en": "Emirates Today"
         }
       ]
     }
