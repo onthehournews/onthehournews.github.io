@@ -1,51 +1,51 @@
 {
-  "id": "2027-01-01T17:00",
+  "id": "2027-01-01T18:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "5:00 PM",
-  "cairo": "3:00 PM",
+  "uae": "6:00 PM",
+  "cairo": "4:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "أوضحت وزارة الموارد المائية والري المصرية أن انخفاض مناسيب المياه في مجرى النيل وشبكة الترع إجراء طبيعي ومخطط ضمن دورة التشغيل السنوية المعتادة للمنظومة المائية والسد العالي.",
+          "ar": "سيطرت الحماية المدنية على حريق اندلع في شقة سكنية بالإسماعيلية.",
           "src_ar": "العربية مصر",
-          "en": "Egypt's Ministry of Water Resources and Irrigation said the drop in water levels in the Nile and canal network is a natural, planned measure within the usual annual operating cycle of the water system and the High Dam.",
+          "en": "Civil defence brought under control a fire that broke out in a residential apartment in Ismailia.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "انتهت مداهمة أمنية في مصر بمقتل 5 من تجار المخدرات وسيدة.",
-          "src_ar": "العربية مصر",
-          "en": "A security raid in Egypt ended with five drug dealers and a woman killed.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "تبادلت روسيا وأوكرانيا الاتهامات بانتهاك هدنة العام الجديد آلاف المرات، وقالت أوكرانيا إن 6 مدنيين قتلوا وأصيب 15 آخرون.",
+          "src_ar": "الجزيرة ومركز الأخبار",
+          "en": "Russia and Ukraine traded accusations of violating the New Year truce thousands of times, and Ukraine said 6 civilians were killed and 15 others injured.",
+          "src_en": "Al Jazeera and News Center"
         },
         {
-          "ar": "حذرت وزارة العمل المصرية الشباب الراغب في فرص عمل بالخارج من أشخاص وصفحات وأرقام وهمية تنتحل صفة الوزارة وتدعي توفير فرص عمل مقابل مبالغ مالية.",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Ministry of Labour warned young people seeking jobs abroad against fake persons, pages and phone numbers impersonating the ministry and claiming to provide jobs for money.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "بدأت اليونيفيل تقليص عديد قواتها والانسحاب من جنوب لبنان بصورة آمنة ومنظمة بعد انتهاء ولايتها، على أن تستكمل الانسحاب بنهاية 2027.",
+          "src_ar": "الجزيرة",
+          "en": "UNIFIL began reducing its troop numbers and withdrawing from south Lebanon safely and in an orderly manner after its mandate ended, to complete the withdrawal by the end of 2027.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "تجتاح أمطار ورياح قوية الإمارات، مع دعوة السلطات إلى الحذر بسبب طقس غير مستقر وعواصف رعدية وانخفاض درجات الحرارة واضطراب البحر.",
-          "src_ar": "غلف نيوز",
-          "en": "Rain and strong winds are sweeping across the UAE, with authorities urging caution as unstable weather brings thunderstorms, low temperatures and rough seas.",
-          "src_en": "Gulf News"
+          "ar": "دخلت هدنة إنسانية لمدة شهر برعاية قطرية حيز التنفيذ بين جيش الكونغو الديمقراطية وجبهة إعادة تأسيس الأمة في محيط مدينة أوفيرا وسهل الروزيزي.",
+          "src_ar": "الجزيرة",
+          "en": "A one-month humanitarian truce under Qatari sponsorship entered into force between the Democratic Republic of Congo army and the Front for the Re-foundation of the Nation around the city of Uvira and the Ruzizi plain.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "دخل حظر بريطانيا بيع التبغ لأي شخص وُلد في 1 يناير 2009 أو بعده حيز التنفيذ، لتصبح أول دولة في أوروبا تطبق قيودًا تهدف إلى منع الأجيال المتعاقبة من شراء السجائر قانونيًا.",
+          "ar": "قال الاتحاد الأوروبي إنه يعارض أي تغيير أحادي الجانب للوضع الراهن في مضيق تايوان.",
           "src_ar": "رويترز العربية",
-          "en": "Britain's ban on selling tobacco to anyone born on or after 1 January 2009 has entered into force, making it the first country in Europe to apply restrictions aimed at preventing successive generations from legally buying cigarettes.",
+          "en": "The European Union said it opposes any unilateral change to the status quo in the Taiwan Strait.",
           "src_en": "Reuters Arabic"
         },
         {
-          "ar": "حذر البابا ليو، بابا الفاتيكان، من «عبادة القوة» في عظته بمناسبة العام الجديد، قائلًا إن الهيمنة والتقدم التكنولوجي لا يمكن أن يلبيا تطلعات البشرية إلى السلام والحرية.",
-          "src_ar": "رويترز العربية",
-          "en": "Pope Leo warned against the \"worship of power\" in his New Year sermon, saying neither domination nor technological progress can meet humanity's aspirations for peace and freedom.",
-          "src_en": "Reuters Arabic"
+          "ar": "أعلنت ولاية فرجينيا الأميركية حالة الطوارئ لمدة 45 يوما لمواجهة هجمات سيبرانية تهدد أنظمة حساسة، واستعانت بالحرس الوطني لتعزيز قدراتها.",
+          "src_ar": "الجزيرة",
+          "en": "The US state of Virginia declared a state of emergency for 45 days to confront cyberattacks threatening sensitive systems, and called on the National Guard to bolster its capabilities.",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -54,22 +54,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "مددت السعودية مبادرة إعفاء المكلفين من الغرامات الضريبية 6 أشهر.",
-          "src_ar": "العربية بيزنس",
-          "en": "Saudi Arabia has extended its initiative exempting taxpayers from tax fines by six months.",
+          "ar": "ارتفعت إيرادات الموازنة العامة المصرية من قناة السويس بنسبة 45% خلال أول 4 أشهر من العام المالي الحالي لتسجل نحو 57 مليار جنيه، وبلغت حصيلة الضرائب على القناة 50 مليار جنيه مقابل 38 مليار جنيه في الفترة المقابلة من العام المالي الماضي.",
+          "src_ar": "العربية مصر",
+          "en": "Egyptian state budget revenues from the Suez Canal rose by 45% during the first 4 months of the current fiscal year to about 57 billion pounds, and tax receipts from the canal reached 50 billion pounds compared with 38 billion pounds in the corresponding period of the previous fiscal year.",
+          "src_en": "Al Arabiya Egypt"
+        },
+        {
+          "ar": "اعتمد وزير المالية السعودي خطة الاقتراض لعام 2027 بقيمة 67.5 مليار دولار.",
+          "src_ar": "العربية Business",
+          "en": "The Saudi finance minister approved the 2027 borrowing plan worth 67.5 billion dollars.",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "يفرض قانون جديد في نيويورك رقابة أكثر صرامة على شركات الذكاء الاصطناعي الكبرى، وتخضع له 6 شركات أبرزها أوبن إيه آي وغوغل وميتا ومايكروسوفت وأنثروبيك وسبيس إكس.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "A new New York law imposes stricter oversight on major artificial intelligence companies, covering six firms including OpenAI, Google, Meta, Microsoft, Anthropic and SpaceX.",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "سجلت شركة BYD أبطأ نمو لمبيعاتها في 6 سنوات، إذ باعت 4.6 مليون سيارة خلال 2026، وتراجع نمو صادراتها إلى 76.5% مقابل 150.7% في العام السابق.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "BYD recorded its slowest sales growth in six years, selling 4.6 million cars during 2026, while export growth fell to 76.5% from 150.7% the previous year.",
-          "src_en": "CNBC Arabia"
+          "ar": "دخلت اتفاقية الشراكة الاقتصادية الشاملة بين الإمارات وسيراليون حيز التنفيذ.",
+          "src_ar": "وام",
+          "en": "The Comprehensive Economic Partnership Agreement between the UAE and Sierra Leone entered into force.",
+          "src_en": "WAM"
         }
       ]
     },
@@ -78,10 +78,10 @@
       "en": "Sport",
       "items": [
         {
-          "ar": "انطلقت فترة الانتقالات الشتوية في مصر اليوم وتستمر حتى 18 فبراير، وأعلن الأهلي أولى صفقاته.",
-          "src_ar": "الشرق بلومبرغ مصر",
-          "en": "Egypt's winter transfer window opened today and runs until 18 February, with Al Ahly announcing their first signing.",
-          "src_en": "Asharq Bloomberg Egypt"
+          "ar": "ياسر إبراهيم أساسيا في تشكيل الأهلي لمواجهة منتخب السويس بتروجت في كأس مصر.",
+          "src_ar": "فيلجول",
+          "en": "Yasser Ibrahim starts in Al Ahly's lineup against Suez Petrojet in the Egypt Cup.",
+          "src_en": "FilGoal"
         }
       ]
     }
