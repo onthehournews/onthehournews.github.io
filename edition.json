@@ -1,33 +1,39 @@
 {
-  "id": "2027-01-01T10:00",
+  "id": "2027-01-01T11:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "بدأ الاتحاد الأوروبي تنفيذ حظر واردات الغاز الطبيعي المسال الروسي اعتبارًا من منتصف ليل الخميس، في إطار مساعيه لإنهاء اعتماده على الطاقة الروسية وتقليص الموارد المالية التي تحصل عليها موسكو منذ اندلاع الحرب في أوكرانيا عام 2022.",
-          "src_ar": "مركز الأخبار",
-          "en": "The European Union began implementing a ban on Russian liquefied natural gas imports from midnight on Thursday, as part of its efforts to end its dependence on Russian energy and reduce the financial resources Moscow has received since the war in Ukraine broke out in 2022.",
-          "src_en": "News Center"
+          "ar": "قالت مصادر في مستشفيات غزة إن 10 فلسطينيين، منهم طفلان وامرأتان، قُتلوا بنيران إسرائيلية في غزة ودير البلح منذ فجر اليوم.",
+          "src_ar": "الجزيرة وسكاي نيوز عربية",
+          "en": "Sources at Gaza hospitals said 10 Palestinians, including two children and two women, were killed by Israeli fire in Gaza and Deir al-Balah since dawn today.",
+          "src_en": "Al Jazeera and Sky News Arabia"
         },
         {
-          "ar": "ألزمت المحكمة شركة بسداد 96.7 ألف درهم لعامل ترك العمل لديها إثر تأخر صرف مستحقاته، بعد تهرب الشركة من سدادها.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A court ordered a company to pay Dh96.7 thousand to a worker who had left his job after delayed payment of his entitlements, which the company had evaded paying.",
-          "src_en": "Emirates Today"
+          "ar": "دعت حركة حماس الوسطاء والدول الضامنة إلى إدانة ما وصفته بجرائم الاحتلال والوفاء بتعهداتها والتدخل فورًا لإلزامه بوقف العدوان.",
+          "src_ar": "الجزيرة",
+          "en": "Hamas called on mediators and guarantor states to condemn what it described as the occupation's crimes, fulfil their pledges and intervene immediately to compel it to stop the aggression.",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "رفض شاب سداد 253.6 ألف درهم بعد استئجاره مركبة لمدة 19 شهرًا.",
-          "src_ar": "الإمارات اليوم",
-          "en": "A young man refused to pay Dh253.6 thousand after renting a vehicle for 19 months.",
-          "src_en": "Emirates Today"
+          "ar": "أسفر اجتماع رئيس الوزراء العراقي علي الزيدي مع كتائب حزب الله عن إحراز تقدم في المحادثات، عقب أيام من رفع القوات الأمنية مستوى التأهب تحسبًا لأي تصعيد.",
+          "src_ar": "الجزيرة",
+          "en": "Iraqi Prime Minister Ali al-Zaidi's meeting with Kataib Hezbollah resulted in progress in the talks, days after security forces raised their alert level in anticipation of any escalation.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "نُظمت مسيرة تضامنية مع الفلسطينيين في قطاع غزة على جسر غلاطة بمدينة إسطنبول التركية مع بداية العام الجديد، تحت شعار «حتى لو صمت الجميع فلن نصمت.. نحن في غلاطة من أجل فلسطين».",
+          "src_ar": "الجزيرة",
+          "en": "A solidarity march for Palestinians in the Gaza Strip was held on the Galata Bridge in Istanbul at the start of the new year, under the slogan \"Even if everyone falls silent, we will not.. we are in Galata for Palestine.\"",
+          "src_en": "Al Jazeera"
         }
       ]
     },
@@ -36,10 +42,22 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "يستعد الكونغرس الأميركي لاستدعاء عدد من أبرز قادة شركات التكنولوجيا في العالم، من بينهم إيلون ماسك ومارك زوكربيرغ وسام ألتمان، للإدلاء بشهاداتهم في جلسة مرتقبة خلال فبراير، لمناقشة مستقبل تنظيم الذكاء الاصطناعي.",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The US Congress is preparing to summon several of the world's leading technology company chiefs, including Elon Musk, Mark Zuckerberg and Sam Altman, to testify at a session expected in February to discuss the future of artificial intelligence regulation.",
-          "src_en": "CNBC Arabia"
+          "ar": "تراجعت الأسهم الهندية مع دفع مخاوف الشرق الأوسط أسعار النفط إلى ما فوق 90 دولارًا.",
+          "src_ar": "رويترز",
+          "en": "Indian shares slipped as Middle East worries pushed oil above $90.",
+          "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "تألق دونوفان ميتشل بتسجيل 42 نقطة وأضاف تسع تمريرات حاسمة ليقود كليفلاند كافاليرز للفوز على ضيفه لوس أنجليس كليبرز 135-123 في دوري السلة الأمريكي للمحترفين.",
+          "src_ar": "رويترز العربية",
+          "en": "Donovan Mitchell starred with 42 points and nine assists to lead the Cleveland Cavaliers to a 135-123 win over the visiting Los Angeles Clippers in the NBA.",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
