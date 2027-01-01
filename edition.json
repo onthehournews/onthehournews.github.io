@@ -1,62 +1,50 @@
 {
-  "id": "2027-01-01T08:00",
+  "id": "2027-01-01T09:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "8:00 AM",
-  "cairo": "6:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "يبدأ الفصل الدراسي الثاني لطلبة الصفوف من الأول إلى الثاني عشر يوم الاثنين المقبل، بواقع 60 يوم تمدرس موزعة على 12 أسبوعًا.",
+          "ar": "أعلن المتحدث باسم الخارجية الإيرانية الموافقة على اجتماع لوزراء خارجية 6 دول إقليمية في طهران لتوطيد الثقة ومواجهة التهديدات، على أن يركز على الأمن الإقليمي وتعزيز الثقة بين دول المنطقة، مع لقاءات ثنائية على هامشه.",
+          "src_ar": "الجزيرة",
+          "en": "Iran's Foreign Ministry spokesman announced agreement to a meeting of foreign ministers of 6 regional countries in Tehran to strengthen confidence and confront threats, focusing on regional security and confidence among regional states, with bilateral meetings on its sidelines.",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "سجل المركز الوطني للأرصاد هزة بقوة 2.2 درجة في الغويفات.",
           "src_ar": "الإمارات اليوم",
-          "en": "The second term for students in grades 1 to 12 begins next Monday, with 60 school days spread over 12 weeks.",
+          "en": "The National Center of Meteorology recorded a 2.2-magnitude tremor in Al Ghuwaifat.",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "تبدأ الإمارات عام 2027 بأمطار متفرقة، ودرجات حرارة تنخفض إلى 4 درجات مئوية، ورياح تصل سرعتها إلى 55 كيلومترًا في الساعة، مع احتمال مزيد من الأمطار خلال الأيام المقبلة.",
-          "src_ar": "جلف نيوز",
-          "en": "The UAE starts 2027 with scattered rainfall, temperatures as low as 4°C and winds reaching 55km/h, with more rain possible over the coming days.",
-          "src_en": "Gulf News"
+          "ar": "استهلت رأس الخيمة عام 2027 بتسجيل رقم قياسي جديد في موسوعة غينيس عبر إطلاق أكبر قذيفة ألعاب نارية في العالم.",
+          "src_ar": "وام",
+          "en": "Ras Al Khaimah began 2027 by setting a new Guinness World Record with the launch of the world's largest fireworks shell.",
+          "src_en": "WAM"
         },
         {
-          "ar": "شكر الرئيس الروسي فلاديمير بوتين مواطنيه على دعمهم للمشاركين في الحرب بأوكرانيا، ووجه رسالة إلى الجنود الروس خلال كلمته بمناسبة حلول عام 2027، قائلًا: «نعلم أننا سننتصر معًا».",
-          "src_ar": "الجزيرة",
-          "en": "Russian President Vladimir Putin thanked his citizens for supporting participants in the war in Ukraine and addressed Russian soldiers in his speech marking the arrival of 2027, saying: \"We know we will win together.\"",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "يرفض نتنياهو إخلاء مقر إقامة رئيس الحكومة الإسرائيلية لصالح خلفه آيزنكوت الذي يقيم في فندق.",
-          "src_ar": "الجزيرة",
-          "en": "Netanyahu refuses to vacate the Israeli prime minister's residence for his successor Eisenkot, who is staying in a hotel.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "زار الزعيم الكوري الشمالي كيم جونغ أون مصنعًا للذخائر، بحسب وكالة الأنباء المركزية الكورية.",
+          "ar": "أعلن حاكم ولاية فرجينيا الأميركية حالة الطوارئ استجابة لتصاعد التهديدات والهجمات السيبرانية.",
           "src_ar": "رويترز",
-          "en": "North Korean leader Kim Jong Un visited a munitions factory, KCNA reported.",
+          "en": "The governor of the US state of Virginia declared a state of emergency in response to escalating cyber threats and attacks.",
           "src_en": "Reuters"
         },
         {
-          "ar": "حث رئيس المحكمة العليا الأميركية جون روبرتس على «الاحترام المتبادل» بين فروع الحكومة الأميركية.",
-          "src_ar": "رويترز",
-          "en": "US Chief Justice John Roberts urged 'mutual respect' among branches of the US government.",
-          "src_en": "Reuters"
+          "ar": "رفض رئيس تايوان لاي تشينغ-تي وصف الرئيس الأميركي دونالد ترامب للجزيرة وصناعة أشباه الموصلات فيها بأنها صينية بالأساس، قائلًا إن هذا الطرح غير دقيق.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Taiwan President Lai Ching-te rejected US President Donald Trump's description of the island and its semiconductor industry as essentially Chinese, saying the claim was inaccurate.",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "سوّى هانتر بايدن دعوى قضائية بشأن ملايين الدولارات من الأتعاب القانونية.",
+          "ar": "أدينت منصة كالشي بازدراء المحكمة لانتهاكها أمرًا قضائيًا يتعلق بقانون المقامرة في ولاية واشنطن.",
           "src_ar": "رويترز",
-          "en": "Hunter Biden resolved a lawsuit over millions of dollars in legal fees.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "توفيت ماري بيل، القاتلة البريطانية سيئة السمعة للأطفال، بحسب ما أفادت هيئة الإذاعة البريطانية.",
-          "src_ar": "رويترز",
-          "en": "Mary Bell, the notorious British child killer, has died, the BBC reported.",
+          "en": "Kalshi was held in contempt for violating an injunction under Washington state gambling law.",
           "src_en": "Reuters"
         }
       ]
@@ -66,16 +54,28 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "ضخ الاحتياطي الفدرالي الأميركي 20.5 مليار دولار من السيولة عبر تسهيل إعادة الشراء الدائم خلال تعاملات الخميس، مع سعي البنوك والمستثمرين إلى تأمين احتياجاتهم التمويلية قبيل نهاية العام، وفقًا لبيانات بنك الاحتياطي الفدرالي في نيويورك.",
+          "ar": "انخفضت أسعار الوقود في الإمارات مجددًا في يناير، بما يوفر للسائقين ما يصل إلى 56 درهمًا للخزان، إذ بلغ سعر سوبر 98 مبلغ 3.07 درهم للتر، وخصوصي 95 مبلغ 2.95 درهم، وإي-بلس 91 مبلغ 2.88 درهم، والديزل 3.54 درهم.",
+          "src_ar": "جلف نيوز",
+          "en": "UAE fuel prices dropped again in January, saving motorists up to Dh56 per tank, with Super 98 at DH 3.07 per litre, Special 95 at DH 2.95, E-Plus 91 at DH 2.88 and diesel at DH 3.54.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "صادرت الولايات المتحدة ما يقرب من 475 مليون دولار من العملات المشفرة المرتبطة بإيران، وحولت الأموال إلى ضحايا الإرهاب.",
+          "src_ar": "جلف نيوز",
+          "en": "The United States seized nearly $475 million in Iran-linked crypto and redirected the funds to terror victims.",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "ارتفع عائد سندات الخزانة الأميركية لأجل 10 سنوات إلى 5.21%، وهو أعلى مستوى له منذ أوائل أكتوبر، فيما يقدر إجمالي إصدارات أدوات الخزانة الأميركية بنحو 33.5 تريليون دولار خلال 2026 شاملة إعادة تمويل الديون المستحقة.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The US Federal Reserve injected $20.5 billion of liquidity through its standing repo facility during Thursday's trading, as banks and investors sought to secure their funding needs before year-end, according to New York Fed data.",
+          "en": "The yield on 10-year US Treasury bonds rose to 5.21%, its highest level since early October, while total US Treasury issuance is estimated at about $33.5 trillion during 2026 including refinancing of maturing debt.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "يخشى مستهلكو السكر في الولايات المتحدة ارتفاع الأسعار بسبب زيادة مقترحة في الرسوم الجمركية.",
-          "src_ar": "رويترز",
-          "en": "US sugar consumers worry about higher prices from a proposed tariff increase.",
-          "src_en": "Reuters"
+          "ar": "أعلنت بكين أنها سترد على التشريع الأميركي الذي وقعه الرئيس دونالد ترامب هذا الأسبوع ويحظر بيع السيارات الصينية حتى عام 2042 على الأقل، مؤكدة معارضتها الشديدة واتخاذها تدابير مضادة حازمة.",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Beijing said it will respond to US legislation signed by President Donald Trump this week banning sales of Chinese cars until at least 2042, affirming its strong opposition and firm countermeasures.",
+          "src_en": "CNBC Arabia"
         }
       ]
     }
