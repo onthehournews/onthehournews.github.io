@@ -1,49 +1,49 @@
 {
-  "id": "2027-01-01T21:00",
+  "id": "2027-01-01T22:00",
   "date_ar": "الجمعة 1 يناير 2027",
   "date_en": "Friday, 1 January 2027",
-  "uae": "9:00 PM",
-  "cairo": "7:00 PM",
+  "uae": "10:00 PM",
+  "cairo": "8:00 PM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "أعلنت وزارة الداخلية المصرية ضبط 3 طلاب على خلفية فيديو متداول لفتاة تتعرض للتحرش في أحد شوارع القاهرة خلال احتفالات رأس السنة، بعد بلاغ من شقيقها البالغة من العمر 15 عامًا لقسم شرطة مصر الجديدة",
-          "src_ar": "العربية مصر",
-          "en": "Egypt's Interior Ministry announced the arrest of 3 students over a circulated video of a girl being harassed in a Cairo street during New Year celebrations, after a complaint by the brother of the 15-year-old to Heliopolis police",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال رئيس الوزراء الإثيوبي إن إثيوبيا ستظل تمد يدها للسلام والحوار وتعمل لإنهاء الحرب في السودان",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Ethiopia's prime minister said Ethiopia will keep extending its hand for peace and dialogue and work to end the war in Sudan",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "أدانت نائبية الرئاسة الفلسطينية استمرار العدوان الإسرائيلي على قطاع غزة، مطالبة حكومة آيزنكوت بالالتزام باتفاق وقف إطلاق النار",
+          "ar": "أعلنت وزارة الخارجية البريطانية سحب موظفيها مؤقتًا من إيران بسبب الوضع الأمني، مع استمرار عمل السفارة عن بعد",
           "src_ar": "الجزيرة",
-          "en": "The Palestinian vice-presidency condemned the continued Israeli aggression on Gaza, demanding the Eisenkot government abide by the ceasefire agreement",
+          "en": "Britain's Foreign Office announced the temporary withdrawal of its staff from Iran due to the security situation, with the embassy continuing to operate remotely",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلن جهاز المخابرات العراقي استرداد 3 من قادة تنظيم داعش بعد عمليات تعقب نوعية في دول إقليمية",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Iraqi intelligence announced it had recovered 3 ISIS leaders after specialised tracking operations in regional countries",
-          "src_en": "Sky News Arabia"
+          "ar": "قال تقييم استخباراتي أمريكي رفعت عنه السرية وصدر الجمعة إن كوبا ونيكاراجوا تعتمدان بشكل كبير على الصين لتطوير أنظمة مسيرات عسكرية",
+          "src_ar": "رويترز",
+          "en": "A declassified US intelligence assessment issued Friday said Cuba and Nicaragua rely heavily on China to develop military drone systems",
+          "src_en": "Reuters"
         },
         {
-          "ar": "أعربت الإمارات عن تضامنها مع إندونيسيا وعزت في ضحايا فيضانات مقاطعة سولاويسي الوسطى",
-          "src_ar": "وام",
-          "en": "The UAE expressed solidarity with Indonesia and offered condolences for the victims of the Central Sulawesi floods",
-          "src_en": "WAM"
+          "ar": "تتواصل عروض الطائرات المسيرة في القرية العالمية بدبي الليلة",
+          "src_ar": "جلف نيوز",
+          "en": "Drone shows continue at Global Village in Dubai tonight",
+          "src_en": "Gulf News"
+        }
+      ]
+    },
+    {
+      "title_ar": "اقتصاد",
+      "title_en": "Economy",
+      "items": [
+        {
+          "ar": "أكد وزير النفط العراقي باسم محمد خضير العبادي اكتمال المسح الزلزالي ثنائي الأبعاد وحفر بئرين تقييميتين في حقل أبو خيمة بالمثنى، مع توقع إعلان الاكتشاف نهاية 2027 وبدء الإنتاج نهاية 2028 بطاقة 30 ألف برميل يوميًا",
+          "src_ar": "CNBC عربية",
+          "en": "Iraqi Oil Minister Basim Mohammed Khudair al-Abadi confirmed completion of the 2D seismic survey and two appraisal wells at Abu Khaima field in Muthanna, with a discovery announcement expected end-2027 and production start end-2028 at 30,000 barrels per day",
+          "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قدم منصور بن زايد واجب العزاء في وفاة عمهي حميد عمهي المنصوري",
-          "src_ar": "وام",
-          "en": "Mansour bin Zayed offered condolences on the death of Amhi Humaid Amhi Al Mansoori",
-          "src_en": "WAM"
+          "ar": "علقت محفظة بينانس خدمات بروتوكول Relay بعد حادث أمني أصاب خدمات العملات المشفرة",
+          "src_ar": "CNBC عربية",
+          "en": "Binance Wallet suspended Relay Protocol services after a security incident hit crypto services",
+          "src_en": "CNBC Arabia"
         }
       ]
     },
@@ -52,21 +52,9 @@
       "title_en": "Sport",
       "items": [
         {
-          "ar": "تعادل الأهلي مع نيوم 2-2 ضمن الدوري السعودي",
-          "src_ar": "beIN Sports",
-          "en": "Al-Ahli drew 2-2 with Neom in the Saudi league",
-          "src_en": "beIN Sports"
-        },
-        {
-          "ar": "وفاة مهاجم ماميلودي صنداونز البرازيلي آرثر ساليس عن عمر 24 عامًا متأثرًا بإصابة في الرأس تعرض لها خلال حصة تدريبية قبل 11 يومًا",
-          "src_ar": "beIN Sports",
-          "en": "Mamelodi Sundowns' Brazilian striker Arthur Sales died aged 24 from a head injury sustained in training 11 days ago",
-          "src_en": "beIN Sports"
-        },
-        {
-          "ar": "اتجهت مباراة الأهلي وبتروجت في الكأس إلى الأشواط الإضافية بعد التعادل السلبي",
+          "ar": "حجز الأهلي مقعده في ربع نهائي كأس مصر بفوز صعب بهدفين على بتروجت، ليواجه المقاولون العرب في الدور المقبل",
           "src_ar": "في الجول",
-          "en": "Al Ahly's cup match against Petrojet went to extra time after a goalless draw",
+          "en": "Al Ahly booked their Egypt Cup quarter-final place with a hard-fought two-goal win over Petrojet, to face Arab Contractors next",
           "src_en": "FilGoal"
         }
       ]
