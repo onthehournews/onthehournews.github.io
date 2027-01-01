@@ -1,57 +1,39 @@
 {
-  "id": "2027-01-01T13:00",
+  "id": "2027-01-01T14:00",
   "date": {
     "ar": "الجمعة 1 يناير 2027",
     "en": "Friday 1 January 2027"
   },
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
   "sections": [
     {
       "ar": "",
       "en": "",
       "items": [
         {
-          "ar": "حسم مستشار السيسي الجدل مؤكدًا أنه لا يوجد متحور جديد لكورونا في مصر.",
+          "ar": "أرسلت مصر شحنة لقاحات طبية إلى أوغندا لمواجهة تداعيات الحمى القلاعية التي أصابت الثروة الحيوانية هناك، تنفيذًا لتوجيهات الرئيس عبد الفتاح السيسي بمواصلة دعم دول القارة الأفريقية.",
           "src_ar": "العربية مصر",
-          "en": "Sisi's adviser settled the debate, saying there is no new coronavirus variant in Egypt.",
+          "en": "Egypt sent a shipment of medical vaccines to Uganda to tackle the effects of foot-and-mouth disease on livestock there, under President Abdel Fattah el-Sisi's directives to continue supporting African countries.",
           "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "دعا قرقاش إلى حوار مباشر مع إيران، مؤكدًا أن المرونة والواقعية والإرادة السياسية الحقيقية ضرورية للأمن الإقليمي.",
-          "src_ar": "غلف نيوز",
-          "en": "Gargash called for direct dialogue with Iran, stressing that flexibility, realism and genuine political will are essential to regional security.",
-          "src_en": "Gulf News"
-        },
-        {
-          "ar": "احتشدت الجماهير على جسر غلطة في إسطنبول في مظاهرة سنوية دعمًا لفلسطين، رافعة شعار «لن نصمت» وسط مطالب بوقف الإبادة في غزة.",
-          "src_ar": "الجزيرة",
-          "en": "Crowds gathered on Istanbul's Galata Bridge in an annual demonstration in support of Palestine, raising the slogan \"We will not be silent\" amid calls to stop the genocide in Gaza.",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "توعدت الصين باتخاذ إجراءات مضادة ردًا على قانون أمريكي يحظر السيارات الصينية.",
-          "src_ar": "رويترز",
-          "en": "China vowed countermeasures over a US law banning Chinese cars.",
-          "src_en": "Reuters"
-        },
-        {
-          "ar": "قال رئيس تايوان بعد تصريحات لترامب: «تايوان هي تايوان والصين هي الصين».",
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن هناك «فرصة جيدة للغاية» للتعاون مع الديمقراطيين خلال العامين المقبلين.",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Taiwan's president said after remarks by Trump: \"Taiwan is Taiwan and China is China.\"",
+          "en": "US President Donald Trump said there is a \"very good chance\" of cooperation with Democrats over the next two years.",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قُتل 4 أشخاص وفُقد 14 آخرون إثر فيضان مفاجئ في سولاوسي الوسطى بإندونيسيا.",
-          "src_ar": "رويترز",
-          "en": "Four people were killed and 14 are missing after a flash flood in Indonesia's Central Sulawesi.",
-          "src_en": "Reuters"
+          "ar": "نقلت هيئة الطرق والمواصلات في دبي أكثر من 2.75 مليون راكب خلال احتفالات رأس السنة.",
+          "src_ar": "الإمارات اليوم",
+          "en": "Dubai's Roads and Transport Authority carried more than 2.75 million passengers during the New Year celebrations.",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "توفيت ماري بيل، القاتلة البريطانية سيئة السمعة التي ارتكبت جرائمها طفلةً، بحسب بي بي سي.",
-          "src_ar": "رويترز",
-          "en": "Mary Bell, the notorious British child killer, has died, the BBC reported.",
-          "src_en": "Reuters"
+          "ar": "شارك نحو 3000 عامل و200 مشرف في حملة تنظيف على مستوى مدينة دبي.",
+          "src_ar": "غلف نيوز",
+          "en": "Nearly 3,000 workers and 200 supervisors took part in a citywide clean-up in Dubai.",
+          "src_en": "Gulf News"
         }
       ]
     },
@@ -60,22 +42,46 @@
       "en": "Economy",
       "items": [
         {
-          "ar": "قالت هيئة الثروة المعدنية والصناعات التعدينية المصرية إن مصر منحت شركة سيبا للاستكشاف والتعدين، وهي شركة مصرية باستثمارات كندية، أربعة قطاعات للبحث عن الذهب والمعادن المصاحبة.",
+          "ar": "بدأ سريان اتفاقيات التجارة والاستثمار بين الاتحاد الأوروبي وإندونيسيا.",
+          "src_ar": "العربية للأعمال",
+          "en": "Trade and investment agreements between the European Union and Indonesia have entered into force.",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أظهر إفصاح لمجموعة كيرينج الفرنسية للسلع الفاخرة، المالكة للعلامة التجارية جوتشي، أنها تخلصت من أكثر من 150 ألف حقيبة يد وحذاء ومنتجات فاخرة أخرى في عام 2025.",
           "src_ar": "رويترز",
-          "en": "Egypt's Mineral Resources and Mining Industries Authority said Egypt granted Siba Exploration and Mining, an Egyptian company with Canadian investments, four sectors to search for gold and associated minerals.",
+          "en": "A disclosure by French luxury group Kering, owner of Gucci, showed it disposed of more than 150,000 handbags, shoes and other luxury products in 2025.",
           "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "ar": "رياضة",
+      "en": "Sport",
+      "items": [
+        {
+          "ar": "حققت كرواتيا فوزها الأول في كأس الاتحاد للتنس بحسم السلسلة أمام كازاخستان بنتيجة 2-1.",
+          "src_ar": "بي إن سبورتس",
+          "en": "Croatia claimed their first United Cup tennis win, sealing the tie against Kazakhstan 2-1.",
+          "src_en": "beIN Sports"
         },
         {
-          "ar": "سجلت تعاملات العرب والأجانب صافي بيع بقيمة 3.7 مليار جنيه في البورصة المصرية خلال الربع الأخير من عام 2026، فيما سجل المستثمرون الأجانب صافي مشتريات بقيمة 2.97 مليار جنيه، مقابل صافي بيع بنحو 6.6 مليار جنيه.",
-          "src_ar": "العربية مصر",
-          "en": "Arab and foreign trading recorded net selling of 3.7 billion Egyptian pounds on the Egyptian stock exchange during the last quarter of 2026, while foreign investors recorded net purchases of 2.97 billion pounds, against net selling of about 6.6 billion pounds.",
-          "src_en": "Al Arabiya Egypt"
+          "ar": "البرازيلي ريتشارليسون في طريقه إلى طرابزون سبور تمهيدًا للانضمام إلى الفريق.",
+          "src_ar": "في الجول",
+          "en": "Brazilian Richarlison is on his way to Trabzonspor ahead of joining the team.",
+          "src_en": "FilGoal"
         },
         {
-          "ar": "تواجه شركات في الإمارات غرامات قدرها 120 ألف درهم لعدم تحقيق مستهدفات التوطين مع انتهاء مهلة عام 2026، وسط دعوات للامتثال لتعزيز مشاركة المواطنين في القوى العاملة.",
-          "src_ar": "غلف نيوز",
-          "en": "UAE firms face fines of Dh120,000 for failing to meet Emiratisation targets as the 2026 deadline expires, amid calls for compliance to boost Emirati workforce participation.",
-          "src_en": "Gulf News"
+          "ar": "فاز لياندرو باريديس رسميًا بجائزة أفضل لاعب في أمريكا الجنوبية لعام 2026، المقدمة من صحيفة «إل بايس»، فيما حل ليونيل ميسي رابعًا.",
+          "src_ar": "في الجول",
+          "en": "Leandro Paredes officially won the 2026 South American Player of the Year award presented by El Pais newspaper, while Lionel Messi finished fourth.",
+          "src_en": "FilGoal"
+        },
+        {
+          "ar": "قال رئيس طرابزون سبور إنه تم تخصيص ميزانية كبيرة للاستثمار في خط الوسط بالتعاقد مع نجم عالمي آخر.",
+          "src_ar": "في الجول",
+          "en": "Trabzonspor's president said a large budget has been allocated to invest in midfield by signing another world star.",
+          "src_en": "FilGoal"
         }
       ]
     }
