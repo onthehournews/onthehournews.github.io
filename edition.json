@@ -1,37 +1,25 @@
 {
-  "id": "2027-01-02T00:00",
+  "id": "2027-01-02T01:00",
   "date_ar": "السبت 2 يناير 2027",
   "date_en": "Saturday, 2 January 2027",
-  "uae": "12:00 AM",
-  "cairo": "10:00 PM",
+  "uae": "1:00 AM",
+  "cairo": "11:00 PM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "أعلنت قوات اليونيفيل بدء انسحابها من جنوب لبنان بعد نحو نصف قرن، عقب انتهاء ولايتها، على أن يتم الانسحاب بشكل آمن ومنظم",
+          "ar": "قال أمين المجلس الأعلى للأمن القومي الإيراني إن أي عدوان سيواجه ردًا غير مسبوق وإن العدو سيتحمل مسؤولية الأزمة الاقتصادية العالمية",
           "src_ar": "الجزيرة",
-          "en": "UNIFIL announced the start of its withdrawal from south Lebanon after nearly half a century, after its mandate ended, with a safe and organised drawdown",
+          "en": "The secretary of Iran's Supreme National Security Council said any aggression will face an unprecedented response and the enemy will bear responsibility for the global economic crisis",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعربت الإمارات عن تعازيها وتضامنها مع الهند بعد انهيار جليدي مميت في جامو وكشمير",
+          "ar": "غمرت أمطار غزيرة طرقًا في رأس الخيمة مع إصدار الإمارات تنبيهات من فيضانات مفاجئة ودعوة لتجنب الأودية",
           "src_ar": "جلف نيوز",
-          "en": "The UAE extended condolences and solidarity to India after a deadly avalanche in Jammu and Kashmir",
+          "en": "Heavy rain flooded roads in Ras Al Khaimah as the UAE issued flash flood alerts and urged avoiding valleys",
           "src_en": "Gulf News"
-        }
-      ]
-    },
-    {
-      "title_ar": "اقتصاد",
-      "title_en": "Economy",
-      "items": [
-        {
-          "ar": "كشفت شركة المرافق الإيطالية A2A عن هجوم سيبراني مدعوم بالذكاء الاصطناعي في 24 ديسمبر سرب أسماء بعض العملاء وأرقامهم الضريبية وبيانات الاتصال بهم، محذرة من احتمال استخدام البيانات المسروقة",
-          "src_ar": "CNBC عربية",
-          "en": "Italian utility A2A disclosed an AI-supported cyberattack on 24 December that leaked some customers' names, tax IDs and contact details, warning the stolen data may be used",
-          "src_en": "CNBC Arabia"
         }
       ]
     }
