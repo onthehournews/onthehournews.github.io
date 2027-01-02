@@ -1,11 +1,11 @@
 {
-  "id": "2027-01-02T16:00",
+  "id": "2027-01-02T17:00",
   "date": {
     "ar": "السبت 2 يناير 2027",
     "en": "Saturday, 2 January 2027"
   },
-  "uae": "4:00 PM",
-  "cairo": "2:00 PM",
+  "uae": "5:00 PM",
+  "cairo": "3:00 PM",
   "sections": [
     {
       "title": {
@@ -14,58 +14,66 @@
       },
       "items": [
         {
-          "ar": "أصدرت وكالة سلامة الطيران التابعة للاتحاد الأوروبي توجيهات لشركات الطيران بعدم تسيير رحلات داخل المجال الجوي للشرق الأوسط على أي مستوى أو ارتفاع، عقب الهجمات الأميركية الإسرائيلية الجديدة على إيران",
-          "src_ar": "CNBC عربية",
-          "en": "The EU Aviation Safety Agency directed airlines not to operate flights in Middle East airspace at any flight level or altitude, following the new US-Israeli attacks on Iran",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "أدت الهجمات على إيران إلى إغلاق مجالات جوية في المنطقة وتعليق رحلات ودفع شركات دولية لتغيير مساراتها بين آسيا وأوروبا",
+          "ar": "علّقت الخطوط السعودية رحلاتها من وإلى الكويت وأبوظبي ودبي والدوحة والبحرين حتى صباح الأحد",
           "src_ar": "الجزيرة",
-          "en": "Attacks on Iran led to regional airspace closures and flight suspensions, pushing international airlines to reroute between Asia and Europe",
+          "en": "Saudia suspended flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until Sunday morning",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت دبي القابضة إغلاق القرية العالمية ودبي باركس آند ريزورتس وحديقة وايلد وادي المائية مؤقتًا اعتبارًا من اليوم حتى إشعار آخر",
+          "ar": "أُغلقت مجالات جوية وأُلغيت رحلات في الشرق الأوسط عقب استئناف الضربات الأميركية والإسرائيلية على إيران والرد الإيراني",
+          "src_ar": "العربية Business",
+          "en": "Airspaces were closed and flights cancelled across the Middle East after renewed US-Israeli strikes on Iran and Iran's response",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أعلنت هيئة المعرفة والتنمية البشرية تطبيق التعليم عن بُعد في جميع المؤسسات التعليمية الخاصة في دبي اعتبارًا من الاثنين 4 يناير 2027، مع تقييم الوضع أسبوعيًا",
           "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Dubai Holding announced the temporary closure of Global Village, Dubai Parks and Resorts and Wild Wadi Waterpark from today until further notice",
+          "en": "KHDA announced distance learning in all private educational institutions in Dubai from Monday 4 January 2027, with weekly assessment",
           "src_en": "Dubai Media Office"
         },
         {
-          "ar": "أفادت القناة 12 الإسرائيلية نقلًا عن مصادر إسرائيلية بالقضاء على المرشد الإيراني مجتبى خامنئي، دون تأكيد إيراني",
+          "ar": "أعلن الدفاع المدني السعودي وفاة 12 شخصًا وإصابة 13 جراء سقوط حطام اعتراض صاروخين باليستيين أُطلقا من إيران باتجاه منطقة الرياض على منشآت مدنية",
+          "src_ar": "جلف نيوز",
+          "en": "Saudi Civil Defence reported 12 deaths and 13 injuries after debris from intercepting two ballistic missiles launched from Iran towards Riyadh fell on civilian facilities",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أعلنت وزارة الصحة الكويتية وفاة 3 أشخاص وإصابة 6 جراء العدوان الإيراني",
           "src_ar": "الجزيرة",
-          "en": "Israeli Channel 12, citing Israeli sources, reported the elimination of Iranian Supreme Leader Mojtaba Khamenei, with no Iranian confirmation",
+          "en": "Kuwait's Health Ministry announced 3 deaths and 6 injuries from the Iranian aggression",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلن الجيش الكويتي وفاة 3 مصريين وإصابة 3 آخرين جراء سقوط شظايا صاروخية",
-          "src_ar": "الإمارات اليوم",
-          "en": "The Kuwaiti army announced 3 Egyptians were killed and 3 injured by falling missile shrapnel",
-          "src_en": "Emirates Today"
+          "ar": "أعلنت وزارة الصحة الإيرانية ارتفاع عدد القتلى جراء تجدد الهجمات الأميركية الإسرائيلية على إيران إلى 97 شخصًا",
+          "src_ar": "تلفزيون عُمان",
+          "en": "Iran's Health Ministry said the death toll from renewed US-Israeli attacks on Iran rose to 97",
+          "src_en": "Oman TV"
         },
         {
-          "ar": "أعلنت وزارة الدفاع السعودية تعرض مقر السفارة الأميركية في الرياض لهجوم بمسيرتين أُطلقتا من إيران",
+          "ar": "أعلن الجيش العراقي ارتفاع حصيلة هجمات السبت إلى 42 قتيلًا و165 مصابًا",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Saudi Arabia's Defence Ministry said the US Embassy in Riyadh was attacked by two drones launched from Iran",
+          "en": "The Iraqi army said Saturday's attacks toll rose to 42 killed and 165 injured",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال الجيش الإسرائيلي إنه يهاجم أكبر موقع إيراني لتخصيب اليورانيوم في منطقة نطنز",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli army said it is attacking Iran's largest uranium enrichment site in the Natanz area",
-          "src_en": "Al Jazeera"
-        },
+          "ar": "أدان وزراء خارجية الأردن وقطر والسعودية والبحرين والكويت وسوريا الاعتداءات الإيرانية على الأردن ودول الخليج",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The foreign ministers of Jordan, Qatar, Saudi Arabia, Bahrain, Kuwait and Syria condemned Iranian attacks on Jordan and Gulf states",
+          "src_en": "Sky News Arabia"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "اقتصاد",
+        "en": "Economy"
+      },
+      "items": [
         {
-          "ar": "أبلغت إيران الوكالة الدولية للطاقة الذرية بتعرض مجمع أصفهان النووي لهجمات جوية وصاروخية، وأخطرتها رسميًا أيضًا بهجمات على منشأة نطنز",
-          "src_ar": "CNBC عربية",
-          "en": "Iran told the IAEA the Isfahan nuclear complex was hit by air and missile attacks and formally notified it of attacks on the Natanz facility",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "علّقت قطر للطاقة جميع العمليات في موانئها ووجهت السفن بمغادرة ميناءي رأس لفان ومسيعيد الصناعيين",
-          "src_ar": "الجزيرة",
-          "en": "QatarEnergy suspended all operations at its ports and directed vessels to leave Ras Laffan and Mesaieed industrial ports",
-          "src_en": "Al Jazeera"
+          "ar": "علّق الجيش الأميركي دعم عبور مضيق هرمز لشركات الشحن، بحسب بلومبرج",
+          "src_ar": "رويترز",
+          "en": "The US military suspended Hormuz transit support for shipping companies, Bloomberg reported",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -76,10 +84,10 @@
       },
       "items": [
         {
-          "ar": "عيّن إبسويتش تاون الإسباني رافاييل بينيتيث مدربًا جديدًا للفريق حتى 2029",
-          "src_ar": "beIN Sports",
-          "en": "Ipswich Town appointed Spain's Rafael Benitez as head coach until 2029",
-          "src_en": "beIN Sports"
+          "ar": "قال مصطفى أبو زهرة إنه لا توجد نية لإلغاء نهائي السوبر في قطر",
+          "src_ar": "في الجول",
+          "en": "Mostafa Abu Zahra said there is no intention to cancel the Super Cup final in Qatar",
+          "src_en": "FilGoal"
         }
       ]
     }
