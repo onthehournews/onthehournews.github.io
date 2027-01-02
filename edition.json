@@ -1,31 +1,25 @@
 {
-  "id": "2027-01-02T04:00",
+  "id": "2027-01-02T05:00",
   "date_ar": "السبت 2 يناير 2027",
   "date_en": "Saturday, 2 January 2027",
-  "uae": "4:00 AM",
-  "cairo": "2:00 AM",
+  "uae": "5:00 AM",
+  "cairo": "3:00 AM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "قال الجيش الإسرائيلي في بيان رسمي بعد بدء عملية مشتركة مع الولايات المتحدة ضد إيران إن الضربات تهدف إلى إضعاف النظام الإيراني أكثر، وإن الضربات الافتتاحية استهدفت أصولًا عسكرية وقادة عسكريين ومواقع إطلاق صواريخ ومنظومات دفاع جوي في أنحاء إيران بهدف تقويض البرنامج النووي الإيراني",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli army said in an official statement after the start of a joint operation with the United States against Iran that the strikes aim to further weaken the Iranian regime, and the opening strikes hit military assets, military leaders, missile launch sites and air-defence systems across Iran to undermine the Iranian nuclear programme",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أفاد مراسل الجزيرة بدوي صفارات الإنذار في تل أبيب والقدس ومحيطهما",
-          "src_ar": "الجزيرة",
-          "en": "Al Jazeera's correspondent reported sirens sounding in Tel Aviv, Jerusalem and their surroundings",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "أغلقت سوريا مجالها الجوي الجنوبي وعلقت الرحلات في مطار دمشق الدولي لمدة 24 ساعة، بحسب رويترز نقلًا عن رئيس هيئة الطيران المدني",
+          "ar": "أعلن الجيش الأمريكي أن القيادة المركزية الأمريكية بدأت عمليات قتالية واسعة النطاق ضد إيران",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Syria closed its southern airspace and suspended flights at Damascus International Airport for 24 hours, according to Reuters citing the head of the Civil Aviation Authority",
+          "en": "The US Army announced that US Central Command has begun large-scale combat operations against Iran",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قال وزير الحرب الأمريكي إن أي تهديدات للأمريكيين ستقابل بقوة ساحقة",
+          "src_ar": "الجزيرة",
+          "en": "The US Secretary of War said any threats to Americans will be met with overwhelming force",
+          "src_en": "Al Jazeera"
         }
       ]
     }
