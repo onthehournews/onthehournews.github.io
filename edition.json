@@ -1,73 +1,73 @@
 {
-  "id": "2027-01-02T12:00",
+  "id": "2027-01-02T13:00",
   "date_ar": "السبت 2 يناير 2027",
   "date_en": "Saturday, 2 January 2027",
-  "uae": "12:00 PM",
-  "cairo": "10:00 AM",
+  "uae": "1:00 PM",
+  "cairo": "11:00 AM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "ألغت الخطوط السعودية مؤقتًا رحلاتها من وإلى دبي وأبوظبي والكويت والدوحة والبحرين حتى ظهر الأحد 3 يناير بتوقيت الإمارات",
-          "src_ar": "غلف نيوز",
-          "en": "Saudia temporarily cancelled flights to and from Dubai, Abu Dhabi, Kuwait, Doha and Bahrain until noon UAE time on Sunday, January 3",
-          "src_en": "Gulf News"
+          "ar": "أعلنت مصر للطيران تعليق رحلاتها من القاهرة إلى الكويت وأربيل وبغداد ودمشق وعمّان وبيروت لحين إشعار آخر",
+          "src_ar": "العربية مصر",
+          "en": "EgyptAir announced suspending flights from Cairo to Kuwait, Erbil, Baghdad, Damascus, Amman and Beirut until further notice",
+          "src_en": "Al Arabiya Egypt"
         },
         {
-          "ar": "أعلنت سلطة الطيران المدني العراقي إغلاق المجال الجوي أمام جميع الرحلات لمدة 24 ساعة",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Iraq's Civil Aviation Authority announced closing the airspace to all flights for 24 hours",
-          "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "تم تعليق الطيران بمطار دمشق والمجال الجنوبي لسوريا لمدة 24 ساعة",
-          "src_ar": "الإمارات اليوم",
-          "en": "Flights at Damascus Airport and Syria's southern airspace were suspended for 24 hours",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "حثت وزارة الداخلية الجمهور على عدم تصوير أو مشاركة صور أو مقاطع لعمليات الاعتراض أو مواقعها أو الأضرار الناجمة عن سقوط مقذوفات أو شظايا، وحذرت من المساءلة القانونية",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "The Ministry of Interior urged the public not to take or share photos or videos of interception operations, sites or damage from falling projectiles or debris, warning of legal accountability",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "قالت الوكالة الدولية للطاقة الذرية إنها تلقت إخطارًا رسميًا من إيران بتعرض منشأة فوردو النووية لهجمات صاروخية",
+          "ar": "قال أنور قرقاش إن إيران تخطئ مجددًا في عدوانها على الإمارات ودول الخليج والأردن",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The International Atomic Energy Agency said it received official notification from Iran that the Fordow nuclear facility was subjected to missile attacks",
+          "en": "Anwar Gargash said Iran is again mistaken in its aggression against the UAE, Gulf states and Jordan",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال الجيش الإسرائيلي إن عشرات المقاتلات تهاجم مواقع إطلاق صواريخ ومنظومات دفاع جوي إيرانية",
+          "ar": "قال المتحدث باسم الجيش الإسرائيلي إنه لا يوجد تهديد بأسلحة غير تقليدية على سكان إسرائيل وإن هدف الهجمات ضرب القدرات النووية الإيرانية",
           "src_ar": "الجزيرة",
-          "en": "The Israeli army said dozens of fighter jets are attacking Iranian missile launch sites and air-defence systems",
+          "en": "The Israeli army spokesperson said there is no unconventional weapons threat to Israel's residents and the attacks aim to strike Iran's nuclear capabilities",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دعا الرئيس الأمريكي دونالد ترامب الكونغرس والمجتمع الدولي إلى الاطلاع على معلومات استخبارية يقول إنها تثبت حتمية التحرك ضد إيران",
+          "ar": "قالت الوكالة الدولية للطاقة الذرية إنه لا تقارير عن ارتفاع الإشعاع خارج منشأة فوردو النووية عقب مهاجمتها",
+          "src_ar": "وام",
+          "en": "The International Atomic Energy Agency said there are no reports of increased radiation outside the Fordow nuclear facility after it was attacked",
+          "src_en": "WAM"
+        },
+        {
+          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة استهدفت 159 موقعًا في 27 محافظة إيرانية",
           "src_ar": "الجزيرة",
-          "en": "US President Donald Trump called on Congress and the international community to review intelligence he says proves the inevitability of action against Iran",
+          "en": "US President Donald Trump said the United States targeted 159 sites in 27 Iranian provinces",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "دعت الخارجية القطرية إيران إلى وقف هجماتها على دول المنطقة فورًا والعودة إلى الحوار والدبلوماسية",
+          "ar": "كشف الرئيس الأمريكي دونالد ترامب استخدام قاذفات B-1 في الهجوم على إيران مع إبقاء قاذفات B-2 على أهبة الاستعداد",
+          "src_ar": "العربية بيزنس",
+          "en": "US President Donald Trump revealed B-1 bombers were used in the attack on Iran, with B-2 bombers kept on standby",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "قال المتحدث باسم الجيش الإسرائيلي إن إسرائيل استهدفت المرشد الإيراني وعددًا من قادة الحرس الثوري واعترضت معظم الصواريخ التي أطلقت باتجاهها",
+          "src_ar": "الجزيرة",
+          "en": "The Israeli army spokesperson said Israel targeted Iran's Supreme Leader and several Revolutionary Guard commanders and intercepted most missiles launched toward it",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "طلب ميناء صحار العماني من السفن المغادرة إلى المياه الدولية بعد تهديد إيران باستهدافها",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Qatar's foreign ministry called on Iran to stop its attacks on regional countries immediately and return to dialogue and diplomacy",
+          "en": "Oman's Sohar Port asked ships to leave for international waters after Iran threatened to target them",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "تعرض عدد من المواقع في سلطنة عمان لسقوط شظايا ومقذوفات جراء التصعيد في المنطقة",
+          "ar": "تعرضت السفارة الأمريكية في بغداد لخمس هجمات بطائرات مسيرة",
           "src_ar": "الإمارات اليوم",
-          "en": "Several sites in Oman were exposed to falling debris and projectiles due to the regional escalation",
+          "en": "The US Embassy in Baghdad was subjected to five drone attacks",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "قالت الجبهة الداخلية الإسرائيلية إن صفارات الإنذار دوت في أكثر من 400 موقع في القدس وتل أبيب والنقب",
-          "src_ar": "الجزيرة",
-          "en": "Israel's Home Front Command said sirens sounded in more than 400 locations in Jerusalem, Tel Aviv and the Negev",
-          "src_en": "Al Jazeera"
+          "ar": "قال الجيش الإسرائيلي إنه استهدف مجتبى خامنئي وإنه يتابع النتائج",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Israeli army said it targeted Mojtaba Khamenei and is following the results",
+          "src_en": "Sky News Arabia"
         }
       ]
     },
@@ -76,9 +76,9 @@
       "title_en": "Economy",
       "items": [
         {
-          "ar": "قالت وزارة الصناعة الكورية الجنوبية إنها تتوقع أن يكون للتصعيد في حرب إيران تأثير فوري محدود على إمدادات الطاقة والمواد الأولية لكنها تتأهب لأزمة مطولة",
+          "ar": "أبلغ الجيش الأمريكي شركات الشحن بتعليق الدعم الأمني للسفن الساعية لعبور مضيق هرمز عقب غارات جوية جديدة ضد إيران",
           "src_ar": "رويترز العربية",
-          "en": "South Korea's industry ministry said it expects the Iran war escalation to have a limited immediate impact on energy and raw material supplies but is preparing for a prolonged crisis",
+          "en": "The US military told shipping companies it suspended security support for vessels seeking to cross the Strait of Hormuz after new airstrikes on Iran",
           "src_en": "Reuters Arabic"
         }
       ]
