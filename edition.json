@@ -1,24 +1,72 @@
 {
-  "id": "2027-01-02T05:00",
+  "id": "2027-01-02T09:00",
   "date_ar": "السبت 2 يناير 2027",
   "date_en": "Saturday, 2 January 2027",
-  "uae": "5:00 AM",
-  "cairo": "3:00 AM",
+  "uae": "9:00 AM",
+  "cairo": "7:00 AM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "أعلن الجيش الأمريكي أن القيادة المركزية الأمريكية بدأت عمليات قتالية واسعة النطاق ضد إيران",
+          "ar": "دعت سلطات أبوظبي المسافرين إلى التحقق من حالة رحلاتهم مع تأثير التنبيهات الصاروخية والضربات الأمريكية الإسرائيلية على إيران في المجال الجوي للإمارات",
+          "src_ar": "غلف نيوز",
+          "en": "Abu Dhabi travellers were urged to check flight status as missile alerts and US-Israeli strikes on Iran impacted UAE airspace",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "شهدت رحلات مطار دبي تأخيرات وإلغاءات مع استمرار إغلاقه الجزئي المؤقت بسبب التهديد الصاروخي",
+          "src_ar": "رويترز العربية",
+          "en": "Dubai Airport flights faced delays and cancellations as its temporary partial closure continued due to the missile threat",
+          "src_en": "Reuters Arabic"
+        },
+        {
+          "ar": "أعلنت طيران الإمارات تعليق الحجوزات على الرحلات المغادرة من دبي حتى إشعار آخر",
+          "src_ar": "العربية بيزنس",
+          "en": "Emirates announced suspending bookings on flights departing Dubai until further notice",
+          "src_en": "Al Arabiya Business"
+        },
+        {
+          "ar": "أدى التصعيد العسكري إلى تغيير مسار أكثر من 20 رحلة، وعادت 14 رحلة على الأقل إلى مطارات المغادرة وحولت نحو 6 رحلات إلى مطارات بديلة",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The US Army announced that US Central Command has begun large-scale combat operations against Iran",
+          "en": "The military escalation rerouted more than 20 flights, at least 14 returned to departure airports and about 6 were diverted to alternate airports",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قال وزير الحرب الأمريكي إن أي تهديدات للأمريكيين ستقابل بقوة ساحقة",
+          "ar": "قالت الخطوط الجوية القطرية إنها تراقب عن كثب تطورات الوضع في المنطقة وتواصل التنسيق الوثيق مع السلطات المعنية",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Qatar Airways said it is closely monitoring regional developments and coordinating closely with the relevant authorities",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "أعلنت القوات المسلحة الأردنية اعتراض 7 صواريخ باليستية أطلقت من إيران",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The Jordanian Armed Forces announced intercepting 7 ballistic missiles launched from Iran",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "أعلنت البحرين اعتراض هجمات جوية إيرانية على أراضيها",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Bahrain announced intercepting Iranian air attacks on its territories",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "قال رئيس البرلمان الإيراني محمد باقر قاليباف إن إيران ستوجه ضربات مدمرة إلى الأعداء وحلفائهم في المنطقة وخارجها ولن تكون هناك حدود لضرباتها",
+          "src_ar": "سي إن بي سي عربية",
+          "en": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf said Iran will deliver devastating strikes against its enemies and their allies in the region and beyond, with no limits on its strikes",
+          "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قال الحرس الثوري الإيراني إنه نفذ الموجة الرابعة من عملية الفتح المبين",
           "src_ar": "الجزيرة",
-          "en": "The US Secretary of War said any threats to Americans will be met with overwhelming force",
+          "en": "Iran's Revolutionary Guard said it carried out the fourth wave of Operation Al-Fath Al-Mubin",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قالت القيادة المركزية الأمريكية إن حاملتي الطائرات ثيودور روزفلت وجورج إتش دبليو بوش تشاركان في العمليات ضد إيران",
+          "src_ar": "الجزيرة",
+          "en": "US Central Command said the aircraft carriers Theodore Roosevelt and George H.W. Bush are participating in operations against Iran",
           "src_en": "Al Jazeera"
         }
       ]
