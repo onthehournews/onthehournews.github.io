@@ -1,87 +1,95 @@
 {
-  "id": "2027-01-02T13:00",
-  "uae": "1:00 PM",
-  "cairo": "11:00 AM",
-  "sections": [
-    {
-      "items": [
-        {
-          "ar": "أعلنت مصر للطيران تعليق رحلاتها من القاهرة إلى الكويت وأربيل وبغداد ودمشق وعمّان وبيروت لحين إشعار آخر",
-          "src_ar": "العربية مصر",
-          "en": "EgyptAir announced suspending flights from Cairo to Kuwait, Erbil, Baghdad, Damascus, Amman and Beirut until further notice",
-          "src_en": "Al Arabiya Egypt"
-        },
-        {
-          "ar": "قال أنور قرقاش إن إيران تخطئ مجددًا في عدوانها على الإمارات ودول الخليج والأردن",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Anwar Gargash said Iran is again mistaken in its aggression against the UAE, Gulf states and Jordan",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قال المتحدث باسم الجيش الإسرائيلي إنه لا يوجد تهديد بأسلحة غير تقليدية على سكان إسرائيل وإن هدف الهجمات ضرب القدرات النووية الإيرانية",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli army spokesperson said there is no unconventional weapons threat to Israel's residents and the attacks aim to strike Iran's nuclear capabilities",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت الوكالة الدولية للطاقة الذرية إنه لا تقارير عن ارتفاع الإشعاع خارج منشأة فوردو النووية عقب مهاجمتها",
-          "src_ar": "وام",
-          "en": "The International Atomic Energy Agency said there are no reports of increased radiation outside the Fordow nuclear facility after it was attacked",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "قال الرئيس الأمريكي دونالد ترامب إن الولايات المتحدة استهدفت 159 موقعًا في 27 محافظة إيرانية",
-          "src_ar": "الجزيرة",
-          "en": "US President Donald Trump said the United States targeted 159 sites in 27 Iranian provinces",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "كشف الرئيس الأمريكي دونالد ترامب استخدام قاذفات B-1 في الهجوم على إيران مع إبقاء قاذفات B-2 على أهبة الاستعداد",
-          "src_ar": "العربية بيزنس",
-          "en": "US President Donald Trump revealed B-1 bombers were used in the attack on Iran, with B-2 bombers kept on standby",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "قال المتحدث باسم الجيش الإسرائيلي إن إسرائيل استهدفت المرشد الإيراني وعددًا من قادة الحرس الثوري واعترضت معظم الصواريخ التي أطلقت باتجاهها",
-          "src_ar": "الجزيرة",
-          "en": "The Israeli army spokesperson said Israel targeted Iran's Supreme Leader and several Revolutionary Guard commanders and intercepted most missiles launched toward it",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "طلب ميناء صحار العماني من السفن المغادرة إلى المياه الدولية بعد تهديد إيران باستهدافها",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Oman's Sohar Port asked ships to leave for international waters after Iran threatened to target them",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "تعرضت السفارة الأمريكية في بغداد لخمس هجمات بطائرات مسيرة",
-          "src_ar": "الإمارات اليوم",
-          "en": "The US Embassy in Baghdad was subjected to five drone attacks",
-          "src_en": "Emirates Today"
-        }
-      ],
-      "title": {
-        "ar": "",
-        "en": ""
-      }
-    },
-    {
-      "items": [
-        {
-          "ar": "أبلغ الجيش الأمريكي شركات الشحن بتعليق الدعم الأمني للسفن الساعية لعبور مضيق هرمز عقب غارات جوية جديدة ضد إيران",
-          "src_ar": "رويترز العربية",
-          "en": "The US military told shipping companies it suspended security support for vessels seeking to cross the Strait of Hormuz after new airstrikes on Iran",
-          "src_en": "Reuters Arabic"
-        }
-      ],
-      "title": {
-        "ar": "اقتصاد",
-        "en": "Economy"
-      }
-    }
-  ],
+  "id": "2027-01-02T14:00",
   "date": {
     "ar": "السبت 2 يناير 2027",
     "en": "Saturday, 2 January 2027"
-  }
+  },
+  "uae": "2:00 PM",
+  "cairo": "12:00 PM",
+  "sections": [
+    {
+      "title": {
+        "ar": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "ar": "ألغت الخطوط الجوية القطرية رحلاتها إلى جميع الوجهات في العراق والكويت والبحرين ودمشق وعمّان وبيروت",
+          "src_ar": "الجزيرة",
+          "en": "Qatar Airways cancelled flights to all destinations in Iraq, Kuwait, Bahrain, Damascus, Amman and Beirut",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "علّقت لوفتهانزا الألمانية رحلاتها إلى الشرق الأوسط",
+          "src_ar": "العربية",
+          "en": "Germany's Lufthansa suspended its flights to the Middle East",
+          "src_en": "Al Arabiya"
+        },
+        {
+          "ar": "ألغت طيران الهند 33 رحلة، بينها 6 رحلات إلى دبي، وحوّلت مسار 19 رحلة بسبب إغلاق مجالات جوية في المنطقة",
+          "src_ar": "جلف نيوز",
+          "en": "Air India cancelled 33 flights, including six Dubai services, and diverted 19 due to regional airspace closures",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أعلنت هيئة الطيران المدني الكويتي إلغاء بعض الرحلات وتحويل بعضها إلى مطارات أخرى",
+          "src_ar": "الجزيرة",
+          "en": "Kuwait's civil aviation authority announced cancelling some flights and diverting others to other airports",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أعلنت وزارة الداخلية القطرية أن طائرة مسيرة استهدفت مبنى في المدينة التعليمية دون إصابات",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Qatar's Interior Ministry announced a drone targeted a building in Education City with no injuries",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "أدانت الإمارات الهجمات الصاروخية الإيرانية التي أسفرت عن مقتل شخص وإصابة 13، محذرة من رد قوي لحماية سيادتها ومواطنيها",
+          "src_ar": "جلف نيوز",
+          "en": "The UAE condemned Iranian missile attacks that killed one person and injured 13, warning of a strong response to protect its sovereignty and citizens",
+          "src_en": "Gulf News"
+        },
+        {
+          "ar": "أعلنت وزارة الدفاع الإماراتية رصد منظومات الدفاع الجوي تهديدًا صاروخيًا على الدولة، ودعت الجمهور إلى الحيطة والالتزام بالتوجيهات الرسمية",
+          "src_ar": "الإمارات اليوم",
+          "en": "The UAE Ministry of Defence said air-defence systems detected a missile threat to the country and urged the public to take caution and follow official instructions",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "أدانت السعودية بشدة الاعتداءات الإيرانية على الإمارات والبحرين وقطر والكويت والأردن",
+          "src_ar": "الجزيرة",
+          "en": "Saudi Arabia strongly condemned Iranian attacks on the UAE, Bahrain, Qatar, Kuwait and Jordan",
+          "src_en": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "اقتصاد",
+        "en": "Economy"
+      },
+      "items": [
+        {
+          "ar": "علّقت قطر للطاقة العمليات في الموانئ ووجهت جميع السفن، بما فيها ناقلات النفط والغاز، بمغادرة ميناءي رأس لفان ومدينة مسيعيد الصناعية فورًا",
+          "src_ar": "رويترز",
+          "en": "QatarEnergy suspended port operations and directed all vessels, including oil and gas tankers, to leave Ras Laffan and Mesaieed Industrial City ports immediately",
+          "src_en": "Reuters"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "رياضة",
+        "en": "Sport"
+      },
+      "items": [
+        {
+          "ar": "قال أحمد سليمان إن كل الحكام أقروا بعدم صحة هدف الشرقية إنبي، وإنهم يعانون من التحكيم",
+          "src_ar": "في الجول",
+          "en": "Ahmed Soliman said all referees agreed Al Sharqia Enppi's goal was invalid and that they are suffering from refereeing",
+          "src_en": "FilGoal"
+        }
+      ]
+    }
+  ]
 }
