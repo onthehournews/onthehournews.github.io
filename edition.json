@@ -1,11 +1,11 @@
 {
-  "id": "2027-01-02T14:00",
+  "id": "2027-01-02T15:00",
   "date": {
     "ar": "السبت 2 يناير 2027",
     "en": "Saturday, 2 January 2027"
   },
-  "uae": "2:00 PM",
-  "cairo": "12:00 PM",
+  "uae": "3:00 PM",
+  "cairo": "1:00 PM",
   "sections": [
     {
       "title": {
@@ -14,52 +14,52 @@
       },
       "items": [
         {
-          "ar": "ألغت الخطوط الجوية القطرية رحلاتها إلى جميع الوجهات في العراق والكويت والبحرين ودمشق وعمّان وبيروت",
-          "src_ar": "الجزيرة",
-          "en": "Qatar Airways cancelled flights to all destinations in Iraq, Kuwait, Bahrain, Damascus, Amman and Beirut",
-          "src_en": "Al Jazeera"
+          "ar": "أعلنت حكومة الإمارات تطبيق التعليم عن بُعد اعتبارًا من الاثنين 4 يناير 2027 في الحضانات والمدارس ومؤسسات التعليم العالي، للطلاب وأعضاء الهيئات التعليمية والإدارية، في القطاعين الحكومي والخاص على مستوى الدولة، على أن يُراجع القرار أسبوعيًا",
+          "src_ar": "المكتب الإعلامي لحكومة الإمارات",
+          "en": "The UAE government announced distance learning from Monday 4 January 2027 in nurseries, schools and higher-education institutions, for students and teaching and administrative staff, in both public and private sectors nationwide, to be reviewed weekly",
+          "src_en": "UAE Government Media Office"
         },
         {
-          "ar": "علّقت لوفتهانزا الألمانية رحلاتها إلى الشرق الأوسط",
-          "src_ar": "العربية",
-          "en": "Germany's Lufthansa suspended its flights to the Middle East",
-          "src_en": "Al Arabiya"
-        },
-        {
-          "ar": "ألغت طيران الهند 33 رحلة، بينها 6 رحلات إلى دبي، وحوّلت مسار 19 رحلة بسبب إغلاق مجالات جوية في المنطقة",
+          "ar": "رُصد تهديد صاروخي في الإمارات، مع تأخيرات في رحلات دبي ووفاة شخص وتحذيرات سلامة",
           "src_ar": "جلف نيوز",
-          "en": "Air India cancelled 33 flights, including six Dubai services, and diverted 19 due to regional airspace closures",
+          "en": "A missile threat was detected in the UAE, with Dubai flight delays, one fatality and safety warnings",
           "src_en": "Gulf News"
         },
         {
-          "ar": "أعلنت هيئة الطيران المدني الكويتي إلغاء بعض الرحلات وتحويل بعضها إلى مطارات أخرى",
-          "src_ar": "الجزيرة",
-          "en": "Kuwait's civil aviation authority announced cancelling some flights and diverting others to other airports",
-          "src_en": "Al Jazeera"
+          "ar": "أوقفت الخطوط الفرنسية رحلاتها إلى الشرق الأوسط عقب ضربات جديدة على إيران",
+          "src_ar": "رويترز",
+          "en": "Air France halted Middle East flights following new strikes on Iran",
+          "src_en": "Reuters"
         },
         {
-          "ar": "أعلنت وزارة الداخلية القطرية أن طائرة مسيرة استهدفت مبنى في المدينة التعليمية دون إصابات",
+          "ar": "مددت مصر للطيران تعليق رحلاتها إلى 7 وجهات عربية",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Qatar's Interior Ministry announced a drone targeted a building in Education City with no injuries",
+          "en": "EgyptAir extended the suspension of its flights to 7 Arab destinations",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "أدانت الإمارات الهجمات الصاروخية الإيرانية التي أسفرت عن مقتل شخص وإصابة 13، محذرة من رد قوي لحماية سيادتها ومواطنيها",
-          "src_ar": "جلف نيوز",
-          "en": "The UAE condemned Iranian missile attacks that killed one person and injured 13, warning of a strong response to protect its sovereignty and citizens",
-          "src_en": "Gulf News"
+          "ar": "أفادت هيئة البث الإسرائيلية نقلًا عن مصدر أمني بأن المرشد الإيراني مجتبى خامنئي قُتل، دون تأكيد رسمي إيراني",
+          "src_ar": "الجزيرة",
+          "en": "The Israeli Broadcasting Authority, citing a security source, reported that Iranian Supreme Leader Mojtaba Khamenei was killed, with no Iranian official confirmation",
+          "src_en": "Al Jazeera"
         },
         {
-          "ar": "أعلنت وزارة الدفاع الإماراتية رصد منظومات الدفاع الجوي تهديدًا صاروخيًا على الدولة، ودعت الجمهور إلى الحيطة والالتزام بالتوجيهات الرسمية",
+          "ar": "رصدت منظومات الدفاع الجوي الإماراتية تهديدًا صاروخيًا على الدولة، ودعت وزارة الدفاع الجمهور إلى الحيطة والالتزام بالتوجيهات الرسمية",
           "src_ar": "الإمارات اليوم",
-          "en": "The UAE Ministry of Defence said air-defence systems detected a missile threat to the country and urged the public to take caution and follow official instructions",
+          "en": "UAE air-defence systems detected a missile threat to the country, and the Defence Ministry urged the public to take caution and follow official instructions",
           "src_en": "Emirates Today"
         },
         {
-          "ar": "أدانت السعودية بشدة الاعتداءات الإيرانية على الإمارات والبحرين وقطر والكويت والأردن",
+          "ar": "طالت هجمات 27 محافظة إيرانية مخلفة 42 وفاة و106 إصابات، مع تأكيد مقتل جليلي وباقري",
           "src_ar": "الجزيرة",
-          "en": "Saudi Arabia strongly condemned Iranian attacks on the UAE, Bahrain, Qatar, Kuwait and Jordan",
+          "en": "Attacks hit 27 Iranian provinces leaving 42 dead and 106 injured, with Jalili and Bagheri confirmed killed",
           "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "أكدت إيران للوكالة الدولية للطاقة الذرية تعرض منشأة فوردو النووية لهجمات",
+          "src_ar": "رويترز",
+          "en": "Iran confirmed to the IAEA that the Fordow nuclear facility was attacked",
+          "src_en": "Reuters"
         }
       ]
     },
@@ -70,10 +70,10 @@
       },
       "items": [
         {
-          "ar": "علّقت قطر للطاقة العمليات في الموانئ ووجهت جميع السفن، بما فيها ناقلات النفط والغاز، بمغادرة ميناءي رأس لفان ومدينة مسيعيد الصناعية فورًا",
-          "src_ar": "رويترز",
-          "en": "QatarEnergy suspended port operations and directed all vessels, including oil and gas tankers, to leave Ras Laffan and Mesaieed Industrial City ports immediately",
-          "src_en": "Reuters"
+          "ar": "علّق الجيش الأميركي الدعم الأمني للسفن العابرة مضيق هرمز عقب استئناف الضربات على إيران، وأبلغ مالكي السفن أنه لا يوصي حاليًا بالعبور ولا يستطيع ضمان السلامة",
+          "src_ar": "العربية Business",
+          "en": "The US military suspended security support for ships transiting the Strait of Hormuz after renewed strikes on Iran, telling shipowners it does not currently recommend transit and cannot guarantee safety",
+          "src_en": "Al Arabiya Business"
         }
       ]
     },
@@ -84,10 +84,10 @@
       },
       "items": [
         {
-          "ar": "قال أحمد سليمان إن كل الحكام أقروا بعدم صحة هدف الشرقية إنبي، وإنهم يعانون من التحكيم",
-          "src_ar": "في الجول",
-          "en": "Ahmed Soliman said all referees agreed Al Sharqia Enppi's goal was invalid and that they are suffering from refereeing",
-          "src_en": "FilGoal"
+          "ar": "حققت بريطانيا فوزها الأول في كأس الاتحاد للتنس بتغلبها على فرنسا 3-0",
+          "src_ar": "beIN Sports",
+          "en": "Britain recorded their first United Cup tennis win, beating France 3-0",
+          "src_en": "beIN Sports"
         }
       ]
     }
