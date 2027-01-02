@@ -1,13 +1,9 @@
 {
   "id": "2027-01-02T13:00",
-  "date_ar": "السبت 2 يناير 2027",
-  "date_en": "Saturday, 2 January 2027",
   "uae": "1:00 PM",
   "cairo": "11:00 AM",
   "sections": [
     {
-      "title_ar": "",
-      "title_en": "",
       "items": [
         {
           "ar": "أعلنت مصر للطيران تعليق رحلاتها من القاهرة إلى الكويت وأربيل وبغداد ودمشق وعمّان وبيروت لحين إشعار آخر",
@@ -63,11 +59,13 @@
           "en": "The US Embassy in Baghdad was subjected to five drone attacks",
           "src_en": "Emirates Today"
         }
-      ]
+      ],
+      "title": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
-      "title_ar": "اقتصاد",
-      "title_en": "Economy",
       "items": [
         {
           "ar": "أبلغ الجيش الأمريكي شركات الشحن بتعليق الدعم الأمني للسفن الساعية لعبور مضيق هرمز عقب غارات جوية جديدة ضد إيران",
@@ -75,7 +73,15 @@
           "en": "The US military told shipping companies it suspended security support for vessels seeking to cross the Strait of Hormuz after new airstrikes on Iran",
           "src_en": "Reuters Arabic"
         }
-      ]
+      ],
+      "title": {
+        "ar": "اقتصاد",
+        "en": "Economy"
+      }
     }
-  ]
+  ],
+  "date": {
+    "ar": "السبت 2 يناير 2027",
+    "en": "Saturday, 2 January 2027"
+  }
 }
