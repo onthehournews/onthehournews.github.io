@@ -1,73 +1,79 @@
 {
-  "id": "2027-01-02T09:00",
+  "id": "2027-01-02T10:00",
   "date_ar": "السبت 2 يناير 2027",
   "date_en": "Saturday, 2 January 2027",
-  "uae": "9:00 AM",
-  "cairo": "7:00 AM",
+  "uae": "10:00 AM",
+  "cairo": "8:00 AM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "دعت سلطات أبوظبي المسافرين إلى التحقق من حالة رحلاتهم مع تأثير التنبيهات الصاروخية والضربات الأمريكية الإسرائيلية على إيران في المجال الجوي للإمارات",
-          "src_ar": "غلف نيوز",
-          "en": "Abu Dhabi travellers were urged to check flight status as missile alerts and US-Israeli strikes on Iran impacted UAE airspace",
-          "src_en": "Gulf News"
+          "ar": "قالت طيران الإمارات إنها تعمل على استئناف الرحلات المغادرة من دبي تدريجيًا",
+          "src_ar": "الإمارات اليوم",
+          "en": "Emirates said it is working to gradually resume flights departing Dubai",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "شهدت رحلات مطار دبي تأخيرات وإلغاءات مع استمرار إغلاقه الجزئي المؤقت بسبب التهديد الصاروخي",
-          "src_ar": "رويترز العربية",
-          "en": "Dubai Airport flights faced delays and cancellations as its temporary partial closure continued due to the missile threat",
-          "src_en": "Reuters Arabic"
+          "ar": "دعا مطار الشارقة المسافرين إلى التحقق من حالة رحلاتهم في ظل إلغاءات وتأخيرات",
+          "src_ar": "الإمارات اليوم",
+          "en": "Sharjah Airport urged travellers to check their flight status amid cancellations and delays",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "أعلنت طيران الإمارات تعليق الحجوزات على الرحلات المغادرة من دبي حتى إشعار آخر",
+          "ar": "قالت وزيرة المواصلات الإسرائيلية إنه تم إخلاء مطارات إسرائيل من الطائرات الإسرائيلية والأجنبية",
           "src_ar": "العربية بيزنس",
-          "en": "Emirates announced suspending bookings on flights departing Dubai until further notice",
+          "en": "Israel's transport minister said Israeli airports were evacuated of Israeli and foreign aircraft",
           "src_en": "Al Arabiya Business"
         },
         {
-          "ar": "أدى التصعيد العسكري إلى تغيير مسار أكثر من 20 رحلة، وعادت 14 رحلة على الأقل إلى مطارات المغادرة وحولت نحو 6 رحلات إلى مطارات بديلة",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "The military escalation rerouted more than 20 flights, at least 14 returned to departure airports and about 6 were diverted to alternate airports",
-          "src_en": "CNBC Arabia"
+          "ar": "تعاملت الجهات المختصة في دبي مع حادث سقوط شظايا من اعتراض للدفاعات الجوية على مبنى في ند الشبا، أسفر عن وفاة شخص من الجنسية الهندية وإصابة شخصين تلقيا الرعاية الطبية اللازمة",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "Dubai authorities responded to air-defence interception debris falling on a building in Nad Al Sheba, killing an Indian national and injuring two others who received medical care",
+          "src_en": "Dubai Media Office"
         },
         {
-          "ar": "قالت الخطوط الجوية القطرية إنها تراقب عن كثب تطورات الوضع في المنطقة وتواصل التنسيق الوثيق مع السلطات المعنية",
-          "src_ar": "سي إن بي سي عربية",
-          "en": "Qatar Airways said it is closely monitoring regional developments and coordinating closely with the relevant authorities",
-          "src_en": "CNBC Arabia"
+          "ar": "أدانت الخارجية الكويتية تجدد العدوان الإيراني الذي استهدف البلاد فجر اليوم وقالت إن الكويت تحتفظ بحقها في اتخاذ جميع التدابير اللازمة لصون سيادتها وحماية أمنها",
+          "src_ar": "الإمارات اليوم",
+          "en": "Kuwait's foreign ministry condemned renewed Iranian aggression targeting the country at dawn and said Kuwait reserves its right to take all measures to protect its sovereignty and security",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "أعلنت القوات المسلحة الأردنية اعتراض 7 صواريخ باليستية أطلقت من إيران",
+          "ar": "قال الجيش الإسرائيلي إنه يستهدف منظومات الصواريخ الباليستية والدفاع الجوي الإيرانية",
           "src_ar": "سكاي نيوز عربية",
-          "en": "The Jordanian Armed Forces announced intercepting 7 ballistic missiles launched from Iran",
+          "en": "The Israeli army said it is targeting Iranian ballistic missile and air-defence systems",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "أعلنت البحرين اعتراض هجمات جوية إيرانية على أراضيها",
+          "ar": "قالت وكالة أنباء فارس الإيرانية إنه تم إطلاق دفعة من الصواريخ باتجاه مواقع العدو",
+          "src_ar": "الجزيرة",
+          "en": "Iran's Fars News Agency said a salvo of missiles was launched toward enemy positions",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "قالت يسرائيل هيوم إن الهجوم الأمريكي الإسرائيلي على إيران تضمن اغتيال مسؤولين إيرانيين وأهدافًا عسكرية",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Bahrain announced intercepting Iranian air attacks on its territories",
+          "en": "Israel Hayom said the US-Israeli attack on Iran included assassinating Iranian officials and military targets",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قال رئيس البرلمان الإيراني محمد باقر قاليباف إن إيران ستوجه ضربات مدمرة إلى الأعداء وحلفائهم في المنطقة وخارجها ولن تكون هناك حدود لضرباتها",
+          "ar": "طالب مندوب إيران باجتماع طارئ لمجلس الأمن لمناقشة العدوان الأمريكي الإسرائيلي",
+          "src_ar": "الجزيرة",
+          "en": "Iran's delegate demanded an emergency Security Council meeting to discuss the US-Israeli aggression",
+          "src_en": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "title_ar": "اقتصاد",
+      "title_en": "Economy",
+      "items": [
+        {
+          "ar": "من المتوقع أن تشهد أسعار النفط ارتفاعًا حادًا عند افتتاح التداولات مساء غد الأحد بعد إعلان الرئيس الأمريكي دونالد ترامب ضربات جديدة ضد إيران، مع مؤشرات لصعود الخام الأمريكي بنحو 10%",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf said Iran will deliver devastating strikes against its enemies and their allies in the region and beyond, with no limits on its strikes",
+          "en": "Oil prices are expected to rise sharply when trading opens Sunday evening after US President Donald Trump announced new strikes on Iran, with US crude indicated up about 10%",
           "src_en": "CNBC Arabia"
-        },
-        {
-          "ar": "قال الحرس الثوري الإيراني إنه نفذ الموجة الرابعة من عملية الفتح المبين",
-          "src_ar": "الجزيرة",
-          "en": "Iran's Revolutionary Guard said it carried out the fourth wave of Operation Al-Fath Al-Mubin",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "قالت القيادة المركزية الأمريكية إن حاملتي الطائرات ثيودور روزفلت وجورج إتش دبليو بوش تشاركان في العمليات ضد إيران",
-          "src_ar": "الجزيرة",
-          "en": "US Central Command said the aircraft carriers Theodore Roosevelt and George H.W. Bush are participating in operations against Iran",
-          "src_en": "Al Jazeera"
         }
       ]
     }
