@@ -1,79 +1,61 @@
 {
-  "id": "2027-01-02T10:00",
+  "id": "2027-01-02T11:00",
   "date_ar": "السبت 2 يناير 2027",
   "date_en": "Saturday, 2 January 2027",
-  "uae": "10:00 AM",
-  "cairo": "8:00 AM",
+  "uae": "11:00 AM",
+  "cairo": "9:00 AM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "قالت طيران الإمارات إنها تعمل على استئناف الرحلات المغادرة من دبي تدريجيًا",
-          "src_ar": "الإمارات اليوم",
-          "en": "Emirates said it is working to gradually resume flights departing Dubai",
-          "src_en": "Emirates Today"
+          "ar": "أعلنت الهيئة العامة للطيران المدني تفعيل خطط الاستجابة للمستجدات التشغيلية والعمل على مدار الساعة لضمان سلامة الحركة الجوية",
+          "src_ar": "وام",
+          "en": "The General Civil Aviation Authority announced activating operational response plans and working around the clock to ensure air traffic safety",
+          "src_en": "WAM"
         },
         {
-          "ar": "دعا مطار الشارقة المسافرين إلى التحقق من حالة رحلاتهم في ظل إلغاءات وتأخيرات",
-          "src_ar": "الإمارات اليوم",
-          "en": "Sharjah Airport urged travellers to check their flight status amid cancellations and delays",
-          "src_en": "Emirates Today"
+          "ar": "أعلنت وزارة الدفاع رصد منظومات الدفاع الجوي تهديدًا صاروخيًا على الدولة ودعت الجمهور إلى توخي الحيطة والحذر والالتزام بالتوجيهات الرسمية",
+          "src_ar": "وام",
+          "en": "The Ministry of Defence announced air-defence systems detected a missile threat to the country and urged the public to exercise caution and follow official instructions",
+          "src_en": "WAM"
         },
         {
-          "ar": "قالت وزيرة المواصلات الإسرائيلية إنه تم إخلاء مطارات إسرائيل من الطائرات الإسرائيلية والأجنبية",
-          "src_ar": "العربية بيزنس",
-          "en": "Israel's transport minister said Israeli airports were evacuated of Israeli and foreign aircraft",
-          "src_en": "Al Arabiya Business"
-        },
-        {
-          "ar": "تعاملت الجهات المختصة في دبي مع حادث سقوط شظايا من اعتراض للدفاعات الجوية على مبنى في ند الشبا، أسفر عن وفاة شخص من الجنسية الهندية وإصابة شخصين تلقيا الرعاية الطبية اللازمة",
-          "src_ar": "المكتب الإعلامي لحكومة دبي",
-          "en": "Dubai authorities responded to air-defence interception debris falling on a building in Nad Al Sheba, killing an Indian national and injuring two others who received medical care",
-          "src_en": "Dubai Media Office"
-        },
-        {
-          "ar": "أدانت الخارجية الكويتية تجدد العدوان الإيراني الذي استهدف البلاد فجر اليوم وقالت إن الكويت تحتفظ بحقها في اتخاذ جميع التدابير اللازمة لصون سيادتها وحماية أمنها",
-          "src_ar": "الإمارات اليوم",
-          "en": "Kuwait's foreign ministry condemned renewed Iranian aggression targeting the country at dawn and said Kuwait reserves its right to take all measures to protect its sovereignty and security",
-          "src_en": "Emirates Today"
-        },
-        {
-          "ar": "قال الجيش الإسرائيلي إنه يستهدف منظومات الصواريخ الباليستية والدفاع الجوي الإيرانية",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "The Israeli army said it is targeting Iranian ballistic missile and air-defence systems",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "قالت وكالة أنباء فارس الإيرانية إنه تم إطلاق دفعة من الصواريخ باتجاه مواقع العدو",
+          "ar": "دوت انفجارات في وسط مدينة القدس ومحيطها بالتزامن مع إطلاق صواريخ من إيران",
           "src_ar": "الجزيرة",
-          "en": "Iran's Fars News Agency said a salvo of missiles was launched toward enemy positions",
+          "en": "Explosions sounded in central Jerusalem and its surroundings coinciding with missile launches from Iran",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "قالت يسرائيل هيوم إن الهجوم الأمريكي الإسرائيلي على إيران تضمن اغتيال مسؤولين إيرانيين وأهدافًا عسكرية",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "Israel Hayom said the US-Israeli attack on Iran included assassinating Iranian officials and military targets",
-          "src_en": "Sky News Arabia"
-        },
-        {
-          "ar": "طالب مندوب إيران باجتماع طارئ لمجلس الأمن لمناقشة العدوان الأمريكي الإسرائيلي",
-          "src_ar": "الجزيرة",
-          "en": "Iran's delegate demanded an emergency Security Council meeting to discuss the US-Israeli aggression",
-          "src_en": "Al Jazeera"
-        }
-      ]
-    },
-    {
-      "title_ar": "اقتصاد",
-      "title_en": "Economy",
-      "items": [
-        {
-          "ar": "من المتوقع أن تشهد أسعار النفط ارتفاعًا حادًا عند افتتاح التداولات مساء غد الأحد بعد إعلان الرئيس الأمريكي دونالد ترامب ضربات جديدة ضد إيران، مع مؤشرات لصعود الخام الأمريكي بنحو 10%",
+          "ar": "طلبت الوكالة الدولية للطاقة الذرية معلومات من إيران بشأن سلامة وأمن المنشآت النووية وقالت إنها لم تتلق ردًا حتى الآن",
           "src_ar": "سي إن بي سي عربية",
-          "en": "Oil prices are expected to rise sharply when trading opens Sunday evening after US President Donald Trump announced new strikes on Iran, with US crude indicated up about 10%",
+          "en": "The International Atomic Energy Agency requested information from Iran on nuclear facility safety and security and said it had not received a reply yet",
           "src_en": "CNBC Arabia"
+        },
+        {
+          "ar": "قالت وزارة الدفاع العراقية إن 3 عسكريين قتلوا وأصيب 14 في استهداف مقر للجيش بقضاء الرطبة في محافظة الأنبار بضربات جوية معادية",
+          "src_ar": "الجزيرة",
+          "en": "Iraq's Defence Ministry said 3 soldiers were killed and 14 injured in hostile airstrikes targeting an army headquarters in Rutba district, Anbar province",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "رجحت تقديرات إسرائيلية مقتل المرشد الإيراني مجتبى خامنئي",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "Israeli estimates suggested Iranian Supreme Leader Mojtaba Khamenei was killed",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "قالت المخابرات الأمريكية إن إيران تسرع تطوير الأسلحة الكيماوية",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "US intelligence said Iran is accelerating chemical weapons development",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "حثت السلطات سكان الإمارات على البقاء يقظين مع اعتراض التهديدات الصاروخية واتباع تعليمات السلامة الرسمية وتجنب مشاركة المعلومات غير المؤكدة",
+          "src_ar": "غلف نيوز",
+          "en": "UAE residents were urged to stay vigilant as missile threats are intercepted, follow official safety instructions and avoid sharing unverified information",
+          "src_en": "Gulf News"
         }
       ]
     }
