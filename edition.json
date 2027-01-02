@@ -1,61 +1,85 @@
 {
-  "id": "2027-01-02T11:00",
+  "id": "2027-01-02T12:00",
   "date_ar": "السبت 2 يناير 2027",
   "date_en": "Saturday, 2 January 2027",
-  "uae": "11:00 AM",
-  "cairo": "9:00 AM",
+  "uae": "12:00 PM",
+  "cairo": "10:00 AM",
   "sections": [
     {
       "title_ar": "",
       "title_en": "",
       "items": [
         {
-          "ar": "أعلنت الهيئة العامة للطيران المدني تفعيل خطط الاستجابة للمستجدات التشغيلية والعمل على مدار الساعة لضمان سلامة الحركة الجوية",
-          "src_ar": "وام",
-          "en": "The General Civil Aviation Authority announced activating operational response plans and working around the clock to ensure air traffic safety",
-          "src_en": "WAM"
+          "ar": "ألغت الخطوط السعودية مؤقتًا رحلاتها من وإلى دبي وأبوظبي والكويت والدوحة والبحرين حتى ظهر الأحد 3 يناير بتوقيت الإمارات",
+          "src_ar": "غلف نيوز",
+          "en": "Saudia temporarily cancelled flights to and from Dubai, Abu Dhabi, Kuwait, Doha and Bahrain until noon UAE time on Sunday, January 3",
+          "src_en": "Gulf News"
         },
         {
-          "ar": "أعلنت وزارة الدفاع رصد منظومات الدفاع الجوي تهديدًا صاروخيًا على الدولة ودعت الجمهور إلى توخي الحيطة والحذر والالتزام بالتوجيهات الرسمية",
-          "src_ar": "وام",
-          "en": "The Ministry of Defence announced air-defence systems detected a missile threat to the country and urged the public to exercise caution and follow official instructions",
-          "src_en": "WAM"
-        },
-        {
-          "ar": "دوت انفجارات في وسط مدينة القدس ومحيطها بالتزامن مع إطلاق صواريخ من إيران",
-          "src_ar": "الجزيرة",
-          "en": "Explosions sounded in central Jerusalem and its surroundings coinciding with missile launches from Iran",
-          "src_en": "Al Jazeera"
-        },
-        {
-          "ar": "طلبت الوكالة الدولية للطاقة الذرية معلومات من إيران بشأن سلامة وأمن المنشآت النووية وقالت إنها لم تتلق ردًا حتى الآن",
+          "ar": "أعلنت سلطة الطيران المدني العراقي إغلاق المجال الجوي أمام جميع الرحلات لمدة 24 ساعة",
           "src_ar": "سي إن بي سي عربية",
-          "en": "The International Atomic Energy Agency requested information from Iran on nuclear facility safety and security and said it had not received a reply yet",
+          "en": "Iraq's Civil Aviation Authority announced closing the airspace to all flights for 24 hours",
           "src_en": "CNBC Arabia"
         },
         {
-          "ar": "قالت وزارة الدفاع العراقية إن 3 عسكريين قتلوا وأصيب 14 في استهداف مقر للجيش بقضاء الرطبة في محافظة الأنبار بضربات جوية معادية",
+          "ar": "تم تعليق الطيران بمطار دمشق والمجال الجنوبي لسوريا لمدة 24 ساعة",
+          "src_ar": "الإمارات اليوم",
+          "en": "Flights at Damascus Airport and Syria's southern airspace were suspended for 24 hours",
+          "src_en": "Emirates Today"
+        },
+        {
+          "ar": "حثت وزارة الداخلية الجمهور على عدم تصوير أو مشاركة صور أو مقاطع لعمليات الاعتراض أو مواقعها أو الأضرار الناجمة عن سقوط مقذوفات أو شظايا، وحذرت من المساءلة القانونية",
+          "src_ar": "المكتب الإعلامي لحكومة دبي",
+          "en": "The Ministry of Interior urged the public not to take or share photos or videos of interception operations, sites or damage from falling projectiles or debris, warning of legal accountability",
+          "src_en": "Dubai Media Office"
+        },
+        {
+          "ar": "قالت الوكالة الدولية للطاقة الذرية إنها تلقت إخطارًا رسميًا من إيران بتعرض منشأة فوردو النووية لهجمات صاروخية",
+          "src_ar": "سكاي نيوز عربية",
+          "en": "The International Atomic Energy Agency said it received official notification from Iran that the Fordow nuclear facility was subjected to missile attacks",
+          "src_en": "Sky News Arabia"
+        },
+        {
+          "ar": "قال الجيش الإسرائيلي إن عشرات المقاتلات تهاجم مواقع إطلاق صواريخ ومنظومات دفاع جوي إيرانية",
           "src_ar": "الجزيرة",
-          "en": "Iraq's Defence Ministry said 3 soldiers were killed and 14 injured in hostile airstrikes targeting an army headquarters in Rutba district, Anbar province",
+          "en": "The Israeli army said dozens of fighter jets are attacking Iranian missile launch sites and air-defence systems",
           "src_en": "Al Jazeera"
         },
         {
-          "ar": "رجحت تقديرات إسرائيلية مقتل المرشد الإيراني مجتبى خامنئي",
+          "ar": "دعا الرئيس الأمريكي دونالد ترامب الكونغرس والمجتمع الدولي إلى الاطلاع على معلومات استخبارية يقول إنها تثبت حتمية التحرك ضد إيران",
+          "src_ar": "الجزيرة",
+          "en": "US President Donald Trump called on Congress and the international community to review intelligence he says proves the inevitability of action against Iran",
+          "src_en": "Al Jazeera"
+        },
+        {
+          "ar": "دعت الخارجية القطرية إيران إلى وقف هجماتها على دول المنطقة فورًا والعودة إلى الحوار والدبلوماسية",
           "src_ar": "سكاي نيوز عربية",
-          "en": "Israeli estimates suggested Iranian Supreme Leader Mojtaba Khamenei was killed",
+          "en": "Qatar's foreign ministry called on Iran to stop its attacks on regional countries immediately and return to dialogue and diplomacy",
           "src_en": "Sky News Arabia"
         },
         {
-          "ar": "قالت المخابرات الأمريكية إن إيران تسرع تطوير الأسلحة الكيماوية",
-          "src_ar": "سكاي نيوز عربية",
-          "en": "US intelligence said Iran is accelerating chemical weapons development",
-          "src_en": "Sky News Arabia"
+          "ar": "تعرض عدد من المواقع في سلطنة عمان لسقوط شظايا ومقذوفات جراء التصعيد في المنطقة",
+          "src_ar": "الإمارات اليوم",
+          "en": "Several sites in Oman were exposed to falling debris and projectiles due to the regional escalation",
+          "src_en": "Emirates Today"
         },
         {
-          "ar": "حثت السلطات سكان الإمارات على البقاء يقظين مع اعتراض التهديدات الصاروخية واتباع تعليمات السلامة الرسمية وتجنب مشاركة المعلومات غير المؤكدة",
-          "src_ar": "غلف نيوز",
-          "en": "UAE residents were urged to stay vigilant as missile threats are intercepted, follow official safety instructions and avoid sharing unverified information",
-          "src_en": "Gulf News"
+          "ar": "قالت الجبهة الداخلية الإسرائيلية إن صفارات الإنذار دوت في أكثر من 400 موقع في القدس وتل أبيب والنقب",
+          "src_ar": "الجزيرة",
+          "en": "Israel's Home Front Command said sirens sounded in more than 400 locations in Jerusalem, Tel Aviv and the Negev",
+          "src_en": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "title_ar": "اقتصاد",
+      "title_en": "Economy",
+      "items": [
+        {
+          "ar": "قالت وزارة الصناعة الكورية الجنوبية إنها تتوقع أن يكون للتصعيد في حرب إيران تأثير فوري محدود على إمدادات الطاقة والمواد الأولية لكنها تتأهب لأزمة مطولة",
+          "src_ar": "رويترز العربية",
+          "en": "South Korea's industry ministry said it expects the Iran war escalation to have a limited immediate impact on energy and raw material supplies but is preparing for a prolonged crisis",
+          "src_en": "Reuters Arabic"
         }
       ]
     }
